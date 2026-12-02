@@ -38,7 +38,8 @@ necessary, and it would not finish inside a job limit. So:
 
 STATUS MEANINGS. 2xx/3xx-followed: ok, EXCEPT a final URL on a SOFT_404 host that is that
 host's "no such record" page (OARD answers an unknown rule number with a 302 to a search page
-that returns 200): FAIL. A redirect that cannot be followed (loop, no Location): FAIL.
+that returns 200): FAIL. Only the FINAL url counts: every OARD rule is first redirected to that
+search page, so a fault on that hop is COULD NOT CHECK like any other. A redirect that cannot be followed (loop, no Location): FAIL.
 404/410 FAIL at once; DNS and TLS failures FAIL after RETRY_WAITS retries with backoff (exit 1).
 COULD NOT CHECK (owner decision 2026-11-18): when the upstream fetch cannot be completed -- a
 timeout, a refused or reset connection or a 5xx on the last attempt (after the retries), a 429 from a host not in
@@ -118,6 +119,11 @@ KNOWN_BLOCKED: dict[str, dict] = {}
 # host -> substring of the FINAL url (after redirects) that means "no such record" although the
 # status is 200. secure.sos.state.or.us/oard answers an unknown or repealed ruleNumber with a 302
 # to ruleSearchResults.action;JSESSIONID=... (200); a real rule lands on viewSingleRule.action.
+# EVERY rule, live or dead, takes that first hop (measured 2026-12-02: 150-311-0710, 812-030-0300
+# and 836-071-0148 each go view.action -> ruleSearchResults.action -> viewSingleRule.action, 200;
+# 999-999-9999 stops on ruleSearchResults.action, 200). So only the FINAL url says "no such
+# record". A hop to the search page that then times out, is refused or answers 5xx says nothing
+# about the rule: it is retried like any transient fault and ends "could not check".
 SOFT_404 = {"secure.sos.state.or.us": "ruleSearchResults.action"}
 
 FM = re.compile(r"\A---\r?\n(.*?)\r?\n---", re.S)
@@ -234,8 +240,7 @@ def budget_problem(n_urls: int, workers: int = WORKERS, deadline_minutes: float 
 
 
 class _Chain(urllib.request.HTTPRedirectHandler):
-    """Records every redirect target, so a dead rule's hop to the search page is remembered even
-    when that hop then fails (503, timeout, refusal)."""
+    """Records every redirect target, so the detail of a fault can say which hop it happened on."""
 
     def __init__(self):
         self.seen: list[str] = []
@@ -245,9 +250,9 @@ class _Chain(urllib.request.HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
-def _soft_404_hop(host: str, chain: list[str]) -> str | None:
-    marker = SOFT_404.get(host)
-    return next((u for u in chain if marker and marker in u), None)
+def _after_hop(chain: list[str]) -> str:
+    """' (after redirect to <last hop>)' or ''. Detail only: a hop never decides the verdict."""
+    return f" (after redirect to {chain[-1]})" if chain else ""
 
 
 def fetch(url: str, waits=RETRY_WAITS) -> tuple[str, str]:
@@ -275,19 +280,13 @@ def fetch(url: str, waits=RETRY_WAITS) -> tuple[str, str]:
                     return "fail", f"soft-404: redirected to {final}"
                 return classify(r.status, host), f"HTTP {r.status}"
         except urllib.error.HTTPError as e:
-            hop = _soft_404_hop(host, chain.seen)
-            if hop:  # the search page itself answered an error: the rule is still unknown
-                return "fail", f"soft-404: redirected to {hop}, then HTTP {e.code}"
             if 300 <= e.code < 400:
                 return "fail", f"HTTP {e.code} (redirect not followed)"
             if e.code < 500:
                 return classify(e.code, host), f"HTTP {e.code}"
-            last, last_code = f"HTTP {e.code}", e.code
+            last, last_code = f"HTTP {e.code}{_after_hop(chain.seen)}", e.code
         except Exception as e:  # noqa: BLE001 -- reported, not raised
-            hop = _soft_404_hop(host, chain.seen)
-            if hop:  # a dead rule whose search hop timed out or was refused is still a dead rule
-                return "fail", f"soft-404: redirected to {hop}, then {type(e).__name__}: {e}"
-            last, last_code = f"{type(e).__name__}: {e}", None
+            last, last_code = f"{type(e).__name__}: {e}{_after_hop(chain.seen)}", None
             inconclusive = _is_refusal(e) or _is_timeout(e)
             if _is_refusal(e) and attempt < attempts - 1:
                 _note_transient(host, waits[attempt])
@@ -403,7 +402,17 @@ class _H(http.server.BaseHTTPRequestHandler):
             self.send_header("Location", "/oard/ruleSearchResults.action;JSESSIONID=abc?ruleNumber=1")
             self.end_headers()
             return
-        if self.path in ("/oard/view503", "/oard/viewdead"):  # a dead rule whose search hop then fails
+        if self.path == "/oard/viewlive":  # a live rule: search page first, then the record
+            self.send_response(302)
+            self.send_header("Location", "/oard/ruleSearchResults.action?live=1")
+            self.end_headers()
+            return
+        if self.path == "/oard/ruleSearchResults.action?live=1":
+            self.send_response(302)
+            self.send_header("Location", "/oard/viewSingleRule.action")
+            self.end_headers()
+            return
+        if self.path in ("/oard/view503", "/oard/viewdead"):  # any rule whose search hop then fails
             self.send_response(302)
             self.send_header("Location", "/oard/ruleSearchResults.action?boom=1" if self.path.endswith("503")
                              else f"http://127.0.0.1:{_H.dead_port}/oard/ruleSearchResults.action")
@@ -666,16 +675,22 @@ def selftest() -> int:
             eq("soft-404 redirect to the search page fails", v[0], "fail")
             eq("soft-404 detail names the final url", "ruleSearchResults.action" in v[1], True)
             eq("a real record on a SOFT_404 host is ok", fetch(base + "/oard/viewSingleRule.action")[0], "ok")
-            # the search hop of a dead rule then 503s or refuses: still a dead rule, never could-not-check
+            # a LIVE rule also hops through the search page before it lands on the record
+            eq("a live rule that hops through the search page is ok", fetch(base + "/oard/viewlive")[0], "ok")
+            # the search hop then 503s or refuses: every rule takes that hop, so nothing is known
+            # about this one. Could not check, never a dead link.
             fast2 = (0.01, 0.01)
             v = fetch(base + "/oard/view503", waits=fast2)
-            eq("soft-404 hop that 503s is a fail", v[0], "fail")
-            eq("...detail names the soft-404", "soft-404" in v[1], True)
+            eq("search hop that 503s is could-not-check, not a fail", v[0], "throttled")
+            eq("...detail names the hop", "ruleSearchResults.action" in v[1], True)
+            eq("...detail does not call it a soft-404", "soft-404" in v[1], False)
             dead = socket.socket()
             dead.bind(("127.0.0.1", 0))
             _H.dead_port = dead.getsockname()[1]
             try:
-                eq("soft-404 hop that is refused is a fail", fetch(base + "/oard/viewdead", waits=fast2)[0], "fail")
+                v = fetch(base + "/oard/viewdead", waits=fast2)
+                eq("search hop that is refused is could-not-check, not a fail", v[0], "throttled")
+                eq("...detail says could not check", "could not check" in v[1], True)
             finally:
                 dead.close()
                 _H.dead_port = 9
