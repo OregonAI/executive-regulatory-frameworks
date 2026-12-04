@@ -12,14 +12,12 @@ agency: statewide
 legal_authority: []
 source_url: "https://www.oregonlegislature.gov/bills_laws/ors/ors279C.html"
 source_format: html
-retrieved: "2026-07-26"
+retrieved: "2026-07-18"
 source_sha256: "13a9d288a82b988f41c523aed6a631956e3ba907a6139a5cbd5e527a561e6308"
 snapshot_id: ors-chapter-279c
 effective_date: null
 last_reviewed: null
 source_version: "2025 Edition"
-last_amended: 2005
-enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
@@ -38,7 +36,7 @@ tags: ["ors", "chapter-279c"]
 
 > **NON-AUTHORITATIVE — AI-friendly reference only.** The official ORS text is the printed
 > published copy of the Oregon Revised Statutes. Verify against the official source:
-> <https://www.oregonlegislature.gov/bills_laws/ors/ors279C.html> (retrieved 2026-07-26, 2025 Edition).
+> <https://www.oregonlegislature.gov/bills_laws/ors/ors279C.html> (retrieved 2026-07-18, 2025 Edition).
 
 # Applicability (ORS 279C.010)
 
@@ -50,10 +48,8 @@ ORS 279C.010 — Applicability. Chapter 279C (Public Contracting - Public Improv
 
 279C.010 Applicability. Except as provided in ORS 279C.320, public contracting under this chapter is subject to ORS chapter 279A, but not ORS chapter 279B. [2003 c.794 §88a; 2005 c.103 §9]
 
-ARCHITECTURAL, ENGINEERING, PHOTOGRAMMETRIC MAPPING, TRANSPORTATION PLANNING, LAND SURVEYING AND RELATED SERVICES
-
 ## Provenance & change history
 
-- Source: <https://www.oregonlegislature.gov/bills_laws/ors/ors279C.html> · retrieved 2026-07-26 · sha256 `13a9d288a82b988f41c523aed6a631956e3ba907a6139a5cbd5e527a561e6308`
+- Source: <https://www.oregonlegislature.gov/bills_laws/ors/ors279C.html> · retrieved 2026-07-18 · sha256 `13a9d288a82b988f41c523aed6a631956e3ba907a6139a5cbd5e527a561e6308`
   (chapter snapshot `_meta/snapshots/ors-chapter-279c.html`)
 - See [CHANGELOG](./CHANGELOG.md).

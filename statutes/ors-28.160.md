@@ -50,8 +50,6 @@ ORS 28.160 — Short title. Chapter 28 (Declaratory Judgments; Certification of 
 
 28.160 Short title. This chapter may be cited as the “Uniform Declaratory Judgments Act.”
 
-CERTIFICATION OF QUESTIONS OF LAW
-
 ## Provenance & change history
 
 - Source: <https://www.oregonlegislature.gov/bills_laws/ors/ors028.html> · retrieved 2026-10-17 · sha256 `1fe84c334c38034021daddc26fb6f0bcb99ea58036867e21cb5b4b81744aa743`

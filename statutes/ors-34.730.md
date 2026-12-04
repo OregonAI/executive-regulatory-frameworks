@@ -50,8 +50,6 @@ ORS 34.730 — Forfeiture for refusing copy of order or process. Chapter 34 (Wri
 
 34.730 Forfeiture for refusing copy of order or process. Any officer or other person refusing to deliver a copy of any order, warrant, process or other authority by which the officer or person detains any person, to anyone who demands a copy, and tenders the fees therefor, shall forfeit $200 to the person so detained.
 
-AMENDMENT OF PETITION OR ACTION TO SEEK PROPER REMEDY
-
 ## Provenance & change history
 
 - Source: <https://www.oregonlegislature.gov/bills_laws/ors/ors034.html> · retrieved 2026-07-26 · sha256 `e40690d7c19e2b47bcdaa82099394f70d38c942424ce342f159d6e3dcd7ffbdc`

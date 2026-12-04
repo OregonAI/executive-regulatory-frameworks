@@ -50,8 +50,6 @@ ORS 20.330 — Costs and disbursements in cases of original jurisdiction. Chapte
 
 20.330 Costs and disbursements in cases of original jurisdiction. Litigants shall recover their costs and disbursements in cases of original jurisdiction in the Supreme Court, the same as provided in cases on appeal.
 
-CONTINGENT FEE AGREEMENTS
-
 ## Provenance & change history
 
 - Source: <https://www.oregonlegislature.gov/bills_laws/ors/ors020.html> · retrieved 2026-08-01 · sha256 `7e7f610c24ac4caf6f416a69219e98f32a64a1969136293807e6cd140f13e48e`

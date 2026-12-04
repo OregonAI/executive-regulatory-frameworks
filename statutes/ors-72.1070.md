@@ -54,8 +54,6 @@ ORS 72.1070 — Goods to be severed from realty; recording. Chapter 72 (Sales), 
 
 (3) The provisions of this section are subject to any third party rights provided by the law relating to realty records, and the contract for sale may be executed and recorded as a document transferring an interest in land and shall then constitute notice to third parties of the buyer’s rights under the contract for sale. [1961 c.726 §72.1070; 1963 c.402 §9; 1973 c.504 §3]
 
-FORM, FORMATION AND READJUSTMENT OF CONTRACT
-
 ## Provenance & change history
 
 - Source: <https://www.oregonlegislature.gov/bills_laws/ors/ors072.html> · retrieved 2026-07-26 · sha256 `39294435e138cdd58ae800a6807156f7687d6347bea8323ee7b42f91886bebec`

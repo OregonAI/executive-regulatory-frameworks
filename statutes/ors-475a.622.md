@@ -50,8 +50,6 @@ ORS 475A.622 — Exemption from criminal liability. Chapter 475A (Chapter 475A),
 
 475A.622 Exemption from criminal liability. A person who holds a license under ORS 475A.594, and an employee of or other person who performs work for a person who holds a license under ORS 475A.594, are exempt from the criminal laws of this state for possession, delivery or manufacture of psilocybin, aiding and abetting another in the possession, delivery or manufacture of psilocybin, or any other criminal offense in which possession, delivery or manufacture of psilocybin is an element, while performing activities related to testing as described in ORS 475A.590 to 475A.622. [2021 c.1 §104]
 
-PACKAGING, LABELING AND CONCENTRATION OF PSILOCYBIN PRODUCTS
-
 ## Provenance & change history
 
 - Source: <https://www.oregonlegislature.gov/bills_laws/ors/ors475A.html> · retrieved 2026-07-20 · sha256 `84a462d62aa1f2b8f76204c644b6feccc7e8a2f5d16d8d65c6efcc181e6f0b2b`

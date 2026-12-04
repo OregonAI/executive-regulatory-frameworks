@@ -50,8 +50,6 @@ ORS 30.130 — Public carriers by aircraft and prospective aircraft purchasers. 
 
 30.130 Public carriers by aircraft and prospective aircraft purchasers. ORS 30.115 shall not relieve a public carrier by aircraft, or any owner or operator of aircraft while the same is being demonstrated to a prospective purchaser, of responsibility for any injuries sustained by a passenger.
 
-LIABILITY OF CERTAIN PERSONS PROVIDING MOTOR VEHICLES
-
 ## Provenance & change history
 
 - Source: <https://www.oregonlegislature.gov/bills_laws/ors/ors030.html> · retrieved 2026-07-26 · sha256 `2e040f91d0f4efd3d40f975ee4c4197f0e33c9897036b7a36318ff93f5cbca2d`

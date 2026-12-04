@@ -12,14 +12,12 @@ agency: statewide
 legal_authority: []
 source_url: "https://www.oregonlegislature.gov/bills_laws/ors/ors279A.html"
 source_format: html
-retrieved: "2026-07-26"
+retrieved: "2026-07-18"
 source_sha256: "3355f807e570e5bbac0e788867e7f18aec22631bd04464c251f043b4d7a69ceb"
 snapshot_id: ors-chapter-279a
 effective_date: null
 last_reviewed: null
 source_version: "2025 Edition"
-last_amended: 2015
-enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
@@ -29,17 +27,7 @@ verified_by: ""
 maintainer: "@morficflux"
 relationships:
   implements: []
-  implemented_by:
-    - das-107-011-050_pr
-    - doc-30-3-3
-    - oar-125-246-0165
-    - oar-125-246-0170
-    - oar-125-247-0185
-    - oar-259-007-0030
-    - oar-291-159-0020
-    - oar-291-159-0030
-    - oar-414-070-0010
-    - oar-414-070-0410
+  implemented_by: []
   references_external: []
   related: []
   supersedes: []
@@ -48,7 +36,7 @@ tags: ["ors", "chapter-279a"]
 
 > **NON-AUTHORITATIVE — AI-friendly reference only.** The official ORS text is the printed
 > published copy of the Oregon Revised Statutes. Verify against the official source:
-> <https://www.oregonlegislature.gov/bills_laws/ors/ors279A.html> (retrieved 2026-07-26, 2025 Edition).
+> <https://www.oregonlegislature.gov/bills_laws/ors/ors279A.html> (retrieved 2026-07-18, 2025 Edition).
 
 # Delegation (ORS 279A.075)
 
@@ -64,6 +52,6 @@ ORS 279A.075 — Delegation. Chapter 279A (Public Contracting - General Provisio
 
 ## Provenance & change history
 
-- Source: <https://www.oregonlegislature.gov/bills_laws/ors/ors279A.html> · retrieved 2026-07-26 · sha256 `3355f807e570e5bbac0e788867e7f18aec22631bd04464c251f043b4d7a69ceb`
+- Source: <https://www.oregonlegislature.gov/bills_laws/ors/ors279A.html> · retrieved 2026-07-18 · sha256 `3355f807e570e5bbac0e788867e7f18aec22631bd04464c251f043b4d7a69ceb`
   (chapter snapshot `_meta/snapshots/ors-chapter-279a.html`)
 - See [CHANGELOG](./CHANGELOG.md).

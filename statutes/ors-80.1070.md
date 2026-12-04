@@ -18,8 +18,6 @@ snapshot_id: ors-chapter-80
 effective_date: null
 last_reviewed: null
 source_version: "2025 Edition"
-last_amended: 2030
-enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim

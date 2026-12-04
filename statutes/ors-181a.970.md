@@ -12,14 +12,12 @@ agency: statewide
 legal_authority: []
 source_url: "https://www.oregonlegislature.gov/bills_laws/ors/ors181A.html"
 source_format: html
-retrieved: "2026-07-26"
+retrieved: "2026-07-18"
 source_sha256: "741829874bcccee3761335175df3fe1ed7d39f68c07b6c9aed0c21c2ffd131ad"
 snapshot_id: ors-chapter-181a
 effective_date: null
 last_reviewed: null
 source_version: "2025 Edition"
-last_amended: null
-enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
@@ -38,7 +36,7 @@ tags: ["ors", "chapter-181a"]
 
 > **NON-AUTHORITATIVE — AI-friendly reference only.** The official ORS text is the printed
 > published copy of the Oregon Revised Statutes. Verify against the official source:
-> <https://www.oregonlegislature.gov/bills_laws/ors/ors181A.html> (retrieved 2026-07-26, 2025 Edition).
+> <https://www.oregonlegislature.gov/bills_laws/ors/ors181A.html> (retrieved 2026-07-18, 2025 Edition).
 
 # Short title (ORS 181A.970)
 
@@ -52,6 +50,6 @@ ORS 181A.970 — Short title. Chapter 181A (State Police; Public Safety Standard
 
 ## Provenance & change history
 
-- Source: <https://www.oregonlegislature.gov/bills_laws/ors/ors181A.html> · retrieved 2026-07-26 · sha256 `741829874bcccee3761335175df3fe1ed7d39f68c07b6c9aed0c21c2ffd131ad`
+- Source: <https://www.oregonlegislature.gov/bills_laws/ors/ors181A.html> · retrieved 2026-07-18 · sha256 `741829874bcccee3761335175df3fe1ed7d39f68c07b6c9aed0c21c2ffd131ad`
   (chapter snapshot `_meta/snapshots/ors-chapter-181a.html`)
 - See [CHANGELOG](./CHANGELOG.md).

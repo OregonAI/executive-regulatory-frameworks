@@ -54,8 +54,6 @@ ORS 72.5150 — Preserving evidence of goods in dispute. Chapter 72 (Sales), 202
 
 (2) The parties may agree to a third party inspection or survey to determine the conformity or condition of the goods and may agree that the findings shall be binding upon them in any subsequent litigation or adjustment. [1961 c.726 §72.5150]
 
-BREACH, REPUDIATION AND EXCUSE
-
 ## Provenance & change history
 
 - Source: <https://www.oregonlegislature.gov/bills_laws/ors/ors072.html> · retrieved 2026-07-26 · sha256 `39294435e138cdd58ae800a6807156f7687d6347bea8323ee7b42f91886bebec`

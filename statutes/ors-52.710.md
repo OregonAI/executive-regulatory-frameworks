@@ -50,8 +50,6 @@ ORS 52.710 — Renewal of execution; indorsement and entry of renewal. Chapter 5
 
 52.710 Renewal of execution; indorsement and entry of renewal. At any time before the expiration of the return day of the execution, it may be renewed for another period of 30 days, at the request of the plaintiff, by an indorsement to that effect made thereon by the justice. The indorsement must be dated and, if any part of the execution has been satisfied, must state the amount then due thereon. An entry of the renewal must also be made in the docket of the justice.
 
-SMALL CLAIMS
-
 ## Provenance & change history
 
 - Source: <https://www.oregonlegislature.gov/bills_laws/ors/ors052.html> · retrieved 2026-10-17 · sha256 `c9558e85708fc5fd0ebb04ce1606db72dc5a40eaad6888fbce436f8ebc1484ac`

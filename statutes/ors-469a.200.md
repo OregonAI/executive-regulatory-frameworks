@@ -12,14 +12,12 @@ agency: statewide
 legal_authority: []
 source_url: "https://www.oregonlegislature.gov/bills_laws/ors/ors469A.html"
 source_format: html
-retrieved: "2026-07-26"
+retrieved: "2026-07-20"
 source_sha256: "a607a66e9e16f6f0fbd627889509436c107c1f0ce847fd5f6bb267b5d50be3dd"
 snapshot_id: ors-chapter-469a
 effective_date: null
 last_reviewed: null
 source_version: "2025 Edition"
-last_amended: 2007
-enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
@@ -38,7 +36,7 @@ tags: ["ors", "chapter-469a"]
 
 > **NON-AUTHORITATIVE — AI-friendly reference only.** The official ORS text is the printed
 > published copy of the Oregon Revised Statutes. Verify against the official source:
-> <https://www.oregonlegislature.gov/bills_laws/ors/ors469A.html> (retrieved 2026-07-26, 2025 Edition).
+> <https://www.oregonlegislature.gov/bills_laws/ors/ors469A.html> (retrieved 2026-07-20, 2025 Edition).
 
 # Penalty (ORS 469A.200)
 
@@ -54,6 +52,6 @@ ORS 469A.200 — Penalty. Chapter 469A (Renewable Portfolio Standards; Nonemitti
 
 ## Provenance & change history
 
-- Source: <https://www.oregonlegislature.gov/bills_laws/ors/ors469A.html> · retrieved 2026-07-26 · sha256 `a607a66e9e16f6f0fbd627889509436c107c1f0ce847fd5f6bb267b5d50be3dd`
+- Source: <https://www.oregonlegislature.gov/bills_laws/ors/ors469A.html> · retrieved 2026-07-20 · sha256 `a607a66e9e16f6f0fbd627889509436c107c1f0ce847fd5f6bb267b5d50be3dd`
   (chapter snapshot `_meta/snapshots/ors-chapter-469a.html`)
 - See [CHANGELOG](./CHANGELOG.md).

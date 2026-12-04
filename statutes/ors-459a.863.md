@@ -12,14 +12,12 @@ agency: statewide
 legal_authority: []
 source_url: "https://www.oregonlegislature.gov/bills_laws/ors/ors459A.html"
 source_format: html
-retrieved: "2026-07-26"
+retrieved: "2026-07-20"
 source_sha256: "df4db6192812289212173ff869d94318067c1d203a049682e1784117617aa135"
 snapshot_id: ors-chapter-459a
 effective_date: null
 last_reviewed: null
 source_version: "2025 Edition"
-last_amended: 2025
-enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
@@ -29,8 +27,7 @@ verified_by: ""
 maintainer: "@morficflux"
 relationships:
   implements: []
-  implemented_by:
-    - oar-340-090-0840
+  implemented_by: []
   references_external: []
   related: []
   supersedes: []
@@ -39,7 +36,7 @@ tags: ["ors", "chapter-459a"]
 
 > **NON-AUTHORITATIVE — AI-friendly reference only.** The official ORS text is the printed
 > published copy of the Oregon Revised Statutes. Verify against the official source:
-> <https://www.oregonlegislature.gov/bills_laws/ors/ors459A.html> (retrieved 2026-07-26, 2025 Edition).
+> <https://www.oregonlegislature.gov/bills_laws/ors/ors459A.html> (retrieved 2026-07-20, 2025 Edition).
 
 # Definitions (ORS 459A.863)
 
@@ -271,6 +268,6 @@ ORS 459A.863 — Definitions. Chapter 459A (Reuse and Recycling), 2025 Edition.
 
 ## Provenance & change history
 
-- Source: <https://www.oregonlegislature.gov/bills_laws/ors/ors459A.html> · retrieved 2026-07-26 · sha256 `df4db6192812289212173ff869d94318067c1d203a049682e1784117617aa135`
+- Source: <https://www.oregonlegislature.gov/bills_laws/ors/ors459A.html> · retrieved 2026-07-20 · sha256 `df4db6192812289212173ff869d94318067c1d203a049682e1784117617aa135`
   (chapter snapshot `_meta/snapshots/ors-chapter-459a.html`)
 - See [CHANGELOG](./CHANGELOG.md).

@@ -18,8 +18,6 @@ snapshot_id: ors-chapter-657b
 effective_date: null
 last_reviewed: null
 source_version: "2025 Edition"
-last_amended: 2024
-enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
@@ -29,25 +27,7 @@ verified_by: ""
 maintainer: "@morficflux"
 relationships:
   implements: []
-  implemented_by:
-    - das-60-000-04
-    - oar-471-070-0010
-    - oar-471-070-0400
-    - oar-471-070-0415
-    - oar-471-070-0420
-    - oar-471-070-0425
-    - oar-471-070-0430
-    - oar-471-070-0435
-    - oar-471-070-0440
-    - oar-471-070-0445
-    - oar-471-070-0450
-    - oar-471-070-0455
-    - oar-471-070-0465
-    - oar-471-070-0470
-    - oar-471-070-0550
-    - oar-471-070-1000
-    - oar-471-070-1015
-    - oar-471-070-1115
+  implemented_by: []
   references_external: []
   related: []
   supersedes: []

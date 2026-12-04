@@ -50,8 +50,6 @@ ORS 97.650 — Limitations upon vested right of interment. Chapter 97 (Rights an
 
 97.650 Limitations upon vested right of interment. No vested right of interment gives to any person the right to have the remains of the person interred in any interment space in which the remains of any deceased person having equal or prior vested right of interment have been interred; nor does it give any person the right to have the remains of more than one deceased person interred in a single interment space in violation of the rules and regulations of the cemetery in which the interment space is located.
 
-NONPROFIT CORPORATIONS
-
 ## Provenance & change history
 
 - Source: <https://www.oregonlegislature.gov/bills_laws/ors/ors097.html> · retrieved 2026-07-26 · sha256 `46ae10f90bfe9607e1366a8690117a5a14db61d04a4b6a19352765f17e24d8eb`

@@ -56,8 +56,6 @@ ORS 60.467 — Bylaw increasing quorum or voting requirement for directors. Chap
 
 (2) A bylaw provision adopted or amended by the shareholders that fixes a greater quorum or voting requirement for the board of directors may provide that it may be amended or repealed only by a specified vote of either the shareholders or the board of directors. [1987 c.52 §114; 1989 c.1040 §26]
 
-CONVERSION, MERGER AND SHARE EXCHANGE
-
 ## Provenance & change history
 
 - Source: <https://www.oregonlegislature.gov/bills_laws/ors/ors060.html> · retrieved 2026-07-26 · sha256 `78c01e6bcd1e232e0233c31b11b6fe8516ffc449ef435d1b7d9dcc15a9bdcc47`

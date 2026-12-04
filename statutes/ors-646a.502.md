@@ -12,14 +12,12 @@ agency: statewide
 legal_authority: []
 source_url: "https://www.oregonlegislature.gov/bills_laws/ors/ors646A.html"
 source_format: html
-retrieved: "2026-07-26"
+retrieved: "2026-07-20"
 source_sha256: "e03797ae216222297ca5d652736966de2a9202c84d3a898db2b6a03279bce322"
 snapshot_id: ors-chapter-646a
 effective_date: null
 last_reviewed: null
 source_version: "2025 Edition"
-last_amended: null
-enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
@@ -38,7 +36,7 @@ tags: ["ors", "chapter-646a"]
 
 > **NON-AUTHORITATIVE — AI-friendly reference only.** The official ORS text is the printed
 > published copy of the Oregon Revised Statutes. Verify against the official source:
-> <https://www.oregonlegislature.gov/bills_laws/ors/ors646A.html> (retrieved 2026-07-26, 2025 Edition).
+> <https://www.oregonlegislature.gov/bills_laws/ors/ors646A.html> (retrieved 2026-07-20, 2025 Edition).
 
 # Short title (ORS 646A.502)
 
@@ -52,6 +50,6 @@ ORS 646A.502 — Short title. Chapter 646A (Trade Regulation), 2025 Edition.
 
 ## Provenance & change history
 
-- Source: <https://www.oregonlegislature.gov/bills_laws/ors/ors646A.html> · retrieved 2026-07-26 · sha256 `e03797ae216222297ca5d652736966de2a9202c84d3a898db2b6a03279bce322`
+- Source: <https://www.oregonlegislature.gov/bills_laws/ors/ors646A.html> · retrieved 2026-07-20 · sha256 `e03797ae216222297ca5d652736966de2a9202c84d3a898db2b6a03279bce322`
   (chapter snapshot `_meta/snapshots/ors-chapter-646a.html`)
 - See [CHANGELOG](./CHANGELOG.md).

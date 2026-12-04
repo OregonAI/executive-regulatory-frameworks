@@ -50,8 +50,6 @@ ORS 93.300 — Short title. Chapter 93 (Conveyancing and Recording), 2025 Editio
 
 93.300 Short title. ORS 93.290 to 93.300 may be cited as the Uniform Vendor and Purchaser Risk Act. [1955 c.144 §3]
 
-DESCRIPTIONS, INCLUDING THE OREGON COORDINATE SYSTEM
-
 ## Provenance & change history
 
 - Source: <https://www.oregonlegislature.gov/bills_laws/ors/ors093.html> · retrieved 2026-07-26 · sha256 `68c72fc291fbcdf7b9bcb846c21157dc6675b345873c9dc1df90a186dbc0a062`

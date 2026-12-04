@@ -50,8 +50,6 @@ ORS 93.530 — Execution, acknowledgment and recordation of assignments of sheri
 
 93.530 Execution, acknowledgment and recordation of assignments of sheriffs’ certificates of sale. All assignments of sheriffs’ certificates of sale of real property on execution or mortgage foreclosure shall be executed and acknowledged and recorded in the same manner as deeds of real property.
 
-RECORDATION AND ITS EFFECTS
-
 ## Provenance & change history
 
 - Source: <https://www.oregonlegislature.gov/bills_laws/ors/ors093.html> · retrieved 2026-07-26 · sha256 `68c72fc291fbcdf7b9bcb846c21157dc6675b345873c9dc1df90a186dbc0a062`

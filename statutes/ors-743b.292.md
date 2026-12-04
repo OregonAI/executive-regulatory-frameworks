@@ -110,10 +110,6 @@ Sec. 3. No later than September 15, 2026, the Department of Consumer and Busines
 
 Sec. 4. Section 3 of this 2025 Act is repealed on January 2, 2027. [2025 c.614 §4]
 
-SUBSTITUTION, RESCISSION, TERMINATION AND CONTINUATION
-
-(Substitution)
-
 ## Provenance & change history
 
 - Source: <https://www.oregonlegislature.gov/bills_laws/ors/ors743B.html> · retrieved 2026-07-20 · sha256 `87326ecd1d8af7a2df62e2c2daba1d4ab39a6c8b157444a2b340276172688dbd`

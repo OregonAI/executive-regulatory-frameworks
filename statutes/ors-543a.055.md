@@ -66,8 +66,6 @@ Note: The amendments to 543A.055 by section 45, chapter 282, Oregon Laws 2025, b
 
 (4) The department shall complete the reauthorization process in accordance with the provisions of ORS 543A.120 to 543A.300.
 
-WATER RIGHT APPLICATION PROCESS FOR REAUTHORIZING A FEDERALLY LICENSED PROJECT
-
 ## Provenance & change history
 
 - Source: <https://www.oregonlegislature.gov/bills_laws/ors/ors543A.html> · retrieved 2026-07-20 · sha256 `9e040661606506c2d945825827a9893a8e8aae4c786034d3788d3885189d2c7c`

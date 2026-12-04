@@ -12,14 +12,12 @@ agency: statewide
 legal_authority: []
 source_url: "https://www.oregonlegislature.gov/bills_laws/ors/ors459A.html"
 source_format: html
-retrieved: "2026-07-26"
+retrieved: "2026-07-20"
 source_sha256: "df4db6192812289212173ff869d94318067c1d203a049682e1784117617aa135"
 snapshot_id: ors-chapter-459a
 effective_date: null
 last_reviewed: null
 source_version: "2025 Edition"
-last_amended: 2021
-enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
@@ -29,31 +27,7 @@ verified_by: ""
 maintainer: "@morficflux"
 relationships:
   implements: []
-  implemented_by:
-    - deq-imd-7070215
-    - oar-340-012-0098
-    - oar-340-090-0600
-    - oar-340-090-0610
-    - oar-340-090-0620
-    - oar-340-090-0630
-    - oar-340-090-0640
-    - oar-340-090-0650
-    - oar-340-090-0660
-    - oar-340-090-0670
-    - oar-340-090-0680
-    - oar-340-090-0690
-    - oar-340-090-0700
-    - oar-340-090-0710
-    - oar-340-090-0720
-    - oar-340-090-0730
-    - oar-340-090-0740
-    - oar-340-090-0750
-    - oar-340-090-0760
-    - oar-340-090-0770
-    - oar-340-090-0780
-    - oar-340-090-0790
-    - oar-340-090-0800
-    - oar-340-090-0810
+  implemented_by: []
   references_external: []
   related: []
   supersedes: []
@@ -62,7 +36,7 @@ tags: ["ors", "chapter-459a"]
 
 > **NON-AUTHORITATIVE — AI-friendly reference only.** The official ORS text is the printed
 > published copy of the Oregon Revised Statutes. Verify against the official source:
-> <https://www.oregonlegislature.gov/bills_laws/ors/ors459A.html> (retrieved 2026-07-26, 2025 Edition).
+> <https://www.oregonlegislature.gov/bills_laws/ors/ors459A.html> (retrieved 2026-07-20, 2025 Edition).
 
 # Rules (ORS 459A.975)
 
@@ -112,6 +86,6 @@ Sec. 43a. Sections 1 to 43 of this 2021 Act [459A.860 to 459A.975] are added to 
 
 ## Provenance & change history
 
-- Source: <https://www.oregonlegislature.gov/bills_laws/ors/ors459A.html> · retrieved 2026-07-26 · sha256 `df4db6192812289212173ff869d94318067c1d203a049682e1784117617aa135`
+- Source: <https://www.oregonlegislature.gov/bills_laws/ors/ors459A.html> · retrieved 2026-07-20 · sha256 `df4db6192812289212173ff869d94318067c1d203a049682e1784117617aa135`
   (chapter snapshot `_meta/snapshots/ors-chapter-459a.html`)
 - See [CHANGELOG](./CHANGELOG.md).

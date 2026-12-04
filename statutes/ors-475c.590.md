@@ -58,8 +58,6 @@ ORS 475C.590 — Advisory committee on standards for testing potency of marijuan
 
 (2) The commission may adopt rules to carry out this section. [Formerly 475B.593]
 
-PACKAGING, LABELING AND CONCENTRATION OF CANNABIS AND CANNABIS PRODUCTS
-
 ## Provenance & change history
 
 - Source: <https://www.oregonlegislature.gov/bills_laws/ors/ors475C.html> · retrieved 2026-07-20 · sha256 `260e9e50ffdb0649fd143f44ad6df15fba2d2a0c5912316f05a99afce9cda20f`
