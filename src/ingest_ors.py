@@ -893,6 +893,27 @@ def _proof_the_page_structure_ends_a_section(ck):
        "279C.805. As used in ORS 279C.800 to 279C.870" in sl)
 
 
+def _proof_a_bills_deletion_bracket_is_not_a_stub(ck):
+    """A stub is a number and a HISTORY bracket. A chapter page that prints an enrolled bill
+    after a section (ORS 801.610 prints House Bill 3991, 2025 s.s.) prints the bill's deleted
+    text as '184.665. [ (1) The Oregon Transportation Commission shall ... ]': a number, a
+    period and a bracket that opens with a space. Read as a stub it ended 801.610 inside the
+    bill (after 'SECTION 5. ORS 184.665 is amended to read:'). Measured over all 616 chapter
+    snapshots: 30,781 paragraphs match the old stub pattern; the 4 whose bracket opens with a
+    space are the four deletions of that one bill (184.665, 319.390, 825.480, 825.492), and
+    none of the 30,777 others changes."""
+    from repo_lib import snapshot_slice as ss
+    sl9 = lambda *paras: ss("ors-9.100", "ors-chapter-9", _page(*paras))  # noqa: E731
+    ck("a bill's deleted text '9.110. [ (1) Old. ]' is not a boundary",
+       "9.110. [ (1) Old. ]" in sl9("9.100 Real. Body. [1990 c.1]", "9.110. [ (1) Old. ]", "(2) New. [1991 c.2]"))
+    ck("a history bracket still is ('9.110. [Renumbered 9.120 in 2017]')",
+       sl9("9.100 Real. Body. [1990 c.1]", "9.110. [Renumbered 9.120 in 2017]") == "9.100 Real. Body. [1990 c.1]")
+    sl = _real_slice("801.610")
+    ck("801.610 runs through the whole enrolled bill the page prints after it: Section 5 and Section 102",
+       "SECTION 5. ORS 184.665 is amended to read:" in sl and "[ (1) The Oregon Transportation Commission" in sl
+       and "SECTION 102. This 2025 special session Act takes effect" in sl)
+
+
 def _proof_the_acts_own_section_label_is_not_part_of_the_catchline(ck):
     """The Death with Dignity Act (ORS 127.800 to 127.897) prints each catchline after the Act's
     own section label ('127.800 §1.01. Definitions.', '127.805 §2.01. Who may initiate ...'),
@@ -1051,6 +1072,7 @@ def _selftest() -> int:
     _proof_an_anchor_refusal_records_what_it_found(ck)
     _proof_a_stub_and_a_closing_rule_end_a_section(ck)
     _proof_the_page_structure_ends_a_section(ck)
+    _proof_a_bills_deletion_bracket_is_not_a_stub(ck)
     _proof_the_acts_own_section_label_is_not_part_of_the_catchline(ck)
     _proof_a_refusal_note_says_what_the_page_prints(ck)
     _proof_a_document_keeps_the_publishers_paragraphs(ck)

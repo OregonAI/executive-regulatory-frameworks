@@ -852,9 +852,12 @@ _ORS_LEAD_RE = re.compile(r"^[ \t\r\n]*\xa0{5}")
 # numbers ('74.560, 74.570 [Repealed ...]', '171.020 to 171.030 [Repealed ...]'), sometimes
 # with a period after the number ('540.550. [Renumbered 540.589 in 2017]') or a qualifier
 # ('407.090 (Original) [Amended ...]'). It is a section boundary: its history belongs to it,
-# not to the section in force before it (#446).
+# not to the section in force before it (#446). The bracket is a HISTORY bracket, and one opens
+# on its text ('[Repealed', '[1959 c.638'): the bracket a chapter page prints around an enrolled
+# bill's deleted text opens on a space ('184.665. [ (1) The Oregon Transportation ... ]'), which
+# is the bill's, not a stub (measured over all 616 chapters: 30,781 stubs, 4 deletions).
 _ORS_STUB_PARA_RE = re.compile(
-    rf"^{_ORS_NUM}(?:(?:,| to| and|, and) {_ORS_NUM})*\.?\s*(?:\((?:Original|Reassigned)\)\s*)?\[")
+    rf"^{_ORS_NUM}(?:(?:,| to| and|, and) {_ORS_NUM})*\.?\s*(?:\((?:Original|Reassigned)\)\s*)?\[(?!\s)")
 # A section in force: a body paragraph opening with its number and then its catchline. A
 # number followed by a period ('238.360. (1) As soon as practicable ...') is the publisher's
 # print of the amended text that becomes operative later, which the slice has always kept
