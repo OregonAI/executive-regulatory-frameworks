@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 18.867 — Issuance of writs for certain judgments awarding child support. C
 
 ## Full text
 
-18.867 Issuance of writs for certain judgments awarding child support.
+18.867 Issuance of writs for certain judgments awarding child support. (1) If child support services are being provided under ORS 25.080, the administrator as defined in ORS 25.010 may issue a writ of execution for the support award portion of the judgment for which child support services are being provided. A copy of the writ of execution must be filed with the circuit court of the county in which the judgment was entered or recorded. A writ of execution issued under this section must be executed by the sheriff in the same manner as a writ issued by the court administrator.
 
-(1) If child support services are being provided under ORS 25.080, the administrator as defined in ORS 25.010 may issue a writ of execution for the support award portion of the judgment for which child support services are being provided. A copy of the writ of execution must be filed with the circuit court of the county in which the judgment was entered or recorded. A writ of execution issued under this section must be executed by the sheriff in the same manner as a writ issued by the court administrator.
-
-(2) The Department of Justice shall adopt an appropriate form for writs of execution under this section. The form must be substantially as set forth for writs of execution described in ORS 18.862. [Formerly 18.472; 2025 c.99 §50] 
+(2) The Department of Justice shall adopt an appropriate form for writs of execution under this section. The form must be substantially as set forth for writs of execution described in ORS 18.862. [Formerly 18.472; 2025 c.99 §50]
 
 ## Provenance & change history
 

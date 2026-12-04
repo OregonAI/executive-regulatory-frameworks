@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -66,7 +66,7 @@ ORS 459A.650 — Definitions for ORS 459A.650 to 459A.665. Chapter 459A (Chapter
 
 (6) “Recycled material” means a material that would otherwise be destined for solid waste disposal, having completed its intended end use or product life cycle. Recycled material does not include materials and by-products generated from, and commonly reused within, an original manufacturing and fabrication process.
 
-(7) “Rigid plastic container” means any package composed predominantly of plastic resin which has a relatively inflexible finite shape or form with a minimum capacity of eight ounces and a maximum capacity of five gallons, and that is capable of maintaining its shape while holding other products. [1991 c.385 §34a; 1993 c.560 §96; 1993 c.568 §1] 
+(7) “Rigid plastic container” means any package composed predominantly of plastic resin which has a relatively inflexible finite shape or form with a minimum capacity of eight ounces and a maximum capacity of five gallons, and that is capable of maintaining its shape while holding other products. [1991 c.385 §34a; 1993 c.560 §96; 1993 c.568 §1]
 
 ## Provenance & change history
 

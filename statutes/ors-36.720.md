@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 36.720 — Jurisdiction. Chapter 36 (Mediation and Arbitration), 2025 Editio
 
 ## Full text
 
-36.720 Jurisdiction.
+36.720 Jurisdiction. (1) A court having jurisdiction over the controversy and the parties may enforce an agreement to arbitrate.
 
-(1) A court having jurisdiction over the controversy and the parties may enforce an agreement to arbitrate.
+(2) An agreement to arbitrate providing for arbitration in this state confers exclusive jurisdiction on the court to enter judgment on an award under ORS 36.600 to 36.740. [2003 c.598 §26]
 
-(2) An agreement to arbitrate providing for arbitration in this state confers exclusive jurisdiction on the court to enter judgment on an award under ORS 36.600 to 36.740. [2003 c.598 §26] Note: See note under 36.600. 
+Note: See note under 36.600.
 
 ## Provenance & change history
 

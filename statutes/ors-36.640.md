@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,21 @@ ORS 36.640 — Consolidation of separate arbitration proceedings. Chapter 36 (Me
 
 ## Full text
 
-36.640 Consolidation of separate arbitration proceedings.
+36.640 Consolidation of separate arbitration proceedings. (1) Except as otherwise provided in subsection (3) of this section, upon petition of a party to an agreement to arbitrate or to an arbitration proceeding, the court may order consolidation of separate arbitration proceedings as to all or some of the claims if:
 
-(1) Except as otherwise provided in subsection
+(a) There are separate agreements to arbitrate or separate arbitration proceedings between the same persons or one of them is a party to a separate agreement to arbitrate or a separate arbitration proceeding with a third person;
 
-(3) of this section, upon petition of a party to an agreement to arbitrate or to an arbitration proceeding, the court may order consolidation of separate arbitration proceedings as to all or some of the claims if: (a) There are separate agreements to arbitrate or separate arbitration proceedings between the same persons or one of them is a party to a separate agreement to arbitrate or a separate arbitration proceeding with a third person; (b) The claims subject to the agreements to arbitrate arise in substantial part from the same transaction or series of related transactions; (c) The existence of a common issue of law or fact creates the possibility of conflicting decisions in the separate arbitration proceedings; and (d) Prejudice resulting from a failure to consolidate is not outweighed by the risk of undue delay or prejudice to the rights of or hardship to parties opposing consolidation.
+(b) The claims subject to the agreements to arbitrate arise in substantial part from the same transaction or series of related transactions;
+
+(c) The existence of a common issue of law or fact creates the possibility of conflicting decisions in the separate arbitration proceedings; and
+
+(d) Prejudice resulting from a failure to consolidate is not outweighed by the risk of undue delay or prejudice to the rights of or hardship to parties opposing consolidation.
 
 (2) The court may order consolidation of separate arbitration proceedings as to some claims and allow other claims to be resolved in separate arbitration proceedings.
 
-(3) The court may not order consolidation of the claims of a party to an agreement to arbitrate if the agreement prohibits consolidation. [2003 c.598 §10] Note: See note under 36.600. 
+(3) The court may not order consolidation of the claims of a party to an agreement to arbitrate if the agreement prohibits consolidation. [2003 c.598 §10]
+
+Note: See note under 36.600.
 
 ## Provenance & change history
 

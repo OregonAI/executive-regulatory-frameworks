@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -61,7 +61,9 @@ ORS 419B.373 — Duties and authority of legal custodian. Chapter 419B (Chapter 
 
 (5) To make such reports and to supply such information to the court as the court may from time to time require.
 
-(6) To apply for any Social Security benefits, public assistance or medical assistance, as defined in ORS 414.025, to which the ward is otherwise entitled and, subject to ORS 409.265, to use the benefits or assistance to provide for the care of the ward. [1993 c.33 §115; 1993 c.367 §1; 2003 c.396 §65; 2013 c.688 §88; 2023 c.576 §3] (Guardian) 
+(6) To apply for any Social Security benefits, public assistance or medical assistance, as defined in ORS 414.025, to which the ward is otherwise entitled and, subject to ORS 409.265, to use the benefits or assistance to provide for the care of the ward. [1993 c.33 §115; 1993 c.367 §1; 2003 c.396 §65; 2013 c.688 §88; 2023 c.576 §3]
+
+(Guardian)
 
 ## Provenance & change history
 

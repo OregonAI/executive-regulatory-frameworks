@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 60.771 — Corporate records. Chapter 60 (Private Corporations), 2025 Editio
 
 ## Full text
 
-60.771 Corporate records.
-
-(1) A corporation shall keep as permanent records minutes of all meetings of the corporation’s shareholders and board of directors, a record of all actions that the shareholders or board of directors takes without a meeting and a record of all actions that a committee of the board of directors takes in place of the board of directors on behalf of the corporation.
+60.771 Corporate records. (1) A corporation shall keep as permanent records minutes of all meetings of the corporation’s shareholders and board of directors, a record of all actions that the shareholders or board of directors takes without a meeting and a record of all actions that a committee of the board of directors takes in place of the board of directors on behalf of the corporation.
 
 (2) A corporation shall maintain appropriate accounting records.
 
@@ -58,7 +56,21 @@ ORS 60.771 — Corporate records. Chapter 60 (Private Corporations), 2025 Editio
 
 (4) A corporation shall maintain the corporation’s records as documents capable of conversion into a tangible written form within a reasonable time.
 
-(5) A corporation shall keep a copy of the following records at the corporation’s principal office or registered office: (a) The articles or restated articles of incorporation and all amendments to the articles of incorporation or restated articles of incorporation that are currently in effect; (b) The corporation’s bylaws or restated bylaws and all amendments to the bylaws or restated bylaws that are currently in effect; (c) Resolutions that the corporation’s board of directors adopts to create one or more classes or series of shares and fixing the relative rights, preferences and limitations for each class or series, if shares issued pursuant to those resolutions are outstanding; (d) The minutes of all shareholders’ meetings and records of all action that shareholders take without a meeting, for the past three years; (e) All written communications to shareholders generally within the past three years; (f) A list of the names and business addresses of the corporation’s current directors and officers; and (g) The corporation’s most recent annual report delivered to the Secretary of State under ORS 60.787. [1987 c.52 §169; 2017 c.55 §16] 
+(5) A corporation shall keep a copy of the following records at the corporation’s principal office or registered office:
+
+(a) The articles or restated articles of incorporation and all amendments to the articles of incorporation or restated articles of incorporation that are currently in effect;
+
+(b) The corporation’s bylaws or restated bylaws and all amendments to the bylaws or restated bylaws that are currently in effect;
+
+(c) Resolutions that the corporation’s board of directors adopts to create one or more classes or series of shares and fixing the relative rights, preferences and limitations for each class or series, if shares issued pursuant to those resolutions are outstanding;
+
+(d) The minutes of all shareholders’ meetings and records of all action that shareholders take without a meeting, for the past three years;
+
+(e) All written communications to shareholders generally within the past three years;
+
+(f) A list of the names and business addresses of the corporation’s current directors and officers; and
+
+(g) The corporation’s most recent annual report delivered to the Secretary of State under ORS 60.787. [1987 c.52 §169; 2017 c.55 §16]
 
 ## Provenance & change history
 

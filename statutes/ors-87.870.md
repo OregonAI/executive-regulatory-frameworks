@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 87.870 — Definitions for ORS 87.870 to 87.876. Chapter 87 (Statutory Liens
 
 ## Full text
 
-87.870 Definitions for ORS 87.870 to 87.876. For purposes of ORS 87.870 to 87.876, “customer,” “mold” and “molder” have the meanings given those terms in ORS 98.470. [2001 c.863 §2] 
+87.870 Definitions for ORS 87.870 to 87.876. For purposes of ORS 87.870 to 87.876, “customer,” “mold” and “molder” have the meanings given those terms in ORS 98.470. [2001 c.863 §2]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 98.110 — Record to be kept by consignee or bailee of property. Chapter 98 
 
 ## Full text
 
-98.110 Record to be kept by consignee or bailee of property. When personal property is consigned to or deposited with any forwarding merchant, wharf, warehouse, tavern keeper or the keeper of any depot for the reception and storage of trucks, baggage, merchandise or other personal property, the consignee or bailee shall immediately cause to be entered in a book kept by the consignee or bailee a description of such property, with the date of its reception. 
+98.110 Record to be kept by consignee or bailee of property. When personal property is consigned to or deposited with any forwarding merchant, wharf, warehouse, tavern keeper or the keeper of any depot for the reception and storage of trucks, baggage, merchandise or other personal property, the consignee or bailee shall immediately cause to be entered in a book kept by the consignee or bailee a description of such property, with the date of its reception.
 
 ## Provenance & change history
 

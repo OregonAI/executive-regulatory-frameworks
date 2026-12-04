@@ -23,7 +23,7 @@ enacted: 1969
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 58.165 — Fees collected by corporation; compensation to person rendering s
 
 ## Full text
 
-58.165 Fees collected by corporation; compensation to person rendering services. A professional corporation may charge and collect fees for professional service or services rendered through the corporation and may compensate those who rendered the service or services. [1969 c.592 §12; 1993 c.235 §8] 
+58.165 Fees collected by corporation; compensation to person rendering services. A professional corporation may charge and collect fees for professional service or services rendered through the corporation and may compensate those who rendered the service or services. [1969 c.592 §12; 1993 c.235 §8]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 131A.100 — Hearing on probable cause. Chapter 131A (Civil Forfeiture), 202
 
 ## Full text
 
-131A.100 Hearing on probable cause.
+131A.100 Hearing on probable cause. (1) Any person with an interest in property that has been seized for forfeiture may file an application to have an order to show cause order issued to a forfeiting agency to determine if probable cause exists to seize the property for forfeiture. The application must be filed not more than 15 days after forfeiture notice is served under ORS 131A.150, or within 15 days after the person receives actual knowledge of the seizure, whichever is later. A copy of the application must be served on the forfeiture counsel.
 
-(1) Any person with an interest in property that has been seized for forfeiture may file an application to have an order to show cause order issued to a forfeiting agency to determine if probable cause exists to seize the property for forfeiture. The application must be filed not more than 15 days after forfeiture notice is served under ORS 131A.150, or within 15 days after the person receives actual knowledge of the seizure, whichever is later. A copy of the application must be served on the forfeiture counsel.
-
-(2) When a hearing is held on a show cause order issued under this section, the court shall determine if probable cause to seize the property for forfeiture exists on the date of the hearing. If the court finds that probable cause for seizure of the property for forfeiture does not exist, the forfeiting agency shall release the property. [2009 c.78 §16] 
+(2) When a hearing is held on a show cause order issued under this section, the court shall determine if probable cause to seize the property for forfeiture exists on the date of the hearing. If the court finds that probable cause for seizure of the property for forfeiture does not exist, the forfeiting agency shall release the property. [2009 c.78 §16]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -62,7 +62,9 @@ ORS 468A.650 — Legislative findings. Chapter 468A (Chapter 468A), 2025 Edition
 
 (6) It has been estimated that an immediate halt to production of ozone destroying chemicals would still result in an approximate three and one-half percent reduction in ozone by 1990; and
 
-(7) There is substantial evidence to believe that inhalation of aerosol sprays is a significant hazard to human health. [Formerly 468.600] Note: 468A.650 and 468A.655 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 468A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(7) There is substantial evidence to believe that inhalation of aerosol sprays is a significant hazard to human health. [Formerly 468.600]
+
+Note: 468A.650 and 468A.655 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 468A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

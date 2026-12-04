@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,9 +52,7 @@ ORS 78.2030 — Staleness as notice of defects or defenses. Chapter 78 (Investme
 
 (1) Requires the payment of money, the delivery of a certificated security, the registration of transfer of an uncertificated security, or any of them on presentation or surrender of the security certificate, the money or security is available on the date set for payment or exchange and the purchaser takes the security more than one year after that date; or
 
-(2) Is not covered by subsection
-
-(1) of this section and the purchaser takes the security more than two years after the date set for surrender or presentation or the date on which performance became due. [1961 c.726 §78.2030; 1995 c.328 §19] 
+(2) Is not covered by subsection (1) of this section and the purchaser takes the security more than two years after the date set for surrender or presentation or the date on which performance became due. [1961 c.726 §78.2030; 1995 c.328 §19]
 
 ## Provenance & change history
 

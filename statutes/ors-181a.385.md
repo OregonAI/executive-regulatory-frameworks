@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,23 @@ ORS 181A.385 — Appointment of director of department. Chapter 181A (State Poli
 
 ## Full text
 
-181A.385 Appointment of director of department. (1)(a) The Governor shall appoint the Director of the Department of Public Safety Standards and Training, who shall hold office at the pleasure of the Governor and not be subject to the State Personnel Relations Law. (b) The person appointed as director may be selected from candidates recommended to the Governor by the Board on Public Safety Standards and Training. The candidates shall be well qualified by training and experience to perform the functions of the office. (c) An appointed director of the department shall receive such salary as is provided by law or, if not so provided, as is fixed by the Governor. (2)(a) The director, with the approval of the Governor and after consulting the board for advice, shall organize and reorganize the department in the manner the director considers necessary to conduct the work of the department properly. (b) With the approval of the Governor, the director may appoint a deputy director, who shall serve at the pleasure of the director, not be subject to the State Personnel Relations Law and have full authority to act for the director, subject to the control of the director. The appointment of the deputy director shall be by written order, filed with the Secretary of State.
+181A.385 Appointment of director of department. (1)(a) The Governor shall appoint the Director of the Department of Public Safety Standards and Training, who shall hold office at the pleasure of the Governor and not be subject to the State Personnel Relations Law.
+
+(b) The person appointed as director may be selected from candidates recommended to the Governor by the Board on Public Safety Standards and Training. The candidates shall be well qualified by training and experience to perform the functions of the office.
+
+(c) An appointed director of the department shall receive such salary as is provided by law or, if not so provided, as is fixed by the Governor.
+
+(2)(a) The director, with the approval of the Governor and after consulting the board for advice, shall organize and reorganize the department in the manner the director considers necessary to conduct the work of the department properly.
+
+(b) With the approval of the Governor, the director may appoint a deputy director, who shall serve at the pleasure of the director, not be subject to the State Personnel Relations Law and have full authority to act for the director, subject to the control of the director. The appointment of the deputy director shall be by written order, filed with the Secretary of State.
 
 (3) The director, subject to applicable provisions of the State Personnel Relations Law, shall appoint all subordinate officers and employees of the department, prescribe their functions and fix their compensation.
 
 (4) The director or the director’s designee shall serve as executive secretary to the board, but shall not be a member of the board.
 
-(5) The board shall annually evaluate the director’s implementation of policies, standards and minimum requirements for public safety certifications and training, reporting to the Governor the results of the evaluation. [Formerly 181.635] (Standards and Training) 
+(5) The board shall annually evaluate the director’s implementation of policies, standards and minimum requirements for public safety certifications and training, reporting to the Governor the results of the evaluation. [Formerly 181.635]
+
+(Standards and Training)
 
 ## Provenance & change history
 

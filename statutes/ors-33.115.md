@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 33.115 — Referral to another judge. Chapter 33 (Special Proceedings and Pr
 
 ## Full text
 
-33.115 Referral to another judge. A judge may be disqualified from a contempt proceeding as provided for in other cases under ORS 14.210 to 14.270. ORS 14.260
-
-(3) shall not apply to a motion to disqualify a judge in a contempt proceeding. The judge to whom the contempt is referred shall assume authority over and conduct any further proceedings relating to the contempt. [1991 c.724 §10; 1995 c.658 §121] 
+33.115 Referral to another judge. A judge may be disqualified from a contempt proceeding as provided for in other cases under ORS 14.210 to 14.270. ORS 14.260 (3) shall not apply to a motion to disqualify a judge in a contempt proceeding. The judge to whom the contempt is referred shall assume authority over and conduct any further proceedings relating to the contempt. [1991 c.724 §10; 1995 c.658 §121]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 287A.486 — Procedure. Chapter 287A (Chapter 287A), 2025 Edition.
 
 ## Full text
 
-287A.486 Procedure.
+287A.486 Procedure. (1) The county fiscal officer shall draw a master warrant in the amount of one or more claims referred to in ORS 287A.484, payable to any person who is willing to accept the master warrant, and such person shall, upon delivery of the master warrant duly indorsed “Not Paid for Want of Funds,” pay to the county treasurer the full amount for which the master warrant is drawn.
 
-(1) The county fiscal officer shall draw a master warrant in the amount of one or more claims referred to in ORS 287A.484, payable to any person who is willing to accept the master warrant, and such person shall, upon delivery of the master warrant duly indorsed “Not Paid for Want of Funds,” pay to the county treasurer the full amount for which the master warrant is drawn.
-
-(2) The amount paid under subsection
-
-(1) of this section shall constitute a special fund to be used toward the payment of warrants issued under ORS 287A.484 by the county fiscal officer in payment of claims audited and approved and included in the amount of any master warrant issued to the person advancing such moneys. [Formerly 287.486] 
+(2) The amount paid under subsection (1) of this section shall constitute a special fund to be used toward the payment of warrants issued under ORS 287A.484 by the county fiscal officer in payment of claims audited and approved and included in the amount of any master warrant issued to the person advancing such moneys. [Formerly 287.486]
 
 ## Provenance & change history
 

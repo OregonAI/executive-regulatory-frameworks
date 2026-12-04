@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 86.080 — Record of assignment not notice to mortgagor. Chapter 86 (Mortgag
 
 ## Full text
 
-86.080 Record of assignment not notice to mortgagor. The recording of the assignment of a mortgage is not of itself notice of such assignment to the mortgagor, or the heirs or personal representatives of the mortgagor, so as to invalidate a payment made by any of them to the mortgagee. 
+86.080 Record of assignment not notice to mortgagor. The recording of the assignment of a mortgage is not of itself notice of such assignment to the mortgagor, or the heirs or personal representatives of the mortgagor, so as to invalidate a payment made by any of them to the mortgagee.
 
 ## Provenance & change history
 

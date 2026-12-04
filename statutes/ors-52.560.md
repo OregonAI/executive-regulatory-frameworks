@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 52.560 — Jurisdiction to cease when title to real property in question; fu
 
 ## Full text
 
-52.560 Jurisdiction to cease when title to real property in question; further proceedings in circuit court. If it appears on the trial of any cause before a justice of the peace from the evidence of either party, or from the pleadings, that the title to real property is in question, which title is disputed by the other party, the justice shall immediately make an entry thereof in the docket of the justice and cease all further proceedings in the cause. The justice shall certify and return to the circuit court of the county a transcript of all the entries made in the docket of the justice relating to the case, together with all the process and other papers relating to the action, in the same manner and within the same time as upon an appeal. Thereupon the circuit court shall proceed in the cause to final judgment and execution in the same manner as if the action had been originally commenced therein, and disbursements shall abide the event of the action. 
+52.560 Jurisdiction to cease when title to real property in question; further proceedings in circuit court. If it appears on the trial of any cause before a justice of the peace from the evidence of either party, or from the pleadings, that the title to real property is in question, which title is disputed by the other party, the justice shall immediately make an entry thereof in the docket of the justice and cease all further proceedings in the cause. The justice shall certify and return to the circuit court of the county a transcript of all the entries made in the docket of the justice relating to the case, together with all the process and other papers relating to the action, in the same manner and within the same time as upon an appeal. Thereupon the circuit court shall proceed in the cause to final judgment and execution in the same manner as if the action had been originally commenced therein, and disbursements shall abide the event of the action.
 
 ## Provenance & change history
 

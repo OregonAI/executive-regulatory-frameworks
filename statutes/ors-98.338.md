@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 98.338 — Credit memo unclaimed by owner. Chapter 98 (Lost, Unclaimed or Ab
 
 ## Full text
 
-98.338 Credit memo unclaimed by owner.
+98.338 Credit memo unclaimed by owner. (1) A credit memo issued in the ordinary course of an issuer’s business which remains unclaimed by the owner for more than three years after becoming payable or distributable is presumed abandoned.
 
-(1) A credit memo issued in the ordinary course of an issuer’s business which remains unclaimed by the owner for more than three years after becoming payable or distributable is presumed abandoned.
-
-(2) For a credit memo presumed abandoned under subsection
-
-(1) of this section, the amount presumed abandoned is the amount credited to the recipient of the memo. [1983 c.716 §33; 1997 c.416 §2; 2001 c.302 §6] 
+(2) For a credit memo presumed abandoned under subsection (1) of this section, the amount presumed abandoned is the amount credited to the recipient of the memo. [1983 c.716 §33; 1997 c.416 §2; 2001 c.302 §6]
 
 ## Provenance & change history
 

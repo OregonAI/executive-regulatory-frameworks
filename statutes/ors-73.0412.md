@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 73.0412 — Obligation of issuer of note or cashier’s check. Chapter 73 (N
 
 ## Full text
 
-73.0412 Obligation of issuer of note or cashier’s check. The issuer of a note or cashier’s check or other draft drawn on the drawer is obliged to pay the instrument according to its terms at the time it was issued or, if not issued, at the time it first came into possession of a holder, or if the issuer signed an incomplete instrument, according to its terms when completed, to the extent stated in ORS 73.0115 and 73.0407. The obligation is owed to a person entitled to enforce the instrument or to an indorser who paid the instrument under ORS 73.0115. [1993 c.545 §53] 
+73.0412 Obligation of issuer of note or cashier’s check. The issuer of a note or cashier’s check or other draft drawn on the drawer is obliged to pay the instrument according to its terms at the time it was issued or, if not issued, at the time it first came into possession of a holder, or if the issuer signed an incomplete instrument, according to its terms when completed, to the extent stated in ORS 73.0115 and 73.0407. The obligation is owed to a person entitled to enforce the instrument or to an indorser who paid the instrument under ORS 73.0115. [1993 c.545 §53]
 
 ## Provenance & change history
 

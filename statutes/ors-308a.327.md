@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 308A.327 — Reports on land use from owners; effect of failure to make repo
 
 ## Full text
 
-308A.327 Reports on land use from owners; effect of failure to make report upon demand. The assessor shall at all times be authorized to demand in writing, by first class mail, and to receive reports from owners of land classified under ORS 308A.300 to 308A.330 as to the use of the land. If the owner fails to comply within 90 days after receipt of the demand, the assessor may immediately withdraw the land from classification. Upon withdrawal of the land from classification, the assessor shall give written notice to the granting authority of the withdrawal and apply the penalties provided in ORS 308A.318 and 308A.321. [Formerly 308.785; 2011 c.204 §6] 
+308A.327 Reports on land use from owners; effect of failure to make report upon demand. The assessor shall at all times be authorized to demand in writing, by first class mail, and to receive reports from owners of land classified under ORS 308A.300 to 308A.330 as to the use of the land. If the owner fails to comply within 90 days after receipt of the demand, the assessor may immediately withdraw the land from classification. Upon withdrawal of the land from classification, the assessor shall give written notice to the granting authority of the withdrawal and apply the penalties provided in ORS 308A.318 and 308A.321. [Formerly 308.785; 2011 c.204 §6]
 
 ## Provenance & change history
 

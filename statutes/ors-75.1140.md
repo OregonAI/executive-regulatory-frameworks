@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 75.1140 — Assignment of proceeds. Chapter 75 (Letters of Credit), 2025 Edi
 
 ## Full text
 
-75.1140 Assignment of proceeds.
-
-(1) As used in this section, “proceeds of a letter of credit” means the cash, check, accepted draft or other item of value paid or delivered upon honor or giving of value by the issuer or any nominated person under the letter of credit. “Proceeds of a letter of credit” does not include a beneficiary’s drawing rights or documents presented by the beneficiary.
+75.1140 Assignment of proceeds. (1) As used in this section, “proceeds of a letter of credit” means the cash, check, accepted draft or other item of value paid or delivered upon honor or giving of value by the issuer or any nominated person under the letter of credit. “Proceeds of a letter of credit” does not include a beneficiary’s drawing rights or documents presented by the beneficiary.
 
 (2) A beneficiary may assign its right to part or all of the proceeds of a letter of credit. The beneficiary may do so before presentation as a present assignment of its right to receive proceeds contingent upon its compliance with the terms and conditions of the letter of credit.
 
@@ -60,7 +58,7 @@ ORS 75.1140 — Assignment of proceeds. Chapter 75 (Letters of Credit), 2025 Edi
 
 (5) Rights of a transferee beneficiary or nominated person are independent of the beneficiary’s assignment of the proceeds of a letter of credit and are superior to the assignee’s right to the proceeds.
 
-(6) Neither the rights recognized by this section between an assignee and an issuer, transferee beneficiary or nominated person nor the issuer’s or nominated person’s payment of proceeds of a letter of credit to an assignee or a third person affect the rights between the assignee and any person other than the issuer, transferee beneficiary or nominated person. The mode of creating and perfecting a security interest in or granting an assignment of a beneficiary’s rights to proceeds is governed by ORS chapter 79A or other law. Against persons other than the issuer, transferee beneficiary or nominated person, the rights and obligations arising upon the creation of a security interest or other assignment of a beneficiary’s right to proceeds and its perfection are governed by ORS chapter 79A or other law. [1961 c.726 §75.1140; 1985 c.676 §75.1140; 1993 c.545 §120; 1995 c.328 §68; 1997 c.150 §17] 
+(6) Neither the rights recognized by this section between an assignee and an issuer, transferee beneficiary or nominated person nor the issuer’s or nominated person’s payment of proceeds of a letter of credit to an assignee or a third person affect the rights between the assignee and any person other than the issuer, transferee beneficiary or nominated person. The mode of creating and perfecting a security interest in or granting an assignment of a beneficiary’s rights to proceeds is governed by ORS chapter 79A or other law. Against persons other than the issuer, transferee beneficiary or nominated person, the rights and obligations arising upon the creation of a security interest or other assignment of a beneficiary’s right to proceeds and its perfection are governed by ORS chapter 79A or other law. [1961 c.726 §75.1140; 1985 c.676 §75.1140; 1993 c.545 §120; 1995 c.328 §68; 1997 c.150 §17]
 
 ## Provenance & change history
 

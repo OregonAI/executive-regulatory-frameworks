@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 62.860 — Effect of amendment or repeal of Oregon Cooperative Corporation A
 
 ## Full text
 
-62.860 Effect of amendment or repeal of Oregon Cooperative Corporation Act. The Oregon Cooperative Corporation Act may be amended, repealed or modified, but such amendment, repeal or modification shall not affect any vested rights or take away or impair any remedy for any liability which has been previously incurred. [1957 c.716 §74] 
+62.860 Effect of amendment or repeal of Oregon Cooperative Corporation Act. The Oregon Cooperative Corporation Act may be amended, repealed or modified, but such amendment, repeal or modification shall not affect any vested rights or take away or impair any remedy for any liability which has been previously incurred. [1957 c.716 §74]
 
 ## Provenance & change history
 

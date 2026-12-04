@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 60.444 — Amendment before issuance of shares. Chapter 60 (Private Corporat
 
 ## Full text
 
-60.444 Amendment before issuance of shares. If a corporation has not yet issued shares, its incorporators or the board of directors may adopt one or more amendments to the corporation’s articles of incorporation. If any such amendment relates to the duration, purposes, authorized capital, rights or preferences of shares or internal affairs, the incorporators or board of directors shall immediately notify in writing each person who is a party to any agreement for the subscription of stock of the corporation. Such notice shall set forth the text of the amendment and state that the subscriber may, within 30 days after delivery or mailing of the notice of amendment, rescind the subscription by notice in writing delivered or mailed to the incorporators or board of directors at an address specified. If a notice of rescission is not delivered or mailed within 30 days, the subscriber may not thereafter assert the fact of the amendment as the basis for avoiding the subscription agreement or asserting any claim against any person. [1987 c.52 §107] 
+60.444 Amendment before issuance of shares. If a corporation has not yet issued shares, its incorporators or the board of directors may adopt one or more amendments to the corporation’s articles of incorporation. If any such amendment relates to the duration, purposes, authorized capital, rights or preferences of shares or internal affairs, the incorporators or board of directors shall immediately notify in writing each person who is a party to any agreement for the subscription of stock of the corporation. Such notice shall set forth the text of the amendment and state that the subscriber may, within 30 days after delivery or mailing of the notice of amendment, rescind the subscription by notice in writing delivered or mailed to the incorporators or board of directors at an address specified. If a notice of rescission is not delivered or mailed within 30 days, the subscriber may not thereafter assert the fact of the amendment as the basis for avoiding the subscription agreement or asserting any claim against any person. [1987 c.52 §107]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,9 @@ ORS 87.501 — Definitions for ORS 87.501 to 87.542. Chapter 87 (Statutory Liens
 
 (4) “Decedent’s estate” means the real and personal property of a decedent, as from time to time changed in form by sale, reinvestment or otherwise, and augmented by any accretions or additions thereto and substitutions therefor or diminished by any decreases and distributions therefrom. The term does not include assets placed in trust for the decedent by other persons.
 
-(5) “Long term care facility” means facilities licensed as skilled nursing facilities or intermediate care facilities, as those terms are defined in ORS 442.015, and residential care facilities and adult foster homes licensed under ORS chapter 443. [1995 c.749 §1; 1997 c.249 §29; 1997 c.744 §1; 2001 c.104 §26] Note: 87.501 to 87.542 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 87 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(5) “Long term care facility” means facilities licensed as skilled nursing facilities or intermediate care facilities, as those terms are defined in ORS 442.015, and residential care facilities and adult foster homes licensed under ORS chapter 443. [1995 c.749 §1; 1997 c.249 §29; 1997 c.744 §1; 2001 c.104 §26]
+
+Note: 87.501 to 87.542 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 87 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

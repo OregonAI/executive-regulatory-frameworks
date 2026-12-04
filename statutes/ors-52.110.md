@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 52.110 — Service; form, contents and requisites of summons. Chapter 52 (Ci
 
 ## Full text
 
-52.110 Service; form, contents and requisites of summons.
+52.110 Service; form, contents and requisites of summons. (1) At any time after the action is commenced by the filing of a complaint with the justice of the peace, the plaintiff may cause a summons to be served on the defendant. It shall be subscribed by the plaintiff or plaintiff’s attorney or the justice of the peace. It shall specify the name of the court in which the complaint is filed and shall contain the title of the cause specifying the names of the parties to the action, plaintiff and defendant. It shall be directed to the defendant and shall require the defendant to appear and defend within the time required by ORCP 7 C(2) or, in case of failure to so appear and defend, the plaintiff will take judgment against the defendant for the money, property or other relief demanded in the complaint, with costs and disbursements of the action.
 
-(1) At any time after the action is commenced by the filing of a complaint with the justice of the peace, the plaintiff may cause a summons to be served on the defendant. It shall be subscribed by the plaintiff or plaintiff’s attorney or the justice of the peace. It shall specify the name of the court in which the complaint is filed and shall contain the title of the cause specifying the names of the parties to the action, plaintiff and defendant. It shall be directed to the defendant and shall require the defendant to appear and defend within the time required by ORCP 7 C(2) or, in case of failure to so appear and defend, the plaintiff will take judgment against the defendant for the money, property or other relief demanded in the complaint, with costs and disbursements of the action.
+(2) A summons shall contain a notice printed in type size equal to at least 8-point type which may be substantially in the following form: ______________________________________________________________________________ NOTICE TO DEFENDANT: READ THESE PAPERS CAREFULLY!
 
-(2) A summons shall contain a notice printed in type size equal to at least 8-point type which may be substantially in the following form: ______________________________________________________________________________ NOTICE TO DEFENDANT: READ THESE PAPERS CAREFULLY! You must “appear” in this case or the other side will win automatically. To “appear” you must file with the court a legal paper called a “motion” or “answer.” The “motion” or “answer” must be given to the justice of the peace within 30 days along with the required filing fee. It must be in proper form and have proof of service on the plaintiff’s attorney or, if the plaintiff does not have an attorney, proof of service on the plaintiff. If you have questions, you should see an attorney immediately. ______________________________________________________________________________ [Amended by 1983 c.673 §10] 
+You must “appear” in this case or the other side will win automatically. To “appear” you must file with the court a legal paper called a “motion” or “answer.” The “motion” or “answer” must be given to the justice of the peace within 30 days along with the required filing fee. It must be in proper form and have proof of service on the plaintiff’s attorney or, if the plaintiff does not have an attorney, proof of service on the plaintiff.
+
+If you have questions, you should see an attorney immediately. ______________________________________________________________________________ [Amended by 1983 c.673 §10]
 
 ## Provenance & change history
 

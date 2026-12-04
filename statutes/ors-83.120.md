@@ -23,7 +23,7 @@ enacted: 1963
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 83.120 — Receipts; schedule of payments. Chapter 83 (Retail Installment Co
 
 ## Full text
 
-83.120 Receipts; schedule of payments. A buyer shall be given a written receipt for any payment when made in cash. Upon written request of the buyer, the holder of a retail installment contract shall give or forward to the buyer a written statement of the dates and amounts of payments and the total amount unpaid under the contract. Such a statement shall be given the buyer once without charge. If any additional statement is requested by the buyer, it shall be supplied by the holder at a charge not in excess of $1 for each additional statement so supplied. [1963 c.489 §10] 
+83.120 Receipts; schedule of payments. A buyer shall be given a written receipt for any payment when made in cash. Upon written request of the buyer, the holder of a retail installment contract shall give or forward to the buyer a written statement of the dates and amounts of payments and the total amount unpaid under the contract. Such a statement shall be given the buyer once without charge. If any additional statement is requested by the buyer, it shall be supplied by the holder at a charge not in excess of $1 for each additional statement so supplied. [1963 c.489 §10]
 
 ## Provenance & change history
 

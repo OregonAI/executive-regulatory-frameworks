@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,33 +48,17 @@ ORS 75.1130 — Successor of beneficiary. Chapter 75 (Letters of Credit), 2025 E
 
 ## Full text
 
-75.1130 Successor of beneficiary.
+75.1130 Successor of beneficiary. (1) A successor of a beneficiary may consent to amendments, sign and present documents and receive payment or other items of value in the name of the beneficiary without disclosing its status as a successor.
 
-(1) A successor of a beneficiary may consent to amendments, sign and present documents and receive payment or other items of value in the name of the beneficiary without disclosing its status as a successor.
-
-(2) A successor of a beneficiary may consent to amendments, sign and present documents and receive payment or other items of value in its own name as the disclosed successor of the beneficiary. Except as provided in subsection
-
-(5) of this section, an issuer shall recognize a disclosed successor of a beneficiary as beneficiary in full substitution for its predecessor upon compliance with the requirements for recognition by the issuer of a transfer of drawing rights by operation of law under the standard practice referred to in ORS 75.1080
-
-(5) or, in the absence of such a practice, compliance with other reasonable procedures sufficient to protect the issuer.
+(2) A successor of a beneficiary may consent to amendments, sign and present documents and receive payment or other items of value in its own name as the disclosed successor of the beneficiary. Except as provided in subsection (5) of this section, an issuer shall recognize a disclosed successor of a beneficiary as beneficiary in full substitution for its predecessor upon compliance with the requirements for recognition by the issuer of a transfer of drawing rights by operation of law under the standard practice referred to in ORS 75.1080 (5) or, in the absence of such a practice, compliance with other reasonable procedures sufficient to protect the issuer.
 
 (3) An issuer is not obliged to determine whether a purported successor is a successor of a beneficiary or whether the signature of a purported successor is genuine or authorized.
 
-(4) Honor of a purported successor’s apparently complying presentation under subsection
+(4) Honor of a purported successor’s apparently complying presentation under subsection (1) or (2) of this section has the consequences specified in ORS 75.1080 (9) even if the purported successor is not the successor of a beneficiary. Documents signed in the name of the beneficiary or of a disclosed successor by a person who is neither the beneficiary nor the successor of the beneficiary are forged documents for the purposes of ORS 75.1090.
 
-(1) or
+(5) An issuer whose rights of reimbursement are not covered by subsection (4) of this section or substantially similar law and any confirmer or nominated person may decline to recognize a presentation under subsection (2) of this section.
 
-(2) of this section has the consequences specified in ORS 75.1080
-
-(9) even if the purported successor is not the successor of a beneficiary. Documents signed in the name of the beneficiary or of a disclosed successor by a person who is neither the beneficiary nor the successor of the beneficiary are forged documents for the purposes of ORS 75.1090.
-
-(5) An issuer whose rights of reimbursement are not covered by subsection
-
-(4) of this section or substantially similar law and any confirmer or nominated person may decline to recognize a presentation under subsection
-
-(2) of this section.
-
-(6) A beneficiary whose name is changed after the issuance of a letter of credit has the same rights and obligations as a successor of a beneficiary under this section. [1961 c.726 §75.1130; 1997 c.150 §16] 
+(6) A beneficiary whose name is changed after the issuance of a letter of credit has the same rights and obligations as a successor of a beneficiary under this section. [1961 c.726 §75.1130; 1997 c.150 §16]
 
 ## Provenance & change history
 

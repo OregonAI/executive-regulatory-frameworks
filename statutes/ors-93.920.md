@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 93.920 — Curing default to avoid forfeiture; payment of costs and expenses
 
 ## Full text
 
-93.920 Curing default to avoid forfeiture; payment of costs and expenses. A purchaser in default may avoid a forfeiture under the contract by curing the default or defaults before expiration of the notice period provided in ORS 93.915. If the default consists of a failure to pay sums when due under the contract, the default may be cured by paying the entire amount due, other than sums that would not then be due had no default occurred, at the time of cure under the terms of the contract. Any other default under the contract may be cured by tendering the performance required under the contract. In addition to paying the sums or tendering the performance necessary to cure the default, the person effecting the cure of the default shall pay all costs and expenses actually incurred in enforcing the contract, including, but not limited to, late charges, attorney fees not to exceed $350 and costs of title search. [1985 c.718 §4; 1987 c.717 §2] 
+93.920 Curing default to avoid forfeiture; payment of costs and expenses. A purchaser in default may avoid a forfeiture under the contract by curing the default or defaults before expiration of the notice period provided in ORS 93.915. If the default consists of a failure to pay sums when due under the contract, the default may be cured by paying the entire amount due, other than sums that would not then be due had no default occurred, at the time of cure under the terms of the contract. Any other default under the contract may be cured by tendering the performance required under the contract. In addition to paying the sums or tendering the performance necessary to cure the default, the person effecting the cure of the default shall pay all costs and expenses actually incurred in enforcing the contract, including, but not limited to, late charges, attorney fees not to exceed $350 and costs of title search. [1985 c.718 §4; 1987 c.717 §2]
 
 ## Provenance & change history
 

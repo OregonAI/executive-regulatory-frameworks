@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 98.140 — Notice of sale. Chapter 98 (Lost, Unclaimed or Abandoned Property
 
 ## Full text
 
-98.140 Notice of sale. Before property shall be sold pursuant to ORS 98.130, at least 60 days’ notice of sale shall be given the owner of the property, if the name and residence of the owner are known, either personally or by mail, or by leaving a notice at the residence or place of doing business of the owner, or, if the name and residence of the owner is not known, a notice shall be published containing a description of the property for six weeks successively in a newspaper published in the county where the property was deposited. If there is no newspaper published in that county, then the notice shall be published in a newspaper nearest thereto in the state. The last publication of the notice shall be at least 18 days prior to the time of sale. 
+98.140 Notice of sale. Before property shall be sold pursuant to ORS 98.130, at least 60 days’ notice of sale shall be given the owner of the property, if the name and residence of the owner are known, either personally or by mail, or by leaving a notice at the residence or place of doing business of the owner, or, if the name and residence of the owner is not known, a notice shall be published containing a description of the property for six weeks successively in a newspaper published in the county where the property was deposited. If there is no newspaper published in that county, then the notice shall be published in a newspaper nearest thereto in the state. The last publication of the notice shall be at least 18 days prior to the time of sale.
 
 ## Provenance & change history
 

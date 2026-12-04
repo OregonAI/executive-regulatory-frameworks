@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.090 — Appointment of administrator of estate of wrongdoer. Chapter 30 (
 
 ## Full text
 
-30.090 Appointment of administrator of estate of wrongdoer. If no probate of the estate of the wrongdoer has been instituted within 60 days from the death of the wrongdoer, the court, upon motion of the injured person, or of the personal representatives of one meeting death, as stated in ORS 30.080, shall appoint an administrator of the estate of the wrongdoer. 
+30.090 Appointment of administrator of estate of wrongdoer. If no probate of the estate of the wrongdoer has been instituted within 60 days from the death of the wrongdoer, the court, upon motion of the injured person, or of the personal representatives of one meeting death, as stated in ORS 30.080, shall appoint an administrator of the estate of the wrongdoer.
 
 ## Provenance & change history
 

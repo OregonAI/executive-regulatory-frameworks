@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 94.925 — Civil penalty. Chapter 94 (Real Property Development), 2025 Editi
 
 ## Full text
 
-94.925 Civil penalty.
+94.925 Civil penalty. (1) In addition to any other penalty provided by law, the Real Estate Commissioner may impose a civil penalty for violation of the provisions of ORS 94.803 and 94.807 to 94.945. No civil penalty shall exceed $1,000 per violation.
 
-(1) In addition to any other penalty provided by law, the Real Estate Commissioner may impose a civil penalty for violation of the provisions of ORS 94.803 and 94.807 to 94.945. No civil penalty shall exceed $1,000 per violation.
-
-(2) Civil penalties under this section shall be imposed as provided in ORS 183.745. [1983 c.530 §44; 1989 c.706 §8; 1991 c.734 §5] 
+(2) Civil penalties under this section shall be imposed as provided in ORS 183.745. [1983 c.530 §44; 1989 c.706 §8; 1991 c.734 §5]
 
 ## Provenance & change history
 

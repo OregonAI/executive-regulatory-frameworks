@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.110 — When and to whom writ issued. Chapter 34 (Writs), 2025 Edition.
 
 ## Full text
 
-34.110 When and to whom writ issued. A writ of mandamus may be issued to any inferior court, corporation, board, officer or person, to compel the performance of an act which the law specially enjoins, as a duty resulting from an office, trust or station; but though the writ may require such court, corporation, board, officer or person to exercise judgment, or proceed to the discharge of any functions, it shall not control judicial discretion. The writ shall not be issued in any case where there is a plain, speedy and adequate remedy in the ordinary course of the law. 
+34.110 When and to whom writ issued. A writ of mandamus may be issued to any inferior court, corporation, board, officer or person, to compel the performance of an act which the law specially enjoins, as a duty resulting from an office, trust or station; but though the writ may require such court, corporation, board, officer or person to exercise judgment, or proceed to the discharge of any functions, it shall not control judicial discretion. The writ shall not be issued in any case where there is a plain, speedy and adequate remedy in the ordinary course of the law.
 
 ## Provenance & change history
 

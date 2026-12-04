@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,15 @@ ORS 646A.470 — Sale or lease of returned assistive device. Chapter 646A (Chapt
 
 ## Full text
 
-646A.470 Sale or lease of returned assistive device.
+646A.470 Sale or lease of returned assistive device. (1) An assistive device returned by a consumer or dealer in this state, or by a consumer or dealer in another state under a similar law of that state, may not be sold or leased again in this state unless full disclosure of the reasons for return is made to the prospective buyer or lessee.
 
-(1) An assistive device returned by a consumer or dealer in this state, or by a consumer or dealer in another state under a similar law of that state, may not be sold or leased again in this state unless full disclosure of the reasons for return is made to the prospective buyer or lessee.
+(2) If a sale or lease is made in violation of subsection (1) of this section, a consumer who bought or took the lease of the assistive device shall have the rights of a consumer of a new device provided by ORS 646A.466, without regard to whether there is a nonconformity or to whether there has been a reasonable attempt to repair the device. The following paragraphs apply to a sale or lease under this section:
 
-(2) If a sale or lease is made in violation of subsection
+(a) If the consumer chooses the refund option described in ORS 646A.466, there shall be no deduction from the full purchase price in calculating the refund under ORS 646A.466;
 
-(1) of this section, a consumer who bought or took the lease of the assistive device shall have the rights of a consumer of a new device provided by ORS 646A.466, without regard to whether there is a nonconformity or to whether there has been a reasonable attempt to repair the device. The following paragraphs apply to a sale or lease under this section: (a) If the consumer chooses the refund option described in ORS 646A.466, there shall be no deduction from the full purchase price in calculating the refund under ORS 646A.466; (b) The rights described in this subsection run against the person who last sold or transferred the assistive device to any other person, whether or not the other person is a consumer, so long as the last person to sell or transfer the device had knowledge of the previous return of the device and did not provide the disclosure required by subsection
+(b) The rights described in this subsection run against the person who last sold or transferred the assistive device to any other person, whether or not the other person is a consumer, so long as the last person to sell or transfer the device had knowledge of the previous return of the device and did not provide the disclosure required by subsection (1) of this section; and
 
-(1) of this section; and (c) The rights described under this subsection must be declared and exercised by a consumer within two years after the consumer knows of the previous return and can identify the person against whom the rights run. [Formerly 646.492] 
+(c) The rights described under this subsection must be declared and exercised by a consumer within two years after the consumer knows of the previous return and can identify the person against whom the rights run. [Formerly 646.492]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 475A.538 — Repeal of city, county ordinance that prohibits certain establi
 
 ## Full text
 
-475A.538 Repeal of city, county ordinance that prohibits certain establishments.
+475A.538 Repeal of city, county ordinance that prohibits certain establishments. (1) The governing body of a city or county may repeal an ordinance that prohibits the establishment of any one or more of the following in the area subject to the jurisdiction of the city or in the unincorporated area subject to the jurisdiction of the county:
 
-(1) The governing body of a city or county may repeal an ordinance that prohibits the establishment of any one or more of the following in the area subject to the jurisdiction of the city or in the unincorporated area subject to the jurisdiction of the county: (a) Psilocybin product manufacturers that hold a license issued under ORS 475A.290; (b) Psilocybin service center operators that hold a license issued under ORS 475A.305; or (c) Any combination of the entities described in this subsection.
+(a) Psilocybin product manufacturers that hold a license issued under ORS 475A.290;
 
-(2) If the governing body of a city or county repeals an ordinance under this section, the governing body must provide the text of the ordinance to the Oregon Health Authority, in a form and manner prescribed by the authority, if the ordinance concerns a premises for which a license has been issued under ORS 475A.210 to 475A.722. [2021 c.1 §83] (Powers and Duties of State Agencies and Officers and Governor) 
+(b) Psilocybin service center operators that hold a license issued under ORS 475A.305; or
+
+(c) Any combination of the entities described in this subsection.
+
+(2) If the governing body of a city or county repeals an ordinance under this section, the governing body must provide the text of the ordinance to the Oregon Health Authority, in a form and manner prescribed by the authority, if the ordinance concerns a premises for which a license has been issued under ORS 475A.210 to 475A.722. [2021 c.1 §83]
+
+(Powers and Duties of State Agencies and Officers and Governor)
 
 ## Provenance & change history
 

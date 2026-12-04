@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 286A.195 — Financial audit of bond programs. Chapter 286A (Chapter 286A), 
 
 ## Full text
 
-286A.195 Financial audit of bond programs.
+286A.195 Financial audit of bond programs. (1) The Secretary of State shall conduct a financial audit of the bond programs of each state agency at least annually. The Secretary of State shall publish the audit as soon as possible following the end of the audit period.
 
-(1) The Secretary of State shall conduct a financial audit of the bond programs of each state agency at least annually. The Secretary of State shall publish the audit as soon as possible following the end of the audit period.
-
-(2) The Oregon Department of Administrative Services may, on an annual basis, exempt a bond program from the requirements of subsection
-
-(1) of this section. [2007 c.783 §26] 
+(2) The Oregon Department of Administrative Services may, on an annual basis, exempt a bond program from the requirements of subsection (1) of this section. [2007 c.783 §26]
 
 ## Provenance & change history
 

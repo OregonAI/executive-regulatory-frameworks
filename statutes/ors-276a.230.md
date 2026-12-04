@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,15 @@ ORS 276A.230 — Definitions. Chapter 276A (Information Technology), 2025 Editio
 
 (2) “Information technology” includes, but is not limited to, all present and future forms of hardware, software and services for data processing, office automation and telecommunications.
 
-(3) “State agency” means a board, commission, department, division, office or other entity within the executive department of state government, except: (a) The Secretary of State; (b) The State Treasurer; (c) The Oregon State Lottery; and (d) A public university that is listed in ORS 352.002. [Formerly 184.473] 
+(3) “State agency” means a board, commission, department, division, office or other entity within the executive department of state government, except:
+
+(a) The Secretary of State;
+
+(b) The State Treasurer;
+
+(c) The Oregon State Lottery; and
+
+(d) A public university that is listed in ORS 352.002. [Formerly 184.473]
 
 ## Provenance & change history
 

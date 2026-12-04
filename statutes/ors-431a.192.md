@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 431A.192 — Purpose. Chapter 431A (Chapter 431A), 2025 Edition.
 
 ## Full text
 
-431A.192 Purpose. The purpose of ORS 431A.190 to 431A.216 is to improve enforcement of local ordinances and rules, state laws and rules and federal laws and regulations that govern the retail sale of tobacco products and inhalant delivery systems. [2021 c.586 §2] 
+431A.192 Purpose. The purpose of ORS 431A.190 to 431A.216 is to improve enforcement of local ordinances and rules, state laws and rules and federal laws and regulations that govern the retail sale of tobacco products and inhalant delivery systems. [2021 c.586 §2]
 
 ## Provenance & change history
 

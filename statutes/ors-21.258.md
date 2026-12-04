@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 21.258 — Fees for other court services. Chapter 21 (State Court Fees), 202
 
 ## Full text
 
-21.258 Fees for other court services.
+21.258 Fees for other court services. (1) A circuit court may collect such fees as the Chief Justice of the Supreme Court may establish or authorize for any service the court may be required or authorized to perform and for which no fee is provided by law.
 
-(1) A circuit court may collect such fees as the Chief Justice of the Supreme Court may establish or authorize for any service the court may be required or authorized to perform and for which no fee is provided by law.
+(2) A fee may not be established under this section for location or inspection of court records. [2011 c.595 §72]
 
-(2) A fee may not be established under this section for location or inspection of court records. [2011 c.595 §72] (Fees Not Collectible From Public Bodies) 
+(Fees Not Collectible From Public Bodies)
 
 ## Provenance & change history
 

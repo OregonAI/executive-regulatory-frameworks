@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 646A.062 — Penalty for violation of ORS 646A.060. Chapter 646A (Chapter 64
 
 ## Full text
 
-646A.062 Penalty for violation of ORS 646A.060. A person that violates ORS 646A.060
-
-(1) commits a Class B violation. [Formerly 646.849; 2009 c.811 §14] 
+646A.062 Penalty for violation of ORS 646A.060. A person that violates ORS 646A.060 (1) commits a Class B violation. [Formerly 646.849; 2009 c.811 §14]
 
 ## Provenance & change history
 

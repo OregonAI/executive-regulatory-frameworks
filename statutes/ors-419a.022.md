@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419A.022 — Responsibility of counties over 400,000 population. Chapter 419
 
 ## Full text
 
-419A.022 Responsibility of counties over 400,000 population. The board of county commissioners or county court of counties having more than 400,000 inhabitants, according to the latest federal decennial census, shall provide proper accommodations for detention rooms and hospital wards, as may be necessary for the care, custody and discipline of children, wards, youths or adjudicated youths. The expense of the same shall be audited and paid in the same manner as other bills in such county are audited and paid. [1993 c.33 §17; 2003 c.396 §6; 2021 c.489 §36] 
+419A.022 Responsibility of counties over 400,000 population. The board of county commissioners or county court of counties having more than 400,000 inhabitants, according to the latest federal decennial census, shall provide proper accommodations for detention rooms and hospital wards, as may be necessary for the care, custody and discipline of children, wards, youths or adjudicated youths. The expense of the same shall be audited and paid in the same manner as other bills in such county are audited and paid. [1993 c.33 §17; 2003 c.396 §6; 2021 c.489 §36]
 
 ## Provenance & change history
 

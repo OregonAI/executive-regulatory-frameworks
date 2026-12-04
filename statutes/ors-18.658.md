@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,19 @@ ORS 18.658 — Documents to be delivered to debtor. Chapter 18 (Judgments), 2025
 
 ## Full text
 
-18.658 Documents to be delivered to debtor.
+18.658 Documents to be delivered to debtor. (1) Following delivery of a writ of garnishment to a garnishee, the person who delivered the writ must mail or deliver promptly the following documents to the debtor whose property is being garnished by the writ:
 
-(1) Following delivery of a writ of garnishment to a garnishee, the person who delivered the writ must mail or deliver promptly the following documents to the debtor whose property is being garnished by the writ: (a) A copy of the writ of garnishment. (b) The original of the debt calculation form. (c) A notice of exemptions form in substantially the form provided by ORS 18.845 or 18.846, as appropriate. (d) A challenge to garnishment form in substantially the form provided by ORS 18.850, with the names and addresses of the garnishor and garnishee entered by the garnishor.
+(a) A copy of the writ of garnishment.
 
-(2) A person serving a writ of garnishment may meet the requirements of subsection
+(b) The original of the debt calculation form.
 
-(1) of this section by mailing the documents to the address of the debtor that appears in the writ of garnishment. If an address for the debtor does not appear in the writ, the person serving the writ need not comply with subsection
+(c) A notice of exemptions form in substantially the form provided by ORS 18.845 or 18.846, as appropriate.
 
-(1) of this section. [2001 c.249 §19; 2003 c.85 §8; 2024 c.100 §9] (Duties of Garnishee Generally) 
+(d) A challenge to garnishment form in substantially the form provided by ORS 18.850, with the names and addresses of the garnishor and garnishee entered by the garnishor.
+
+(2) A person serving a writ of garnishment may meet the requirements of subsection (1) of this section by mailing the documents to the address of the debtor that appears in the writ of garnishment. If an address for the debtor does not appear in the writ, the person serving the writ need not comply with subsection (1) of this section. [2001 c.249 §19; 2003 c.85 §8; 2024 c.100 §9]
+
+(Duties of Garnishee Generally)
 
 ## Provenance & change history
 

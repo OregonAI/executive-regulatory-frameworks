@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 65.744 — Appeal from administrative revocation. Chapter 65 (Nonprofit Corp
 
 ## Full text
 
-65.744 Appeal from administrative revocation. In addition to any other legal remedy which may be available, a foreign corporation shall have the right to appeal the Secretary of State’s revocation of its authority to transact business in this state pursuant to the provisions of ORS chapter 183. Such revocation shall be reviewable pursuant to ORS 183.484 and shall not constitute a contested case order. [1989 c.1010 §160] 
+65.744 Appeal from administrative revocation. In addition to any other legal remedy which may be available, a foreign corporation shall have the right to appeal the Secretary of State’s revocation of its authority to transact business in this state pursuant to the provisions of ORS chapter 183. Such revocation shall be reviewable pursuant to ORS 183.484 and shall not constitute a contested case order. [1989 c.1010 §160]
 
 ## Provenance & change history
 

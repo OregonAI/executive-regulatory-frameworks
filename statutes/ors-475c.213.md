@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 475C.213 — Prohibition against selling or delivering marijuana items to pe
 
 ## Full text
 
-475C.213 Prohibition against selling or delivering marijuana items to persons under 21 years of age; exception. Except for a marijuana retailer registered under ORS 475C.149 to sell or deliver marijuana items to a registry identification cardholder who is 18 years of age or older or as allowed pursuant to ORS 475C.770 to 475C.919, a person may not sell or deliver an adult use cannabis item to a person under 21 years of age. [Formerly 475B.211] 
+475C.213 Prohibition against selling or delivering marijuana items to persons under 21 years of age; exception. Except for a marijuana retailer registered under ORS 475C.149 to sell or deliver marijuana items to a registry identification cardholder who is 18 years of age or older or as allowed pursuant to ORS 475C.770 to 475C.919, a person may not sell or deliver an adult use cannabis item to a person under 21 years of age. [Formerly 475B.211]
 
 ## Provenance & change history
 

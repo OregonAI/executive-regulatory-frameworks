@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,19 @@ ORS 475C.714 — Duties and powers of Department of Revenue; rules; interagency 
 
 ## Full text
 
-475C.714 Duties and powers of Department of Revenue; rules; interagency cooperation.
+475C.714 Duties and powers of Department of Revenue; rules; interagency cooperation. (1) The Department of Revenue shall administer and enforce ORS 475C.670 to 475C.734. The department is authorized to establish rules and procedures for the implementation and enforcement of ORS 475C.670 to 475C.734 that are consistent with ORS 475C.670 to 475C.734 and that the department considers necessary and appropriate to administer and enforce ORS 475C.670 to 475C.734.
 
-(1) The Department of Revenue shall administer and enforce ORS 475C.670 to 475C.734. The department is authorized to establish rules and procedures for the implementation and enforcement of ORS 475C.670 to 475C.734 that are consistent with ORS 475C.670 to 475C.734 and that the department considers necessary and appropriate to administer and enforce ORS 475C.670 to 475C.734.
+(2) The Oregon Liquor and Cannabis Commission shall enter into an agreement with the department for the purpose of:
 
-(2) The Oregon Liquor and Cannabis Commission shall enter into an agreement with the department for the purpose of: (a) Administering and enforcing those provisions of ORS 475C.670 to 475C.734, and rules or procedures established for the purpose of implementing and enforcing ORS 475C.670 to 475C.734, that the commission and the department determine are necessary for the effective and efficient administration, implementation and enforcement of ORS 475C.670 to 475C.734; and (b) Administering and enforcing taxes imposed under ORS 317A.100 to 317A.158 and 317A.161 and ORS chapters 316, 317 and 318.
+(a) Administering and enforcing those provisions of ORS 475C.670 to 475C.734, and rules or procedures established for the purpose of implementing and enforcing ORS 475C.670 to 475C.734, that the commission and the department determine are necessary for the effective and efficient administration, implementation and enforcement of ORS 475C.670 to 475C.734; and
 
-(3) The Oregon Health Authority shall enter into an agreement with the department for the purpose of: (a) Administering and enforcing the provisions of ORS 475C.678, and rules or procedures established for the purpose of implementing and enforcing ORS 475C.678, that the authority and the department determine are necessary for the effective and efficient administration, implementation and enforcement of ORS 475C.678; and (b) Administering and enforcing taxes imposed under ORS 317A.100 to 317A.158 and 317A.161 and ORS chapters 316, 317 and 318. [Formerly 475B.750; 2025 c.321 §4] 
+(b) Administering and enforcing taxes imposed under ORS 317A.100 to 317A.158 and 317A.161 and ORS chapters 316, 317 and 318.
+
+(3) The Oregon Health Authority shall enter into an agreement with the department for the purpose of:
+
+(a) Administering and enforcing the provisions of ORS 475C.678, and rules or procedures established for the purpose of implementing and enforcing ORS 475C.678, that the authority and the department determine are necessary for the effective and efficient administration, implementation and enforcement of ORS 475C.678; and
+
+(b) Administering and enforcing taxes imposed under ORS 317A.100 to 317A.158 and 317A.161 and ORS chapters 316, 317 and 318. [Formerly 475B.750; 2025 c.321 §4]
 
 ## Provenance & change history
 

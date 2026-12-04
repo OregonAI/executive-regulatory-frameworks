@@ -23,7 +23,7 @@ enacted: 1959
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.760 — Judicial department library services; fees. Chapter 9 (Oregon Stat
 
 ## Full text
 
-9.760 Judicial department library services; fees. The State Court Administrator may authorize any library of the judicial department of government to provide photographic or other copies of any of its materials, and to make reasonable charges for such copies or services. [Amended by 1959 c.655 §1; 1985 c.308 §2] 
+9.760 Judicial department library services; fees. The State Court Administrator may authorize any library of the judicial department of government to provide photographic or other copies of any of its materials, and to make reasonable charges for such copies or services. [Amended by 1959 c.655 §1; 1985 c.308 §2]
 
 ## Provenance & change history
 

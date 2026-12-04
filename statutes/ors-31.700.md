@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 31.700 — Right to include medical expenses paid by parent or conservator i
 
 ## Full text
 
-31.700 Right to include medical expenses paid by parent or conservator in action to recover for damages to child; effect of consent to inclusion.
+31.700 Right to include medical expenses paid by parent or conservator in action to recover for damages to child; effect of consent to inclusion. (1) When the guardian ad litem or conservator of the estate of a child maintains a cause of action for recovery of damages to the child caused by a wrongful act, the parent, parents, or conservator of the estate of the child may file a consent accompanying the complaint of the guardian ad litem or conservator to include in the cause of action the damages as, in all the circumstances of the case, may be just, and will reasonably and fairly compensate for the doctor, hospital and medical expenses caused by the injury.
 
-(1) When the guardian ad litem or conservator of the estate of a child maintains a cause of action for recovery of damages to the child caused by a wrongful act, the parent, parents, or conservator of the estate of the child may file a consent accompanying the complaint of the guardian ad litem or conservator to include in the cause of action the damages as, in all the circumstances of the case, may be just, and will reasonably and fairly compensate for the doctor, hospital and medical expenses caused by the injury. (2)(a) If the consent is filed as provided in subsection
+(2)(a) If the consent is filed as provided in subsection (1) of this section and the court allows the filing by a guardian ad litem, no court shall entertain a cause of action by the parent, parents or conservator for doctor, hospital or medical expenses caused by the injury.
 
-(1) of this section and the court allows the filing by a guardian ad litem, no court shall entertain a cause of action by the parent, parents or conservator for doctor, hospital or medical expenses caused by the injury. (b) If the consent is filed as provided in subsection
-
-(1) of this section and the filing is by a conservator, no court shall entertain a cause of action by the parent or parents for doctor, hospital or medical expenses caused by the injury. [Formerly 30.810; 2015 c.213 §1] 
+(b) If the consent is filed as provided in subsection (1) of this section and the filing is by a conservator, no court shall entertain a cause of action by the parent or parents for doctor, hospital or medical expenses caused by the injury. [Formerly 30.810; 2015 c.213 §1]
 
 ## Provenance & change history
 

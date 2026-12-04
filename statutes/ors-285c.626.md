@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,11 +60,11 @@ ORS 285C.626 — Business firm application for project within strategic investme
 
 ## Full text
 
-285C.626 Business firm application for project within strategic investment zone.
+285C.626 Business firm application for project within strategic investment zone. (1) A business firm seeking the exemption under ORS 307.123 for a project the firm intends to install or construct within a strategic investment zone shall apply to the Oregon Business Development Department. The application shall be in the form and shall contain the information required by the department.
 
-(1) A business firm seeking the exemption under ORS 307.123 for a project the firm intends to install or construct within a strategic investment zone shall apply to the Oregon Business Development Department. The application shall be in the form and shall contain the information required by the department.
+(2) A completed application containing all of the required information shall be considered by the Oregon Business Development Commission for the purposes of determining whether the project constitutes an eligible project under ORS 285C.606. [2005 c.237 §3]
 
-(2) A completed application containing all of the required information shall be considered by the Oregon Business Development Commission for the purposes of determining whether the project constitutes an eligible project under ORS 285C.606. [2005 c.237 §3] (Distributions) 
+(Distributions)
 
 ## Provenance & change history
 

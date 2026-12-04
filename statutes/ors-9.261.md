@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 9.261 — Resignation of licensee. Chapter 9 (Oregon State Bar; Attorneys; L
 
 ## Full text
 
-9.261 Resignation of licensee.
+9.261 Resignation of licensee. (1) A licensee may resign from licensure by the bar pursuant to rules adopted by the board under ORS 9.542. After acceptance of the resignation by the Supreme Court, the licensee shall not be entitled to the rights nor subject to the disabilities or prohibitions incident to licensure, except that the licensee is still subject to the power of the court in respect to matters arising prior to the resignation.
 
-(1) A licensee may resign from licensure by the bar pursuant to rules adopted by the board under ORS 9.542. After acceptance of the resignation by the Supreme Court, the licensee shall not be entitled to the rights nor subject to the disabilities or prohibitions incident to licensure, except that the licensee is still subject to the power of the court in respect to matters arising prior to the resignation.
-
-(2) A licensee who has resigned may be readmitted to practice only in compliance with rules adopted pursuant to ORS 9.542. [1989 c.1052 §8 (enacted in lieu of 9.260); 2023 c.72 §7; 2025 c.32 §25] 
+(2) A licensee who has resigned may be readmitted to practice only in compliance with rules adopted pursuant to ORS 9.542. [1989 c.1052 §8 (enacted in lieu of 9.260); 2023 c.72 §7; 2025 c.32 §25]
 
 ## Provenance & change history
 

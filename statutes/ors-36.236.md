@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 36.236 — Effect on other laws. Chapter 36 (Mediation and Arbitration), 202
 
 ## Full text
 
-36.236 Effect on other laws.
+36.236 Effect on other laws. (1) Nothing in ORS 36.220 to 36.238 affects any confidentiality created by other law, including but not limited to confidentiality created by ORS 107.755 to 107.795.
 
-(1) Nothing in ORS 36.220 to 36.238 affects any confidentiality created by other law, including but not limited to confidentiality created by ORS 107.755 to 107.795.
-
-(2) Nothing in ORS 36.220 to 36.238 relieves a public body from complying with ORS 192.610 to 192.705. [1997 c.670 §9] 
+(2) Nothing in ORS 36.220 to 36.238 relieves a public body from complying with ORS 192.610 to 192.705. [1997 c.670 §9]
 
 ## Provenance & change history
 

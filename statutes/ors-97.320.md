@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 97.320 — Filing map or plat and declaration of dedication of land to cemet
 
 ## Full text
 
-97.320 Filing map or plat and declaration of dedication of land to cemetery purposes. In case of a cemetery lot, the cemetery authority shall file the map or plat in the office of the recording officer of the county in which all or a portion of the property is situated, and it forthwith shall file for record in that officer’s office a written declaration dedicating the property delineated on the plat or map exclusively to cemetery purposes. 
+97.320 Filing map or plat and declaration of dedication of land to cemetery purposes. In case of a cemetery lot, the cemetery authority shall file the map or plat in the office of the recording officer of the county in which all or a portion of the property is situated, and it forthwith shall file for record in that officer’s office a written declaration dedicating the property delineated on the plat or map exclusively to cemetery purposes.
 
 ## Provenance & change history
 

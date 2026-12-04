@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,15 @@ ORS 98.857 — Recovery of stolen vehicle; tower responsibility to notify owner.
 
 ## Full text
 
-98.857 Recovery of stolen vehicle; tower responsibility to notify owner.
+98.857 Recovery of stolen vehicle; tower responsibility to notify owner. (1) After a motor vehicle reported as stolen is recovered by a law enforcement agency, the agency shall share the owner’s contact information, including home address and telephone number, from either the Law Enforcement Data System or the stolen vehicle police report, with any tower that assumes control of the vehicle. The contact information may be used only for the purposes described in subsection (2) of this section.
 
-(1) After a motor vehicle reported as stolen is recovered by a law enforcement agency, the agency shall share the owner’s contact information, including home address and telephone number, from either the Law Enforcement Data System or the stolen vehicle police report, with any tower that assumes control of the vehicle. The contact information may be used only for the purposes described in subsection
+(2) As soon as is practicable after recovering the motor vehicle, the tower shall attempt to provide notice to the owner of the stolen motor vehicle:
 
-(2) of this section.
+(a) That the motor vehicle has been recovered; and
 
-(2) As soon as is practicable after recovering the motor vehicle, the tower shall attempt to provide notice to the owner of the stolen motor vehicle: (a) That the motor vehicle has been recovered; and (b) Of the current location of the vehicle.
+(b) Of the current location of the vehicle.
 
-(3) Fees charged by the tower for storage of a stolen motor vehicle may not begin to accrue until the date that the tower first attempts to notify the owner of the stolen motor vehicle under subsection
-
-(2) of this section. [2017 c.523 §3] 
+(3) Fees charged by the tower for storage of a stolen motor vehicle may not begin to accrue until the date that the tower first attempts to notify the owner of the stolen motor vehicle under subsection (2) of this section. [2017 c.523 §3]
 
 ## Provenance & change history
 

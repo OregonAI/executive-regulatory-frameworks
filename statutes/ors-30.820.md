@@ -23,7 +23,7 @@ enacted: 1971
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 30.820 — Action against seller of drugged horse; attorney fees. Chapter 30
 
 ## Full text
 
-30.820 Action against seller of drugged horse; attorney fees. In addition to and not in lieu of the penalty provided in ORS 165.825 (2), any person who buys a horse sold in violation of ORS 165.825
-
-(1) may bring an action against the seller for any damages the buyer incurs as a result of the sale. The court may award reasonable attorney fees to the prevailing party in an action under this section. [1971 c.175 §3; 1981 c.897 §8; 1995 c.618 §25] 
+30.820 Action against seller of drugged horse; attorney fees. In addition to and not in lieu of the penalty provided in ORS 165.825 (2), any person who buys a horse sold in violation of ORS 165.825 (1) may bring an action against the seller for any damages the buyer incurs as a result of the sale. The court may award reasonable attorney fees to the prevailing party in an action under this section. [1971 c.175 §3; 1981 c.897 §8; 1995 c.618 §25]
 
 ## Provenance & change history
 

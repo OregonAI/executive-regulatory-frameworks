@@ -23,7 +23,7 @@ enacted: 1953
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,7 +51,7 @@ ORS 98.818 — Preference of lien. Chapter 98 (Lost, Unclaimed or Abandoned Prop
 
 ## Full text
 
-98.818 Preference of lien. The lien created by ORS 98.812 shall have preference over any and all other liens or encumbrances upon the vehicle. [1953 c.575 §3; 2007 c.538 §11a] 
+98.818 Preference of lien. The lien created by ORS 98.812 shall have preference over any and all other liens or encumbrances upon the vehicle. [1953 c.575 §3; 2007 c.538 §11a]
 
 ## Provenance & change history
 

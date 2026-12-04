@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -57,7 +57,7 @@ ORS 475C.770 — Findings. Chapter 475C (Chapter 475C), 2025 Edition.
 
 (3) ORS 475C.770 to 475C.919 are intended to allow Oregonians with debilitating medical conditions who may benefit from the medical use of marijuana to be able to freely discuss with doctors the possible risks and benefits associated with the medical use of marijuana and to have the benefit of professional medical advice; and
 
-(4) ORS 475C.770 to 475C.919 are intended to protect patients and doctors from criminal and civil penalties and are not intended to change current civil and criminal laws governing the use of marijuana for nonmedical purposes. [Formerly 475B.785] 
+(4) ORS 475C.770 to 475C.919 are intended to protect patients and doctors from criminal and civil penalties and are not intended to change current civil and criminal laws governing the use of marijuana for nonmedical purposes. [Formerly 475B.785]
 
 ## Provenance & change history
 

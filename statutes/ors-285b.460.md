@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,15 @@ ORS 285B.460 — Funding and assistance for planning projects. Chapter 285B (Cha
 
 ## Full text
 
-285B.460 Funding and assistance for planning projects.
-
-(1) The Oregon Infrastructure Finance Authority may provide financial or other assistance to a municipality for a planning project.
+285B.460 Funding and assistance for planning projects. (1) The Oregon Infrastructure Finance Authority may provide financial or other assistance to a municipality for a planning project.
 
 (2) The planning project may be a stand-alone project.
 
-(3) The planning project may include an environmental action on a brownfield. For purposes of this subsection: (a) “Brownfield” has the meaning given that term in ORS 285A.185. (b) “Environmental action” has the meaning given that term in ORS 285A.188. [2005 c.835 §8; 2009 c.11 §34; 2009 c.830 §103] 
+(3) The planning project may include an environmental action on a brownfield. For purposes of this subsection:
+
+(a) “Brownfield” has the meaning given that term in ORS 285A.185.
+
+(b) “Environmental action” has the meaning given that term in ORS 285A.188. [2005 c.835 §8; 2009 c.11 §34; 2009 c.830 §103]
 
 ## Provenance & change history
 

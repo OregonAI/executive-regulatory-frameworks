@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 708A.640 — Receiving illegal compensation; misapplication of property and 
 
 ## Full text
 
-708A.640 Receiving illegal compensation; misapplication of property and credit.
+708A.640 Receiving illegal compensation; misapplication of property and credit. (1) An officer, director, agent or employee of an institution shall not ask for, receive or agree to receive any money, property or thing of value or of personal advantage, for:
 
-(1) An officer, director, agent or employee of an institution shall not ask for, receive or agree to receive any money, property or thing of value or of personal advantage, for: (a) Procuring or endeavoring to procure for any person any loan from, or the purchase or discount of any paper, note, draft, check or bill of exchange by, the institution. (b) Permitting any person to overdraw any account with the institution.
+(a) Procuring or endeavoring to procure for any person any loan from, or the purchase or discount of any paper, note, draft, check or bill of exchange by, the institution.
 
-(2) An officer, director, stockholder, employee or agent of an institution shall not abstract or willfully misapply any of the property of the institution, or willfully misapply its credit. [1997 c.631 §199] 
+(b) Permitting any person to overdraw any account with the institution.
+
+(2) An officer, director, stockholder, employee or agent of an institution shall not abstract or willfully misapply any of the property of the institution, or willfully misapply its credit. [1997 c.631 §199]
 
 ## Provenance & change history
 

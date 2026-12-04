@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -144,7 +144,7 @@ ORS 468B.030 — Effluent limitations; rules. Chapter 468B (Chapter 468B), 2025 
 
 ## Full text
 
-468B.030 Effluent limitations; rules. In relation to the waters of the state, the Environmental Quality Commission by rule may establish effluent limitations, as defined in Section 502 of the Federal Water Pollution Control Act, as amended by Public Law 92-500, October 18, 1972, and other minimum requirements for disposal of wastes, minimum requirements for operation and maintenance of disposal systems, and all other matters pertaining to standards of quality for the waters of the state. The commission may perform or cause to be performed any and all acts necessary to be performed by the state to implement within the jurisdiction of the state the provisions of the Federal Water Pollution Control Act of October 18, 1972, and Acts amendatory thereof or supplementary thereto, and federal regulations and guidelines issued pursuant thereto. [Formerly 449.081 and then 468.725] 
+468B.030 Effluent limitations; rules. In relation to the waters of the state, the Environmental Quality Commission by rule may establish effluent limitations, as defined in Section 502 of the Federal Water Pollution Control Act, as amended by Public Law 92-500, October 18, 1972, and other minimum requirements for disposal of wastes, minimum requirements for operation and maintenance of disposal systems, and all other matters pertaining to standards of quality for the waters of the state. The commission may perform or cause to be performed any and all acts necessary to be performed by the state to implement within the jurisdiction of the state the provisions of the Federal Water Pollution Control Act of October 18, 1972, and Acts amendatory thereof or supplementary thereto, and federal regulations and guidelines issued pursuant thereto. [Formerly 449.081 and then 468.725]
 
 ## Provenance & change history
 

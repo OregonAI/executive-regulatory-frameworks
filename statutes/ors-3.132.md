@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 3.132 — Concurrent jurisdiction with justice and municipal courts. Chapter
 
 ## Full text
 
-3.132 Concurrent jurisdiction with justice and municipal courts. In addition to other cases over which they have jurisdiction, circuit courts shall have the same criminal and quasi-criminal jurisdiction as justice courts and shall have concurrent jurisdiction with municipal courts of all violations of the charter and ordinances of any city wholly or in part within their respective judicial districts committed or triable within the counties in the judicial district. [Formerly 46.040] 
+3.132 Concurrent jurisdiction with justice and municipal courts. In addition to other cases over which they have jurisdiction, circuit courts shall have the same criminal and quasi-criminal jurisdiction as justice courts and shall have concurrent jurisdiction with municipal courts of all violations of the charter and ordinances of any city wholly or in part within their respective judicial districts committed or triable within the counties in the judicial district. [Formerly 46.040]
 
 ## Provenance & change history
 

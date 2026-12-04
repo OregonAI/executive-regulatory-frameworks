@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 18.322 — Adjudication of claim of exemption. Chapter 18 (Judgments), 2025 
 
 ## Full text
 
-18.322 Adjudication of claim of exemption. The judgment debtor’s claim of exemption shall, upon application of either plaintiff or judgment debtor, be adjudicated in a summary manner at a hearing in the court out of which the execution issues. [Formerly 23.168; 2005 c.542 §56] 
+18.322 Adjudication of claim of exemption. The judgment debtor’s claim of exemption shall, upon application of either plaintiff or judgment debtor, be adjudicated in a summary manner at a hearing in the court out of which the execution issues. [Formerly 23.168; 2005 c.542 §56]
 
 ## Provenance & change history
 

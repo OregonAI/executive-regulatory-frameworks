@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 15.450 — Joint tortfeasors and third parties. Chapter 15 (Choice of Laws),
 
 ## Full text
 
-15.450 Joint tortfeasors and third parties. Notwithstanding ORS 15.430, 15.435 and 15.440, if two or more persons are liable for the same claim, the rights and liabilities between those persons are governed by the law determined for the particular issue under ORS 15.445. If a third party pays compensation to a person injured by the conduct of another person, the right of the third party to recoup the amount paid is governed by the law determined for the particular issue under ORS 15.445. [Formerly 31.880] 
+15.450 Joint tortfeasors and third parties. Notwithstanding ORS 15.430, 15.435 and 15.440, if two or more persons are liable for the same claim, the rights and liabilities between those persons are governed by the law determined for the particular issue under ORS 15.445. If a third party pays compensation to a person injured by the conduct of another person, the right of the third party to recoup the amount paid is governed by the law determined for the particular issue under ORS 15.445. [Formerly 31.880]
 
 ## Provenance & change history
 

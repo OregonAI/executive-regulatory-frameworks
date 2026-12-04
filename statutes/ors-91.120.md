@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 91.120 — Eviction of employee; notice required. Chapter 91 (Tenancy), 2025
 
 ## Full text
 
-91.120 Eviction of employee; notice required. An employee described in ORS 90.110
-
-(7) may only be evicted pursuant to ORS 105.100 to 105.168 after at least 24 hours’ written notice of the termination of employment or a notice period set forth in a written employment contract, whichever is longer. This section does not create the relationship of landlord and tenant between a landlord and such employee. [1987 c.611 §3; 1997 c.577 §29; 2001 c.596 §41] 
+91.120 Eviction of employee; notice required. An employee described in ORS 90.110 (7) may only be evicted pursuant to ORS 105.100 to 105.168 after at least 24 hours’ written notice of the termination of employment or a notice period set forth in a written employment contract, whichever is longer. This section does not create the relationship of landlord and tenant between a landlord and such employee. [1987 c.611 §3; 1997 c.577 §29; 2001 c.596 §41]
 
 ## Provenance & change history
 

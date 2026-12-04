@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 30.060 — Appeal from order of distribution or apportionment. Chapter 30 (A
 
 ## Full text
 
-30.060 Appeal from order of distribution or apportionment. In the case of an order of distribution under ORS 30.030
-
-(5) or an order of apportionment made under either ORS 30.040 or 30.050, any individual who in the probate court or trial court claims to be a beneficiary may appeal therefrom, or from any part thereof, to the Court of Appeals, within the time, in the manner and with like effect as though such order was a judgment of the circuit court. [Amended by 1973 c.718 §6] 
+30.060 Appeal from order of distribution or apportionment. In the case of an order of distribution under ORS 30.030 (5) or an order of apportionment made under either ORS 30.040 or 30.050, any individual who in the probate court or trial court claims to be a beneficiary may appeal therefrom, or from any part thereof, to the Court of Appeals, within the time, in the manner and with like effect as though such order was a judgment of the circuit court. [Amended by 1973 c.718 §6]
 
 ## Provenance & change history
 

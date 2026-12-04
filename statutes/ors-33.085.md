@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 33.085 — Compelling testimony of witness. Chapter 33 (Special Proceedings 
 
 ## Full text
 
-33.085 Compelling testimony of witness.
-
-(1) Upon the motion of the person initiating the proceeding, the court may compel the testimony of a witness as provided under ORS 136.617 in a contempt proceeding under ORS 33.055 or 33.065.
+33.085 Compelling testimony of witness. (1) Upon the motion of the person initiating the proceeding, the court may compel the testimony of a witness as provided under ORS 136.617 in a contempt proceeding under ORS 33.055 or 33.065.
 
 (2) In any case where the person initiating the proceeding is not represented by the district attorney, county counsel or Attorney General, the person initiating the proceeding shall serve a notice of intent to compel testimony on the district attorney of the county where the contempt proceeding is pending and on the Attorney General. The notice shall be served not less than 14 calendar days before any hearing on the motion to compel testimony.
 
@@ -60,7 +58,7 @@ ORS 33.085 — Compelling testimony of witness. Chapter 33 (Special Proceedings 
 
 (5) In any hearing on a motion to compel testimony under this section, the district attorney of the county in which the contempt proceeding is pending and the Attorney General each may appear to present evidence or arguments to support or oppose the motion.
 
-(6) In lieu of compelling testimony under this section, the court may continue the contempt proceeding until disposition of any criminal action that is pending against the witness whose testimony is sought and that charges the witness with a crime. [1991 c.724 §7a] 
+(6) In lieu of compelling testimony under this section, the court may continue the contempt proceeding until disposition of any criminal action that is pending against the witness whose testimony is sought and that charges the witness with a crime. [1991 c.724 §7a]
 
 ## Provenance & change history
 

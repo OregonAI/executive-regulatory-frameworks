@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,11 @@ ORS 60.001 — Definitions. Chapter 60 (Private Corporations), 2025 Edition.
 
 60.001 Definitions. As used in this chapter:
 
-(1) “Anniversary” means the day each year that is exactly one or more years after: (a) The date on which the Secretary of State files the articles of incorporation for a domestic corporation. (b) The date on which the Secretary of State files an application for authority to transact business for a foreign corporation.
+(1) “Anniversary” means the day each year that is exactly one or more years after:
+
+(a) The date on which the Secretary of State files the articles of incorporation for a domestic corporation.
+
+(b) The date on which the Secretary of State files an application for authority to transact business for a foreign corporation.
 
 (2) “Articles of incorporation” means the articles described in ORS 60.047, amended and restated articles of incorporation, articles of conversion or articles of merger.
 
@@ -64,7 +68,11 @@ ORS 60.001 — Definitions. Chapter 60 (Private Corporations), 2025 Edition.
 
 (7) “Distribution” means a direct or indirect transfer of money or other property, except of a corporation’s own shares, or a corporation’s incurrence of indebtedness to or for the benefit of the corporation’s shareholders in respect of any of the corporation’s shares, in the form of a declaration or payment of a dividend, a purchase, redemption or other acquisition of shares, a distribution of indebtedness, or otherwise.
 
-(8) “Document” means: (a) A medium that embodies information in tangible form, including any writing or written instrument; or (b) An electronic medium that embodies information that a person may retain, retrieve and reproduce, in tangible form or otherwise, by means of an automated process that is used in conventional commercial practice, except as otherwise provided in ORS 60.034 (4)(c).
+(8) “Document” means:
+
+(a) A medium that embodies information in tangible form, including any writing or written instrument; or
+
+(b) An electronic medium that embodies information that a person may retain, retrieve and reproduce, in tangible form or otherwise, by means of an automated process that is used in conventional commercial practice, except as otherwise provided in ORS 60.034 (4)(c).
 
 (9) “Domestic limited liability company” means an entity that is an unincorporated association that has one or more members and that is organized under ORS chapter 63.
 
@@ -96,7 +104,11 @@ ORS 60.001 — Definitions. Chapter 60 (Private Corporations), 2025 Edition.
 
 (23) “Office,” when used to refer to the administrative unit directed by the Secretary of State, means the office of the Secretary of State.
 
-(24) “Person” means an individual or entity. (25)(a) “Principal office” means the physical street address of an office, in or out of this state, where the principal executive offices of a domestic or foreign corporation are located and designated in the annual report or in the application for authority to transact business in this state. (b) “Principal office” does not include a mail forwarding business, a virtual office or a commercial mail receiving agency, except that a commercial mail receiving agency is a principal office if the physical street address of the principal executive offices of the domestic or foreign corporation is the same as the physical street address of the commercial mail receiving agency.
+(24) “Person” means an individual or entity.
+
+(25)(a) “Principal office” means the physical street address of an office, in or out of this state, where the principal executive offices of a domestic or foreign corporation are located and designated in the annual report or in the application for authority to transact business in this state.
+
+(b) “Principal office” does not include a mail forwarding business, a virtual office or a commercial mail receiving agency, except that a commercial mail receiving agency is a principal office if the physical street address of the principal executive offices of the domestic or foreign corporation is the same as the physical street address of the commercial mail receiving agency.
 
 (26) “Proceeding” means a civil, criminal, administrative or investigatory action.
 
@@ -110,7 +122,13 @@ ORS 60.001 — Definitions. Chapter 60 (Private Corporations), 2025 Edition.
 
 (31) “Shell entity” means an entity that has the characteristics described in ORS 60.661 (1)(a)(C)(i).
 
-(32) “Sign” means to indicate a present intent to authenticate or adopt a document by: (a) Affixing a symbol to the document; (b) Inscribing or affixing a manual, facsimile or conformed signature on the document; or (c) Attaching to, or logically associating with, an electronic transmission any electronic sound, symbol or process, including an electronic signature.
+(32) “Sign” means to indicate a present intent to authenticate or adopt a document by:
+
+(a) Affixing a symbol to the document;
+
+(b) Inscribing or affixing a manual, facsimile or conformed signature on the document; or
+
+(c) Attaching to, or logically associating with, an electronic transmission any electronic sound, symbol or process, including an electronic signature.
 
 (33) “Signature” means any embodiment of a person’s intent to sign a document.
 
@@ -124,7 +142,9 @@ ORS 60.001 — Definitions. Chapter 60 (Private Corporations), 2025 Edition.
 
 (38) “Voting group” means all shares of one or more classes or series that under the articles of incorporation or this chapter are entitled to vote and be counted together collectively on a matter at a meeting of shareholders.
 
-(39) “Written” means embodied as a document. [1987 c.414 §64; 1989 c.1040 §2; 1999 c.362 §3; 1999 c.371 §2; 2001 c.104 §16; 2001 c.315 §32; 2003 c.80 §1; 2005 c.107 §1; 2009 c.14 §1; 2009 c.294 §4; 2013 c.158 §19; 2013 c.274 §1; 2017 c.705 §§8,8a; 2025 c.158 §2] (Filing Documents) 
+(39) “Written” means embodied as a document. [1987 c.414 §64; 1989 c.1040 §2; 1999 c.362 §3; 1999 c.371 §2; 2001 c.104 §16; 2001 c.315 §32; 2003 c.80 §1; 2005 c.107 §1; 2009 c.14 §1; 2009 c.294 §4; 2013 c.158 §19; 2013 c.274 §1; 2017 c.705 §§8,8a; 2025 c.158 §2]
+
+(Filing Documents)
 
 ## Provenance & change history
 

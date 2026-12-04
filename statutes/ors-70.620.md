@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 70.620 — Correction of documents; effective date of correction. Chapter 70
 
 ## Full text
 
-70.620 Correction of documents; effective date of correction.
+70.620 Correction of documents; effective date of correction. (1) A domestic or foreign limited partnership may correct a document filed by the Secretary of State if the document contains an incorrect statement or was defectively executed, attested, sealed, verified or acknowledged.
 
-(1) A domestic or foreign limited partnership may correct a document filed by the Secretary of State if the document contains an incorrect statement or was defectively executed, attested, sealed, verified or acknowledged.
+(2) A domestic or foreign limited partnership shall correct a document by delivering a certificate of correction to the Office of Secretary of State. The certificate shall include the following:
 
-(2) A domestic or foreign limited partnership shall correct a document by delivering a certificate of correction to the Office of Secretary of State. The certificate shall include the following: (a) A description of the document, including its filing date, or a copy of the document. (b) The incorrect statement and the reason it is incorrect, or a description of the manner in which the execution, attestation, seal, verification or acknowledgment is defective. (c) A correction of the incorrect statement or defective execution, attestation, seal, verification or acknowledgment.
+(a) A description of the document, including its filing date, or a copy of the document.
 
-(3) Certificates of correction are effective on the effective date of the document they correct except as to persons relying on the uncorrected document and adversely affected by the correction. As to those persons, certificates of correction are effective when filed. [Formerly 70.470] 
+(b) The incorrect statement and the reason it is incorrect, or a description of the manner in which the execution, attestation, seal, verification or acknowledgment is defective.
+
+(c) A correction of the incorrect statement or defective execution, attestation, seal, verification or acknowledgment.
+
+(3) Certificates of correction are effective on the effective date of the document they correct except as to persons relying on the uncorrected document and adversely affected by the correction. As to those persons, certificates of correction are effective when filed. [Formerly 70.470]
 
 ## Provenance & change history
 

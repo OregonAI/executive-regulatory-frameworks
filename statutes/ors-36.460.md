@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 36.460 — Waiver of objection to arbitration. Chapter 36 (Mediation and Arb
 
 ## Full text
 
-36.460 Waiver of objection to arbitration.
+36.460 Waiver of objection to arbitration. (1) A party who knows that any provision of ORS 36.450 to 36.558 or of any requirement under the arbitration agreement that has not been complied with and yet proceeds with the arbitration without stating an objection to such noncompliance without undue delay or, if a time limit is provided for stating that objection, within that period of time, shall be deemed to have waived the right to object.
 
-(1) A party who knows that any provision of ORS 36.450 to 36.558 or of any requirement under the arbitration agreement that has not been complied with and yet proceeds with the arbitration without stating an objection to such noncompliance without undue delay or, if a time limit is provided for stating that objection, within that period of time, shall be deemed to have waived the right to object.
-
-(2) For purposes of subsection
-
-(1) of this section, “any provision of ORS 36.450 to 36.558” means any provision of ORS 36.450 to 36.558 in respect of which the parties may otherwise agree. [1991 c.405 §7] 
+(2) For purposes of subsection (1) of this section, “any provision of ORS 36.450 to 36.558” means any provision of ORS 36.450 to 36.558 in respect of which the parties may otherwise agree. [1991 c.405 §7]
 
 ## Provenance & change history
 

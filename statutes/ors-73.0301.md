@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 73.0301 — Person entitled to enforce instrument. Chapter 73 (Negotiable In
 
 ## Full text
 
-73.0301 Person entitled to enforce instrument. “Person entitled to enforce” an instrument means the holder of the instrument, a nonholder in possession of the instrument who has the rights of a holder, or a person not in possession of the instrument who is entitled to enforce the instrument pursuant to ORS 73.0309 or 73.0418 (4). A person may be a person entitled to enforce the instrument even though the person is not the owner of the instrument or is in wrongful possession of the instrument. [1993 c.545 §30] 
+73.0301 Person entitled to enforce instrument. “Person entitled to enforce” an instrument means the holder of the instrument, a nonholder in possession of the instrument who has the rights of a holder, or a person not in possession of the instrument who is entitled to enforce the instrument pursuant to ORS 73.0309 or 73.0418 (4). A person may be a person entitled to enforce the instrument even though the person is not the owner of the instrument or is in wrongful possession of the instrument. [1993 c.545 §30]
 
 ## Provenance & change history
 

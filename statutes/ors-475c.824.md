@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -59,11 +59,17 @@ ORS 475C.824 — Public health and safety standards for medical cannabinoid prod
 
 ## Full text
 
-475C.824 Public health and safety standards for medical cannabinoid products, concentrates and extracts; rules.
+475C.824 Public health and safety standards for medical cannabinoid products, concentrates and extracts; rules. (1) A marijuana processing site must meet any public health and safety standards established by the Oregon Health Authority by rule related to:
 
-(1) A marijuana processing site must meet any public health and safety standards established by the Oregon Health Authority by rule related to: (a) Cannabinoid edibles, if the marijuana processing site processes marijuana into cannabinoid edibles; (b) Cannabinoid concentrates, if the marijuana processing site processes marijuana into cannabinoid concentrates; (c) Cannabinoid extracts, if the marijuana processing site processes marijuana into cannabinoid extracts; or (d) Any other type of medical cannabinoid product identified by the authority by rule, if the marijuana processing site processes marijuana into that type of medical cannabinoid product.
+(a) Cannabinoid edibles, if the marijuana processing site processes marijuana into cannabinoid edibles;
 
-(2) The authority shall adopt rules to implement this section. [Formerly 475B.849] 
+(b) Cannabinoid concentrates, if the marijuana processing site processes marijuana into cannabinoid concentrates;
+
+(c) Cannabinoid extracts, if the marijuana processing site processes marijuana into cannabinoid extracts; or
+
+(d) Any other type of medical cannabinoid product identified by the authority by rule, if the marijuana processing site processes marijuana into that type of medical cannabinoid product.
+
+(2) The authority shall adopt rules to implement this section. [Formerly 475B.849]
 
 ## Provenance & change history
 

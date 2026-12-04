@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 35.525 — Construction. Chapter 35 (Eminent Domain; Public Acquisition of P
 
 ## Full text
 
-35.525 Construction. Nothing in ORS 35.510, 35.515 or 35.520 shall be construed as creating in any condemnation proceedings brought under the power of eminent domain, any element of value or of damage not in existence immediately prior to May 7, 1971. [Formerly 281.090] 
+35.525 Construction. Nothing in ORS 35.510, 35.515 or 35.520 shall be construed as creating in any condemnation proceedings brought under the power of eminent domain, any element of value or of damage not in existence immediately prior to May 7, 1971. [Formerly 281.090]
 
 ## Provenance & change history
 

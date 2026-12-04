@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419B.124 — Transfer to juvenile court from another court. Chapter 419B (Ch
 
 ## Full text
 
-419B.124 Transfer to juvenile court from another court. If during the pendency of a proceeding in any court other than a juvenile court it is ascertained that the age of the person who is the subject of the proceeding is such that the matter is within the exclusive jurisdiction of the juvenile court, it is the duty of the court in which the proceeding is pending to transfer the proceeding to the juvenile court of the county in which the proceeding is pending. The clerk of the court transferring the proceeding shall notify the clerk of the juvenile court of the transfer. [1993 c.33 §56; 2017 c.252 §16] 
+419B.124 Transfer to juvenile court from another court. If during the pendency of a proceeding in any court other than a juvenile court it is ascertained that the age of the person who is the subject of the proceeding is such that the matter is within the exclusive jurisdiction of the juvenile court, it is the duty of the court in which the proceeding is pending to transfer the proceeding to the juvenile court of the county in which the proceeding is pending. The clerk of the court transferring the proceeding shall notify the clerk of the juvenile court of the transfer. [1993 c.33 §56; 2017 c.252 §16]
 
 ## Provenance & change history
 

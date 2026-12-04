@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 79A.3180 — UCC 9-318. No interest retained in right to payment that is sol
 
 ## Full text
 
-79A.3180 UCC 9-318. No interest retained in right to payment that is sold; rights and title of seller of account or chattel paper with respect to creditors and purchasers.
+79A.3180 UCC 9-318. No interest retained in right to payment that is sold; rights and title of seller of account or chattel paper with respect to creditors and purchasers. (1) A debtor that has sold an account, chattel paper, payment intangible or promissory note does not retain a legal or equitable interest in the collateral sold.
 
-(1) A debtor that has sold an account, chattel paper, payment intangible or promissory note does not retain a legal or equitable interest in the collateral sold.
-
-(2) For purposes of determining the rights of creditors of, and purchasers for value of an account or chattel paper from, a debtor that has sold an account or chattel paper, while the buyer’s security interest is unperfected, the debtor is deemed to have rights and title to the account or chattel paper identical to those the debtor sold. [Formerly 79.0318] 
+(2) For purposes of determining the rights of creditors of, and purchasers for value of an account or chattel paper from, a debtor that has sold an account or chattel paper, while the buyer’s security interest is unperfected, the debtor is deemed to have rights and title to the account or chattel paper identical to those the debtor sold. [Formerly 79.0318]
 
 ## Provenance & change history
 

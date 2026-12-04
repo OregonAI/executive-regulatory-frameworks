@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 82.170 — Notice to borrower of lender authority to refuse to accept repaym
 
 ## Full text
 
-82.170 Notice to borrower of lender authority to refuse to accept repayment prior to date for repayment in loan agreement.
+82.170 Notice to borrower of lender authority to refuse to accept repayment prior to date for repayment in loan agreement. (1) If a loan agreement authorizes the lender to refuse to accept repayment of the loan prior to the date provided for repayment in the loan agreement, the loan agreement shall contain in printing or writing of a size equal to at least 10-point bold or underlined type substantially the following notice: ______________________________________________________________________________ NOTICE TO THE BORROWER
 
-(1) If a loan agreement authorizes the lender to refuse to accept repayment of the loan prior to the date provided for repayment in the loan agreement, the loan agreement shall contain in printing or writing of a size equal to at least 10-point bold or underlined type substantially the following notice: ______________________________________________________________________________ NOTICE TO THE BORROWER Do not sign this loan agreement before you read it. This loan agreement authorizes the lender to refuse to accept repayment of the loan prior to the date provided for repayment in the loan agreement. ______________________________________________________________________________
+Do not sign this loan agreement before you read it. This loan agreement authorizes the lender to refuse to accept repayment of the loan prior to the date provided for repayment in the loan agreement. ______________________________________________________________________________
 
-(2) If a loan agreement does not contain a notice as required by subsection
-
-(1) of this section, a lender shall not refuse to accept repayment of the loan by the borrower prior to the date provided for repayment. [1973 c.611 §2; 1985 c.359 §2] 
+(2) If a loan agreement does not contain a notice as required by subsection (1) of this section, a lender shall not refuse to accept repayment of the loan by the borrower prior to the date provided for repayment. [1973 c.611 §2; 1985 c.359 §2]
 
 ## Provenance & change history
 

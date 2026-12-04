@@ -23,7 +23,7 @@ enacted: 1955
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 24.140 — Interest and costs. Chapter 24 (Enforcement and Recognition of Fo
 
 ## Full text
 
-24.140 Interest and costs. When a registered foreign judgment becomes a final judgment of this state, the court shall include as part of the judgment interest payable on the foreign judgment under the law of the state in which it was rendered, and the cost of obtaining the authenticated copy of the original judgment. The court shall include as part of its judgment court costs incidental to the proceeding in accordance with the law of this state and the costs of recording documents as permitted by statute. [1955 c.647 §14; 1987 c.586 §16] 
+24.140 Interest and costs. When a registered foreign judgment becomes a final judgment of this state, the court shall include as part of the judgment interest payable on the foreign judgment under the law of the state in which it was rendered, and the cost of obtaining the authenticated copy of the original judgment. The court shall include as part of its judgment court costs incidental to the proceeding in accordance with the law of this state and the costs of recording documents as permitted by statute. [1955 c.647 §14; 1987 c.586 §16]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,19 @@ ORS 93.961 — URPTDA 9. Requirements. Chapter 93 (Conveyancing and Recording), 
 
 ## Full text
 
-93.961 URPTDA 9. Requirements.
+93.961 URPTDA 9. Requirements. (1) A transfer on death deed:
 
-(1) A transfer on death deed: (a) Except as provided otherwise in paragraph (b) of this subsection, must contain the essential elements and formalities of a properly recordable inter vivos deed; (b) Must state that the transfer to the designated beneficiary is to occur at the transferor’s death; (c) Must identify the designated beneficiary by name; and (d) Must be recorded before the transferor’s death in the deed records in the office of the county clerk for the county in which the property is located.
+(a) Except as provided otherwise in paragraph (b) of this subsection, must contain the essential elements and formalities of a properly recordable inter vivos deed;
 
-(2) A beneficiary designation that identifies beneficiaries only as members of a class is void. [2011 c.212 §9] Note: See note under 93.948. 
+(b) Must state that the transfer to the designated beneficiary is to occur at the transferor’s death;
+
+(c) Must identify the designated beneficiary by name; and
+
+(d) Must be recorded before the transferor’s death in the deed records in the office of the county clerk for the county in which the property is located.
+
+(2) A beneficiary designation that identifies beneficiaries only as members of a class is void. [2011 c.212 §9]
+
+Note: See note under 93.948.
 
 ## Provenance & change history
 

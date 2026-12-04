@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -101,19 +101,41 @@ ORS 468A.310 — Federal operating permit program approval; rules; content of pl
 
 ## Full text
 
-468A.310 Federal operating permit program approval; rules; content of plan.
-
-(1) The Department of Environmental Quality shall prepare and submit to the Administrator of the United States Environmental Protection Agency for approval a federal operating permit program as required to implement Title V. The Environmental Quality Commission and the department may seek interim or partial approval if appropriate.
+468A.310 Federal operating permit program approval; rules; content of plan. (1) The Department of Environmental Quality shall prepare and submit to the Administrator of the United States Environmental Protection Agency for approval a federal operating permit program as required to implement Title V. The Environmental Quality Commission and the department may seek interim or partial approval if appropriate.
 
 (2) The commission shall adopt rules to implement the federal operating permit program.
 
-(3) To the maximum extent possible, consistent with subsection
+(3) To the maximum extent possible, consistent with subsection (2) of this section, and within budgetary constraints, rules adopted by the commission under subsection (2) of this section shall include:
 
-(2) of this section, and within budgetary constraints, rules adopted by the commission under subsection
+(a) Streamlined procedures for expeditious review of permit actions in accordance with section 502(b)(6) of the Clean Air Act;
 
-(2) of this section shall include: (a) Streamlined procedures for expeditious review of permit actions in accordance with section 502(b)(6) of the Clean Air Act; (b) Assurances against unreasonable delays in accordance with section 502(b)(7) of the Clean Air Act; (c) In accordance with section 502(b)(10) of the Clean Air Act, provisions to allow changes within a permitted facility without requiring permit revisions; (d) In accordance with section 503(d) of the Clean Air Act, protection for sources that file complete and timely permit applications; (e) Provisions that deem compliance with a permit to be in compliance with other applicable provisions of the Clean Air Act in accordance with section 504(f) of the Clean Air Act; (f) In accordance with section 112(i)(5) of the Clean Air Act, a deferral for early reductions of the requirement to meet standards promulgated under section 112(d) of the Clean Air Act; (g) In accordance with section 504(b) of the Clean Air Act, provisions for alternatives to continuous emissions monitoring that provide sufficiently reliable and timely information; and (h) Notice and opportunity for public comment as required by the Clean Air Act and for objection by the administrator under section 505(b) of the Clean Air Act. If the administrator objects to a proposed permit, the department shall: (A) Revise the permit to meet the objection within 90 days after the date of the objection; or (B) Determine not to issue the permit.
+(b) Assurances against unreasonable delays in accordance with section 502(b)(7) of the Clean Air Act;
 
-(4) In any discretionary rulemaking necessary to implement the federal operating permit program, the commission shall consider and make publicly available a brief written statement of the commission’s judgment regarding: (a) The need for the action and a reasonable range of alternatives that would satisfy the need; (b) The environmental benefit that will be achieved, taking into consideration all environmental media, including energy consumption; (c) The estimated cost of the rule; and (d) Other sources of the air contaminants addressed in the rule and whether regulation of the other sources is possible or desirable. [1991 c.752 §§4,22] 
+(c) In accordance with section 502(b)(10) of the Clean Air Act, provisions to allow changes within a permitted facility without requiring permit revisions;
+
+(d) In accordance with section 503(d) of the Clean Air Act, protection for sources that file complete and timely permit applications;
+
+(e) Provisions that deem compliance with a permit to be in compliance with other applicable provisions of the Clean Air Act in accordance with section 504(f) of the Clean Air Act;
+
+(f) In accordance with section 112(i)(5) of the Clean Air Act, a deferral for early reductions of the requirement to meet standards promulgated under section 112(d) of the Clean Air Act;
+
+(g) In accordance with section 504(b) of the Clean Air Act, provisions for alternatives to continuous emissions monitoring that provide sufficiently reliable and timely information; and
+
+(h) Notice and opportunity for public comment as required by the Clean Air Act and for objection by the administrator under section 505(b) of the Clean Air Act. If the administrator objects to a proposed permit, the department shall:
+
+(A) Revise the permit to meet the objection within 90 days after the date of the objection; or
+
+(B) Determine not to issue the permit.
+
+(4) In any discretionary rulemaking necessary to implement the federal operating permit program, the commission shall consider and make publicly available a brief written statement of the commission’s judgment regarding:
+
+(a) The need for the action and a reasonable range of alternatives that would satisfy the need;
+
+(b) The environmental benefit that will be achieved, taking into consideration all environmental media, including energy consumption;
+
+(c) The estimated cost of the rule; and
+
+(d) Other sources of the air contaminants addressed in the rule and whether regulation of the other sources is possible or desirable. [1991 c.752 §§4,22]
 
 ## Provenance & change history
 

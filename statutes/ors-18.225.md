@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,11 +50,13 @@ ORS 18.225 — Satisfaction of money awards generally. Chapter 18 (Judgments), 2
 
 ## Full text
 
-18.225 Satisfaction of money awards generally.
+18.225 Satisfaction of money awards generally. (1) A satisfaction document may be for full or partial satisfaction of a money award. The title of the document must indicate whether the money award has been partially or fully satisfied. A satisfaction document must be signed by the judgment creditor or by an attorney who represents the judgment creditor. The signature of the judgment creditor or attorney signing a satisfaction document must be witnessed by a notary public or accompanied by a declaration under penalty of perjury as described in ORCP 1 E.
 
-(1) A satisfaction document may be for full or partial satisfaction of a money award. The title of the document must indicate whether the money award has been partially or fully satisfied. A satisfaction document must be signed by the judgment creditor or by an attorney who represents the judgment creditor. The signature of the judgment creditor or attorney signing a satisfaction document must be witnessed by a notary public or accompanied by a declaration under penalty of perjury as described in ORCP 1 E.
+(2) When the money award portion of a judgment has been fully satisfied, the judgment creditor must:
 
-(2) When the money award portion of a judgment has been fully satisfied, the judgment creditor must: (a) File a satisfaction document for the full amount of the money award portion of the judgment in the county in which the judgment was entered; and (b) Deliver to the judgment debtor a satisfaction document for the full amount of the money award portion of the judgment for every county in which the judgment has been recorded under ORS 18.152.
+(a) File a satisfaction document for the full amount of the money award portion of the judgment in the county in which the judgment was entered; and
+
+(b) Deliver to the judgment debtor a satisfaction document for the full amount of the money award portion of the judgment for every county in which the judgment has been recorded under ORS 18.152.
 
 (3) Upon request by a judgment debtor or any person with an interest in real property subject to a judgment lien, a judgment creditor must provide to the judgment debtor a satisfaction document for all amounts credited against a money award as of the date that the satisfaction document is signed.
 
@@ -64,7 +66,7 @@ ORS 18.225 — Satisfaction of money awards generally. Chapter 18 (Judgments), 2
 
 (6) A satisfaction document for a support award that is paid to the Department of Justice may be filed with the court administrator only as provided in ORS 18.228.
 
-(7) This section does not apply to justice courts, municipal courts or county courts performing judicial functions. [2003 c.576 §25; 2007 c.339 §8; 2021 c.411 §1] 
+(7) This section does not apply to justice courts, municipal courts or county courts performing judicial functions. [2003 c.576 §25; 2007 c.339 §8; 2021 c.411 §1]
 
 ## Provenance & change history
 

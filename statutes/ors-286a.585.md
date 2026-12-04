@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,11 +53,13 @@ ORS 286A.585 — Lottery bonds for community sports facilities; use of proceeds 
 
 ## Full text
 
-286A.585 Lottery bonds for community sports facilities; use of proceeds of bonds.
+286A.585 Lottery bonds for community sports facilities; use of proceeds of bonds. (1) Pursuant to ORS 286A.560 to 286A.585 and subject to future legislative approval, lottery bonds may be issued to make grants or loans to Oregon cities to fund projects for the reconstruction, renovation or development of community sports facilities in order to make the facilities suitable for use by a major league baseball team if a city is selected as an expansion site by major league baseball or if a major league baseball team agrees to relocate to a city.
 
-(1) Pursuant to ORS 286A.560 to 286A.585 and subject to future legislative approval, lottery bonds may be issued to make grants or loans to Oregon cities to fund projects for the reconstruction, renovation or development of community sports facilities in order to make the facilities suitable for use by a major league baseball team if a city is selected as an expansion site by major league baseball or if a major league baseball team agrees to relocate to a city.
+(2) The use of lottery bond proceeds is authorized based on the following findings:
 
-(2) The use of lottery bond proceeds is authorized based on the following findings: (a) The financial assistance to cities will assist in the construction, improvement and expansion of infrastructure and community facilities that comprise the physical foundation for commercial activity and provide the basic framework for continued and expanded economic opportunities and quality communities throughout Oregon. (b) Such financial assistance to cities will therefore promote economic development within this state, and thus the use of net proceeds derived from the operation of the Oregon State Lottery to pay debt service on lottery bonds issued under this section to provide such financial assistance to cities is an appropriate use of state lottery funds under section 4, Article XV of the Oregon Constitution, and ORS 461.510.
+(a) The financial assistance to cities will assist in the construction, improvement and expansion of infrastructure and community facilities that comprise the physical foundation for commercial activity and provide the basic framework for continued and expanded economic opportunities and quality communities throughout Oregon.
+
+(b) Such financial assistance to cities will therefore promote economic development within this state, and thus the use of net proceeds derived from the operation of the Oregon State Lottery to pay debt service on lottery bonds issued under this section to provide such financial assistance to cities is an appropriate use of state lottery funds under section 4, Article XV of the Oregon Constitution, and ORS 461.510.
 
 (3) Lottery bonds issued pursuant to this section shall be issued only at the request of the Director of the Oregon Business Development Department.
 

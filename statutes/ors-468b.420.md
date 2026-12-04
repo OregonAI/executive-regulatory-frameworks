@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 468B.420 — Safety committee recommendations. Chapter 468B (Chapter 468B), 
 
 ## Full text
 
-468B.420 Safety committee recommendations. If a safety committee established under ORS 468B.415 determines that the United States Coast Guard has not acted on the recommendations submitted under ORS 468B.415 (5)(c)(C) and (E) in a timely and adequate manner, the committee may recommend to the port that the port adopt rules to implement the committee’s recommendations under ORS 468B.415 (5)(c)(C) and (E). [1991 c.651 §19a] 
+468B.420 Safety committee recommendations. If a safety committee established under ORS 468B.415 determines that the United States Coast Guard has not acted on the recommendations submitted under ORS 468B.415 (5)(c)(C) and (E) in a timely and adequate manner, the committee may recommend to the port that the port adopt rules to implement the committee’s recommendations under ORS 468B.415 (5)(c)(C) and (E). [1991 c.651 §19a]
 
 ## Provenance & change history
 

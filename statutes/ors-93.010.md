@@ -23,7 +23,7 @@ enacted: 1965
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 93.010 — Conveyances, how made. Chapter 93 (Conveyancing and Recording), 2
 
 ## Full text
 
-93.010 Conveyances, how made. Conveyances of lands, or of any estate or interest therein, may be made by deed, signed by the person of lawful age from whom the estate or interest is intended to pass, or by the lawful agent or attorney of the person, and acknowledged or proved, and recorded without any other act or ceremony. No seal of the grantor, corporate or otherwise, shall be required on the deed. [Amended by 1965 c.502 §4] 
+93.010 Conveyances, how made. Conveyances of lands, or of any estate or interest therein, may be made by deed, signed by the person of lawful age from whom the estate or interest is intended to pass, or by the lawful agent or attorney of the person, and acknowledged or proved, and recorded without any other act or ceremony. No seal of the grantor, corporate or otherwise, shall be required on the deed. [Amended by 1965 c.502 §4]
 
 ## Provenance & change history
 

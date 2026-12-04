@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.943 — Certain agencies not required to investigate complaints based on 
 
 ## Full text
 
-30.943 Certain agencies not required to investigate complaints based on farming or forest practice. The Department of Environmental Quality, Department of State Lands, State Department of Agriculture or State Forestry Department is not required to investigate complaints if the agency has reason to believe that the complaint is based on practices protected by ORS 30.930 or 30.947. [1995 c.703 §8] 
+30.943 Certain agencies not required to investigate complaints based on farming or forest practice. The Department of Environmental Quality, Department of State Lands, State Department of Agriculture or State Forestry Department is not required to investigate complaints if the agency has reason to believe that the complaint is based on practices protected by ORS 30.930 or 30.947. [1995 c.703 §8]
 
 ## Provenance & change history
 

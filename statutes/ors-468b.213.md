@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 468B.213 — Authority of city or county to require setback or buffer for ne
 
 ## Full text
 
-468B.213 Authority of city or county to require setback or buffer for new large confined animal feeding operation. Notwithstanding ORS 30.935, 215.253
-
-(1) and 633.738, the governing body of a city or county in which a new large confined animal feeding operation, as defined in ORS 468B.215, is proposed to be located may require the new large confined animal feeding operation to include a setback or buffer, composed of a natural or created vegetative barrier, berm or terrain, in the production area of the new large confined animal feeding operation, if the parcel of land on which the new large confined animal feeding operation would be located is adjacent to a parcel on which:
+468B.213 Authority of city or county to require setback or buffer for new large confined animal feeding operation. Notwithstanding ORS 30.935, 215.253 (1) and 633.738, the governing body of a city or county in which a new large confined animal feeding operation, as defined in ORS 468B.215, is proposed to be located may require the new large confined animal feeding operation to include a setback or buffer, composed of a natural or created vegetative barrier, berm or terrain, in the production area of the new large confined animal feeding operation, if the parcel of land on which the new large confined animal feeding operation would be located is adjacent to a parcel on which:
 
 (1) A residential structure is lawfully sited; or
 
-(2) A structure that was lawfully sited when constructed, but no longer conforms with or is allowed under new or changed land use requirements, is sited. [2023 c.465 §15] Note: See note under 468B.212. 
+(2) A structure that was lawfully sited when constructed, but no longer conforms with or is allowed under new or changed land use requirements, is sited. [2023 c.465 §15]
+
+Note: See note under 468B.212.
 
 ## Provenance & change history
 

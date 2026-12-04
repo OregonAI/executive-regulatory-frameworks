@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,13 @@ ORS 459A.480 — State agency recycling program; requirements; training. Chapter
 
 ## Full text
 
-459A.480 State agency recycling program; requirements; training.
-
-(1) For the current state waste paper collection program, the Oregon Department of Administrative Services, in consultation with the Department of Environmental Quality, shall provide participating locations with public awareness information and training to state and legislative employees, including but not limited to the proper separation and disposal of recycled resources. Additionally, the Oregon Department of Administrative Services, in consultation with the Department of Environmental Quality, shall provide training for personnel, including but not limited to state buildings and grounds personnel responsible for the collection of waste materials. This training shall include but is not limited to educating and training the personnel concerning the separation and collection of recyclable materials.
+459A.480 State agency recycling program; requirements; training. (1) For the current state waste paper collection program, the Oregon Department of Administrative Services, in consultation with the Department of Environmental Quality, shall provide participating locations with public awareness information and training to state and legislative employees, including but not limited to the proper separation and disposal of recycled resources. Additionally, the Oregon Department of Administrative Services, in consultation with the Department of Environmental Quality, shall provide training for personnel, including but not limited to state buildings and grounds personnel responsible for the collection of waste materials. This training shall include but is not limited to educating and training the personnel concerning the separation and collection of recyclable materials.
 
 (2) The Oregon Department of Administrative Services shall continue the current state waste paper collection program for employees of state government, as defined in ORS 174.111. This program shall include recycling opportunities for office paper, corrugated cardboard, newsprint, beverage containers as defined in ORS 459A.700, container glass, mixed waste paper, plastic bottles, waste oil, clay-coated materials, batteries, toner and printer cartridges and any other material at the discretion of the Director of the Oregon Department of Administrative Services, in consultation with the Department of Environmental Quality.
 
-(3) The Oregon Department of Administrative Services may contract as necessary for the recycling of products returned under subsections
+(3) The Oregon Department of Administrative Services may contract as necessary for the recycling of products returned under subsections (1) and (2) of this section. [2003 c.794 §189]
 
-(1) and
-
-(2) of this section. [2003 c.794 §189] Note: See note under 459A.475. 
+Note: See note under 459A.475.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 60.347 — Waiver of notice. Chapter 60 (Private Corporations), 2025 Edition
 
 ## Full text
 
-60.347 Waiver of notice.
+60.347 Waiver of notice. (1) A director may at any time waive any notice required by this chapter, the articles of incorporation or bylaws. Except as provided by subsection (2) of this section, the waiver must be in writing, must be signed by the director entitled to the notice, must specify the meeting for which notice is waived and must be filed with the minutes or corporate records.
 
-(1) A director may at any time waive any notice required by this chapter, the articles of incorporation or bylaws. Except as provided by subsection
-
-(2) of this section, the waiver must be in writing, must be signed by the director entitled to the notice, must specify the meeting for which notice is waived and must be filed with the minutes or corporate records.
-
-(2) A director’s attendance at or participation in a meeting waives any required notice to the director of the meeting unless the director at the beginning of the meeting, or promptly upon the director’s arrival, objects to holding the meeting or transacting business at the meeting and does not thereafter vote for or assent to action taken at the meeting. [1987 c.52 §82] 
+(2) A director’s attendance at or participation in a meeting waives any required notice to the director of the meeting unless the director at the beginning of the meeting, or promptly upon the director’s arrival, objects to holding the meeting or transacting business at the meeting and does not thereafter vote for or assent to action taken at the meeting. [1987 c.52 §82]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,23 @@ ORS 30.933 — Legislative findings; policy. Chapter 30 (Actions and Suits in Pa
 
 ## Full text
 
-30.933 Legislative findings; policy.
+30.933 Legislative findings; policy. (1) The Legislative Assembly finds that:
 
-(1) The Legislative Assembly finds that: (a) Farming and forest practices are critical to the economic welfare of this state. (b) The expansion of residential and urban uses on and near lands zoned or used for agriculture or production of forest products may give rise to conflicts between resource and nonresource activities. (c) In the interest of the continued welfare of the state, farming and forest practices must be protected from legal actions that may be intended to limit, or have the effect of limiting, farming and forest practices.
+(a) Farming and forest practices are critical to the economic welfare of this state.
 
-(2) The Legislative Assembly declares that it is the policy of this state that: (a) Farming practices on lands zoned for farm use must be protected. (b) Forest practices on lands zoned for the production of forest products must be protected. (c) Persons who locate on or near an area zoned for farm or forest use must accept the conditions commonly associated with living in that particular setting. (d) Certain private rights of action and the authority of local governments and special districts to declare farming and forest practices to be nuisances or trespass must be limited because such claims for relief and local government ordinances are inconsistent with land use policies, including policies set forth in ORS 215.243, and have adverse effects on the continuation of farming and forest practices and the full use of the resource base of this state. [1993 c.792 §31] 
+(b) The expansion of residential and urban uses on and near lands zoned or used for agriculture or production of forest products may give rise to conflicts between resource and nonresource activities.
+
+(c) In the interest of the continued welfare of the state, farming and forest practices must be protected from legal actions that may be intended to limit, or have the effect of limiting, farming and forest practices.
+
+(2) The Legislative Assembly declares that it is the policy of this state that:
+
+(a) Farming practices on lands zoned for farm use must be protected.
+
+(b) Forest practices on lands zoned for the production of forest products must be protected.
+
+(c) Persons who locate on or near an area zoned for farm or forest use must accept the conditions commonly associated with living in that particular setting.
+
+(d) Certain private rights of action and the authority of local governments and special districts to declare farming and forest practices to be nuisances or trespass must be limited because such claims for relief and local government ordinances are inconsistent with land use policies, including policies set forth in ORS 215.243, and have adverse effects on the continuation of farming and forest practices and the full use of the resource base of this state. [1993 c.792 §31]
 
 ## Provenance & change history
 

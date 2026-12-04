@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 79A.5010 — UCC 9-501. Filing office. Chapter 79A (Secured Transactions), 2
 
 ## Full text
 
-79A.5010 UCC 9-501. Filing office.
+79A.5010 UCC 9-501. Filing office. (1) Except as otherwise provided in subsection (2) of this section, if the local law of this state governs perfection of a security interest or agricultural lien, the office in which to file a financing statement to perfect the security interest or agricultural lien is:
 
-(1) Except as otherwise provided in subsection
+(a) The office designated for the filing or recording of a record of a mortgage on the related real property, if:
 
-(2) of this section, if the local law of this state governs perfection of a security interest or agricultural lien, the office in which to file a financing statement to perfect the security interest or agricultural lien is: (a) The office designated for the filing or recording of a record of a mortgage on the related real property, if: (A) The collateral is as-extracted collateral or timber to be cut; or (B) The financing statement is filed as a fixture filing and the collateral is goods that are or are to become fixtures; or (b) The office of the Secretary of State, in all other cases, including a case in which the collateral is goods that are or are to become fixtures and the financing statement is not filed as a fixture filing.
+(A) The collateral is as-extracted collateral or timber to be cut; or
 
-(2) The office in which to file a financing statement to perfect a security interest in collateral, including fixtures, of a transmitting utility is the office of the Secretary of State. The financing statement also constitutes a fixture filing as to the collateral indicated in the financing statement which is or is to become fixtures. [Formerly 79.0501] 
+(B) The financing statement is filed as a fixture filing and the collateral is goods that are or are to become fixtures; or
+
+(b) The office of the Secretary of State, in all other cases, including a case in which the collateral is goods that are or are to become fixtures and the financing statement is not filed as a fixture filing.
+
+(2) The office in which to file a financing statement to perfect a security interest in collateral, including fixtures, of a transmitting utility is the office of the Secretary of State. The financing statement also constitutes a fixture filing as to the collateral indicated in the financing statement which is or is to become fixtures. [Formerly 79.0501]
 
 ## Provenance & change history
 

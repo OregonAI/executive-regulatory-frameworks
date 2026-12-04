@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 87.075 — Exemption of building materials from attachment by third persons.
 
 ## Full text
 
-87.075 Exemption of building materials from attachment by third persons. When a person furnishes or procures materials for use in the construction of an improvement, those materials are not subject to attachment, execution or other legal process to enforce any debt due by the purchaser of the materials, except a debt due for the purchase money thereof, so long as in good faith the materials are about to be applied to the construction of the improvement. [Amended by 1975 c.466 §23] 
+87.075 Exemption of building materials from attachment by third persons. When a person furnishes or procures materials for use in the construction of an improvement, those materials are not subject to attachment, execution or other legal process to enforce any debt due by the purchaser of the materials, except a debt due for the purchase money thereof, so long as in good faith the materials are about to be applied to the construction of the improvement. [Amended by 1975 c.466 §23]
 
 ## Provenance & change history
 

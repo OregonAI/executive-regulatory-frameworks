@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,11 @@ ORS 459A.266 — Rules. Chapter 459A (Reuse and Recycling), 2025 Edition.
 
 ## Full text
 
-459A.266 Rules. The Environmental Quality Commission shall adopt any rules necessary for the effective administration of ORS 459A.200 to 459A.266. Upon request, the State Board of Pharmacy shall assist the commission in adopting rules under this section. [2019 c.659 §23] Note: See note under 459A.200. PRODUCER RESPONSIBILITY FOR ELECTRONIC DEVICES 
+459A.266 Rules. The Environmental Quality Commission shall adopt any rules necessary for the effective administration of ORS 459A.200 to 459A.266. Upon request, the State Board of Pharmacy shall assist the commission in adopting rules under this section. [2019 c.659 §23]
+
+Note: See note under 459A.200.
+
+PRODUCER RESPONSIBILITY FOR ELECTRONIC DEVICES
 
 ## Provenance & change history
 

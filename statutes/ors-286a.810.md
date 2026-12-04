@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,27 @@ ORS 286A.810 — LEED certification of school projects financed with Article XI-
 
 ## Full text
 
-286A.810 LEED certification of school projects financed with Article XI-P bonds.
+286A.810 LEED certification of school projects financed with Article XI-P bonds. (1) As used in this section:
 
-(1) As used in this section: (a) “Green Globes program” means a building guidance and assessment program to advance overall environmental performance and sustainability of commercial buildings established by the Green Building Initiative. (b) “LEED” means the Leadership in Energy and Environmental Design rating system for certification of energy efficient and environmentally sustainable buildings established by the United States Green Building Council. (c) “LEED Silver” means the second of four tiers of standards for certification in the LEED rating system. (d) “Two globes” means the second of four tiers of ratings for certification in the Green Globes program rating system.
+(a) “Green Globes program” means a building guidance and assessment program to advance overall environmental performance and sustainability of commercial buildings established by the Green Building Initiative.
 
-(2) If general obligation bonds are issued under Article XI-P of the Oregon Constitution, and proceeds from the bonds are used for the construction, improvement, remodel, equipment, maintenance or repair of a building of a school district, the building of the school district that is constructed, improved, remodeled, equipped, maintained or repaired must qualify for, at a minimum: (a) LEED Silver certification; (b) A two globes rating from the Green Globes program; or (c) An equivalent numeric rating from a nationally recognized, accepted and appropriate sustainable development rating system as determined by the State Department of Energy. [2011 c.467 §8] Note: 286A.810 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 286A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. ARTICLE XI-Q BONDS 
+(b) “LEED” means the Leadership in Energy and Environmental Design rating system for certification of energy efficient and environmentally sustainable buildings established by the United States Green Building Council.
+
+(c) “LEED Silver” means the second of four tiers of standards for certification in the LEED rating system.
+
+(d) “Two globes” means the second of four tiers of ratings for certification in the Green Globes program rating system.
+
+(2) If general obligation bonds are issued under Article XI-P of the Oregon Constitution, and proceeds from the bonds are used for the construction, improvement, remodel, equipment, maintenance or repair of a building of a school district, the building of the school district that is constructed, improved, remodeled, equipped, maintained or repaired must qualify for, at a minimum:
+
+(a) LEED Silver certification;
+
+(b) A two globes rating from the Green Globes program; or
+
+(c) An equivalent numeric rating from a nationally recognized, accepted and appropriate sustainable development rating system as determined by the State Department of Energy. [2011 c.467 §8]
+
+Note: 286A.810 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 286A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
+
+ARTICLE XI-Q BONDS
 
 ## Provenance & change history
 

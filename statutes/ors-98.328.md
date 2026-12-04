@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 98.328 — Property held in safe deposit box. Chapter 98 (Lost, Unclaimed or
 
 ## Full text
 
-98.328 Property held in safe deposit box. Except property subject to ORS 711.582 and 711.590, all tangible and intangible property held in a safe deposit box or any other safekeeping repository in this state in the ordinary course of the holder’s business, which remains unclaimed by the owner for more than two years after the lease or rental period on the box or other repository has expired, is presumed abandoned. [1983 c.716 §35; 1993 c.694 §3] 
+98.328 Property held in safe deposit box. Except property subject to ORS 711.582 and 711.590, all tangible and intangible property held in a safe deposit box or any other safekeeping repository in this state in the ordinary course of the holder’s business, which remains unclaimed by the owner for more than two years after the lease or rental period on the box or other repository has expired, is presumed abandoned. [1983 c.716 §35; 1993 c.694 §3]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,31 @@ ORS 285A.600 — Policy. Chapter 285A (Chapter 285A), 2025 Edition.
 
 ## Full text
 
-285A.600 Policy.
+285A.600 Policy. (1) The Legislative Assembly declares that it is the policy of this state to include Oregon’s ports in planning and implementing economic development and transportation programs. To that end, the Oregon Business Development Commission and the Oregon Business Development Department, through the Oregon Infrastructure Finance Authority, may work to:
 
-(1) The Legislative Assembly declares that it is the policy of this state to include Oregon’s ports in planning and implementing economic development and transportation programs. To that end, the Oregon Business Development Commission and the Oregon Business Development Department, through the Oregon Infrastructure Finance Authority, may work to: (a) Coordinate with the Department of Transportation and other state agencies, commissions and advisory committees engaged in activities affecting ports to facilitate port planning and development; (b) Promote local cooperation in statewide planning and development of the ports; (c) Promote long-term economic self-sufficiency of the ports; (d) Encourage cost-effective investments with prudent financial consideration of port development projects; and (e) Facilitate ports in their efforts to respond to domestic and international market opportunities.
+(a) Coordinate with the Department of Transportation and other state agencies, commissions and advisory committees engaged in activities affecting ports to facilitate port planning and development;
 
-(2) The Legislative Assembly also declares that: (a) The State of Oregon recognizes, supports and promotes a federal role in the continuation of the maintenance and development of federally authorized waterway projects. (b) Because the federal role is changing, the responsibilities of this state may vary in terms of direct involvement in waterway transportation. (c) It is the policy of the State of Oregon to support the continued maintenance and development of the following waterways as key elements of the statewide transportation system: (A) The navigation channels of the Columbia River, Coos Bay and Yaquina Bay and any other commercial waterway segments that provide a link for movement of products to and from world and regional markets. (B) Waterway segments that serve as transportation corridors for large volumes of bulk and agricultural commodities and that provide shippers a cost-effective means to transport products. (C) The coastal channels and harbors that support commercial and water-dependent activities. [Formerly 285.800; 2007 c.804 §22; 2009 c.830 §32] 
+(b) Promote local cooperation in statewide planning and development of the ports;
+
+(c) Promote long-term economic self-sufficiency of the ports;
+
+(d) Encourage cost-effective investments with prudent financial consideration of port development projects; and
+
+(e) Facilitate ports in their efforts to respond to domestic and international market opportunities.
+
+(2) The Legislative Assembly also declares that:
+
+(a) The State of Oregon recognizes, supports and promotes a federal role in the continuation of the maintenance and development of federally authorized waterway projects.
+
+(b) Because the federal role is changing, the responsibilities of this state may vary in terms of direct involvement in waterway transportation.
+
+(c) It is the policy of the State of Oregon to support the continued maintenance and development of the following waterways as key elements of the statewide transportation system:
+
+(A) The navigation channels of the Columbia River, Coos Bay and Yaquina Bay and any other commercial waterway segments that provide a link for movement of products to and from world and regional markets.
+
+(B) Waterway segments that serve as transportation corridors for large volumes of bulk and agricultural commodities and that provide shippers a cost-effective means to transport products.
+
+(C) The coastal channels and harbors that support commercial and water-dependent activities. [Formerly 285.800; 2007 c.804 §22; 2009 c.830 §32]
 
 ## Provenance & change history
 

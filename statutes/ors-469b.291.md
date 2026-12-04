@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,37 @@ ORS 469B.291 — Final certification; eligibility; contents of application; perf
 
 ## Full text
 
-469B.291 Final certification; eligibility; contents of application; performance agreement; rules.
+469B.291 Final certification; eligibility; contents of application; performance agreement; rules. (1) The Director of the State Department of Energy may issue a final certification for an energy conservation project under this section only if:
 
-(1) The Director of the State Department of Energy may issue a final certification for an energy conservation project under this section only if: (a) The project was installed or constructed under a preliminary certificate of approval issued under ORS 469B.288, unless preliminary certification is waived under ORS 469B.285 (5); (b) The applicant demonstrates the ability to provide the information required by ORS 469B.285
+(a) The project was installed or constructed under a preliminary certificate of approval issued under ORS 469B.288, unless preliminary certification is waived under ORS 469B.285 (5);
 
-(2) and does not violate any condition that may be imposed as described in subsections
+(b) The applicant demonstrates the ability to provide the information required by ORS 469B.285 (2) and does not violate any condition that may be imposed as described in subsections (4) and (5) of this section; and
 
-(4) and
+(c) The project was installed or constructed in accordance with the applicable provisions of ORS 469B.270 to 469B.306 and any applicable rules or standards adopted by the director.
 
-(5) of this section; and (c) The project was installed or constructed in accordance with the applicable provisions of ORS 469B.270 to 469B.306 and any applicable rules or standards adopted by the director.
+(2) Any person may apply to the State Department of Energy for final certification of a project:
 
-(2) Any person may apply to the State Department of Energy for final certification of a project: (a) If the person received preliminary certification for the project under ORS 469B.288; and (b) After completion of the installation or construction of the project.
+(a) If the person received preliminary certification for the project under ORS 469B.288; and
 
-(3) An application for final certification shall be made in writing on a form prepared by the department and shall contain: (a) A statement that the conditions of the preliminary certification have been complied with; (b) The actual cost of the project attested to by a certified public accountant who is not an employee of the applicant or, if the actual cost of the project is less than $50,000, copies of receipts for purchase and installation of the project; (c) The amount of the credit under ORS 315.331 that is to be claimed; (d) The number and type of jobs, directly connected to the allowance of the credit, that will be created by the operation and maintenance of the project over the five-year period beginning with the year of preliminary certification under ORS 469B.288; (e) Information sufficient to demonstrate that the project will remain in operation for at least five years, unless the director by rule specifies another period of operation; (f) Documentation of compliance with applicable state and local laws and regulations and licensing and permitting requirements as defined by the director; (g) Information, if applicable, pertaining to prior recommendation of the project by a qualified third party selected by the director; and (h) Any other information determined by the director to be necessary prior to issuance of a final certificate, including inspection of the project by the department.
+(b) After completion of the installation or construction of the project.
+
+(3) An application for final certification shall be made in writing on a form prepared by the department and shall contain:
+
+(a) A statement that the conditions of the preliminary certification have been complied with;
+
+(b) The actual cost of the project attested to by a certified public accountant who is not an employee of the applicant or, if the actual cost of the project is less than $50,000, copies of receipts for purchase and installation of the project;
+
+(c) The amount of the credit under ORS 315.331 that is to be claimed;
+
+(d) The number and type of jobs, directly connected to the allowance of the credit, that will be created by the operation and maintenance of the project over the five-year period beginning with the year of preliminary certification under ORS 469B.288;
+
+(e) Information sufficient to demonstrate that the project will remain in operation for at least five years, unless the director by rule specifies another period of operation;
+
+(f) Documentation of compliance with applicable state and local laws and regulations and licensing and permitting requirements as defined by the director;
+
+(g) Information, if applicable, pertaining to prior recommendation of the project by a qualified third party selected by the director; and
+
+(h) Any other information determined by the director to be necessary prior to issuance of a final certificate, including inspection of the project by the department.
 
 (4) As part of the final certification process, the director may require the applicant to enter into a performance agreement with the department. The performance agreement may include a recertification requirement under ORS 469B.298 and any additional requirements that the director determines are appropriate to promote the purposes of ORS 315.331 and 469B.270 to 469B.306.
 
@@ -70,7 +88,7 @@ ORS 469B.291 — Final certification; eligibility; contents of application; perf
 
 (7) Upon approval of an application for final certification of a project, the director shall certify the project. The final certification shall indicate the amount of projected energy savings attributable to the project and the total project cost.
 
-(8) The director may establish by rule timelines and intermediate deadlines for submission of application materials. [2011 c.730 §45; 2012 c.45 §22; 2015 c.545 §5] 
+(8) The director may establish by rule timelines and intermediate deadlines for submission of application materials. [2011 c.730 §45; 2012 c.45 §22; 2015 c.545 §5]
 
 ## Provenance & change history
 

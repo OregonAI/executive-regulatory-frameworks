@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,11 @@ ORS 181A.815 — Expenses; rules. Chapter 181A (State Police; Public Safety Stan
 
 ## Full text
 
-181A.815 Expenses; rules.
-
-(1) A law enforcement agency that participates in the development of the plan required by ORS 181A.780
-
-(4) shall keep track of the expenses it incurs by reason of its participation. For purposes of this subsection and subsection
-
-(2) of this section, “expenses” includes, but is not limited to, personnel costs.
+181A.815 Expenses; rules. (1) A law enforcement agency that participates in the development of the plan required by ORS 181A.780 (4) shall keep track of the expenses it incurs by reason of its participation. For purposes of this subsection and subsection (2) of this section, “expenses” includes, but is not limited to, personnel costs.
 
 (2) The Department of Justice shall award a law enforcement agency one credit for each dollar of expenses incurred before July 1, 2008, by reason of the law enforcement agency’s participation in the development of the plan required by ORS 181A.780 (4).
 
-(3) Notwithstanding ORS 181A.805 (2), when a law enforcement agency applies for a grant under ORS 181A.805, the department, to the extent that funds are appropriated to the department for the purpose, shall make a grant that exceeds 75 percent of the expenses incurred by the law enforcement agency if the law enforcement agency has unused credits awarded under subsection
-
-(2) of this section. When the department makes a grant that exceeds 75 percent of the expenses incurred by a law enforcement agency, the department shall deduct the amount of the grant that exceeds 75 percent from the credits awarded the law enforcement agency under subsection
-
-(2) of this section.
+(3) Notwithstanding ORS 181A.805 (2), when a law enforcement agency applies for a grant under ORS 181A.805, the department, to the extent that funds are appropriated to the department for the purpose, shall make a grant that exceeds 75 percent of the expenses incurred by the law enforcement agency if the law enforcement agency has unused credits awarded under subsection (2) of this section. When the department makes a grant that exceeds 75 percent of the expenses incurred by a law enforcement agency, the department shall deduct the amount of the grant that exceeds 75 percent from the credits awarded the law enforcement agency under subsection (2) of this section.
 
 (4) The department may adopt rules necessary for the administration of this section. [Formerly 181.799]
 

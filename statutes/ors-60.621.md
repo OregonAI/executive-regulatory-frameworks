@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,19 @@ ORS 60.621 — Dissolution by incorporators or initial directors. Chapter 60 (Pr
 
 ## Full text
 
-60.621 Dissolution by incorporators or initial directors.
+60.621 Dissolution by incorporators or initial directors. (1) A majority of the incorporators or initial directors of a corporation that has not issued shares and has not commenced business may dissolve the corporation by delivering articles of dissolution to the office for filing.
 
-(1) A majority of the incorporators or initial directors of a corporation that has not issued shares and has not commenced business may dissolve the corporation by delivering articles of dissolution to the office for filing.
+(2) Articles of dissolution shall set forth:
 
-(2) Articles of dissolution shall set forth: (a) The name of the corporation; (b) The date of its incorporation; (c) That none of the corporation’s shares has been issued and that the corporation has not commenced business; (d) That no debt of the corporation remains unpaid; and (e) That a majority of the incorporators or initial directors authorized the dissolution. [1987 c.52 §138; 1987 c.579 §5] 
+(a) The name of the corporation;
+
+(b) The date of its incorporation;
+
+(c) That none of the corporation’s shares has been issued and that the corporation has not commenced business;
+
+(d) That no debt of the corporation remains unpaid; and
+
+(e) That a majority of the incorporators or initial directors authorized the dissolution. [1987 c.52 §138; 1987 c.579 §5]
 
 ## Provenance & change history
 

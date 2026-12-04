@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 44.560 — Application to subpoenas for depositions. Chapter 44 (Witnesses),
 
 ## Full text
 
-44.560 Application to subpoenas for depositions. ORS 44.552, 44.554 and 44.558 apply to subpoenas issued for the taking of depositions of police officers and employees of the Department of State Police. [1991 c.550 §6; 2011 c.547 §26] Note: See note under 44.550. 
+44.560 Application to subpoenas for depositions. ORS 44.552, 44.554 and 44.558 apply to subpoenas issued for the taking of depositions of police officers and employees of the Department of State Police. [1991 c.550 §6; 2011 c.547 §26]
+
+Note: See note under 44.550.
 
 ## Provenance & change history
 

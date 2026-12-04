@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -61,7 +61,7 @@ ORS 93.310 — Rules for construing description of real property. Chapter 93 (Co
 
 (5) When tidewater is the boundary, the rights of the grantor to low watermark are included in the conveyance, and also the right of this state between high and low watermark.
 
-(6) When the description refers to a map, and that reference is inconsistent with other particulars, it controls them, if it appears that the parties acted with reference to the map; otherwise the map is subordinate to other definite and ascertained particulars. 
+(6) When the description refers to a map, and that reference is inconsistent with other particulars, it controls them, if it appears that the parties acted with reference to the map; otherwise the map is subordinate to other definite and ascertained particulars.
 
 ## Provenance & change history
 

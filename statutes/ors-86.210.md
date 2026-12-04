@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 86.210 — Types of lender security protection provisions allowed. Chapter 8
 
 ## Full text
 
-86.210 Types of lender security protection provisions allowed. A lender may require a lender’s security protection provision under ORS 86.205 to 86.275 either as a direct reduction provision, an escrow account, or a pledge of an interest-bearing savings account in an amount not to exceed the maximum amount which a lender may require a borrower to deposit in a lender’s security protection provision under ORS 86.240 and bearing interest at a rate not less than the rate required on lender’s security protection provisions by ORS 86.245. [1975 c.337 §2; 1987 c.577 §1] 
+86.210 Types of lender security protection provisions allowed. A lender may require a lender’s security protection provision under ORS 86.205 to 86.275 either as a direct reduction provision, an escrow account, or a pledge of an interest-bearing savings account in an amount not to exceed the maximum amount which a lender may require a borrower to deposit in a lender’s security protection provision under ORS 86.240 and bearing interest at a rate not less than the rate required on lender’s security protection provisions by ORS 86.245. [1975 c.337 §2; 1987 c.577 §1]
 
 ## Provenance & change history
 

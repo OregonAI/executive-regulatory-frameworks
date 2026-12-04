@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 62.476 — Indemnification of officers, employees and agents. Chapter 62 (Co
 
 (1) An officer of the cooperative is entitled to mandatory indemnification under ORS 62.466, and is entitled to apply for court-ordered indemnification under ORS 62.472, in each case to the same extent as a director under ORS 62.466 or 62.472.
 
-(2) The cooperative may indemnify and advance expenses under ORS 62.462 to 62.482 to an officer, employee or agent of the cooperative to the same extent as to a director. [1995 c.195 §21] 
+(2) The cooperative may indemnify and advance expenses under ORS 62.462 to 62.482 to an officer, employee or agent of the cooperative to the same extent as to a director. [1995 c.195 §21]
 
 ## Provenance & change history
 

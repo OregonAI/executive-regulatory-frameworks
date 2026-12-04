@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 8.630 — Qualifications; general powers and duties. Chapter 8 (Court Office
 
 ## Full text
 
-8.630 Qualifications; general powers and duties. A person elected district attorney must, at the time of election, have been admitted to practice in the Supreme Court of Oregon. District attorneys shall possess the qualifications, have the powers, perform the duties and be subject to the restrictions provided by the Constitution for prosecuting attorneys, and by the laws of this state. 
+8.630 Qualifications; general powers and duties. A person elected district attorney must, at the time of election, have been admitted to practice in the Supreme Court of Oregon. District attorneys shall possess the qualifications, have the powers, perform the duties and be subject to the restrictions provided by the Constitution for prosecuting attorneys, and by the laws of this state.
 
 ## Provenance & change history
 

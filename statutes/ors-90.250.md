@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 90.250 — Receipt of rent without obligation to maintain premises prohibite
 
 ## Full text
 
-90.250 Receipt of rent without obligation to maintain premises prohibited. A rental agreement, assignment, conveyance, trust deed or security instrument may not permit the receipt of rent free of the obligation to comply with ORS 90.320
-
-(1) or 90.730. [Formerly 91.750; 1999 c.676 §10] 
+90.250 Receipt of rent without obligation to maintain premises prohibited. A rental agreement, assignment, conveyance, trust deed or security instrument may not permit the receipt of rent free of the obligation to comply with ORS 90.320 (1) or 90.730. [Formerly 91.750; 1999 c.676 §10]
 
 ## Provenance & change history
 

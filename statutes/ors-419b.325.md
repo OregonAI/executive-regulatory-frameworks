@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 419B.325 — Disposition required; evidence. Chapter 419B (Chapter 419B), 20
 
 ## Full text
 
-419B.325 Disposition required; evidence.
-
-(1) At the termination of the hearing or hearings in the proceeding, the court shall enter an appropriate order directing the disposition to be made of the case.
+419B.325 Disposition required; evidence. (1) At the termination of the hearing or hearings in the proceeding, the court shall enter an appropriate order directing the disposition to be made of the case.
 
 (2) For the purpose of determining proper disposition of the ward, testimony, reports or other material relating to the ward’s mental, physical and social history and prognosis may be received by the court without regard to their competency or relevancy under the rules of evidence.
 
-(3) If the child is an Indian child, the court’s order under this section must be in compliance with the placement preferences described in ORS 419B.654. [1993 c.33 §104; 2003 c.396 §53; 2020 s.s.1 c.14 §36; 2021 c.398 §71] 
+(3) If the child is an Indian child, the court’s order under this section must be in compliance with the placement preferences described in ORS 419B.654. [1993 c.33 §104; 2003 c.396 §53; 2020 s.s.1 c.14 §36; 2021 c.398 §71]
 
 ## Provenance & change history
 

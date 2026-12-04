@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 62.768 — Election to be governed as employee cooperative; corporate name. 
 
 ## Full text
 
-62.768 Election to be governed as employee cooperative; corporate name.
-
-(1) Any corporation organized under this chapter may elect to be governed as an employee cooperative under the provisions of ORS 62.765 to 62.792, by so stating in its articles of incorporation or amendments thereto filed in accordance with this chapter.
+62.768 Election to be governed as employee cooperative; corporate name. (1) Any corporation organized under this chapter may elect to be governed as an employee cooperative under the provisions of ORS 62.765 to 62.792, by so stating in its articles of incorporation or amendments thereto filed in accordance with this chapter.
 
 (2) A corporation so electing shall be governed by all provisions of this chapter, except as otherwise provided in ORS 62.765 to 62.792.
 
-(3) An employee cooperative may include the word “cooperative” or “co-op” in its corporate name. [1987 c.677 §§13,15] 
+(3) An employee cooperative may include the word “cooperative” or “co-op” in its corporate name. [1987 c.677 §§13,15]
 
 ## Provenance & change history
 

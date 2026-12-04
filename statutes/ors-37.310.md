@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,27 @@ ORS 37.310 — Employment and compensation of professionals. Chapter 37 (Receive
 
 ## Full text
 
-37.310 Employment and compensation of professionals.
+37.310 Employment and compensation of professionals. (1) After giving notice, a receiver may employ attorneys, accountants, appraisers, brokers, real estate licensees, auctioneers or other professionals to represent or assist the receiver in carrying out the receiver’s duties.
 
-(1) After giving notice, a receiver may employ attorneys, accountants, appraisers, brokers, real estate licensees, auctioneers or other professionals to represent or assist the receiver in carrying out the receiver’s duties.
+(2) The notice given by the receiver before employing a professional must disclose:
 
-(2) The notice given by the receiver before employing a professional must disclose: (a) The identity and qualifications of the professional; (b) The scope and nature of the proposed engagement; (c) Any potential conflict of interest; and (d) The proposed compensation.
+(a) The identity and qualifications of the professional;
 
-(3) If an objection is filed after the receiver provides notice of the professional’s employment, the professional may continue to perform the professional’s duties while the objection is pending. (4)(a) A receiver may not employ a professional who holds or represents an interest adverse to the estate, except by order of the court. (b) A professional is not disqualified for employment under this subsection solely because of the professional’s employment by, representation of or other relationship with a creditor or other interested person, if the relationship is disclosed in the notice of the professional’s employment.
+(b) The scope and nature of the proposed engagement;
+
+(c) Any potential conflict of interest; and
+
+(d) The proposed compensation.
+
+(3) If an objection is filed after the receiver provides notice of the professional’s employment, the professional may continue to perform the professional’s duties while the objection is pending.
+
+(4)(a) A receiver may not employ a professional who holds or represents an interest adverse to the estate, except by order of the court.
+
+(b) A professional is not disqualified for employment under this subsection solely because of the professional’s employment by, representation of or other relationship with a creditor or other interested person, if the relationship is disclosed in the notice of the professional’s employment.
 
 (5) Nothing in this section precludes the receiver from acting as attorney or accountant if doing so is in the best interests of the estate.
 
-(6) After giving notice, the receiver may make payments to professionals for services rendered to the receiver. The notice must include an itemized billing statement indicating the time spent, billing rates of all persons who performed work to be compensated and a detailed list of expenses. [2017 c.358 §31] 
+(6) After giving notice, the receiver may make payments to professionals for services rendered to the receiver. The notice must include an itemized billing statement indicating the time spent, billing rates of all persons who performed work to be compensated and a detailed list of expenses. [2017 c.358 §31]
 
 ## Provenance & change history
 

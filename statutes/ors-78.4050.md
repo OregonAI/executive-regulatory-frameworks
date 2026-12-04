@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 78.4050 — Replacement of lost, destroyed or wrongfully taken security cert
 
 ## Full text
 
-78.4050 Replacement of lost, destroyed or wrongfully taken security certificate.
+78.4050 Replacement of lost, destroyed or wrongfully taken security certificate. (1) If an owner of a certificated security, whether in registered or bearer form, claims that the certificate has been lost, destroyed or wrongfully taken, the issuer shall issue a new certificate if the owner:
 
-(1) If an owner of a certificated security, whether in registered or bearer form, claims that the certificate has been lost, destroyed or wrongfully taken, the issuer shall issue a new certificate if the owner: (a) So requests before the issuer has notice that the certificate has been acquired by a protected purchaser; (b) Files with the issuer a sufficient indemnity bond; and (c) Satisfies other reasonable requirements imposed by the issuer.
+(a) So requests before the issuer has notice that the certificate has been acquired by a protected purchaser;
 
-(2) If, after the issue of a new security certificate, a protected purchaser of the original certificate presents it for registration of transfer, the issuer shall register the transfer unless an overissue would result. In that case, the issuer’s liability is governed by ORS 78.2100. In addition to any rights on the indemnity bond, an issuer may recover the new certificate from a person to whom it was issued or any person taking under that person, except a protected purchaser. [1961 c.726 §78.4050; 1985 c.676 §78.4050; 1995 c.328 §38] 
+(b) Files with the issuer a sufficient indemnity bond; and
+
+(c) Satisfies other reasonable requirements imposed by the issuer.
+
+(2) If, after the issue of a new security certificate, a protected purchaser of the original certificate presents it for registration of transfer, the issuer shall register the transfer unless an overissue would result. In that case, the issuer’s liability is governed by ORS 78.2100. In addition to any rights on the indemnity bond, an issuer may recover the new certificate from a person to whom it was issued or any person taking under that person, except a protected purchaser. [1961 c.726 §78.4050; 1985 c.676 §78.4050; 1995 c.328 §38]
 
 ## Provenance & change history
 

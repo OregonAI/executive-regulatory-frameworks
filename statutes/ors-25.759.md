@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,17 +58,27 @@ ORS 25.759 — Notice to persons subject to suspension; contents. Chapter 25 (Ch
 
 (4) The procedures available for contesting the suspension of a license, certificate, permit or registration.
 
-(5) That the only bases for contesting the suspension are: (a) That the arrears are not greater than three months of support or $2,500; (b) That there is a mistake in the identity of the obligor; (c) That the person subject to the suspension has complied with the subpoena or other procedural order identified in subsection
+(5) That the only bases for contesting the suspension are:
 
-(3) of this section; or (d) That the person subject to the suspension is in compliance with a previous agreement as provided for by ORS 25.750 to 25.783.
+(a) That the arrears are not greater than three months of support or $2,500;
+
+(b) That there is a mistake in the identity of the obligor;
+
+(c) That the person subject to the suspension has complied with the subpoena or other procedural order identified in subsection (3) of this section; or
+
+(d) That the person subject to the suspension is in compliance with a previous agreement as provided for by ORS 25.750 to 25.783.
 
 (6) That the obligor may enter into an agreement, prescribed by rule by the Department of Justice, compliance with which shall preclude the suspension under ORS 25.750 to 25.783.
 
-(7) That the obligor has 30 days from the date of the notice to contact the administrator in order to: (a) Contest the action in writing on a form prescribed by the administrator; (b) Comply with the subpoena or procedural order identified in subsection
+(7) That the obligor has 30 days from the date of the notice to contact the administrator in order to:
 
-(3) of this section; or (c) Enter into an agreement authorized by ORS 25.750 and 25.762. The notice must state that any agreement must be in writing and must be entered into within 30 days of making contact with the administrator.
+(a) Contest the action in writing on a form prescribed by the administrator;
 
-(8) That failure to contact the administrator within 30 days of the date of the notice shall result in notification to the issuing entity to suspend the license, certificate, permit or registration. [1993 c.365 §5; 1995 c.620 §3; 1997 c.704 §39; 1999 c.80 §13; 2001 c.323 §2; 2001 c.455 §15; 2003 c.73 §44; 2011 c.318 §14; 2013 c.184 §3; 2025 c.99 §42] 
+(b) Comply with the subpoena or procedural order identified in subsection (3) of this section; or
+
+(c) Enter into an agreement authorized by ORS 25.750 and 25.762. The notice must state that any agreement must be in writing and must be entered into within 30 days of making contact with the administrator.
+
+(8) That failure to contact the administrator within 30 days of the date of the notice shall result in notification to the issuing entity to suspend the license, certificate, permit or registration. [1993 c.365 §5; 1995 c.620 §3; 1997 c.704 §39; 1999 c.80 §13; 2001 c.323 §2; 2001 c.455 §15; 2003 c.73 §44; 2011 c.318 §14; 2013 c.184 §3; 2025 c.99 §42]
 
 ## Provenance & change history
 

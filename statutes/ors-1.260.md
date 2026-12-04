@@ -23,7 +23,7 @@ enacted: 1963
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,9 +50,15 @@ ORS 1.260 — Powers of judges of Supreme Court, Court of Appeals, Oregon Tax Co
 
 1.260 Powers of judges of Supreme Court, Court of Appeals, Oregon Tax Court and circuit courts; where powers may be exercised. The judges of the Supreme Court, the Court of Appeals, the Oregon Tax Court and the circuit courts have power in any part of the state:
 
-(1) To take and certify: (a) The proof and acknowledgment of a conveyance of real property, or any other written instrument authorized or required to be proved or acknowledged. (b) The acknowledgment of satisfaction of a judgment in any court. (c) An affidavit or deposition to be used in any court of justice or other tribunal of this state.
+(1) To take and certify:
 
-(2) To exercise any other power and perform any other duty conferred or imposed upon them by statute. [Amended by 1963 c.423 §1; 1969 c.198 §18] 
+(a) The proof and acknowledgment of a conveyance of real property, or any other written instrument authorized or required to be proved or acknowledged.
+
+(b) The acknowledgment of satisfaction of a judgment in any court.
+
+(c) An affidavit or deposition to be used in any court of justice or other tribunal of this state.
+
+(2) To exercise any other power and perform any other duty conferred or imposed upon them by statute. [Amended by 1963 c.423 §1; 1969 c.198 §18]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 419A.209 — Joint motion to vacate judgment or order; appeal after reconsid
 
 ## Full text
 
-419A.209 Joint motion to vacate judgment or order; appeal after reconsideration.
+419A.209 Joint motion to vacate judgment or order; appeal after reconsideration. (1) Upon joint motion of the parties to an appeal from a judgment or order of the juvenile court, the court may vacate the judgment or order from which the appeal was taken and remand the matter to the juvenile court to reconsider the judgment or order, or any order entered by the juvenile court. Upon remand, the juvenile court shall have jurisdiction to enter a modified judgment or order.
 
-(1) Upon joint motion of the parties to an appeal from a judgment or order of the juvenile court, the court may vacate the judgment or order from which the appeal was taken and remand the matter to the juvenile court to reconsider the judgment or order, or any order entered by the juvenile court. Upon remand, the juvenile court shall have jurisdiction to enter a modified judgment or order.
-
-(2) After entry of a modified judgment or order on reconsideration, or upon reentry of the original judgment or order, either party may appeal in the same time and manner as an appeal from the original judgment or order. [2013 c.143 §2] 
+(2) After entry of a modified judgment or order on reconsideration, or upon reentry of the original judgment or order, either party may appeal in the same time and manner as an appeal from the original judgment or order. [2013 c.143 §2]
 
 ## Provenance & change history
 

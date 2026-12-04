@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 659A.221 — Uniform application to all public employers; optional procedure
 
 ## Full text
 
-659A.221 Uniform application to all public employers; optional procedure for disclosures; rules.
+659A.221 Uniform application to all public employers; optional procedure for disclosures; rules. (1) The Bureau of Labor and Industries by rule shall ensure that the requirements of ORS 659A.200 to 659A.224 are applied uniformly to all public employers. Each public employer may adopt rules, consistent with Bureau of Labor and Industries rules, that apply to that public employer and that also implement ORS 659A.200 to 659A.224.
 
-(1) The Bureau of Labor and Industries by rule shall ensure that the requirements of ORS 659A.200 to 659A.224 are applied uniformly to all public employers. Each public employer may adopt rules, consistent with Bureau of Labor and Industries rules, that apply to that public employer and that also implement ORS 659A.200 to 659A.224.
-
-(2) A public employer may establish by rule an optional procedure whereby an employee who wishes to disclose information described in ORS 659A.203 (1)(b) may disclose information first to the supervisor, or if the supervisor is involved, to the supervisor next higher, but the employer must protect the employee against retaliatory or disciplinary action by any supervisor for such disclosure. [Formerly 659.540] 
+(2) A public employer may establish by rule an optional procedure whereby an employee who wishes to disclose information described in ORS 659A.203 (1)(b) may disclose information first to the supervisor, or if the supervisor is involved, to the supervisor next higher, but the employer must protect the employee against retaliatory or disciplinary action by any supervisor for such disclosure. [Formerly 659.540]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 19.500 — Service of documents under provisions of chapter. Chapter 19 (App
 
 ## Full text
 
-19.500 Service of documents under provisions of chapter. Except as otherwise provided in this chapter, when any provision of this chapter requires that a document be served and filed, the document shall be served in the manner provided in ORCP 9 B on all other parties who have appeared in the action, suit or proceeding and who are not represented by the same counsel as the party serving the document, and shall be filed, with proof of service indorsed thereon, with the trial court administrator. [Formerly 19.104; 2007 c.129 §10] 
+19.500 Service of documents under provisions of chapter. Except as otherwise provided in this chapter, when any provision of this chapter requires that a document be served and filed, the document shall be served in the manner provided in ORCP 9 B on all other parties who have appeared in the action, suit or proceeding and who are not represented by the same counsel as the party serving the document, and shall be filed, with proof of service indorsed thereon, with the trial court administrator. [Formerly 19.104; 2007 c.129 §10]
 
 ## Provenance & change history
 

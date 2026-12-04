@@ -23,7 +23,7 @@ enacted: 1963
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 83.070 — Delivery of copy of contract to buyer. Chapter 83 (Retail Install
 
 ## Full text
 
-83.070 Delivery of copy of contract to buyer. The retail seller shall deliver to the retail buyer, or mail to the retail buyer at the address shown on the retail installment contract, a copy of the contract as accepted by the seller. Until the seller does so, the buyer shall be obligated to pay only the cash sale price. Any acknowledgment by the buyer of delivery of a copy of the contract shall be in a size equal to at least 10-point bold type and, if contained in the contract, shall appear directly above the buyer’s signature. [1963 c.489 §3] 
+83.070 Delivery of copy of contract to buyer. The retail seller shall deliver to the retail buyer, or mail to the retail buyer at the address shown on the retail installment contract, a copy of the contract as accepted by the seller. Until the seller does so, the buyer shall be obligated to pay only the cash sale price. Any acknowledgment by the buyer of delivery of a copy of the contract shall be in a size equal to at least 10-point bold type and, if contained in the contract, shall appear directly above the buyer’s signature. [1963 c.489 §3]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1955
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,21 @@ ORS 97.020 — Exemption of certain organizations and cemeteries from certain se
 
 ## Full text
 
-97.020 Exemption of certain organizations and cemeteries from certain sections of chapter.
+97.020 Exemption of certain organizations and cemeteries from certain sections of chapter. (1) The provisions of ORS 97.030, 97.120, 97.310 to 97.350, 97.360 (1), 97.510 and 97.550 relating to private cemeteries do not apply to:
 
-(1) The provisions of ORS 97.030, 97.120, 97.310 to 97.350, 97.360 (1), 97.510 and 97.550 relating to private cemeteries do not apply to: (a) Any religious or eleemosynary corporation, church, religious society or denomination, corporation sole administering temporalities of any church or religious society or denomination or any cemetery that such entity organizes, controls or operates. (b) Any county or city cemetery. (c) A historic cemetery, as defined in ORS 97.772, operated and maintained by a nonprofit organization described in section 501(c)(3) of the Internal Revenue Code that is exempt from income tax under section 501(a) of the Internal Revenue Code.
+(a) Any religious or eleemosynary corporation, church, religious society or denomination, corporation sole administering temporalities of any church or religious society or denomination or any cemetery that such entity organizes, controls or operates.
 
-(2) The provisions of ORS 97.810 to 97.865 relating to private cemeteries do not apply to: (a) Any religious or eleemosynary corporation, church, religious society or denomination, corporation sole administering temporalities of any church or religious society or denomination or any cemetery that such entity organizes, controls or operates, unless the cemetery authority for an entity described in this paragraph elects to subject itself to ORS 97.810 to 97.865. (b) Any county or city cemetery, unless the county or city elects to subject itself to ORS 97.810 to 97.865. (c) A historic cemetery, as defined in ORS 97.772, operated and maintained by a nonprofit organization described in section 501(c)(3) of the Internal Revenue Code that is exempt from income tax under section 501(a) of the Internal Revenue Code. [Amended by 1955 c.473 §1; 1997 c.167 §1; 2011 c.162 §1] 
+(b) Any county or city cemetery.
+
+(c) A historic cemetery, as defined in ORS 97.772, operated and maintained by a nonprofit organization described in section 501(c)(3) of the Internal Revenue Code that is exempt from income tax under section 501(a) of the Internal Revenue Code.
+
+(2) The provisions of ORS 97.810 to 97.865 relating to private cemeteries do not apply to:
+
+(a) Any religious or eleemosynary corporation, church, religious society or denomination, corporation sole administering temporalities of any church or religious society or denomination or any cemetery that such entity organizes, controls or operates, unless the cemetery authority for an entity described in this paragraph elects to subject itself to ORS 97.810 to 97.865.
+
+(b) Any county or city cemetery, unless the county or city elects to subject itself to ORS 97.810 to 97.865.
+
+(c) A historic cemetery, as defined in ORS 97.772, operated and maintained by a nonprofit organization described in section 501(c)(3) of the Internal Revenue Code that is exempt from income tax under section 501(a) of the Internal Revenue Code. [Amended by 1955 c.473 §1; 1997 c.167 §1; 2011 c.162 §1]
 
 ## Provenance & change history
 

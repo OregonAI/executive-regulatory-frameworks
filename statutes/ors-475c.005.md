@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475C.005 — Short title. Chapter 475C (Chapter 475C), 2025 Edition.
 
 ## Full text
 
-475C.005 Short title. ORS 475C.005 to 475C.525 shall be known and may be cited as the Adult and Medical Use of Cannabis Act. [Formerly 475B.010] 
+475C.005 Short title. ORS 475C.005 to 475C.525 shall be known and may be cited as the Adult and Medical Use of Cannabis Act. [Formerly 475B.010]
 
 ## Provenance & change history
 

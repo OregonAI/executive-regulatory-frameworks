@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 17.065 — Definitions for ORS 17.065 to 17.085. Chapter 17 (Compromise; Set
 
 (3) “Release” means an agreement to abandon a claim or right to the person against whom the claim exists.
 
-(4) “Settlement” means an agreement to accept as full and complete compensation for a claim a sum or value specified. [1975 c.512 §1; 1979 c.284 §49] 
+(4) “Settlement” means an agreement to accept as full and complete compensation for a claim a sum or value specified. [1975 c.512 §1; 1979 c.284 §49]
 
 ## Provenance & change history
 

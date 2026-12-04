@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 646A.108 — Prohibited conduct. Chapter 646A (Chapter 646A), 2025 Edition.
 
 ## Full text
 
-646A.108 Prohibited conduct.
+646A.108 Prohibited conduct. (1) A person that intends to conduct a going out of business sale may not transfer merchandise from an affiliated business or business location to the location of the sale.
 
-(1) A person that intends to conduct a going out of business sale may not transfer merchandise from an affiliated business or business location to the location of the sale.
-
-(2) A person, after displaying a notice of intent at a business location where the person intends to conduct a going out of business sale, may not buy or order merchandise, take merchandise on consignment or receive a transfer of merchandise from an affiliated business or business location for the purpose of selling the merchandise at the sale or sell the merchandise in a going out of business sale. [2007 c.820 §5; 2015 c.277 §4] 
+(2) A person, after displaying a notice of intent at a business location where the person intends to conduct a going out of business sale, may not buy or order merchandise, take merchandise on consignment or receive a transfer of merchandise from an affiliated business or business location for the purpose of selling the merchandise at the sale or sell the merchandise in a going out of business sale. [2007 c.820 §5; 2015 c.277 §4]
 
 ## Provenance & change history
 

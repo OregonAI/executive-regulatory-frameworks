@@ -23,7 +23,7 @@ enacted: 1959
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 8.685 — Assisting juvenile court; right to appear. Chapter 8 (Court Office
 
 ## Full text
 
-8.685 Assisting juvenile court; right to appear.
+8.685 Assisting juvenile court; right to appear. (1) The district attorney shall, upon request of the juvenile court, appear in the juvenile court to assist the court in any matter within its jurisdiction.
 
-(1) The district attorney shall, upon request of the juvenile court, appear in the juvenile court to assist the court in any matter within its jurisdiction.
+(2) In counties having a population of more than 150,000, according to the latest federal decennial census, the district attorney shall designate a deputy to assist the juvenile court as provided in subsection (1) of this section.
 
-(2) In counties having a population of more than 150,000, according to the latest federal decennial census, the district attorney shall designate a deputy to assist the juvenile court as provided in subsection
-
-(1) of this section.
-
-(3) The district attorney is entitled to appear on behalf of the state in the juvenile court in any matter within the jurisdiction of the court. [1959 c.432 §63 (enacted in lieu of 8.750); 1991 c.681 §4] 
+(3) The district attorney is entitled to appear on behalf of the state in the juvenile court in any matter within the jurisdiction of the court. [1959 c.432 §63 (enacted in lieu of 8.750); 1991 c.681 §4]
 
 ## Provenance & change history
 

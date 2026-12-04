@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,7 @@ ORS 30.825 — Action for unlawful tree spiking; attorney fees. Chapter 30 (Acti
 
 ## Full text
 
-30.825 Action for unlawful tree spiking; attorney fees. Any person who is damaged by an act prohibited in ORS 164.886
-
-(1) to
-
-(3) may bring a civil action to recover damages sustained. A party seeking civil damages under this section may recover upon proof by a preponderance of the evidence of a violation of the provisions of ORS 164.886
-
-(1) to (3). The court may award reasonable attorney fees to the prevailing party in an action under this section. [1989 c.1003 §4; 1995 c.618 §27] 
+30.825 Action for unlawful tree spiking; attorney fees. Any person who is damaged by an act prohibited in ORS 164.886 (1) to (3) may bring a civil action to recover damages sustained. A party seeking civil damages under this section may recover upon proof by a preponderance of the evidence of a violation of the provisions of ORS 164.886 (1) to (3). The court may award reasonable attorney fees to the prevailing party in an action under this section. [1989 c.1003 §4; 1995 c.618 §27]
 
 ## Provenance & change history
 

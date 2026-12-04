@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,17 @@ ORS 73.0602 — Payment. Chapter 73 (Negotiable Instruments), 2025 Edition.
 
 ## Full text
 
-73.0602 Payment.
+73.0602 Payment. (1) Subject to subsection (2) of this section, an instrument is paid to the extent payment is made by or on behalf of a party obliged to pay the instrument, and to a person entitled to enforce the instrument. To the extent of the payment, the obligation of the party obliged to pay the instrument is discharged even though payment is made with knowledge of a claim to the instrument under ORS 73.0306 or by another person.
 
-(1) Subject to subsection
+(2) The obligation of a party to pay the instrument is not discharged under subsection (1) of this section if:
 
-(2) of this section, an instrument is paid to the extent payment is made by or on behalf of a party obliged to pay the instrument, and to a person entitled to enforce the instrument. To the extent of the payment, the obligation of the party obliged to pay the instrument is discharged even though payment is made with knowledge of a claim to the instrument under ORS 73.0306 or by another person.
+(a) A claim to the instrument under ORS 73.0306 is enforceable against the party receiving payment and:
 
-(2) The obligation of a party to pay the instrument is not discharged under subsection
+(A) Payment is made with knowledge of the payor that payment is prohibited by injunction or similar process or a court of competent jurisdiction; or
 
-(1) of this section if: (a) A claim to the instrument under ORS 73.0306 is enforceable against the party receiving payment and: (A) Payment is made with knowledge of the payor that payment is prohibited by injunction or similar process or a court of competent jurisdiction; or (B) In the case an instrument other than a cashier’s check, teller’s check or certified check, the party making payment accepted, from the person having a claim to the instrument, indemnity against loss resulting from refusal to pay the person entitled to enforce the instrument; or (b) The person making payment knows that the instrument is a stolen instrument and pays a person it knows is in wrongful possession of the instrument. [1993 c.545 §68] 
+(B) In the case an instrument other than a cashier’s check, teller’s check or certified check, the party making payment accepted, from the person having a claim to the instrument, indemnity against loss resulting from refusal to pay the person entitled to enforce the instrument; or
+
+(b) The person making payment knows that the instrument is a stolen instrument and pays a person it knows is in wrongful possession of the instrument. [1993 c.545 §68]
 
 ## Provenance & change history
 

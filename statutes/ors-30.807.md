@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,11 +49,17 @@ ORS 30.807 — Liability for emergency transportation assistance. Chapter 30 (Ac
 
 ## Full text
 
-30.807 Liability for emergency transportation assistance.
+30.807 Liability for emergency transportation assistance. (1) No person shall maintain an action for damages for injury, death or loss that results from acts or omissions in rendering emergency transportation assistance unless it is alleged and proved by the complaining party that the person rendering emergency transportation assistance was grossly negligent. The provisions of this section apply only to a person who provides emergency transportation assistance without compensation.
 
-(1) No person shall maintain an action for damages for injury, death or loss that results from acts or omissions in rendering emergency transportation assistance unless it is alleged and proved by the complaining party that the person rendering emergency transportation assistance was grossly negligent. The provisions of this section apply only to a person who provides emergency transportation assistance without compensation.
+(2) As used in this section, “emergency transportation assistance” means transportation provided to an injured or ill person who is in need of immediate medical care:
 
-(2) As used in this section, “emergency transportation assistance” means transportation provided to an injured or ill person who is in need of immediate medical care: (a) Under emergency circumstances that suggest that the giving of assistance is the only alternative to serious physical aftereffect or death; (b) From a place where emergency medical care is not regularly available; (c) In the absence of a personal refusal of such assistance by the injured or ill person or the responsible relative of the person; and (d) Which may include directions on the transportation provided through means of radio or telecommunications by a medically trained person who practices in a hospital, as defined in ORS 442.015 and who is not at the location of the injured or ill person. [1987 c.915 §10; 1997 c.242 §2] 
+(a) Under emergency circumstances that suggest that the giving of assistance is the only alternative to serious physical aftereffect or death;
+
+(b) From a place where emergency medical care is not regularly available;
+
+(c) In the absence of a personal refusal of such assistance by the injured or ill person or the responsible relative of the person; and
+
+(d) Which may include directions on the transportation provided through means of radio or telecommunications by a medically trained person who practices in a hospital, as defined in ORS 442.015 and who is not at the location of the injured or ill person. [1987 c.915 §10; 1997 c.242 §2]
 
 ## Provenance & change history
 

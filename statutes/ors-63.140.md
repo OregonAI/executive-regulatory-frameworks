@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,19 @@ ORS 63.140 — Agency power of managers and members; interest in real property. 
 
 ## Full text
 
-63.140 Agency power of managers and members; interest in real property.
+63.140 Agency power of managers and members; interest in real property. (1) Subject to subsections (2) and (3) of this section:
 
-(1) Subject to subsections
+(a) Each member is an agent of the limited liability company for the purpose of its business, and an act of a member, including the signing of an instrument in the limited liability company’s name, for apparently carrying on in the ordinary course the business of the limited liability company, or business of the kind carried on by the limited liability company, binds the limited liability company unless the member had no authority to act for the limited liability company in the particular matter and the person with whom the member was dealing knew or had notice that the member lacked authority.
 
-(2) and
+(b) An act of a member that is not apparently for carrying on in the ordinary course the business of the limited liability company, or business of the kind carried on by the limited liability company, binds the limited liability company only if the act was authorized by the other members.
 
-(3) of this section: (a) Each member is an agent of the limited liability company for the purpose of its business, and an act of a member, including the signing of an instrument in the limited liability company’s name, for apparently carrying on in the ordinary course the business of the limited liability company, or business of the kind carried on by the limited liability company, binds the limited liability company unless the member had no authority to act for the limited liability company in the particular matter and the person with whom the member was dealing knew or had notice that the member lacked authority. (b) An act of a member that is not apparently for carrying on in the ordinary course the business of the limited liability company, or business of the kind carried on by the limited liability company, binds the limited liability company only if the act was authorized by the other members.
+(2) Subject to subsection (3) of this section, in a manager-managed limited liability company:
 
-(2) Subject to subsection
+(a) A member is not an agent of the limited liability company for the purpose of its business solely by reason of being a member. Each manager is an agent of the limited liability company for the purpose of its business, and an act of a manager, including the signing of an instrument in the limited liability company’s name, for apparently carrying on in the ordinary course the business of the limited liability company, or business of the kind carried on by the limited liability company, binds the limited liability company unless the manager had no authority to act for the limited liability company in the particular matter and the person with whom the manager was dealing knew or had notice that the manager lacked authority.
 
-(3) of this section, in a manager-managed limited liability company: (a) A member is not an agent of the limited liability company for the purpose of its business solely by reason of being a member. Each manager is an agent of the limited liability company for the purpose of its business, and an act of a manager, including the signing of an instrument in the limited liability company’s name, for apparently carrying on in the ordinary course the business of the limited liability company, or business of the kind carried on by the limited liability company, binds the limited liability company unless the manager had no authority to act for the limited liability company in the particular matter and the person with whom the manager was dealing knew or had notice that the manager lacked authority. (b) An act of a manager that is not apparently for carrying on in the ordinary course the business of the limited liability company, or business of the kind carried on by the limited liability company, binds the limited liability company only if the act was authorized under ORS 63.130.
+(b) An act of a manager that is not apparently for carrying on in the ordinary course the business of the limited liability company, or business of the kind carried on by the limited liability company, binds the limited liability company only if the act was authorized under ORS 63.130.
 
-(3) Unless the articles of organization limit their authority, any member of a member-managed limited liability company or manager of a manager-managed limited liability company may sign and deliver any instrument transferring or affecting the limited liability company’s interest in real property. The instrument is conclusive in favor of a person who gives value without knowledge of the lack of the authority of the person signing and delivering the instrument. [1993 c.173 §30; 1999 c.86 §5] 
+(3) Unless the articles of organization limit their authority, any member of a member-managed limited liability company or manager of a manager-managed limited liability company may sign and deliver any instrument transferring or affecting the limited liability company’s interest in real property. The instrument is conclusive in favor of a person who gives value without knowledge of the lack of the authority of the person signing and delivering the instrument. [1993 c.173 §30; 1999 c.86 §5]
 
 ## Provenance & change history
 

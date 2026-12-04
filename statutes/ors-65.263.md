@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 65.263 — Defective corporate action; ratification or validation; effective
 
 ## Full text
 
-65.263 Defective corporate action; ratification or validation; effective date.
+65.263 Defective corporate action; ratification or validation; effective date. (1) A defective corporate action is not void or voidable if the corporation ratifies the defective corporate action in accordance with ORS 65.266 or validates the defective corporate action in accordance with ORS 65.278.
 
-(1) A defective corporate action is not void or voidable if the corporation ratifies the defective corporate action in accordance with ORS 65.266 or validates the defective corporate action in accordance with ORS 65.278.
+(2) Ratification under ORS 65.266 or validation under ORS 65.278 is not the exclusive means of ratifying or validating a defective corporate action. An absence or failure to ratify or validate a corporate action in accordance with ORS 65.260 to 65.281 does not:
 
-(2) Ratification under ORS 65.266 or validation under ORS 65.278 is not the exclusive means of ratifying or validating a defective corporate action. An absence or failure to ratify or validate a corporate action in accordance with ORS 65.260 to 65.281 does not: (a) Affect the validity or effectiveness of a corporate action that is properly ratified under common law or otherwise; or (b) Create a presumption that the corporate action is or was a defective corporate action or is or was void or voidable. [2019 c.325 §12] 
+(a) Affect the validity or effectiveness of a corporate action that is properly ratified under common law or otherwise; or
+
+(b) Create a presumption that the corporate action is or was a defective corporate action or is or was void or voidable. [2019 c.325 §12]
 
 ## Provenance & change history
 

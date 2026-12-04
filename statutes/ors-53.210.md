@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 53.210 — Demand for and selection of jury. Chapter 53 (Criminal Actions), 
 
 ## Full text
 
-53.210 Demand for and selection of jury. If a trial by jury is demanded, a jury shall be selected and summoned as in a civil action in a justice court. Each party may take challenges for cause and two peremptory challenges, except that when the jury is selected in the manner provided in ORS 54.060 to 54.160, as to any juror so selected, neither party may take a peremptory challenge. [Formerly 156.130] 
+53.210 Demand for and selection of jury. If a trial by jury is demanded, a jury shall be selected and summoned as in a civil action in a justice court. Each party may take challenges for cause and two peremptory challenges, except that when the jury is selected in the manner provided in ORS 54.060 to 54.160, as to any juror so selected, neither party may take a peremptory challenge. [Formerly 156.130]
 
 ## Provenance & change history
 

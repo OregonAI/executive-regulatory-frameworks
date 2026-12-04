@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,17 +52,11 @@ ORS 79A.3270 — UCC 9-327. Priority of security interests in deposit account. C
 
 (1) A security interest held by a secured party having control of the deposit account under ORS 79A.1040 has priority over a conflicting security interest held by a secured party that does not have control.
 
-(2) Except as otherwise provided in subsections
+(2) Except as otherwise provided in subsections (3) and (4) of this section, security interests perfected by control under ORS 79A.3140 rank according to priority in time of obtaining control.
 
-(3) and
+(3) Except as otherwise provided in subsection (4) of this section, a security interest held by the bank with which the deposit account is maintained has priority over a conflicting security interest held by another secured party.
 
-(4) of this section, security interests perfected by control under ORS 79A.3140 rank according to priority in time of obtaining control.
-
-(3) Except as otherwise provided in subsection
-
-(4) of this section, a security interest held by the bank with which the deposit account is maintained has priority over a conflicting security interest held by another secured party.
-
-(4) A security interest perfected by control under ORS 79A.1040 (1)(c) has priority over a security interest held by the bank with which the deposit account is maintained. [Formerly 79.0327] 
+(4) A security interest perfected by control under ORS 79A.1040 (1)(c) has priority over a security interest held by the bank with which the deposit account is maintained. [Formerly 79.0327]
 
 ## Provenance & change history
 

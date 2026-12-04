@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 286A.055 — Report by State Treasurer on amount of bonds issued, amounts re
 
 ## Full text
 
-286A.055 Report by State Treasurer on amount of bonds issued, amounts repaid, costs and interest earned. Within 90 days following the end of a biennium, the State Treasurer shall report in writing to the Legislative Fiscal Officer and the Legislative Revenue Officer on the amount of bonds issued by the State Treasurer under ORS 286A.045, the amount spent in repayment of those bonds, the issuance costs and interest costs of those bonds and the interest revenues earned by the proceeds of those bonds. [Formerly 293.177] 
+286A.055 Report by State Treasurer on amount of bonds issued, amounts repaid, costs and interest earned. Within 90 days following the end of a biennium, the State Treasurer shall report in writing to the Legislative Fiscal Officer and the Legislative Revenue Officer on the amount of bonds issued by the State Treasurer under ORS 286A.045, the amount spent in repayment of those bonds, the issuance costs and interest costs of those bonds and the interest revenues earned by the proceeds of those bonds. [Formerly 293.177]
 
 ## Provenance & change history
 

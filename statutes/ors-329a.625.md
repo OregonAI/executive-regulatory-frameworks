@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,13 @@ ORS 329A.625 — Prohibition on suspending or expelling child from program. Chap
 
 ## Full text
 
-329A.625 Prohibition on suspending or expelling child from program. An early childhood care or education program may not suspend or expel any child if the program receives state public funds from the Department of Early Learning and Care or the program is certified under ORS 329A.280 or registered under ORS 329A.330. [2021 c.576 §3] Note: 329A.625 becomes operative July 1, 2026. See section 4, chapter 576, Oregon Laws 2021. Note: 329A.625 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 329A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. CHILD CARE TAX CREDIT PROGRAM 
+329A.625 Prohibition on suspending or expelling child from program. An early childhood care or education program may not suspend or expel any child if the program receives state public funds from the Department of Early Learning and Care or the program is certified under ORS 329A.280 or registered under ORS 329A.330. [2021 c.576 §3]
+
+Note: 329A.625 becomes operative July 1, 2026. See section 4, chapter 576, Oregon Laws 2021.
+
+Note: 329A.625 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 329A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
+
+CHILD CARE TAX CREDIT PROGRAM
 
 ## Provenance & change history
 

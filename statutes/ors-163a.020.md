@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,29 +49,81 @@ ORS 163A.020 — Reporting by sex offender upon moving into state; reporting by 
 
 ## Full text
 
-163A.020 Reporting by sex offender upon moving into state; reporting by certain nonresidents and certain residents. (1)(a) When a person described in subsection
+163A.020 Reporting by sex offender upon moving into state; reporting by certain nonresidents and certain residents. (1)(a) When a person described in subsection (6) of this section moves into this state and is not otherwise required by ORS 163A.010, 163A.015 or 163A.025 to report, the person shall report, in person, to the Department of State Police, a city police department or a county sheriff’s office, in the county of the person’s residence:
 
-(6) of this section moves into this state and is not otherwise required by ORS 163A.010, 163A.015 or 163A.025 to report, the person shall report, in person, to the Department of State Police, a city police department or a county sheriff’s office, in the county of the person’s residence: (A) No later than 10 days after moving into this state; (B) Within 10 days of a change of residence; (C) Within 10 days of a legal change of name; (D) Once each year within 10 days of the person’s birth date, regardless of whether the person changed residence; (E) Within 10 days of the first day the person works at, carries on a vocation at or attends an institution of higher education; (F) Within 10 days of a change in work, vocation or attendance status at an institution of higher education; and (G) At least 21 days prior to any intended travel outside of the United States. (b) If a person required to report under this subsection has complied with the initial reporting requirement under paragraph (a)(A) of this subsection, the person shall subsequently report, in person, in the circumstances specified in paragraph (a) of this subsection, as applicable, to the Department of State Police, a city police department or a county sheriff’s office, in the county of the person’s last reported residence. (2)(a) When a person described in ORS 163A.010
+(A) No later than 10 days after moving into this state;
 
-(2) or 163A.015
+(B) Within 10 days of a change of residence;
 
-(2) or subsection
+(C) Within 10 days of a legal change of name;
 
-(6) of this section attends school or works in this state, resides in another state and is not otherwise required by ORS 163A.010, 163A.015 or 163A.025 to report, the person shall report, in person, to the Department of State Police, a city police department or a county sheriff’s office, in the county in which the school or place of work is located, no later than 10 days after: (A) The first day of school attendance or the 14th day of employment in this state; (B) A change in school enrollment or employment; and (C) A legal change of name. (b) As used in this subsection, “attends school” means enrollment in any type of school on a full-time or part-time basis. (3)(a) When a person described in subsection
+(D) Once each year within 10 days of the person’s birth date, regardless of whether the person changed residence;
 
-(6) of this section resides in this state at the time of the conviction or adjudication giving rise to the obligation to report, continues to reside in this state following the conviction or adjudication and is not otherwise required by ORS 163A.010, 163A.015 or 163A.025 to report, the person shall report, in person, to the Department of State Police, a city police department or a county sheriff’s office, in the county of the person’s residence: (A) Within 10 days following: (i) Discharge, release on parole or release on any form of supervised or conditional release, from a jail, prison or other correctional facility or detention facility; or (ii) Discharge, release or placement on probation, by another United States court; (B) Within 10 days of a change of residence; (C) Within 10 days of a legal change of name; (D) Once each year within 10 days of the person’s birth date, regardless of whether the person has changed residence; (E) Within 10 days of the first day the person works at, carries on a vocation at or attends an institution of higher education; (F) Within 10 days of a change in work, vocation or attendance status at an institution of higher education; and (G) At least 21 days prior to any intended travel outside of the United States. (b) If a person required to report under this subsection has complied with the applicable initial reporting requirement under paragraph (a)(A) of this subsection, the person shall subsequently report, in person, in the circumstances specified in paragraph (a) of this subsection, as applicable, to the Department of State Police, a city police department or a county sheriff’s office, in the county of the person’s last reported residence.
+(E) Within 10 days of the first day the person works at, carries on a vocation at or attends an institution of higher education;
+
+(F) Within 10 days of a change in work, vocation or attendance status at an institution of higher education; and
+
+(G) At least 21 days prior to any intended travel outside of the United States.
+
+(b) If a person required to report under this subsection has complied with the initial reporting requirement under paragraph (a)(A) of this subsection, the person shall subsequently report, in person, in the circumstances specified in paragraph (a) of this subsection, as applicable, to the Department of State Police, a city police department or a county sheriff’s office, in the county of the person’s last reported residence.
+
+(2)(a) When a person described in ORS 163A.010 (2) or 163A.015 (2) or subsection (6) of this section attends school or works in this state, resides in another state and is not otherwise required by ORS 163A.010, 163A.015 or 163A.025 to report, the person shall report, in person, to the Department of State Police, a city police department or a county sheriff’s office, in the county in which the school or place of work is located, no later than 10 days after:
+
+(A) The first day of school attendance or the 14th day of employment in this state;
+
+(B) A change in school enrollment or employment; and
+
+(C) A legal change of name.
+
+(b) As used in this subsection, “attends school” means enrollment in any type of school on a full-time or part-time basis.
+
+(3)(a) When a person described in subsection (6) of this section resides in this state at the time of the conviction or adjudication giving rise to the obligation to report, continues to reside in this state following the conviction or adjudication and is not otherwise required by ORS 163A.010, 163A.015 or 163A.025 to report, the person shall report, in person, to the Department of State Police, a city police department or a county sheriff’s office, in the county of the person’s residence:
+
+(A) Within 10 days following:
+
+(i) Discharge, release on parole or release on any form of supervised or conditional release, from a jail, prison or other correctional facility or detention facility; or
+
+(ii) Discharge, release or placement on probation, by another United States court;
+
+(B) Within 10 days of a change of residence;
+
+(C) Within 10 days of a legal change of name;
+
+(D) Once each year within 10 days of the person’s birth date, regardless of whether the person has changed residence;
+
+(E) Within 10 days of the first day the person works at, carries on a vocation at or attends an institution of higher education;
+
+(F) Within 10 days of a change in work, vocation or attendance status at an institution of higher education; and
+
+(G) At least 21 days prior to any intended travel outside of the United States.
+
+(b) If a person required to report under this subsection has complied with the applicable initial reporting requirement under paragraph (a)(A) of this subsection, the person shall subsequently report, in person, in the circumstances specified in paragraph (a) of this subsection, as applicable, to the Department of State Police, a city police department or a county sheriff’s office, in the county of the person’s last reported residence.
 
 (4) When a person reports under this section, the agency to which the person reports shall complete a sex offender registration form concerning the person.
 
 (5) The obligation to report under this section terminates if the conviction or adjudication that gave rise to the obligation is reversed or vacated or if the registrant is pardoned.
 
-(6) Subsections
+(6) Subsections (1) to (5) of this section apply to a person convicted in another United States court of a crime:
 
-(1) to
+(a) That would constitute a sex crime if committed in this state; or
 
-(5) of this section apply to a person convicted in another United States court of a crime: (a) That would constitute a sex crime if committed in this state; or (b) For which the person would have to register as a sex offender in that court’s jurisdiction, or as required under federal law, regardless of whether the crime would constitute a sex crime in this state.
+(b) For which the person would have to register as a sex offender in that court’s jurisdiction, or as required under federal law, regardless of whether the crime would constitute a sex crime in this state.
 
-(7) As part of the registration and reporting requirements of this section: (a) The person required to report shall: (A) Provide the information necessary to complete the sex offender registration form and sign the form as required; and (B) Submit to the requirements described in paragraph (b) of this subsection. (b) The Department of State Police, the city police department or the county sheriff’s office: (A) Shall photograph the person when the person initially reports under this section, each time the person reports annually under subsection (1)(a)(D) or (3)(a)(D) of this section and each time the person reports under subsection (2)(a)(B) of this section; (B) May photograph the person or any identifying scars, marks or tattoos located on the person when the person reports under any of the circumstances described in this section; and (C) Shall fingerprint the person if the person’s fingerprints are not included in the record file of the Department of State Police. [Formerly 181.808; 2019 c.430 §13] 
+(7) As part of the registration and reporting requirements of this section:
+
+(a) The person required to report shall:
+
+(A) Provide the information necessary to complete the sex offender registration form and sign the form as required; and
+
+(B) Submit to the requirements described in paragraph (b) of this subsection.
+
+(b) The Department of State Police, the city police department or the county sheriff’s office:
+
+(A) Shall photograph the person when the person initially reports under this section, each time the person reports annually under subsection (1)(a)(D) or (3)(a)(D) of this section and each time the person reports under subsection (2)(a)(B) of this section;
+
+(B) May photograph the person or any identifying scars, marks or tattoos located on the person when the person reports under any of the circumstances described in this section; and
+
+(C) Shall fingerprint the person if the person’s fingerprints are not included in the record file of the Department of State Police. [Formerly 181.808; 2019 c.430 §13]
 
 ## Provenance & change history
 

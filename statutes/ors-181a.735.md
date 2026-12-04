@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 181A.735 — Advisory committee; meetings; expenses. Chapter 181A (State Pol
 
 ## Full text
 
-181A.735 Advisory committee; meetings; expenses.
-
-(1) To aid and advise the coordinator in the performance of the functions of the Oregon Community Crime Prevention Information Center, an advisory committee may be established.
+181A.735 Advisory committee; meetings; expenses. (1) To aid and advise the coordinator in the performance of the functions of the Oregon Community Crime Prevention Information Center, an advisory committee may be established.
 
 (2) The committee shall meet at such times and places as shall be determined by the coordinator.
 

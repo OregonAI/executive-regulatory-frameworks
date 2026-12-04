@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 285B.083 — Use of refinancing and other financial assistance for repayment
 
 ## Full text
 
-285B.083 Use of refinancing and other financial assistance for repayment. Except as provided in ORS 285B.086, if any business development project is refinanced or financial assistance is obtained from other sources after the execution of the loan from the state, those may first be used to repay the state, unless provided otherwise by the committee, if the refinancing or financial assistance applies only to the business development project authorized and does not include any subsequent addition, expansion, improvement or further development. [Formerly 285.435; 2007 c.804 §45] 
+285B.083 Use of refinancing and other financial assistance for repayment. Except as provided in ORS 285B.086, if any business development project is refinanced or financial assistance is obtained from other sources after the execution of the loan from the state, those may first be used to repay the state, unless provided otherwise by the committee, if the refinancing or financial assistance applies only to the business development project authorized and does not include any subsequent addition, expansion, improvement or further development. [Formerly 285.435; 2007 c.804 §45]
 
 ## Provenance & change history
 

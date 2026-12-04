@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,9 +54,7 @@ ORS 419C.270 — Application of criminal procedure laws. Chapter 419C (Chapter 4
 
 (2) ORS 135.455, 135.465 and 135.470;
 
-(3) ORS 135.610, 135.630
-
-(3) to (6), 135.640 and 135.670;
+(3) ORS 135.610, 135.630 (3) to (6), 135.640 and 135.670;
 
 (4) ORS 135.711, 135.713, 135.715, 135.717, 135.720, 135.725, 135.727, 135.730, 135.733, 135.735, 135.737, 135.740 and 135.743;
 
@@ -64,7 +62,7 @@ ORS 419C.270 — Application of criminal procedure laws. Chapter 419C (Chapter 4
 
 (6) ORS 135.825, 135.835, 135.845 and 135.855 to 135.873; and
 
-(7) ORS 136.432. [1993 c.546 §72; 1997 c.313 §31; 1999 c.304 §§7,8; 2007 c.581 §4; 2007 c.609 §21; 2013 c.525 §3; 2019 c.216 §4] 
+(7) ORS 136.432. [1993 c.546 §72; 1997 c.313 §31; 1999 c.304 §§7,8; 2007 c.581 §4; 2007 c.609 §21; 2013 c.525 §3; 2019 c.216 §4]
 
 ## Provenance & change history
 

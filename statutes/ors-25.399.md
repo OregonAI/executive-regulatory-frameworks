@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,23 @@ ORS 25.399 — Notice of order to withhold; contents of notice. Chapter 25 (Chil
 
 ## Full text
 
-25.399 Notice of order to withhold; contents of notice.
+25.399 Notice of order to withhold; contents of notice. (1) When an order to withhold is issued under ORS 25.378, the party or entity initiating the action shall provide to the obligor a copy of the order to withhold or a notice stating:
 
-(1) When an order to withhold is issued under ORS 25.378, the party or entity initiating the action shall provide to the obligor a copy of the order to withhold or a notice stating: (a) That withholding has commenced; (b) The amount to be withheld and the amount of arrears, if any; (c) That the order to withhold applies to any current or subsequent withholder or period of employment; (d) The procedures available for contesting the withholding and that the only basis for contesting the withholding is a mistake of fact, which means an error in the amount of current support or arrearages, or an error in the identity of the obligor; (e) The availability of and requirements for exceptions to withholding; (f) That the obligor has 30 days from the date that the income is first withheld pursuant to the order to withhold to contest the withholding; and (g) The actions that will be taken if the obligor contests the withholding.
+(a) That withholding has commenced;
 
-(2) The documents described in this section may be provided by regular first class mail or, if authorized by the obligor, by electronic mail or other electronic delivery method as described by the administrator by rule. [Formerly 25.315; 2011 c.318 §10; 2017 c.461 §1; 2019 c.13 §16; 2025 c.99 §31] 
+(b) The amount to be withheld and the amount of arrears, if any;
+
+(c) That the order to withhold applies to any current or subsequent withholder or period of employment;
+
+(d) The procedures available for contesting the withholding and that the only basis for contesting the withholding is a mistake of fact, which means an error in the amount of current support or arrearages, or an error in the identity of the obligor;
+
+(e) The availability of and requirements for exceptions to withholding;
+
+(f) That the obligor has 30 days from the date that the income is first withheld pursuant to the order to withhold to contest the withholding; and
+
+(g) The actions that will be taken if the obligor contests the withholding.
+
+(2) The documents described in this section may be provided by regular first class mail or, if authorized by the obligor, by electronic mail or other electronic delivery method as described by the administrator by rule. [Formerly 25.315; 2011 c.318 §10; 2017 c.461 §1; 2019 c.13 §16; 2025 c.99 §31]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,19 @@ ORS 276A.565 — Oregon Cybersecurity Center of Excellence Operating Fund; bienn
 
 ## Full text
 
-276A.565 Oregon Cybersecurity Center of Excellence Operating Fund; biennial report.
+276A.565 Oregon Cybersecurity Center of Excellence Operating Fund; biennial report. (1) The Oregon Cybersecurity Center of Excellence Operating Fund is established in the State Treasury, separate and distinct from the General Fund. Interest earned by the Oregon Cybersecurity Center of Excellence Operating Fund must be credited to the fund.
 
-(1) The Oregon Cybersecurity Center of Excellence Operating Fund is established in the State Treasury, separate and distinct from the General Fund. Interest earned by the Oregon Cybersecurity Center of Excellence Operating Fund must be credited to the fund.
+(2) Moneys in the fund shall consist of:
 
-(2) Moneys in the fund shall consist of: (a) Amounts donated to the fund; (b) Amounts appropriated or otherwise transferred to the fund by the Legislative Assembly; and (c) Other amounts deposited in the fund from any source.
+(a) Amounts donated to the fund;
+
+(b) Amounts appropriated or otherwise transferred to the fund by the Legislative Assembly; and
+
+(c) Other amounts deposited in the fund from any source.
 
 (3) Moneys in the fund are continuously appropriated to the Higher Education Coordinating Commission for distribution to the Oregon Cybersecurity Center of Excellence for the purposes of carrying out the functions and operations of the center.
 
-(4) The center shall submit to the Governor and to the appropriate committees of the Legislative Assembly, in the manner provided under ORS 192.245, a biennial report that summarizes the balance of the fund, lists the deposits into and expenditures from the fund and provides such other details as necessary regarding the operation of the fund. [2023 c.489 §8] 
+(4) The center shall submit to the Governor and to the appropriate committees of the Legislative Assembly, in the manner provided under ORS 192.245, a biennial report that summarizes the balance of the fund, lists the deposits into and expenditures from the fund and provides such other details as necessary regarding the operation of the fund. [2023 c.489 §8]
 
 ## Provenance & change history
 

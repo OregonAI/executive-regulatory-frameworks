@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 181A.430 — Effect of minimum requirements under authority other than ORS 1
 
 ## Full text
 
-181A.430 Effect of minimum requirements under authority other than ORS 181A.410. Compliance with minimum standards or minimum training recommended pursuant to ORS 181A.410 for public safety personnel, except youth correction officers, does not exempt any individual from any minimum requirement for selection or promotion as a police officer or certified reserve officer under ORS 181A.055 or under any civil service law, charter or ordinance for a county or city. [Formerly 181.670] 
+181A.430 Effect of minimum requirements under authority other than ORS 181A.410. Compliance with minimum standards or minimum training recommended pursuant to ORS 181A.410 for public safety personnel, except youth correction officers, does not exempt any individual from any minimum requirement for selection or promotion as a police officer or certified reserve officer under ORS 181A.055 or under any civil service law, charter or ordinance for a county or city. [Formerly 181.670]
 
 ## Provenance & change history
 

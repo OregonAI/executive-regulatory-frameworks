@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419B.334 — Placement out of state. Chapter 419B (Chapter 419B), 2025 Editi
 
 ## Full text
 
-419B.334 Placement out of state. When the court determines it would be in the best interest and welfare of a ward, the court may, if there is an interstate compact or agreement or an informal arrangement with another state permitting the ward to reside in another state while under protective supervision, or to be placed in an institution or with an agency in another state, place the ward under protective supervision in such other state. [1993 c.33 §107; 2003 c.396 §56] 
+419B.334 Placement out of state. When the court determines it would be in the best interest and welfare of a ward, the court may, if there is an interstate compact or agreement or an informal arrangement with another state permitting the ward to reside in another state while under protective supervision, or to be placed in an institution or with an agency in another state, place the ward under protective supervision in such other state. [1993 c.33 §107; 2003 c.396 §56]
 
 ## Provenance & change history
 

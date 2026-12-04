@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 58.134 — Application for authority to transact business. Chapter 58 (Profe
 
 (1) The professional service or services to be rendered in this state through the foreign professional corporation; and
 
-(2) Any other business purposes permitted under ORS 58.076. [1987 c.94 §21; 1993 c.235 §7; 1999 c.486 §2] 
+(2) Any other business purposes permitted under ORS 58.076. [1987 c.94 §21; 1993 c.235 §7; 1999 c.486 §2]
 
 ## Provenance & change history
 

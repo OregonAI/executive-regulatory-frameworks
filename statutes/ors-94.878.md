@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,7 +53,7 @@ ORS 94.878 — Duties of escrow agent. Chapter 94 (Real Property Development), 2
 
 (1) May invest the escrowed funds in securities of the federal government or any agency thereof or in savings or time deposits in institutions insured by an agency of the federal government according to the terms of the agreement between the escrow agent and the developer.
 
-(2) Shall maintain separate books and records for each timeshare plan in accordance with generally accepted accounting methods. [1983 c.530 §36] 
+(2) Shall maintain separate books and records for each timeshare plan in accordance with generally accepted accounting methods. [1983 c.530 §36]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,13 @@ ORS 646A.325 — Repurchase of motor vehicle by manufacturer; notice to dealer; 
 
 ## Full text
 
-646A.325 Repurchase of motor vehicle by manufacturer; notice to dealer; contents of notice; notice to prospective buyer.
+646A.325 Repurchase of motor vehicle by manufacturer; notice to dealer; contents of notice; notice to prospective buyer. (1) The manufacturer of a motor vehicle who repurchases the vehicle for any reason shall inform any vehicle dealer to whom the manufacturer subsequently delivers the vehicle for resale that the vehicle has been repurchased by the manufacturer. If the reason for the repurchase was failure or inability to conform the vehicle to express warranties under the provisions of ORS 646A.400 to 646A.418 or any similar law of another jurisdiction, the manufacturer shall also inform the dealer of that fact.
 
-(1) The manufacturer of a motor vehicle who repurchases the vehicle for any reason shall inform any vehicle dealer to whom the manufacturer subsequently delivers the vehicle for resale that the vehicle has been repurchased by the manufacturer. If the reason for the repurchase was failure or inability to conform the vehicle to express warranties under the provisions of ORS 646A.400 to 646A.418 or any similar law of another jurisdiction, the manufacturer shall also inform the dealer of that fact.
+(2) A dealer who has been given information required by subsection (1) of this section shall give the information, in writing, to any prospective buyer of the vehicle.
 
-(2) A dealer who has been given information required by subsection
+(3) An owner of a motor vehicle who has been given information as required by subsection (1) or (2) of this section shall give the information, in writing, to any prospective buyer of the vehicle.
 
-(1) of this section shall give the information, in writing, to any prospective buyer of the vehicle.
-
-(3) An owner of a motor vehicle who has been given information as required by subsection
-
-(1) or
-
-(2) of this section shall give the information, in writing, to any prospective buyer of the vehicle.
-
-(4) As used in this section and ORS 646A.327, “motor vehicle” has the meaning given in ORS 646A.400. [Formerly 646.874] 
+(4) As used in this section and ORS 646A.327, “motor vehicle” has the meaning given in ORS 646A.400. [Formerly 646.874]
 
 ## Provenance & change history
 

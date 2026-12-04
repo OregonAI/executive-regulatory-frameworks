@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 97.650 — Limitations upon vested right of interment. Chapter 97 (Rights an
 
 ## Full text
 
-97.650 Limitations upon vested right of interment. No vested right of interment gives to any person the right to have the remains of the person interred in any interment space in which the remains of any deceased person having equal or prior vested right of interment have been interred; nor does it give any person the right to have the remains of more than one deceased person interred in a single interment space in violation of the rules and regulations of the cemetery in which the interment space is located. NONPROFIT CORPORATIONS 
+97.650 Limitations upon vested right of interment. No vested right of interment gives to any person the right to have the remains of the person interred in any interment space in which the remains of any deceased person having equal or prior vested right of interment have been interred; nor does it give any person the right to have the remains of more than one deceased person interred in a single interment space in violation of the rules and regulations of the cemetery in which the interment space is located.
+
+NONPROFIT CORPORATIONS
 
 ## Provenance & change history
 

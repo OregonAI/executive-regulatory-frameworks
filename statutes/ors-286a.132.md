@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,15 +49,29 @@ ORS 286A.132 — Debt-related advisory services. Chapter 286A (Chapter 286A), 20
 
 ## Full text
 
-286A.132 Debt-related advisory services.
+286A.132 Debt-related advisory services. (1) In addition to authority conferred by law other than this section, the State Treasurer or, with the approval of the State Treasurer, a related agency may enter into an agreement with and retain the services of one or more:
 
-(1) In addition to authority conferred by law other than this section, the State Treasurer or, with the approval of the State Treasurer, a related agency may enter into an agreement with and retain the services of one or more: (a) Providers of investment advisory services or advisory services related to agreements for exchange of interest rates; (b) Providers of banking services; (c) Escrow agents; (d) Providers of fiscal or paying agent services; (e) Collateral custodians; (f) Providers of investment contracts; (g) Remarketing agents; or (h) Other bond-related or credit enhancement device-related agents or service professionals, or other persons with relevant expertise, to assist the State Treasurer or the related agency in the performance of the duties of the State Treasurer or the related agency under this chapter.
+(a) Providers of investment advisory services or advisory services related to agreements for exchange of interest rates;
+
+(b) Providers of banking services;
+
+(c) Escrow agents;
+
+(d) Providers of fiscal or paying agent services;
+
+(e) Collateral custodians;
+
+(f) Providers of investment contracts;
+
+(g) Remarketing agents; or
+
+(h) Other bond-related or credit enhancement device-related agents or service professionals, or other persons with relevant expertise, to assist the State Treasurer or the related agency in the performance of the duties of the State Treasurer or the related agency under this chapter.
 
 (2) The related agency shall pay the expenses incurred in providing the services described in this section unless the related agency requires a recipient of bond sale proceeds to pay the expenses.
 
 (3) The Public Contracting Code does not apply to an agreement entered into under this section.
 
-(4) When the Oregon Constitution or a law of this state authorizes bond proceeds to be spent for a particular purpose, the authorization also includes authorization to spend bond proceeds for bond counsel, attorney, consultant, fiscal or paying agent, trustee or other professional fees and other expenses incurred by the related agency or the State Treasurer to authorize, issue, administer and repay the bonds, including fees payable to the State Treasurer. [2007 c.783 §21] 
+(4) When the Oregon Constitution or a law of this state authorizes bond proceeds to be spent for a particular purpose, the authorization also includes authorization to spend bond proceeds for bond counsel, attorney, consultant, fiscal or paying agent, trustee or other professional fees and other expenses incurred by the related agency or the State Treasurer to authorize, issue, administer and repay the bonds, including fees payable to the State Treasurer. [2007 c.783 §21]
 
 ## Provenance & change history
 

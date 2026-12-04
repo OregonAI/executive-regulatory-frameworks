@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 73.0306 — Claims to an instrument. Chapter 73 (Negotiable Instruments), 20
 
 ## Full text
 
-73.0306 Claims to an instrument. A person taking an instrument, other than a person having rights of a holder in due course, is subject to a claim of a property or possessory right in the instrument or its proceeds, including a claim to rescind a negotiation and to recover the instrument or its proceeds. A person having rights of a holder in due course takes free of the claim to the instrument. [1993 c.545 §35] 
+73.0306 Claims to an instrument. A person taking an instrument, other than a person having rights of a holder in due course, is subject to a claim of a property or possessory right in the instrument or its proceeds, including a claim to rescind a negotiation and to recover the instrument or its proceeds. A person having rights of a holder in due course takes free of the claim to the instrument. [1993 c.545 §35]
 
 ## Provenance & change history
 

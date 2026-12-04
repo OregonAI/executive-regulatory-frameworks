@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,23 @@ ORS 419A.102 — Access to confidential information by boards; procedure. Chapte
 
 ## Full text
 
-419A.102 Access to confidential information by boards; procedure.
+419A.102 Access to confidential information by boards; procedure. (1) Notwithstanding the provisions of ORS 40.225 to 40.275, 412.074, 419B.035, 419B.045, 419B.440, 419B.443, 419B.446, 419B.449, 419B.452 and 419B.460, each local citizen review board shall have access to:
 
-(1) Notwithstanding the provisions of ORS 40.225 to 40.275, 412.074, 419B.035, 419B.045, 419B.440, 419B.443, 419B.446, 419B.449, 419B.452 and 419B.460, each local citizen review board shall have access to: (a) Any records of the court which are pertinent to the case; and (b) Any records of the Department of Human Services that would be admissible in a permanency hearing conducted under ORS 419B.470, 419B.473 and 419B.476, including school records and reports of private service providers contained in the records of the department or other agency.
+(a) Any records of the court which are pertinent to the case; and
 
-(2) All requested records not already before the local citizen review board shall be submitted by the department within five working days after receipt of the request. The following provisions apply: (a) Copies may be sent in lieu of originals. (b) Except as otherwise provided in this paragraph, the local citizen review boards and the staff provided for the boards must return all records and copies received from the department to the department within seven working days after completion of the review. The staff of a local citizen review board may retain a reference copy of case materials used by the local citizen review board to make its recommendation if the following apply: (A) The material is necessary for the ongoing work of the board with regard to the particular case or to work of the board; and (B) The confidentiality of the material is continued and protected in the same manner as other materials received from the department. Materials thus retained by the local boards are exempt from disclosure under the public records law.
+(b) Any records of the Department of Human Services that would be admissible in a permanency hearing conducted under ORS 419B.470, 419B.473 and 419B.476, including school records and reports of private service providers contained in the records of the department or other agency.
 
-(3) If a local citizen review board is denied access to requested records, it may request a court hearing. The court may require the organization in possession of the records to show cause why the records should not be made available as provided by this section. [1993 c.33 §28; 1993 c.546 §91; 1999 c.859 §17] 
+(2) All requested records not already before the local citizen review board shall be submitted by the department within five working days after receipt of the request. The following provisions apply:
+
+(a) Copies may be sent in lieu of originals.
+
+(b) Except as otherwise provided in this paragraph, the local citizen review boards and the staff provided for the boards must return all records and copies received from the department to the department within seven working days after completion of the review. The staff of a local citizen review board may retain a reference copy of case materials used by the local citizen review board to make its recommendation if the following apply:
+
+(A) The material is necessary for the ongoing work of the board with regard to the particular case or to work of the board; and
+
+(B) The confidentiality of the material is continued and protected in the same manner as other materials received from the department. Materials thus retained by the local boards are exempt from disclosure under the public records law.
+
+(3) If a local citizen review board is denied access to requested records, it may request a court hearing. The court may require the organization in possession of the records to show cause why the records should not be made available as provided by this section. [1993 c.33 §28; 1993 c.546 §91; 1999 c.859 §17]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 646A.450 — Rules; investigative powers of department. Chapter 646A (Chapte
 
 ## Full text
 
-646A.450 Rules; investigative powers of department.
+646A.450 Rules; investigative powers of department. (1) The Director of the Department of Consumer and Business Services may adopt rules to implement and enforce ORS 646A.430 to 646A.450.
 
-(1) The Director of the Department of Consumer and Business Services may adopt rules to implement and enforce ORS 646A.430 to 646A.450.
-
-(2) The director may investigate warrantors or other persons as reasonably necessary to enforce ORS 646A.430 to 646A.450 and to protect consumers in this state. [2007 c.685 §11] 
+(2) The director may investigate warrantors or other persons as reasonably necessary to enforce ORS 646A.430 to 646A.450 and to protect consumers in this state. [2007 c.685 §11]
 
 ## Provenance & change history
 

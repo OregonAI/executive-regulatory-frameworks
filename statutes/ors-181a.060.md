@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 181A.060 — Appointment of employees of department as special state police 
 
 ## Full text
 
-181A.060 Appointment of employees of department as special state police officers.
+181A.060 Appointment of employees of department as special state police officers. (1) Notwithstanding ORS 181A.055, the Superintendent of State Police may appoint employees of the Department of Corrections as special state police officers if the superintendent deems it necessary or advisable to assist the Department of Corrections in the discharge of the Department of Corrections’ transport functions and duties. To be eligible for appointment under this subsection, an employee must be currently certified as a corrections officer under ORS 181A.355 to 181A.689. The superintendent and the Department of Corrections shall enter into an intergovernmental agreement that specifies the terms, conditions and duration of appointments made under this subsection.
 
-(1) Notwithstanding ORS 181A.055, the Superintendent of State Police may appoint employees of the Department of Corrections as special state police officers if the superintendent deems it necessary or advisable to assist the Department of Corrections in the discharge of the Department of Corrections’ transport functions and duties. To be eligible for appointment under this subsection, an employee must be currently certified as a corrections officer under ORS 181A.355 to 181A.689. The superintendent and the Department of Corrections shall enter into an intergovernmental agreement that specifies the terms, conditions and duration of appointments made under this subsection.
+(2) A person appointed as a special state police officer under subsection (1) of this section may not receive any separate or additional compensation from the Department of State Police for performance of the person’s duties. [Formerly 181.263; 2017 c.188 §1]
 
-(2) A person appointed as a special state police officer under subsection
-
-(1) of this section may not receive any separate or additional compensation from the Department of State Police for performance of the person’s duties. [Formerly 181.263; 2017 c.188 §1] Note: 181A.060 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 181A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+Note: 181A.060 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 181A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

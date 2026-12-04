@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 459A.775 — “State agency” defined. Chapter 459A (Chapter 459A), 2025 E
 
 ## Full text
 
-459A.775 “State agency” defined. As used in ORS 459A.775 to 459A.785, “state agency” means any state officer, department, board, commission or court created by the Constitution or statutes of this state, including the Legislative Assembly, its committees, officers and employees. [Formerly 468.967] Note: 459A.775 to 459A.785 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 459A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+459A.775 “State agency” defined. As used in ORS 459A.775 to 459A.785, “state agency” means any state officer, department, board, commission or court created by the Constitution or statutes of this state, including the Legislative Assembly, its committees, officers and employees. [Formerly 468.967]
+
+Note: 459A.775 to 459A.785 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 459A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

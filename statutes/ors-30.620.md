@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.620 — Duty of district attorney. Chapter 30 (Actions and Suits in Parti
 
 ## Full text
 
-30.620 Duty of district attorney. When directed by the Governor, as prescribed in ORS 30.570, it shall be the duty of the district attorney to commence the action therein provided for accordingly. In all other actions provided for in ORS 30.510 to 30.640 it shall be the duty of the proper district attorney to commence such action, upon leave given where leave is required, in every case of public interest, whenever the district attorney has reason to believe that a cause of action exists and can be proven, and also for like reasons in every case of private interest only in which satisfactory security is given to the state to indemnify it against the costs and expenses that may be incurred thereby. 
+30.620 Duty of district attorney. When directed by the Governor, as prescribed in ORS 30.570, it shall be the duty of the district attorney to commence the action therein provided for accordingly. In all other actions provided for in ORS 30.510 to 30.640 it shall be the duty of the proper district attorney to commence such action, upon leave given where leave is required, in every case of public interest, whenever the district attorney has reason to believe that a cause of action exists and can be proven, and also for like reasons in every case of private interest only in which satisfactory security is given to the state to indemnify it against the costs and expenses that may be incurred thereby.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 468B.090 — Permit authorized for discharge of shrimp and crab processing b
 
 ## Full text
 
-468B.090 Permit authorized for discharge of shrimp and crab processing by-products; conditions.
+468B.090 Permit authorized for discharge of shrimp and crab processing by-products; conditions. (1) The Department of Environmental Quality may issue a permit to discharge shrimp and crab processing by-products into the waters of an Oregon estuary under ORS 468B.050 or 468B.053 for the purpose of enhancing aquatic life production. The permit shall impose the following conditions:
 
-(1) The Department of Environmental Quality may issue a permit to discharge shrimp and crab processing by-products into the waters of an Oregon estuary under ORS 468B.050 or 468B.053 for the purpose of enhancing aquatic life production. The permit shall impose the following conditions: (a) No toxic substances shall be present in the by-products discharged. (b) The oxygen content of the estuarine waters shall not be reduced. (c) The discharge shall not create a public nuisance. (d) Other beneficial uses of the estuary shall not be adversely affected.
+(a) No toxic substances shall be present in the by-products discharged.
 
-(2) The department shall consult the State Department of Fish and Wildlife and obtain its approval before issuing a permit under this section. [Formerly 468.777; 1997 c.286 §7] 
+(b) The oxygen content of the estuarine waters shall not be reduced.
+
+(c) The discharge shall not create a public nuisance.
+
+(d) Other beneficial uses of the estuary shall not be adversely affected.
+
+(2) The department shall consult the State Department of Fish and Wildlife and obtain its approval before issuing a permit under this section. [Formerly 468.777; 1997 c.286 §7]
 
 ## Provenance & change history
 

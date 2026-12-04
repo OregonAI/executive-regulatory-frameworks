@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,11 @@ ORS 30.274 — Direct appeal of constitutionality of limitations. Chapter 30 (Ac
 
 ## Full text
 
-30.274 Direct appeal of constitutionality of limitations.
+30.274 Direct appeal of constitutionality of limitations. (1) At the request of any party to an action under ORS 30.260 to 30.300, the court shall enter a limited judgment that is limited to the issue of the application of the limitations imposed by ORS 30.271, 30.272 or 30.273. A limited judgment may be entered under this section only after:
 
-(1) At the request of any party to an action under ORS 30.260 to 30.300, the court shall enter a limited judgment that is limited to the issue of the application of the limitations imposed by ORS 30.271, 30.272 or 30.273. A limited judgment may be entered under this section only after: (a) The parties have stipulated to the total damages in the action; or (b) The finder of fact has decided the total damages in the action.
+(a) The parties have stipulated to the total damages in the action; or
+
+(b) The finder of fact has decided the total damages in the action.
 
 (2) If a limited judgment is entered under this section, the court may not enter a general judgment until an appellate judgment on any appeal of the limited judgment has been entered.
 
@@ -58,7 +60,9 @@ ORS 30.274 — Direct appeal of constitutionality of limitations. Chapter 30 (Ac
 
 (4) An appeal filed under this section may not raise any issue relating to the case other than the application of a limitation imposed under ORS 30.271, 30.272 or 30.273.
 
-(5) If a limited judgment is not requested under this section, a party may seek judicial review of the imposition of any of the limitations under ORS 30.271, 30.272 or 30.273 in an appeal from the general judgment in the action. [2009 c.67 §6] Note: See note under 30.269. 
+(5) If a limited judgment is not requested under this section, a party may seek judicial review of the imposition of any of the limitations under ORS 30.271, 30.272 or 30.273 in an appeal from the general judgment in the action. [2009 c.67 §6]
+
+Note: See note under 30.269.
 
 ## Provenance & change history
 

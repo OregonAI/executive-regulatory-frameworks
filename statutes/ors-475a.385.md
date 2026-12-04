@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,11 @@ ORS 475A.385 — Authority to inspect books and premises; notice. Chapter 475A (
 
 ## Full text
 
-475A.385 Authority to inspect books and premises; notice.
-
-(1) The Oregon Health Authority may, after 72 hours’ notice, make an examination of the books of a licensee for the purpose of determining compliance with ORS 475A.210 to 475A.722 and rules adopted under ORS 475A.210 to 475A.722.
+475A.385 Authority to inspect books and premises; notice. (1) The Oregon Health Authority may, after 72 hours’ notice, make an examination of the books of a licensee for the purpose of determining compliance with ORS 475A.210 to 475A.722 and rules adopted under ORS 475A.210 to 475A.722.
 
 (2) The authority may at any time make an examination of a premises for which a license has been issued under ORS 475A.210 to 475A.722 for the purpose of determining compliance with ORS 475A.210 to 475A.722 and rules adopted under ORS 475A.210 to 475A.722.
 
-(3) The authority may not require the books of a licensee to be maintained on a premises of the licensee. [2021 c.1 §42] 
+(3) The authority may not require the books of a licensee to be maintained on a premises of the licensee. [2021 c.1 §42]
 
 ## Provenance & change history
 

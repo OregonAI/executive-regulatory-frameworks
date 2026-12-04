@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 8.155 — Bailiffs of higher courts. Chapter 8 (Court Officers and District 
 
 ## Full text
 
-8.155 Bailiffs of higher courts.
+8.155 Bailiffs of higher courts. (1) Bailiffs for the Supreme Court and the Court of Appeals shall be appointed under a personnel plan established by the Chief Justice of the Supreme Court. The bailiffs shall be executive officers of the respective courts.
 
-(1) Bailiffs for the Supreme Court and the Court of Appeals shall be appointed under a personnel plan established by the Chief Justice of the Supreme Court. The bailiffs shall be executive officers of the respective courts.
-
-(2) Process in cases of original jurisdiction in the Supreme Court may be executed by the bailiff or any sheriff of the state as directed by the court. [Formerly 8.010] 
+(2) Process in cases of original jurisdiction in the Supreme Court may be executed by the bailiff or any sheriff of the state as directed by the court. [Formerly 8.010]
 
 ## Provenance & change history
 

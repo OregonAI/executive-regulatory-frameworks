@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 279C.550 — “Retainage” defined. Chapter 279C (Public Contracting - Pub
 
 ## Full text
 
-279C.550 “Retainage” defined. As used in ORS 279C.550 to 279C.570, “retainage” means the difference between the amount earned by a contractor on a public improvement contract and the amount paid on the contract by the contracting agency. [2003 c.794 §146; 2005 c.103 §32] 
+279C.550 “Retainage” defined. As used in ORS 279C.550 to 279C.570, “retainage” means the difference between the amount earned by a contractor on a public improvement contract and the amount paid on the contract by the contracting agency. [2003 c.794 §146; 2005 c.103 §32]
 
 ## Provenance & change history
 

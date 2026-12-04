@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 70.060 — Authority of partner to do business with limited partnership. Cha
 
 ## Full text
 
-70.060 Authority of partner to do business with limited partnership. Except as provided in the partnership agreement, a partner may lend money to and transact other business with the limited partnership and, subject to other applicable law, has the same rights and obligations with respect thereto as a person who is not a partner. [1985 c.677 §8] 
+70.060 Authority of partner to do business with limited partnership. Except as provided in the partnership agreement, a partner may lend money to and transact other business with the limited partnership and, subject to other applicable law, has the same rights and obligations with respect thereto as a person who is not a partner. [1985 c.677 §8]
 
 ## Provenance & change history
 

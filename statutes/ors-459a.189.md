@@ -23,7 +23,7 @@ enacted: 2022
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,11 @@ ORS 459A.189 — Rules. Chapter 459A (Reuse and Recycling), 2025 Edition.
 
 ## Full text
 
-459A.189 Rules. The Environmental Quality Commission may adopt rules as necessary to implement ORS 459A.150 to 459A.189. [2022 c.102 §14] Note: See note under 459A.150. DRUG TAKE-BACK PROGRAM 
+459A.189 Rules. The Environmental Quality Commission may adopt rules as necessary to implement ORS 459A.150 to 459A.189. [2022 c.102 §14]
+
+Note: See note under 459A.150.
+
+DRUG TAKE-BACK PROGRAM
 
 ## Provenance & change history
 

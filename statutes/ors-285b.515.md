@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,11 @@ ORS 285B.515 — “Primary sponsor” and “project sponsor” defined. Chapte
 
 ## Full text
 
-285B.515 “Primary sponsor” and “project sponsor” defined. As used in ORS 285B.500 to 285B.512 and section 9, chapter 644, Oregon Laws 1997, “primary sponsor” or “project sponsor” means a city, county, agency or person who acts as a financial contributor to a project listed in ORS 285B.503, as determined by the Oregon Infrastructure Finance Authority in a grant agreement under ORS 285B.506. [1997 c.644 §13; 2009 c.830 §113] Note: See note under 285B.500. LOTTERY BONDS FOR INFRASTRUCTURE PROJECTS 
+285B.515 “Primary sponsor” and “project sponsor” defined. As used in ORS 285B.500 to 285B.512 and section 9, chapter 644, Oregon Laws 1997, “primary sponsor” or “project sponsor” means a city, county, agency or person who acts as a financial contributor to a project listed in ORS 285B.503, as determined by the Oregon Infrastructure Finance Authority in a grant agreement under ORS 285B.506. [1997 c.644 §13; 2009 c.830 §113]
+
+Note: See note under 285B.500.
+
+LOTTERY BONDS FOR INFRASTRUCTURE PROJECTS
 
 ## Provenance & change history
 

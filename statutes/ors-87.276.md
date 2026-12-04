@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 87.276 — Evidence admissible; issuance of show cause order. Chapter 87 (St
 
 ## Full text
 
-87.276 Evidence admissible; issuance of show cause order.
+87.276 Evidence admissible; issuance of show cause order. (1) The court shall consider the petition filed under ORS 87.272 and may consider other evidence, including, but not limited to, an affidavit, deposition, exhibit or oral testimony.
 
-(1) The court shall consider the petition filed under ORS 87.272 and may consider other evidence, including, but not limited to, an affidavit, deposition, exhibit or oral testimony.
-
-(2) If from the petition or other evidence, if any, the court finds that a notice of claim of lien has been filed and that there is probable cause for sustaining the validity of the lien claim, the court shall issue a show cause order as provided in ORS 87.288. The finding under this subsection is subject to dissolution upon hearing. [1975 c.648 §28] 
+(2) If from the petition or other evidence, if any, the court finds that a notice of claim of lien has been filed and that there is probable cause for sustaining the validity of the lien claim, the court shall issue a show cause order as provided in ORS 87.288. The finding under this subsection is subject to dissolution upon hearing. [1975 c.648 §28]
 
 ## Provenance & change history
 

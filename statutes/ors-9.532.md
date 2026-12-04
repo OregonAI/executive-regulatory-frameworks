@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.532 — State professional responsibility board. Chapter 9 (Oregon State B
 
 ## Full text
 
-9.532 State professional responsibility board. The Supreme Court shall appoint a state professional responsibility board to institute disciplinary proceedings of the Oregon State Bar against licensees of the bar, as provided in the bar bylaws and the rules of the Supreme Court. [1983 c.618 §4; 2017 c.524 §1; 2025 c.32 §31] 
+9.532 State professional responsibility board. The Supreme Court shall appoint a state professional responsibility board to institute disciplinary proceedings of the Oregon State Bar against licensees of the bar, as provided in the bar bylaws and the rules of the Supreme Court. [1983 c.618 §4; 2017 c.524 §1; 2025 c.32 §31]
 
 ## Provenance & change history
 

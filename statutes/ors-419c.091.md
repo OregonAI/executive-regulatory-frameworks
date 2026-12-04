@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 419C.091 — Custody not arrest. Chapter 419C (Chapter 419C), 2025 Edition.
 
 ## Full text
 
-419C.091 Custody not arrest.
+419C.091 Custody not arrest. (1) Custody under ORS 419C.080 and 419C.088 shall not be deemed an arrest so far as the youth is concerned. All peace officers shall keep a record of youths taken into custody and shall promptly notify the juvenile court or counselor of all youths taken into custody.
 
-(1) Custody under ORS 419C.080 and 419C.088 shall not be deemed an arrest so far as the youth is concerned. All peace officers shall keep a record of youths taken into custody and shall promptly notify the juvenile court or counselor of all youths taken into custody.
-
-(2) A peace officer taking a youth into custody has all the privileges and immunities of a peace officer making an arrest. [1993 c.33 §161; 1993 c.546 §61; 1997 c.727 §3] 
+(2) A peace officer taking a youth into custody has all the privileges and immunities of a peace officer making an arrest. [1993 c.33 §161; 1993 c.546 §61; 1997 c.727 §3]
 
 ## Provenance & change history
 

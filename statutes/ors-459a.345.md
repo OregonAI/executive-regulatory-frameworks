@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 459A.345 — Rules. Chapter 459A (Chapter 459A), 2025 Edition.
 
 ## Full text
 
-459A.345 Rules. The Environmental Quality Commission may adopt rules as necessary to implement ORS 459A.305 to 459A.355. [2007 c.302 §11] Note: See note under 459A.300. 
+459A.345 Rules. The Environmental Quality Commission may adopt rules as necessary to implement ORS 459A.305 to 459A.355. [2007 c.302 §11]
+
+Note: See note under 459A.300.
 
 ## Provenance & change history
 

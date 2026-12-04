@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,15 +56,15 @@ ORS 468A.810 — Certification of approved retrofit technologies; rules. Chapter
 
 ## Full text
 
-468A.810 Certification of approved retrofit technologies; rules.
+468A.810 Certification of approved retrofit technologies; rules. (1) The Environmental Quality Commission shall adopt by rule criteria for certification of approved retrofit technologies for the retrofit of a diesel engine that powers a medium-duty truck or a heavy-duty truck. In determining the criteria and approved retrofit technologies, the commission shall consider:
 
-(1) The Environmental Quality Commission shall adopt by rule criteria for certification of approved retrofit technologies for the retrofit of a diesel engine that powers a medium-duty truck or a heavy-duty truck. In determining the criteria and approved retrofit technologies, the commission shall consider: (a) Regulations adopted by the State of California for reducing diesel engine emissions from in-use medium-duty trucks and heavy-duty trucks; and (b) The list of technologies approved as qualifying retrofits included in the standards established by the commission under ORS 468A.799.
+(a) Regulations adopted by the State of California for reducing diesel engine emissions from in-use medium-duty trucks and heavy-duty trucks; and
 
-(2) The commission shall prescribe by rule the manner for issuing certification that a diesel engine has been retrofitted with approved retrofit technology in compliance with the criteria adopted by rule under subsection
+(b) The list of technologies approved as qualifying retrofits included in the standards established by the commission under ORS 468A.799.
 
-(1) of this section.
+(2) The commission shall prescribe by rule the manner for issuing certification that a diesel engine has been retrofitted with approved retrofit technology in compliance with the criteria adopted by rule under subsection (1) of this section.
 
-(3) When proof of certification that a diesel engine has been retrofitted with approved retrofit technology is required under ORS 803.591, the proof may be provided by any means that the Department of Transportation and the commission determine by joint rulemaking or by interagency agreement to be satisfactory. Proof of certification may include, but need not be limited to, a certificate of compliance. [2019 c.645 §7] 
+(3) When proof of certification that a diesel engine has been retrofitted with approved retrofit technology is required under ORS 803.591, the proof may be provided by any means that the Department of Transportation and the commission determine by joint rulemaking or by interagency agreement to be satisfactory. Proof of certification may include, but need not be limited to, a certificate of compliance. [2019 c.645 §7]
 
 ## Provenance & change history
 

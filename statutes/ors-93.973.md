@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 93.973 — URPTDA 15. Liability for creditor claims and statutory allowances
 
 ## Full text
 
-93.973 URPTDA 15. Liability for creditor claims and statutory allowances.
+93.973 URPTDA 15. Liability for creditor claims and statutory allowances. (1) A transferor’s estate may enforce a liability against property transferred at the death of the transferor by a transfer on death deed to the extent that the probate estate of the transferor is insufficient to satisfy:
 
-(1) A transferor’s estate may enforce a liability against property transferred at the death of the transferor by a transfer on death deed to the extent that the probate estate of the transferor is insufficient to satisfy: (a) A claim allowed or established by summary determination or separate action under ORS 114.505 to 114.560 or under ORS chapter 115 against the probate estate; or (b) A statutory allowance to a surviving spouse or child under ORS 114.015.
+(a) A claim allowed or established by summary determination or separate action under ORS 114.505 to 114.560 or under ORS chapter 115 against the probate estate; or
+
+(b) A statutory allowance to a surviving spouse or child under ORS 114.015.
 
 (2) If the same transferor transfers multiple properties by one or more transfer on death deeds, the liability under this section is apportioned among the transferred properties in proportion to the net value of each transferred property at the transferor’s death.
 
-(3) A proceeding must be commenced not later than 18 months after the transferor’s death to enforce the liability under this section. [2011 c.212 §15] Note: See note under 93.948. 
+(3) A proceeding must be commenced not later than 18 months after the transferor’s death to enforce the liability under this section. [2011 c.212 §15]
+
+Note: See note under 93.948.
 
 ## Provenance & change history
 

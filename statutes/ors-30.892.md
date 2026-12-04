@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 30.892 — Liability of donors and distributors of general merchandise and h
 
 ## Full text
 
-30.892 Liability of donors and distributors of general merchandise and household items.
-
-(1) Notwithstanding any other provision of law, the good-faith donor of any general merchandise or household item, apparently fit for use to a bona fide charitable or nonprofit organization for distribution without charge or on a fee scale reflecting ability to pay, or only requiring a shared maintenance contribution, shall not be subject to criminal penalty or civil damages arising from the condition of the general merchandise or household item, unless an injury is caused by the gross negligence, recklessness or intentional conduct of the donor.
+30.892 Liability of donors and distributors of general merchandise and household items. (1) Notwithstanding any other provision of law, the good-faith donor of any general merchandise or household item, apparently fit for use to a bona fide charitable or nonprofit organization for distribution without charge or on a fee scale reflecting ability to pay, or only requiring a shared maintenance contribution, shall not be subject to criminal penalty or civil damages arising from the condition of the general merchandise or household item, unless an injury is caused by the gross negligence, recklessness or intentional conduct of the donor.
 
 (2) The immunity from civil liability and criminal penalty provided by this section applies regardless of compliance with any laws, rules or ordinances regulating the packaging or labeling of general merchandise or household items, and regardless of compliance with any laws, rules or ordinances regulating the storage or handling of the general merchandise or household items by the donee after the donation.
 
@@ -58,7 +56,19 @@ ORS 30.892 — Liability of donors and distributors of general merchandise and h
 
 (4) This section applies to the good-faith donation of general merchandise or household items not readily marketable due to appearance, grade, surplus or considerations other than safety but does not restrict the authority of any appropriate agency to regulate or ban the use of such general merchandise or household items. The immunity from civil liability and criminal penalty provided by this section shall not apply if the general merchandise or household item is resold by either the donee or any other person. This section does not affect the liability of a manufacturer for products that are subject to a current or future safety recall whether such recall is initiated by the manufacturer or at the request of the state or federal government, nor shall this section affect the liability of a manufacturer under ORS 30.900 to 30.920.
 
-(5) As used in this section: (a) “Donor” includes all of the following, without regard to who is the owner of the general merchandise or household item at the time of the donation: (A) A general merchandiser; (B) A retail establishment; (C) A wholesaler; and (D) A manufacturer. (b) “General merchandise or household item” means any item sold as general merchandise for household use, including but not limited to items sold in the following categories: Toiletries, cosmetics, domestics, electronics, sporting goods, clothing, toys, small appliances, personal care appliances, housewares, household chemicals, hardware, paint, sundries, plumbing, garden supplies, automotive, school supplies, pet food, pet supplies, over-the-counter drugs or vitamins, or other items of merchandise commonly sold in a retail or general merchandising establishment. [1989 c.1012 §2] 
+(5) As used in this section:
+
+(a) “Donor” includes all of the following, without regard to who is the owner of the general merchandise or household item at the time of the donation:
+
+(A) A general merchandiser;
+
+(B) A retail establishment;
+
+(C) A wholesaler; and
+
+(D) A manufacturer.
+
+(b) “General merchandise or household item” means any item sold as general merchandise for household use, including but not limited to items sold in the following categories: Toiletries, cosmetics, domestics, electronics, sporting goods, clothing, toys, small appliances, personal care appliances, housewares, household chemicals, hardware, paint, sundries, plumbing, garden supplies, automotive, school supplies, pet food, pet supplies, over-the-counter drugs or vitamins, or other items of merchandise commonly sold in a retail or general merchandising establishment. [1989 c.1012 §2]
 
 ## Provenance & change history
 

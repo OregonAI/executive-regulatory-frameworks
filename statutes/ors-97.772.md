@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 97.772 — Definition of “historic cemetery”. Chapter 97 (Rights and Dut
 
 ## Full text
 
-97.772 Definition of “historic cemetery.” For purposes of ORS 97.772 to 97.784, “historic cemetery” means any burial place that contains the remains of one or more persons who died before the date that is 75 years before the current date. [1999 c.731 §1; 2003 c.173 §1; 2021 c.22 §1] Note: 97.772 to 97.784 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 97 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+97.772 Definition of “historic cemetery.” For purposes of ORS 97.772 to 97.784, “historic cemetery” means any burial place that contains the remains of one or more persons who died before the date that is 75 years before the current date. [1999 c.731 §1; 2003 c.173 §1; 2021 c.22 §1]
+
+Note: 97.772 to 97.784 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 97 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 78.2070 — Rights of issuer with respect to registered owners. Chapter 78 (
 
 ## Full text
 
-78.2070 Rights of issuer with respect to registered owners.
+78.2070 Rights of issuer with respect to registered owners. (1) Before due presentment for registration of transfer of a certificated security in registered form or of an instruction requesting registration of transfer of an uncertificated security, the issuer or indenture trustee may treat the registered owner as the person exclusively entitled to vote, receive notifications and otherwise exercise all the rights and powers of an owner.
 
-(1) Before due presentment for registration of transfer of a certificated security in registered form or of an instruction requesting registration of transfer of an uncertificated security, the issuer or indenture trustee may treat the registered owner as the person exclusively entitled to vote, receive notifications and otherwise exercise all the rights and powers of an owner.
-
-(2) This chapter does not affect the liability of the registered owner of a security for a call, assessment, or the like. [1961 c.726 §78.2070; 1985 c.676 §78.2070; 1995 c.328 §23] 
+(2) This chapter does not affect the liability of the registered owner of a security for a call, assessment, or the like. [1961 c.726 §78.2070; 1985 c.676 §78.2070; 1995 c.328 §23]
 
 ## Provenance & change history
 

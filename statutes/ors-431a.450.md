@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,15 @@ ORS 431A.450 — Automated external defibrillators required at health clubs; exc
 
 ## Full text
 
-431A.450 Automated external defibrillators required at health clubs; exception.
+431A.450 Automated external defibrillators required at health clubs; exception. (1) As used in this section, “health club” means an indoor facility:
 
-(1) As used in this section, “health club” means an indoor facility: (a) With the primary purpose of offering exercise or athletic activities that patrons or members may participate in for a fee; and (b) That typically has at the facility on a regular business day 50 or more persons who are employees, patrons or members participating in the exercise or athletic activities offered at the facility.
+(a) With the primary purpose of offering exercise or athletic activities that patrons or members may participate in for a fee; and
+
+(b) That typically has at the facility on a regular business day 50 or more persons who are employees, patrons or members participating in the exercise or athletic activities offered at the facility.
 
 (2) The owner of a health club shall have on the premises at all times at least one automated external defibrillator.
 
-(3) Subsection
-
-(2) of this section does not apply to a facility owned by a hotel as defined in ORS 699.005. [Formerly 431.680] 
+(3) Subsection (2) of this section does not apply to a facility owned by a hotel as defined in ORS 699.005. [Formerly 431.680]
 
 ## Provenance & change history
 

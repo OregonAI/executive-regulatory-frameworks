@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -57,7 +57,7 @@ ORS 475C.161 — Authority to require segregation of premises. Chapter 475C (Cha
 
 (2) For conducting activities related to processing marijuana into different types of cannabinoid products, cannabinoid concentrates or cannabinoid extracts, if the licensee is a marijuana processor that holds a license issued under ORS 475C.085 and that processes marijuana into any combination of different types of products, concentrates and extracts; or
 
-(3) For producing marijuana and processing marijuana as described in ORS 475C.089 if the licensee is a marijuana producer that holds a license issued under ORS 475C.065 and that processes marijuana as described in ORS 475C.089. [Formerly 475B.158] 
+(3) For producing marijuana and processing marijuana as described in ORS 475C.089 if the licensee is a marijuana producer that holds a license issued under ORS 475C.065 and that processes marijuana as described in ORS 475C.089. [Formerly 475B.158]
 
 ## Provenance & change history
 

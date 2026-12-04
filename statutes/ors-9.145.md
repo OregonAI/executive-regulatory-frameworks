@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.145 — Public members. Chapter 9 (Oregon State Bar; Attorneys; Law Librar
 
 ## Full text
 
-9.145 Public members. The board of governors shall appoint a public member delegate for each region in the State of Oregon established by ORS 9.025 (2)(a). A public member delegate shall serve a three-year term. A vacant public member delegate position shall be filled for the remainder of the term by a delegate appointed by the board of governors. The appointment of public member delegates shall be made by the board before the time set for the election of delegates under ORS 9.152. The term of a public member delegate shall commence on the same date that the term of an elected delegate commences. [1995 c.302 §10; 2001 c.297 §3; 2015 c.122 §3] 
+9.145 Public members. The board of governors shall appoint a public member delegate for each region in the State of Oregon established by ORS 9.025 (2)(a). A public member delegate shall serve a three-year term. A vacant public member delegate position shall be filled for the remainder of the term by a delegate appointed by the board of governors. The appointment of public member delegates shall be made by the board before the time set for the election of delegates under ORS 9.152. The term of a public member delegate shall commence on the same date that the term of an elected delegate commences. [1995 c.302 §10; 2001 c.297 §3; 2015 c.122 §3]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -73,25 +73,35 @@ ORS 475C.604 — Labeling requirements; rules. Chapter 475C (Chapter 475C), 2025
 
 ## Full text
 
-475C.604 Labeling requirements; rules.
+475C.604 Labeling requirements; rules. (1) As is necessary to protect the public health and safety, and in consultation with the Oregon Health Authority and the State Department of Agriculture, the Oregon Liquor and Cannabis Commission shall adopt rules establishing standards for the labeling of marijuana items and inhalant delivery systems that contain industrial hemp-derived vapor items, including but not limited to:
 
-(1) As is necessary to protect the public health and safety, and in consultation with the Oregon Health Authority and the State Department of Agriculture, the Oregon Liquor and Cannabis Commission shall adopt rules establishing standards for the labeling of marijuana items and inhalant delivery systems that contain industrial hemp-derived vapor items, including but not limited to: (a) Ensuring that usable marijuana, cannabinoid concentrates and extracts, cannabinoid edibles, other cannabinoid products and inhalant delivery systems that contain industrial hemp-derived vapor items have labeling that communicates: (A) Health and safety warnings; (B) If applicable, activation time; (C) Potency; (D) For cannabinoid products and cannabinoid concentrates and extracts, serving size and the number of servings included in a cannabinoid product or cannabinoid concentrate or extract package; and (E) Content of the marijuana item or inhalant delivery system that contains an industrial hemp-derived vapor item; and (b) Labeling that is in accordance with applicable state food labeling requirements for the same type of food product or potable liquid when the food product or potable liquid does not contain marijuana or cannabinoids.
+(a) Ensuring that usable marijuana, cannabinoid concentrates and extracts, cannabinoid edibles, other cannabinoid products and inhalant delivery systems that contain industrial hemp-derived vapor items have labeling that communicates:
 
-(2) In adopting rules under ORS 475C.770 to 475C.919, the authority shall require all usable marijuana, cannabinoid products and cannabinoid concentrates and extracts transferred by a medical marijuana dispensary registered under ORS 475C.833 to be labeled in accordance with subsection
+(A) Health and safety warnings;
 
-(1) of this section and rules adopted under subsection
+(B) If applicable, activation time;
 
-(1) of this section.
+(C) Potency;
 
-(3) In adopting rules under ORS 475C.005 to 475C.525, the commission shall require all usable marijuana, cannabinoid products and cannabinoid concentrates and extracts sold or transferred by a marijuana retailer that holds a license issued under ORS 475C.097 to be labeled in accordance with subsection
+(D) For cannabinoid products and cannabinoid concentrates and extracts, serving size and the number of servings included in a cannabinoid product or cannabinoid concentrate or extract package; and
 
-(1) of this section and rules adopted under subsection
+(E) Content of the marijuana item or inhalant delivery system that contains an industrial hemp-derived vapor item; and
 
-(1) of this section.
+(b) Labeling that is in accordance with applicable state food labeling requirements for the same type of food product or potable liquid when the food product or potable liquid does not contain marijuana or cannabinoids.
 
-(4) In adopting rules under subsection
+(2) In adopting rules under ORS 475C.770 to 475C.919, the authority shall require all usable marijuana, cannabinoid products and cannabinoid concentrates and extracts transferred by a medical marijuana dispensary registered under ORS 475C.833 to be labeled in accordance with subsection (1) of this section and rules adopted under subsection (1) of this section.
 
-(1) of this section, the commission: (a) May establish different labeling standards for different varieties of usable marijuana, for different types of cannabinoid products and cannabinoid concentrates and extracts and for inhalant delivery systems that contain industrial hemp-derived vapor items; (b) May establish different minimum labeling standards for persons registered under ORS 475C.770 to 475C.919 and persons licensed under ORS 475C.005 to 475C.525; (c) Shall consider the cost of a potential requirement and how that cost will affect the cost to the ultimate consumer of the marijuana item or inhalant delivery system that contains an industrial hemp-derived vapor item; and (d) May not adopt rules that are more restrictive than is reasonably necessary to protect the public health and safety. [Formerly 475B.605] 
+(3) In adopting rules under ORS 475C.005 to 475C.525, the commission shall require all usable marijuana, cannabinoid products and cannabinoid concentrates and extracts sold or transferred by a marijuana retailer that holds a license issued under ORS 475C.097 to be labeled in accordance with subsection (1) of this section and rules adopted under subsection (1) of this section.
+
+(4) In adopting rules under subsection (1) of this section, the commission:
+
+(a) May establish different labeling standards for different varieties of usable marijuana, for different types of cannabinoid products and cannabinoid concentrates and extracts and for inhalant delivery systems that contain industrial hemp-derived vapor items;
+
+(b) May establish different minimum labeling standards for persons registered under ORS 475C.770 to 475C.919 and persons licensed under ORS 475C.005 to 475C.525;
+
+(c) Shall consider the cost of a potential requirement and how that cost will affect the cost to the ultimate consumer of the marijuana item or inhalant delivery system that contains an industrial hemp-derived vapor item; and
+
+(d) May not adopt rules that are more restrictive than is reasonably necessary to protect the public health and safety. [Formerly 475B.605]
 
 ## Provenance & change history
 

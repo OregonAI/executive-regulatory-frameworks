@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -184,21 +184,19 @@ ORS 468A.050 — Classification of air contamination sources; registration and r
 
 ## Full text
 
-468A.050 Classification of air contamination sources; registration and reporting of sources; rules; fees.
+468A.050 Classification of air contamination sources; registration and reporting of sources; rules; fees. (1) By rule the Environmental Quality Commission may classify air contamination sources according to levels and types of emissions and other characteristics which cause or tend to cause or contribute to air pollution and may require registration or reporting or both for any such class or classes.
 
-(1) By rule the Environmental Quality Commission may classify air contamination sources according to levels and types of emissions and other characteristics which cause or tend to cause or contribute to air pollution and may require registration or reporting or both for any such class or classes.
+(2) Any person in control of an air contamination source of any class for which registration and reporting is required under subsection (1) of this section shall register with the Department of Environmental Quality and make reports containing such information as the commission by rule may require concerning location, size and height of air contaminant outlets, processes employed, fuels used and the amounts, nature and duration of air contaminant emissions and such other information as is relevant to air pollution.
 
-(2) Any person in control of an air contamination source of any class for which registration and reporting is required under subsection
+(3) By rule the commission may establish a schedule of fees for the registration of any class of air contamination sources classified pursuant to subsection (1) of this section for which a person is required to obtain a permit under ORS 468A.040 or 468A.155 but chooses instead to register if allowed by the commission by rule. The commission shall base the fees on the anticipated cost of developing and implementing programs related to the different classes, including but not limited to the cost of processing registrations, compliance inspections and enforcement. A registration must be accompanied by any fee specified by the commission by rule, and a subsequent annual registration fee is payable as prescribed by rule of the commission.
 
-(1) of this section shall register with the Department of Environmental Quality and make reports containing such information as the commission by rule may require concerning location, size and height of air contaminant outlets, processes employed, fuels used and the amounts, nature and duration of air contaminant emissions and such other information as is relevant to air pollution.
+(4)(a) By rule the commission may establish a schedule of fees for reporting of any class of air contamination sources classified pursuant to subsection (1) of this section for which a person is required to obtain permits under ORS 468A.040 or 468A.155 or is subject to the federal operating permit program pursuant to ORS 468A.310.
 
-(3) By rule the commission may establish a schedule of fees for the registration of any class of air contamination sources classified pursuant to subsection
+(b) Before establishing fees pursuant to this subsection, the commission shall consider the total fees for each class of sources subject to reporting under this subsection and for which permits are required under ORS 468A.040 or 468A.155 or the federal operating permit program under ORS 468A.315.
 
-(1) of this section for which a person is required to obtain a permit under ORS 468A.040 or 468A.155 but chooses instead to register if allowed by the commission by rule. The commission shall base the fees on the anticipated cost of developing and implementing programs related to the different classes, including but not limited to the cost of processing registrations, compliance inspections and enforcement. A registration must be accompanied by any fee specified by the commission by rule, and a subsequent annual registration fee is payable as prescribed by rule of the commission. (4)(a) By rule the commission may establish a schedule of fees for reporting of any class of air contamination sources classified pursuant to subsection
+(c) The commission shall limit the fees established under this subsection to the anticipated cost of developing and implementing reporting programs. Any fees collected under this subsection for any air contamination source issued a permit under ORS 468A.040 or 468A.155 or sources subject to the federal operating permit program under ORS 468A.310 must be collected as part of the fee for that specific permit.
 
-(1) of this section for which a person is required to obtain permits under ORS 468A.040 or 468A.155 or is subject to the federal operating permit program pursuant to ORS 468A.310. (b) Before establishing fees pursuant to this subsection, the commission shall consider the total fees for each class of sources subject to reporting under this subsection and for which permits are required under ORS 468A.040 or 468A.155 or the federal operating permit program under ORS 468A.315. (c) The commission shall limit the fees established under this subsection to the anticipated cost of developing and implementing reporting programs. Any fees collected under this subsection for any air contamination source issued a permit under ORS 468A.040 or 468A.155 or sources subject to the federal operating permit program under ORS 468A.310 must be collected as part of the fee for that specific permit.
-
-(5) Not more than once each calendar year, the commission may increase the fees established under this section. The amount of the annual increase may not exceed the anticipated increase in the cost of administering the reporting program or three percent, whichever is lower, unless a larger increase is provided for in the department’s legislatively approved budget. [Formerly 449.707 and then 468.320; 2009 c.389 §1; 2023 c.260 §7] 
+(5) Not more than once each calendar year, the commission may increase the fees established under this section. The amount of the annual increase may not exceed the anticipated increase in the cost of administering the reporting program or three percent, whichever is lower, unless a larger increase is provided for in the department’s legislatively approved budget. [Formerly 449.707 and then 468.320; 2009 c.389 §1; 2023 c.260 §7]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,23 @@ ORS 468A.175 — State aid. Chapter 468A (Chapter 468A), 2025 Edition.
 
 ## Full text
 
-468A.175 State aid.
+468A.175 State aid. (1) Subject to the availability of funds therefor:
 
-(1) Subject to the availability of funds therefor: (a) Any air quality control program conforming to the rules of the Environmental Quality Commission and operated by not more than one unit of local government shall be eligible for state aid in an amount not to exceed 30 percent of the locally funded annual operating cost thereof, not including any federal funds to which the program may be entitled. (b) Any air quality control program exercising functions operated by a regional authority shall be eligible for state aid in an amount not to exceed 50 percent of the locally funded annual operating cost thereof, not including any federal funds to which the program may be entitled.
+(a) Any air quality control program conforming to the rules of the Environmental Quality Commission and operated by not more than one unit of local government shall be eligible for state aid in an amount not to exceed 30 percent of the locally funded annual operating cost thereof, not including any federal funds to which the program may be entitled.
 
-(2) Applications for state funds shall be made to the commission and funds shall be made available under subsection
+(b) Any air quality control program exercising functions operated by a regional authority shall be eligible for state aid in an amount not to exceed 50 percent of the locally funded annual operating cost thereof, not including any federal funds to which the program may be entitled.
 
-(1) of this section according to the determination of the commission. In making its determination, the commission shall consider: (a) The adequacy and effectiveness of the air quality control program. (b) The geographic and demographic factors in the territory under the program. (c) The particular problems of the territory under the program.
+(2) Applications for state funds shall be made to the commission and funds shall be made available under subsection (1) of this section according to the determination of the commission. In making its determination, the commission shall consider:
+
+(a) The adequacy and effectiveness of the air quality control program.
+
+(b) The geographic and demographic factors in the territory under the program.
+
+(c) The particular problems of the territory under the program.
 
 (3) In order to qualify for any state aid and subject to the availability of funds therefor, the local government or the regional authority must submit all applications for federal financial assistance to the commission before submitting them to the federal government.
 
-(4) When certified by the commission, claims for state aid shall be presented for payment in the manner that other claims against the state are paid. [Formerly 449.920 and then 468.575] 
+(4) When certified by the commission, claims for state aid shall be presented for payment in the manner that other claims against the state are paid. [Formerly 449.920 and then 468.575]
 
 ## Provenance & change history
 

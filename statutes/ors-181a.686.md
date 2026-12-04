@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 181A.686 — Report on discipline to Department of Public Safety Standards a
 
 (2) The name of the law enforcement unit at which the officer is or was employed; and
 
-(3) A description of the facts underlying the discipline imposed, including a copy of any final decision. [2021 c.634 §2] 
+(3) A description of the facts underlying the discipline imposed, including a copy of any final decision. [2021 c.634 §2]
 
 ## Provenance & change history
 

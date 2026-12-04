@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 646A.280 — Definitions for ORS 646A.280 to 646A.290. Chapter 646A (Chapter
 
 (3) “Simulated invoice” means a document containing an itemized list of unordered goods or services and an amount or amounts of money to be paid by the recipient of the document.
 
-(4) “Utter” has the meaning given in ORS 165.002. [Formerly 646.291] 
+(4) “Utter” has the meaning given in ORS 165.002. [Formerly 646.291]
 
 ## Provenance & change history
 

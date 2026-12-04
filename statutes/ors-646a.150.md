@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,19 @@ ORS 646A.150 — Applicability of ORS 646A.150 to 646A.172. Chapter 646A (Chapte
 
 ## Full text
 
-646A.150 Applicability of ORS 646A.150 to 646A.172.
+646A.150 Applicability of ORS 646A.150 to 646A.172. (1) ORS 646A.150 to 646A.172:
 
-(1) ORS 646A.150 to 646A.172: (a) Create a legal framework within which service contracts may be sold in this state; (b) Encourage innovation in the marketing and development of more economical and effective means of providing services under service contracts, while placing the risk of innovation on the obligors rather than on consumers; and (c) Permit and encourage fair and effective competition among different systems of providing and paying for service contracts.
+(a) Create a legal framework within which service contracts may be sold in this state;
 
-(2) ORS 646A.150 to 646A.172 do not apply to: (a) Warranties; or (b) Maintenance agreements. [Formerly 646.263] 
+(b) Encourage innovation in the marketing and development of more economical and effective means of providing services under service contracts, while placing the risk of innovation on the obligors rather than on consumers; and
+
+(c) Permit and encourage fair and effective competition among different systems of providing and paying for service contracts.
+
+(2) ORS 646A.150 to 646A.172 do not apply to:
+
+(a) Warranties; or
+
+(b) Maintenance agreements. [Formerly 646.263]
 
 ## Provenance & change history
 

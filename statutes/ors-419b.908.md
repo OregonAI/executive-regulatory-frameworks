@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419B.908 — Witness fees; payment. Chapter 419B (Chapter 419B), 2025 Editio
 
 ## Full text
 
-419B.908 Witness fees; payment. Witnesses subpoenaed to give testimony shall receive the same fees as are paid in criminal cases. Except as provided by this section, responsibility for the per diem and mileage fees of any witness, and travel expenses if so ordered by the court, shall be borne by the party who subpoenas the witness or requests the court to subpoena the witness. If the witness was subpoenaed by more than one party, the witness shall be paid by the party who first subpoenas the witness. The court may then, thereafter, order that the costs be distributed equally among all parties who subpoenaed the witness and that the original payor of the costs be reimbursed accordingly. When the witness has been subpoenaed on behalf of a party who is represented by appointed counsel, the fees and costs allowed for that witness shall be paid pursuant to ORS 135.055. [Formerly 419B.320] 
+419B.908 Witness fees; payment. Witnesses subpoenaed to give testimony shall receive the same fees as are paid in criminal cases. Except as provided by this section, responsibility for the per diem and mileage fees of any witness, and travel expenses if so ordered by the court, shall be borne by the party who subpoenas the witness or requests the court to subpoena the witness. If the witness was subpoenaed by more than one party, the witness shall be paid by the party who first subpoenas the witness. The court may then, thereafter, order that the costs be distributed equally among all parties who subpoenaed the witness and that the original payor of the costs be reimbursed accordingly. When the witness has been subpoenaed on behalf of a party who is represented by appointed counsel, the fees and costs allowed for that witness shall be paid pursuant to ORS 135.055. [Formerly 419B.320]
 
 ## Provenance & change history
 

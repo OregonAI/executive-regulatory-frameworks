@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 78.1030 — Rules for determining whether certain obligations and interests 
 
 ## Full text
 
-78.1030 Rules for determining whether certain obligations and interests are securities or financial assets.
-
-(1) A share or similar equity interest issued by a corporation, business trust, joint stock company or similar entity is a security.
+78.1030 Rules for determining whether certain obligations and interests are securities or financial assets. (1) A share or similar equity interest issued by a corporation, business trust, joint stock company or similar entity is a security.
 
 (2) An “investment company security” is a security. “Investment company security” means a share or similar equity interest issued by an entity that is registered as an investment company under the federal investment company laws, an interest in a unit investment trust that is so registered or a face-amount certificate issued by a face-amount certificate company that is so registered. “Investment company security” does not include an insurance policy, endowment policy or annuity contract issued by an insurance company.
 
@@ -64,7 +62,7 @@ ORS 78.1030 — Rules for determining whether certain obligations and interests 
 
 (7) A document of title is not a financial asset unless ORS 78.1020 (1)(i)(A)(iii) applies.
 
-(8) A controllable account, controllable electronic record or controllable payment intangible is not a financial asset unless ORS 78.1020 (1)(i)(A)(iii) applies. [1961 c.726 §78.1030; 1985 c.676 §78.1030; 1995 c.328 §3; 2001 c.445 §151; 2009 c.181 §90; 2025 c.33 §40] 
+(8) A controllable account, controllable electronic record or controllable payment intangible is not a financial asset unless ORS 78.1020 (1)(i)(A)(iii) applies. [1961 c.726 §78.1030; 1985 c.676 §78.1030; 1995 c.328 §3; 2001 c.445 §151; 2009 c.181 §90; 2025 c.33 §40]
 
 ## Provenance & change history
 

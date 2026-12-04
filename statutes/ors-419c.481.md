@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,13 +60,11 @@ ORS 419C.481 — Guardianship and legal custody of adjudicated youth committed t
 
 ## Full text
 
-419C.481 Guardianship and legal custody of adjudicated youth committed to Oregon Youth Authority.
-
-(1) The juvenile court retains jurisdiction and the Oregon Youth Authority retains legal custody of an adjudicated youth committed to it regardless of the physical placement of the adjudicated youth by the youth authority.
+419C.481 Guardianship and legal custody of adjudicated youth committed to Oregon Youth Authority. (1) The juvenile court retains jurisdiction and the Oregon Youth Authority retains legal custody of an adjudicated youth committed to it regardless of the physical placement of the adjudicated youth by the youth authority.
 
 (2) When the court grants legal custody to the youth authority, it may also grant guardianship of the adjudicated youth to the youth authority, to remain in effect solely while the adjudicated youth remains in the legal custody of the youth authority.
 
-(3) The director of the youth authority may authorize the superintendent of the youth correction facility, as defined in ORS 420.005, in which the adjudicated youth is placed, if any, to exercise the duties and authority of a guardian of the adjudicated youth under ORS 419C.558 and to determine parole and final release under ORS 420.045. [1993 c.33 §239; 1993 c.367 §4; 2003 c.396 §120; 2021 c.489 §83] 
+(3) The director of the youth authority may authorize the superintendent of the youth correction facility, as defined in ORS 420.005, in which the adjudicated youth is placed, if any, to exercise the duties and authority of a guardian of the adjudicated youth under ORS 419C.558 and to determine parole and final release under ORS 420.045. [1993 c.33 §239; 1993 c.367 §4; 2003 c.396 §120; 2021 c.489 §83]
 
 ## Provenance & change history
 

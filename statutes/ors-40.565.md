@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 40.565 — Rule 1004. Admissibility of other evidence of contents. Chapter 4
 
 (3) At a time when an original was under the control of the party against whom offered, that party was put on notice, by the pleadings or otherwise, that the contents would be a subject of proof at the hearing, and the party does not produce the original at the hearing; or
 
-(4) The writing, recording or photograph is not closely related to a controlling issue. [1981 c.892 §74] 
+(4) The writing, recording or photograph is not closely related to a controlling issue. [1981 c.892 §74]
 
 ## Provenance & change history
 

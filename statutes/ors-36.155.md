@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 36.155 — Grants for dispute resolution services in counties; rules. Chapte
 
 ## Full text
 
-36.155 Grants for dispute resolution services in counties; rules. The Dean of the University of Oregon School of Law shall award grants for the purpose of providing dispute resolution services in counties. Grants under this section shall be made from funds allocated to the University of Oregon on behalf of the University of Oregon School of Law for distribution under this section. The Board of Trustees of the University of Oregon may adopt standards for the operation of the grant program. [1989 c.718 §12; 1991 c.538 §2; 1997 c.801 §41; 2001 c.581 §1; 2003 c.791 §16; 2005 c.817 §4c; 2009 c.762 §44; 2013 c.768 §105] 
+36.155 Grants for dispute resolution services in counties; rules. The Dean of the University of Oregon School of Law shall award grants for the purpose of providing dispute resolution services in counties. Grants under this section shall be made from funds allocated to the University of Oregon on behalf of the University of Oregon School of Law for distribution under this section. The Board of Trustees of the University of Oregon may adopt standards for the operation of the grant program. [1989 c.718 §12; 1991 c.538 §2; 1997 c.801 §41; 2001 c.581 §1; 2003 c.791 §16; 2005 c.817 §4c; 2009 c.762 §44; 2013 c.768 §105]
 
 ## Provenance & change history
 

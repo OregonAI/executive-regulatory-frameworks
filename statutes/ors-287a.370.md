@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 287A.370 — Proposed refunding plan for advance refunding bonds or forward 
 
 ## Full text
 
-287A.370 Proposed refunding plan for advance refunding bonds or forward current refunding; rules; fees.
-
-(1) The State Treasurer shall review the plan of a public body to issue advance refunding bonds or to enter into a forward current refunding to determine whether the plan complies with applicable rules of the State Treasurer, as provided in this section.
+287A.370 Proposed refunding plan for advance refunding bonds or forward current refunding; rules; fees. (1) The State Treasurer shall review the plan of a public body to issue advance refunding bonds or to enter into a forward current refunding to determine whether the plan complies with applicable rules of the State Treasurer, as provided in this section.
 
 (2) After adoption of an ordinance or resolution approving a plan to issue advance refunding bonds or to enter into a forward current refunding, a public body shall submit the refunding plan to the State Treasurer for review and approval.
 
@@ -58,7 +56,7 @@ ORS 287A.370 — Proposed refunding plan for advance refunding bonds or forward 
 
 (4) The State Treasurer may adopt rules to regulate forward current refunding and the issuance of advance refunding bonds.
 
-(5) The State Treasurer may charge public bodies fees and expenses as provided in ORS 286A.014 in connection with the activities of this section. [2007 c.783 §56] 
+(5) The State Treasurer may charge public bodies fees and expenses as provided in ORS 286A.014 in connection with the activities of this section. [2007 c.783 §56]
 
 ## Provenance & change history
 

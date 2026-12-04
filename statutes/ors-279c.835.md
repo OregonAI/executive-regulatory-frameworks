@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,7 @@ ORS 279C.835 — Notifying commissioner of public works contract subject to prev
 
 ## Full text
 
-279C.835 Notifying commissioner of public works contract subject to prevailing wage; payment of fee. Public agencies shall notify the Commissioner of the Bureau of Labor and Industries in writing, on a form prescribed by the commissioner, whenever a contract subject to the provisions of ORS 279C.800 to 279C.870 has been awarded. The notification shall be made within 30 days of the date that the contract is awarded. The notification shall include payment of the fee required under ORS 279C.825 and a copy of the disclosure of first-tier subcontractors that was submitted under ORS 279C.370. [2003 c.794 §175; 2009 c.161 §3] 
+279C.835 Notifying commissioner of public works contract subject to prevailing wage; payment of fee. Public agencies shall notify the Commissioner of the Bureau of Labor and Industries in writing, on a form prescribed by the commissioner, whenever a contract subject to the provisions of ORS 279C.800 to 279C.870 has been awarded. The notification shall be made within 30 days of the date that the contract is awarded. The notification shall include payment of the fee required under ORS 279C.825 and a copy of the disclosure of first-tier subcontractors that was submitted under ORS 279C.370. [2003 c.794 §175; 2009 c.161 §3]
 
 ## Provenance & change history
 

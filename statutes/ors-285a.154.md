@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,33 @@ ORS 285A.154 — Oregon Broadband Advisory Council; members; compensation and ex
 
 ## Full text
 
-285A.154 Oregon Broadband Advisory Council; members; compensation and expenses; powers and duties.
+285A.154 Oregon Broadband Advisory Council; members; compensation and expenses; powers and duties. (1) The Oregon Broadband Advisory Council is established within the Oregon Business Development Department. The council consists of 13 members appointed as follows:
 
-(1) The Oregon Broadband Advisory Council is established within the Oregon Business Development Department. The council consists of 13 members appointed as follows: (a) The Governor shall appoint 11 members who, to the extent possible, represent geographically diverse regions of this state, as follows: (A) One member to represent the counties of this state. (B) One member to represent the cities of this state. (C) Two members to represent telecommunications service providers. At least one member must represent a service provider that provides telecommunications services in rural Oregon with preference for appointment given to a service provider that is headquartered in rural Oregon. (D) One member to represent Oregon tribes. (E) One member to represent education or public libraries. (F) One member to represent rural business or economic development districts. (G) One member to represent urban business or economic development districts. (H) One member to represent telehealth. (I) One member to represent the digital equity interests of historically disadvantaged communities. (J) One member to represent consumers and the public at large. (b) The Speaker of the House of Representatives shall appoint one nonvoting member who is a member of the House of Representatives. (c) The President of the Senate shall appoint one nonvoting member who is a member of the Senate.
+(a) The Governor shall appoint 11 members who, to the extent possible, represent geographically diverse regions of this state, as follows:
+
+(A) One member to represent the counties of this state.
+
+(B) One member to represent the cities of this state.
+
+(C) Two members to represent telecommunications service providers. At least one member must represent a service provider that provides telecommunications services in rural Oregon with preference for appointment given to a service provider that is headquartered in rural Oregon.
+
+(D) One member to represent Oregon tribes.
+
+(E) One member to represent education or public libraries.
+
+(F) One member to represent rural business or economic development districts.
+
+(G) One member to represent urban business or economic development districts.
+
+(H) One member to represent telehealth.
+
+(I) One member to represent the digital equity interests of historically disadvantaged communities.
+
+(J) One member to represent consumers and the public at large.
+
+(b) The Speaker of the House of Representatives shall appoint one nonvoting member who is a member of the House of Representatives.
+
+(c) The President of the Senate shall appoint one nonvoting member who is a member of the Senate.
 
 (2) The term of office of each voting member is four years, but a voting member serves at the pleasure of the Governor. Before the term of a voting member expires, the Governor shall appoint a successor whose term begins on January 1 next following. A voting member is eligible for reappointment for one additional term. If there is a vacancy for any cause, the Governor shall make an appointment that becomes immediately effective for the unexpired term.
 
@@ -68,15 +92,39 @@ ORS 285A.154 — Oregon Broadband Advisory Council; members; compensation and ex
 
 (9) A majority of the voting members of the council must approve official action by the council. The council may recommend legislation, public policy and solutions to address the state’s broadband needs and goals.
 
-(10) The council shall: (a) Advise the Oregon Broadband Office on the development and implementation of Oregon’s broadband strategy. (b) Advise the Oregon Broadband Office on the scalability, resilience and sustainability of Oregon’s broadband infrastructure. (c) Assist the Oregon Broadband Office in developing ideas to streamline deployment of broadband infrastructure and in ensuring continual progress toward achieving state goals. (d) Review and update state goals regarding broadband service speeds in consideration of federal requirements and to ensure that Oregon residents and businesses are prepared for future needs. (e) Advise the Oregon Broadband Office on best practices to guide the development and implementation of state grant programs, including project review, opportunities for appeal and project accountability. (f) Support local governments, providers and stakeholders in project planning and development. (g) Champion equitable statewide access and adoption of broadband services. (h) For competitive broadband grant programs, review grant applications for compliance with the program’s legal requirements and make recommendations to the Oregon Broadband Office at a council meeting held pursuant to subsection
+(10) The council shall:
 
-(8) of this section.
+(a) Advise the Oregon Broadband Office on the development and implementation of Oregon’s broadband strategy.
 
-(11) All agencies of state government, as defined in ORS 174.111, shall assist the council in the performance of the council’s duties and, to the extent permitted by laws relating to confidentiality, to furnish such information and advice as the members of the council consider necessary to perform the members’ duties. [2009 c.782 §1; 2011 c.272 §9; 2011 c.545 §3; 2015 c.807 §33; 2019 c.648 §3; 2022 c.60 §1; 2024 c.29 §1] Note: 285A.154 to 285A.160 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 285A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. Note: Section 2, chapter 60, Oregon Laws 2022, provides: Sec. 2. Notwithstanding the term of office specified by ORS 285A.154 (2):
+(b) Advise the Oregon Broadband Office on the scalability, resilience and sustainability of Oregon’s broadband infrastructure.
+
+(c) Assist the Oregon Broadband Office in developing ideas to streamline deployment of broadband infrastructure and in ensuring continual progress toward achieving state goals.
+
+(d) Review and update state goals regarding broadband service speeds in consideration of federal requirements and to ensure that Oregon residents and businesses are prepared for future needs.
+
+(e) Advise the Oregon Broadband Office on best practices to guide the development and implementation of state grant programs, including project review, opportunities for appeal and project accountability.
+
+(f) Support local governments, providers and stakeholders in project planning and development.
+
+(g) Champion equitable statewide access and adoption of broadband services.
+
+(h) For competitive broadband grant programs, review grant applications for compliance with the program’s legal requirements and make recommendations to the Oregon Broadband Office at a council meeting held pursuant to subsection (8) of this section.
+
+(11) All agencies of state government, as defined in ORS 174.111, shall assist the council in the performance of the council’s duties and, to the extent permitted by laws relating to confidentiality, to furnish such information and advice as the members of the council consider necessary to perform the members’ duties. [2009 c.782 §1; 2011 c.272 §9; 2011 c.545 §3; 2015 c.807 §33; 2019 c.648 §3; 2022 c.60 §1; 2024 c.29 §1]
+
+Note: 285A.154 to 285A.160 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 285A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
+
+Note: Section 2, chapter 60, Oregon Laws 2022, provides:
+
+Sec. 2. Notwithstanding the term of office specified by ORS 285A.154 (2):
 
 (1) The term of office of the members of the Oregon Broadband Advisory Council who are serving on the effective date of this 2022 Act [March 23, 2022] expires on the operative date specified in section 12 of this 2022 Act.
 
-(2) Of the members first appointed to the Oregon Broadband Advisory Council after the operative date specified in section 12 of this 2022 Act: (a) Five members appointed by the Governor shall serve for an initial term ending December 31, 2023. (b) Six members appointed by the Governor shall serve for an initial term ending December 31, 2025. [2022 c.60 §2] 
+(2) Of the members first appointed to the Oregon Broadband Advisory Council after the operative date specified in section 12 of this 2022 Act:
+
+(a) Five members appointed by the Governor shall serve for an initial term ending December 31, 2023.
+
+(b) Six members appointed by the Governor shall serve for an initial term ending December 31, 2025. [2022 c.60 §2]
 
 ## Provenance & change history
 

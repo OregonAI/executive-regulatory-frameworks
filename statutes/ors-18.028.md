@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 18.028 — Authority of Chief Justice. Chapter 18 (Judgments), 2025 Edition.
 
 (1) Authorize or require that specified requests for relief that are not governed by other legal authority be decided by judgment; and
 
-(2) Authorize or require the use of a limited or supplemental judgment for specified requests for relief that are not governed by other legal authority. [2005 c.568 §3] 
+(2) Authorize or require the use of a limited or supplemental judgment for specified requests for relief that are not governed by other legal authority. [2005 c.568 §3]
 
 ## Provenance & change history
 

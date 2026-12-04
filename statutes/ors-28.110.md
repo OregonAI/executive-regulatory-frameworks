@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 28.110 — Parties; service on Attorney General when constitutional question
 
 ## Full text
 
-28.110 Parties; service on Attorney General when constitutional question involved. When declaratory relief is sought, all persons shall be made parties who have or claim any interest which would be affected by the declaration, and no declaration shall prejudice the rights of persons not parties to the proceeding. In any proceeding which involves the validity of a municipal charter, ordinance or franchise, the municipality affected shall be made a party, and shall be entitled to be heard, and if the constitution, statute, charter, ordinance or franchise is alleged to be unconstitutional, the Attorney General of the state shall also be served with a copy of the proceeding and be entitled to be heard. 
+28.110 Parties; service on Attorney General when constitutional question involved. When declaratory relief is sought, all persons shall be made parties who have or claim any interest which would be affected by the declaration, and no declaration shall prejudice the rights of persons not parties to the proceeding. In any proceeding which involves the validity of a municipal charter, ordinance or franchise, the municipality affected shall be made a party, and shall be entitled to be heard, and if the constitution, statute, charter, ordinance or franchise is alleged to be unconstitutional, the Attorney General of the state shall also be served with a copy of the proceeding and be entitled to be heard.
 
 ## Provenance & change history
 

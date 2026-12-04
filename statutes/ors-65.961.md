@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 65.961 — Application to qualified foreign corporations. Chapter 65 (Nonpro
 
 ## Full text
 
-65.961 Application to qualified foreign corporations. A foreign corporation authorized to engage in activities in this state on October 3, 1989, is subject to this chapter but is not required to apply for new authority to engage in activities under this chapter. [1989 c.1010 §173] 
+65.961 Application to qualified foreign corporations. A foreign corporation authorized to engage in activities in this state on October 3, 1989, is subject to this chapter but is not required to apply for new authority to engage in activities under this chapter. [1989 c.1010 §173]
 
 ## Provenance & change history
 

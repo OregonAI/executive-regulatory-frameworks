@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.650 — Notice to third persons. Chapter 34 (Writs), 2025 Edition.
 
 ## Full text
 
-34.650 Notice to third persons. When it appears from the return that the party named therein is in custody on an order or process under which another person has an interest in continuing imprisonment or restraint of the party, no order shall be made for discharge of the party until it shall appear that the party so interested, or the attorney of the party so interested has had notice of the time and place at which the writ has been made returnable. 
+34.650 Notice to third persons. When it appears from the return that the party named therein is in custody on an order or process under which another person has an interest in continuing imprisonment or restraint of the party, no order shall be made for discharge of the party until it shall appear that the party so interested, or the attorney of the party so interested has had notice of the time and place at which the writ has been made returnable.
 
 ## Provenance & change history
 

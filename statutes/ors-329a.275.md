@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,17 +49,39 @@ ORS 329A.275 — Rules; fees and charges. Chapter 329A (Chapter 329A), 2025 Edit
 
 ## Full text
 
-329A.275 Rules; fees and charges.
-
-(1) The Early Learning Council shall adopt rules establishing fees for certification, registration and recording under ORS 329A.250 to 329A.450.
+329A.275 Rules; fees and charges. (1) The Early Learning Council shall adopt rules establishing fees for certification, registration and recording under ORS 329A.250 to 329A.450.
 
 (2) Subject to prior approval of the Oregon Department of Administrative Services and a report to the Legislative Assembly prior to adopting the fees and charges, the fees and charges established under ORS 181A.195, 329A.030 and 329A.250 to 329A.450 may not exceed the cost of administering the program of the Department of Early Learning and Care pertaining to the purpose for which the fee is established, as authorized by the Legislative Assembly within the budget of the Department of Early Learning and Care.
 
-(3) Notwithstanding subsection
+(3) Notwithstanding subsection (2) of this section and any other provision of this chapter, the following fees established by the Early Learning Council under ORS 329A.030 and 329A.250 to 329A.450 may not exceed:
 
-(2) of this section and any other provision of this chapter, the following fees established by the Early Learning Council under ORS 329A.030 and 329A.250 to 329A.450 may not exceed: (a) For Certified Family Child Care Home Initial Certification, $25; (b) For Certified Family Child Care Home Annual Fee Per Certified Space, $2; (c) For Child Care Center Initial Certification, $100; (d) For Child Care Center Annual Fee Per Certified Space, $2; (e) For Registered Family Child Care Home Registration, $30; (f) For Preschool Recorded Program Recording, $20; (g) For School-Age Recorded Program Recording, $20; (h) For administering a class on child care abuse and neglect issues, $10; and (i) For enrollment in the Central Background Registry, the cost of administering the program, including fees for: (A) Duplicate enrollment in the Central Background Registry; (B) Law Enforcement Data System criminal records check; and (C) Federal Bureau of Investigation fingerprint check.
+(a) For Certified Family Child Care Home Initial Certification, $25;
 
-(4) The Early Learning Council, by rule, shall waive the fees described in subsection (3)(i) of this section for an employee of or volunteer with a private agency or organization that facilitates the provision of respite services, as defined in ORS 418.205 (2)(c)(B), for parents pursuant to a properly executed power of attorney under ORS 109.056. [Formerly 657A.275; 2023 c.316 §1; 2023 c.554 §16] (Certification) 
+(b) For Certified Family Child Care Home Annual Fee Per Certified Space, $2;
+
+(c) For Child Care Center Initial Certification, $100;
+
+(d) For Child Care Center Annual Fee Per Certified Space, $2;
+
+(e) For Registered Family Child Care Home Registration, $30;
+
+(f) For Preschool Recorded Program Recording, $20;
+
+(g) For School-Age Recorded Program Recording, $20;
+
+(h) For administering a class on child care abuse and neglect issues, $10; and
+
+(i) For enrollment in the Central Background Registry, the cost of administering the program, including fees for:
+
+(A) Duplicate enrollment in the Central Background Registry;
+
+(B) Law Enforcement Data System criminal records check; and
+
+(C) Federal Bureau of Investigation fingerprint check.
+
+(4) The Early Learning Council, by rule, shall waive the fees described in subsection (3)(i) of this section for an employee of or volunteer with a private agency or organization that facilitates the provision of respite services, as defined in ORS 418.205 (2)(c)(B), for parents pursuant to a properly executed power of attorney under ORS 109.056. [Formerly 657A.275; 2023 c.316 §1; 2023 c.554 §16]
+
+(Certification)
 
 ## Provenance & change history
 

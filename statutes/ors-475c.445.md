@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475C.445 — Right to possess marijuana items for personal use. Chapter 475C
 
 ## Full text
 
-475C.445 Right to possess marijuana items for personal use. ORS 475C.433 does not prevent any person residing in the county or city from having, for personal use, a marijuana item purchased from a marijuana retailer licensed under ORS 475C.097. [Formerly 475B.479] 
+475C.445 Right to possess marijuana items for personal use. ORS 475C.433 does not prevent any person residing in the county or city from having, for personal use, a marijuana item purchased from a marijuana retailer licensed under ORS 475C.097. [Formerly 475B.479]
 
 ## Provenance & change history
 

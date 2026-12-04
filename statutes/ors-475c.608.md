@@ -23,7 +23,7 @@ enacted: 2022
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,13 +54,15 @@ ORS 475C.608 — Authority to require preapproval of labels. Chapter 475C (Chapt
 
 ## Full text
 
-475C.608 Authority to require preapproval of labels.
+475C.608 Authority to require preapproval of labels. (1) As used in this section:
 
-(1) As used in this section: (a) “Licensee” has the meaning given that term in ORS 475C.009. (b) “Registrant” means a person registered under ORS 475C.770 to 475C.919.
+(a) “Licensee” has the meaning given that term in ORS 475C.009.
+
+(b) “Registrant” means a person registered under ORS 475C.770 to 475C.919.
 
 (2) The Oregon Liquor and Cannabis Commission may by rule require a licensee or person responsible for the labeling of an inhalant delivery system that contains an industrial hemp-derived vapor item, and the Oregon Health Authority may by rule require a registrant, to submit a label intended for use on a marijuana item or an inhalant delivery system that contains an industrial hemp-derived vapor item for preapproval by the commission before the licensee, person or registrant may sell or transfer a marijuana item or an inhalant delivery system that contains an industrial hemp-derived vapor item bearing the label. The commission shall determine whether a label submitted under this section complies with ORS 475C.604 and any rule adopted under ORS 475C.604.
 
-(3) The commission may impose a fee for submitting a label for preapproval under this section that is reasonably calculated to not exceed the cost of administering this section. [Formerly 475B.610; 2022 c.108 §8; 2022 c.117 §5] 
+(3) The commission may impose a fee for submitting a label for preapproval under this section that is reasonably calculated to not exceed the cost of administering this section. [Formerly 475B.610; 2022 c.108 §8; 2022 c.117 §5]
 
 ## Provenance & change history
 

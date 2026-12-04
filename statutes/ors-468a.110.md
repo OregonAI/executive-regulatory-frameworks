@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 468A.110 — Waiver of population requirements. Chapter 468A (Chapter 468A),
 
 ## Full text
 
-468A.110 Waiver of population requirements. The Environmental Quality Commission may waive the population requirement of ORS 468A.105 whenever it is satisfied that adequate financing is planned by the participating governments and that the boundaries of the proposed region encompass territory reasonably included within a regional authority for purposes of air quality control. [Formerly 449.857 and then 468.510] 
+468A.110 Waiver of population requirements. The Environmental Quality Commission may waive the population requirement of ORS 468A.105 whenever it is satisfied that adequate financing is planned by the participating governments and that the boundaries of the proposed region encompass territory reasonably included within a regional authority for purposes of air quality control. [Formerly 449.857 and then 468.510]
 
 ## Provenance & change history
 

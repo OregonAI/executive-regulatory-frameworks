@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 58.518 — Issuance, sale, transfer and redemption of shares. Chapter 58 (Pr
 
 ## Full text
 
-58.518 Issuance, sale, transfer and redemption of shares.
+58.518 Issuance, sale, transfer and redemption of shares. (1) A shareholder of a professional corporation organized for the purpose of practicing medicine may sell or transfer shares only in a manner that leaves the corporation in compliance with this chapter.
 
-(1) A shareholder of a professional corporation organized for the purpose of practicing medicine may sell or transfer shares only in a manner that leaves the corporation in compliance with this chapter.
-
-(2) Subject to subsection
-
-(1) of this section, the articles of incorporation, bylaws or agreements among shareholders of a professional corporation organized for the purpose of practicing medicine may provide limitations on the issuance and transferability of shares of the corporation and may provide for the purchase or redemption of shares by the corporation. [Formerly 58.383] 
+(2) Subject to subsection (1) of this section, the articles of incorporation, bylaws or agreements among shareholders of a professional corporation organized for the purpose of practicing medicine may provide limitations on the issuance and transferability of shares of the corporation and may provide for the purchase or redemption of shares by the corporation. [Formerly 58.383]
 
 ## Provenance & change history
 

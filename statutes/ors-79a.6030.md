@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 79A.6030 — UCC 9-603. Agreement on standards concerning rights and duties.
 
 ## Full text
 
-79A.6030 UCC 9-603. Agreement on standards concerning rights and duties.
+79A.6030 UCC 9-603. Agreement on standards concerning rights and duties. (1) The parties may determine by agreement the standards measuring the fulfillment of the rights of a debtor or obligor and the duties of a secured party under a rule stated in ORS 79A.6020 if the standards are not manifestly unreasonable.
 
-(1) The parties may determine by agreement the standards measuring the fulfillment of the rights of a debtor or obligor and the duties of a secured party under a rule stated in ORS 79A.6020 if the standards are not manifestly unreasonable.
-
-(2) Subsection
-
-(1) of this section does not apply to the duty under ORS 79A.6090 to refrain from breaching the peace. [Formerly 79.0603] 
+(2) Subsection (1) of this section does not apply to the duty under ORS 79A.6090 to refrain from breaching the peace. [Formerly 79.0603]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 708A.415 — Securing deposits by surety bond, letter of credit or insurance
 
 ## Full text
 
-708A.415 Securing deposits by surety bond, letter of credit or insurance.
+708A.415 Securing deposits by surety bond, letter of credit or insurance. (1) An Oregon commercial bank may secure any of the funds deposited with the Oregon commercial bank by giving a surety bond, an irrevocable letter of credit issued by an insured institution, as defined in ORS 706.008, or a policy of insurance under which some person other than the Oregon commercial bank becomes liable for deposits, provided that the aggregate face amount of the bonds, letters of credit and policies of insurance does not exceed 20 percent of the capital of the Oregon commercial bank.
 
-(1) An Oregon commercial bank may secure any of the funds deposited with the Oregon commercial bank by giving a surety bond, an irrevocable letter of credit issued by an insured institution, as defined in ORS 706.008, or a policy of insurance under which some person other than the Oregon commercial bank becomes liable for deposits, provided that the aggregate face amount of the bonds, letters of credit and policies of insurance does not exceed 20 percent of the capital of the Oregon commercial bank.
-
-(2) A depositor may insure any deposit if the Oregon commercial bank is not a party to the insurance and does not pay any premium or other charges. [1997 c.631 §164] 
+(2) A depositor may insure any deposit if the Oregon commercial bank is not a party to the insurance and does not pay any premium or other charges. [1997 c.631 §164]
 
 ## Provenance & change history
 

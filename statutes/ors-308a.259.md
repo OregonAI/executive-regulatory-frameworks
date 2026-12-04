@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 308A.259 — Disqualification of homesite. Chapter 308A (Chapter 308A), 2025
 
 ## Full text
 
-308A.259 Disqualification of homesite.
+308A.259 Disqualification of homesite. (1) A homesite shall be disqualified from assessment under ORS 308A.256 and shall be assessed at the assessed value under ORS 308.146 if the dwelling:
 
-(1) A homesite shall be disqualified from assessment under ORS 308A.256 and shall be assessed at the assessed value under ORS 308.146 if the dwelling: (a) Is not being used in conjunction with the activities customarily carried on in the management and operation of forestland held or used for the predominant purpose of growing and harvesting trees of a marketable species; or (b)(A) Is not being used in conjunction with farm use; and (B) Is used for a nonfarm purpose; however, vacancy does not constitute a change in use.
+(a) Is not being used in conjunction with the activities customarily carried on in the management and operation of forestland held or used for the predominant purpose of growing and harvesting trees of a marketable species; or
 
-(2) If a homesite becomes disqualified from special assessment under the provisions of subsection
+(b)(A) Is not being used in conjunction with farm use; and
 
-(1) of this section, except for establishing a nonfarm dwelling pursuant to ORS 215.236, no additional tax shall be imposed following disqualification. The remaining qualifying portion of the parcel shall be valued as specially assessed.
+(B) Is used for a nonfarm purpose; however, vacancy does not constitute a change in use.
+
+(2) If a homesite becomes disqualified from special assessment under the provisions of subsection (1) of this section, except for establishing a nonfarm dwelling pursuant to ORS 215.236, no additional tax shall be imposed following disqualification. The remaining qualifying portion of the parcel shall be valued as specially assessed.
 
 (3) If the owner establishes a nonfarm dwelling in an exclusive farm use zone under ORS 215.236, additional taxes shall be imposed as provided in ORS 308A.700 to 308A.733. [Formerly 308.378]
 

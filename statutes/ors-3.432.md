@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 3.432 — Judicial education program on establishment and management of fami
 
 ## Full text
 
-3.432 Judicial education program on establishment and management of family court departments. The State Court Administrator shall implement an education program for state judges that emphasizes issues and problems encountered in the establishment and management of family court departments. The program shall provide education on the manner in which family court departments may be established, and shall identify means of removing obstacles to the establishment of family court departments. The program shall provide recommendations for improving the quality of service provided by family court departments. The program may provide specific instruction in issues arising under the different proceedings conducted in family court departments. [1997 c.593 §2] (Coordination of Services to Families in Family Law Cases) 
+3.432 Judicial education program on establishment and management of family court departments. The State Court Administrator shall implement an education program for state judges that emphasizes issues and problems encountered in the establishment and management of family court departments. The program shall provide education on the manner in which family court departments may be established, and shall identify means of removing obstacles to the establishment of family court departments. The program shall provide recommendations for improving the quality of service provided by family court departments. The program may provide specific instruction in issues arising under the different proceedings conducted in family court departments. [1997 c.593 §2]
+
+(Coordination of Services to Families in Family Law Cases)
 
 ## Provenance & change history
 

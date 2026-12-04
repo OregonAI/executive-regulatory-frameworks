@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -87,11 +87,13 @@ ORS 659A.845 — Formal charges. Chapter 659A (Chapter 659A), 2025 Edition.
 
 ## Full text
 
-659A.845 Formal charges.
+659A.845 Formal charges. (1) If the Commissioner of the Bureau of Labor and Industries issues a finding of substantial evidence under ORS 659A.835 and the matter cannot be settled through conference, mediation, conciliation, persuasion or other alternative dispute resolution processes, or if the commissioner determines that the interest of justice requires that a hearing be held without first seeking settlement, the commissioner shall prepare formal charges. Formal charges must contain all information required for a notice under ORS 183.415 and must specify the allegations of the complaint to which the respondent will be required to make response. Formal charges shall also set the time and place for hearing the formal charges.
 
-(1) If the Commissioner of the Bureau of Labor and Industries issues a finding of substantial evidence under ORS 659A.835 and the matter cannot be settled through conference, mediation, conciliation, persuasion or other alternative dispute resolution processes, or if the commissioner determines that the interest of justice requires that a hearing be held without first seeking settlement, the commissioner shall prepare formal charges. Formal charges must contain all information required for a notice under ORS 183.415 and must specify the allegations of the complaint to which the respondent will be required to make response. Formal charges shall also set the time and place for hearing the formal charges. (2)(a) The commissioner shall serve the formal charges on all respondents found to have engaged in the unlawful practice. (b) If the formal charges allege a violation of ORS 659A.145 or 659A.421 or discrimination under federal housing law, the commissioner shall serve on the named respondents and complainants the formal charges and a notice of the right of the respondents and complainants under ORS 659A.870 to opt for a court trial instead of a hearing under ORS 659A.850.
+(2)(a) The commissioner shall serve the formal charges on all respondents found to have engaged in the unlawful practice.
 
-(3) The commissioner may not prepare formal charges alleging an unlawful practice under ORS 659A.145 or 659A.421 or discrimination under federal housing law after trial has begun in a civil action that the complainant commenced under state or federal law and that seeks relief with respect to that unlawful or discriminatory practice. [2001 c.621 §7; 2007 c.903 §9; 2008 c.36 §11; 2015 c.609 §§1,4; 2025 c.22 §9] 
+(b) If the formal charges allege a violation of ORS 659A.145 or 659A.421 or discrimination under federal housing law, the commissioner shall serve on the named respondents and complainants the formal charges and a notice of the right of the respondents and complainants under ORS 659A.870 to opt for a court trial instead of a hearing under ORS 659A.850.
+
+(3) The commissioner may not prepare formal charges alleging an unlawful practice under ORS 659A.145 or 659A.421 or discrimination under federal housing law after trial has begun in a civil action that the complainant commenced under state or federal law and that seeks relief with respect to that unlawful or discriminatory practice. [2001 c.621 §7; 2007 c.903 §9; 2008 c.36 §11; 2015 c.609 §§1,4; 2025 c.22 §9]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1963
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 83.180 — Enforcement of ORS 83.010 to 83.190. Chapter 83 (Retail Installme
 
 ## Full text
 
-83.180 Enforcement of ORS 83.010 to 83.190. The Attorney General of the State of Oregon or a district attorney may bring an action in the name of the state against any person to restrain and prevent any violation of ORS 83.010 to 83.190. [1963 c.489 §§19,20; 1975 c.437 §6] 
+83.180 Enforcement of ORS 83.010 to 83.190. The Attorney General of the State of Oregon or a district attorney may bring an action in the name of the state against any person to restrain and prevent any violation of ORS 83.010 to 83.190. [1963 c.489 §§19,20; 1975 c.437 §6]
 
 ## Provenance & change history
 

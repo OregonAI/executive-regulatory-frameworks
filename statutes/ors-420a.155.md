@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,11 +50,15 @@ ORS 420A.155 — Regional residential academies. Chapter 420A (Chapter 420A), 20
 
 ## Full text
 
-420A.155 Regional residential academies.
+420A.155 Regional residential academies. (1) The Oregon Youth Authority may establish up to four regional residential academies.
 
-(1) The Oregon Youth Authority may establish up to four regional residential academies.
+(2) A regional residential academy shall:
 
-(2) A regional residential academy shall: (a) Provide a secure, closed residential campus; (b) Provide year-round education, job and life skills training, vocational training and apprenticeship programs; and (c) Include a drug and alcohol treatment component that meets the standards promulgated by the Oregon Health Authority pursuant to ORS 430.357.
+(a) Provide a secure, closed residential campus;
+
+(b) Provide year-round education, job and life skills training, vocational training and apprenticeship programs; and
+
+(c) Include a drug and alcohol treatment component that meets the standards promulgated by the Oregon Health Authority pursuant to ORS 430.357.
 
 (3) The youth authority may contract with all of the governing bodies of the counties in a region to administer cooperatively a regional residential academy subject to the provisions of ORS 420.011, 420.081, 420A.108 and 420A.111 (5).
 

@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 63.741 — Procedure for and effect of revocation. Chapter 63 (Limited Liabi
 
 ## Full text
 
-63.741 Procedure for and effect of revocation.
-
-(1) If the Secretary of State determines that one or more grounds exist under ORS 63.737 for revocation of authority of a foreign limited liability company to transact business in this state, the Secretary of State shall give the foreign limited liability company written notice of the determination.
+63.741 Procedure for and effect of revocation. (1) If the Secretary of State determines that one or more grounds exist under ORS 63.737 for revocation of authority of a foreign limited liability company to transact business in this state, the Secretary of State shall give the foreign limited liability company written notice of the determination.
 
 (2) If the foreign limited liability company does not correct each ground for revocation or demonstrate to the reasonable satisfaction of the Secretary of State that each ground determined by the Secretary of State does not exist within 45 days after notice is given, the Secretary of State shall revoke the foreign limited liability company’s authority.
 
@@ -58,7 +56,7 @@ ORS 63.741 — Procedure for and effect of revocation. Chapter 63 (Limited Liabi
 
 (4) The Secretary of State’s revocation of a foreign limited liability company’s authority to transact business in this state appoints the Secretary of State as the foreign limited liability company’s agent for service of process in any proceeding based on a cause of action which arose during the time the foreign limited liability company was authorized to transact business in this state.
 
-(5) Revocation of a foreign limited liability company’s authority to transact business in this state terminates the authority of the registered agent of the foreign limited liability company. [1993 c.173 §87; 1993 c.173 §108] 
+(5) Revocation of a foreign limited liability company’s authority to transact business in this state terminates the authority of the registered agent of the foreign limited liability company. [1993 c.173 §87; 1993 c.173 §108]
 
 ## Provenance & change history
 

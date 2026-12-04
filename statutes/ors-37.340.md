@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 37.340 — Claims process. Chapter 37 (Receivership), 2025 Edition.
 
 ## Full text
 
-37.340 Claims process.
+37.340 Claims process. (1) If a receiver determines that the estate is sufficient to provide distributions to creditors, the receiver shall, upon notice, establish a claims process by sending a written document describing a claims process, including relevant dates and deadlines, to all known creditors of the owner. The receiver may prescribe forms or otherwise specify information required to be included in a claim.
 
-(1) If a receiver determines that the estate is sufficient to provide distributions to creditors, the receiver shall, upon notice, establish a claims process by sending a written document describing a claims process, including relevant dates and deadlines, to all known creditors of the owner. The receiver may prescribe forms or otherwise specify information required to be included in a claim.
-
-(2) If the receiver determines that the estate is insufficient to provide distributions to creditors, the receiver may give notice that no claims process will take place in the receivership. [2017 c.358 §34] 
+(2) If the receiver determines that the estate is insufficient to provide distributions to creditors, the receiver may give notice that no claims process will take place in the receivership. [2017 c.358 §34]
 
 ## Provenance & change history
 

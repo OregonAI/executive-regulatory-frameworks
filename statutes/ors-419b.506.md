@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 419B.506 — Termination upon finding of neglect. Chapter 419B (Chapter 419B
 
 (2) Failure to maintain regular visitation or other contact with the child or ward that was designed and implemented in a plan to reunite the child or ward with the parent.
 
-(3) Failure to contact or communicate with the child or ward or with the custodian of the child or ward. In making this determination, the court may disregard incidental visitations, communications or contributions. [1993 c.33 §141; 1997 c.873 §8; 2003 c.396 §86; 2023 c.291 §6] 
+(3) Failure to contact or communicate with the child or ward or with the custodian of the child or ward. In making this determination, the court may disregard incidental visitations, communications or contributions. [1993 c.33 §141; 1997 c.873 §8; 2003 c.396 §86; 2023 c.291 §6]
 
 ## Provenance & change history
 

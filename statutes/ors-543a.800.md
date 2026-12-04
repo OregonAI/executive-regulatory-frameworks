@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 543A.800 — Effect of hydroelectric reauthorization process on existing rig
 
 ## Full text
 
-543A.800 Effect of hydroelectric reauthorization process on existing rights.
+543A.800 Effect of hydroelectric reauthorization process on existing rights. (1) Nothing in this chapter and ORS 468.065, 468B.040, 468B.045, 468B.046, 536.015, 536.050, 543.012 and 543.710 shall prejudice or alter any rights granted to the state or its agencies under federal law.
 
-(1) Nothing in this chapter and ORS 468.065, 468B.040, 468B.045, 468B.046, 536.015, 536.050, 543.012 and 543.710 shall prejudice or alter any rights granted to the state or its agencies under federal law.
-
-(2) Nothing in this chapter and ORS 468.065, 468B.040, 468B.045, 468B.046, 536.015, 536.050, 543.012 and 543.710 shall prejudice or alter any rights of an existing federally licensed project to apply for or obtain a new federal license for the project. Nothing in this chapter and ORS 468.065, 468B.040, 468B.045, 468B.046, 536.015, 536.050, 543.012 and 543.710 shall be construed to create any preference or priority on behalf of any applicant for a federal license. [1997 c.449 §§42a,45] 
+(2) Nothing in this chapter and ORS 468.065, 468B.040, 468B.045, 468B.046, 536.015, 536.050, 543.012 and 543.710 shall prejudice or alter any rights of an existing federally licensed project to apply for or obtain a new federal license for the project. Nothing in this chapter and ORS 468.065, 468B.040, 468B.045, 468B.046, 536.015, 536.050, 543.012 and 543.710 shall be construed to create any preference or priority on behalf of any applicant for a federal license. [1997 c.449 §§42a,45]
 
 ## Provenance & change history
 

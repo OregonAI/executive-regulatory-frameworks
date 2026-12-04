@@ -23,7 +23,7 @@ enacted: 1955
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -61,7 +61,11 @@ ORS 97.010 — Definitions. Chapter 97 (Rights and Duties Relating to Cemeteries
 
 (5) “Burial right” means the right to use a grave, mausoleum, columbarium, ossuary or scattering garden for the interment or other disposition of human remains.
 
-(6) “Cemetery” means a place: (a) Dedicated to and used, or intended to be used, for a permanent memorial or the permanent interment of human remains; and (b) That may contain a mausoleum, crypt or vault interment, a columbarium, an ossuary, a cenotaph, a scattering garden, any other structure or place used or intended to be used for the interment or disposition of human remains or any combination of these structures or places.
+(6) “Cemetery” means a place:
+
+(a) Dedicated to and used, or intended to be used, for a permanent memorial or the permanent interment of human remains; and
+
+(b) That may contain a mausoleum, crypt or vault interment, a columbarium, an ossuary, a cenotaph, a scattering garden, any other structure or place used or intended to be used for the interment or disposition of human remains or any combination of these structures or places.
 
 (7) “Cemetery association” means a corporation or association authorized by its articles of incorporation to conduct the business of a cemetery, but does not include a corporation sole or a charitable, eleemosynary association or corporation.
 
@@ -127,7 +131,7 @@ ORS 97.010 — Definitions. Chapter 97 (Rights and Duties Relating to Cemeteries
 
 (38) “Special care” means any care in excess of endowed care in accordance with the specific directions of a donor of funds.
 
-(39) “Transportation protection agreement” means an agreement that primarily provides for the coordination and arrangement of all professional services related to the transportation of human remains and the preparation for the transportation of human remains. [Amended by 1955 c.545 §1; 1965 c.396 §1; 2007 c.661 §1; 2009 c.709 §10; 2021 c.296 §1; 2025 c.242 §2] 
+(39) “Transportation protection agreement” means an agreement that primarily provides for the coordination and arrangement of all professional services related to the transportation of human remains and the preparation for the transportation of human remains. [Amended by 1955 c.545 §1; 1965 c.396 §1; 2007 c.661 §1; 2009 c.709 §10; 2021 c.296 §1; 2025 c.242 §2]
 
 ## Provenance & change history
 

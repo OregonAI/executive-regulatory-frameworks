@@ -23,7 +23,7 @@ enacted: 1977
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 86.180 — ORS 86.160 to 86.185 not applicable to certain mortgagees; notice
 
 ## Full text
 
-86.180 ORS 86.160 to 86.185 not applicable to certain mortgagees; notice to borrowers. Nothing in ORS 86.160 to 86.185 shall pertain to a mortgage banking company or mortgage servicing company except that if the terms of the mortgage do not conform to the requirements of ORS 86.165, the borrower shall be notified prior to the execution of the mortgage. [1977 c.427 §5] 
+86.180 ORS 86.160 to 86.185 not applicable to certain mortgagees; notice to borrowers. Nothing in ORS 86.160 to 86.185 shall pertain to a mortgage banking company or mortgage servicing company except that if the terms of the mortgage do not conform to the requirements of ORS 86.165, the borrower shall be notified prior to the execution of the mortgage. [1977 c.427 §5]
 
 ## Provenance & change history
 

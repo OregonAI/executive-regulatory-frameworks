@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 18.375 — Definitions. Chapter 18 (Judgments), 2025 Edition.
 
 (3) “Employer” means any entity or individual who engages a person to perform work or services for which compensation is given in periodic payments or otherwise, even though the relationship of the person so engaged to the employer may be as an independent contractor for other purposes.
 
-(4) “Garnishment” means any legal or equitable procedure through which the earnings of an individual are required to be withheld for payment of a debt. “Garnishment” does not include the procedure authorized by ORS 25.372 to 25.427 or 419B.408 or ORS chapter 110. [Formerly 23.175; 2021 c.597 §40] 
+(4) “Garnishment” means any legal or equitable procedure through which the earnings of an individual are required to be withheld for payment of a debt. “Garnishment” does not include the procedure authorized by ORS 25.372 to 25.427 or 419B.408 or ORS chapter 110. [Formerly 23.175; 2021 c.597 §40]
 
 ## Provenance & change history
 

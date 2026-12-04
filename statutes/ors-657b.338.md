@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,15 +49,13 @@ ORS 657B.338 — Request for offset of moneys owed to debtor by Department of Re
 
 ## Full text
 
-657B.338 Request for offset of moneys owed to debtor by Department of Revenue against certain amounts owed by debtor; fees.
+657B.338 Request for offset of moneys owed to debtor by Department of Revenue against certain amounts owed by debtor; fees. (1) The Director of the Employment Department may pay a fee charged by the Department of Revenue pursuant to ORS 293.250 for processing a request to offset against liquidated state debt a state tax refund owed to the debtor.
 
-(1) The Director of the Employment Department may pay a fee charged by the Department of Revenue pursuant to ORS 293.250 for processing a request to offset against liquidated state debt a state tax refund owed to the debtor.
+(2) The net amount received from the Department of Revenue after deduction of fees charged under subsection (1) of this section shall be offset against the debt. [2023 c.120 §6]
 
-(2) The net amount received from the Department of Revenue after deduction of fees charged under subsection
+Note: Section 13 (2), chapter 120, Oregon Laws 2023, provides:
 
-(1) of this section shall be offset against the debt. [2023 c.120 §6] Note: Section 13 (2), chapter 120, Oregon Laws 2023, provides: Sec. 13.
-
-(2) Section 6, chapter 120, Oregon Laws 2023 [657B.338], applies to amounts owed by a debtor on or after January 1, 2023. [2023 c.120 §13(2); 2023 c.292 §16b(2)] 
+Sec. 13. (2) Section 6, chapter 120, Oregon Laws 2023 [657B.338], applies to amounts owed by a debtor on or after January 1, 2023. [2023 c.120 §13(2); 2023 c.292 §16b(2)]
 
 ## Provenance & change history
 

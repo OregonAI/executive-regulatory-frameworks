@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.530 — Determining right of person claiming an office or franchise. Chap
 
 ## Full text
 
-30.530 Determining right of person claiming an office or franchise. Whenever an action is brought against a person for any of the causes specified in ORS 30.510 (1), the district attorney, in addition to the statement of the cause of action, may separately set forth in the complaint the name of the person rightfully entitled to the office or franchise, with a statement of the facts constituting the right of the person thereto. In such case, judgment may be given upon the right of the defendant, and also upon the right of the person so alleged to be entitled, or only upon the right of the defendant, as justice may require. 
+30.530 Determining right of person claiming an office or franchise. Whenever an action is brought against a person for any of the causes specified in ORS 30.510 (1), the district attorney, in addition to the statement of the cause of action, may separately set forth in the complaint the name of the person rightfully entitled to the office or franchise, with a statement of the facts constituting the right of the person thereto. In such case, judgment may be given upon the right of the defendant, and also upon the right of the person so alleged to be entitled, or only upon the right of the defendant, as justice may require.
 
 ## Provenance & change history
 

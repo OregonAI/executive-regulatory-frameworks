@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 81.260 — Place to file effective financing statement. Chapter 81 (Tender a
 
 ## Full text
 
-81.260 Place to file effective financing statement. The proper place to file an effective financing statement on farm products as defined in ORS 81.230 is in the office of the Secretary of State. [Formerly 80.127] 
+81.260 Place to file effective financing statement. The proper place to file an effective financing statement on farm products as defined in ORS 81.230 is in the office of the Secretary of State. [Formerly 80.127]
 
 ## Provenance & change history
 

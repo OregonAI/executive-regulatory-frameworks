@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,9 @@ ORS 18.158 — Judgment lien based on judgment for child support or spousal supp
 
 ## Full text
 
-18.158 Judgment lien based on judgment for child support or spousal support entered in another state.
+18.158 Judgment lien based on judgment for child support or spousal support entered in another state. (1) At any time after a judgment for unpaid child support or unpaid spousal support becomes effective in another state and before the expiration or satisfaction of that judgment under the other state’s law, a judgment creditor under the judgment may record a certified copy of the judgment or a lien record abstract for the judgment in the County Clerk Lien Record for any county in this state.
 
-(1) At any time after a judgment for unpaid child support or unpaid spousal support becomes effective in another state and before the expiration or satisfaction of that judgment under the other state’s law, a judgment creditor under the judgment may record a certified copy of the judgment or a lien record abstract for the judgment in the County Clerk Lien Record for any county in this state.
-
-(2) If a judgment of another state described in subsection
-
-(1) of this section is extended or renewed under the laws of the state that rendered the judgment, a judgment creditor under the judgment may record a certified copy of the extension or renewal in the County Clerk Lien Record for any county in this state or may record a lien record abstract for extension or renewal in the County Clerk Lien Record for any county in this state.
+(2) If a judgment of another state described in subsection (1) of this section is extended or renewed under the laws of the state that rendered the judgment, a judgment creditor under the judgment may record a certified copy of the extension or renewal in the County Clerk Lien Record for any county in this state or may record a lien record abstract for extension or renewal in the County Clerk Lien Record for any county in this state.
 
 (3) Upon recording a judgment, lien record abstract, extension or renewal under this section, the judgment creates a judgment lien as described in ORS 18.152 (3).
 
@@ -63,7 +59,7 @@ ORS 18.158 — Judgment lien based on judgment for child support or spousal supp
 
 (5) Liens arising by operation of law in another state against real property for amounts of overdue payments under a support order, as defined in ORS 110.503, shall be accorded full faith and credit if the state agency, party or other entity seeking to enforce the lien follows the applicable procedures for recording and service of notice of claim of lien as required by this section. A state agency, party or other entity may not file an action to enforce a lien described in this section until the underlying judgment has been filed in Oregon as provided in ORS chapter 110.
 
-(6) This section does not apply to justice courts, municipal courts or county courts performing judicial functions. [2003 c.576 §17; 2015 c.298 §83] 
+(6) This section does not apply to justice courts, municipal courts or county courts performing judicial functions. [2003 c.576 §17; 2015 c.298 §83]
 
 ## Provenance & change history
 

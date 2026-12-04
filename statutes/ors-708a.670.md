@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,13 @@ ORS 708A.670 — Definitions for ORS 708A.670 and 708A.675. Chapter 708A (Chapte
 
 (4) “Vulnerable person” has the meaning given that term in ORS 124.100.
 
-(5) “Vulnerable person’s account” means a contract of deposit of funds between a depositor and a financial institution where: (a) The account is owned by a vulnerable person, whether individually or with one or more other persons; or (b) A vulnerable person is a beneficiary of the account, including of a formal or informal trust account, a payable on death account, a conservatorship account or a guardianship account. [2017 c.290 §1] Note: 708A.670 to 708A.680 were enacted into law by the Legislative Assembly but were not added to or made a part of the Bank Act or any chapter or series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(5) “Vulnerable person’s account” means a contract of deposit of funds between a depositor and a financial institution where:
+
+(a) The account is owned by a vulnerable person, whether individually or with one or more other persons; or
+
+(b) A vulnerable person is a beneficiary of the account, including of a formal or informal trust account, a payable on death account, a conservatorship account or a guardianship account. [2017 c.290 §1]
+
+Note: 708A.670 to 708A.680 were enacted into law by the Legislative Assembly but were not added to or made a part of the Bank Act or any chapter or series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

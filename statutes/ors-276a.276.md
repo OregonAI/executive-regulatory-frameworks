@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 276A.276 — Ability to offer government services through portal; portal pro
 
 ## Full text
 
-276A.276 Ability to offer government services through portal; portal provider fee; rules.
+276A.276 Ability to offer government services through portal; portal provider fee; rules. (1) The State Chief Information Officer, with the advice of the Electronic Government Portal Advisory Board, shall provide the ability for state agencies to offer government services by means of an electronic government portal. The electronic government portal must be secure and must comply with the information security rules, policies and standards that the State Chief Information Officer adopts under ORS 276A.300 and meet the usability standards developed in cooperation with the advisory board.
 
-(1) The State Chief Information Officer, with the advice of the Electronic Government Portal Advisory Board, shall provide the ability for state agencies to offer government services by means of an electronic government portal. The electronic government portal must be secure and must comply with the information security rules, policies and standards that the State Chief Information Officer adopts under ORS 276A.300 and meet the usability standards developed in cooperation with the advisory board.
+(2) For the purposes of subsection (1) of this section, the State Chief Information Officer, under the provisions of the Public Contracting Code, may contract with an electronic government portal provider in a manner that is consistent with the State Chief Information Officer’s rules, policies and standards.
 
-(2) For the purposes of subsection
+(3)(a) The State Chief Information Officer may charge members of the public a portal provider fee, or may authorize an electronic government portal provider to charge a portal provider fee, for an electronic government service if the advisory board recommends that the State Chief Information Officer charge or authorize a portal provider fee for the electronic government service. The portal provider fee must reflect the costs incurred in hosting, operating, maintaining or implementing the electronic government portal.
 
-(1) of this section, the State Chief Information Officer, under the provisions of the Public Contracting Code, may contract with an electronic government portal provider in a manner that is consistent with the State Chief Information Officer’s rules, policies and standards. (3)(a) The State Chief Information Officer may charge members of the public a portal provider fee, or may authorize an electronic government portal provider to charge a portal provider fee, for an electronic government service if the advisory board recommends that the State Chief Information Officer charge or authorize a portal provider fee for the electronic government service. The portal provider fee must reflect the costs incurred in hosting, operating, maintaining or implementing the electronic government portal. (b) The State Chief Information Officer shall cooperate with the advisory board to identify the electronic government portals or governmental services to which the portal provider fee applies.
+(b) The State Chief Information Officer shall cooperate with the advisory board to identify the electronic government portals or governmental services to which the portal provider fee applies.
 
 (4) The State Chief Information Officer may adopt rules to implement the provisions of this section.
 

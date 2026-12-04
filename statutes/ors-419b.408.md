@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 419B.408 — Enforcement of support order. Chapter 419B (Chapter 419B), 2025
 
 ## Full text
 
-419B.408 Enforcement of support order.
+419B.408 Enforcement of support order. (1) An order of support entered pursuant to ORS 419B.400 may be enforced by execution or in the manner provided by law for the enforcement of a judgment granting an equitable remedy or by an order to withhold pursuant to ORS 25.372 to 25.427.
 
-(1) An order of support entered pursuant to ORS 419B.400 may be enforced by execution or in the manner provided by law for the enforcement of a judgment granting an equitable remedy or by an order to withhold pursuant to ORS 25.372 to 25.427.
-
-(2) No property of the child or ward’s parents, or either of them, or other person legally obligated to support the child or ward is exempt from levy and sale or other process to enforce collection of the amounts ordered by the court to be paid toward the support of the child or ward. [1993 c.33 §125; 1993 c.798 §31; 2003 c.396 §73] 
+(2) No property of the child or ward’s parents, or either of them, or other person legally obligated to support the child or ward is exempt from levy and sale or other process to enforce collection of the amounts ordered by the court to be paid toward the support of the child or ward. [1993 c.33 §125; 1993 c.798 §31; 2003 c.396 §73]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 98.480 — Notice to customer; contents. Chapter 98 (Lost, Unclaimed or Aban
 
 ## Full text
 
-98.480 Notice to customer; contents.
+98.480 Notice to customer; contents. (1) If a molder chooses to take all rights, title and interest in any mold, the molder shall mail to the customer, at the customer’s last-known address, a notice. The molder shall send the notice by registered or certified mail, return receipt requested.
 
-(1) If a molder chooses to take all rights, title and interest in any mold, the molder shall mail to the customer, at the customer’s last-known address, a notice. The molder shall send the notice by registered or certified mail, return receipt requested.
+(2) The notice required by subsection (1) of this section shall state that the molder intends to terminate all of the customer’s rights, title and interest in the mold unless the customer:
 
-(2) The notice required by subsection
+(a) Responds within 120 days from the date the notice was mailed; and
 
-(1) of this section shall state that the molder intends to terminate all of the customer’s rights, title and interest in the mold unless the customer: (a) Responds within 120 days from the date the notice was mailed; and (b) Arranges with the molder that the customer shall take possession of the mold or that the molder shall store the mold for the customer. [1981 c.333 §3; 1991 c.249 §11] 
+(b) Arranges with the molder that the customer shall take possession of the mold or that the molder shall store the mold for the customer. [1981 c.333 §3; 1991 c.249 §11]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 70.140 — Liability of person who erroneously believes person is limited pa
 
 (1) Causes an appropriate certificate of limited partnership or a certificate of amendment to be executed and filed.
 
-(2) Withdraws from future equity participation in the enterprise by executing and submitting for filing with the Office of Secretary of State a certificate declaring withdrawal under this section. [1985 c.677 §21; 1987 c.543 §16] 
+(2) Withdraws from future equity participation in the enterprise by executing and submitting for filing with the Office of Secretary of State a certificate declaring withdrawal under this section. [1985 c.677 §21; 1987 c.543 §16]
 
 ## Provenance & change history
 

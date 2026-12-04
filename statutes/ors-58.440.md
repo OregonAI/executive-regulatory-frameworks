@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 58.440 — Forms; rules. Chapter 58 (Professional Corporations), 2025 Editio
 
 ## Full text
 
-58.440 Forms; rules. Upon request, the Secretary of State may furnish forms for documents required or permitted to be filed by this chapter. The Secretary of State may by rule require the use of the forms. [1987 c.94 §5; 1995 c.215 §5] 
+58.440 Forms; rules. Upon request, the Secretary of State may furnish forms for documents required or permitted to be filed by this chapter. The Secretary of State may by rule require the use of the forms. [1987 c.94 §5; 1995 c.215 §5]
 
 ## Provenance & change history
 

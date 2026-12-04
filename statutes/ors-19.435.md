@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 19.435 — Memorandum decisions. Chapter 19 (Appeals), 2025 Edition.
 
 ## Full text
 
-19.435 Memorandum decisions. The Supreme Court or the Court of Appeals may decide cases before it by means of memorandum decisions and shall prepare full opinions only in such cases as it deems proper. [Formerly 19.180] (Attorney Fees and Penalties) 
+19.435 Memorandum decisions. The Supreme Court or the Court of Appeals may decide cases before it by means of memorandum decisions and shall prepare full opinions only in such cases as it deems proper. [Formerly 19.180]
+
+(Attorney Fees and Penalties)
 
 ## Provenance & change history
 

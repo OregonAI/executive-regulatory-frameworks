@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,11 @@ ORS 36.502 — Effect of failure to make required statement or to appear at oral
 
 ## Full text
 
-36.502 Effect of failure to make required statement or to appear at oral hearing.
+36.502 Effect of failure to make required statement or to appear at oral hearing. (1) Unless otherwise agreed by the parties, where, without showing sufficient cause, the claimant fails to communicate the statement of claim of the claimant in accordance with ORS 36.498 (1) and (2), the arbitral tribunal shall terminate the proceedings.
 
-(1) Unless otherwise agreed by the parties, where, without showing sufficient cause, the claimant fails to communicate the statement of claim of the claimant in accordance with ORS 36.498
+(2) Unless otherwise agreed by the parties, where, without showing sufficient cause, the respondent fails to communicate the statement of defense of the respondent in accordance with ORS 36.498 (1) and (2), the arbitral tribunal shall continue the proceedings without treating that failure in itself as an admission of the claimant’s allegations.
 
-(1) and (2), the arbitral tribunal shall terminate the proceedings.
-
-(2) Unless otherwise agreed by the parties, where, without showing sufficient cause, the respondent fails to communicate the statement of defense of the respondent in accordance with ORS 36.498
-
-(1) and (2), the arbitral tribunal shall continue the proceedings without treating that failure in itself as an admission of the claimant’s allegations.
-
-(3) Unless otherwise agreed by the parties, where, without showing sufficient cause, a party fails to appear at an oral hearing or to produce documentary evidence, the arbitral tribunal may continue with the proceedings and make the arbitral award on the evidence before it. [1991 c.405 §28] 
+(3) Unless otherwise agreed by the parties, where, without showing sufficient cause, a party fails to appear at an oral hearing or to produce documentary evidence, the arbitral tribunal may continue with the proceedings and make the arbitral award on the evidence before it. [1991 c.405 §28]
 
 ## Provenance & change history
 

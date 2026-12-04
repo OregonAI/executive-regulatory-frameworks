@@ -23,7 +23,7 @@ enacted: 1959
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.060 — To whom directed; return. Chapter 34 (Writs), 2025 Edition.
 
 ## Full text
 
-34.060 To whom directed; return. The writ shall be directed to the court, officer, or tribunal whose decision or determination is sought to be reviewed, or to the clerk or other person having the custody of its records or proceedings, requiring return of the writ to the circuit court, with a certified copy of the record or proceedings in question annexed thereto, so that the same may be reviewed by the circuit court. The court allowing the writ shall fix the date on which it is to be returned, and such date shall be specified in the writ. [Amended by 1959 c.638 §9] 
+34.060 To whom directed; return. The writ shall be directed to the court, officer, or tribunal whose decision or determination is sought to be reviewed, or to the clerk or other person having the custody of its records or proceedings, requiring return of the writ to the circuit court, with a certified copy of the record or proceedings in question annexed thereto, so that the same may be reviewed by the circuit court. The court allowing the writ shall fix the date on which it is to be returned, and such date shall be specified in the writ. [Amended by 1959 c.638 §9]
 
 ## Provenance & change history
 

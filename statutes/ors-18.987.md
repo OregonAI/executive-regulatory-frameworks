@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 18.987 — Purchaser’s interest in land sale contract; leasehold interest 
 
 ## Full text
 
-18.987 Purchaser’s interest in land sale contract; leasehold interest in land with unexpired term of more than two years.
-
-(1) Except as provided in this section, a purchaser’s interest in a land sale contract, as defined by ORS 18.960, or a leasehold interest in land with an unexpired term of more than two years must be levied on and sold in the same manner as provided for real property under ORS 18.860 to 18.993.
+18.987 Purchaser’s interest in land sale contract; leasehold interest in land with unexpired term of more than two years. (1) Except as provided in this section, a purchaser’s interest in a land sale contract, as defined by ORS 18.960, or a leasehold interest in land with an unexpired term of more than two years must be levied on and sold in the same manner as provided for real property under ORS 18.860 to 18.993.
 
 (2) The legal description required by ORS 18.875 (1)(e) in instructions to a sheriff directing the sale of a purchaser’s interest in a land sale contract, as defined by ORS 18.960, or the sale of a leasehold interest in land with an unexpired term of more than two years must be of the property sold under the land sale contract, or of the real property subject to the lease.
 
-(3) There is no right of redemption if a purchaser’s interest in a land sale contract, as defined by ORS 18.960, is sold at an execution sale pursuant to a judgment enforcing the seller’s rights under the contract and if the judgment directing the sale of the purchaser’s interest indicates that the purchaser’s interest is sold without redemption rights. [2005 c.542 §50] 
+(3) There is no right of redemption if a purchaser’s interest in a land sale contract, as defined by ORS 18.960, is sold at an execution sale pursuant to a judgment enforcing the seller’s rights under the contract and if the judgment directing the sale of the purchaser’s interest indicates that the purchaser’s interest is sold without redemption rights. [2005 c.542 §50]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -77,13 +77,21 @@ ORS 197A.325 — Review of final decision of city; rules. Chapter 197A (Chapter 
 
 ## Full text
 
-197A.325 Review of final decision of city; rules.
+197A.325 Review of final decision of city; rules. (1) Notwithstanding ORS 197.626, when a city evaluates or amends the urban growth boundary of the city pursuant to ORS 197A.310 or 197A.312, the Land Use Board of Appeals has jurisdiction for review of a final decision of the city.
 
-(1) Notwithstanding ORS 197.626, when a city evaluates or amends the urban growth boundary of the city pursuant to ORS 197A.310 or 197A.312, the Land Use Board of Appeals has jurisdiction for review of a final decision of the city.
+(2) The board shall review the final decision of the city under ORS 197A.285 and 197A.300 to 197A.325 as provided in ORS 197.805 to 197.855, except that:
 
-(2) The board shall review the final decision of the city under ORS 197A.285 and 197A.300 to 197A.325 as provided in ORS 197.805 to 197.855, except that: (a) In circumstances in which the Land Conservation and Development Commission has specified by rule a number or a range of numbers that the city may use: (A) The city is not required to adopt findings to support the use of the number or a number within the range of numbers; and (B) The board’s review of the number may determine only that the city has used a number that is allowed by the rule. (b) The board shall affirm an interpretation by a local government of its comprehensive plan or land use regulations unless that interpretation is clearly erroneous.
+(a) In circumstances in which the Land Conservation and Development Commission has specified by rule a number or a range of numbers that the city may use:
 
-(3) Notwithstanding ORS 197.628 and 197.629, when a city evaluates or amends the urban growth boundary of the city pursuant to ORS 197A.310 or 197A.312, the city is not required to commence or complete periodic review. The commission shall, by rule, specify alternate means to ensure that the comprehensive plan and land use regulations of the city comply with the statewide land use planning goals and are updated over time to reflect changing conditions and needs. [2013 c.575 §8; 2024 c.102 §42] (Planning by Metro Cities and Metro) 
+(A) The city is not required to adopt findings to support the use of the number or a number within the range of numbers; and
+
+(B) The board’s review of the number may determine only that the city has used a number that is allowed by the rule.
+
+(b) The board shall affirm an interpretation by a local government of its comprehensive plan or land use regulations unless that interpretation is clearly erroneous.
+
+(3) Notwithstanding ORS 197.628 and 197.629, when a city evaluates or amends the urban growth boundary of the city pursuant to ORS 197A.310 or 197A.312, the city is not required to commence or complete periodic review. The commission shall, by rule, specify alternate means to ensure that the comprehensive plan and land use regulations of the city comply with the statewide land use planning goals and are updated over time to reflect changing conditions and needs. [2013 c.575 §8; 2024 c.102 §42]
+
+(Planning by Metro Cities and Metro)
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 90.113 — Additional exclusion from application of chapter. Chapter 90 (Res
 
 ## Full text
 
-90.113 Additional exclusion from application of chapter. Residence in a licensed program, facility or home described in ORS 430.306 to 430.375, 430.380, 430.381, 430.397 to 430.401, 430.405 to 430.565, 430.570, 430.590, 430.709, 443.400 to 443.455, 443.705 to 443.825 or 443.835 is not governed by this chapter. [2007 c.715 §2; 2009 c.595 §58] 
+90.113 Additional exclusion from application of chapter. Residence in a licensed program, facility or home described in ORS 430.306 to 430.375, 430.380, 430.381, 430.397 to 430.401, 430.405 to 430.565, 430.570, 430.590, 430.709, 443.400 to 443.455, 443.705 to 443.825 or 443.835 is not governed by this chapter. [2007 c.715 §2; 2009 c.595 §58]
 
 ## Provenance & change history
 

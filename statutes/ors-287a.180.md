@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,35 @@ ORS 287A.180 — Short-term borrowing by public body. Chapter 287A (Chapter 287A
 
 ## Full text
 
-287A.180 Short-term borrowing by public body.
+287A.180 Short-term borrowing by public body. (1) In addition to any other authority to issue revenue bonds, but subject to applicable limitations imposed by the Oregon Constitution or the charter or ordinance of the public body, a public body may issue revenue bonds pursuant to this section:
 
-(1) In addition to any other authority to issue revenue bonds, but subject to applicable limitations imposed by the Oregon Constitution or the charter or ordinance of the public body, a public body may issue revenue bonds pursuant to this section: (a) In anticipation of tax revenues or other moneys; (b) To provide interim financing for capital projects to be undertaken by the public body; or (c) To refund revenue bonds issued pursuant to this section.
+(a) In anticipation of tax revenues or other moneys;
 
-(2) To secure revenue bonds authorized under this section, a public body may: (a) Pledge all or part of the revenues of the public body that may lawfully be used to secure payment of the revenue bonds. (b) Obtain credit enhancement devices for the revenue bonds authorized by this section. (c) Establish debt service reserves. (d) Enter into covenants, by ordinance, resolution or agreement, for the protection and security of the owners of revenue bonds authorized by this section. The covenants constitute enforceable contracts with the owners of the revenue bonds.
+(b) To provide interim financing for capital projects to be undertaken by the public body; or
 
-(3) Revenue bonds authorized by this section that are issued in anticipation of revenues and revenue bonds issued under subsection (1)(c) of this section: (a) Must mature within 13 months after they are issued; and (b) May not be issued in a principal amount that exceeds 80 percent of the taxes or other revenues, except grant moneys, that the public body has budgeted or otherwise reasonably expects to have available to pay the revenue bonds.
+(c) To refund revenue bonds issued pursuant to this section.
+
+(2) To secure revenue bonds authorized under this section, a public body may:
+
+(a) Pledge all or part of the revenues of the public body that may lawfully be used to secure payment of the revenue bonds.
+
+(b) Obtain credit enhancement devices for the revenue bonds authorized by this section.
+
+(c) Establish debt service reserves.
+
+(d) Enter into covenants, by ordinance, resolution or agreement, for the protection and security of the owners of revenue bonds authorized by this section. The covenants constitute enforceable contracts with the owners of the revenue bonds.
+
+(3) Revenue bonds authorized by this section that are issued in anticipation of revenues and revenue bonds issued under subsection (1)(c) of this section:
+
+(a) Must mature within 13 months after they are issued; and
+
+(b) May not be issued in a principal amount that exceeds 80 percent of the taxes or other revenues, except grant moneys, that the public body has budgeted or otherwise reasonably expects to have available to pay the revenue bonds.
 
 (4) Revenue bonds authorized by this section that are issued in anticipation of grant moneys or to provide interim financing for capital projects and revenue bonds issued under subsection (1)(c) of this section must mature not later than five years after the revenue bonds are issued.
 
-(5) The debt limitations imposed by law or the charter of a public body do not apply to revenue bonds or credit enhancement devices authorized by this section. [2007 c.783 §47] (Debt Limits) 
+(5) The debt limitations imposed by law or the charter of a public body do not apply to revenue bonds or credit enhancement devices authorized by this section. [2007 c.783 §47]
+
+(Debt Limits)
 
 ## Provenance & change history
 

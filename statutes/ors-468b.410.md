@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,25 @@ ORS 468B.410 — Oil Spill Prevention Fund; uses. Chapter 468B (Chapter 468B), 2
 
 ## Full text
 
-468B.410 Oil Spill Prevention Fund; uses.
-
-(1) The Oil Spill Prevention Fund is established separate and distinct from the General Fund in the State Treasury. Interest earned on the fund shall be credited to the fund. Moneys received by the Department of Environmental Quality for the purpose of oil and hazardous material spill prevention and the fees collected under ORS 468B.405 shall be paid into the State Treasury and credited to the fund.
+468B.410 Oil Spill Prevention Fund; uses. (1) The Oil Spill Prevention Fund is established separate and distinct from the General Fund in the State Treasury. Interest earned on the fund shall be credited to the fund. Moneys received by the Department of Environmental Quality for the purpose of oil and hazardous material spill prevention and the fees collected under ORS 468B.405 shall be paid into the State Treasury and credited to the fund.
 
 (2) The State Treasurer shall invest and reinvest moneys in the Oil Spill Prevention Fund in the manner prescribed by law.
 
-(3) The moneys in the Oil Spill Prevention Fund are appropriated continuously to the Department of Environmental Quality to be used in the manner described in subsection
+(3) The moneys in the Oil Spill Prevention Fund are appropriated continuously to the Department of Environmental Quality to be used in the manner described in subsection (4) of this section.
 
-(4) of this section.
+(4) The Oil Spill Prevention Fund may be used by the Department of Environmental Quality to:
 
-(4) The Oil Spill Prevention Fund may be used by the Department of Environmental Quality to: (a) Pay all costs of the department incurred to: (A) Review the contingency plans submitted under ORS 468B.360; (B) Conduct training, response exercises, inspection and tests in order to verify equipment inventories and ability to prevent and respond to oil release emergencies and to undertake other activities intended to verify or establish the preparedness of the state, a municipality or a party required by ORS 468B.345 to 468B.415 to have an approved contingency plan to act in accordance with that plan; and (C) Verify or establish proof of financial responsibility required by ORS 468B.390. (b) Review and revise the oil spill response plan required by ORS 468B.495 and 468B.500.
+(a) Pay all costs of the department incurred to:
 
-(5) Notwithstanding any contrary provision of subsection
+(A) Review the contingency plans submitted under ORS 468B.360;
 
-(4) of this section, moneys in the Oil Spill Prevention Fund may not be used to pay the costs of the department that may be paid with moneys deposited in the High Hazard Train Route Oil Spill Preparedness Fund established under ORS 468B.435. [1991 c.651 §18; 2019 c.581 §15] 
+(B) Conduct training, response exercises, inspection and tests in order to verify equipment inventories and ability to prevent and respond to oil release emergencies and to undertake other activities intended to verify or establish the preparedness of the state, a municipality or a party required by ORS 468B.345 to 468B.415 to have an approved contingency plan to act in accordance with that plan; and
+
+(C) Verify or establish proof of financial responsibility required by ORS 468B.390.
+
+(b) Review and revise the oil spill response plan required by ORS 468B.495 and 468B.500.
+
+(5) Notwithstanding any contrary provision of subsection (4) of this section, moneys in the Oil Spill Prevention Fund may not be used to pay the costs of the department that may be paid with moneys deposited in the High Hazard Train Route Oil Spill Preparedness Fund established under ORS 468B.435. [1991 c.651 §18; 2019 c.581 §15]
 
 ## Provenance & change history
 

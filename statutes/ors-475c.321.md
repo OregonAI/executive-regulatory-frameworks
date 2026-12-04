@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 475C.321 — Prohibition against producing identification that falsely indic
 
 ## Full text
 
-475C.321 Prohibition against producing identification that falsely indicates age; protections for reliance on identification.
-
-(1) A person may not produce any piece of identification that falsely indicates the person’s age.
+475C.321 Prohibition against producing identification that falsely indicates age; protections for reliance on identification. (1) A person may not produce any piece of identification that falsely indicates the person’s age.
 
 (2) Violation of this section is a Class A misdemeanor.
 
-(3) If a piece of identification is offered as evidence in any administrative or criminal prosecution of a licensee or licensee representative for sale or service of a marijuana item to a person under 21 years of age, the licensee or licensee representative is not guilty of any offense prohibiting a person from selling or serving a marijuana item to a person under 21 years of age unless it is demonstrated that a reasonable person would have determined that the identification exhibited by the person under 21 years of age was altered, or that the identification exhibited by the person under 21 years of age did not accurately describe the person to whom the marijuana item was sold or served. [Formerly 475B.321] 
+(3) If a piece of identification is offered as evidence in any administrative or criminal prosecution of a licensee or licensee representative for sale or service of a marijuana item to a person under 21 years of age, the licensee or licensee representative is not guilty of any offense prohibiting a person from selling or serving a marijuana item to a person under 21 years of age unless it is demonstrated that a reasonable person would have determined that the identification exhibited by the person under 21 years of age was altered, or that the identification exhibited by the person under 21 years of age did not accurately describe the person to whom the marijuana item was sold or served. [Formerly 475B.321]
 
 ## Provenance & change history
 

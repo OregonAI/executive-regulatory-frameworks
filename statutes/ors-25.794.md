@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 25.794 — Verification of employment; information about compensation and be
 
 ## Full text
 
-25.794 Verification of employment; information about compensation and benefits; rules.
-
-(1) Upon the request of the administrator or an equivalent agency providing child support services in another state, all persons or entities in the state, including but not limited to for-profit, nonprofit and government employers, shall verify the employment of individuals and provide, in addition and if requested, information about compensation and benefits paid to the individual whether as an employee or a contractor.
+25.794 Verification of employment; information about compensation and benefits; rules. (1) Upon the request of the administrator or an equivalent agency providing child support services in another state, all persons or entities in the state, including but not limited to for-profit, nonprofit and government employers, shall verify the employment of individuals and provide, in addition and if requested, information about compensation and benefits paid to the individual whether as an employee or a contractor.
 
 (2) Upon request of an enforcing agency of another state, only a court or enforcing agency of Oregon may enforce a request for information made by the enforcing agency of the other state under this section.
 

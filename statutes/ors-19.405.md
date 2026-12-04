@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 19.405 — Certification of appeal to Supreme Court. Chapter 19 (Appeals), 2
 
 ## Full text
 
-19.405 Certification of appeal to Supreme Court.
+19.405 Certification of appeal to Supreme Court. (1) When the Court of Appeals has jurisdiction of an appeal, the court, through the Chief Judge and pursuant to appellate rules, may certify the appeal to the Supreme Court in lieu of disposition by the Court of Appeals. The Court of Appeals shall provide notice of certification to the parties to the appeal.
 
-(1) When the Court of Appeals has jurisdiction of an appeal, the court, through the Chief Judge and pursuant to appellate rules, may certify the appeal to the Supreme Court in lieu of disposition by the Court of Appeals. The Court of Appeals shall provide notice of certification to the parties to the appeal.
+(2) The Supreme Court, by order entered within 20 days after the date of receiving certification of an appeal from the Court of Appeals under subsection (1) of this section, may accept or deny acceptance of the certified appeal. The Supreme Court, by order entered within that 20-day period, may extend by not more than 10 days the time for acceptance or denial of acceptance of the certified appeal. If the Supreme Court accepts a certified appeal, the Court of Appeals shall transmit the record of the case and the briefs of parties to the Supreme Court, the Supreme Court shall have jurisdiction of the cause, and the appeal shall be considered pending in the Supreme Court without additional notice of appeal, filing fee, undertaking or, except as the Supreme Court may require, briefs of parties. A certified appeal shall remain pending in the Court of Appeals before the Supreme Court accepts or denies acceptance, and if the Supreme Court denies acceptance or fails to accept or deny acceptance within the time provided for in this subsection. The Supreme Court shall provide notice of acceptance or denial of acceptance of certification to the parties to the appeal. [Formerly 19.210]
 
-(2) The Supreme Court, by order entered within 20 days after the date of receiving certification of an appeal from the Court of Appeals under subsection
-
-(1) of this section, may accept or deny acceptance of the certified appeal. The Supreme Court, by order entered within that 20-day period, may extend by not more than 10 days the time for acceptance or denial of acceptance of the certified appeal. If the Supreme Court accepts a certified appeal, the Court of Appeals shall transmit the record of the case and the briefs of parties to the Supreme Court, the Supreme Court shall have jurisdiction of the cause, and the appeal shall be considered pending in the Supreme Court without additional notice of appeal, filing fee, undertaking or, except as the Supreme Court may require, briefs of parties. A certified appeal shall remain pending in the Court of Appeals before the Supreme Court accepts or denies acceptance, and if the Supreme Court denies acceptance or fails to accept or deny acceptance within the time provided for in this subsection. The Supreme Court shall provide notice of acceptance or denial of acceptance of certification to the parties to the appeal. [Formerly 19.210] (Stipulated Dismissals and Settlements) 
+(Stipulated Dismissals and Settlements)
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 70.045 — Effect of ORS 70.020 to 70.040. Chapter 70 (Limited Partnerships)
 
 (2) Limits or affects the right to serve any process, notice or demand required or permitted by law to be served upon a limited partnership or the general partners thereof in any other manner now or hereafter permitted by law; or
 
-(3) Enlarges the purposes for which service on the Secretary of State is permitted when the purposes are limited by any other provision of law. [1985 c.677 §5e] 
+(3) Enlarges the purposes for which service on the Secretary of State is permitted when the purposes are limited by any other provision of law. [1985 c.677 §5e]
 
 ## Provenance & change history
 

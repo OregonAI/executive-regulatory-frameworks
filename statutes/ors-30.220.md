@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.220 — Parties. Chapter 30 (Actions and Suits in Particular Cases), 2025
 
 ## Full text
 
-30.220 Parties. When a public officer by official misconduct or neglect of duty forfeits an official undertaking or other security of the public officer, or renders the sureties of the public officer liable thereon, any person injured by the misconduct or neglect, or who is by law entitled to the benefit of the security, may maintain an action thereon in the name of the person, against the officer and the sureties of the officer, to recover the amount to which the person may by reason thereof be entitled. 
+30.220 Parties. When a public officer by official misconduct or neglect of duty forfeits an official undertaking or other security of the public officer, or renders the sureties of the public officer liable thereon, any person injured by the misconduct or neglect, or who is by law entitled to the benefit of the security, may maintain an action thereon in the name of the person, against the officer and the sureties of the officer, to recover the amount to which the person may by reason thereof be entitled.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 65.016 — Forms; rules. Chapter 65 (Nonprofit Corporations), 2025 Edition.
 
 ## Full text
 
-65.016 Forms; rules. Upon request, the Secretary of State may furnish forms for documents required or permitted to be filed by this chapter. The Secretary of State may by rule require the use of the forms. [1989 c.1010 §4; 1995 c.215 §13] 
+65.016 Forms; rules. Upon request, the Secretary of State may furnish forms for documents required or permitted to be filed by this chapter. The Secretary of State may by rule require the use of the forms. [1989 c.1010 §4; 1995 c.215 §13]
 
 ## Provenance & change history
 

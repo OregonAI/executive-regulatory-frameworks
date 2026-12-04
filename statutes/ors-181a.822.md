@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,13 +54,23 @@ ORS 181A.822 — Definitions for ORS 181A.822 to 181A.829. Chapter 181A (State P
 
 (2) “Federal immigration authority” means the United States Department of Homeland Security, the United States Immigration and Customs Enforcement, the United States Citizenship and Immigration Services, the United States Customs and Border Protection or a successor agency, any other federal immigration agency or official, or any other entity to which a federal immigration agency delegates or assigns the authority to detect, investigate or enforce violations of immigration law.
 
-(3) “Immigration enforcement” means any activity that has as a purpose the apprehension or identification of an individual in order to: (a) Subject the individual to civil immigration arrest, civil immigration detention, removal or deportation proceedings or removal or deportation from the United States; or (b) Criminally prosecute the individual for offenses related to federal laws regarding immigration status.
+(3) “Immigration enforcement” means any activity that has as a purpose the apprehension or identification of an individual in order to:
 
-(4) “Law enforcement agency” means: (a) County sheriffs, municipal police departments, police departments established by a university under ORS 352.121 or 353.125; (b) The Oregon State Police; and (c) Corrections officers.
+(a) Subject the individual to civil immigration arrest, civil immigration detention, removal or deportation proceedings or removal or deportation from the United States; or
+
+(b) Criminally prosecute the individual for offenses related to federal laws regarding immigration status.
+
+(4) “Law enforcement agency” means:
+
+(a) County sheriffs, municipal police departments, police departments established by a university under ORS 352.121 or 353.125;
+
+(b) The Oregon State Police; and
+
+(c) Corrections officers.
 
 (5) “Officer” means an individual employed or contracted as an officer of a law enforcement agency whether or not the individual is on duty.
 
-(6) “Public body” has the meaning given that term in ORS 174.109. [2021 c.550 §1] 
+(6) “Public body” has the meaning given that term in ORS 174.109. [2021 c.550 §1]
 
 ## Provenance & change history
 

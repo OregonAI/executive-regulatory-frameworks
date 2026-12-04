@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 708A.350 — Obligations secured by government bonds. Chapter 708A (Chapter 
 
 (3) The bonds are payable from ad valorem taxes; and
 
-(4) The bonds are rated in one of the four highest grades by a recognized investment service organization that has been engaged regularly and continuously for a period of not less than 10 years in rating state and municipal bonds. [1997 c.631 §155] 
+(4) The bonds are rated in one of the four highest grades by a recognized investment service organization that has been engaged regularly and continuously for a period of not less than 10 years in rating state and municipal bonds. [1997 c.631 §155]
 
 ## Provenance & change history
 

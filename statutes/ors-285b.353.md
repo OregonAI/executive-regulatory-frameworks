@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 285B.353 — Administrative expenses. Chapter 285B (Chapter 285B), 2025 Edit
 
 ## Full text
 
-285B.353 Administrative expenses. The administrative expenses of the State Treasurer shall be charged against bond proceeds or project revenues. [Formerly 285.365] 
+285B.353 Administrative expenses. The administrative expenses of the State Treasurer shall be charged against bond proceeds or project revenues. [Formerly 285.365]
 
 ## Provenance & change history
 

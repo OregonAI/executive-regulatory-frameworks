@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,11 +53,21 @@ ORS 25.750 — Suspension of licenses, certificates, permits and registrations; 
 
 ## Full text
 
-25.750 Suspension of licenses, certificates, permits and registrations; when authorized; rules.
+25.750 Suspension of licenses, certificates, permits and registrations; when authorized; rules. (1) All licenses, certificates, permits or registrations that a person is required by state law to possess in order to engage in an occupation or profession or to use a particular occupational or professional title, all annual licenses issued to individuals by the Oregon Liquor and Cannabis Commission, all driver licenses or permits issued by the Department of Transportation and recreational hunting and fishing licenses, as defined by rule of the Department of Justice, are subject to suspension by the respective issuing entities upon certification to the issuing entity by the administrator that a child support case record is being maintained by the Department of Justice, that the case is being enforced by the administrator under the provisions of ORS 25.080 and that one or both of the following conditions apply:
 
-(1) All licenses, certificates, permits or registrations that a person is required by state law to possess in order to engage in an occupation or profession or to use a particular occupational or professional title, all annual licenses issued to individuals by the Oregon Liquor and Cannabis Commission, all driver licenses or permits issued by the Department of Transportation and recreational hunting and fishing licenses, as defined by rule of the Department of Justice, are subject to suspension by the respective issuing entities upon certification to the issuing entity by the administrator that a child support case record is being maintained by the Department of Justice, that the case is being enforced by the administrator under the provisions of ORS 25.080 and that one or both of the following conditions apply: (a) That the party holding the license, certificate, permit or registration is in arrears under any child support judgment or order, in an amount equal to the greater of three months of support or $2,500, and: (A) Has not entered into an agreement with the administrator with respect to the child support obligation; or (B) Is not in compliance with an agreement entered into with the administrator; or (b) That the party holding the license, certificate, permit or registration has failed, after receiving appropriate notice, to comply with a subpoena or other procedural order relating to a parentage or child support proceeding and: (A) Has not entered into an agreement with the administrator with respect to compliance; or (B) Is not in compliance with such an agreement.
+(a) That the party holding the license, certificate, permit or registration is in arrears under any child support judgment or order, in an amount equal to the greater of three months of support or $2,500, and:
 
-(2) The Department of Justice by rule shall specify the conditions and terms of agreements, compliance with which precludes the suspension of the license, certificate, permit or registration. [1993 c.365 §2; 1995 c.620 §1; 1995 c.750 §7; 1997 c.704 §37; 1999 c.80 §11; 2001 c.323 §1; 2001 c.455 §14; 2003 c.73 §43; 2009 c.209 §1; 2017 c.651 §12; 2021 c.351 §1] 
+(A) Has not entered into an agreement with the administrator with respect to the child support obligation; or
+
+(B) Is not in compliance with an agreement entered into with the administrator; or
+
+(b) That the party holding the license, certificate, permit or registration has failed, after receiving appropriate notice, to comply with a subpoena or other procedural order relating to a parentage or child support proceeding and:
+
+(A) Has not entered into an agreement with the administrator with respect to compliance; or
+
+(B) Is not in compliance with such an agreement.
+
+(2) The Department of Justice by rule shall specify the conditions and terms of agreements, compliance with which precludes the suspension of the license, certificate, permit or registration. [1993 c.365 §2; 1995 c.620 §1; 1995 c.750 §7; 1997 c.704 §37; 1999 c.80 §11; 2001 c.323 §1; 2001 c.455 §14; 2003 c.73 §43; 2009 c.209 §1; 2017 c.651 §12; 2021 c.351 §1]
 
 ## Provenance & change history
 

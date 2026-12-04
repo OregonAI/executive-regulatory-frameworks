@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 75.1010 — Short title. Chapter 75 (Letters of Credit), 2025 Edition.
 
 ## Full text
 
-75.1010 Short title. This chapter may be cited as Uniform Commercial Code–Letters of Credit. [1961 c.726 §75.1010] 
+75.1010 Short title. This chapter may be cited as Uniform Commercial Code–Letters of Credit. [1961 c.726 §75.1010]
 
 ## Provenance & change history
 

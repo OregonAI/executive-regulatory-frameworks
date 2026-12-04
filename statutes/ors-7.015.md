@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 7.015 — Consolidation of records. Chapter 7 (Records and Files of Courts),
 
 ## Full text
 
-7.015 Consolidation of records. Any of the records of the court required under ORS 7.010 may be consolidated, as the court may deem appropriate, so long as the essential elements of information and the inherent purpose of those records are maintained. [1975 c.588 §2] 
+7.015 Consolidation of records. Any of the records of the court required under ORS 7.010 may be consolidated, as the court may deem appropriate, so long as the essential elements of information and the inherent purpose of those records are maintained. [1975 c.588 §2]
 
 ## Provenance & change history
 

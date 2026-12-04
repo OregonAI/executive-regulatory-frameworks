@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,27 +48,69 @@ ORS 18.896 — Challenge to execution form. Chapter 18 (Judgments), 2025 Edition
 
 ## Full text
 
-18.896 Challenge to execution form.
+18.896 Challenge to execution form. (1) The challenge to execution form described in this section does not expand or restrict the law relating to exempt property. A determination as to whether property is exempt from attachment or execution must be made by reference to other law. The form provided in this section may be modified to provide more information or to update the notice based on subsequent changes in exemption laws.
 
-(1) The challenge to execution form described in this section does not expand or restrict the law relating to exempt property. A determination as to whether property is exempt from attachment or execution must be made by reference to other law. The form provided in this section may be modified to provide more information or to update the notice based on subsequent changes in exemption laws.
+(2) Except as provided in ORS 18.897, a challenge to execution form must be in substantially the following form: ______________________________________________________________________________ ________ COURT COUNTY OF ________
 
-(2) Except as provided in ORS 18.897, a challenge to execution form must be in substantially the following form: ______________________________________________________________________________ ________ COURT COUNTY OF ________ ______ ) CHALLENGE TO Plaintiff, ) EXECUTION ) vs. ) Case No. _____ ) ______ ) Defendant. ) THIS FORM MAY BE USED BY THE DEBTOR ONLY FOR THE FOLLOWING PURPOSES:
+______ ) CHALLENGE TO Plaintiff, ) EXECUTION
+
+)
+
+vs. ) Case No. _____
+
+) ______ ) Defendant. )
+
+THIS FORM MAY BE USED BY THE DEBTOR ONLY FOR THE FOLLOWING PURPOSES:
 
 (1) To claim such exemptions from execution as are permitted by law.
 
-(2) To assert that the amount specified in the writ of execution as being subject to execution is greater than the total amount owed. THIS FORM MAY BE USED BY PERSONS OTHER THAN THE DEBTOR ONLY TO CLAIM AN INTEREST IN THE PROPERTY THAT IS TO BE SOLD ON EXECUTION. THIS FORM MAY NOT BE USED TO CHALLENGE THE VALIDITY OF THE DEBT. I/We claim that the following described property or money is exempt from execution: ______________________________________________________________________________ ______________________________________________________________________________ I/We believe this property is exempt from execution because (the Notice of Exempt Property at the end of this form describes most types of property that you can claim as exempt from execution): ______________________________________________________________________________ ______________________________________________________________________________ I am a person other than the Debtor and I have the following interest in the property: ______________________________________________________________________________ ______________________________________________________________________________ Name ________ Name ________ Signature ______ Signature ______ Address ______ Address ______ ____________ ____________ Telephone Telephone Number ______ Number ______ (Required) (Required) YOU MUST ACT PROMPTLY IF YOU WANT TO GET YOUR MONEY OR PROPERTY BACK. You may seek to reclaim your exempt property by doing the following:
+(2) To assert that the amount specified in the writ of execution as being subject to execution is greater than the total amount owed.
+
+THIS FORM MAY BE USED BY PERSONS OTHER THAN THE DEBTOR ONLY TO CLAIM AN INTEREST IN THE PROPERTY THAT IS TO BE SOLD ON EXECUTION.
+
+THIS FORM MAY NOT BE USED TO CHALLENGE THE VALIDITY OF THE DEBT.
+
+I/We claim that the following described property or money is exempt from execution: ______________________________________________________________________________ ______________________________________________________________________________
+
+I/We believe this property is exempt from execution because (the Notice of Exempt Property at the end of this form describes most types of property that you can claim as exempt from execution): ______________________________________________________________________________ ______________________________________________________________________________
+
+I am a person other than the Debtor and I have the following interest in the property: ______________________________________________________________________________ ______________________________________________________________________________
+
+Name ________ Name ________ Signature ______ Signature ______ Address ______ Address ______ ____________ ____________ Telephone Telephone Number ______ Number ______ (Required) (Required)
+
+YOU MUST ACT PROMPTLY IF YOU WANT TO GET YOUR MONEY OR PROPERTY BACK. You may seek to reclaim your exempt property by doing the following:
 
 (1) Fill out the Challenge to Execution form that you received with this notice.
 
 (2) Mail or deliver the Challenge to Execution form to the court administrator at the address shown on the writ of execution.
 
-(3) Mail or deliver a copy of the Challenge to Execution form to the judgment creditor at the address shown on the writ of execution. You should be prepared to explain your exemption in court. If you have any questions about the execution or the debt, you should see an attorney. YOU MAY USE THE CHALLENGE TO EXECUTION FORM ONLY FOR THE FOLLOWING PURPOSES:
+(3) Mail or deliver a copy of the Challenge to Execution form to the judgment creditor at the address shown on the writ of execution.
+
+You should be prepared to explain your exemption in court. If you have any questions about the execution or the debt, you should see an attorney.
+
+YOU MAY USE THE CHALLENGE TO EXECUTION FORM ONLY FOR THE FOLLOWING PURPOSES:
 
 (1) To claim such exemptions from execution as are permitted by law.
 
-(2) To assert that the amount specified in the writ of execution as being subject to execution is greater than the total amount owed. YOU MAY NOT USE THE CHALLENGE TO EXECUTION FORM TO CHALLENGE THE VALIDITY OF THE DEBT. IF YOU CLAIM AN EXEMPTION IN BAD FAITH, YOU MAY BE SUBJECT TO PENALTIES IMPOSED BY THE COURT THAT COULD INCLUDE A FINE. Penalties that you could be subject to are listed in ORS 18.899. NOTICE OF EXEMPT PROPERTY Property belonging to you may have been taken or held in order to satisfy a debt. The debt may be reflected in a judgment or in a warrant or order issued by a state agency. Important legal papers are enclosed. YOU MAY BE ABLE TO GET YOUR PROPERTY BACK, SO READ THIS NOTICE CAREFULLY. State and federal law specify that certain property may not be taken. Some of the property that you may be able to get back is listed below.
+(2) To assert that the amount specified in the writ of execution as being subject to execution is greater than the total amount owed.
 
-(1) Your disposable earnings, as described in ORS 18.375 and 18.385, in an amount that does not exceed the greater of: (a) 75 percent of your take-home wages; or (b) $___ per workweek for wages earned before (date) and $___ per workweek for wages earned after (date). Note: The garnishor is required to insert the applicable years and wage exemption amounts published on the Judicial Department website pursuant to ORS 18.385 (3).
+YOU MAY NOT USE THE CHALLENGE TO EXECUTION FORM TO CHALLENGE THE VALIDITY OF THE DEBT.
+
+IF YOU CLAIM AN EXEMPTION IN BAD FAITH, YOU MAY BE SUBJECT TO PENALTIES IMPOSED BY THE COURT THAT COULD INCLUDE A FINE. Penalties that you could be subject to are listed in ORS 18.899.
+
+NOTICE OF EXEMPT PROPERTY
+
+Property belonging to you may have been taken or held in order to satisfy a debt. The debt may be reflected in a judgment or in a warrant or order issued by a state agency. Important legal papers are enclosed.
+
+YOU MAY BE ABLE TO GET YOUR PROPERTY BACK, SO READ THIS NOTICE CAREFULLY.
+
+State and federal law specify that certain property may not be taken. Some of the property that you may be able to get back is listed below.
+
+(1) Your disposable earnings, as described in ORS 18.375 and 18.385, in an amount that does not exceed the greater of:
+
+(a) 75 percent of your take-home wages; or
+
+(b) $___ per workweek for wages earned before (date) and $___ per workweek for wages earned after (date). Note: The garnishor is required to insert the applicable years and wage exemption amounts published on the Judicial Department website pursuant to ORS 18.385 (3).
 
 (2) Social Security benefits.
 
@@ -90,7 +132,15 @@ ORS 18.896 — Challenge to execution form. Chapter 18 (Judgments), 2025 Edition
 
 (11) Proceeds from the sale of a homestead described in item 10, up to the limits described in item 10, if you hold the proceeds for less than one year and intend to use those proceeds to procure another homestead.
 
-(12) Household goods, furniture, radios, a television set and utensils with a combined value not to exceed $3,000. *(13) A vehicle, including an automobile, truck, trailer, truck and trailer or other motor vehicle, with a value not to exceed $10,000. *(14) Tools, implements, apparatus, team, harness or library that are necessary to carry on your occupation, with a combined value not to exceed $5,000. *(15) Books, pictures and musical instruments with a combined value not to exceed $600. *(16) Wearing apparel, jewelry and other personal items with a combined value not to exceed $1,800.
+(12) Household goods, furniture, radios, a television set and utensils with a combined value not to exceed $3,000.
+
+*(13) A vehicle, including an automobile, truck, trailer, truck and trailer or other motor vehicle, with a value not to exceed $10,000.
+
+*(14) Tools, implements, apparatus, team, harness or library that are necessary to carry on your occupation, with a combined value not to exceed $5,000.
+
+*(15) Books, pictures and musical instruments with a combined value not to exceed $600.
+
+*(16) Wearing apparel, jewelry and other personal items with a combined value not to exceed $1,800.
 
 (17) Domestic animals and poultry for family use with a combined value not to exceed $1,000 and their food for 60 days.
 
@@ -110,9 +160,21 @@ ORS 18.896 — Challenge to execution form. Chapter 18 (Judgments), 2025 Edition
 
 (25) Federal annuities.
 
-(26) Other annuities to $250 per month (excess over $250 per month is subject to the same exemption as wages). *(27) Up to $2,500 in all of the accounts you hold in a financial institution to the extent that such amounts are exempt under ORS 18.785.
+(26) Other annuities to $250 per month (excess over $250 per month is subject to the same exemption as wages).
 
-(28) Professionally prescribed health aids for you or any of your dependents. *(29) Rental assistance to an elderly person allowed pursuant to ORS 458.375. *(30) Your right to receive, or property traceable to: *(a) An award under any crime victim reparation law. *(b) A payment or payments, not exceeding a total of $10,000, on account of personal bodily injury suffered by you or an individual of whom you are a dependent. *(c) A payment in compensation of loss of future earnings of you or an individual of whom you are or were a dependent, to the extent reasonably necessary for your support and the support of any of your dependents.
+*(27) Up to $2,500 in all of the accounts you hold in a financial institution to the extent that such amounts are exempt under ORS 18.785.
+
+(28) Professionally prescribed health aids for you or any of your dependents.
+
+*(29) Rental assistance to an elderly person allowed pursuant to ORS 458.375.
+
+*(30) Your right to receive, or property traceable to:
+
+*(a) An award under any crime victim reparation law.
+
+*(b) A payment or payments, not exceeding a total of $10,000, on account of personal bodily injury suffered by you or an individual of whom you are a dependent.
+
+*(c) A payment in compensation of loss of future earnings of you or an individual of whom you are or were a dependent, to the extent reasonably necessary for your support and the support of any of your dependents.
 
 (31) Amounts paid to you as an earned income tax credit under federal tax law.
 
@@ -120,7 +182,13 @@ ORS 18.896 — Challenge to execution form. Chapter 18 (Judgments), 2025 Edition
 
 (33) Interest in personal property to the value of $400, but this cannot be used to increase the amount of any other exemption.
 
-(34) Equitable interests in property. Note: If two or more people in your household owe the claim or judgment, each of them may claim the exemptions marked by an asterisk (*). ______________________________________________________________________________ Note: The amounts specified as limitations on exemptions in this form may change as a result of changes in the Consumer Price Index for All Urban Consumers, West Region (All Items), as published by the Bureau of Labor Statistics of the United States Department of Labor or a successor agency. You may view updated garnishment exemption limitations on the Oregon Judicial Department website. ______________________________________________________________________________ SPECIAL RULES APPLY FOR DEBTS THAT ARE OWED FOR CHILD SUPPORT AND SPOUSAL SUPPORT. Some property that may not otherwise be taken for payment against the debt may be taken to pay for overdue support. For instance, Social Security benefits, workers’ compensation benefits, unemployment benefits, veterans’ benefits and pensions are normally exempt, but only 50 percent of a lump sum payment of these benefits is exempt if the debt is owed for a support obligation. ______________________________________________________________________________ [Formerly 18.512; 2007 c.71 §7; 2007 c.166 §9; 2007 c.496 §§12,17; 2009 c.430 §11; 2009 c.612 §5; 2011 c.93 §3; 2011 c.228 §4; 2011 c.317 §7; 2013 c.597 §3; 2015 c.348 §25; 2019 c.263 §4; 2024 c.100 §25] 
+(34) Equitable interests in property.
+
+Note: If two or more people in your household owe the claim or judgment, each of them may claim the exemptions marked by an asterisk (*). ______________________________________________________________________________
+
+Note: The amounts specified as limitations on exemptions in this form may change as a result of changes in the Consumer Price Index for All Urban Consumers, West Region (All Items), as published by the Bureau of Labor Statistics of the United States Department of Labor or a successor agency. You may view updated garnishment exemption limitations on the Oregon Judicial Department website. ______________________________________________________________________________
+
+SPECIAL RULES APPLY FOR DEBTS THAT ARE OWED FOR CHILD SUPPORT AND SPOUSAL SUPPORT. Some property that may not otherwise be taken for payment against the debt may be taken to pay for overdue support. For instance, Social Security benefits, workers’ compensation benefits, unemployment benefits, veterans’ benefits and pensions are normally exempt, but only 50 percent of a lump sum payment of these benefits is exempt if the debt is owed for a support obligation. ______________________________________________________________________________ [Formerly 18.512; 2007 c.71 §7; 2007 c.166 §9; 2007 c.496 §§12,17; 2009 c.430 §11; 2009 c.612 §5; 2011 c.93 §3; 2011 c.228 §4; 2011 c.317 §7; 2013 c.597 §3; 2015 c.348 §25; 2019 c.263 §4; 2024 c.100 §25]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 459A.620 — Use of compost or sewage sludge by state agencies given priorit
 
 ## Full text
 
-459A.620 Use of compost or sewage sludge by state agencies given priority. Any state agency that prepares a request for bid for soil amendments, ground cover materials, mulching materials or other similar products shall first determine that compost or sewage sludge is not available in adequate quantities, cannot practically be used for the intended applications, would jeopardize the intended project results or would be used in combination with a fertilizer or other similar product. [1991 c.385 §25; 2005 c.22 §338] (Mercury) 
+459A.620 Use of compost or sewage sludge by state agencies given priority. Any state agency that prepares a request for bid for soil amendments, ground cover materials, mulching materials or other similar products shall first determine that compost or sewage sludge is not available in adequate quantities, cannot practically be used for the intended applications, would jeopardize the intended project results or would be used in combination with a fertilizer or other similar product. [1991 c.385 §25; 2005 c.22 §338]
+
+(Mercury)
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 72.6120 — “Installment contract”; breach. Chapter 72 (Sales), 2025 Edi
 
 ## Full text
 
-72.6120 “Installment contract”; breach.
+72.6120 “Installment contract”; breach. (1) An “installment contract” is one which requires or authorizes the delivery of goods in separate lots to be separately accepted, even though the contract contains a clause “each delivery is a separate contract” or its equivalent.
 
-(1) An “installment contract” is one which requires or authorizes the delivery of goods in separate lots to be separately accepted, even though the contract contains a clause “each delivery is a separate contract” or its equivalent.
+(2) The buyer may reject any installment which is nonconforming if the nonconformity substantially impairs the value of that installment and cannot be cured or if the nonconformity is a defect in the required documents; but if the nonconformity does not fall within subsection (3) of this section and the seller gives adequate assurance of its cure the buyer must accept that installment.
 
-(2) The buyer may reject any installment which is nonconforming if the nonconformity substantially impairs the value of that installment and cannot be cured or if the nonconformity is a defect in the required documents; but if the nonconformity does not fall within subsection
-
-(3) of this section and the seller gives adequate assurance of its cure the buyer must accept that installment.
-
-(3) Whenever nonconformity or default with respect to one or more installments substantially impairs the value of the whole contract there is a breach of the whole. But the aggrieved party reinstates the contract if the aggrieved party accepts a nonconforming installment without seasonably notifying of cancellation or if the aggrieved party brings an action with respect only to past installments or demands performance as to future installments. [1961 c.726 §72.6120] 
+(3) Whenever nonconformity or default with respect to one or more installments substantially impairs the value of the whole contract there is a breach of the whole. But the aggrieved party reinstates the contract if the aggrieved party accepts a nonconforming installment without seasonably notifying of cancellation or if the aggrieved party brings an action with respect only to past installments or demands performance as to future installments. [1961 c.726 §72.6120]
 
 ## Provenance & change history
 

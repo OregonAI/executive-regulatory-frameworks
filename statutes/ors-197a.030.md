@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,11 @@ ORS 197A.030 — Department support to local governments and tribes to incentivi
 
 ## Full text
 
-197A.030 Department support to local governments and tribes to incentivize needed housing. The Department of Land Conservation and Development may provide technical assistance and award grants to local governments and federally recognized Indian tribes in this state to enable local governments to implement the provisions of ORS chapter 197A and to enable local governments and tribes to take other actions to incentivize the production of needed housing within the jurisdiction of the local government or tribe or on lands owned or managed by a federally recognized Indian tribe. [2023 c.13 §10; 2025 c.38 §1] Note: 197A.030 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 197A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. STIMULATION OF HOUSING SUPPLY 
+197A.030 Department support to local governments and tribes to incentivize needed housing. The Department of Land Conservation and Development may provide technical assistance and award grants to local governments and federally recognized Indian tribes in this state to enable local governments to implement the provisions of ORS chapter 197A and to enable local governments and tribes to take other actions to incentivize the production of needed housing within the jurisdiction of the local government or tribe or on lands owned or managed by a federally recognized Indian tribe. [2023 c.13 §10; 2025 c.38 §1]
+
+Note: 197A.030 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 197A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
+
+STIMULATION OF HOUSING SUPPLY
 
 ## Provenance & change history
 

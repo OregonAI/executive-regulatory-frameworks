@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 459A.605 — Rules for purchase of compost and sewage sludge by state. Chapt
 
 ## Full text
 
-459A.605 Rules for purchase of compost and sewage sludge by state. In consultation with the Department of Environmental Quality and affected state and local agencies, the Oregon Department of Administrative Services shall adopt rules for the purchase by the State of Oregon of compost and sewage sludge. The rules shall designate the state minimum purchasing standards. The rules shall encourage the use of compost and sludge without jeopardizing the safety and health of the citizens of the state or the environment. [1991 c.385 §21] 
+459A.605 Rules for purchase of compost and sewage sludge by state. In consultation with the Department of Environmental Quality and affected state and local agencies, the Oregon Department of Administrative Services shall adopt rules for the purchase by the State of Oregon of compost and sewage sludge. The rules shall designate the state minimum purchasing standards. The rules shall encourage the use of compost and sludge without jeopardizing the safety and health of the citizens of the state or the environment. [1991 c.385 §21]
 
 ## Provenance & change history
 

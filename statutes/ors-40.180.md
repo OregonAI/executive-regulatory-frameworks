@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 40.180 — Rule 406. Habit; routine practice. Chapter 40 (Evidence Code), 20
 
 ## Full text
 
-40.180 Rule 406. Habit; routine practice.
+40.180 Rule 406. Habit; routine practice. (1) Evidence of the habit of a person or of the routine practice of an organization, whether corroborated or not and regardless of the presence of eyewitnesses, is relevant to prove that the conduct of the person or organization on a particular occasion was in conformity with the habit or routine practice.
 
-(1) Evidence of the habit of a person or of the routine practice of an organization, whether corroborated or not and regardless of the presence of eyewitnesses, is relevant to prove that the conduct of the person or organization on a particular occasion was in conformity with the habit or routine practice.
-
-(2) As used in this section, “habit” means a person’s regular practice of meeting a particular kind of situation with a specific, distinctive type of conduct. [1981 c.892 §21] 
+(2) As used in this section, “habit” means a person’s regular practice of meeting a particular kind of situation with a specific, distinctive type of conduct. [1981 c.892 §21]
 
 ## Provenance & change history
 

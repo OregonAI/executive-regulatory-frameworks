@@ -23,7 +23,7 @@ enacted: 1969
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 7.170 — When copy of higher court record may be filed in lower court; effe
 
 ## Full text
 
-7.170 When copy of higher court record may be filed in lower court; effect when original is lost or destroyed. In case of the loss or destruction of the original record of any cause removed to the Supreme Court or to the Court of Appeals, a certified copy of the record of the cause remaining in the Supreme Court or the Court of Appeals may be filed in the court from which the cause was removed, on motion of any interested party or person. The copy filed shall have the same effect as the original record would have had if it had not been lost or destroyed. [Amended by 1969 c.198 §35] 
+7.170 When copy of higher court record may be filed in lower court; effect when original is lost or destroyed. In case of the loss or destruction of the original record of any cause removed to the Supreme Court or to the Court of Appeals, a certified copy of the record of the cause remaining in the Supreme Court or the Court of Appeals may be filed in the court from which the cause was removed, on motion of any interested party or person. The copy filed shall have the same effect as the original record would have had if it had not been lost or destroyed. [Amended by 1969 c.198 §35]
 
 ## Provenance & change history
 

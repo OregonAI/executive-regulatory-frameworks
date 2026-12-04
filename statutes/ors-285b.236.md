@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 285B.236 — Guidelines for local economic development strategies; required 
 
 ## Full text
 
-285B.236 Guidelines for local economic development strategies; required provisions; rules.
+285B.236 Guidelines for local economic development strategies; required provisions; rules. (1) The Oregon Business Development Department by rule shall adopt guidelines for submission of local economic development strategies and distribution of funds.
 
-(1) The Oregon Business Development Department by rule shall adopt guidelines for submission of local economic development strategies and distribution of funds.
-
-(2) The guidelines shall provide that the local economic development strategies are approved in accordance with criteria reflecting the economic benefits to the state. Each local economic development strategy must at a minimum set forth in measurable terms the extent to which the strategy will accomplish the economic development priorities of the community or geographic region, and the department’s performance standards. [Formerly 285.635; 1999 c.509 §49; 2003 c.773 §18; 2007 c.804 §63; 2009 c.830 §78] 
+(2) The guidelines shall provide that the local economic development strategies are approved in accordance with criteria reflecting the economic benefits to the state. Each local economic development strategy must at a minimum set forth in measurable terms the extent to which the strategy will accomplish the economic development priorities of the community or geographic region, and the department’s performance standards. [Formerly 285.635; 1999 c.509 §49; 2003 c.773 §18; 2007 c.804 §63; 2009 c.830 §78]
 
 ## Provenance & change history
 

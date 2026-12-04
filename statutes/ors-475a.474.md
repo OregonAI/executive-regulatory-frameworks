@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 475A.474 — Purpose of license issued under ORS 475A.210 to 475A.722. Chapt
 
 ## Full text
 
-475A.474 Purpose of license issued under ORS 475A.210 to 475A.722. A license issued under ORS 475A.210 to 475A.722 serves the purpose of exempting the person that holds the license from the criminal laws of this state for possession, delivery or manufacture of psilocybin products, provided that the person complies with all state laws and rules applicable to licensees. [2021 c.1 §63] (Disciplining Licensees) 
+475A.474 Purpose of license issued under ORS 475A.210 to 475A.722. A license issued under ORS 475A.210 to 475A.722 serves the purpose of exempting the person that holds the license from the criminal laws of this state for possession, delivery or manufacture of psilocybin products, provided that the person complies with all state laws and rules applicable to licensees. [2021 c.1 §63]
+
+(Disciplining Licensees)
 
 ## Provenance & change history
 

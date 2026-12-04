@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 59.005 — Short title. Chapter 59 (Securities Regulation), 2025 Edition.
 
 ## Full text
 
-59.005 Short title. ORS 59.005 to 59.505, 59.991 and 59.995 may be cited as the Oregon Securities Law. [1967 c.537 §2] 
+59.005 Short title. ORS 59.005 to 59.505, 59.991 and 59.995 may be cited as the Oregon Securities Law. [1967 c.537 §2]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 317A.125 — Rate of taxation; exemption amount. Chapter 317A (Chapter 317A)
 
 ## Full text
 
-317A.125 Rate of taxation; exemption amount.
+317A.125 Rate of taxation; exemption amount. (1) The corporate activity tax imposed under ORS 317A.116 for each tax year shall equal $250 plus the product of the taxpayer’s taxable commercial activity in excess of $1 million for the tax year multiplied by 0.57 percent.
 
-(1) The corporate activity tax imposed under ORS 317A.116 for each tax year shall equal $250 plus the product of the taxpayer’s taxable commercial activity in excess of $1 million for the tax year multiplied by 0.57 percent.
-
-(2) A tax is not owed under this section if the person’s taxable commercial activity does not exceed $1 million. [2019 c.122 §65; 2021 c.572 §8] 
+(2) A tax is not owed under this section if the person’s taxable commercial activity does not exceed $1 million. [2019 c.122 §65; 2021 c.572 §8]
 
 ## Provenance & change history
 

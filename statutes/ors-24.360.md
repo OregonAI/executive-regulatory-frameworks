@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,23 +48,35 @@ ORS 24.360 — Standards for recognition of foreign-country judgment. Chapter 24
 
 ## Full text
 
-24.360 Standards for recognition of foreign-country judgment.
+24.360 Standards for recognition of foreign-country judgment. (1) Except as provided in subsections (2) and (3) of this section, a court of this state shall recognize a foreign-country judgment to which ORS 24.350 to 24.400 apply.
 
-(1) Except as provided in subsections
+(2) A court of this state may not recognize a foreign-country judgment if:
 
-(2) and
+(a) The judgment was rendered under a judicial system that does not provide impartial tribunals or procedures compatible with the requirements of due process of law;
 
-(3) of this section, a court of this state shall recognize a foreign-country judgment to which ORS 24.350 to 24.400 apply.
+(b) The foreign court did not have personal jurisdiction over the defendant; or
 
-(2) A court of this state may not recognize a foreign-country judgment if: (a) The judgment was rendered under a judicial system that does not provide impartial tribunals or procedures compatible with the requirements of due process of law; (b) The foreign court did not have personal jurisdiction over the defendant; or (c) The foreign court did not have jurisdiction over the subject matter.
+(c) The foreign court did not have jurisdiction over the subject matter.
 
-(3) A court of this state need not recognize a foreign-country judgment if: (a) The defendant in the proceeding in the foreign court did not receive notice of the proceeding in sufficient time to enable the defendant to defend; (b) The judgment was obtained by fraud that deprived the losing party of an adequate opportunity to present the party’s case; (c) The judgment or the claim for relief on which the judgment is based is repugnant to the public policy of this state or of the United States; (d) The judgment conflicts with another final and conclusive judgment; (e) The proceeding in the foreign court was contrary to an agreement between the parties under which the dispute in question was to be determined other than by proceedings in that foreign court; (f) In the case of jurisdiction based only on personal service, the foreign court was a seriously inconvenient forum for the trial of the action; (g) The judgment was rendered in circumstances that raise substantial doubt about the integrity of the rendering court with respect to the judgment; or (h) The specific proceeding in the foreign court leading to the judgment was not compatible with the requirements of due process of law.
+(3) A court of this state need not recognize a foreign-country judgment if:
 
-(4) A party resisting recognition of a foreign-country judgment has the burden of establishing that a ground for nonrecognition stated in subsection
+(a) The defendant in the proceeding in the foreign court did not receive notice of the proceeding in sufficient time to enable the defendant to defend;
 
-(2) or
+(b) The judgment was obtained by fraud that deprived the losing party of an adequate opportunity to present the party’s case;
 
-(3) of this section exists. [2009 c.48 §3] 
+(c) The judgment or the claim for relief on which the judgment is based is repugnant to the public policy of this state or of the United States;
+
+(d) The judgment conflicts with another final and conclusive judgment;
+
+(e) The proceeding in the foreign court was contrary to an agreement between the parties under which the dispute in question was to be determined other than by proceedings in that foreign court;
+
+(f) In the case of jurisdiction based only on personal service, the foreign court was a seriously inconvenient forum for the trial of the action;
+
+(g) The judgment was rendered in circumstances that raise substantial doubt about the integrity of the rendering court with respect to the judgment; or
+
+(h) The specific proceeding in the foreign court leading to the judgment was not compatible with the requirements of due process of law.
+
+(4) A party resisting recognition of a foreign-country judgment has the burden of establishing that a ground for nonrecognition stated in subsection (2) or (3) of this section exists. [2009 c.48 §3]
 
 ## Provenance & change history
 

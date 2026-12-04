@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 72.8120 — Time for commencement of service and repair; effect of delay; te
 
 ## Full text
 
-72.8120 Time for commencement of service and repair; effect of delay; tender of conforming goods. Where an option is exercised in favor of service and repair under ORS 72.8110, said service and repair must be commenced within a reasonable time, unless the buyer agrees in writing to the contrary. Delay caused by conditions beyond the control of the retail seller’s representative shall serve to extend the time for repair. Where such a delay arises, conforming goods shall be tendered as soon as possible following termination of the condition giving use to the delay. [1973 c.413 §10a] Note: See note under 72.8010. 
+72.8120 Time for commencement of service and repair; effect of delay; tender of conforming goods. Where an option is exercised in favor of service and repair under ORS 72.8110, said service and repair must be commenced within a reasonable time, unless the buyer agrees in writing to the contrary. Delay caused by conditions beyond the control of the retail seller’s representative shall serve to extend the time for repair. Where such a delay arises, conforming goods shall be tendered as soon as possible following termination of the condition giving use to the delay. [1973 c.413 §10a]
+
+Note: See note under 72.8010.
 
 ## Provenance & change history
 

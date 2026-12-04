@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,19 @@ ORS 286A.014 — Fees and expenses of State Treasurer; rules. Chapter 286A (Chap
 
 ## Full text
 
-286A.014 Fees and expenses of State Treasurer; rules.
+286A.014 Fees and expenses of State Treasurer; rules. (1) The State Treasurer may charge a related agency for reasonable fees and expenses in connection with the services, duties and activities of the State Treasurer related to the borrowing activities of the State of Oregon, including but not limited to the issuance and administration of obligations, as defined in ORS 286A.100.
 
-(1) The State Treasurer may charge a related agency for reasonable fees and expenses in connection with the services, duties and activities of the State Treasurer related to the borrowing activities of the State of Oregon, including but not limited to the issuance and administration of obligations, as defined in ORS 286A.100.
+(2) The State Treasurer may charge a public body, as defined in ORS 287A.001, reasonable fees and expenses in connection with:
 
-(2) The State Treasurer may charge a public body, as defined in ORS 287A.001, reasonable fees and expenses in connection with: (a) The services, duties and activities of the State Treasurer related to obligations, as defined in ORS 287A.310, of the public body; or (b) Providing assistance to the Oregon Municipal Debt Advisory Commission or to the public body.
+(a) The services, duties and activities of the State Treasurer related to obligations, as defined in ORS 287A.310, of the public body; or
+
+(b) Providing assistance to the Oregon Municipal Debt Advisory Commission or to the public body.
 
 (3) The State Treasurer shall deposit all moneys received under this section in the Miscellaneous Receipts Account established under ORS 286A.016.
 
 (4) The State Treasurer shall adopt rules to implement the provisions of this section including, but not limited to, rules identifying the services, duties and activities for which charges are to apply.
 
-(5) A related agency or public body shall pay to the State Treasurer reasonable fees and expenses charged under this section or under rules adopted pursuant to this section. [2007 c.783 §5] 
+(5) A related agency or public body shall pay to the State Treasurer reasonable fees and expenses charged under this section or under rules adopted pursuant to this section. [2007 c.783 §5]
 
 ## Provenance & change history
 

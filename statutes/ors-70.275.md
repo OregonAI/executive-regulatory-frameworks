@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 70.275 — Liability of partner who receives return of contribution. Chapter
 
 ## Full text
 
-70.275 Liability of partner who receives return of contribution.
-
-(1) If a partner has received the return of any part of the partner’s contribution without violation of the partnership agreement or this chapter, the partner is liable to the limited partnership for a period of one year after receipt of the return for the amount of the returned contribution, but only to the extent necessary to discharge the limited partnership’s liabilities to creditors who extended credit to the limited partnership during the period the contribution was held by the partnership.
+70.275 Liability of partner who receives return of contribution. (1) If a partner has received the return of any part of the partner’s contribution without violation of the partnership agreement or this chapter, the partner is liable to the limited partnership for a period of one year after receipt of the return for the amount of the returned contribution, but only to the extent necessary to discharge the limited partnership’s liabilities to creditors who extended credit to the limited partnership during the period the contribution was held by the partnership.
 
 (2) If a partner has received the return of any part of the partner’s contribution in violation of the partnership agreement or this chapter, the partner is liable to the limited partnership for a period of six years after receipt of the return for the amount of the contribution wrongfully returned.
 

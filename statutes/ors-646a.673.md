@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 646A.673 — Rules. Chapter 646A (Chapter 646A), 2025 Edition.
 
 ## Full text
 
-646A.673 Rules. The Director of the Department of Consumer and Business Services may adopt rules to implement the provisions of ORS 646.639 (4), 646A.640 to 646A.673 and 646A.670. [2017 c.625 §13] (Medical Debt) 
+646A.673 Rules. The Director of the Department of Consumer and Business Services may adopt rules to implement the provisions of ORS 646.639 (4), 646A.640 to 646A.673 and 646A.670. [2017 c.625 §13]
+
+(Medical Debt)
 
 ## Provenance & change history
 

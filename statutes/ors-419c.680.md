@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,35 +48,21 @@ ORS 419C.680 — Curfew; parental responsibility; authority of political subdivi
 
 ## Full text
 
-419C.680 Curfew; parental responsibility; authority of political subdivisions; custody authorized.
+419C.680 Curfew; parental responsibility; authority of political subdivisions; custody authorized. (1) No minor shall be in or upon any street, highway, park, alley or other public place between the hours of 12 midnight and 4 a.m. of the following morning, unless:
 
-(1) No minor shall be in or upon any street, highway, park, alley or other public place between the hours of 12 midnight and 4 a.m. of the following morning, unless: (a) Such minor is accompanied by a parent, guardian or other person 18 years of age or over and authorized by the parent or by law to have care and custody of the minor; (b) Such minor is then engaged in a lawful pursuit or activity which requires the presence of the minor in such public places during the hours specified in this section; or (c) The minor is emancipated pursuant to ORS 419B.550 to 419B.558.
+(a) Such minor is accompanied by a parent, guardian or other person 18 years of age or over and authorized by the parent or by law to have care and custody of the minor;
 
-(2) No parent, guardian or person having the care and custody of a minor under the age of 18 years shall allow such minor to be in or upon any street, highway, park, alley or other public place between the hours specified in subsection
+(b) Such minor is then engaged in a lawful pursuit or activity which requires the presence of the minor in such public places during the hours specified in this section; or
 
-(1) of this section, except as otherwise provided in that subsection.
+(c) The minor is emancipated pursuant to ORS 419B.550 to 419B.558.
 
-(3) Subsections
+(2) No parent, guardian or person having the care and custody of a minor under the age of 18 years shall allow such minor to be in or upon any street, highway, park, alley or other public place between the hours specified in subsection (1) of this section, except as otherwise provided in that subsection.
 
-(1) and
+(3) Subsections (1) and (2) of this section do not affect the authority of any political subdivision to make regulations concerning the conduct of minors in public places by ordinance or other local law, provided, that the local ordinance or law restricts curfew hours at least to the extent required by subsections (1) and (2) of this section.
 
-(2) of this section do not affect the authority of any political subdivision to make regulations concerning the conduct of minors in public places by ordinance or other local law, provided, that the local ordinance or law restricts curfew hours at least to the extent required by subsections
+(4) The county court or board of county commissioners of any county may provide by ordinance for a curfew restriction on minors applicable to areas not within a city, which has the same terms provided in subsection (1) of this section except that the period of curfew may include hours in addition to those specified in subsection (1) of this section. The ordinance may provide different periods of curfew for different age groups.
 
-(1) and
-
-(2) of this section.
-
-(4) The county court or board of county commissioners of any county may provide by ordinance for a curfew restriction on minors applicable to areas not within a city, which has the same terms provided in subsection
-
-(1) of this section except that the period of curfew may include hours in addition to those specified in subsection
-
-(1) of this section. The ordinance may provide different periods of curfew for different age groups.
-
-(5) Any minor who violates subsection
-
-(1) of this section or an ordinance established under subsection
-
-(4) of this section may be taken into custody as provided in ORS 419C.080, 419C.085 and 419C.088 and may be subjected to further proceedings as provided in this chapter. [1993 c.33 §271; 1993 c.546 §140; 1995 c.593 §2; 1997 c.727 §9] 
+(5) Any minor who violates subsection (1) of this section or an ordinance established under subsection (4) of this section may be taken into custody as provided in ORS 419C.080, 419C.085 and 419C.088 and may be subjected to further proceedings as provided in this chapter. [1993 c.33 §271; 1993 c.546 §140; 1995 c.593 §2; 1997 c.727 §9]
 
 ## Provenance & change history
 

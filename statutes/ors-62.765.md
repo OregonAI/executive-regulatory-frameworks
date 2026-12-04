@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 62.765 — Definitions for ORS 62.765 to 62.792. Chapter 62 (Cooperatives), 
 
 (1) “Employee cooperative” means a corporation which has elected to be governed by the provisions of ORS 62.765 to 62.792.
 
-(2) “Member” means a natural person who has been accepted for membership in, and owns a membership share issued by an employee cooperative. [1987 c.677 §12] 
+(2) “Member” means a natural person who has been accepted for membership in, and owns a membership share issued by an employee cooperative. [1987 c.677 §12]
 
 ## Provenance & change history
 

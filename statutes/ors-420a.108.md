@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -79,11 +79,29 @@ ORS 420A.108 — Policy regarding rules and consequences for violations of rules
 
 ## Full text
 
-420A.108 Policy regarding rules and consequences for violations of rules; review of dispositions.
+420A.108 Policy regarding rules and consequences for violations of rules; review of dispositions. (1) It is the policy of the State of Oregon that:
 
-(1) It is the policy of the State of Oregon that: (a) Rules regulating the conduct of adjudicated youths and other persons placed in the physical custody of the Oregon Youth Authority under ORS 137.124 or any other provision of law be based on the following principles and goals: (A) Concrete expectations and goals for the conduct of adjudicated youths and other persons in the custody of the youth authority; (B) Safety of youth correction facility staff, the public, visitors, adjudicated youths and other persons in the custody of the youth authority; (C) Maintenance of order within youth correction facilities; (D) Maintenance of a structured environment within youth correction facilities; and (E) Maintenance of an atmosphere necessary for effective education, training, treatment and reform within youth correction facilities. (b) Sanctions and punishment for violation of rules regulating the conduct of adjudicated youths and other persons in the custody of the youth authority: (A) Must be structured to reflect the severity and frequency of the violations; (B) Must be consistently and promptly imposed; and (C) May not include placing an adjudicated youth or other person in the custody of the youth authority alone in a locked room.
+(a) Rules regulating the conduct of adjudicated youths and other persons placed in the physical custody of the Oregon Youth Authority under ORS 137.124 or any other provision of law be based on the following principles and goals:
 
-(2) The Director of the Oregon Youth Authority, upon request, shall review any disposition that results in the transfer of an adjudicated youth to a different youth correction facility no later than 72 hours after the transfer. [1995 c.422 §19; 2017 c.194 §1; 2021 c.489 §145] 
+(A) Concrete expectations and goals for the conduct of adjudicated youths and other persons in the custody of the youth authority;
+
+(B) Safety of youth correction facility staff, the public, visitors, adjudicated youths and other persons in the custody of the youth authority;
+
+(C) Maintenance of order within youth correction facilities;
+
+(D) Maintenance of a structured environment within youth correction facilities; and
+
+(E) Maintenance of an atmosphere necessary for effective education, training, treatment and reform within youth correction facilities.
+
+(b) Sanctions and punishment for violation of rules regulating the conduct of adjudicated youths and other persons in the custody of the youth authority:
+
+(A) Must be structured to reflect the severity and frequency of the violations;
+
+(B) Must be consistently and promptly imposed; and
+
+(C) May not include placing an adjudicated youth or other person in the custody of the youth authority alone in a locked room.
+
+(2) The Director of the Oregon Youth Authority, upon request, shall review any disposition that results in the transfer of an adjudicated youth to a different youth correction facility no later than 72 hours after the transfer. [1995 c.422 §19; 2017 c.194 §1; 2021 c.489 §145]
 
 ## Provenance & change history
 

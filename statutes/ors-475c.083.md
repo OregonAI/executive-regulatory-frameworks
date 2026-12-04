@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,17 +49,21 @@ ORS 475C.083 — Samples of immature marijuana plants, seeds; limitations; rules
 
 ## Full text
 
-475C.083 Samples of immature marijuana plants, seeds; limitations; rules.
+475C.083 Samples of immature marijuana plants, seeds; limitations; rules. (1) A marijuana producer that holds a license issued under ORS 475C.065 may provide to the holder of a permit issued under ORS 475C.273 who performs work for or on behalf of the marijuana producer:
 
-(1) A marijuana producer that holds a license issued under ORS 475C.065 may provide to the holder of a permit issued under ORS 475C.273 who performs work for or on behalf of the marijuana producer: (a) Samples of immature marijuana plants produced by the marijuana producer; and (b) Seeds of marijuana plants produced by the marijuana producer or that the marijuana producer intends to produce.
+(a) Samples of immature marijuana plants produced by the marijuana producer; and
 
-(2) The holder of a permit issued under ORS 475C.273 described in subsection
+(b) Seeds of marijuana plants produced by the marijuana producer or that the marijuana producer intends to produce.
 
-(1) of this section may receive from a marijuana producer that holds a license issued under ORS 475C.065 the items described in subsection
+(2) The holder of a permit issued under ORS 475C.273 described in subsection (1) of this section may receive from a marijuana producer that holds a license issued under ORS 475C.065 the items described in subsection (1) of this section.
 
-(1) of this section. (3)(a) Samples provided under this section may not be in excess of the amounts specified in ORS 475C.337. (b) Nothing in this section allows the holder of a permit licensed under ORS 475C.273 to possess immature marijuana plants or seeds of marijuana plants in excess of the amounts specified in ORS 475C.337.
+(3)(a) Samples provided under this section may not be in excess of the amounts specified in ORS 475C.337.
 
-(4) The Oregon Liquor and Cannabis Commission may adopt rules to carry out this section, including rules to require tracking of samples provided and received under this section. The rules regarding tracking of samples may not impose requirements that are more restrictive than requirements for tracking samples provided to consumers. [2025 c.225 §3] (License to Process Marijuana Items) 
+(b) Nothing in this section allows the holder of a permit licensed under ORS 475C.273 to possess immature marijuana plants or seeds of marijuana plants in excess of the amounts specified in ORS 475C.337.
+
+(4) The Oregon Liquor and Cannabis Commission may adopt rules to carry out this section, including rules to require tracking of samples provided and received under this section. The rules regarding tracking of samples may not impose requirements that are more restrictive than requirements for tracking samples provided to consumers. [2025 c.225 §3]
+
+(License to Process Marijuana Items)
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 659A.180 — Postings by employer. Chapter 659A (Chapter 659A), 2025 Edition
 
 ## Full text
 
-659A.180 Postings by employer. A covered employer shall post a notice of the requirements of ORS 659A.150 to 659A.186 in every establishment of the employer in which employees are employed. The Bureau of Labor and Industries shall provide notices to covered employers meeting the requirements of this section. [Formerly 659.490] 
+659A.180 Postings by employer. A covered employer shall post a notice of the requirements of ORS 659A.150 to 659A.186 in every establishment of the employer in which employees are employed. The Bureau of Labor and Industries shall provide notices to covered employers meeting the requirements of this section. [Formerly 659.490]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 53.335 — Disposition of money paid on judgment. Chapter 53 (Criminal Actio
 
 ## Full text
 
-53.335 Disposition of money paid on judgment.
+53.335 Disposition of money paid on judgment. (1) Any money paid to the justice court upon a judgment in a criminal action shall first be applied to the costs of the action. The remainder shall be paid by the justice court to the treasurer of the county, to be appropriated as provided by law.
 
-(1) Any money paid to the justice court upon a judgment in a criminal action shall first be applied to the costs of the action. The remainder shall be paid by the justice court to the treasurer of the county, to be appropriated as provided by law.
-
-(2) Money paid pursuant to subsection
-
-(1) of this section shall be delivered by the justice court to the treasurer not later than the last day of the month immediately following the month in which the money is collected. [Formerly 156.530]
+(2) Money paid pursuant to subsection (1) of this section shall be delivered by the justice court to the treasurer not later than the last day of the month immediately following the month in which the money is collected. [Formerly 156.530]
 
 ## Provenance & change history
 

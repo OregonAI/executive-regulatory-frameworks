@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.932 — Definition of “nuisance” or “trespass”. Chapter 30 (Actio
 
 ## Full text
 
-30.932 Definition of “nuisance” or “trespass.” As used in ORS 30.930 to 30.947, “nuisance” or “trespass” includes but is not limited to actions or claims based on noise, vibration, odors, smoke, dust, mist from irrigation, use of pesticides and use of crop production substances. [1993 c.792 §33; 1995 c.703 §2] 
+30.932 Definition of “nuisance” or “trespass.” As used in ORS 30.930 to 30.947, “nuisance” or “trespass” includes but is not limited to actions or claims based on noise, vibration, odors, smoke, dust, mist from irrigation, use of pesticides and use of crop production substances. [1993 c.792 §33; 1995 c.703 §2]
 
 ## Provenance & change history
 

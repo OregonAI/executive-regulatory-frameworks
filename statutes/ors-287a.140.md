@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,19 @@ ORS 287A.140 — Ad valorem tax levy to pay general obligation bonds. Chapter 28
 
 ## Full text
 
-287A.140 Ad valorem tax levy to pay general obligation bonds.
+287A.140 Ad valorem tax levy to pay general obligation bonds. (1) In addition to other taxes imposed, a public body shall levy annually an ad valorem property tax on the taxable property within the boundaries of the public body in an amount that is sufficient, when added to other amounts available, to pay the principal of and interest on outstanding general obligation bonds issued by the public body.
 
-(1) In addition to other taxes imposed, a public body shall levy annually an ad valorem property tax on the taxable property within the boundaries of the public body in an amount that is sufficient, when added to other amounts available, to pay the principal of and interest on outstanding general obligation bonds issued by the public body.
+(2) A public body may:
 
-(2) A public body may: (a) Use the revenues from a levy under this section and earnings on the revenues only to pay the principal of and interest on general obligation bonds. (b) Not use or divert taxes levied under subsection
+(a) Use the revenues from a levy under this section and earnings on the revenues only to pay the principal of and interest on general obligation bonds.
 
-(1) of this section for another purpose while principal or interest remains unpaid on the bonds. (c) If a surplus amount remains after the principal of and interest on an issue of general obligation bonds have been paid and the public body does not have other expenses related to the bonds, transfer the surplus moneys to a fund designated by the governing body of the public body.
+(b) Not use or divert taxes levied under subsection (1) of this section for another purpose while principal or interest remains unpaid on the bonds.
+
+(c) If a surplus amount remains after the principal of and interest on an issue of general obligation bonds have been paid and the public body does not have other expenses related to the bonds, transfer the surplus moneys to a fund designated by the governing body of the public body.
 
 (3) Revenues from a levy by a public body pursuant to this section and earnings on the revenues are pledged as security for payment of the principal of and interest on general obligation bonds of the public body.
 
-(4) A pledge under this section has the effect of a pledge under ORS 287A.310. [2007 c.783 §67; 2015 c.53 §1] 
+(4) A pledge under this section has the effect of a pledge under ORS 287A.310. [2007 c.783 §67; 2015 c.53 §1]
 
 ## Provenance & change history
 

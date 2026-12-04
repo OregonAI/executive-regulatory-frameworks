@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,21 @@ ORS 419B.237 — Duration of appointment; compensation. Chapter 419B (Chapter 41
 
 ## Full text
 
-419B.237 Duration of appointment; compensation.
+419B.237 Duration of appointment; compensation. (1) The appointment of a guardian ad litem under ORS 419B.231 continues until:
 
-(1) The appointment of a guardian ad litem under ORS 419B.231 continues until: (a) The court terminates the appointment; (b) The juvenile court proceeding is dismissed; or (c) The parent’s parental rights are terminated, unless the court continues the appointment.
+(a) The court terminates the appointment;
 
-(2) A party to the proceeding or the attorney for the parent for whom a guardian ad litem has been appointed may request removal of the guardian ad litem. The court: (a) Shall remove the guardian ad litem if the court determines that the parent no longer lacks substantial capacity either to understand the nature and consequences of the proceeding or to give direction and assistance to the parent’s attorney on decisions the parent must make in the proceeding; or (b) May remove the guardian ad litem on other grounds as the court determines appropriate.
+(b) The juvenile court proceeding is dismissed; or
 
-(3) The Oregon Public Defense Commission shall compensate a guardian ad litem for duties the guardian ad litem performs in the proceeding from funds appropriated to the commission. [2005 c.450 §4; 2023 c.281 §65] 
+(c) The parent’s parental rights are terminated, unless the court continues the appointment.
+
+(2) A party to the proceeding or the attorney for the parent for whom a guardian ad litem has been appointed may request removal of the guardian ad litem. The court:
+
+(a) Shall remove the guardian ad litem if the court determines that the parent no longer lacks substantial capacity either to understand the nature and consequences of the proceeding or to give direction and assistance to the parent’s attorney on decisions the parent must make in the proceeding; or
+
+(b) May remove the guardian ad litem on other grounds as the court determines appropriate.
+
+(3) The Oregon Public Defense Commission shall compensate a guardian ad litem for duties the guardian ad litem performs in the proceeding from funds appropriated to the commission. [2005 c.450 §4; 2023 c.281 §65]
 
 ## Provenance & change history
 

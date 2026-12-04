@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,13 +51,13 @@ ORS 25.625 — Federal tax offset; passport denial; rules. Chapter 25 (Child Sup
 
 ## Full text
 
-25.625 Federal tax offset; passport denial; rules.
+25.625 Federal tax offset; passport denial; rules. (1) The Department of Justice may furnish to the United States Secretary of Health and Human Services certifications appropriate to and required for action by the secretary to offset federal income tax returns and to deny, revoke or limit passports of individuals owing child support arrearages.
 
-(1) The Department of Justice may furnish to the United States Secretary of Health and Human Services certifications appropriate to and required for action by the secretary to offset federal income tax returns and to deny, revoke or limit passports of individuals owing child support arrearages.
+(2) The department shall adopt rules to carry out the purposes of subsection (1) of this section. [1997 c.746 §13; 2003 c.73 §36]
 
-(2) The department shall adopt rules to carry out the purposes of subsection
+Note: 25.625 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 25 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
-(1) of this section. [1997 c.746 §13; 2003 c.73 §36] Note: 25.625 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 25 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. DISCLOSURES OF INFORMATION BY FINANCIAL INSTITUTIONS 
+DISCLOSURES OF INFORMATION BY FINANCIAL INSTITUTIONS
 
 ## Provenance & change history
 

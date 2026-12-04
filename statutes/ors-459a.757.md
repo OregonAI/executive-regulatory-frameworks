@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,29 +48,53 @@ ORS 459A.757 — Prohibition on provision of certain checkout bags; exceptions. 
 
 ## Full text
 
-459A.757 Prohibition on provision of certain checkout bags; exceptions.
+459A.757 Prohibition on provision of certain checkout bags; exceptions. (1) Except as provided in subsection (2) of this section, a retail establishment may not provide:
 
-(1) Except as provided in subsection
+(a) Single-use checkout bags to customers.
 
-(2) of this section, a retail establishment may not provide: (a) Single-use checkout bags to customers. (b) Recycled paper checkout bags, reusable fabric checkout bags or reusable plastic checkout bags to customers unless the retail establishment charges not less than five cents for each recycled paper checkout bag, reusable fabric checkout bag or reusable plastic checkout bag.
+(b) Recycled paper checkout bags, reusable fabric checkout bags or reusable plastic checkout bags to customers unless the retail establishment charges not less than five cents for each recycled paper checkout bag, reusable fabric checkout bag or reusable plastic checkout bag.
 
-(2) A retail establishment may provide: (a) Reusable fabric checkout bags at no cost to customers as a promotion on 12 or fewer days in a calendar year. (b) Recycled paper checkout bags or reusable plastic checkout bags at no cost to customers who: (A) Use a voucher issued under the Women, Infants and Children Program established under ORS 413.500. (B) Use an electronic benefits transfer card issued by the Department of Human Services.
+(2) A retail establishment may provide:
 
-(3) Except as provided in subsection
+(a) Reusable fabric checkout bags at no cost to customers as a promotion on 12 or fewer days in a calendar year.
 
-(4) of this section, a restaurant may not provide: (a) Single-use checkout bags to customers. (b) Reusable plastic checkout bags to customers unless the restaurant charges not less than five cents for each reusable plastic checkout bag.
+(b) Recycled paper checkout bags or reusable plastic checkout bags at no cost to customers who:
 
-(4) A restaurant may provide: (a) Recycled paper checkout bags at no cost to customers. (b) Reusable plastic checkout bags at no cost to customers who use an electronic benefits transfer card issued by the Department of Human Services. [2019 c.434 §2] Note: The amendments to 459A.757 by section 2, chapter 276, Oregon Laws 2025, become operative January 1, 2027. See section 4, chapter 276, Oregon Laws 2025. The text that is operative on and after January 1, 2027, is set forth for the user’s convenience. 459A.757.
+(A) Use a voucher issued under the Women, Infants and Children Program established under ORS 413.500.
 
-(1) Except as provided in subsection
+(B) Use an electronic benefits transfer card issued by the Department of Human Services.
 
-(2) of this section, a retail establishment may not provide: (a) Single-use checkout bags to customers. (b) Recycled paper checkout bags to customers unless the retail establishment charges not less than five cents for each recycled paper checkout bag.
+(3) Except as provided in subsection (4) of this section, a restaurant may not provide:
 
-(2) A retail establishment may provide recycled paper checkout bags at no cost to customers who: (a) Use a voucher issued under the Women, Infants and Children Program established under ORS 413.500. (b) Use an electronic benefits transfer card issued by the Department of Human Services.
+(a) Single-use checkout bags to customers.
+
+(b) Reusable plastic checkout bags to customers unless the restaurant charges not less than five cents for each reusable plastic checkout bag.
+
+(4) A restaurant may provide:
+
+(a) Recycled paper checkout bags at no cost to customers.
+
+(b) Reusable plastic checkout bags at no cost to customers who use an electronic benefits transfer card issued by the Department of Human Services. [2019 c.434 §2]
+
+Note: The amendments to 459A.757 by section 2, chapter 276, Oregon Laws 2025, become operative January 1, 2027. See section 4, chapter 276, Oregon Laws 2025. The text that is operative on and after January 1, 2027, is set forth for the user’s convenience.
+
+459A.757. (1) Except as provided in subsection (2) of this section, a retail establishment may not provide:
+
+(a) Single-use checkout bags to customers.
+
+(b) Recycled paper checkout bags to customers unless the retail establishment charges not less than five cents for each recycled paper checkout bag.
+
+(2) A retail establishment may provide recycled paper checkout bags at no cost to customers who:
+
+(a) Use a voucher issued under the Women, Infants and Children Program established under ORS 413.500.
+
+(b) Use an electronic benefits transfer card issued by the Department of Human Services.
 
 (3) A restaurant may not provide single-use checkout bags to customers.
 
-(4) A restaurant may provide recycled paper checkout bags at no cost to customers. Note: See second note under 459A.755. 
+(4) A restaurant may provide recycled paper checkout bags at no cost to customers.
+
+Note: See second note under 459A.755.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 52.250 — Attachment of real property prohibited. Chapter 52 (Civil Actions
 
 ## Full text
 
-52.250 Attachment of real property prohibited. Real property or any interest therein cannot be attached upon a writ of attachment in a civil action in a justice court. 
+52.250 Attachment of real property prohibited. Real property or any interest therein cannot be attached upon a writ of attachment in a civil action in a justice court.
 
 ## Provenance & change history
 

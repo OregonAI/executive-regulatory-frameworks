@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 40.270 — Rule 509. Public officer privilege. Chapter 40 (Evidence Code), 2
 
 ## Full text
 
-40.270 Rule 509. Public officer privilege. A public officer shall not be examined as to public records determined to be exempt from disclosure under ORS 192.338, 192.345 and 192.355. [1981 c.892 §37] 
+40.270 Rule 509. Public officer privilege. A public officer shall not be examined as to public records determined to be exempt from disclosure under ORS 192.338, 192.345 and 192.355. [1981 c.892 §37]
 
 ## Provenance & change history
 

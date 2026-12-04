@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,17 @@ ORS 92.234 — Revision, vacation of undeveloped subdivisions; vacation proceedi
 
 ## Full text
 
-92.234 Revision, vacation of undeveloped subdivisions; vacation proceedings; effect of initiation by affected landowner.
+92.234 Revision, vacation of undeveloped subdivisions; vacation proceedings; effect of initiation by affected landowner. (1) Following a hearing conducted as required under ORS 92.225 (4), the agency or body conducting the hearing may:
 
-(1) Following a hearing conducted as required under ORS 92.225 (4), the agency or body conducting the hearing may: (a) Require the revision of a subdivision and a replat of the subdivision as it considers necessary, if it finds that the subdivision may be revised to comply with the comprehensive plan, zoning ordinances and regulations and other modern subdivision control standards not in existence when the subdivision was initially approved; or (b) Initiate proceedings, as provided in subsection
+(a) Require the revision of a subdivision and a replat of the subdivision as it considers necessary, if it finds that the subdivision may be revised to comply with the comprehensive plan, zoning ordinances and regulations and other modern subdivision control standards not in existence when the subdivision was initially approved; or
 
-(3) of this section, for vacation of the subdivision, if it finds that the subdivision cannot be revised in accordance with the comprehensive plan, zoning ordinances and regulations and other modern subdivision control standards not in existence when the subdivision was initially approved.
+(b) Initiate proceedings, as provided in subsection (3) of this section, for vacation of the subdivision, if it finds that the subdivision cannot be revised in accordance with the comprehensive plan, zoning ordinances and regulations and other modern subdivision control standards not in existence when the subdivision was initially approved.
 
 (2) If an agency or body requires the revision and replat of a subdivision under subsection (1)(a) of this section, it shall approve the subdivision only upon the completion of the revisions as required by it and the replat of the subdivision as provided in ORS 92.180 to 92.190.
 
 (3) If the agency or body determines that it is necessary to vacate a subdivision, the agency or body shall adopt an ordinance vacating the subdivision and providing for the vacation of lands within the subdivision that have been dedicated for public use. Title to lands within a vacated subdivision shall vest as provided in ORS 271.140 and 368.366. Any owner of lands described in the plat of the vacated subdivision who is aggrieved by the action of the agency or body in vacating the subdivision may appeal such action in the manner provided in ORS 34.010 to 34.100. The ordinance adopted by the agency or body for the vacation of the subdivision and the lands therein dedicated to public use shall be filed with the county recording officer as provided in ORS 271.150.
 
-(4) Nothing in ORS 92.205 to 92.245 shall prevent the owner of any lands within an undeveloped subdivision from seeking vacation of such subdivision under city or county vacation procedures and, if such vacation proceedings are commenced after the date of the notice of review of the subdivision by the agency or body, the review proceeding shall be suspended during such vacation proceedings. If the subdivision is vacated at the initiation of an owner, the review proceedings under ORS 92.205 to 92.245 shall be discontinued; but, if the subdivision is not vacated at the request of an owner, the review proceedings under ORS 92.205 to 92.245 shall be resumed at the termination of the proceedings brought by an owner of lands in the subdivision. [1973 c.569 §4; 1981 c.153 §54; 1985 c.369 §7] 
+(4) Nothing in ORS 92.205 to 92.245 shall prevent the owner of any lands within an undeveloped subdivision from seeking vacation of such subdivision under city or county vacation procedures and, if such vacation proceedings are commenced after the date of the notice of review of the subdivision by the agency or body, the review proceeding shall be suspended during such vacation proceedings. If the subdivision is vacated at the initiation of an owner, the review proceedings under ORS 92.205 to 92.245 shall be discontinued; but, if the subdivision is not vacated at the request of an owner, the review proceedings under ORS 92.205 to 92.245 shall be resumed at the termination of the proceedings brought by an owner of lands in the subdivision. [1973 c.569 §4; 1981 c.153 §54; 1985 c.369 §7]
 
 ## Provenance & change history
 

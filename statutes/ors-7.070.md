@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 7.070 — Jury register. Chapter 7 (Records and Files of Courts), 2025 Editi
 
 ## Full text
 
-7.070 Jury register. The jury register is a record wherein the clerk or court administrator shall enter the names of the persons attending upon the court at a particular term as grand or trial jurors, the time of the attendance of each, and when discharged or excused, and the amount of fees and mileage earned by each. [Amended by 1975 c.588 §9] 
+7.070 Jury register. The jury register is a record wherein the clerk or court administrator shall enter the names of the persons attending upon the court at a particular term as grand or trial jurors, the time of the attendance of each, and when discharged or excused, and the amount of fees and mileage earned by each. [Amended by 1975 c.588 §9]
 
 ## Provenance & change history
 

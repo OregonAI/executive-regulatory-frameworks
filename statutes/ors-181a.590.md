@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,17 +54,13 @@ ORS 181A.590 — Certification of instructors; accreditation of training program
 
 ## Full text
 
-181A.590 Certification of instructors; accreditation of training programs.
-
-(1) Upon application and payment of the appropriate fees, the Department of Public Safety Standards and Training or its authorized representative shall examine and evaluate any instructor or any public safety personnel training or educational program.
+181A.590 Certification of instructors; accreditation of training programs. (1) Upon application and payment of the appropriate fees, the Department of Public Safety Standards and Training or its authorized representative shall examine and evaluate any instructor or any public safety personnel training or educational program.
 
 (2) If the department finds that an instructor is qualified under the minimum requirements established pursuant to ORS 181A.410 (1)(a) and (b), the department in writing may certify the instructor as being qualified for such a term and upon such conditions as the department may prescribe.
 
 (3) If the department finds that a public safety personnel training or educational program or any course, subject, facility or instruction thereof is qualified to satisfy any minimum training requirement established pursuant to ORS 181A.410 (1)(a) and (b) or any accreditation standard established pursuant to ORS 181A.410 (1)(g), the department may accredit the extent of that qualification to the executive authority of that public safety personnel training or educational program for such a term and upon such conditions as the department may prescribe.
 
-(4) An individual complies with any minimum requirement of ORS 181A.410 (1)(b) when the individual receives training that is accredited under ORS 181A.410 (1)(g) or subsection
-
-(3) of this section as qualified to satisfy that requirement and the individual successfully meets any academic or proficiency standard or condition relating to that minimum requirement. [Formerly 181.650] 
+(4) An individual complies with any minimum requirement of ORS 181A.410 (1)(b) when the individual receives training that is accredited under ORS 181A.410 (1)(g) or subsection (3) of this section as qualified to satisfy that requirement and the individual successfully meets any academic or proficiency standard or condition relating to that minimum requirement. [Formerly 181.650]
 
 ## Provenance & change history
 

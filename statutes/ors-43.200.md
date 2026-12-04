@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 43.200 — Effect of judicial record of foreign admiralty court. Chapter 43 
 
 ## Full text
 
-43.200 Effect of judicial record of foreign admiralty court. The effect of a judicial record of a court of admiralty of a foreign country is the same as if it were the record of a court of admiralty of the United States. 
+43.200 Effect of judicial record of foreign admiralty court. The effect of a judicial record of a court of admiralty of a foreign country is the same as if it were the record of a court of admiralty of the United States.
 
 ## Provenance & change history
 

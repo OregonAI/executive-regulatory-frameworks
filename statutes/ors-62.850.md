@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,11 @@ ORS 62.850 — Use of term “cooperative”. Chapter 62 (Cooperatives), 2025 Ed
 
 ## Full text
 
-62.850 Use of term “cooperative.” (1)(a) Except as provided in paragraph (b) of this subsection, a person other than a cooperative incorporated under this chapter or under a previous Act of this state or organized under the laws of another jurisdiction may not use the term “cooperative,” or any variation of the term, as part of the person’s corporate or other business name or title. (b) The provisions of paragraph (a) of this subsection do not apply to a consumer operated and oriented plan, as described in the Patient Protection and Affordable Care Act (P.L. 111-148, section 1322).
+62.850 Use of term “cooperative.” (1)(a) Except as provided in paragraph (b) of this subsection, a person other than a cooperative incorporated under this chapter or under a previous Act of this state or organized under the laws of another jurisdiction may not use the term “cooperative,” or any variation of the term, as part of the person’s corporate or other business name or title.
 
-(2) A cooperative may bring an action to enjoin a violation of this section without a showing of damage to the cooperative. [1957 c.716 §71; 1981 c.542 §12; 2013 c.159 §5] 
+(b) The provisions of paragraph (a) of this subsection do not apply to a consumer operated and oriented plan, as described in the Patient Protection and Affordable Care Act (P.L. 111-148, section 1322).
+
+(2) A cooperative may bring an action to enjoin a violation of this section without a showing of damage to the cooperative. [1957 c.716 §71; 1981 c.542 §12; 2013 c.159 §5]
 
 ## Provenance & change history
 

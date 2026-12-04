@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,9 +51,7 @@ ORS 279C.817 — Determination of applicability of prevailing wage rate; time li
 
 ## Full text
 
-279C.817 Determination of applicability of prevailing wage rate; time limitation; hearing; rules.
-
-(1) The Commissioner of the Bureau of Labor and Industries shall, upon the request of a public agency or other interested person, make a determination about whether a project or proposed project is or would be a public works on which payment of the prevailing rate of wage is or would be required under ORS 279C.840.
+279C.817 Determination of applicability of prevailing wage rate; time limitation; hearing; rules. (1) The Commissioner of the Bureau of Labor and Industries shall, upon the request of a public agency or other interested person, make a determination about whether a project or proposed project is or would be a public works on which payment of the prevailing rate of wage is or would be required under ORS 279C.840.
 
 (2) The requester shall provide the commissioner with information necessary to enable the commissioner to make the determination.
 
@@ -61,7 +59,7 @@ ORS 279C.817 — Determination of applicability of prevailing wage rate; time li
 
 (4) The commissioner shall afford the requester or a person adversely affected or aggrieved by the commissioner’s determination a hearing in accordance with ORS 183.413 to 183.470. An order the commissioner issues under ORS 183.413 to 183.470 is subject to judicial review as provided in ORS 183.482.
 
-(5) The commissioner shall adopt rules establishing the process for requesting and making the determinations described in this section. [2007 c.764 §43] 
+(5) The commissioner shall adopt rules establishing the process for requesting and making the determinations described in this section. [2007 c.764 §43]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2012
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,15 @@ ORS 659A.089 — Notification to Director of Veterans’ Affairs. Chapter 659A (
 
 ## Full text
 
-659A.089 Notification to Director of Veterans’ Affairs.
+659A.089 Notification to Director of Veterans’ Affairs. (1) As used in this section, “uniformed service” means the Armed Forces of the United States, the Army National Guard or the Air National Guard when the member is engaged in active duty for training, inactive duty for training or full-time National Guard duty, the commissioned corps of the United States Public Health Service and any other category of persons designated by the President of the United States in time of war or national emergency.
 
-(1) As used in this section, “uniformed service” means the Armed Forces of the United States, the Army National Guard or the Air National Guard when the member is engaged in active duty for training, inactive duty for training or full-time National Guard duty, the commissioned corps of the United States Public Health Service and any other category of persons designated by the President of the United States in time of war or national emergency.
+(2) Subject to subsection (3) of this section, the Commissioner of the Bureau of Labor and Industries shall notify the Director of Veterans’ Affairs within 30 days of receipt of written information from, or the filing of a complaint for violation of ORS 659A.082 or 659A.086 by, a member or veteran of a uniformed service.
 
-(2) Subject to subsection
+(3) The commissioner shall notify the director as required by subsection (2) of this section only if authorized to do so by the member or veteran of a uniformed service who submitted the written information or filed the complaint. [2012 c.44 §1]
 
-(3) of this section, the Commissioner of the Bureau of Labor and Industries shall notify the Director of Veterans’ Affairs within 30 days of receipt of written information from, or the filing of a complaint for violation of ORS 659A.082 or 659A.086 by, a member or veteran of a uniformed service.
+Note: See note under 659A.086.
 
-(3) The commissioner shall notify the director as required by subsection
-
-(2) of this section only if authorized to do so by the member or veteran of a uniformed service who submitted the written information or filed the complaint. [2012 c.44 §1] Note: See note under 659A.086. (Oregon Military Family Leave Act) 
+(Oregon Military Family Leave Act)
 
 ## Provenance & change history
 

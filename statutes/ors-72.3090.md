@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 72.3090 — Absence of specific time provisions; notice of termination. Chap
 
 ## Full text
 
-72.3090 Absence of specific time provisions; notice of termination.
-
-(1) The time for shipment or delivery or any other action under a contract if not provided in this chapter or agreed upon shall be a reasonable time.
+72.3090 Absence of specific time provisions; notice of termination. (1) The time for shipment or delivery or any other action under a contract if not provided in this chapter or agreed upon shall be a reasonable time.
 
 (2) Where the contract provides for successive performances but is indefinite in duration it is valid for a reasonable time but unless otherwise agreed may be terminated at any time by either party.
 
-(3) Termination of a contract by one party except on the happening of an agreed event requires that reasonable notification be received by the other party and an agreement dispensing with notification is invalid if its operation would be unconscionable. [1961 c.726 §72.3090] 
+(3) Termination of a contract by one party except on the happening of an agreed event requires that reasonable notification be received by the other party and an agreement dispensing with notification is invalid if its operation would be unconscionable. [1961 c.726 §72.3090]
 
 ## Provenance & change history
 

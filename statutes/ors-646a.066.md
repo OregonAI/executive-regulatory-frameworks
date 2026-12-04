@@ -23,7 +23,7 @@ enacted: 2012
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,15 @@ ORS 646A.066 — Applicability to local ordinances. Chapter 646A (Chapter 646A),
 
 ## Full text
 
-646A.066 Applicability to local ordinances.
+646A.066 Applicability to local ordinances. (1) ORS 646A.064 to 646A.067 do not apply within the jurisdiction of any city or county that the Secretary of State has identified as having in effect an ordinance that imposes on precious metal secondhand dealers:
 
-(1) ORS 646A.064 to 646A.067 do not apply within the jurisdiction of any city or county that the Secretary of State has identified as having in effect an ordinance that imposes on precious metal secondhand dealers: (a) Substantially equivalent or more stringent record keeping requirements for transactions; and (b) Equal or longer holding periods for items of precious metal that are acquired by precious metal secondhand dealers through transactions.
+(a) Substantially equivalent or more stringent record keeping requirements for transactions; and
+
+(b) Equal or longer holding periods for items of precious metal that are acquired by precious metal secondhand dealers through transactions.
 
 (2) The secretary shall maintain on the secretary’s website a list of cities and counties in which ORS 646A.064 to 646A.067 do not apply.
 
-(3) Each city or county that has an ordinance in effect that the city or county determines is as described in subsection
-
-(1) of this section shall notify the secretary in writing and shall include a copy of the ordinance or an electronic link to the ordinance. If the city or county amends or repeals the ordinance, the city or county shall notify the secretary of the amendment or repeal and, in the case of an amendment, the city or county determination of whether the ordinance as amended still is as described in subsection
-
-(1) of this section. [2012 c.99 §3] 
+(3) Each city or county that has an ordinance in effect that the city or county determines is as described in subsection (1) of this section shall notify the secretary in writing and shall include a copy of the ordinance or an electronic link to the ordinance. If the city or county amends or repeals the ordinance, the city or county shall notify the secretary of the amendment or repeal and, in the case of an amendment, the city or county determination of whether the ordinance as amended still is as described in subsection (1) of this section. [2012 c.99 §3]
 
 ## Provenance & change history
 

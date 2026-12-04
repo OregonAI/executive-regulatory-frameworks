@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 87.627 — Payment after notice of lien; liability to provider of services; 
 
 ## Full text
 
-87.627 Payment after notice of lien; liability to provider of services; exception.
+87.627 Payment after notice of lien; liability to provider of services; exception. (1) Except as provided in subsection (2) of this section, when an insurer or health care service contractor receives a certified copy of a notice of lien from a person or governmental unit under ORS 87.613, if the insurer or health care service contractor makes any payment to the individual named in the notice without paying the person or governmental unit the amount claimed by the person or governmental unit in the notice, the insurer or health care service contractor is liable to the person or governmental unit for the amount claimed in the notice of lien. For 180 days after the date of such payment, the person or governmental unit has a cause of action against the insurer or health care service contractor.
 
-(1) Except as provided in subsection
-
-(2) of this section, when an insurer or health care service contractor receives a certified copy of a notice of lien from a person or governmental unit under ORS 87.613, if the insurer or health care service contractor makes any payment to the individual named in the notice without paying the person or governmental unit the amount claimed by the person or governmental unit in the notice, the insurer or health care service contractor is liable to the person or governmental unit for the amount claimed in the notice of lien. For 180 days after the date of such payment, the person or governmental unit has a cause of action against the insurer or health care service contractor.
-
-(2) If an insurer or health care service contractor pays for ambulance services according to the terms of its policy or contract in response to a claim received earlier than the certified copy of a notice of lien for those ambulance services is received under ORS 87.613, then the insurer or health care service contractor is not liable for the amount claimed in the notice of lien and the person or governmental unit has no cause of action under ORS 87.603 to 87.633 against the insurer or health care service contractor. [1983 c.821 §7] 
+(2) If an insurer or health care service contractor pays for ambulance services according to the terms of its policy or contract in response to a claim received earlier than the certified copy of a notice of lien for those ambulance services is received under ORS 87.613, then the insurer or health care service contractor is not liable for the amount claimed in the notice of lien and the person or governmental unit has no cause of action under ORS 87.603 to 87.633 against the insurer or health care service contractor. [1983 c.821 §7]
 
 ## Provenance & change history
 

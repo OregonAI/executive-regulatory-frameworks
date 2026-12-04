@@ -23,7 +23,7 @@ enacted: 1977
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 1.725 — Legislative findings. Chapter 1 (Courts and Judicial Officers Gene
 
 (3) Development of a system of continuing review of the Oregon laws relating to civil procedure requires the creation of a Council on Court Procedures.
 
-(4) A Council on Court Procedures will be able to review the Oregon laws relating to civil procedure and coordinate and study proposals concerning the Oregon laws relating to civil procedure advanced by all interested persons. [1977 c.890 §1] 
+(4) A Council on Court Procedures will be able to review the Oregon laws relating to civil procedure and coordinate and study proposals concerning the Oregon laws relating to civil procedure advanced by all interested persons. [1977 c.890 §1]
 
 ## Provenance & change history
 

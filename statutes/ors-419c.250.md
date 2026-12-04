@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 419C.250 — Who may file petition; form. Chapter 419C (Chapter 419C), 2025 
 
 ## Full text
 
-419C.250 Who may file petition; form.
-
-(1) The state, acting through the district attorney, Attorney General or, when authorized by the district attorney, the juvenile department counselor, may file a petition alleging that a youth is within the jurisdiction of the court as provided in ORS 419C.005.
+419C.250 Who may file petition; form. (1) The state, acting through the district attorney, Attorney General or, when authorized by the district attorney, the juvenile department counselor, may file a petition alleging that a youth is within the jurisdiction of the court as provided in ORS 419C.005.
 
 (2) At any time after a petition is filed, the court may make an order providing for the temporary custody of the youth.
 
-(3) The petition and all subsequent court documents in the proceeding shall be entitled, “In the Matter of ________, a youth.” The petition shall be in writing and verified upon the information and belief of the petitioner. [1993 c.546 §70 (enacted in lieu of 1993 c.33 §195); 1995 c.422 §77; 1999 c.59 §120] 
+(3) The petition and all subsequent court documents in the proceeding shall be entitled, “In the Matter of ________, a youth.” The petition shall be in writing and verified upon the information and belief of the petitioner. [1993 c.546 §70 (enacted in lieu of 1993 c.33 §195); 1995 c.422 §77; 1999 c.59 §120]
 
 ## Provenance & change history
 

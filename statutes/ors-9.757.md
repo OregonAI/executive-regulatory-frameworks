@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,7 @@ ORS 9.757 — Retention of client materials. Chapter 9 (Oregon State Bar; Attorn
 
 ## Full text
 
-9.757 Retention of client materials.
-
-(1) Except as provided in subsection
-
-(2) of this section or by court order, the Oregon State Bar may dispose of client papers and files that have not been claimed by a client of an affected licensee within six months after written notice to the client from the bar. The bar must dispose of the papers and files in a manner reasonably calculated to protect the confidentiality of the information contained in the papers and files.
+9.757 Retention of client materials. (1) Except as provided in subsection (2) of this section or by court order, the Oregon State Bar may dispose of client papers and files that have not been claimed by a client of an affected licensee within six months after written notice to the client from the bar. The bar must dispose of the papers and files in a manner reasonably calculated to protect the confidentiality of the information contained in the papers and files.
 
 (2) The bar may dispose of an unclaimed original will as provided in ORS 112.815 and 112.820.
 

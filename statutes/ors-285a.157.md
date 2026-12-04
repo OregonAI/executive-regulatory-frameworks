@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 285A.157 — Oregon Broadband Advisory Council Fund; sources of funds. Chapt
 
 ## Full text
 
-285A.157 Oregon Broadband Advisory Council Fund; sources of funds.
+285A.157 Oregon Broadband Advisory Council Fund; sources of funds. (1) The Oregon Broadband Advisory Council Fund is established, separate and distinct from the General Fund. Interest earned by the Oregon Broadband Advisory Council Fund shall be credited to the fund. Moneys in the Oregon Broadband Advisory Council Fund are continuously appropriated to the Oregon Business Development Department for the purposes of carrying out the duties of the Oregon Broadband Advisory Council.
 
-(1) The Oregon Broadband Advisory Council Fund is established, separate and distinct from the General Fund. Interest earned by the Oregon Broadband Advisory Council Fund shall be credited to the fund. Moneys in the Oregon Broadband Advisory Council Fund are continuously appropriated to the Oregon Business Development Department for the purposes of carrying out the duties of the Oregon Broadband Advisory Council.
+(2) The department, on behalf of the council, may accept contributions of funds and assistance from the United States Government or agencies of the United States Government or from any other source, public or private, and agree to conditions not inconsistent with the purposes of the council. All such funds are to aid in financing the functions of the council and must be deposited in the Oregon Broadband Advisory Council Fund to the credit of separate accounts for the council to disburse for the purposes for which the funds were contributed. [2009 c.782 §3; 2019 c.648 §4]
 
-(2) The department, on behalf of the council, may accept contributions of funds and assistance from the United States Government or agencies of the United States Government or from any other source, public or private, and agree to conditions not inconsistent with the purposes of the council. All such funds are to aid in financing the functions of the council and must be deposited in the Oregon Broadband Advisory Council Fund to the credit of separate accounts for the council to disburse for the purposes for which the funds were contributed. [2009 c.782 §3; 2019 c.648 §4] Note: See first note under 285A.154. 
+Note: See first note under 285A.154.
 
 ## Provenance & change history
 

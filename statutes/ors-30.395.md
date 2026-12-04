@@ -23,7 +23,7 @@ enacted: 1979
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 30.395 — Settlement of certain claims against municipal corporations; mann
 
 ## Full text
 
-30.395 Settlement of certain claims against municipal corporations; manner of payment.
+30.395 Settlement of certain claims against municipal corporations; manner of payment. (1) The governing body of any municipal corporation, as defined in ORS 297.405, may compromise, adjust and settle claims other than tort claims against the municipal corporation, its officers, employees or agents acting within the scope of their employment, and may, subject to procedural requirements imposed by law or charter, appropriate money for the payment of amounts agreed upon.
 
-(1) The governing body of any municipal corporation, as defined in ORS 297.405, may compromise, adjust and settle claims other than tort claims against the municipal corporation, its officers, employees or agents acting within the scope of their employment, and may, subject to procedural requirements imposed by law or charter, appropriate money for the payment of amounts agreed upon.
-
-(2) When a judgment is entered or a settlement is made pursuant to subsection
-
-(1) of this section, payment therefor may be made in the same manner as payment for tort claims under ORS 30.295. [1979 c.630 §2; 1987 c.396 §1] 
+(2) When a judgment is entered or a settlement is made pursuant to subsection (1) of this section, payment therefor may be made in the same manner as payment for tort claims under ORS 30.295. [1979 c.630 §2; 1987 c.396 §1]
 
 ## Provenance & change history
 

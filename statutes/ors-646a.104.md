@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,11 +56,7 @@ ORS 646A.104 — Information required in notice of intent. Chapter 646A (Chapter
 
 (3) The descriptive name, business location and beginning and ending dates of the sale.
 
-(4) The certificate and official stamp of a notary public who, in accordance with ORS 194.280, acknowledges each of the signatures described in subsections
-
-(1) and
-
-(2) of this section. [2007 c.820 §3; 2015 c.277 §3] 
+(4) The certificate and official stamp of a notary public who, in accordance with ORS 194.280, acknowledges each of the signatures described in subsections (1) and (2) of this section. [2007 c.820 §3; 2015 c.277 §3]
 
 ## Provenance & change history
 

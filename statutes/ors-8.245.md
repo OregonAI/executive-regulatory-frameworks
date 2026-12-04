@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 8.245 — Trial court administrators and other personnel not to engage in pr
 
 ## Full text
 
-8.245 Trial court administrators and other personnel not to engage in private practice of law. Trial court administrators appointed under ORS 8.195 and other nonjudicial officers and employees of the circuit courts who are appointed under a personnel plan established by the Chief Justice of the Supreme Court shall not engage in the private practice of law. [1981 s.s. c.3 §15; 1997 c.801 §119] 
+8.245 Trial court administrators and other personnel not to engage in private practice of law. Trial court administrators appointed under ORS 8.195 and other nonjudicial officers and employees of the circuit courts who are appointed under a personnel plan established by the Chief Justice of the Supreme Court shall not engage in the private practice of law. [1981 s.s. c.3 §15; 1997 c.801 §119]
 
 ## Provenance & change history
 

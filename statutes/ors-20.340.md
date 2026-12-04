@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 20.340 — Contingent fee agreement. Chapter 20 (Attorney Fees; Costs and Di
 
 ## Full text
 
-20.340 Contingent fee agreement.
+20.340 Contingent fee agreement. (1) In any civil action arising out of bodily injury, death or property damage, including claims for emotional injury or distress, loss of care, comfort, companionship and society, and loss of consortium, if an attorney for a plaintiff in respect to any civil action enters into an agreement with the plaintiff whereby the attorney receives as a fee a percentage of the amount of any settlement or judgment awarded to the plaintiff:
 
-(1) In any civil action arising out of bodily injury, death or property damage, including claims for emotional injury or distress, loss of care, comfort, companionship and society, and loss of consortium, if an attorney for a plaintiff in respect to any civil action enters into an agreement with the plaintiff whereby the attorney receives as a fee a percentage of the amount of any settlement or judgment awarded to the plaintiff: (a) The contingent fee agreement shall be written in plain and simple language reasonably believed to be understandable by the plaintiff. (b) The attorney shall explain the terms and conditions of the agreement in compliance with a model explanation in plain and simple language prepared by the Oregon State Bar a reasonable time before the agreement is signed. (c) The contingent fee agreements must contain a provision allowing the plaintiff to rescind the agreement within 24 hours after signing upon written notice to the attorney.
+(a) The contingent fee agreement shall be written in plain and simple language reasonably believed to be understandable by the plaintiff.
 
-(2) Any contingent fee agreement entered into on or after September 26, 1987, that does not comply with the requirements of subsection
+(b) The attorney shall explain the terms and conditions of the agreement in compliance with a model explanation in plain and simple language prepared by the Oregon State Bar a reasonable time before the agreement is signed.
 
-(1) of this section is voidable. [Formerly 9.400] 
+(c) The contingent fee agreements must contain a provision allowing the plaintiff to rescind the agreement within 24 hours after signing upon written notice to the attorney.
+
+(2) Any contingent fee agreement entered into on or after September 26, 1987, that does not comply with the requirements of subsection (1) of this section is voidable. [Formerly 9.400]
 
 ## Provenance & change history
 

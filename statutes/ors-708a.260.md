@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.260 — Accepting own stock as collateral. Chapter 708A (Chapter 708A),
 
 ## Full text
 
-708A.260 Accepting own stock as collateral. An Oregon commercial bank may not accept the Oregon commercial bank’s own capital stock as collateral unless taking the Oregon commercial bank’s own stock as collateral is necessary to prevent loss upon an indebtedness previously contracted in good faith. If the indebtedness is not paid in full within six months after the date on which the Oregon commercial bank took the stock as collateral, the Oregon commercial bank shall sell the stock promptly. [1997 c.631 §140; 2015 c.244 §44] 
+708A.260 Accepting own stock as collateral. An Oregon commercial bank may not accept the Oregon commercial bank’s own capital stock as collateral unless taking the Oregon commercial bank’s own stock as collateral is necessary to prevent loss upon an indebtedness previously contracted in good faith. If the indebtedness is not paid in full within six months after the date on which the Oregon commercial bank took the stock as collateral, the Oregon commercial bank shall sell the stock promptly. [1997 c.631 §140; 2015 c.244 §44]
 
 ## Provenance & change history
 

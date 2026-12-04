@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 73.0410 — Acceptance varying draft. Chapter 73 (Negotiable Instruments), 2
 
 ## Full text
 
-73.0410 Acceptance varying draft.
-
-(1) If the terms of a drawee’s acceptance vary from the terms of the draft as presented, the holder may refuse the acceptance and treat the draft as dishonored. In that case, the drawee may cancel the acceptance.
+73.0410 Acceptance varying draft. (1) If the terms of a drawee’s acceptance vary from the terms of the draft as presented, the holder may refuse the acceptance and treat the draft as dishonored. In that case, the drawee may cancel the acceptance.
 
 (2) The terms of a draft are not varied by an acceptance to pay at a particular bank or place in the United States, unless the acceptance states that the draft is to be paid only at that bank or place.
 
-(3) If the holder assents to an acceptance varying the terms of a draft, the obligation of each drawer and indorser that does not expressly assent to the acceptance is discharged. [1993 c.545 §51] 
+(3) If the holder assents to an acceptance varying the terms of a draft, the obligation of each drawer and indorser that does not expressly assent to the acceptance is discharged. [1993 c.545 §51]
 
 ## Provenance & change history
 

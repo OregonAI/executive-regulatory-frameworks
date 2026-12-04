@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,15 +54,13 @@ ORS 468A.990 — Penalties for air pollution offenses. Chapter 468A (Chapter 468
 
 ## Full text
 
-468A.990 Penalties for air pollution offenses.
-
-(1) Violation of any rule or standard adopted or any order issued by a regional authority relating to air pollution is a Class A misdemeanor.
+468A.990 Penalties for air pollution offenses. (1) Violation of any rule or standard adopted or any order issued by a regional authority relating to air pollution is a Class A misdemeanor.
 
 (2) Unless otherwise provided, each day of violation of any rule, standard or order relating to air pollution constitutes a separate offense.
 
 (3) Violation of ORS 468A.610 or of any rule adopted pursuant to ORS 468A.595 is a Class A misdemeanor. Each day of violation constitutes a separate offense.
 
-(4) Violation of the provisions of ORS 468A.655 is a Class A misdemeanor. [Formerly 468.995] 
+(4) Violation of the provisions of ORS 468A.655 is a Class A misdemeanor. [Formerly 468.995]
 
 ## Provenance & change history
 

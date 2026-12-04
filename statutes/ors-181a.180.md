@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 181A.180 — Copy of certain disposition reports to Teacher Standards and Pr
 
 ## Full text
 
-181A.180 Copy of certain disposition reports to Teacher Standards and Practices Commission and Department of Education. Whenever any court or district attorney receives a disposition report and the court or district attorney has cause to believe that the arrested person who is the subject of the report is an employee of a school district or is licensed as a school teacher or administrator and that the charge involves a violation of any crime listed in ORS 342.143 (3), the court or district attorney shall cause the Teacher Standards and Practices Commission and the Department of Education to be sent a copy of the completed disposition report. [Formerly 181.525] 
+181A.180 Copy of certain disposition reports to Teacher Standards and Practices Commission and Department of Education. Whenever any court or district attorney receives a disposition report and the court or district attorney has cause to believe that the arrested person who is the subject of the report is an employee of a school district or is licensed as a school teacher or administrator and that the charge involves a violation of any crime listed in ORS 342.143 (3), the court or district attorney shall cause the Teacher Standards and Practices Commission and the Department of Education to be sent a copy of the completed disposition report. [Formerly 181.525]
 
 ## Provenance & change history
 

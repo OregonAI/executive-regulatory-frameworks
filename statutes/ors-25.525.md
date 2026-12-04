@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,17 +49,11 @@ ORS 25.525 — Modification of order based on change in physical custody. Chapte
 
 ## Full text
 
-25.525 Modification of order based on change in physical custody.
+25.525 Modification of order based on change in physical custody. (1) An order for support of a child entered under ORS 25.501 to 25.556 may provide for a change to the support award based on a change in the child’s physical custody. The order may provide for a change in the support award during periods of time when one parent, with the knowledge and consent of the other parent or pursuant to court order, has physical custody of the child. The provision may not provide for a change to the support award during periods of parenting time or visitation.
 
-(1) An order for support of a child entered under ORS 25.501 to 25.556 may provide for a change to the support award based on a change in the child’s physical custody. The order may provide for a change in the support award during periods of time when one parent, with the knowledge and consent of the other parent or pursuant to court order, has physical custody of the child. The provision may not provide for a change to the support award during periods of parenting time or visitation.
+(2) A sworn affidavit of the parent having physical custody of a child is sufficient to establish a change in physical custody of the child, and of the time during which the parent has physical custody of the child, for the purposes of a change to a support award under a provision described in subsection (1) of this section. The other parent may contest the affidavit by requesting a hearing as provided by ORS 25.513.
 
-(2) A sworn affidavit of the parent having physical custody of a child is sufficient to establish a change in physical custody of the child, and of the time during which the parent has physical custody of the child, for the purposes of a change to a support award under a provision described in subsection
-
-(1) of this section. The other parent may contest the affidavit by requesting a hearing as provided by ORS 25.513.
-
-(3) The legal custody of a child is not affected by a change to a support order under a provision described in subsection
-
-(1) of this section. [Formerly 416.416] 
+(3) The legal custody of a child is not affected by a change to a support order under a provision described in subsection (1) of this section. [Formerly 416.416]
 
 ## Provenance & change history
 

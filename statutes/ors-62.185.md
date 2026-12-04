@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 62.185 — Certificates of stock; contents. Chapter 62 (Cooperatives), 2025 
 
 (2) Any restrictions on the issuance or transfer of such shares.
 
-(3) If more than one class of stock is authorized or if stock is authorized in a cooperative which requires a membership fee of its members, designation of the several classes of stock and the respective preferences, limitations and relative rights of such classes. In lieu of a full statement, the information required by this subsection may be given in summary form. [1957 c.716 §13] 
+(3) If more than one class of stock is authorized or if stock is authorized in a cooperative which requires a membership fee of its members, designation of the several classes of stock and the respective preferences, limitations and relative rights of such classes. In lieu of a full statement, the information required by this subsection may be given in summary form. [1957 c.716 §13]
 
 ## Provenance & change history
 

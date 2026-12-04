@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,13 @@ ORS 276A.400 — Policy. Chapter 276A (Information Technology), 2025 Edition.
 
 (2) To stimulate demand to encourage and enable long-term infrastructure innovation and improvement.
 
-(3) That telecommunications planning process shall: (a) Organize users in new ways to aggregate demand, reduce costs and create support networks; (b) Encourage collaboration between communities of interest by geographic area and economic sector; and (c) Encourage competition among technology and service providers. [Formerly 283.500] 
+(3) That telecommunications planning process shall:
+
+(a) Organize users in new ways to aggregate demand, reduce costs and create support networks;
+
+(b) Encourage collaboration between communities of interest by geographic area and economic sector; and
+
+(c) Encourage competition among technology and service providers. [Formerly 283.500]
 
 ## Provenance & change history
 

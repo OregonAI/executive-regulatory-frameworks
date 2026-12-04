@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 12.240 — Effect of payment after obligation becomes due. Chapter 12 (Limit
 
 ## Full text
 
-12.240 Effect of payment after obligation becomes due. Whenever any payment of principal or interest is made after it has become due, upon an existing contract, whether it is a bill of exchange, promissory note, bond, or other evidence of indebtedness, the limitation shall commence from the time the last payment was made. 
+12.240 Effect of payment after obligation becomes due. Whenever any payment of principal or interest is made after it has become due, upon an existing contract, whether it is a bill of exchange, promissory note, bond, or other evidence of indebtedness, the limitation shall commence from the time the last payment was made.
 
 ## Provenance & change history
 

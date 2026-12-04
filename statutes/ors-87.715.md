@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 87.715 — Priority. Chapter 87 (Statutory Liens), 2025 Edition.
 
 ## Full text
 
-87.715 Priority. Except for tax liens, and except as provided in ORS 87.146 (1)(c) and 87.710 (4), the class of lien created by ORS 87.705 is prior and superior to all other classes of lien or any classes of security interest in the inventory, proceeds or accounts receivable of a purchaser, without regard to whether those other liens or security interests attached to the inventory, proceeds or accounts receivable before or after a lien created by ORS 87.705 attaches. Except as provided in ORS 87.710 (4), all liens of the class created under ORS 87.705, regardless of the date of attachment or the date of notice of lien, are of equal priority and payable pro rata in proportion to the size of each lien. This section does not prohibit an unequal pro rata recovery between agricultural producers supplying meat animals and other agricultural producers if the inequality results from a lien on accounts receivable created under ORS 87.705. [1973 c.647 §5; 2001 c.301 §13] 
+87.715 Priority. Except for tax liens, and except as provided in ORS 87.146 (1)(c) and 87.710 (4), the class of lien created by ORS 87.705 is prior and superior to all other classes of lien or any classes of security interest in the inventory, proceeds or accounts receivable of a purchaser, without regard to whether those other liens or security interests attached to the inventory, proceeds or accounts receivable before or after a lien created by ORS 87.705 attaches. Except as provided in ORS 87.710 (4), all liens of the class created under ORS 87.705, regardless of the date of attachment or the date of notice of lien, are of equal priority and payable pro rata in proportion to the size of each lien. This section does not prohibit an unequal pro rata recovery between agricultural producers supplying meat animals and other agricultural producers if the inequality results from a lien on accounts receivable created under ORS 87.705. [1973 c.647 §5; 2001 c.301 §13]
 
 ## Provenance & change history
 

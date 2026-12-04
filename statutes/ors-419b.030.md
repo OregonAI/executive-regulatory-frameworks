@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 419B.030 — Central registry of reports. Chapter 419B (Chapter 419B), 2025 
 
 ## Full text
 
-419B.030 Central registry of reports.
+419B.030 Central registry of reports. (1) A central state registry shall be established and maintained by the Department of Human Services. The local offices of the department shall report to the state registry in writing when an investigation has shown reasonable cause to believe that a child’s condition was the result of abuse even if the cause remains unknown. Each registry shall contain current information from reports cataloged both as to the name of the child and the name of the family.
 
-(1) A central state registry shall be established and maintained by the Department of Human Services. The local offices of the department shall report to the state registry in writing when an investigation has shown reasonable cause to believe that a child’s condition was the result of abuse even if the cause remains unknown. Each registry shall contain current information from reports cataloged both as to the name of the child and the name of the family.
-
-(2) When the department provides specific case information from the central state registry, the department shall include a notice that the information does not necessarily reflect any subsequent proceedings that are not within the jurisdiction of the department. [1993 c.546 §19] 
+(2) When the department provides specific case information from the central state registry, the department shall include a notice that the information does not necessarily reflect any subsequent proceedings that are not within the jurisdiction of the department. [1993 c.546 §19]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2018
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,9 +51,7 @@ ORS 646A.692 — Civil penalty. Chapter 646A (Trade Regulation), 2025 Edition.
 
 ## Full text
 
-646A.692 Civil penalty.
-
-(1) A manufacturer that fails to report or provide information as required by ORS 646A.689 may be subject to a civil penalty as provided in this section.
+646A.692 Civil penalty. (1) A manufacturer that fails to report or provide information as required by ORS 646A.689 may be subject to a civil penalty as provided in this section.
 
 (2) The Department of Consumer and Business Services shall adopt a schedule of penalties, not to exceed $10,000 per day of violation, based on the severity of each violation.
 

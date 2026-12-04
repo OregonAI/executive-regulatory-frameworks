@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 88.090 — Judgment when debt payable in installments. Chapter 88 (Foreclosu
 
 ## Full text
 
-88.090 Judgment when debt payable in installments. When a suit is commenced to foreclose a lien securing a debt payable in installments, either of interest or principal, and any of such installments is not then due, the court shall enter a judgment for the foreclosure of the lien, and may also include in the judgment a requirement that the property be sold for the satisfaction of the whole debt, or so much thereof as may be necessary to satisfy the installment then due, with costs of suit. In the latter case, the judgment of foreclosure as to the remainder of the property may be enforced by an order of sale, in whole or in part, whenever default occurs in the payment of the installments not then due. [Amended by 2003 c.576 §351] 
+88.090 Judgment when debt payable in installments. When a suit is commenced to foreclose a lien securing a debt payable in installments, either of interest or principal, and any of such installments is not then due, the court shall enter a judgment for the foreclosure of the lien, and may also include in the judgment a requirement that the property be sold for the satisfaction of the whole debt, or so much thereof as may be necessary to satisfy the installment then due, with costs of suit. In the latter case, the judgment of foreclosure as to the remainder of the property may be enforced by an order of sale, in whole or in part, whenever default occurs in the payment of the installments not then due. [Amended by 2003 c.576 §351]
 
 ## Provenance & change history
 

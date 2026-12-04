@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,7 @@ ORS 468A.180 — Payment of certain court costs not required. Chapter 468A (Chap
 
 ## Full text
 
-468A.180 Payment of certain court costs not required. A regional authority shall not be required to pay any filing, service or other fees or furnish any bond or undertaking upon appeal or otherwise in any action or proceedings in any court in this state in which it is a party or interested. [Formerly 449.923 and then 468.580] CLIMATE CHANGE (Natural Climate Solutions) 
+468A.180 Payment of certain court costs not required. A regional authority shall not be required to pay any filing, service or other fees or furnish any bond or undertaking upon appeal or otherwise in any action or proceedings in any court in this state in which it is a party or interested. [Formerly 449.923 and then 468.580]
 
 ## Provenance & change history
 

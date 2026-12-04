@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 181A.255 — Report of suspected criminal homicide; form and time of report;
 
 ## Full text
 
-181A.255 Report of suspected criminal homicide; form and time of report; compilation; comparison.
-
-(1) As used in this section, “criminal homicide” has the meaning provided in ORS 163.005.
+181A.255 Report of suspected criminal homicide; form and time of report; compilation; comparison. (1) As used in this section, “criminal homicide” has the meaning provided in ORS 163.005.
 
 (2) Any criminal justice agency within the State of Oregon having primary responsibility for investigation of the case shall provide information relating to any suspected criminal homicide to the Superintendent of State Police within 25 days after its discovery. The criminal justice agency shall submit the information on a form which shall be developed and provided by the Department of State Police. The form shall contain only information necessary to aid law enforcement personnel in comparing homicides and suspected homicides and discovering those exhibiting similar characteristics. The Department of State Police shall enter information submitted by an investigating agency into a file controlled by the Department of State Police and shall compare such information to information on other homicides or suspected homicides, for the purpose of discovering similarities in criminal methods and suspect descriptions. The Department of State Police shall advise the concerned investigating agencies if the Department of State Police finds homicides exhibiting similar criminal methods or suspect descriptions.
 
-(3) When an investigating criminal justice agency terminates active investigation of a suspected criminal homicide due to an arrest having been made in the case, death of the primary suspect, or whatever other reason, the investigating agency shall so notify the Department of State Police within 30 days following such termination. Notification shall include the reason for terminating active investigation. [Formerly 181.580] Note: 181A.255 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 181A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. CRIMINAL JUSTICE INFORMATION STANDARDS 
+(3) When an investigating criminal justice agency terminates active investigation of a suspected criminal homicide due to an arrest having been made in the case, death of the primary suspect, or whatever other reason, the investigating agency shall so notify the Department of State Police within 30 days following such termination. Notification shall include the reason for terminating active investigation. [Formerly 181.580]
+
+Note: 181A.255 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 181A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
+
+CRIMINAL JUSTICE INFORMATION STANDARDS
 
 ## Provenance & change history
 

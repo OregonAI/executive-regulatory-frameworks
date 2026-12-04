@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,19 @@ ORS 65.724 — Change of registered office or registered agent of foreign corpor
 
 ## Full text
 
-65.724 Change of registered office or registered agent of foreign corporation.
+65.724 Change of registered office or registered agent of foreign corporation. (1) A foreign corporation authorized to transact business in this state may change the foreign corporation’s registered office or registered agent by delivering to the Secretary of State for filing a statement of change that sets forth:
 
-(1) A foreign corporation authorized to transact business in this state may change the foreign corporation’s registered office or registered agent by delivering to the Secretary of State for filing a statement of change that sets forth: (a) The name of the foreign corporation; (b) The address, including the street and number, of the new registered office, if the foreign corporation intends to change the current registered office; (c) The name of the new registered agent and a statement that the new agent has consented to the appointment, if the foreign corporation intends to change the current registered agent; and (d) A statement that after the change or changes are made, the street addresses of the foreign corporation’s registered office and the office or residence address of the foreign corporation’s registered agent will be identical.
+(a) The name of the foreign corporation;
 
-(2) If the registered agent changes the street address of the agent’s office or residence, the registered agent shall change the street address of the registered office of any foreign corporation for which the agent is the registered agent by notifying the foreign corporation in writing of the change and signing, either manually or in facsimile, and delivering to the Secretary of State for filing a statement of change that complies with the requirements of subsection
+(b) The address, including the street and number, of the new registered office, if the foreign corporation intends to change the current registered office;
 
-(1) of this section and recites that the foreign corporation has been notified of the change.
+(c) The name of the new registered agent and a statement that the new agent has consented to the appointment, if the foreign corporation intends to change the current registered agent; and
 
-(3) The Secretary of State’s filing the statement under this section terminates the existing registered office or agent, or both, on the effective date of the filing and establishes the newly appointed registered office or agent, or both, as that of the foreign corporation. [1989 c.1010 §154; 2019 c.174 §102] 
+(d) A statement that after the change or changes are made, the street addresses of the foreign corporation’s registered office and the office or residence address of the foreign corporation’s registered agent will be identical.
+
+(2) If the registered agent changes the street address of the agent’s office or residence, the registered agent shall change the street address of the registered office of any foreign corporation for which the agent is the registered agent by notifying the foreign corporation in writing of the change and signing, either manually or in facsimile, and delivering to the Secretary of State for filing a statement of change that complies with the requirements of subsection (1) of this section and recites that the foreign corporation has been notified of the change.
+
+(3) The Secretary of State’s filing the statement under this section terminates the existing registered office or agent, or both, on the effective date of the filing and establishes the newly appointed registered office or agent, or both, as that of the foreign corporation. [1989 c.1010 §154; 2019 c.174 §102]
 
 ## Provenance & change history
 

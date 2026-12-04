@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 70.250 — Entitlement to distributions. Chapter 70 (Limited Partnerships), 
 
 ## Full text
 
-70.250 Entitlement to distributions. Except as provided in ORS 70.250 to 70.275, a partner is entitled to receive distributions from a limited partnership before the partner’s withdrawal from the limited partnership and before the dissolution and winding up thereof to the extent and at the times or upon the happening of the events specified in the partnership agreement. [1985 c.677 §32; 1987 c.543 §22] 
+70.250 Entitlement to distributions. Except as provided in ORS 70.250 to 70.275, a partner is entitled to receive distributions from a limited partnership before the partner’s withdrawal from the limited partnership and before the dissolution and winding up thereof to the extent and at the times or upon the happening of the events specified in the partnership agreement. [1985 c.677 §32; 1987 c.543 §22]
 
 ## Provenance & change history
 

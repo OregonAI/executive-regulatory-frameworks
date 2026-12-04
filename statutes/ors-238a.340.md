@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,13 +50,13 @@ ORS 238A.340 — Employer contributions. Chapter 238A (Chapter 238A), 2025 Editi
 
 ## Full text
 
-238A.340 Employer contributions.
-
-(1) A participating public employer may agree, by a written employment policy or agreement, to make employer contributions for members of the individual account program employed by the employer. The percentage of salary paid as employer contributions may not be less than one percent of salary or more than six percent of salary, and must be a whole number. A participating public employer may make an agreement under this section for specific groups of employees employed by the public employer.
+238A.340 Employer contributions. (1) A participating public employer may agree, by a written employment policy or agreement, to make employer contributions for members of the individual account program employed by the employer. The percentage of salary paid as employer contributions may not be less than one percent of salary or more than six percent of salary, and must be a whole number. A participating public employer may make an agreement under this section for specific groups of employees employed by the public employer.
 
 (2) If a participating public employer makes employer contributions under this section and the member for which the contributions are made fails to vest in the employer account under the provisions of ORS 238A.320, the Public Employees Retirement Board shall apply the contributions in the employer account against other obligations of the employer under the Oregon Public Service Retirement Plan.
 
-(3) The board may charge a participating public employer accrued earnings for late payment of employer contributions made under this section. [2003 c.733 §36; 2021 c.137 §3] (Individual Accounts) 
+(3) The board may charge a participating public employer accrued earnings for late payment of employer contributions made under this section. [2003 c.733 §36; 2021 c.137 §3]
+
+(Individual Accounts)
 
 ## Provenance & change history
 

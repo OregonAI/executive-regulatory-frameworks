@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 279C.465 — Action against successful bidder; amount of damages; when actio
 
 ## Full text
 
-279C.465 Action against successful bidder; amount of damages; when action to be commenced; defenses.
-
-(1) Any person that loses a competitive bid or proposal for a contract involving the construction, repair, remodeling, alteration, conversion, modernization, improvement, rehabilitation, replacement or renovation of a building or structure may bring an action for damages against another person who is awarded the contract for which the bid or proposal was made if the person making the losing bid or proposal can establish that the other person knowingly violated ORS 279C.840, 656.017, 657.505, 701.021 or 701.026 while performing the work under the contract, or knowingly failed to pay to the Department of Revenue all sums withheld from employees under ORS 316.167.
+279C.465 Action against successful bidder; amount of damages; when action to be commenced; defenses. (1) Any person that loses a competitive bid or proposal for a contract involving the construction, repair, remodeling, alteration, conversion, modernization, improvement, rehabilitation, replacement or renovation of a building or structure may bring an action for damages against another person who is awarded the contract for which the bid or proposal was made if the person making the losing bid or proposal can establish that the other person knowingly violated ORS 279C.840, 656.017, 657.505, 701.021 or 701.026 while performing the work under the contract, or knowingly failed to pay to the Department of Revenue all sums withheld from employees under ORS 316.167.
 
 (2) A person bringing an action under this section must establish a violation of ORS 279C.840, 316.167, 656.017, 657.505, 701.021 or 701.026 by a preponderance of the evidence.
 
@@ -60,7 +58,13 @@ ORS 279C.465 — Action against successful bidder; amount of damages; when actio
 
 (5) An action under this section must be commenced within two years of the substantial completion of the construction, repair, remodeling, alteration, conversion, modernization, improvement, rehabilitation, replacement or renovation. For the purposes of this subsection, “substantial completion” has the meaning given that term in ORS 12.135.
 
-(6) A person may not recover any amounts under this section if the defendant in the action establishes by a preponderance of the evidence that the plaintiff: (a) Was in violation of ORS 701.021 or 701.026 at the time of making the bid or proposal on the contract; (b) Was in violation of ORS 316.167, 656.017 or 657.505 with respect to any employees of the plaintiff as of the time of making the bid or proposal on the contract; or (c) Was in violation of ORS 279C.840 with respect to any contract performed by the plaintiff within one year before making the bid or proposal on the contract at issue in the action. [2003 c.794 §135; 2007 c.836 §44] 
+(6) A person may not recover any amounts under this section if the defendant in the action establishes by a preponderance of the evidence that the plaintiff:
+
+(a) Was in violation of ORS 701.021 or 701.026 at the time of making the bid or proposal on the contract;
+
+(b) Was in violation of ORS 316.167, 656.017 or 657.505 with respect to any employees of the plaintiff as of the time of making the bid or proposal on the contract; or
+
+(c) Was in violation of ORS 279C.840 with respect to any contract performed by the plaintiff within one year before making the bid or proposal on the contract at issue in the action. [2003 c.794 §135; 2007 c.836 §44]
 
 ## Provenance & change history
 

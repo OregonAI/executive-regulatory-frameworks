@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -62,7 +62,7 @@ ORS 1.010 — Powers of courts in administration of court business and proceedin
 
 (6) To compel the attendance of persons to testify in an action, suit or proceeding pending therein, in the cases and manner provided by statute.
 
-(7) To administer oaths in an action, suit or proceeding pending therein, and in all other cases where it may be necessary in the exercise of its powers or the performance of its duties. [Amended by 2003 c.576 §267] 
+(7) To administer oaths in an action, suit or proceeding pending therein, and in all other cases where it may be necessary in the exercise of its powers or the performance of its duties. [Amended by 2003 c.576 §267]
 
 ## Provenance & change history
 

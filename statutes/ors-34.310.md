@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.310 — Purpose of writ; who may prosecute. Chapter 34 (Writs), 2025 Edit
 
 ## Full text
 
-34.310 Purpose of writ; who may prosecute. The writ of habeas corpus ad subjiciendum is the writ designated in ORS 34.310 to 34.730, and every other writ of habeas corpus is abolished. Every person imprisoned or otherwise restrained of liberty, within this state, except in the cases specified in ORS 34.330, may prosecute a writ of habeas corpus to inquire into the cause of such imprisonment or restraint, and if illegal, to be delivered therefrom. 
+34.310 Purpose of writ; who may prosecute. The writ of habeas corpus ad subjiciendum is the writ designated in ORS 34.310 to 34.730, and every other writ of habeas corpus is abolished. Every person imprisoned or otherwise restrained of liberty, within this state, except in the cases specified in ORS 34.330, may prosecute a writ of habeas corpus to inquire into the cause of such imprisonment or restraint, and if illegal, to be delivered therefrom.
 
 ## Provenance & change history
 

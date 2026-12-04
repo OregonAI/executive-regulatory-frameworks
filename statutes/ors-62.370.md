@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 62.370 — Civil action for inducing breach of contract with cooperative or 
 
 ## Full text
 
-62.370 Civil action for inducing breach of contract with cooperative or spreading false reports about cooperative. In addition to the remedies provided in ORS 62.365 (2), any person who knowingly and maliciously induces or attempts to induce any member of a cooperative to breach a contract of the member with the cooperative authorized by ORS 62.355, or who knowingly and maliciously spreads any false report about the finances or management of a cooperative is liable, in a civil action, to the cooperative aggrieved, in the penal sum of $500 for each offense. [1957 c.716 §72] 
+62.370 Civil action for inducing breach of contract with cooperative or spreading false reports about cooperative. In addition to the remedies provided in ORS 62.365 (2), any person who knowingly and maliciously induces or attempts to induce any member of a cooperative to breach a contract of the member with the cooperative authorized by ORS 62.355, or who knowingly and maliciously spreads any false report about the finances or management of a cooperative is liable, in a civil action, to the cooperative aggrieved, in the penal sum of $500 for each offense. [1957 c.716 §72]
 
 ## Provenance & change history
 

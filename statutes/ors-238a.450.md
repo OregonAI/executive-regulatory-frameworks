@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,9 +50,7 @@ ORS 238A.450 — Rules for Oregon Public Service Retirement Plan. Chapter 238A (
 
 ## Full text
 
-238A.450 Rules for Oregon Public Service Retirement Plan.
-
-(1) The Public Employees Retirement Board shall adopt rules for the administration of this chapter.
+238A.450 Rules for Oregon Public Service Retirement Plan. (1) The Public Employees Retirement Board shall adopt rules for the administration of this chapter.
 
 (2) All rules adopted by the board under this section become part of the written plan document for the Public Employees Retirement System that is required to maintain the status of the pension program and the individual account program as parts of a tax-qualified governmental retirement plan under the Internal Revenue Code and under regulations adopted pursuant to the Internal Revenue Code. [2003 c.733 §44a; 2005 c.808 §19]
 

@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -70,7 +70,7 @@ ORS 25.270 — Legislative findings. Chapter 25 (Child Support Services), 2025 E
 
 (4) There is a need for uniformity in child support awards, and child support awards often are based upon noneconomic factors and are inadequate in terms of the needs of the child.
 
-(5) The Division of Child Support of the Department of Justice is the appropriate agency to establish the required formula. [1989 c.811 §2; 2025 c.99 §22] 
+(5) The Division of Child Support of the Department of Justice is the appropriate agency to establish the required formula. [1989 c.811 §2; 2025 c.99 §22]
 
 ## Provenance & change history
 

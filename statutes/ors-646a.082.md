@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,9 @@ ORS 646A.082 — Floral retail sales; disclosure of principal place of business;
 
 ## Full text
 
-646A.082 Floral retail sales; disclosure of principal place of business; enforcement; penalty.
+646A.082 Floral retail sales; disclosure of principal place of business; enforcement; penalty. (1) Any person engaging in floral retail sales shall disclose the person’s principal place of business in any written communications sent to customers, listings, advertising or websites that provide information about the person’s floral retail sales activities.
 
-(1) Any person engaging in floral retail sales shall disclose the person’s principal place of business in any written communications sent to customers, listings, advertising or websites that provide information about the person’s floral retail sales activities.
-
-(2) A person who violates subsection
-
-(1) of this section commits an unlawful practice under ORS 646.608. The requirement under subsection
-
-(1) of this section is subject to enforcement and penalty as provided under ORS 336.184 and 646.605 to 646.652. [2009 c.150 §2] 
+(2) A person who violates subsection (1) of this section commits an unlawful practice under ORS 646.608. The requirement under subsection (1) of this section is subject to enforcement and penalty as provided under ORS 336.184 and 646.605 to 646.652. [2009 c.150 §2]
 
 ## Provenance & change history
 

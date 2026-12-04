@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,21 @@ ORS 98.353 — Information on filing report. Chapter 98 (Lost, Unclaimed or Aban
 
 ## Full text
 
-98.353 Information on filing report.
+98.353 Information on filing report. (1) The State Treasurer shall regularly provide educational or informational materials to persons required to file a report under ORS 98.352. The educational or informational materials must include information describing:
 
-(1) The State Treasurer shall regularly provide educational or informational materials to persons required to file a report under ORS 98.352. The educational or informational materials must include information describing: (a) The types of property, tangible and intangible, that are subject to reporting; (b) Persons who typically hold, knowingly or unknowingly, unclaimed property; (c) Record keeping requirements for persons holding unclaimed property; and (d) Any penalties for failing to comply with the provisions of ORS 98.302 to 98.436.
+(a) The types of property, tangible and intangible, that are subject to reporting;
 
-(2) The State Treasurer shall coordinate with: (a) The Department of Consumer and Business Services, the Department of Revenue and the office of the Secretary of State in determining which persons are required to file a report under ORS 98.352 or who may make a claim under ORS 98.392; and (b) The Department of Consumer and Business Services, the Department of Revenue and the Employment Department to include information about unclaimed property reporting requirements and claims in the regular mailings of the departments and in electronic communications and resources. [2001 c.302 §2; 2003 c.7 §2; 2019 c.678 §11] 
+(b) Persons who typically hold, knowingly or unknowingly, unclaimed property;
+
+(c) Record keeping requirements for persons holding unclaimed property; and
+
+(d) Any penalties for failing to comply with the provisions of ORS 98.302 to 98.436.
+
+(2) The State Treasurer shall coordinate with:
+
+(a) The Department of Consumer and Business Services, the Department of Revenue and the office of the Secretary of State in determining which persons are required to file a report under ORS 98.352 or who may make a claim under ORS 98.392; and
+
+(b) The Department of Consumer and Business Services, the Department of Revenue and the Employment Department to include information about unclaimed property reporting requirements and claims in the regular mailings of the departments and in electronic communications and resources. [2001 c.302 §2; 2003 c.7 §2; 2019 c.678 §11]
 
 ## Provenance & change history
 

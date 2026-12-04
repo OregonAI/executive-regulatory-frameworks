@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 72A.5150 — Acceptance of goods. Chapter 72A (Leases), 2025 Edition.
 
 ## Full text
 
-72A.5150 Acceptance of goods.
+72A.5150 Acceptance of goods. (1) Acceptance of goods occurs after the lessee has had a reasonable opportunity to inspect the goods and:
 
-(1) Acceptance of goods occurs after the lessee has had a reasonable opportunity to inspect the goods and: (a) The lessee signifies or acts with respect to the goods in a manner that signifies to the lessor or the supplier that the goods are conforming or that the lessee will take or retain them in spite of their nonconformity; or (b) The lessee fails to make an effective rejection of the goods under ORS 72A.5090.
+(a) The lessee signifies or acts with respect to the goods in a manner that signifies to the lessor or the supplier that the goods are conforming or that the lessee will take or retain them in spite of their nonconformity; or
 
-(2) Acceptance of a part of any commercial unit is acceptance of that entire unit. [1989 c.676 §62] 
+(b) The lessee fails to make an effective rejection of the goods under ORS 72A.5090.
+
+(2) Acceptance of a part of any commercial unit is acceptance of that entire unit. [1989 c.676 §62]
 
 ## Provenance & change history
 

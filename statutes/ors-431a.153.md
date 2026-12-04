@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 431A.153 — Tobacco Use Reduction Account. Chapter 431A (Chapter 431A), 202
 
 ## Full text
 
-431A.153 Tobacco Use Reduction Account.
+431A.153 Tobacco Use Reduction Account. (1) There is established in the General Fund the Tobacco Use Reduction Account.
 
-(1) There is established in the General Fund the Tobacco Use Reduction Account.
-
-(2) Amounts credited to the Tobacco Use Reduction Account are continuously appropriated to the Oregon Health Authority for the funding of prevention and education programs designed to reduce cigarette and tobacco use. [Formerly 431.832] 
+(2) Amounts credited to the Tobacco Use Reduction Account are continuously appropriated to the Oregon Health Authority for the funding of prevention and education programs designed to reduce cigarette and tobacco use. [Formerly 431.832]
 
 ## Provenance & change history
 

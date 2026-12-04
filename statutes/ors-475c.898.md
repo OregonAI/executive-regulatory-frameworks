@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 475C.898 — Duty of State Department of Agriculture and Oregon Liquor and C
 
 ## Full text
 
-475C.898 Duty of State Department of Agriculture and Oregon Liquor and Cannabis Commission to assist. Upon request the State Department of Agriculture and the Oregon Liquor and Cannabis Commission, pursuant to an agreement or otherwise, shall assist the Oregon Health Authority in implementing and enforcing the provisions of ORS 475C.770 to 475C.919 and rules adopted under the provisions of ORS 475C.770 to 475C.919. [Formerly 475B.931] 
+475C.898 Duty of State Department of Agriculture and Oregon Liquor and Cannabis Commission to assist. Upon request the State Department of Agriculture and the Oregon Liquor and Cannabis Commission, pursuant to an agreement or otherwise, shall assist the Oregon Health Authority in implementing and enforcing the provisions of ORS 475C.770 to 475C.919 and rules adopted under the provisions of ORS 475C.770 to 475C.919. [Formerly 475B.931]
 
 ## Provenance & change history
 

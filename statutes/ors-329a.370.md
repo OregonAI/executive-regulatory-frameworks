@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 329A.370 — Injunction. Chapter 329A (Chapter 329A), 2025 Edition.
 
 ## Full text
 
-329A.370 Injunction.
+329A.370 Injunction. (1) Without the necessity of prior administrative proceedings or hearing and entry of an order or at any time during such proceedings if they have been commenced, the Department of Early Learning and Care, the Attorney General or the prosecuting attorney of any county may institute proceedings to enjoin the operation of any child care facility operating in violation of ORS 181A.200, 329A.030 and 329A.250 to 329A.450 or the rules promulgated pursuant to ORS 181A.195, 181A.200, 181A.215, 329A.030, 329A.250 to 329A.450 and 329A.500.
 
-(1) Without the necessity of prior administrative proceedings or hearing and entry of an order or at any time during such proceedings if they have been commenced, the Department of Early Learning and Care, the Attorney General or the prosecuting attorney of any county may institute proceedings to enjoin the operation of any child care facility operating in violation of ORS 181A.200, 329A.030 and 329A.250 to 329A.450 or the rules promulgated pursuant to ORS 181A.195, 181A.200, 181A.215, 329A.030, 329A.250 to 329A.450 and 329A.500.
-
-(2) An injunction may be issued under this section without proof that a person has sustained actual damage as a result of a child care facility’s actions. [Formerly 657A.370; 2015 c.758 §11; 2018 c.115 §12; 2023 c.554 §29] 
+(2) An injunction may be issued under this section without proof that a person has sustained actual damage as a result of a child care facility’s actions. [Formerly 657A.370; 2015 c.758 §11; 2018 c.115 §12; 2023 c.554 §29]
 
 ## Provenance & change history
 

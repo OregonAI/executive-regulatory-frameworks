@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.230 — Imposition of fine; payment as bar. Chapter 34 (Writs), 2025 Edit
 
 ## Full text
 
-34.230 Imposition of fine; payment as bar. Whenever a peremptory mandamus is directed to a public officer or body commanding the performance of any public duty specially enjoined by law, if it appears to the court or judge thereof that the officer or any member of the body has without just excuse refused or neglected to perform the duty so enjoined, the court or judge may impose a fine, not exceeding $500, upon every such officer or member of such body; and the payment thereof is a bar to any action for any penalty incurred by the officer or member by reason of the refusal or neglect of the officer or member to perform the duty so enjoined. 
+34.230 Imposition of fine; payment as bar. Whenever a peremptory mandamus is directed to a public officer or body commanding the performance of any public duty specially enjoined by law, if it appears to the court or judge thereof that the officer or any member of the body has without just excuse refused or neglected to perform the duty so enjoined, the court or judge may impose a fine, not exceeding $500, upon every such officer or member of such body; and the payment thereof is a bar to any action for any penalty incurred by the officer or member by reason of the refusal or neglect of the officer or member to perform the duty so enjoined.
 
 ## Provenance & change history
 

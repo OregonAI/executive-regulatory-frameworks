@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 238A.237 — Timeline for referral of contested case to dispute denial of ap
 
 ## Full text
 
-238A.237 Timeline for referral of contested case to dispute denial of application for disability benefits.
+238A.237 Timeline for referral of contested case to dispute denial of application for disability benefits. (1) If a member who is a police officer or a firefighter requests a contested case hearing to dispute a final denial of an application for disability benefits under ORS 238A.235, the Public Employees Retirement Board shall ensure that the contested case is referred for a hearing no later than 180 days after the member requests the hearing, or, if the member requests an extension, no later than 360 days after the member requests the hearing.
 
-(1) If a member who is a police officer or a firefighter requests a contested case hearing to dispute a final denial of an application for disability benefits under ORS 238A.235, the Public Employees Retirement Board shall ensure that the contested case is referred for a hearing no later than 180 days after the member requests the hearing, or, if the member requests an extension, no later than 360 days after the member requests the hearing.
+(2) If the case is not referred for a hearing within the time provided in this section, the member prevails in disputing the final denial of the application under ORS 238A.235. [2025 c.168 §4]
 
-(2) If the case is not referred for a hearing within the time provided in this section, the member prevails in disputing the final denial of the application under ORS 238A.235. [2025 c.168 §4] Note: 238A.237 was added to and made a part of ORS chapter 238A by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+Note: 238A.237 was added to and made a part of ORS chapter 238A by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

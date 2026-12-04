@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 24.270 — Variation of application by agreement. Chapter 24 (Enforcement an
 
 ## Full text
 
-24.270 Variation of application by agreement.
+24.270 Variation of application by agreement. (1) The effect of ORS 24.260 to 24.335 may be varied by agreement of the parties made before or after commencement of an action or distribution proceeding or the entry of judgment. The right of the parties to vary the effect of ORS 24.260 to 24.335 includes, but is not limited to, the selection of the date and time for conversion or of a specified rate of exchange to be applied to a particular transaction or a portion thereof and, after the entry of judgment, any agreement as to how the judgment is to be satisfied.
 
-(1) The effect of ORS 24.260 to 24.335 may be varied by agreement of the parties made before or after commencement of an action or distribution proceeding or the entry of judgment. The right of the parties to vary the effect of ORS 24.260 to 24.335 includes, but is not limited to, the selection of the date and time for conversion or of a specified rate of exchange to be applied to a particular transaction or a portion thereof and, after the entry of judgment, any agreement as to how the judgment is to be satisfied.
-
-(2) Parties to a transaction may agree upon the money to be used in a transaction giving rise to a foreign-money claim and may agree to use different moneys for different aspects of the transaction. Stating the price in a foreign money for one aspect of a transaction does not alone require the use of that money for other aspects of the transaction. [1991 c.202 §4] 
+(2) Parties to a transaction may agree upon the money to be used in a transaction giving rise to a foreign-money claim and may agree to use different moneys for different aspects of the transaction. Stating the price in a foreign money for one aspect of a transaction does not alone require the use of that money for other aspects of the transaction. [1991 c.202 §4]
 
 ## Provenance & change history
 

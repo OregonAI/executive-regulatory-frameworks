@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,11 +52,17 @@ ORS 21.680 — Definitions for ORS 21.680 to 21.698. Chapter 21 (State Court Fee
 
 (1) “Applicant” means a person who applies for waiver or deferral of fees or court costs under ORS 21.680 to 21.698.
 
-(2) “Court administrator” means: (a) The State Court Administrator for the Supreme Court, the Court of Appeals and the Oregon Tax Court; (b) A trial court administrator in a circuit court that has a trial court administrator; and (c) The clerk of the court in all other courts.
+(2) “Court administrator” means:
+
+(a) The State Court Administrator for the Supreme Court, the Court of Appeals and the Oregon Tax Court;
+
+(b) A trial court administrator in a circuit court that has a trial court administrator; and
+
+(c) The clerk of the court in all other courts.
 
 (3) “Judge” means the Chief Justice of the Supreme Court, the Chief Judge of the Court of Appeals, a judge of a circuit or county court, the judge of the Oregon Tax Court, a tax court magistrate or a justice of the peace.
 
-(4) “Obligor” means a person who has had payment of all or part of fees or court costs deferred under ORS 21.680 to 21.698. [2007 c.493 §1] 
+(4) “Obligor” means a person who has had payment of all or part of fees or court costs deferred under ORS 21.680 to 21.698. [2007 c.493 §1]
 
 ## Provenance & change history
 

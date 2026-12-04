@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 31.805 — Basis for proportional shares of tortfeasors. Chapter 31 (Tort Ac
 
 ## Full text
 
-31.805 Basis for proportional shares of tortfeasors.
+31.805 Basis for proportional shares of tortfeasors. (1) The proportional shares of tortfeasors in the entire liability shall be based upon their relative degrees of fault or responsibility. In contribution actions arising out of liability under ORS 31.600, the proportional share of a tortfeasor in the entire liability shall be based upon the tortfeasor’s percentage of the common negligence of all tortfeasors.
 
-(1) The proportional shares of tortfeasors in the entire liability shall be based upon their relative degrees of fault or responsibility. In contribution actions arising out of liability under ORS 31.600, the proportional share of a tortfeasor in the entire liability shall be based upon the tortfeasor’s percentage of the common negligence of all tortfeasors.
-
-(2) If equity requires, the collective liability of some as a group shall constitute a single share. Principles of equity applicable to contribution generally shall apply. [Formerly 18.445] 
+(2) If equity requires, the collective liability of some as a group shall constitute a single share. Principles of equity applicable to contribution generally shall apply. [Formerly 18.445]
 
 ## Provenance & change history
 

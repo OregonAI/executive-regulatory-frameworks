@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 58.509 — Transferee of shares; limit on time as director, officer or share
 
 ## Full text
 
-58.509 Transferee of shares; limit on time as director, officer or shareholder. If all of the outstanding shares of a professional corporation organized for the purpose of practicing medicine are held by an administrator, executor, personal representative, guardian, conservator or receiver of the estate of a former shareholder, or by a transferee who receives such shares by operation of law or by a judgment, such administrator, executor, personal representative, guardian, conservator, receiver or transferee may be a director, officer or shareholder of the professional corporation for a period of six months following receipt or transfer of such shares. [Formerly 58.377] 
+58.509 Transferee of shares; limit on time as director, officer or shareholder. If all of the outstanding shares of a professional corporation organized for the purpose of practicing medicine are held by an administrator, executor, personal representative, guardian, conservator or receiver of the estate of a former shareholder, or by a transferee who receives such shares by operation of law or by a judgment, such administrator, executor, personal representative, guardian, conservator, receiver or transferee may be a director, officer or shareholder of the professional corporation for a period of six months following receipt or transfer of such shares. [Formerly 58.377]
 
 ## Provenance & change history
 

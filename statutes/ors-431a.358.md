@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,13 +51,11 @@ ORS 431A.358 — Performance of lead-based paint activities and renovation witho
 
 ## Full text
 
-431A.358 Performance of lead-based paint activities and renovation without certification prohibited.
-
-(1) An individual may not perform or offer to perform lead-based paint activities unless the individual is certified as provided under ORS 431A.355.
+431A.358 Performance of lead-based paint activities and renovation without certification prohibited. (1) An individual may not perform or offer to perform lead-based paint activities unless the individual is certified as provided under ORS 431A.355.
 
 (2) A firm may not perform or offer to perform a renovation for compensation unless the firm is certified as provided under ORS 431A.355.
 
-(3) A firm may not perform or offer to perform lead-based paint activities unless the firm is certified as provided under ORS 431A.355. [Formerly 431.922; 2021 c.191 §5] 
+(3) A firm may not perform or offer to perform lead-based paint activities unless the firm is certified as provided under ORS 431A.355. [Formerly 431.922; 2021 c.191 §5]
 
 ## Provenance & change history
 

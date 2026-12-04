@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 1.200 — Effect of ORS 1.194 to 1.200 on authority of judge. Chapter 1 (Cou
 
 ## Full text
 
-1.200 Effect of ORS 1.194 to 1.200 on authority of judge. Nothing in ORS 1.194 to 1.200 limits or affects the ability of a judge of a state court to enforce, modify, set aside, suspend, delay, condition, schedule or take any other action authorized by law with respect to a debt or money obligation owed to this state. [2001 c.823 §16] 
+1.200 Effect of ORS 1.194 to 1.200 on authority of judge. Nothing in ORS 1.194 to 1.200 limits or affects the ability of a judge of a state court to enforce, modify, set aside, suspend, delay, condition, schedule or take any other action authorized by law with respect to a debt or money obligation owed to this state. [2001 c.823 §16]
 
 ## Provenance & change history
 

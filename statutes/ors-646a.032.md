@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 646A.032 — Price list for health spa services. Chapter 646A (Chapter 646A)
 
 ## Full text
 
-646A.032 Price list for health spa services.
+646A.032 Price list for health spa services. (1) Each health spa shall prepare and provide to each prospective buyer a written list of prices of all forms or plans of health spa services offered for sale by the health spa.
 
-(1) Each health spa shall prepare and provide to each prospective buyer a written list of prices of all forms or plans of health spa services offered for sale by the health spa.
-
-(2) A health spa may not sell any form or plan of health spa services not included in the list. [Formerly 646.666] 
+(2) A health spa may not sell any form or plan of health spa services not included in the list. [Formerly 646.666]
 
 ## Provenance & change history
 

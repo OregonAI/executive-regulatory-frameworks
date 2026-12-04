@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,21 @@ ORS 72A.5260 — Lessor’s stoppage of delivery in transit or otherwise. Chapte
 
 ## Full text
 
-72A.5260 Lessor’s stoppage of delivery in transit or otherwise.
+72A.5260 Lessor’s stoppage of delivery in transit or otherwise. (1) A lessor may stop delivery of goods in the possession of a carrier or other bailee if the lessor discovers the lessee to be insolvent and may stop delivery of carload, truckload, planeload or larger shipments of express or freight if the lessee repudiates or fails to make a payment due before delivery, whether for rent, security or otherwise under the lease contract, or for any other reason the lessor has a right to withhold or take possession of the goods.
 
-(1) A lessor may stop delivery of goods in the possession of a carrier or other bailee if the lessor discovers the lessee to be insolvent and may stop delivery of carload, truckload, planeload or larger shipments of express or freight if the lessee repudiates or fails to make a payment due before delivery, whether for rent, security or otherwise under the lease contract, or for any other reason the lessor has a right to withhold or take possession of the goods.
+(2) In pursuing its remedies under subsection (1) of this section, the lessor may stop delivery until:
 
-(2) In pursuing its remedies under subsection
+(a) Receipt of the goods by the lessee;
 
-(1) of this section, the lessor may stop delivery until: (a) Receipt of the goods by the lessee; (b) Acknowledgment to the lessee by any bailee of the goods, except a carrier, that the bailee holds the goods for the lessee; or (c) Such an acknowledgment to the lessee by a carrier via reshipment or as a warehouse. (3)(a) To stop delivery, a lessor shall so notify as to enable the bailee by reasonable diligence to prevent delivery of the goods. (b) After notification, the bailee shall hold and deliver the goods according to the directions of the lessor, but the lessor is liable to the bailee for any ensuing charges or damages. (c) A carrier who has issued a nonnegotiable bill of lading is not obliged to obey a notification to stop received from a person other than the consignor. [1989 c.676 §73; 2009 c.181 §41] 
+(b) Acknowledgment to the lessee by any bailee of the goods, except a carrier, that the bailee holds the goods for the lessee; or
+
+(c) Such an acknowledgment to the lessee by a carrier via reshipment or as a warehouse.
+
+(3)(a) To stop delivery, a lessor shall so notify as to enable the bailee by reasonable diligence to prevent delivery of the goods.
+
+(b) After notification, the bailee shall hold and deliver the goods according to the directions of the lessor, but the lessor is liable to the bailee for any ensuing charges or damages.
+
+(c) A carrier who has issued a nonnegotiable bill of lading is not obliged to obey a notification to stop received from a person other than the consignor. [1989 c.676 §73; 2009 c.181 §41]
 
 ## Provenance & change history
 

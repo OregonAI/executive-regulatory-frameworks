@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 42.250 — Terms construed as generally accepted; evidence of other signific
 
 ## Full text
 
-42.250 Terms construed as generally accepted; evidence of other signification. The terms of a writing are presumed to have been used in their primary and general acceptation, but evidence is admissible that they have a technical, local, or otherwise peculiar signification and were used and understood in the particular instance, in which case the agreement shall be construed accordingly. 
+42.250 Terms construed as generally accepted; evidence of other signification. The terms of a writing are presumed to have been used in their primary and general acceptation, but evidence is admissible that they have a technical, local, or otherwise peculiar signification and were used and understood in the particular instance, in which case the agreement shall be construed accordingly.
 
 ## Provenance & change history
 

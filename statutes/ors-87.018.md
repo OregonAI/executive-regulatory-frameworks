@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 87.018 — Delivery of notices. Chapter 87 (Statutory Liens), 2025 Edition.
 
 ## Full text
 
-87.018 Delivery of notices.
+87.018 Delivery of notices. (1) Except as provided in ORS 87.093, all notices required under ORS 87.001 to 87.060 and 87.075 to 87.093 must be in writing and be delivered in person or by registered or certified mail.
 
-(1) Except as provided in ORS 87.093, all notices required under ORS 87.001 to 87.060 and 87.075 to 87.093 must be in writing and be delivered in person or by registered or certified mail.
-
-(2) A notice that must be given under ORS 87.001 to 87.060 or 87.075 to 87.093 to a mortgagee must be delivered to the mortgagee only if the name and address of the mortgagee appear in a mortgage of record or a trust deed of record as required under ORS 205.234 (1)(b) or in the instrument that assigns a mortgage or trust deed as required under ORS 205.234 (1)(g). [1975 c.466 §5; 1981 c.757 §2; 2007 c.648 §15; 2011 c.505 §2] 
+(2) A notice that must be given under ORS 87.001 to 87.060 or 87.075 to 87.093 to a mortgagee must be delivered to the mortgagee only if the name and address of the mortgagee appear in a mortgage of record or a trust deed of record as required under ORS 205.234 (1)(b) or in the instrument that assigns a mortgage or trust deed as required under ORS 205.234 (1)(g). [1975 c.466 §5; 1981 c.757 §2; 2007 c.648 §15; 2011 c.505 §2]
 
 ## Provenance & change history
 

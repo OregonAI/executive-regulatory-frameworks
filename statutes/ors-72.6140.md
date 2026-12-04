@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 72.6140 — Substituted performance. Chapter 72 (Sales), 2025 Edition.
 
 ## Full text
 
-72.6140 Substituted performance.
+72.6140 Substituted performance. (1) Where without fault of either party the agreed berthing, loading, or unloading facilities fail or an agreed type of carrier becomes unavailable or the agreed manner of delivery otherwise becomes commercially impracticable but a commercially reasonable substitute is available, such substitute performance must be tendered and accepted.
 
-(1) Where without fault of either party the agreed berthing, loading, or unloading facilities fail or an agreed type of carrier becomes unavailable or the agreed manner of delivery otherwise becomes commercially impracticable but a commercially reasonable substitute is available, such substitute performance must be tendered and accepted.
-
-(2) If the agreed means or manner of payment fails because of domestic or foreign governmental regulation, the seller may withhold or stop delivery unless the buyer provides a means or manner of payment which is commercially a substantial equivalent. If delivery has already been taken, payment by the means or in the manner provided by the regulation discharges the buyer’s obligation unless the regulation is discriminatory, oppressive or predatory. [1961 c.726 §72.6140] 
+(2) If the agreed means or manner of payment fails because of domestic or foreign governmental regulation, the seller may withhold or stop delivery unless the buyer provides a means or manner of payment which is commercially a substantial equivalent. If delivery has already been taken, payment by the means or in the manner provided by the regulation discharges the buyer’s obligation unless the regulation is discriminatory, oppressive or predatory. [1961 c.726 §72.6140]
 
 ## Provenance & change history
 

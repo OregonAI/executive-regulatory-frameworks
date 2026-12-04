@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 743B.424 — Applicability. Chapter 743B (Chapter 743B), 2025 Edition.
 
 ## Full text
 
-743B.424 Applicability. The provisions of ORS 743B.001, 743B.220, 743B.405 and 743B.422 do not apply to medical services contracts for services to be provided under ORS chapter 656. [Formerly 743.811] Note: See note under 743B.405. 
+743B.424 Applicability. The provisions of ORS 743B.001, 743B.220, 743B.405 and 743B.422 do not apply to medical services contracts for services to be provided under ORS chapter 656. [Formerly 743.811]
+
+Note: See note under 743B.405.
 
 ## Provenance & change history
 

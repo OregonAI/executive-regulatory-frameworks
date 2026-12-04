@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 28.050 — Enumeration not exclusive. Chapter 28 (Declaratory Judgments; Cer
 
 ## Full text
 
-28.050 Enumeration not exclusive. The enumeration in ORS 28.010, 28.020 or 28.030 does not limit or restrict the exercise of the general powers conferred in ORS 28.010, in any proceedings where declaratory relief is sought, in which a judgment will terminate the controversy or remove an uncertainty. [Amended by 2003 c.576 §303; 2021 c.282 §22] 
+28.050 Enumeration not exclusive. The enumeration in ORS 28.010, 28.020 or 28.030 does not limit or restrict the exercise of the general powers conferred in ORS 28.010, in any proceedings where declaratory relief is sought, in which a judgment will terminate the controversy or remove an uncertainty. [Amended by 2003 c.576 §303; 2021 c.282 §22]
 
 ## Provenance & change history
 

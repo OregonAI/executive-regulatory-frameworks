@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,11 @@ ORS 67.140 — Partner’s rights and duties. Chapter 67 (Partnerships; Limited 
 
 ## Full text
 
-67.140 Partner’s rights and duties.
+67.140 Partner’s rights and duties. (1) Each partner is deemed to have an account that is:
 
-(1) Each partner is deemed to have an account that is: (a) Credited with an amount equal to the money plus the value of any other property, net of the amount of any liabilities, the partner contributes to the partnership and the partner’s share of the partnership profits; and (b) Charged with an amount equal to the money plus the value of any other property, net of the amount of any liabilities, distributed by the partnership to the partner and the partner’s share of the partnership losses.
+(a) Credited with an amount equal to the money plus the value of any other property, net of the amount of any liabilities, the partner contributes to the partnership and the partner’s share of the partnership profits; and
+
+(b) Charged with an amount equal to the money plus the value of any other property, net of the amount of any liabilities, distributed by the partnership to the partner and the partner’s share of the partnership losses.
 
 (2) Each partner is entitled to an equal share of the partnership profits and is chargeable with a share of the partnership losses in proportion to the partner’s share of the profits.
 
@@ -58,15 +60,9 @@ ORS 67.140 — Partner’s rights and duties. Chapter 67 (Partnerships; Limited 
 
 (4) A partnership shall reimburse a partner for an advance to the partnership beyond the amount of capital the partner agreed to contribute.
 
-(5) A payment or advance made by a partner which gives rise to a partnership obligation under subsection
+(5) A payment or advance made by a partner which gives rise to a partnership obligation under subsection (3) or (4) of this section constitutes a loan to the partnership that accrues interest from the date of the payment or advance.
 
-(3) or
-
-(4) of this section constitutes a loan to the partnership that accrues interest from the date of the payment or advance.
-
-(6) Except as otherwise provided in subsection
-
-(5) of this section, a partner shall not receive interest on the amount of capital contributed to the partnership.
+(6) Except as otherwise provided in subsection (5) of this section, a partner shall not receive interest on the amount of capital contributed to the partnership.
 
 (7) Each partner has equal rights in the management and conduct of the partnership business.
 
@@ -80,7 +76,7 @@ ORS 67.140 — Partner’s rights and duties. Chapter 67 (Partnerships; Limited 
 
 (12) A written partnership agreement may establish classes or groups of one or more partners having certain relative rights, powers and duties, including voting rights, and may provide for the future creation of additional classes or groups of one or more partners having certain relative rights, powers and duties, including voting rights. The rights, powers or duties of a class or group of partners may be senior to those of one or more existing classes or groups of partners.
 
-(13) This section does not affect the obligations of a partnership to other persons under ORS 67.090. [1997 c.775 §17] 
+(13) This section does not affect the obligations of a partnership to other persons under ORS 67.090. [1997 c.775 §17]
 
 ## Provenance & change history
 

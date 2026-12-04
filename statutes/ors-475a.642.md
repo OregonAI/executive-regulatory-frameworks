@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,11 +49,15 @@ ORS 475A.642 — Concentration and servings limits; rules. Chapter 475A (Chapter
 
 ## Full text
 
-475A.642 Concentration and servings limits; rules.
+475A.642 Concentration and servings limits; rules. (1) The Oregon Health Authority shall adopt rules establishing:
 
-(1) The Oregon Health Authority shall adopt rules establishing: (a) The maximum concentration of psilocybin that is permitted in a single serving of a psilocybin product; and (b) The number of servings that are permitted in a psilocybin product package.
+(a) The maximum concentration of psilocybin that is permitted in a single serving of a psilocybin product; and
 
-(2) In adopting rules under ORS 475A.210 to 475A.722, the authority shall require all psilocybin products sold or transferred by a psilocybin service center that holds a license under ORS 475A.305 to meet the concentration standards and packaging standards adopted by rule pursuant to this section. [2021 c.1 §109] Note: As originally enacted by the people, the leadline to ORS 475A.642 read “Dosage requirements; rules.” The leadline was changed by editorial action. 
+(b) The number of servings that are permitted in a psilocybin product package.
+
+(2) In adopting rules under ORS 475A.210 to 475A.722, the authority shall require all psilocybin products sold or transferred by a psilocybin service center that holds a license under ORS 475A.305 to meet the concentration standards and packaging standards adopted by rule pursuant to this section. [2021 c.1 §109]
+
+Note: As originally enacted by the people, the leadline to ORS 475A.642 read “Dosage requirements; rules.” The leadline was changed by editorial action.
 
 ## Provenance & change history
 

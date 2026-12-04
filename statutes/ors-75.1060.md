@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 75.1060 — Issuance, amendment, cancellation and duration. Chapter 75 (Lett
 
 ## Full text
 
-75.1060 Issuance, amendment, cancellation and duration.
-
-(1) A letter of credit is issued and becomes enforceable according to its terms against the issuer when the issuer sends or otherwise transmits it to the person requested to advise or to the beneficiary. A letter of credit is revocable only if it so provides.
+75.1060 Issuance, amendment, cancellation and duration. (1) A letter of credit is issued and becomes enforceable according to its terms against the issuer when the issuer sends or otherwise transmits it to the person requested to advise or to the beneficiary. A letter of credit is revocable only if it so provides.
 
 (2) After a letter of credit is issued, rights and obligations of a beneficiary, applicant, confirmer and issuer are not affected by an amendment or cancellation to which that person has not consented except to the extent the letter of credit provides that it is revocable or that the issuer may amend or cancel the letter of credit without that consent.
 
 (3) If there is no stated expiration date or other provision that determines its duration, a letter of credit expires one year after its stated date of issuance or, if none is stated, one year after the date on which it is issued.
 
-(4) A letter of credit that states that it is perpetual expires five years after its stated date of issuance, or if none is stated, five years after the date on which it is issued. [1961 c.726 §75.1060; 1997 c.150 §9] 
+(4) A letter of credit that states that it is perpetual expires five years after its stated date of issuance, or if none is stated, five years after the date on which it is issued. [1961 c.726 §75.1060; 1997 c.150 §9]
 
 ## Provenance & change history
 

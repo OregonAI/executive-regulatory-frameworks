@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,35 @@ ORS 285B.215 — Credit Enhancement Fund; uses; sources. Chapter 285B (Chapter 2
 
 ## Full text
 
-285B.215 Credit Enhancement Fund; uses; sources.
+285B.215 Credit Enhancement Fund; uses; sources. (1) There is established in the State Treasury, separate and distinct from the General Fund, the Credit Enhancement Fund. All moneys in the fund are continuously appropriated to the Oregon Business Development Department for the following purposes:
 
-(1) There is established in the State Treasury, separate and distinct from the General Fund, the Credit Enhancement Fund. All moneys in the fund are continuously appropriated to the Oregon Business Development Department for the following purposes: (a) Payment of claims pursuant to contracts for loan or credit guarantees under ORS 285B.200 to 285B.218. (b) Payment of administrative costs of the department for actual and necessary administrative expenses incurred by the department in administering the fund and establishing and maintaining the program established under ORS 285B.200 to 285B.218. (c) Repayment of transfers of funds required or authorized by law. (d) Purchase or buyout of superior or prior liens, mortgages or security interests.
+(a) Payment of claims pursuant to contracts for loan or credit guarantees under ORS 285B.200 to 285B.218.
 
-(2) Moneys in the Credit Enhancement Fund shall consist of: (a) Moneys appropriated to the fund by the Legislative Assembly, including moneys derived from the Administrative Services Economic Development Fund. (b) Proceeds from collateral assigned to the department. (c) Interest earned on moneys in the fund. (d) Transfers of moneys to the fund. (e) Fees assessed for guarantees, as determined by the department. (f) Moneys from gifts. (g) Moneys from any grant made to the fund by any federal agency. (h) Proceeds of insurance provided by the Export-Import Bank of the United States or by any other provider of insurance for export transactions. [Formerly 285.471; 2007 c.804 §60; 2009 c.830 §74] Note: See note under 285B.200. 
+(b) Payment of administrative costs of the department for actual and necessary administrative expenses incurred by the department in administering the fund and establishing and maintaining the program established under ORS 285B.200 to 285B.218.
+
+(c) Repayment of transfers of funds required or authorized by law.
+
+(d) Purchase or buyout of superior or prior liens, mortgages or security interests.
+
+(2) Moneys in the Credit Enhancement Fund shall consist of:
+
+(a) Moneys appropriated to the fund by the Legislative Assembly, including moneys derived from the Administrative Services Economic Development Fund.
+
+(b) Proceeds from collateral assigned to the department.
+
+(c) Interest earned on moneys in the fund.
+
+(d) Transfers of moneys to the fund.
+
+(e) Fees assessed for guarantees, as determined by the department.
+
+(f) Moneys from gifts.
+
+(g) Moneys from any grant made to the fund by any federal agency.
+
+(h) Proceeds of insurance provided by the Export-Import Bank of the United States or by any other provider of insurance for export transactions. [Formerly 285.471; 2007 c.804 §60; 2009 c.830 §74]
+
+Note: See note under 285B.200.
 
 ## Provenance & change history
 

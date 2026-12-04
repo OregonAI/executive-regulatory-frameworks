@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 317A.158 — Local taxes preempted. Chapter 317A (Chapter 317A), 2025 Editio
 
 ## Full text
 
-317A.158 Local taxes preempted.
+317A.158 Local taxes preempted. (1) Except as expressly authorized by this section, the authority to impose, in this state, a tax upon the commercial activity of an entity is vested solely in the Legislative Assembly. A city, county, district or other political subdivision or municipal corporation of this state may not impose, by ordinance or other law, a tax upon commercial activity or upon receipts from grocery sales.
 
-(1) Except as expressly authorized by this section, the authority to impose, in this state, a tax upon the commercial activity of an entity is vested solely in the Legislative Assembly. A city, county, district or other political subdivision or municipal corporation of this state may not impose, by ordinance or other law, a tax upon commercial activity or upon receipts from grocery sales.
+(2) Subsection (1) of this section does not apply:
 
-(2) Subsection
+(a) To any tax, or to subsequent amendments of the provisions of any tax, if the ordinance or other law imposing the tax is in effect and operative on April 1, 2019, or is adopted by initiative or referendum petition at an election held prior to March 1, 2019; or
 
-(1) of this section does not apply: (a) To any tax, or to subsequent amendments of the provisions of any tax, if the ordinance or other law imposing the tax is in effect and operative on April 1, 2019, or is adopted by initiative or referendum petition at an election held prior to March 1, 2019; or (b) To the imposition of privilege taxes not measured by commercial activity, franchise fees or right-of-way fees. [2019 c.122 §67; 2019 c.579 §55] 
+(b) To the imposition of privilege taxes not measured by commercial activity, franchise fees or right-of-way fees. [2019 c.122 §67; 2019 c.579 §55]
 
 ## Provenance & change history
 

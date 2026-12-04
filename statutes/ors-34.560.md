@@ -23,7 +23,7 @@ enacted: 1965
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.560 — Failure of sheriff to return writ. Chapter 34 (Writs), 2025 Editi
 
 ## Full text
 
-34.560 Failure of sheriff to return writ. If a sheriff neglects to return the writ, the warrant may be directed to any other person to be designated therein, who shall have full power to execute the same, and such sheriff, upon being brought up, may be committed to the jail of any county other than the county over which the sheriff has jurisdiction. [Amended by 1965 c.221 §12; 1987 c.158 §6] 
+34.560 Failure of sheriff to return writ. If a sheriff neglects to return the writ, the warrant may be directed to any other person to be designated therein, who shall have full power to execute the same, and such sheriff, upon being brought up, may be committed to the jail of any county other than the county over which the sheriff has jurisdiction. [Amended by 1965 c.221 §12; 1987 c.158 §6]
 
 ## Provenance & change history
 

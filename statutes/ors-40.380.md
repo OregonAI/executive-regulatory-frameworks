@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 40.380 — Rule 613. Prior statements of witnesses. Chapter 40 (Evidence Cod
 
 ## Full text
 
-40.380 Rule 613. Prior statements of witnesses.
+40.380 Rule 613. Prior statements of witnesses. (1) In examining a witness concerning a prior statement made by the witness, whether written or not, the statement need not be shown nor its contents disclosed to the witness at that time, but on request the same shall be shown or disclosed to opposing counsel.
 
-(1) In examining a witness concerning a prior statement made by the witness, whether written or not, the statement need not be shown nor its contents disclosed to the witness at that time, but on request the same shall be shown or disclosed to opposing counsel.
-
-(2) Extrinsic evidence of a prior inconsistent statement by a witness is not admissible unless the witness is afforded an opportunity to explain or deny the same and the opposite party is afforded an opportunity to interrogate the witness thereon, or the interests of justice otherwise require. This provision does not apply to admissions of a party-opponent as defined in ORS 40.450. [1981 c.892 §55a; 1983 c.433 §2; 1983 c.740 §5] 
+(2) Extrinsic evidence of a prior inconsistent statement by a witness is not admissible unless the witness is afforded an opportunity to explain or deny the same and the opposite party is afforded an opportunity to interrogate the witness thereon, or the interests of justice otherwise require. This provision does not apply to admissions of a party-opponent as defined in ORS 40.450. [1981 c.892 §55a; 1983 c.433 §2; 1983 c.740 §5]
 
 ## Provenance & change history
 

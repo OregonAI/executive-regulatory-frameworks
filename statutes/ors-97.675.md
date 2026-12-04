@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 97.675 — Burial lots or space; use; exemption from taxation, execution and
 
 ## Full text
 
-97.675 Burial lots or space; use; exemption from taxation, execution and liens; lien for purchase price of gravestone. Burial lots or space for burial of cremated or reduced remains in buildings or grounds sold by a nonprofit corporation organized and existing solely for the purposes of either owning and operating a cemetery or cremating or reducing the bodies of deceased persons and burying and caring for cremated or reduced remains shall be for the sole purpose of interment or deposit and safekeeping of cremated or reduced remains. Such lots or space shall be exempt from execution, attachment or other lien or process, if used as intended by the purchaser thereof from such corporation, or the assigns or representatives of the purchaser, exclusively for burial purposes, and in no wise with a view to profit. Such lots or space shall be exempt from taxation as provided in ORS 307.150. The vendor of any gravestone, however, shall not be prevented from having and enforcing a lien thereon for all or part of its purchase price. If a suit is brought to enforce such a lien, the judgment therein is enforceable thereafter; and, for the purpose of enabling the lien to be had and enforced, the gravestone shall be deemed personal property and may be severed and removed, under execution and order of sale, from the lot where it is situated and may be sold in the same manner as any other personal property. [Formerly 65.870; 2021 c.296 §15] Note: See note under 97.660. 
+97.675 Burial lots or space; use; exemption from taxation, execution and liens; lien for purchase price of gravestone. Burial lots or space for burial of cremated or reduced remains in buildings or grounds sold by a nonprofit corporation organized and existing solely for the purposes of either owning and operating a cemetery or cremating or reducing the bodies of deceased persons and burying and caring for cremated or reduced remains shall be for the sole purpose of interment or deposit and safekeeping of cremated or reduced remains. Such lots or space shall be exempt from execution, attachment or other lien or process, if used as intended by the purchaser thereof from such corporation, or the assigns or representatives of the purchaser, exclusively for burial purposes, and in no wise with a view to profit. Such lots or space shall be exempt from taxation as provided in ORS 307.150. The vendor of any gravestone, however, shall not be prevented from having and enforcing a lien thereon for all or part of its purchase price. If a suit is brought to enforce such a lien, the judgment therein is enforceable thereafter; and, for the purpose of enabling the lien to be had and enforced, the gravestone shall be deemed personal property and may be severed and removed, under execution and order of sale, from the lot where it is situated and may be sold in the same manner as any other personal property. [Formerly 65.870; 2021 c.296 §15]
+
+Note: See note under 97.660.
 
 ## Provenance & change history
 

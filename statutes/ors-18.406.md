@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 18.406 — Exemption not applicable to certain liens, mortgages and interest
 
 ## Full text
 
-18.406 Exemption not applicable to certain liens, mortgages and interests. ORS 18.395 to 18.422 do not apply to construction liens for work, labor or material done or furnished exclusively for the improvement of the homestead property, to purchase money liens, to mortgages lawfully executed, or to the enforcement of a seller’s rights under a land sale contract, as defined by ORS 18.960. [Formerly 23.260; 2005 c.542 §58a] 
+18.406 Exemption not applicable to certain liens, mortgages and interests. ORS 18.395 to 18.422 do not apply to construction liens for work, labor or material done or furnished exclusively for the improvement of the homestead property, to purchase money liens, to mortgages lawfully executed, or to the enforcement of a seller’s rights under a land sale contract, as defined by ORS 18.960. [Formerly 23.260; 2005 c.542 §58a]
 
 ## Provenance & change history
 

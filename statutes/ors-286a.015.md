@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,9 @@ ORS 286A.015 — Payment of expenses of State Treasurer. Chapter 286A (Chapter 2
 
 ## Full text
 
-286A.015 Payment of expenses of State Treasurer. Moneys received under ORS 286A.014 are continuously appropriated to the State Treasurer for the payment of expenses of the State Treasurer in connection with bonds of the State of Oregon or a public body as defined in ORS 287A.001. [2007 c.783 §6] Note: 286A.015 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 286A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+286A.015 Payment of expenses of State Treasurer. Moneys received under ORS 286A.014 are continuously appropriated to the State Treasurer for the payment of expenses of the State Treasurer in connection with bonds of the State of Oregon or a public body as defined in ORS 287A.001. [2007 c.783 §6]
+
+Note: 286A.015 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 286A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

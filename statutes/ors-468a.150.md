@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 468A.150 — Conduct of public hearings; entry of orders. Chapter 468A (Chap
 
 ## Full text
 
-468A.150 Conduct of public hearings; entry of orders.
+468A.150 Conduct of public hearings; entry of orders. (1) All public hearings other than those held prior to adoption of rules or standards shall be held by the board of directors or before any member or members of the board of directors or a hearing officer, as the board of directors may designate. Such hearings shall be conducted in the manner prescribed in ORS chapter 183.
 
-(1) All public hearings other than those held prior to adoption of rules or standards shall be held by the board of directors or before any member or members of the board of directors or a hearing officer, as the board of directors may designate. Such hearings shall be conducted in the manner prescribed in ORS chapter 183.
-
-(2) If a majority of the board of directors has conducted the hearing, it shall enter its order within 60 days after the conclusion of the hearing. If the hearing is conducted by a hearing officer, or by a member or members constituting less than a majority of the board, the final decision shall be made and entered by the board within 60 days after conclusion of the hearing if no exceptions are filed, or within 60 days after final arguments on written exceptions to a proposed decision are heard. [Formerly 449.890 and then 468.550] 
+(2) If a majority of the board of directors has conducted the hearing, it shall enter its order within 60 days after the conclusion of the hearing. If the hearing is conducted by a hearing officer, or by a member or members constituting less than a majority of the board, the final decision shall be made and entered by the board within 60 days after conclusion of the hearing if no exceptions are filed, or within 60 days after final arguments on written exceptions to a proposed decision are heard. [Formerly 449.890 and then 468.550]
 
 ## Provenance & change history
 

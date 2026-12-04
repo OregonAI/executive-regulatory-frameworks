@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,31 @@ ORS 475A.205 — Purposes of ORS 475A.200 to 475A.722. Chapter 475A (Chapter 475
 
 ## Full text
 
-475A.205 Purposes of ORS 475A.200 to 475A.722.
+475A.205 Purposes of ORS 475A.200 to 475A.722. (1) The People of the State of Oregon declare that the purposes of chapter 1, Oregon Laws 2021, are:
 
-(1) The People of the State of Oregon declare that the purposes of chapter 1, Oregon Laws 2021, are: (a) To educate the people of this state about the safety and efficacy of psilocybin in treating mental health conditions; (b) To reduce the prevalence of mental illness among adults in this state, and to improve the physical, mental, and social well-being of all people in this state; (c) To develop a long-term strategic plan for ensuring that psilocybin services will become and remain a safe, accessible and affordable therapeutic option for all persons 21 years of age and older in this state for whom psilocybin may be appropriate; (d) To protect the safety, welfare, health and peace of the people of this state by prioritizing this state’s limited law enforcement resources in the most effective, consistent and rational way; and (e) After a two-year program development period, to: (A) Permit persons licensed, controlled and regulated by this state to legally manufacture psilocybin products and provide psilocybin services to persons 21 years of age and older, subject to the provisions of chapter 1, Oregon Laws 2021; and (B) Establish a comprehensive regulatory framework concerning psilocybin products and psilocybin services under state law.
+(a) To educate the people of this state about the safety and efficacy of psilocybin in treating mental health conditions;
 
-(2) The People of the State of Oregon intend that the provisions of chapter 1, Oregon Laws 2021, together with other provisions of state law, will: (a) Prevent the distribution of psilocybin products to other persons who are not permitted to possess psilocybin products under the provisions of ORS 475A.210 to 475A.722 and rules adopted under ORS 475A.210 to 475A.722, including but not limited to persons under 21 years of age; and (b) Prevent the diversion of psilocybin products from this state to other states. [2021 c.1 §2] Note: As originally enacted by the people, the leadline to ORS 475A.205 read “Purposes of this 2020 Act.” The leadline was changed by editorial action. Note: Legislative Counsel has substituted “chapter 1, Oregon Laws 2021,” for the words “this 2020 Act” in section 2, chapter 1, Oregon Laws 2021, compiled as 475A.205. Specific ORS references have not been substituted, pursuant to 173.160. The sections for which substitution otherwise would be made may be determined by referring to the 2021 Comparative Section Table located in Volume 22 of ORS. 
+(b) To reduce the prevalence of mental illness among adults in this state, and to improve the physical, mental, and social well-being of all people in this state;
+
+(c) To develop a long-term strategic plan for ensuring that psilocybin services will become and remain a safe, accessible and affordable therapeutic option for all persons 21 years of age and older in this state for whom psilocybin may be appropriate;
+
+(d) To protect the safety, welfare, health and peace of the people of this state by prioritizing this state’s limited law enforcement resources in the most effective, consistent and rational way; and
+
+(e) After a two-year program development period, to:
+
+(A) Permit persons licensed, controlled and regulated by this state to legally manufacture psilocybin products and provide psilocybin services to persons 21 years of age and older, subject to the provisions of chapter 1, Oregon Laws 2021; and
+
+(B) Establish a comprehensive regulatory framework concerning psilocybin products and psilocybin services under state law.
+
+(2) The People of the State of Oregon intend that the provisions of chapter 1, Oregon Laws 2021, together with other provisions of state law, will:
+
+(a) Prevent the distribution of psilocybin products to other persons who are not permitted to possess psilocybin products under the provisions of ORS 475A.210 to 475A.722 and rules adopted under ORS 475A.210 to 475A.722, including but not limited to persons under 21 years of age; and
+
+(b) Prevent the diversion of psilocybin products from this state to other states. [2021 c.1 §2]
+
+Note: As originally enacted by the people, the leadline to ORS 475A.205 read “Purposes of this 2020 Act.” The leadline was changed by editorial action.
+
+Note: Legislative Counsel has substituted “chapter 1, Oregon Laws 2021,” for the words “this 2020 Act” in section 2, chapter 1, Oregon Laws 2021, compiled as 475A.205. Specific ORS references have not been substituted, pursuant to 173.160. The sections for which substitution otherwise would be made may be determined by referring to the 2021 Comparative Section Table located in Volume 22 of ORS.
 
 ## Provenance & change history
 

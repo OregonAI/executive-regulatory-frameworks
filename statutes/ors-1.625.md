@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 1.625 — Compensation and expenses for judges under ORS 1.615. Chapter 1 (C
 
 ## Full text
 
-1.625 Compensation and expenses for judges under ORS 1.615.
-
-(1) A judge assigned as provided in ORS 1.615 shall receive the regular salary of the judge and expenses as a judge of the court of the judge.
+1.625 Compensation and expenses for judges under ORS 1.615. (1) A judge assigned as provided in ORS 1.615 shall receive the regular salary of the judge and expenses as a judge of the court of the judge.
 
 (2) A judge assigned as provided in ORS 1.615 outside the county in which the judge regularly serves shall receive reimbursement for hotel bills and traveling expenses necessarily incurred by the judge in the performance of the duties of the judge under the assignment.
 
-(3) The additional compensation and expenses payable under this section shall be paid by the state upon an itemized statement of the compensation and expenses, certified by the judge pro tempore that the services were performed and the expenses were necessarily and actually incurred. [1975 c.706 §4; 1995 c.658 §11] 
+(3) The additional compensation and expenses payable under this section shall be paid by the state upon an itemized statement of the compensation and expenses, certified by the judge pro tempore that the services were performed and the expenses were necessarily and actually incurred. [1975 c.706 §4; 1995 c.658 §11]
 
 ## Provenance & change history
 

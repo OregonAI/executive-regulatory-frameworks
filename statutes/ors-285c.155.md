@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -65,7 +65,7 @@ ORS 285C.155 — Minimum employment and other requirements for authorization. Ch
 
 (3) Employment requirements and other conditions established by the sponsor under this section shall be set forth in a resolution adopted by the governing body of the sponsor at the time the sponsor approves the application of the business firm for authorization under ORS 285C.140.
 
-(4) A resolution adopted pursuant to this section may be modified at the request of the business firm at any time prior to the start of the first tax year for which an exemption under ORS 285C.175 is claimed. [2003 c.662 §33] 
+(4) A resolution adopted pursuant to this section may be modified at the request of the business firm at any time prior to the start of the first tax year for which an exemption under ORS 285C.175 is claimed. [2003 c.662 §33]
 
 ## Provenance & change history
 

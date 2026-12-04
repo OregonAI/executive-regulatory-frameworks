@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,11 @@ ORS 468A.612 — Field burning prohibition in critical nonburn areas; rules. Cha
 
 ## Full text
 
-468A.612 Field burning prohibition in critical nonburn areas; rules.
+468A.612 Field burning prohibition in critical nonburn areas; rules. (1) Notwithstanding any other provision of ORS 468A.550 to 468A.620, the Environmental Quality Commission by rule may prohibit field burning of grass seed crop residues or cereal grain crop residues in areas determined by the commission to be critical nonburn areas. The prohibition may be permanent or for a limited period of time.
 
-(1) Notwithstanding any other provision of ORS 468A.550 to 468A.620, the Environmental Quality Commission by rule may prohibit field burning of grass seed crop residues or cereal grain crop residues in areas determined by the commission to be critical nonburn areas. The prohibition may be permanent or for a limited period of time.
+(2) To ensure that the provision of electricity services is not interrupted, the critical nonburn areas described in subsection (1) of this section may include, but are not limited to, areas under power transmission lines. [2009 c.692 §8]
 
-(2) To ensure that the provision of electricity services is not interrupted, the critical nonburn areas described in subsection
-
-(1) of this section may include, but are not limited to, areas under power transmission lines. [2009 c.692 §8] Note: 468A.612 was added to and made a part of 468A.550 to 468A.620 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+Note: 468A.612 was added to and made a part of 468A.550 to 468A.620 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

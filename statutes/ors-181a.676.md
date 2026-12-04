@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -57,7 +57,7 @@ ORS 181A.676 — Uniform background checklist; standardized personal history que
 
 (2) Investigation of the applicant’s finances; and
 
-(3) Identification of at least three references provided by the applicant that are interviewed by the law enforcement unit. [2021 c.299 §3] 
+(3) Identification of at least three references provided by the applicant that are interviewed by the law enforcement unit. [2021 c.299 §3]
 
 ## Provenance & change history
 

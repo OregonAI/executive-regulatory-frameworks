@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 33.430 — Change of name on record of live birth; court conference with chi
 
 ## Full text
 
-33.430 Change of name on record of live birth; court conference with child.
-
-(1) In the case of a change, by court order, of the name of the parents of any minor child, if the child’s record of live birth is on file in this state, the State Registrar of the Center for Health Statistics, upon receipt of a certified copy of the court order changing the name, together with the information required to locate the original record of live birth, shall prepare a new record of live birth for the child in the new name of the parents of the child. The name of the parents as so changed shall be set forth in a new certified copy of the record of live birth, in place of their original name.
+33.430 Change of name on record of live birth; court conference with child. (1) In the case of a change, by court order, of the name of the parents of any minor child, if the child’s record of live birth is on file in this state, the State Registrar of the Center for Health Statistics, upon receipt of a certified copy of the court order changing the name, together with the information required to locate the original record of live birth, shall prepare a new record of live birth for the child in the new name of the parents of the child. The name of the parents as so changed shall be set forth in a new certified copy of the record of live birth, in place of their original name.
 
 (2) The evidence upon which the new record of live birth was made, and the original record of live birth, shall be sealed and filed by the State Registrar of the Center for Health Statistics, and may be opened only upon demand of the person whose name was changed, if of legal age, or by an order of a court of competent jurisdiction.
 
-(3) When a change of name by parents will affect the name of their child under subsection
-
-(1) of this section, the court, on its own motion or on request of a child of the parents, may take testimony from or confer with the child and may exclude from the conference the parents and other persons if the court finds that such action would be in the best interests of the child. However, the court shall permit an attorney for the parents to attend the conference, and the conference shall be reported. If the court finds that a change of name would not be in the best interests of the child, the court may provide in the order changing the name of the parents that such change of name shall not affect the child, and a new record of live birth shall not be prepared for the child. [Amended by 1983 c.369 §7; 2005 c.22 §25; 2013 c.366 §51] 
+(3) When a change of name by parents will affect the name of their child under subsection (1) of this section, the court, on its own motion or on request of a child of the parents, may take testimony from or confer with the child and may exclude from the conference the parents and other persons if the court finds that such action would be in the best interests of the child. However, the court shall permit an attorney for the parents to attend the conference, and the conference shall be reported. If the court finds that a change of name would not be in the best interests of the child, the court may provide in the order changing the name of the parents that such change of name shall not affect the child, and a new record of live birth shall not be prepared for the child. [Amended by 1983 c.369 §7; 2005 c.22 §25; 2013 c.366 §51]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,11 +49,9 @@ ORS 469A.465 — Rules; costs recovery. Chapter 469A (Chapter 469A), 2025 Editio
 
 ## Full text
 
-469A.465 Rules; costs recovery.
+469A.465 Rules; costs recovery. (1) The Public Utility Commission may adopt rules as necessary to implement ORS 469A.400 to 469A.475.
 
-(1) The Public Utility Commission may adopt rules as necessary to implement ORS 469A.400 to 469A.475.
-
-(2) The commission shall review and identify costs incurred by electric companies for obligations not similarly imposed on electricity service suppliers to comply with ORS 469A.400 to 469A.475 that retail electric consumers served by electricity service suppliers may avoid by obtaining electric power through direct access and ensure that the identified costs are recovered from all retail electricity consumers, are calculated and recovered on the basis of electricity consumption and bear a direct relationship to costs borne by retail electricity consumers served by electric companies. [2021 c.508 §14] 
+(2) The commission shall review and identify costs incurred by electric companies for obligations not similarly imposed on electricity service suppliers to comply with ORS 469A.400 to 469A.475 that retail electric consumers served by electricity service suppliers may avoid by obtaining electric power through direct access and ensure that the identified costs are recovered from all retail electricity consumers, are calculated and recovered on the basis of electricity consumption and bear a direct relationship to costs borne by retail electricity consumers served by electric companies. [2021 c.508 §14]
 
 ## Provenance & change history
 

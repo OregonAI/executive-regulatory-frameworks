@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,11 +51,9 @@ ORS 657B.240 — Withdrawal from plan; handling of employee deductions. Chapter 
 
 ## Full text
 
-657B.240 Withdrawal from plan; handling of employee deductions.
+657B.240 Withdrawal from plan; handling of employee deductions. (1) An employer may elect to withdraw from a plan that was approved under ORS 657B.210 in the manner specified by the Director of the Employment Department by rule provided that the plan has been in effect for at least one year.
 
-(1) An employer may elect to withdraw from a plan that was approved under ORS 657B.210 in the manner specified by the Director of the Employment Department by rule provided that the plan has been in effect for at least one year.
-
-(2) If an employer elects to withdraw from an approved plan, any deductions made from the wages of an employee that remain in possession of the employer upon the employer’s withdrawal of the plan shall be disposed of as determined by the director. [2019 c.700 §46] 
+(2) If an employer elects to withdraw from an approved plan, any deductions made from the wages of an employee that remain in possession of the employer upon the employer’s withdrawal of the plan shall be disposed of as determined by the director. [2019 c.700 §46]
 
 ## Provenance & change history
 

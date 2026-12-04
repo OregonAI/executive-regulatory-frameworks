@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 743A.088 — Use by mother of diethylstilbestrol. Chapter 743A (Chapter 743A
 
 ## Full text
 
-743A.088 Use by mother of diethylstilbestrol. No policy of health insurance may be denied or canceled by the insurer solely because the mother of the insured used drugs containing diethylstilbestrol prior to the insured’s birth. [Formerly 743.710] 
+743A.088 Use by mother of diethylstilbestrol. No policy of health insurance may be denied or canceled by the insurer solely because the mother of the insured used drugs containing diethylstilbestrol prior to the insured’s birth. [Formerly 743.710]
 
 ## Provenance & change history
 

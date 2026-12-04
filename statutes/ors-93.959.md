@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 93.959 — URPTDA 8. Capacity of transferor; fraud, duress or undue influenc
 
 ## Full text
 
-93.959 URPTDA 8. Capacity of transferor; fraud, duress or undue influence.
-
-(1) The capacity required to make or revoke a transfer on death deed is the same as the capacity required to make a will.
+93.959 URPTDA 8. Capacity of transferor; fraud, duress or undue influence. (1) The capacity required to make or revoke a transfer on death deed is the same as the capacity required to make a will.
 
 (2) A transfer on death deed or an instrument revoking a transfer on death deed that is procured by fraud, duress or undue influence is void.
 
-(3) A proceeding must be commenced not later than 18 months after the transferor’s death to: (a) Contest the capacity of the transferor; or (b) Determine whether a transfer on death deed or an instrument revoking a transfer on death deed is void because it was procured by fraud, duress or undue influence. [2011 c.212 §8] Note: See note under 93.948. 
+(3) A proceeding must be commenced not later than 18 months after the transferor’s death to:
+
+(a) Contest the capacity of the transferor; or
+
+(b) Determine whether a transfer on death deed or an instrument revoking a transfer on death deed is void because it was procured by fraud, duress or undue influence. [2011 c.212 §8]
+
+Note: See note under 93.948.
 
 ## Provenance & change history
 

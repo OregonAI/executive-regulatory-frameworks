@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,19 @@ ORS 72A.3040 — Subsequent lease of goods by lessor. Chapter 72A (Leases), 2025
 
 ## Full text
 
-72A.3040 Subsequent lease of goods by lessor.
+72A.3040 Subsequent lease of goods by lessor. (1) Subject to ORS 72A.3030, a subsequent lessee from a lessor of goods under an existing lease contract obtains, to the extent of the leasehold interest transferred, the leasehold interest in the goods that the lessor had or had power to transfer, and except as provided in subsection (2) of this section and ORS 72A.5270 (4), takes subject to the existing lease contract. A lessor with voidable title has power to transfer a good leasehold interest to a good faith subsequent lessee for value, but only to the extent set forth in the preceding sentence. If goods have been delivered under a transaction of purchase, the lessor has that power even though:
 
-(1) Subject to ORS 72A.3030, a subsequent lessee from a lessor of goods under an existing lease contract obtains, to the extent of the leasehold interest transferred, the leasehold interest in the goods that the lessor had or had power to transfer, and except as provided in subsection
+(a) The lessor’s transferor was deceived as to the identity of the lessor;
 
-(2) of this section and ORS 72A.5270 (4), takes subject to the existing lease contract. A lessor with voidable title has power to transfer a good leasehold interest to a good faith subsequent lessee for value, but only to the extent set forth in the preceding sentence. If goods have been delivered under a transaction of purchase, the lessor has that power even though: (a) The lessor’s transferor was deceived as to the identity of the lessor; (b) The delivery was in exchange for a check which is later dishonored; (c) It was agreed that the transaction was to be a “cash sale”; or (d) The delivery was procured through fraud punishable as larcenous under the criminal law.
+(b) The delivery was in exchange for a check which is later dishonored;
+
+(c) It was agreed that the transaction was to be a “cash sale”; or
+
+(d) The delivery was procured through fraud punishable as larcenous under the criminal law.
 
 (2) A subsequent lessee in the ordinary course of business from a lessor who is a merchant dealing in goods of that kind to whom the goods were entrusted by the existing lessee of that lessor before the interest of the subsequent lessee became enforceable against that lessor obtains, to the extent of the leasehold interest transferred, all of that lessor’s and the existing lessee’s rights to the goods, and takes free of the existing lease contract.
 
-(3) A subsequent lessee from the lessor of goods that are subject to an existing lease contract and are covered by a certificate of title issued under a statute of this state or of another jurisdiction takes no greater rights than those provided both by this section and by the certificate of title statute. [1989 c.676 §34; 1993 c.646 §5] 
+(3) A subsequent lessee from the lessor of goods that are subject to an existing lease contract and are covered by a certificate of title issued under a statute of this state or of another jurisdiction takes no greater rights than those provided both by this section and by the certificate of title statute. [1989 c.676 §34; 1993 c.646 §5]
 
 ## Provenance & change history
 

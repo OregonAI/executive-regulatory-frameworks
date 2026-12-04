@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,13 +51,17 @@ ORS 420A.135 — Secure regional youth facilities. Chapter 420A (Chapter 420A), 
 
 ## Full text
 
-420A.135 Secure regional youth facilities.
+420A.135 Secure regional youth facilities. (1) The Oregon Youth Authority may establish up to five secure regional youth facilities.
 
-(1) The Oregon Youth Authority may establish up to five secure regional youth facilities.
+(2) A secure regional youth facility shall:
 
-(2) A secure regional youth facility shall: (a) Provide secure incarceration; (b) Provide education and job and life skills training including, but not limited to, anger management and self-control; and (c) Include a drug and alcohol treatment component that meets the standards promulgated by the Oregon Health Authority pursuant to ORS 430.357.
+(a) Provide secure incarceration;
 
-(3) The Director of the Oregon Youth Authority is solely responsible for determining which persons committed to, or placed in the custody of, the youth authority are eligible to participate in, and are accepted for placement in, a secure regional youth facility. The juvenile court may recommend to the Oregon Youth Authority that an adjudicated youth be placed in a secure regional youth facility, but the recommendation is not binding on the youth authority. [1995 c.422 §§21,22; 2005 c.271 §4; 2009 c.595 §377; 2021 c.489 §151] 
+(b) Provide education and job and life skills training including, but not limited to, anger management and self-control; and
+
+(c) Include a drug and alcohol treatment component that meets the standards promulgated by the Oregon Health Authority pursuant to ORS 430.357.
+
+(3) The Director of the Oregon Youth Authority is solely responsible for determining which persons committed to, or placed in the custody of, the youth authority are eligible to participate in, and are accepted for placement in, a secure regional youth facility. The juvenile court may recommend to the Oregon Youth Authority that an adjudicated youth be placed in a secure regional youth facility, but the recommendation is not binding on the youth authority. [1995 c.422 §§21,22; 2005 c.271 §4; 2009 c.595 §377; 2021 c.489 §151]
 
 ## Provenance & change history
 

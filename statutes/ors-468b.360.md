@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -68,7 +68,7 @@ ORS 468B.360 — Review of contingency plan. Chapter 468B (Chapter 468B), 2025 E
 
 (9) The number of covered vessels calling in and the facilities located in the geographic area and the resulting ability of local agencies and industry groups to develop, finance and maintain a contingency plan and spill response system for those vessels and facilities; and
 
-(10) The spill response equipment and resources available to a person providing a contingency plan for cargo and passenger vessels under contingency plans filed by the person under state or federal law for other covered vessels or facilities owned or operated by that person. [1991 c.651 §7; 1995 c.535 §4] 
+(10) The spill response equipment and resources available to a person providing a contingency plan for cargo and passenger vessels under contingency plans filed by the person under state or federal law for other covered vessels or facilities owned or operated by that person. [1991 c.651 §7; 1995 c.535 §4]
 
 ## Provenance & change history
 

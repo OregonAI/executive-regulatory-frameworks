@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 65.457 — Effect of amendment and restatement. Chapter 65 (Nonprofit Corpor
 
 ## Full text
 
-65.457 Effect of amendment and restatement. An amendment to articles of incorporation does not affect a cause of action existing against or in favor of the corporation, a proceeding to which the corporation is a party, any requirement or limitation imposed upon the corporation or any property held by it by virtue of any trust upon which such property is held by the corporation or the existing rights of persons other than members of the corporation. An amendment changing a corporation’s name does not abate a proceeding brought by or against the corporation in its former name. [1989 c.1010 §114] (Amendment of Bylaws) 
+65.457 Effect of amendment and restatement. An amendment to articles of incorporation does not affect a cause of action existing against or in favor of the corporation, a proceeding to which the corporation is a party, any requirement or limitation imposed upon the corporation or any property held by it by virtue of any trust upon which such property is held by the corporation or the existing rights of persons other than members of the corporation. An amendment changing a corporation’s name does not abate a proceeding brought by or against the corporation in its former name. [1989 c.1010 §114]
+
+(Amendment of Bylaws)
 
 ## Provenance & change history
 

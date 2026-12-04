@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 18.715 — Sanctions. Chapter 18 (Judgments), 2025 Edition.
 
 ## Full text
 
-18.715 Sanctions.
+18.715 Sanctions. (1) A court may impose sanctions against any person who files a challenge to a garnishment in bad faith. The sanctions a court may impose under this subsection are a penalty of not more than $100 and responsibility for attorney fees under ORS 20.105.
 
-(1) A court may impose sanctions against any person who files a challenge to a garnishment in bad faith. The sanctions a court may impose under this subsection are a penalty of not more than $100 and responsibility for attorney fees under ORS 20.105.
+(2) The court shall order a creditor to return any property that is garnished under a writ of garnishment and that was exempt from garnishment or not subject to garnishment, and shall order the creditor to pay a penalty of $200 to the debtor in addition to all costs and reasonable attorney fees incurred by the debtor in recovering the property and penalty, if:
 
-(2) The court shall order a creditor to return any property that is garnished under a writ of garnishment and that was exempt from garnishment or not subject to garnishment, and shall order the creditor to pay a penalty of $200 to the debtor in addition to all costs and reasonable attorney fees incurred by the debtor in recovering the property and penalty, if: (a) The creditor is the garnishor and fails to provide in the writ any address for the debtor that is known to the creditor; or (b) The creditor is not the garnishor and fails to provide to the garnishor any address for the debtor that is known to the creditor.
+(a) The creditor is the garnishor and fails to provide in the writ any address for the debtor that is known to the creditor; or
 
-(3) The imposition of sanctions under this section does not limit any remedy otherwise available to the creditor or debtor. [2001 c.249 §36] 
+(b) The creditor is not the garnishor and fails to provide to the garnishor any address for the debtor that is known to the creditor.
+
+(3) The imposition of sanctions under this section does not limit any remedy otherwise available to the creditor or debtor. [2001 c.249 §36]
 
 ## Provenance & change history
 

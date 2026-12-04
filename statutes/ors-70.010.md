@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,13 +53,25 @@ ORS 70.010 — Name of limited partnership; registration of assumed business nam
 
 ## Full text
 
-70.010 Name of limited partnership; registration of assumed business name; application of other law.
+70.010 Name of limited partnership; registration of assumed business name; application of other law. (1) The name of each limited partnership as set forth in its certificate of limited partnership:
 
-(1) The name of each limited partnership as set forth in its certificate of limited partnership: (a) Shall contain without abbreviation the words “limited partnership.” (b) May not contain the name of a limited partner unless: (A) The name is also the name of a general partner or the corporate name of a corporate general partner; or (B) The business of the limited partnership had been carried on under that name before the admission of that limited partner. (c) Must be distinguishable upon the records of the Office of Secretary of State from any other limited partnership or corporate name, including any reserved name or registered corporate name or assumed business name of active record in the Office of Secretary of State. However, the Secretary of State may accept for filing a certificate of limited partnership containing a name that otherwise may not be accepted under this subsection if the applicant submits for filing to the Office of Secretary of State a certified copy of a final judgment or order entered by a court of competent jurisdiction that finds that the applicant has a prior or concurrent right to use the limited partnership name in this state. (d) May not contain the words “incorporated” or “corporation” or any abbreviation or derivative thereof. (e) Shall be written using letters of the English alphabet and may include numerals and incidental punctuation.
+(a) Shall contain without abbreviation the words “limited partnership.”
+
+(b) May not contain the name of a limited partner unless:
+
+(A) The name is also the name of a general partner or the corporate name of a corporate general partner; or
+
+(B) The business of the limited partnership had been carried on under that name before the admission of that limited partner.
+
+(c) Must be distinguishable upon the records of the Office of Secretary of State from any other limited partnership or corporate name, including any reserved name or registered corporate name or assumed business name of active record in the Office of Secretary of State. However, the Secretary of State may accept for filing a certificate of limited partnership containing a name that otherwise may not be accepted under this subsection if the applicant submits for filing to the Office of Secretary of State a certified copy of a final judgment or order entered by a court of competent jurisdiction that finds that the applicant has a prior or concurrent right to use the limited partnership name in this state.
+
+(d) May not contain the words “incorporated” or “corporation” or any abbreviation or derivative thereof.
+
+(e) Shall be written using letters of the English alphabet and may include numerals and incidental punctuation.
 
 (2) If a limited partnership carries on, conducts or transacts business in this state under an assumed business name, the assumed business name must be registered under ORS chapter 648.
 
-(3) Nothing in this section abrogates or limits the law as to unfair competition or unfair trade practices or derogates from the common law, the principles of equity or the statutes of this state or of the United States with respect to the right to acquire and to protect trade names. [1985 c.677 §3; 1987 c.543 §2] 
+(3) Nothing in this section abrogates or limits the law as to unfair competition or unfair trade practices or derogates from the common law, the principles of equity or the statutes of this state or of the United States with respect to the right to acquire and to protect trade names. [1985 c.677 §3; 1987 c.543 §2]
 
 ## Provenance & change history
 

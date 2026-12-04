@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,11 @@ ORS 238A.117 — Vesting of member killed in course and scope of employment. Cha
 
 (2) The employer of the member certifies to the Public Employees Retirement Board that the member was killed in the course and scope of the member’s employment; and
 
-(3) At the time of death the member was not otherwise vested in the pension program under ORS 238A.115. [2013 c.589 §2] Note: 238A.117 was added to and made a part of ORS chapter 238A by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. (Withdrawal) 
+(3) At the time of death the member was not otherwise vested in the pension program under ORS 238A.115. [2013 c.589 §2]
+
+Note: 238A.117 was added to and made a part of ORS chapter 238A by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
+
+(Withdrawal)
 
 ## Provenance & change history
 

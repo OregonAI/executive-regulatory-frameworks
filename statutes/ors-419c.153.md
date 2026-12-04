@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,25 +48,19 @@ ORS 419C.153 — Detention review or release hearing. Chapter 419C (Chapter 419C
 
 ## Full text
 
-419C.153 Detention review or release hearing.
+419C.153 Detention review or release hearing. (1) Except as provided in subsection (2) of this section, any youth ordered detained under ORS 419C.145, 419C.150 and 419C.156 shall have a review hearing at least every 10 days, excluding Saturdays, Sundays and judicial holidays. At the review hearing the court shall determine whether sufficient cause exists to require continued detention of the youth. In addition, the court may review and may confirm, revoke or modify any order for the detention or release of the youth under this section or ORS 419C.109, 419C.136, 419C.139, 419C.145, 419C.150 or 419C.156 and, in the event that the youth is alleged to have committed an offense which if committed by an adult would be a misdemeanor or Class C felony, may do so ex parte. Release of a youth may not be revoked, however, except upon a finding that the youth may be detained under this section or ORS 419C.145, 419C.150 and 419C.156, and after a hearing is held in accordance with ORS 419C.109, 419C.136 and 419C.139.
 
-(1) Except as provided in subsection
+(2)(a) Any youth detained under ORS 419C.145, 419C.150 and 419C.156 in whose case the state has filed a request for a waiver hearing under ORS 419C.349 (1) shall have a review hearing every 30 days at which:
 
-(2) of this section, any youth ordered detained under ORS 419C.145, 419C.150 and 419C.156 shall have a review hearing at least every 10 days, excluding Saturdays, Sundays and judicial holidays. At the review hearing the court shall determine whether sufficient cause exists to require continued detention of the youth. In addition, the court may review and may confirm, revoke or modify any order for the detention or release of the youth under this section or ORS 419C.109, 419C.136, 419C.139, 419C.145, 419C.150 or 419C.156 and, in the event that the youth is alleged to have committed an offense which if committed by an adult would be a misdemeanor or Class C felony, may do so ex parte. Release of a youth may not be revoked, however, except upon a finding that the youth may be detained under this section or ORS 419C.145, 419C.150 and 419C.156, and after a hearing is held in accordance with ORS 419C.109, 419C.136 and 419C.139. (2)(a) Any youth detained under ORS 419C.145, 419C.150 and 419C.156 in whose case the state has filed a request for a waiver hearing under ORS 419C.349
+(A) The court shall require the parties to describe the efforts made toward expeditious case resolution, considering public safety and the youth’s continued placement in detention as paramount concerns, and the court shall identify opportunities for judicial intervention to assist the parties with resolution of any outstanding issues; and
 
-(1) shall have a review hearing every 30 days at which: (A) The court shall require the parties to describe the efforts made toward expeditious case resolution, considering public safety and the youth’s continued placement in detention as paramount concerns, and the court shall identify opportunities for judicial intervention to assist the parties with resolution of any outstanding issues; and (B) The court may, upon the request of the youth or at the discretion of the court, determine whether sufficient cause exists to require continued detention of the youth. In addition, the court may review and may confirm, revoke or modify any order for the detention or release of the youth under this subsection or ORS 419C.109, 419C.136, 419C.139, 419C.145, 419C.150 or 419C.156. Release of a youth may not be revoked, however, except upon a finding that the youth may be detained under this section or ORS 419C.145, 419C.150 or 419C.156, and after a hearing is held in accordance with ORS 419C.109, 419C.136 and 419C.139. (b) Upon filing with the court of a written waiver signed by the youth and the youth’s counsel, the court may waive the youth’s presence at a review hearing under this subsection.
+(B) The court may, upon the request of the youth or at the discretion of the court, determine whether sufficient cause exists to require continued detention of the youth. In addition, the court may review and may confirm, revoke or modify any order for the detention or release of the youth under this subsection or ORS 419C.109, 419C.136, 419C.139, 419C.145, 419C.150 or 419C.156. Release of a youth may not be revoked, however, except upon a finding that the youth may be detained under this section or ORS 419C.145, 419C.150 or 419C.156, and after a hearing is held in accordance with ORS 419C.109, 419C.136 and 419C.139.
 
-(3) If a youth intends to request release at a review hearing under subsection
+(b) Upon filing with the court of a written waiver signed by the youth and the youth’s counsel, the court may waive the youth’s presence at a review hearing under this subsection.
 
-(1) or
+(3) If a youth intends to request release at a review hearing under subsection (1) or (2) of this section, the youth’s counsel must notify the district attorney of the youth’s intent to request release at least five days prior to the date of the review hearing.
 
-(2) of this section, the youth’s counsel must notify the district attorney of the youth’s intent to request release at least five days prior to the date of the review hearing.
-
-(4) If a victim requests, the district attorney or juvenile department shall notify the victim of a review hearing under subsection
-
-(1) or
-
-(2) of this section. [1993 c.33 §175; 2003 c.687 §12; 2007 c.609 §16; 2021 c.241 §2] 
+(4) If a victim requests, the district attorney or juvenile department shall notify the victim of a review hearing under subsection (1) or (2) of this section. [1993 c.33 §175; 2003 c.687 §12; 2007 c.609 §16; 2021 c.241 §2]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419C.367 — Vacating order waiving future cases. Chapter 419C (Chapter 419C
 
 ## Full text
 
-419C.367 Vacating order waiving future cases. The juvenile court may at any time direct that the subsequent order entered under ORS 419C.364 be vacated or that a pending case be waived to the juvenile court for further proceedings. The court may make such a direction on any case but shall do so and require a pending case to be waived to the juvenile court if it cannot support the finding required under ORS 419C.355. The juvenile court shall direct that the subsequent order entered under ORS 419C.364 shall be vacated when the youth is not convicted in the waived case that preceded the order under ORS 419C.364. [1993 c.33 §219; 1993 c.546 §85; 1995 c.79 §216] 
+419C.367 Vacating order waiving future cases. The juvenile court may at any time direct that the subsequent order entered under ORS 419C.364 be vacated or that a pending case be waived to the juvenile court for further proceedings. The court may make such a direction on any case but shall do so and require a pending case to be waived to the juvenile court if it cannot support the finding required under ORS 419C.355. The juvenile court shall direct that the subsequent order entered under ORS 419C.364 shall be vacated when the youth is not convicted in the waived case that preceded the order under ORS 419C.364. [1993 c.33 §219; 1993 c.546 §85; 1995 c.79 §216]
 
 ## Provenance & change history
 

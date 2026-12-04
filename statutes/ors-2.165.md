@@ -23,7 +23,7 @@ enacted: 1982
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 2.165 — Court Publications Account. Chapter 2 (Supreme Court; Court of App
 
 ## Full text
 
-2.165 Court Publications Account. There is established in the General Fund an account to be known as the Court Publications Account. All moneys in the account are appropriated continuously to the Supreme Court for the purpose of paying expenses incurred by the court under ORS 2.150 and for the purpose of paying all or part of the expenses of providing electronic access to State of Oregon Law Library materials and other official Judicial Department publications. Disbursements of moneys from the account shall be approved by the Chief Justice of the Supreme Court or, as directed by the Chief Justice, the State Court Administrator. [1982 s.s.1 c.7 §3; 2001 c.779 §4] 
+2.165 Court Publications Account. There is established in the General Fund an account to be known as the Court Publications Account. All moneys in the account are appropriated continuously to the Supreme Court for the purpose of paying expenses incurred by the court under ORS 2.150 and for the purpose of paying all or part of the expenses of providing electronic access to State of Oregon Law Library materials and other official Judicial Department publications. Disbursements of moneys from the account shall be approved by the Chief Justice of the Supreme Court or, as directed by the Chief Justice, the State Court Administrator. [1982 s.s.1 c.7 §3; 2001 c.779 §4]
 
 ## Provenance & change history
 

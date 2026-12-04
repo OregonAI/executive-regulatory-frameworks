@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 30.510 — Action for usurpation of office or franchise, forfeiture of offic
 
 (2) When any public officer, civil or military, does or suffers an act which, by the provisions of law, makes a forfeiture of the office of the public officer; or,
 
-(3) When any association or number of persons acts within this state, as a corporation, without being duly incorporated. 
+(3) When any association or number of persons acts within this state, as a corporation, without being duly incorporated.
 
 ## Provenance & change history
 

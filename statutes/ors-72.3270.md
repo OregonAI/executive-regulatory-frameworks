@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,19 @@ ORS 72.3270 — Special incidents of sale on approval and sale or return. Chapte
 
 ## Full text
 
-72.3270 Special incidents of sale on approval and sale or return.
+72.3270 Special incidents of sale on approval and sale or return. (1) Under a sale on approval unless otherwise agreed:
 
-(1) Under a sale on approval unless otherwise agreed: (a) Although the goods are identified to the contract the risk of loss and the title do not pass to the buyer until acceptance; and (b) Use of the goods consistent with the purpose of trial is not acceptance but failure seasonably to notify the seller of election to return the goods is acceptance, and if the goods conform to the contract acceptance of any part is acceptance of the whole; and (c) After due notification of election to return, the return is at the seller’s risk and expense but a merchant buyer must follow any reasonable instructions.
+(a) Although the goods are identified to the contract the risk of loss and the title do not pass to the buyer until acceptance; and
 
-(2) Under a sale or return unless otherwise agreed: (a) The option to return extends to the whole or any commercial unit of the goods while in substantially their original condition, but must be exercised seasonably; and (b) The return is at the buyer’s risk and expense. [1961 c.726 §72.3270] 
+(b) Use of the goods consistent with the purpose of trial is not acceptance but failure seasonably to notify the seller of election to return the goods is acceptance, and if the goods conform to the contract acceptance of any part is acceptance of the whole; and
+
+(c) After due notification of election to return, the return is at the seller’s risk and expense but a merchant buyer must follow any reasonable instructions.
+
+(2) Under a sale or return unless otherwise agreed:
+
+(a) The option to return extends to the whole or any commercial unit of the goods while in substantially their original condition, but must be exercised seasonably; and
+
+(b) The return is at the buyer’s risk and expense. [1961 c.726 §72.3270]
 
 ## Provenance & change history
 

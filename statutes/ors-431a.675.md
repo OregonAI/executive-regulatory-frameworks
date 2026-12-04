@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 431A.675 — Maternal Mental Health Patient and Provider Education Program; 
 
 ## Full text
 
-431A.675 Maternal Mental Health Patient and Provider Education Program; informational materials.
-
-(1) The Maternal Mental Health Patient and Provider Education Program is created in the Oregon Health Authority. The goal of the program is to identify and address maternal mental health disorders and to prevent the associated long-term negative outcomes from the disorders that result for women, children and families.
+431A.675 Maternal Mental Health Patient and Provider Education Program; informational materials. (1) The Maternal Mental Health Patient and Provider Education Program is created in the Oregon Health Authority. The goal of the program is to identify and address maternal mental health disorders and to prevent the associated long-term negative outcomes from the disorders that result for women, children and families.
 
 (2) The authority shall develop informational materials for health care providers who serve pregnant and postpartum patients, including patients who have experienced a post-pregnancy loss. The informational materials must be based on the recommendations made in the report of the work group on maternal mental health disorders pursuant to section 1, chapter 624, Oregon Laws 2009.
 
-(3) The authority shall post the informational materials developed under subsection
-
-(2) of this section to the authority’s website to educate the public about maternal mental health disorders. [Formerly 431.862] 
+(3) The authority shall post the informational materials developed under subsection (2) of this section to the authority’s website to educate the public about maternal mental health disorders. [Formerly 431.862]
 
 ## Provenance & change history
 

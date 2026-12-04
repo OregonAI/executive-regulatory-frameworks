@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 72.2020 — Final expression: parol or extrinsic evidence. Chapter 72 (Sales
 
 (1) By course of performance, course of dealing or usage of trade as provided in ORS 71.3030; and
 
-(2) By evidence of consistent additional terms unless the court finds the record to have been intended also as a complete and exclusive statement of the terms of the agreement. [1961 c.726 §72.2020; 2009 c.181 §26; 2025 c.33 §10] 
+(2) By evidence of consistent additional terms unless the court finds the record to have been intended also as a complete and exclusive statement of the terms of the agreement. [1961 c.726 §72.2020; 2009 c.181 §26; 2025 c.33 §10]
 
 ## Provenance & change history
 

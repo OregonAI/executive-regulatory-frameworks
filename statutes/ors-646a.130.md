@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,21 @@ ORS 646A.130 — Reinstatement of lease-purchase agreement by consumer; receipt 
 
 ## Full text
 
-646A.130 Reinstatement of lease-purchase agreement by consumer; receipt for each payment.
+646A.130 Reinstatement of lease-purchase agreement by consumer; receipt for each payment. (1) A consumer who fails to make a timely rental payment may reinstate the agreement, without losing any rights or options which exist under the agreement, by the payment of:
 
-(1) A consumer who fails to make a timely rental payment may reinstate the agreement, without losing any rights or options which exist under the agreement, by the payment of: (a) All past due rental charges; (b) If the property has been picked up, the reasonable costs of pickup and redelivery; and (c) Any applicable late fee, within five days of the renewal date if the consumer pays monthly, or within two days of the renewal date if the consumer pays more frequently than monthly.
+(a) All past due rental charges;
 
-(2) In the case of a consumer who has paid less than two-thirds of the total of payments necessary to acquire ownership and where the consumer has returned or voluntarily surrendered the property, other than through judicial process, during the applicable reinstatement period set forth in subsection
+(b) If the property has been picked up, the reasonable costs of pickup and redelivery; and
 
-(1) of this section, the consumer may reinstate the agreement during a period of not less than 21 days after the date of the return of the property.
+(c) Any applicable late fee, within five days of the renewal date if the consumer pays monthly, or within two days of the renewal date if the consumer pays more frequently than monthly.
 
-(3) In the case of a consumer who has paid two-thirds or more of the total of payments necessary to acquire ownership, and where the consumer has returned or voluntarily surrendered the property, other than through judicial process, during the applicable period set forth in subsection
+(2) In the case of a consumer who has paid less than two-thirds of the total of payments necessary to acquire ownership and where the consumer has returned or voluntarily surrendered the property, other than through judicial process, during the applicable reinstatement period set forth in subsection (1) of this section, the consumer may reinstate the agreement during a period of not less than 21 days after the date of the return of the property.
 
-(1) of this section, the consumer may reinstate the agreement during a period of not less than 30 days after the date of the return of the property.
+(3) In the case of a consumer who has paid two-thirds or more of the total of payments necessary to acquire ownership, and where the consumer has returned or voluntarily surrendered the property, other than through judicial process, during the applicable period set forth in subsection (1) of this section, the consumer may reinstate the agreement during a period of not less than 30 days after the date of the return of the property.
 
 (4) Nothing in this section shall prevent a lessor from attempting to repossess property during the reinstatement period, but such a repossession shall not affect the consumer’s right to reinstate. Upon reinstatement, the lessor shall provide the consumer with the same property or substitute property of comparable quality and condition.
 
-(5) A lessor shall provide the consumer with a written receipt for each payment made by cash or money order. [Formerly 646.255] 
+(5) A lessor shall provide the consumer with a written receipt for each payment made by cash or money order. [Formerly 646.255]
 
 ## Provenance & change history
 

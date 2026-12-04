@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419C.258 — Service. Chapter 419C (Chapter 419C), 2025 Edition.
 
 ## Full text
 
-419C.258 Service. A true copy of the petition shall be served, together with the summons, upon all persons upon whom summonses are served under ORS 419C.300, 419C.303 and 419C.306. The petitioner, or an attorney for the petitioner, must certify on the copy that the copy is an exact and complete copy of the original summons and complaint. [1993 c.33 §199; 1995 c.273 §23] 
+419C.258 Service. A true copy of the petition shall be served, together with the summons, upon all persons upon whom summonses are served under ORS 419C.300, 419C.303 and 419C.306. The petitioner, or an attorney for the petitioner, must certify on the copy that the copy is an exact and complete copy of the original summons and complaint. [1993 c.33 §199; 1995 c.273 §23]
 
 ## Provenance & change history
 

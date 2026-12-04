@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 285B.462 — Funding and assistance for emergency projects. Chapter 285B (Ch
 
 ## Full text
 
-285B.462 Funding and assistance for emergency projects.
-
-(1) The Oregon Infrastructure Finance Authority may provide financial or other assistance to a municipality for an emergency project. Emergency project grants include grants for essential community facilities, as defined by the Oregon Business Development Department by rule after consultation with the League of Oregon Cities, the Association of Oregon Counties, the Oregon Ports Representation Group and the Special Districts Association of Oregon.
+285B.462 Funding and assistance for emergency projects. (1) The Oregon Infrastructure Finance Authority may provide financial or other assistance to a municipality for an emergency project. Emergency project grants include grants for essential community facilities, as defined by the Oregon Business Development Department by rule after consultation with the League of Oregon Cities, the Association of Oregon Counties, the Oregon Ports Representation Group and the Special Districts Association of Oregon.
 
 (2) The authority may award grant funding to an emergency project only if federal disaster relief assistance has been committed for the emergency project.
 
-(3) Assistance from the Special Public Works Fund for an emergency project may not exceed the total local matching funds requirement for the federal disaster relief assistance committed to the project. [2005 c.835 §9; 2009 c.11 §35; 2009 c.830 §104; 2017 c.398 §2] 
+(3) Assistance from the Special Public Works Fund for an emergency project may not exceed the total local matching funds requirement for the federal disaster relief assistance committed to the project. [2005 c.835 §9; 2009 c.11 §35; 2009 c.830 §104; 2017 c.398 §2]
 
 ## Provenance & change history
 

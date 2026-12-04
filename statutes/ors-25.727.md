@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 25.727 — Garnishing income of person required to provide health insurance 
 
 ## Full text
 
-25.727 Garnishing income of person required to provide health insurance for child eligible under Medicaid.
+25.727 Garnishing income of person required to provide health insurance for child eligible under Medicaid. (1) The Department of Justice, or its designee, may garnish the wages, salary or other employment income of, and withhold amounts from state tax refunds to, any person who:
 
-(1) The Department of Justice, or its designee, may garnish the wages, salary or other employment income of, and withhold amounts from state tax refunds to, any person who: (a) Is required by court or administrative order to provide coverage of the cost of health services to a child eligible for medical assistance under Medicaid; and (b) Has received payment from a third party for the costs of such services but has not used the payments to reimburse either the other parent or guardian of the child or the provider of the services.
+(a) Is required by court or administrative order to provide coverage of the cost of health services to a child eligible for medical assistance under Medicaid; and
 
-(2) The department, or its designee, may take this action to the extent necessary to reimburse the state Medicaid agency for its costs, but claims for current and past due child support shall take priority over these claims. [1995 c.506 §9; 2003 c.73 §42] 
+(b) Has received payment from a third party for the costs of such services but has not used the payments to reimburse either the other parent or guardian of the child or the provider of the services.
+
+(2) The department, or its designee, may take this action to the extent necessary to reimburse the state Medicaid agency for its costs, but claims for current and past due child support shall take priority over these claims. [1995 c.506 §9; 2003 c.73 §42]
 
 ## Provenance & change history
 

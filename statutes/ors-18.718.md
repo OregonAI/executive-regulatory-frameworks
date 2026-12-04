@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 18.718 — Special procedures for writs issued for past due support. Chapter
 
 ## Full text
 
-18.718 Special procedures for writs issued for past due support.
+18.718 Special procedures for writs issued for past due support. (1) Notwithstanding ORS 18.700 (2), if a writ of garnishment is issued pursuant to ORS 25.083, the debtor may:
 
-(1) Notwithstanding ORS 18.700 (2), if a writ of garnishment is issued pursuant to ORS 25.083, the debtor may: (a) Challenge the enforcement of the past due support in the appropriate tribunal of the state upon whose request the writ was issued as indicated in the writ of garnishment; or (b) File a challenge to the garnishment with the court administrator for the court in the county in which the property was located when the writ was delivered, if the debtor pays the filing fee required for an appearance and files with the court administrator copies of the writ of garnishment, the debt calculation form and the garnishee response delivered to the debtor under ORS 18.658.
+(a) Challenge the enforcement of the past due support in the appropriate tribunal of the state upon whose request the writ was issued as indicated in the writ of garnishment; or
+
+(b) File a challenge to the garnishment with the court administrator for the court in the county in which the property was located when the writ was delivered, if the debtor pays the filing fee required for an appearance and files with the court administrator copies of the writ of garnishment, the debt calculation form and the garnishee response delivered to the debtor under ORS 18.658.
 
 (2) When a challenge to a garnishment is filed under this section, the court administrator shall enter the filing in the court register and the court shall decide the challenge in the manner provided by ORS 18.710.
 
-(3) Immediately upon receipt of a notice of a challenge to a garnishment under this section, the issuer of the writ shall file with the court administrator a response to the challenge, attaching copies of the writ of garnishment and garnishee response, and any supporting documentation necessary or helpful to the court in making a determination on the challenge. [2001 c.249 §36a; 2003 c.576 §63; 2007 c.493 §17] (Claim by Person Other Than Debtor) 
+(3) Immediately upon receipt of a notice of a challenge to a garnishment under this section, the issuer of the writ shall file with the court administrator a response to the challenge, attaching copies of the writ of garnishment and garnishee response, and any supporting documentation necessary or helpful to the court in making a determination on the challenge. [2001 c.249 §36a; 2003 c.576 §63; 2007 c.493 §17]
+
+(Claim by Person Other Than Debtor)
 
 ## Provenance & change history
 

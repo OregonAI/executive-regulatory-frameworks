@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 81.030 — Receipt for paying money or delivering instruments or property. C
 
 ## Full text
 
-81.030 Receipt for paying money or delivering instruments or property. Whoever pays money or delivers an instrument or property is entitled to a receipt therefor from the person to whom the payment or delivery is made, and may demand a proper signature to such receipt as a condition of the payment or delivery. 
+81.030 Receipt for paying money or delivering instruments or property. Whoever pays money or delivers an instrument or property is entitled to a receipt therefor from the person to whom the payment or delivery is made, and may demand a proper signature to such receipt as a condition of the payment or delivery.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 97.370 — Fixing date of hearing; notice. Chapter 97 (Rights and Duties Rel
 
 ## Full text
 
-97.370 Fixing date of hearing; notice. When any application mentioned in ORS 97.360
-
-(2) is filed, the court or board shall fix the time for the hearing of it and notice of the time thereof shall be given by publication in a paper of general circulation published in the town in which the cemetery is situated or in the town to which it is nearest once a week for a period of six successive weeks prior to the date of the hearing and a copy of such notice shall be posted for a like period at three public and conspicuous places in the cemetery. Such notice shall be addressed to all persons owning lots or having an interest in the cemetery, but need not name them, and shall set forth in a general way the proposed changes, the reason stated in the application for making it, the time when the hearing of the application will be had, and shall state that a plat showing the proposed changes is on file with the county clerk of the county in which the cemetery is situated. 
+97.370 Fixing date of hearing; notice. When any application mentioned in ORS 97.360 (2) is filed, the court or board shall fix the time for the hearing of it and notice of the time thereof shall be given by publication in a paper of general circulation published in the town in which the cemetery is situated or in the town to which it is nearest once a week for a period of six successive weeks prior to the date of the hearing and a copy of such notice shall be posted for a like period at three public and conspicuous places in the cemetery. Such notice shall be addressed to all persons owning lots or having an interest in the cemetery, but need not name them, and shall set forth in a general way the proposed changes, the reason stated in the application for making it, the time when the hearing of the application will be had, and shall state that a plat showing the proposed changes is on file with the county clerk of the county in which the cemetery is situated.
 
 ## Provenance & change history
 

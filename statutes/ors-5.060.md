@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 5.060 — Times of holding court. Chapter 5 (County Courts (Judicial Functio
 
 ## Full text
 
-5.060 Times of holding court. There shall be a term of the county court in each county for the transaction of judicial business on the first Monday of each month, and at such other times as the court in term or the judge in vacation may appoint. The court shall be open at 10 a.m. [Amended by 2013 c.155 §13] 
+5.060 Times of holding court. There shall be a term of the county court in each county for the transaction of judicial business on the first Monday of each month, and at such other times as the court in term or the judge in vacation may appoint. The court shall be open at 10 a.m. [Amended by 2013 c.155 §13]
 
 ## Provenance & change history
 

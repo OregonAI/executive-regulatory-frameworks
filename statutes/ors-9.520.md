@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.520 — Acceptance and prosecution of solicited claims. Chapter 9 (Oregon 
 
 ## Full text
 
-9.520 Acceptance and prosecution of solicited claims. No attorney shall accept from a solicitor described in ORS 9.500 any claim for damages, or bring an action for damages on account of any claim obtained from such solicitor. Any agreement between an attorney and such solicitor regarding compensation to be paid to the attorney or solicitor is void. 
+9.520 Acceptance and prosecution of solicited claims. No attorney shall accept from a solicitor described in ORS 9.500 any claim for damages, or bring an action for damages on account of any claim obtained from such solicitor. Any agreement between an attorney and such solicitor regarding compensation to be paid to the attorney or solicitor is void.
 
 ## Provenance & change history
 

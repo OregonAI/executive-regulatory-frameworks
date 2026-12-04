@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 87.362 — Irrigation power lien. Chapter 87 (Statutory Liens), 2025 Edition
 
 ## Full text
 
-87.362 Irrigation power lien. An electric cooperative or electric utility that supplies electricity to the owner of land for the purpose of providing power for the irrigation of the land has a lien upon that land, any part of which is irrigated using such electricity, for the cost of the electricity so supplied. If the owner has less than a fee simple estate in such land, then only the interest of the owner therein is subject to the lien created by this section. [1975 c.648 §44] 
+87.362 Irrigation power lien. An electric cooperative or electric utility that supplies electricity to the owner of land for the purpose of providing power for the irrigation of the land has a lien upon that land, any part of which is irrigated using such electricity, for the cost of the electricity so supplied. If the owner has less than a fee simple estate in such land, then only the interest of the owner therein is subject to the lien created by this section. [1975 c.648 §44]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2024
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,15 @@ ORS 646A.856 — Application with regard to cell phone or consumer equipment of 
 
 ## Full text
 
-646A.856 Application with regard to cell phone or consumer equipment of obligation to make available documentation, tool, part or other device to owner or independent repair provider.
+646A.856 Application with regard to cell phone or consumer equipment of obligation to make available documentation, tool, part or other device to owner or independent repair provider. (1) As used in this section, “cell phone” means a handheld product that includes a battery, microphone, speaker and display and that is designed to send and receive transmissions through a cellular radiotelephone service.
 
-(1) As used in this section, “cell phone” means a handheld product that includes a battery, microphone, speaker and display and that is designed to send and receive transmissions through a cellular radiotelephone service.
+(2) Except as provided in subsection (3) of this section, ORS 646A.850 applies to consumer equipment that is sold in this state or is in use in this state on or after January 1, 2025.
 
-(2) Except as provided in subsection
+(3) ORS 646A.850 does not apply to:
 
-(3) of this section, ORS 646A.850 applies to consumer equipment that is sold in this state or is in use in this state on or after January 1, 2025.
+(a) A cell phone that was manufactured for the first time, and first sold or used in this state, before July 1, 2021; or
 
-(3) ORS 646A.850 does not apply to: (a) A cell phone that was manufactured for the first time, and first sold or used in this state, before July 1, 2021; or (b) Consumer equipment other than a cell phone that was manufactured for the first time, and first sold or used in this state, before July 1, 2015. [2024 c.69 §6; 2025 c.290 §4] 
+(b) Consumer equipment other than a cell phone that was manufactured for the first time, and first sold or used in this state, before July 1, 2015. [2024 c.69 §6; 2025 c.290 §4]
 
 ## Provenance & change history
 

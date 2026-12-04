@@ -23,7 +23,7 @@ enacted: 1955
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 1.820 — Function of conference. Chapter 1 (Courts and Judicial Officers Ge
 
 ## Full text
 
-1.820 Function of conference. The conference may make a continuous survey and study of the organization, jurisdiction, procedure, practice and methods of administration and operation of the various courts within the state. [1955 c.470 §2; 1965 c.494 §14; 1995 c.273 §2] 
+1.820 Function of conference. The conference may make a continuous survey and study of the organization, jurisdiction, procedure, practice and methods of administration and operation of the various courts within the state. [1955 c.470 §2; 1965 c.494 §14; 1995 c.273 §2]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2018
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,15 +52,13 @@ ORS 329A.346 — Progressive enforcement system; rules. Chapter 329A (Chapter 32
 
 ## Full text
 
-329A.346 Progressive enforcement system; rules.
+329A.346 Progressive enforcement system; rules. (1) The Department of Early Learning and Care may develop a progressive enforcement system for the rules promulgated pursuant to ORS 329A.030 and 329A.250 to 329A.450.
 
-(1) The Department of Early Learning and Care may develop a progressive enforcement system for the rules promulgated pursuant to ORS 329A.030 and 329A.250 to 329A.450.
+(2) The enforcement system developed under this section may establish:
 
-(2) The enforcement system developed under this section may establish: (a) A set of progressively higher enforcement actions that the department may take in response to an individual’s or a child care facility’s violation of the rules described in subsection
+(a) A set of progressively higher enforcement actions that the department may take in response to an individual’s or a child care facility’s violation of the rules described in subsection (1) of this section; and
 
-(1) of this section; and (b) Standards for monitoring the compliance of individuals and child care facilities with the rules described in subsection
-
-(1) of this section. [2018 c.115 §8; 2023 c.554 §25] 
+(b) Standards for monitoring the compliance of individuals and child care facilities with the rules described in subsection (1) of this section. [2018 c.115 §8; 2023 c.554 §25]
 
 ## Provenance & change history
 

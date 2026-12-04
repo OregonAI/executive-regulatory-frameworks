@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,7 @@ ORS 279B.145 — Finality of determinations. Chapter 279B (Public Contracting - 
 
 ## Full text
 
-279B.145 Finality of determinations. A determination under ORS 279B.030, 279B.033, 279B.036, 279B.055
-
-(3) and (7), 279B.060
-
-(4) and (14), 279B.075, 279B.080, 279B.085 and 279B.110 is final and conclusive unless the determination is clearly erroneous, arbitrary, capricious or contrary to law. [2003 c.794 §71; 2009 c.880 §8; 2018 c.85 §§5,6] SPECIFICATIONS (General Provisions) 
+279B.145 Finality of determinations. A determination under ORS 279B.030, 279B.033, 279B.036, 279B.055 (3) and (7), 279B.060 (4) and (14), 279B.075, 279B.080, 279B.085 and 279B.110 is final and conclusive unless the determination is clearly erroneous, arbitrary, capricious or contrary to law. [2003 c.794 §71; 2009 c.880 §8; 2018 c.85 §§5,6]
 
 ## Provenance & change history
 

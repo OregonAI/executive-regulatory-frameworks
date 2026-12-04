@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,29 @@ ORS 79A.3063 — UCC 9-306A. Law governing perfection and priority of security i
 
 ## Full text
 
-79A.3063 UCC 9-306A. Law governing perfection and priority of security interests in chattel paper.
+79A.3063 UCC 9-306A. Law governing perfection and priority of security interests in chattel paper. (1) Except as provided in subsection (4) of this section, if chattel paper is evidenced only by an authoritative electronic copy of the chattel paper or is evidenced by an authoritative electronic copy and an authoritative tangible copy, the local law of the chattel paper’s jurisdiction governs perfection, the effect of perfection or nonperfection and the priority of a security interest in the chattel paper, even if the transaction does not bear any relation to the chattel paper’s jurisdiction.
 
-(1) Except as provided in subsection
+(2) The following rules determine the chattel paper’s jurisdiction under this section:
 
-(4) of this section, if chattel paper is evidenced only by an authoritative electronic copy of the chattel paper or is evidenced by an authoritative electronic copy and an authoritative tangible copy, the local law of the chattel paper’s jurisdiction governs perfection, the effect of perfection or nonperfection and the priority of a security interest in the chattel paper, even if the transaction does not bear any relation to the chattel paper’s jurisdiction.
+(a) If the authoritative electronic copy of the record evidencing chattel paper, or a record attached to or logically associated with the electronic copy and readily available for review, expressly provides that a particular jurisdiction is the chattel paper’s jurisdiction for purposes of this section, this chapter or the Uniform Commercial Code, that jurisdiction is the chattel paper’s jurisdiction.
 
-(2) The following rules determine the chattel paper’s jurisdiction under this section: (a) If the authoritative electronic copy of the record evidencing chattel paper, or a record attached to or logically associated with the electronic copy and readily available for review, expressly provides that a particular jurisdiction is the chattel paper’s jurisdiction for purposes of this section, this chapter or the Uniform Commercial Code, that jurisdiction is the chattel paper’s jurisdiction. (b) If paragraph (a) of this subsection does not apply and the rules of the system in which the authoritative electronic copy is recorded are readily available for review and expressly provide that a particular jurisdiction is the chattel paper’s jurisdiction for purposes of this section, this chapter or the Uniform Commercial Code, that jurisdiction is the chattel paper’s jurisdiction. (c) If paragraphs (a) and (b) of this subsection do not apply and the authoritative electronic copy, or a record attached to or logically associated with the electronic copy and readily available for review, expressly provides that the chattel paper is governed by the law of a particular jurisdiction, that jurisdiction is the chattel paper’s jurisdiction. (d) If paragraphs (a), (b) and (c) of this subsection do not apply and the rules of the system in which the authoritative electronic copy is recorded are readily available for review and expressly provide that the chattel paper or the system is governed by the law of a particular jurisdiction, that jurisdiction is the chattel paper’s jurisdiction. (e) If paragraphs (a) to (d) of this subsection do not apply, the chattel paper’s jurisdiction is the jurisdiction in which the debtor is located.
+(b) If paragraph (a) of this subsection does not apply and the rules of the system in which the authoritative electronic copy is recorded are readily available for review and expressly provide that a particular jurisdiction is the chattel paper’s jurisdiction for purposes of this section, this chapter or the Uniform Commercial Code, that jurisdiction is the chattel paper’s jurisdiction.
 
-(3) If an authoritative tangible copy of a record evidences chattel paper and the chattel paper is not evidenced by an authoritative electronic copy, while the authoritative tangible copy of the record evidencing chattel paper is located in a jurisdiction, the local law of the jurisdiction governs: (a) Perfection of a security interest in the chattel paper by possession under ORS 79A.3143; and (b) The effect of perfection or nonperfection and the priority of a security interest in the chattel paper.
+(c) If paragraphs (a) and (b) of this subsection do not apply and the authoritative electronic copy, or a record attached to or logically associated with the electronic copy and readily available for review, expressly provides that the chattel paper is governed by the law of a particular jurisdiction, that jurisdiction is the chattel paper’s jurisdiction.
 
-(4) The local law of the jurisdiction in which the debtor is located governs perfection of a security interest in chattel paper by filing. [2025 c.33 §59] Note: 79A.3063 and 79A.3066 were added to and made a part of ORS chapter 79A by legislative action but were not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(d) If paragraphs (a), (b) and (c) of this subsection do not apply and the rules of the system in which the authoritative electronic copy is recorded are readily available for review and expressly provide that the chattel paper or the system is governed by the law of a particular jurisdiction, that jurisdiction is the chattel paper’s jurisdiction.
+
+(e) If paragraphs (a) to (d) of this subsection do not apply, the chattel paper’s jurisdiction is the jurisdiction in which the debtor is located.
+
+(3) If an authoritative tangible copy of a record evidences chattel paper and the chattel paper is not evidenced by an authoritative electronic copy, while the authoritative tangible copy of the record evidencing chattel paper is located in a jurisdiction, the local law of the jurisdiction governs:
+
+(a) Perfection of a security interest in the chattel paper by possession under ORS 79A.3143; and
+
+(b) The effect of perfection or nonperfection and the priority of a security interest in the chattel paper.
+
+(4) The local law of the jurisdiction in which the debtor is located governs perfection of a security interest in chattel paper by filing. [2025 c.33 §59]
+
+Note: 79A.3063 and 79A.3066 were added to and made a part of ORS chapter 79A by legislative action but were not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

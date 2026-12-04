@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 55.335 — Appeal from circuit court. Chapter 55 (Appeals), 2025 Edition.
 
 ## Full text
 
-55.335 Appeal from circuit court. Upon entry by the circuit court of an order or judgment in the matter, the judgment may be appealed as provided in ORS chapter 19 except as otherwise provided by law. [2025 c.268 §30] 
+55.335 Appeal from circuit court. Upon entry by the circuit court of an order or judgment in the matter, the judgment may be appealed as provided in ORS chapter 19 except as otherwise provided by law. [2025 c.268 §30]
 
 ## Provenance & change history
 

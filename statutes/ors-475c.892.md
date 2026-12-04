@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,17 @@ ORS 475C.892 — Prohibition against taking disciplinary action against professi
 
 ## Full text
 
-475C.892 Prohibition against taking disciplinary action against professional licensee; right to administer marijuana for medical purposes.
+475C.892 Prohibition against taking disciplinary action against professional licensee; right to administer marijuana for medical purposes. (1) A professional licensing board may not impose a civil penalty or take other disciplinary action against a licensee based on the licensee’s medical use of marijuana under the provisions of ORS 475C.770 to 475C.919 or actions taken by the licensee pursuant to the licensee’s designation as a primary caregiver under ORS 475C.789.
 
-(1) A professional licensing board may not impose a civil penalty or take other disciplinary action against a licensee based on the licensee’s medical use of marijuana under the provisions of ORS 475C.770 to 475C.919 or actions taken by the licensee pursuant to the licensee’s designation as a primary caregiver under ORS 475C.789. (2)(a) A licensed health care professional may administer medical marijuana to a person who possesses a registry identification card and resides in a licensed health care facility if the administration of pharmaceuticals is within the scope of practice of the licensed health care professional. Administration of medical marijuana under this subsection may not take place in a public place as defined in ORS 161.015 or in the presence of a person under 18 years of age. If the medical marijuana administered under this subsection is smoked, adequate ventilation must be provided. (b) Nothing in this subsection requires: (A) A licensed health care professional to administer medical marijuana; or (B) A licensed health care facility to make accommodations for the administration of medical marijuana. [Formerly 475B.919] (Civil Enforcement of ORS 475C.770 to 475C.919) 
+(2)(a) A licensed health care professional may administer medical marijuana to a person who possesses a registry identification card and resides in a licensed health care facility if the administration of pharmaceuticals is within the scope of practice of the licensed health care professional. Administration of medical marijuana under this subsection may not take place in a public place as defined in ORS 161.015 or in the presence of a person under 18 years of age. If the medical marijuana administered under this subsection is smoked, adequate ventilation must be provided.
+
+(b) Nothing in this subsection requires:
+
+(A) A licensed health care professional to administer medical marijuana; or
+
+(B) A licensed health care facility to make accommodations for the administration of medical marijuana. [Formerly 475B.919]
+
+(Civil Enforcement of ORS 475C.770 to 475C.919)
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,19 +49,21 @@ ORS 657B.330 — Liability of certain officers, members, partners or employees f
 
 ## Full text
 
-657B.330 Liability of certain officers, members, partners or employees for amounts in default.
+657B.330 Liability of certain officers, members, partners or employees for amounts in default. (1) This section applies to an individual who is one or more of the following:
 
-(1) This section applies to an individual who is one or more of the following: (a) An officer or employee of a corporation; (b) A member or employee of a limited liability company; or (c) A partner in or employee of a limited liability partnership.
+(a) An officer or employee of a corporation;
 
-(2) In the case of default by an employer subject to ORS 657B.320, an individual described in subsection
+(b) A member or employee of a limited liability company; or
 
-(1) of this section who is under a duty to perform the actions required of employers under ORS 657B.150 shall be personally liable for amounts due under ORS 657B.150. More than one individual may be jointly and severally liable under this section for amounts due.
+(c) A partner in or employee of a limited liability partnership.
+
+(2) In the case of default by an employer subject to ORS 657B.320, an individual described in subsection (1) of this section who is under a duty to perform the actions required of employers under ORS 657B.150 shall be personally liable for amounts due under ORS 657B.150. More than one individual may be jointly and severally liable under this section for amounts due.
 
 (3) If the Director of the Employment Department determines that an amount is due under this section, the director shall issue a notice of assessment to the individual liable under this section by mail to the individual’s last known address of record with the director.
 
 (4) If the director has reason to believe that the individual liable under this section is insolvent, the director may issue a jeopardy assessment as provided under ORS 657B.370 (4).
 
-(5) Amounts assessed under this section may be reviewed in the manner provided by ORS 657B.370 (5). [2019 c.700 §25] 
+(5) Amounts assessed under this section may be reviewed in the manner provided by ORS 657B.370 (5). [2019 c.700 §25]
 
 ## Provenance & change history
 

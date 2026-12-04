@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,19 +49,19 @@ ORS 475C.795 — Duty to submit production data to Oregon Health Authority. Chap
 
 ## Full text
 
-475C.795 Duty to submit production data to Oregon Health Authority.
+475C.795 Duty to submit production data to Oregon Health Authority. (1) A person designated to produce marijuana by a registry identification cardholder must submit to the Oregon Health Authority, in a form and manner established by the authority by rule, the following information related to the production of marijuana:
 
-(1) A person designated to produce marijuana by a registry identification cardholder must submit to the Oregon Health Authority, in a form and manner established by the authority by rule, the following information related to the production of marijuana: (a) The number of mature marijuana plants and immature marijuana plants, the amount of marijuana leaves and flowers being dried, and the amount of usable marijuana, in the person’s possession; (b) The number of mature marijuana plants and immature marijuana plants, and the amount of usable marijuana, that the person transfers to each registry identification cardholder for whom the person produces marijuana; (c) The amount of usable marijuana that the person transfers to each marijuana processing site; and (d) The number of immature marijuana plants, and the amount of usable marijuana, that the person transfers to each medical marijuana dispensary.
+(a) The number of mature marijuana plants and immature marijuana plants, the amount of marijuana leaves and flowers being dried, and the amount of usable marijuana, in the person’s possession;
 
-(2) The authority shall by rule require a person designated to produce marijuana by a registry identification cardholder to submit the information described in subsection
+(b) The number of mature marijuana plants and immature marijuana plants, and the amount of usable marijuana, that the person transfers to each registry identification cardholder for whom the person produces marijuana;
 
-(1) of this section once each month. The authority may not employ any method other than that described in this section to obtain information related to the production of marijuana from a person designated to produce marijuana by a registry identification cardholder.
+(c) The amount of usable marijuana that the person transfers to each marijuana processing site; and
 
-(3) In addition to submitting the information as required by subsection
+(d) The number of immature marijuana plants, and the amount of usable marijuana, that the person transfers to each medical marijuana dispensary.
 
-(1) of this section, a person designated to produce marijuana by a registry identification cardholder must keep a record of the information described in subsection
+(2) The authority shall by rule require a person designated to produce marijuana by a registry identification cardholder to submit the information described in subsection (1) of this section once each month. The authority may not employ any method other than that described in this section to obtain information related to the production of marijuana from a person designated to produce marijuana by a registry identification cardholder.
 
-(1) of this section for two years after the date on which the person submits the information to the authority. [Formerly 475B.816] 
+(3) In addition to submitting the information as required by subsection (1) of this section, a person designated to produce marijuana by a registry identification cardholder must keep a record of the information described in subsection (1) of this section for two years after the date on which the person submits the information to the authority. [Formerly 475B.816]
 
 ## Provenance & change history
 

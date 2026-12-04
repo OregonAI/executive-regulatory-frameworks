@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,7 @@ ORS 25.372 — Applicability. Chapter 25 (Child Support Services), 2025 Edition.
 
 ## Full text
 
-25.372 Applicability. ORS 25.372 to 25.427 apply to current support, arrears and interest on arrears, independently or combined, whether arrears are owed to an obligee, the state or a foreign jurisdiction. [Formerly 25.367; 2001 c.249 §73; 2003 c.73 §28; 2003 c.572 §7] 
+25.372 Applicability. ORS 25.372 to 25.427 apply to current support, arrears and interest on arrears, independently or combined, whether arrears are owed to an obligee, the state or a foreign jurisdiction. [Formerly 25.367; 2001 c.249 §73; 2003 c.73 §28; 2003 c.572 §7]
 
 ## Provenance & change history
 

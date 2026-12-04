@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,21 @@ ORS 475C.361 — Arson incident to manufacture of cannabinoid extract in second 
 
 ## Full text
 
-475C.361 Arson incident to manufacture of cannabinoid extract in second degree.
+475C.361 Arson incident to manufacture of cannabinoid extract in second degree. (1) As used in this section:
 
-(1) As used in this section: (a) “Property” has the meaning given that term in ORS 164.005. (b) “Property of another” and “protected property” have the meanings given those terms in ORS 164.305.
+(a) “Property” has the meaning given that term in ORS 164.005.
 
-(2) A person commits the crime of arson incident to manufacture of a cannabinoid extract in the second degree if, by knowingly engaging in the manufacture of a cannabinoid extract, the person causes a fire or causes an explosion that damages: (a) Any building of another person that is not protected property; or (b) The property of another, if the damages to the property exceed $750.
+(b) “Property of another” and “protected property” have the meanings given those terms in ORS 164.305.
+
+(2) A person commits the crime of arson incident to manufacture of a cannabinoid extract in the second degree if, by knowingly engaging in the manufacture of a cannabinoid extract, the person causes a fire or causes an explosion that damages:
+
+(a) Any building of another person that is not protected property; or
+
+(b) The property of another, if the damages to the property exceed $750.
 
 (3) Arson incident to manufacture of a cannabinoid extract in the second degree is a Class C felony.
 
-(4) This section does not apply to a licensee that is authorized under the laws of this state to engage in the manufacture of cannabinoid extracts. [Formerly 475B.363] 
+(4) This section does not apply to a licensee that is authorized under the laws of this state to engage in the manufacture of cannabinoid extracts. [Formerly 475B.363]
 
 ## Provenance & change history
 

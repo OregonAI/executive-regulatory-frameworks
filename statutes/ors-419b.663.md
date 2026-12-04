@@ -23,7 +23,7 @@ enacted: 2020
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 419B.663 — Full faith and credit. Chapter 419B (Chapter 419B), 2025 Editio
 
 ## Full text
 
-419B.663 Full faith and credit. The juvenile court shall give full faith and credit to the public acts, records and judicial proceedings of an Indian tribe applicable to an Indian child custody proceeding. [2020 s.s.1 c.14 §63] Note: See note under 419B.600. 
+419B.663 Full faith and credit. The juvenile court shall give full faith and credit to the public acts, records and judicial proceedings of an Indian tribe applicable to an Indian child custody proceeding. [2020 s.s.1 c.14 §63]
+
+Note: See note under 419B.600.
 
 ## Provenance & change history
 

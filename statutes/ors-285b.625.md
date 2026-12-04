@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -67,7 +67,9 @@ ORS 285B.625 — Legislative findings. Chapter 285B (Chapter 285B), 2025 Edition
 
 (4) Public assistance is necessary to overcome development-related constraints and to incentivize industrial site development in this state.
 
-(5) The State of Oregon has a significant interest in the success of regional economic development strategies and is the primary beneficiary of such economic development through increased income tax revenues. These revenues should be shared and invested in facilitating significant site development for traded sector industrial use in this state. [2013 c.763 §1; 2017 c.561 §1] Note: 285B.625 to 285B.632 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 285B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(5) The State of Oregon has a significant interest in the success of regional economic development strategies and is the primary beneficiary of such economic development through increased income tax revenues. These revenues should be shared and invested in facilitating significant site development for traded sector industrial use in this state. [2013 c.763 §1; 2017 c.561 §1]
+
+Note: 285B.625 to 285B.632 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 285B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

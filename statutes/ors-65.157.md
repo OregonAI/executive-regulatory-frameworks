@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 65.157 — Creditor’s action against member. Chapter 65 (Nonprofit Corpora
 
 ## Full text
 
-65.157 Creditor’s action against member.
+65.157 Creditor’s action against member. (1) No proceeding may be brought by a creditor to reach the liability, if any, of a member to the corporation arising from membership unless final judgment has been rendered in favor of the creditor against the corporation and execution has been returned unsatisfied in whole or in part or unless obtaining such judgment and execution would be useless.
 
-(1) No proceeding may be brought by a creditor to reach the liability, if any, of a member to the corporation arising from membership unless final judgment has been rendered in favor of the creditor against the corporation and execution has been returned unsatisfied in whole or in part or unless obtaining such judgment and execution would be useless.
+(2) All creditors of the corporation, with or without reducing their claims to judgment, may intervene in any creditor’s proceeding brought under subsection (1) of this section to reach and apply unpaid amounts due the corporation. Any or all members who owe amounts to the corporation arising from membership may be joined in such proceeding. [1989 c.1010 §46]
 
-(2) All creditors of the corporation, with or without reducing their claims to judgment, may intervene in any creditor’s proceeding brought under subsection
-
-(1) of this section to reach and apply unpaid amounts due the corporation. Any or all members who owe amounts to the corporation arising from membership may be joined in such proceeding. [1989 c.1010 §46] (Resignation and Termination) 
+(Resignation and Termination)
 
 ## Provenance & change history
 

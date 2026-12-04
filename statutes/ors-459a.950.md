@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 459A.950 — Waste Prevention and Reuse Fund. Chapter 459A (Chapter 459A), 2
 
 ## Full text
 
-459A.950 Waste Prevention and Reuse Fund. The Waste Prevention and Reuse Fund is established, separate and distinct from the General Fund. The Waste Prevention and Reuse Fund consists of moneys deposited into the fund under ORS 459A.941 and moneys transferred or appropriated to the fund by the Legislative Assembly. All moneys in the Waste Prevention and Reuse Fund are continuously appropriated to the Department of Environmental Quality and may be used only for the purposes described in ORS 459A.941. [2021 c.681 §35] 
+459A.950 Waste Prevention and Reuse Fund. The Waste Prevention and Reuse Fund is established, separate and distinct from the General Fund. The Waste Prevention and Reuse Fund consists of moneys deposited into the fund under ORS 459A.941 and moneys transferred or appropriated to the fund by the Legislative Assembly. All moneys in the Waste Prevention and Reuse Fund are continuously appropriated to the Department of Environmental Quality and may be used only for the purposes described in ORS 459A.941. [2021 c.681 §35]
 
 ## Provenance & change history
 

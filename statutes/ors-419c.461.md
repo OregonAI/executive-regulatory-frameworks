@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,19 @@ ORS 419C.461 — Disposition for graffiti related offenses. Chapter 419C (Chapte
 
 ## Full text
 
-419C.461 Disposition for graffiti related offenses.
+419C.461 Disposition for graffiti related offenses. (1) When an adjudicated youth has been found to be within the jurisdiction of the juvenile court for having committed an act that if committed by an adult would constitute a violation of ORS 164.383 or 164.386 or criminal mischief and the act consisted of defacing property by creating graffiti, the court, in addition to any other disposition, may order the adjudicated youth to perform:
 
-(1) When an adjudicated youth has been found to be within the jurisdiction of the juvenile court for having committed an act that if committed by an adult would constitute a violation of ORS 164.383 or 164.386 or criminal mischief and the act consisted of defacing property by creating graffiti, the court, in addition to any other disposition, may order the adjudicated youth to perform: (a) Personal service, as provided in ORS 419C.465, consisting of removing graffiti; or (b) If the victim does not agree to the personal service, community service consisting of removing graffiti at some location other than that defaced by the adjudicated youth.
+(a) Personal service, as provided in ORS 419C.465, consisting of removing graffiti; or
 
-(2) In no case shall the adjudicated youth, pursuant to this section, perform more hours of personal or community service than would be indicated by dividing the monetary damage caused by the adjudicated youth by the legal minimum wage. (3)(a) When an adjudicated youth has been found to be within the jurisdiction of the juvenile court for having committed an act that if committed by an adult would constitute a violation of ORS 164.383, the court may find the parent, legal guardian or other person lawfully charged with the care or custody of the adjudicated youth liable for actual damages to person or property caused by the adjudicated youth. However, a parent who is not entitled to legal custody of the adjudicated youth at the time of the act is not liable for the damages. (b) The legal obligation of the parent, legal guardian or other person under this subsection may not exceed the liability provided in ORS 30.765. (c) The court may, with the consent of the parent, legal guardian or other person, order the parent, legal guardian or other person to complete a parent effectiveness program approved by the court. Upon the parent’s, legal guardian’s or other person’s completion of the program to the satisfaction of the court, the court may dismiss any other penalties imposed upon the parent, legal guardian or other person. [1995 c.615 §6; 2003 c.396 §114; 2021 c.489 §76] 
+(b) If the victim does not agree to the personal service, community service consisting of removing graffiti at some location other than that defaced by the adjudicated youth.
+
+(2) In no case shall the adjudicated youth, pursuant to this section, perform more hours of personal or community service than would be indicated by dividing the monetary damage caused by the adjudicated youth by the legal minimum wage.
+
+(3)(a) When an adjudicated youth has been found to be within the jurisdiction of the juvenile court for having committed an act that if committed by an adult would constitute a violation of ORS 164.383, the court may find the parent, legal guardian or other person lawfully charged with the care or custody of the adjudicated youth liable for actual damages to person or property caused by the adjudicated youth. However, a parent who is not entitled to legal custody of the adjudicated youth at the time of the act is not liable for the damages.
+
+(b) The legal obligation of the parent, legal guardian or other person under this subsection may not exceed the liability provided in ORS 30.765.
+
+(c) The court may, with the consent of the parent, legal guardian or other person, order the parent, legal guardian or other person to complete a parent effectiveness program approved by the court. Upon the parent’s, legal guardian’s or other person’s completion of the program to the satisfaction of the court, the court may dismiss any other penalties imposed upon the parent, legal guardian or other person. [1995 c.615 §6; 2003 c.396 §114; 2021 c.489 §76]
 
 ## Provenance & change history
 

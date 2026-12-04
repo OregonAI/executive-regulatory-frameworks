@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.630 — Proceedings where commitment for criminal offense is legal, or pa
 
 ## Full text
 
-34.630 Proceedings where commitment for criminal offense is legal, or party probably is guilty. If it appears that the party has legally been committed for a criminal offense, or if the party appears by the testimony offered with the return, or upon the hearing thereof, probably to be guilty of such offense, although the commitment is irregular, the party shall forthwith be remanded to the custody or placed under the restraint from which the party was taken, if the officer or person under whose custody or restraint the party was, is legally entitled thereto; if not so entitled, the party shall be committed to the custody of the officer or person so entitled. 
+34.630 Proceedings where commitment for criminal offense is legal, or party probably is guilty. If it appears that the party has legally been committed for a criminal offense, or if the party appears by the testimony offered with the return, or upon the hearing thereof, probably to be guilty of such offense, although the commitment is irregular, the party shall forthwith be remanded to the custody or placed under the restraint from which the party was taken, if the officer or person under whose custody or restraint the party was, is legally entitled thereto; if not so entitled, the party shall be committed to the custody of the officer or person so entitled.
 
 ## Provenance & change history
 

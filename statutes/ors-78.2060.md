@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 78.2060 — Completion or alteration of security certificate. Chapter 78 (In
 
 ## Full text
 
-78.2060 Completion or alteration of security certificate.
+78.2060 Completion or alteration of security certificate. (1) If a security certificate contains the signatures necessary to its issue or transfer but is incomplete in any other respect:
 
-(1) If a security certificate contains the signatures necessary to its issue or transfer but is incomplete in any other respect: (a) Any person may complete it by filling in the blanks as authorized; and (b) Even if the blanks are incorrectly filled in, the security certificate as completed is enforceable by a purchaser who took it for value and without notice of the incorrectness.
+(a) Any person may complete it by filling in the blanks as authorized; and
 
-(2) A complete security certificate that has been improperly altered, even if fraudulently, remains enforceable, but only according to its original terms. [1961 c.726 §78.2060; 1985 c.676 §78.2060; 1995 c.328 §22] 
+(b) Even if the blanks are incorrectly filled in, the security certificate as completed is enforceable by a purchaser who took it for value and without notice of the incorrectness.
+
+(2) A complete security certificate that has been improperly altered, even if fraudulently, remains enforceable, but only according to its original terms. [1961 c.726 §78.2060; 1985 c.676 §78.2060; 1995 c.328 §22]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -55,7 +55,21 @@ ORS 285B.050 — Definitions for ORS 285B.050 to 285B.098. Chapter 285B (Chapter
 
 285B.050 Definitions for ORS 285B.050 to 285B.098. As used in ORS 285B.050 to 285B.098, unless the context requires otherwise:
 
-(1) “Applicant” means any county, municipality, person or any combination of counties, municipalities or persons applying for a loan from the Oregon Business Development Fund under ORS 285B.050 to 285B.098. (2)(a) “Business development project” means the acquisition, engineering, improvement, rehabilitation, construction, operation or maintenance of any property, real or personal, including working capital expenses, that is used or is suitable for use by an economic enterprise and that will result in, or will aid, promote or facilitate, development of traded sector activities. (b) “Business development project” includes, but is not limited to, convention facilities, destination facilities and office buildings, including corporate headquarters, and is a project that: (A) Is located in Oregon and in the traded sector or that supports traded sector activities; or (B) If engaged in by a nonprofit organization: (i) Will not compete with local for-profit businesses; and (ii) Need not be in the traded sector nor support traded sector activities. (c) “Business development project” does not include shopping centers, food service facilities or activities that are engaged in by retail and service businesses that are not in the traded sector unless otherwise allowed under ORS 285B.059 (5).
+(1) “Applicant” means any county, municipality, person or any combination of counties, municipalities or persons applying for a loan from the Oregon Business Development Fund under ORS 285B.050 to 285B.098.
+
+(2)(a) “Business development project” means the acquisition, engineering, improvement, rehabilitation, construction, operation or maintenance of any property, real or personal, including working capital expenses, that is used or is suitable for use by an economic enterprise and that will result in, or will aid, promote or facilitate, development of traded sector activities.
+
+(b) “Business development project” includes, but is not limited to, convention facilities, destination facilities and office buildings, including corporate headquarters, and is a project that:
+
+(A) Is located in Oregon and in the traded sector or that supports traded sector activities; or
+
+(B) If engaged in by a nonprofit organization:
+
+(i) Will not compete with local for-profit businesses; and
+
+(ii) Need not be in the traded sector nor support traded sector activities.
+
+(c) “Business development project” does not include shopping centers, food service facilities or activities that are engaged in by retail and service businesses that are not in the traded sector unless otherwise allowed under ORS 285B.059 (5).
 
 (3) “Collateral” has the meaning given that term in ORS 79A.1020 for property subject to a security interest.
 
@@ -69,7 +83,7 @@ ORS 285B.050 — Definitions for ORS 285B.050 to 285B.098. Chapter 285B (Chapter
 
 (8) “Traded sector” has the meaning given that term in ORS 285B.280.
 
-(9) “Traded sector activities” means activities that produce goods or services for the traded sector. [Formerly 285.403; 2001 c.445 §171; 2003 c.167 §1; 2007 c.804 §40; 2009 c.830 §49; 2011 c.558 §1; 2017 c.37 §1] 
+(9) “Traded sector activities” means activities that produce goods or services for the traded sector. [Formerly 285.403; 2001 c.445 §171; 2003 c.167 §1; 2007 c.804 §40; 2009 c.830 §49; 2011 c.558 §1; 2017 c.37 §1]
 
 ## Provenance & change history
 

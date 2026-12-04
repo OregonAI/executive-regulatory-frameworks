@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 35.610 — Ordinance or resolution required. Chapter 35 (Eminent Domain; Pub
 
 ## Full text
 
-35.610 Ordinance or resolution required. Before the right to purchase, acquire, enter upon and appropriate any adjoining land or property under ORS 35.605 is exercised by any condemner, the governing body shall by appropriate ordinance or resolution describe the land to be purchased, acquired, entered upon or appropriated, and shall further determine that the appropriation of such land is reasonably necessary to protect the full use and enjoyment by the public of the road, street or highway. [Formerly 281.520] 
+35.610 Ordinance or resolution required. Before the right to purchase, acquire, enter upon and appropriate any adjoining land or property under ORS 35.605 is exercised by any condemner, the governing body shall by appropriate ordinance or resolution describe the land to be purchased, acquired, entered upon or appropriated, and shall further determine that the appropriation of such land is reasonably necessary to protect the full use and enjoyment by the public of the road, street or highway. [Formerly 281.520]
 
 ## Provenance & change history
 

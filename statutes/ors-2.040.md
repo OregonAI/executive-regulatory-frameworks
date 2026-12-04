@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 2.040 — Position number of judges. Chapter 2 (Supreme Court; Court of Appe
 
 ## Full text
 
-2.040 Position number of judges. The positions of the members of the Supreme Court shall be designated by the numbers 1 to 7, following the designation made by section 1, chapter 241, Laws of Oregon 1929, and each incumbent shall be designated by the same position number as the judge whom the incumbent succeeds in office. 
+2.040 Position number of judges. The positions of the members of the Supreme Court shall be designated by the numbers 1 to 7, following the designation made by section 1, chapter 241, Laws of Oregon 1929, and each incumbent shall be designated by the same position number as the judge whom the incumbent succeeds in office.
 
 ## Provenance & change history
 

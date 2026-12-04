@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 18.798 — Effect of garnishment served on financial institution. Chapter 18
 
 ## Full text
 
-18.798 Effect of garnishment served on financial institution. Notwithstanding any other provision of ORS 18.600 to 18.850, if a writ of garnishment is delivered to a financial institution after 4 p.m. and the financial institution has a deposit account held in the name of the debtor, the writ of garnishment only garnishes moneys on deposit in the account at the beginning of the business day next following the day on which the writ is delivered. [2001 c.249 §56b] (Writs Issued to Enforce Agency Orders or Warrants) 
+18.798 Effect of garnishment served on financial institution. Notwithstanding any other provision of ORS 18.600 to 18.850, if a writ of garnishment is delivered to a financial institution after 4 p.m. and the financial institution has a deposit account held in the name of the debtor, the writ of garnishment only garnishes moneys on deposit in the account at the beginning of the business day next following the day on which the writ is delivered. [2001 c.249 §56b]
+
+(Writs Issued to Enforce Agency Orders or Warrants)
 
 ## Provenance & change history
 

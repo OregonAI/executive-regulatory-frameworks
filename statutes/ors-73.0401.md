@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,7 +53,7 @@ ORS 73.0401 — Signature necessary for liability on instrument. Chapter 73 (Neg
 
 (1) The person signed the instrument; or
 
-(2) The person is represented by an agent or representative who signed the instrument and the signature is binding on the represented person under ORS 73.0402. [1993 c.545 §42; 2025 c.33 §24] 
+(2) The person is represented by an agent or representative who signed the instrument and the signature is binding on the represented person under ORS 73.0402. [1993 c.545 §42; 2025 c.33 §24]
 
 ## Provenance & change history
 

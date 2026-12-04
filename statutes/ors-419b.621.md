@@ -23,7 +23,7 @@ enacted: 2020
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 419B.621 — Judicial determination of Indian child’s residence, domicile 
 
 ## Full text
 
-419B.621 Judicial determination of Indian child’s residence, domicile and status as ward. In any child custody proceeding based on allegations that an Indian child is within the jurisdiction of the court under ORS 109.266 to 109.410 or ORS chapter 419B, the court must determine the residence and domicile of the Indian child and whether the Indian child is a ward of tribal court. The court shall communicate with any tribal courts to the extent necessary to make a determination under this section. [2020 s.s.1 c.14 §9; 2021 c.398 §3] Note: See note under 419B.600. 
+419B.621 Judicial determination of Indian child’s residence, domicile and status as ward. In any child custody proceeding based on allegations that an Indian child is within the jurisdiction of the court under ORS 109.266 to 109.410 or ORS chapter 419B, the court must determine the residence and domicile of the Indian child and whether the Indian child is a ward of tribal court. The court shall communicate with any tribal courts to the extent necessary to make a determination under this section. [2020 s.s.1 c.14 §9; 2021 c.398 §3]
+
+Note: See note under 419B.600.
 
 ## Provenance & change history
 

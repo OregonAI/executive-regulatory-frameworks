@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,25 @@ ORS 37.300 — Personal liability of receiver. Chapter 37 (Receivership), 2025 E
 
 ## Full text
 
-37.300 Personal liability of receiver.
+37.300 Personal liability of receiver. (1) A receiver may be personally liable to the owner, or a record or beneficial owner of estate property, for loss or diminution in value of or damage to estate property only if the loss, diminution or damage is caused by:
 
-(1) A receiver may be personally liable to the owner, or a record or beneficial owner of estate property, for loss or diminution in value of or damage to estate property only if the loss, diminution or damage is caused by: (a) Failure of the receiver to comply with an order of the court; or (b) An act or omission for which liability could not be limited under ORS 60.047 if the receiver were an Oregon corporation.
+(a) Failure of the receiver to comply with an order of the court; or
 
-(2) A receiver may be personally liable to a person other than the owner, or the record or beneficial owner of estate property, for any loss, diminution or damage caused by the receiver’s performance of the receiver’s duties, or the receiver’s authorized operation of a business, only if the loss, diminution or damage is caused by: (a) Fraud by the receiver; (b) An act intended by the receiver to cause loss, diminution or damage to the specific claimant; or (c) An act or omission for which an officer or director of an Oregon corporation would be liable to the claimant under the same circumstances.
+(b) An act or omission for which liability could not be limited under ORS 60.047 if the receiver were an Oregon corporation.
 
-(3) Notwithstanding subsections
+(2) A receiver may be personally liable to a person other than the owner, or the record or beneficial owner of estate property, for any loss, diminution or damage caused by the receiver’s performance of the receiver’s duties, or the receiver’s authorized operation of a business, only if the loss, diminution or damage is caused by:
 
-(1) and
+(a) Fraud by the receiver;
 
-(2) of this section, a receiver has no personal liability to any person for acts or omissions of the receiver permitted by any order of the court.
+(b) An act intended by the receiver to cause loss, diminution or damage to the specific claimant; or
+
+(c) An act or omission for which an officer or director of an Oregon corporation would be liable to the claimant under the same circumstances.
+
+(3) Notwithstanding subsections (1) and (2) of this section, a receiver has no personal liability to any person for acts or omissions of the receiver permitted by any order of the court.
 
 (4) A receiver is entitled to all defenses and immunities provided by law for an act or omission within the scope of the receiver’s appointment.
 
-(5) Nothing in this section may be construed to expand any obligation or liability of a receiver under state law, common law or federal law for remediation of environmental damages or hazards. [2017 c.358 §30] 
+(5) Nothing in this section may be construed to expand any obligation or liability of a receiver under state law, common law or federal law for remediation of environmental damages or hazards. [2017 c.358 §30]
 
 ## Provenance & change history
 

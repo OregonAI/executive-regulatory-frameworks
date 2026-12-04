@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 35.505 — Relocation within neighborhood; notice prior to move; costs and a
 
 ## Full text
 
-35.505 Relocation within neighborhood; notice prior to move; costs and allowances.
+35.505 Relocation within neighborhood; notice prior to move; costs and allowances. (1) A public entity undertaking urban renewal or neighborhood development shall make all reasonable efforts to insure that all displaced persons shall have the option to relocate within their urban renewal or development neighborhood or area and shall not be displaced, except temporarily as required by emergency, until appropriate residential units shall become available to them within their neighborhood or area and within their financial means.
 
-(1) A public entity undertaking urban renewal or neighborhood development shall make all reasonable efforts to insure that all displaced persons shall have the option to relocate within their urban renewal or development neighborhood or area and shall not be displaced, except temporarily as required by emergency, until appropriate residential units shall become available to them within their neighborhood or area and within their financial means.
-
-(2) Except as required by emergency, no displaced person shall be required to move from any real property without first having written notice from the public entity at least 90 days prior to the date by which the move is required. In no case shall any displaced person be required to move until the public entity notifies the person in writing of all costs and allowances to which such person may become entitled under federal, state or local law. [Formerly 281.055] 
+(2) Except as required by emergency, no displaced person shall be required to move from any real property without first having written notice from the public entity at least 90 days prior to the date by which the move is required. In no case shall any displaced person be required to move until the public entity notifies the person in writing of all costs and allowances to which such person may become entitled under federal, state or local law. [Formerly 281.055]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.180 — Classes of licenses. Chapter 9 (Oregon State Bar; Attorneys; Law L
 
 ## Full text
 
-9.180 Classes of licenses. All persons admitted to practice law in this state thereby shall become active licensees of the bar. Every licensee shall be an active licensee unless, at the licensee’s request, or for reasons prescribed by statute, the rules of the Supreme Court, or the rules of procedure, the licensee is enrolled as an inactive licensee. An inactive licensee may, on compliance with the rules of the Supreme Court and the rules of procedure and payment of all required fees, again become an active licensee. Inactive licensees may not hold office or vote, but they shall have such other privileges as the board may provide. [Amended by 1961 c.499 §1; 1979 c.252 §18; 2025 c.32 §19] 
+9.180 Classes of licenses. All persons admitted to practice law in this state thereby shall become active licensees of the bar. Every licensee shall be an active licensee unless, at the licensee’s request, or for reasons prescribed by statute, the rules of the Supreme Court, or the rules of procedure, the licensee is enrolled as an inactive licensee. An inactive licensee may, on compliance with the rules of the Supreme Court and the rules of procedure and payment of all required fees, again become an active licensee. Inactive licensees may not hold office or vote, but they shall have such other privileges as the board may provide. [Amended by 1961 c.499 §1; 1979 c.252 §18; 2025 c.32 §19]
 
 ## Provenance & change history
 

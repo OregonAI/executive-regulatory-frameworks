@@ -23,7 +23,7 @@ enacted: 1969
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 2.590 — Expenses for judges when away from state capital. Chapter 2 (Supre
 
 ## Full text
 
-2.590 Expenses for judges when away from state capital. When a judge of the Court of Appeals holds court or performs any other official function away from the state capital, hotel bills and traveling expenses necessarily incurred by the judge in the performance of that duty shall be paid by the state. Such expenses are to be paid upon the certificate of the judge to the truth of an itemized statement of the expenses in the manner provided by law. [1969 c.198 §10] 
+2.590 Expenses for judges when away from state capital. When a judge of the Court of Appeals holds court or performs any other official function away from the state capital, hotel bills and traveling expenses necessarily incurred by the judge in the performance of that duty shall be paid by the state. Such expenses are to be paid upon the certificate of the judge to the truth of an itemized statement of the expenses in the manner provided by law. [1969 c.198 §10]
 
 ## Provenance & change history
 

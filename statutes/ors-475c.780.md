@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 475C.780 — Construction of ORS 475C.770 to 475C.919. Chapter 475C (Chapter
 
 (1) A government medical assistance program or private health insurer to reimburse a person for costs associated with the medical use of marijuana; or
 
-(2) An employer to accommodate the medical use of marijuana in the workplace. [Formerly 475B.794] 
+(2) An employer to accommodate the medical use of marijuana in the workplace. [Formerly 475B.794]
 
 ## Provenance & change history
 

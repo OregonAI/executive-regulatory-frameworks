@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,15 @@ ORS 87.288 — Show cause order; contents; service. Chapter 87 (Statutory Liens)
 
 ## Full text
 
-87.288 Show cause order; contents; service.
+87.288 Show cause order; contents; service. (1) The court shall issue an order directed to the lien debtor and each person having possession or control of the chattel subject to the lien requiring the debtor and each other person to appear for hearing at a time and place fixed by the court to show cause why an order for the foreclosure of the lien claimant’s lien by advertisement and sale should not issue.
 
-(1) The court shall issue an order directed to the lien debtor and each person having possession or control of the chattel subject to the lien requiring the debtor and each other person to appear for hearing at a time and place fixed by the court to show cause why an order for the foreclosure of the lien claimant’s lien by advertisement and sale should not issue.
+(2) The show cause order issued under subsection (1) of this section shall be served in the same manner as a summons is served on the lien debtor and on each other person to whom the order is directed.
 
-(2) The show cause order issued under subsection
+(3) The order shall:
 
-(1) of this section shall be served in the same manner as a summons is served on the lien debtor and on each other person to whom the order is directed.
+(a) State that the lien debtor may file affidavits with the court and may present testimony at the hearing; and
 
-(3) The order shall: (a) State that the lien debtor may file affidavits with the court and may present testimony at the hearing; and (b) State that if the lien debtor fails to appear at the hearing the court may order foreclosure of the lien claimant’s lien by advertisement and sale. [1975 c.648 §30] 
+(b) State that if the lien debtor fails to appear at the hearing the court may order foreclosure of the lien claimant’s lien by advertisement and sale. [1975 c.648 §30]
 
 ## Provenance & change history
 

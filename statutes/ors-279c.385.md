@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,13 +53,15 @@ ORS 279C.385 — Return or retention of bid security. Chapter 279C (Public Contr
 
 ## Full text
 
-279C.385 Return or retention of bid security.
+279C.385 Return or retention of bid security. (1) A contracting agency shall return the bid security of the successful bidder to the bidder after the bidder:
 
-(1) A contracting agency shall return the bid security of the successful bidder to the bidder after the bidder: (a) Executes the public improvement contract; and (b) Delivers a good and sufficient performance bond, a good and sufficient payment bond and any required proof of insurance.
+(a) Executes the public improvement contract; and
+
+(b) Delivers a good and sufficient performance bond, a good and sufficient payment bond and any required proof of insurance.
 
 (2) A bidder who is awarded a contract and who fails promptly and properly to execute the contract and to deliver the performance bond, the payment bond and the proof of insurance, when bonds or insurance are required, shall forfeit the bid security that accompanied the successful bid. The bid security shall be taken and considered as liquidated damages and not as a penalty for failure of the bidder to execute the contract and deliver the bonds and proof of insurance.
 
-(3) The contracting agency may return the bid security of unsuccessful bidders to them when the bids have been opened and the contract has been awarded, and may not retain the bid security after the contract has been duly signed. [2003 c.794 §119; 2005 c.103 §21] 
+(3) The contracting agency may return the bid security of unsuccessful bidders to them when the bids have been opened and the contract has been awarded, and may not retain the bid security after the contract has been duly signed. [2003 c.794 §119; 2005 c.103 §21]
 
 ## Provenance & change history
 

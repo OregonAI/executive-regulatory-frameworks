@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 58.048 — When appearance by attorney not required. Chapter 58 (Professiona
 
 ## Full text
 
-58.048 When appearance by attorney not required. The provisions of ORS 9.320 requiring that a party that is not a natural person appear by attorney in all cases do not apply to a professional corporation incorporated under this chapter or authorized to render professional service or services in this state where the professional corporation is appearing before state administrative agencies. [1993 c.235 §36; 2015 c.7 §5] 
+58.048 When appearance by attorney not required. The provisions of ORS 9.320 requiring that a party that is not a natural person appear by attorney in all cases do not apply to a professional corporation incorporated under this chapter or authorized to render professional service or services in this state where the professional corporation is appearing before state administrative agencies. [1993 c.235 §36; 2015 c.7 §5]
 
 ## Provenance & change history
 

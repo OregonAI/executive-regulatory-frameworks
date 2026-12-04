@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 67.190 — Partner not co-owner of partnership property. Chapter 67 (Partner
 
 ## Full text
 
-67.190 Partner not co-owner of partnership property. A partner is not a co-owner of partnership property and has no interest in partnership property that can be transferred either voluntarily or involuntarily. [1997 c.775 §23] 
+67.190 Partner not co-owner of partnership property. A partner is not a co-owner of partnership property and has no interest in partnership property that can be transferred either voluntarily or involuntarily. [1997 c.775 §23]
 
 ## Provenance & change history
 

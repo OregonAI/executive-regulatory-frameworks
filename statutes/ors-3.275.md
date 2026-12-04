@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 3.275 — Procedure for transfer of jurisdiction over certain family-related
 
 ## Full text
 
-3.275 Procedure for transfer of jurisdiction over certain family-related matters.
+3.275 Procedure for transfer of jurisdiction over certain family-related matters. (1) After making a determination that conditions in the judicial district make it desirable to concentrate jurisdiction over all or part of family and family-related matters in the circuit court, the circuit court by its own order shall exercise jurisdiction over any or all of the matters described in ORS 3.260 (2) on and after July 1 next following entry of the order.
 
-(1) After making a determination that conditions in the judicial district make it desirable to concentrate jurisdiction over all or part of family and family-related matters in the circuit court, the circuit court by its own order shall exercise jurisdiction over any or all of the matters described in ORS 3.260
-
-(2) on and after July 1 next following entry of the order.
-
-(2) Any circuit court that enters an order pursuant to this section shall cause copies of the order to be filed with the Oregon Supreme Court and with the county or justice court whose jurisdiction is affected by the order. [1967 c.534 §5; 1995 c.658 §16] 
+(2) Any circuit court that enters an order pursuant to this section shall cause copies of the order to be filed with the Oregon Supreme Court and with the county or justice court whose jurisdiction is affected by the order. [1967 c.534 §5; 1995 c.658 §16]
 
 ## Provenance & change history
 

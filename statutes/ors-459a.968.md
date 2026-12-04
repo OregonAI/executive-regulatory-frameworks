@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 459A.968 — Application of antitrust laws. Chapter 459A (Chapter 459A), 202
 
 ## Full text
 
-459A.968 Application of antitrust laws. The Legislative Assembly declares that the collaboration of producers through producer responsibility organizations to develop and implement producer responsibility program plans is in the best interests of the public. Therefore, the Legislative Assembly declares its intent that participating in a producer responsibility organization to implement a producer responsibility program plan as required by ORS 459A.860 to 459A.975 shall be exempt from state antitrust laws. The Legislative Assembly further declares its intent to provide immunity for participating in a producer responsibility organization to implement a producer responsibility program plan as required by ORS 459A.860 to 459A.975 from federal antitrust laws. This section does not authorize any person to engage in activities or to conspire to engage in activities that constitute per se violations of state or federal antitrust laws that are not authorized under ORS 459A.860 to 459A.975. [2021 c.681 §42] 
+459A.968 Application of antitrust laws. The Legislative Assembly declares that the collaboration of producers through producer responsibility organizations to develop and implement producer responsibility program plans is in the best interests of the public. Therefore, the Legislative Assembly declares its intent that participating in a producer responsibility organization to implement a producer responsibility program plan as required by ORS 459A.860 to 459A.975 shall be exempt from state antitrust laws. The Legislative Assembly further declares its intent to provide immunity for participating in a producer responsibility organization to implement a producer responsibility program plan as required by ORS 459A.860 to 459A.975 from federal antitrust laws. This section does not authorize any person to engage in activities or to conspire to engage in activities that constitute per se violations of state or federal antitrust laws that are not authorized under ORS 459A.860 to 459A.975. [2021 c.681 §42]
 
 ## Provenance & change history
 

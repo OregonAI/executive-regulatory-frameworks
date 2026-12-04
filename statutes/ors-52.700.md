@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 52.700 — Return on execution; to whom directed; duty of officer to execute
 
 ## Full text
 
-52.700 Return on execution; to whom directed; duty of officer to execute writ. An execution issued by a justice must be made returnable within 30 days from the date thereof, and may be directed to the sheriff of the county, or any constable or marshal or police officer authorized to act as a constable therein, and must be executed by any one of such officers when delivered to the officer. [Amended by 1991 c.67 §8] 
+52.700 Return on execution; to whom directed; duty of officer to execute writ. An execution issued by a justice must be made returnable within 30 days from the date thereof, and may be directed to the sheriff of the county, or any constable or marshal or police officer authorized to act as a constable therein, and must be executed by any one of such officers when delivered to the officer. [Amended by 1991 c.67 §8]
 
 ## Provenance & change history
 

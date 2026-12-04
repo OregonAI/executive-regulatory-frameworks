@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 93.650 — Effect of record or certified transcript in evidence. Chapter 93 
 
 ## Full text
 
-93.650 Effect of record or certified transcript in evidence. The record of a conveyance duly recorded, or a transcript thereof certified by the county clerk in whose office it is recorded may be read in evidence in any court in the state, with the like effect as the original conveyance. However, the effect of such evidence may be rebutted by other competent testimony. 
+93.650 Effect of record or certified transcript in evidence. The record of a conveyance duly recorded, or a transcript thereof certified by the county clerk in whose office it is recorded may be read in evidence in any court in the state, with the like effect as the original conveyance. However, the effect of such evidence may be rebutted by other competent testimony.
 
 ## Provenance & change history
 

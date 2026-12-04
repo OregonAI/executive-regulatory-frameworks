@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 87.826 — Construction. Chapter 87 (Statutory Liens), 2025 Edition.
 
 ## Full text
 
-87.826 Construction. ORS 87.806 to 87.831 shall be so interpreted and construed as to effectuate its general purpose to make uniform the law of those states which enact the Uniform Federal Lien Registration Act. [1967 c.445 §6; 1981 c.852 §6] 
+87.826 Construction. ORS 87.806 to 87.831 shall be so interpreted and construed as to effectuate its general purpose to make uniform the law of those states which enact the Uniform Federal Lien Registration Act. [1967 c.445 §6; 1981 c.852 §6]
 
 ## Provenance & change history
 

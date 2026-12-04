@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 308A.450 — Definitions for ORS 308A.450 to 308A.465. Chapter 308A (Chapter
 
 (4) “Lot” has the meaning given that term in ORS 92.010.
 
-(5) “Parcel” has the meaning given that term in ORS 92.010, as further modified by ORS 215.010. [2007 c.809 §2; 2008 c.45 §6; 2009 c.5 §16; 2009 c.909 §16; 2010 c.82 §16; 2011 c.7 §16; 2012 c.31 §16; 2013 c.377 §16; 2014 c.52 §18] 
+(5) “Parcel” has the meaning given that term in ORS 92.010, as further modified by ORS 215.010. [2007 c.809 §2; 2008 c.45 §6; 2009 c.5 §16; 2009 c.909 §16; 2010 c.82 §16; 2011 c.7 §16; 2012 c.31 §16; 2013 c.377 §16; 2014 c.52 §18]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1955
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 24.150 — Satisfaction of judgment; filing. Chapter 24 (Enforcement and Rec
 
 ## Full text
 
-24.150 Satisfaction of judgment; filing. Satisfaction, either partial or complete, of the original judgment or of a judgment entered thereupon in any other state shall operate to the same extent as satisfaction of the judgment in this state, except as to costs authorized by ORS 24.140. When such judgment in this state has been satisfied, including costs authorized by ORS 24.140, it shall be the responsibility of the judgment creditor to provide an executed satisfaction to this judgment debtor. The judgment debtor may file the satisfaction in the records of the court in which the judgment was originally filed in this state, and may record the satisfaction in every county in this state in which a certified copy of the judgment or a lien record abstract has been recorded. [1955 c.647 §15; 1985 c.343 §7; 1987 c.586 §17] 
+24.150 Satisfaction of judgment; filing. Satisfaction, either partial or complete, of the original judgment or of a judgment entered thereupon in any other state shall operate to the same extent as satisfaction of the judgment in this state, except as to costs authorized by ORS 24.140. When such judgment in this state has been satisfied, including costs authorized by ORS 24.140, it shall be the responsibility of the judgment creditor to provide an executed satisfaction to this judgment debtor. The judgment debtor may file the satisfaction in the records of the court in which the judgment was originally filed in this state, and may record the satisfaction in every county in this state in which a certified copy of the judgment or a lien record abstract has been recorded. [1955 c.647 §15; 1985 c.343 §7; 1987 c.586 §17]
 
 ## Provenance & change history
 

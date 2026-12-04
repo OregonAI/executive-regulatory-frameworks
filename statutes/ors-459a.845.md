@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,9 @@ ORS 459A.845 — Estimate by Department of Environmental Quality of total volume
 
 (2) Permanent collection sites and collection events for the program located within the local solid waste collection infrastructure; and
 
-(3) Collection events promoted and paid for by a stewardship organization. [2013 c.677 §12] Note: See note under 459A.820. 
+(3) Collection events promoted and paid for by a stewardship organization. [2013 c.677 §12]
+
+Note: See note under 459A.820.
 
 ## Provenance & change history
 

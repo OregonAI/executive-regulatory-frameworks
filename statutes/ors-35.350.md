@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 35.350 — Immediate possession of property by public body. Chapter 35 (Emin
 
 ## Full text
 
-35.350 Immediate possession of property by public body. This chapter does not affect the ability of a public body, as defined in ORS 174.109, to take immediate possession of property in an emergency that poses a threat to persons or property. [2005 c.565 §2] 
+35.350 Immediate possession of property by public body. This chapter does not affect the ability of a public body, as defined in ORS 174.109, to take immediate possession of property in an emergency that poses a threat to persons or property. [2005 c.565 §2]
 
 ## Provenance & change history
 

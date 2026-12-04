@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,13 +56,15 @@ ORS 279B.065 — Small procurements. Chapter 279B (Public Contracting - Public P
 
 ## Full text
 
-279B.065 Small procurements.
+279B.065 Small procurements. (1) A contracting agency may award a public contract for goods or services that does not exceed a contract price of $25,000 in any manner the contracting agency deems practical or convenient, including by direct selection or award. A contract awarded under this section may be amended to exceed $25,000 only in accordance with rules adopted under ORS 279A.065.
 
-(1) A contracting agency may award a public contract for goods or services that does not exceed a contract price of $25,000 in any manner the contracting agency deems practical or convenient, including by direct selection or award. A contract awarded under this section may be amended to exceed $25,000 only in accordance with rules adopted under ORS 279A.065.
+(2) A state contracting agency that awards a public contract with a contract price of $10,000 or more using a method permitted under this section shall document in the state contracting agency’s procurement file the actions the state contracting agency takes to:
 
-(2) A state contracting agency that awards a public contract with a contract price of $10,000 or more using a method permitted under this section shall document in the state contracting agency’s procurement file the actions the state contracting agency takes to: (a) Comply with ORS 200.035; and (b) Consider for the procurement businesses or enterprises that the Certification Office for Business Inclusion and Diversity certifies under ORS 200.055.
+(a) Comply with ORS 200.035; and
 
-(3) A contracting agency may not artificially divide or fragment a procurement so as to constitute a small procurement under this section. [2003 c.794 §53; 2005 c.64 §1; 2005 c.103 §8b; 2013 c.66 §1; 2023 c.127 §1] 
+(b) Consider for the procurement businesses or enterprises that the Certification Office for Business Inclusion and Diversity certifies under ORS 200.055.
+
+(3) A contracting agency may not artificially divide or fragment a procurement so as to constitute a small procurement under this section. [2003 c.794 §53; 2005 c.64 §1; 2005 c.103 §8b; 2013 c.66 §1; 2023 c.127 §1]
 
 ## Provenance & change history
 

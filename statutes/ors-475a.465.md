@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 475A.465 — Prohibition against obfuscating mark or label or using mark or 
 
 ## Full text
 
-475A.465 Prohibition against obfuscating mark or label or using mark or label to deceive.
+475A.465 Prohibition against obfuscating mark or label or using mark or label to deceive. (1) A licensee may not use or allow the use of a mark or label on the container of a psilocybin product that is kept for sale if the mark or label does not precisely and clearly indicate the nature of the container’s contents or if the mark or label in any way might deceive a person about the nature, composition, quantity, age or quality of the container’s contents.
 
-(1) A licensee may not use or allow the use of a mark or label on the container of a psilocybin product that is kept for sale if the mark or label does not precisely and clearly indicate the nature of the container’s contents or if the mark or label in any way might deceive a person about the nature, composition, quantity, age or quality of the container’s contents.
-
-(2) The Oregon Health Authority may prohibit a licensee from selling any psilocybin product that in the authority’s judgment is deceptively labeled or contains injurious or adulterated ingredients. [2021 c.1 §60] 
+(2) The Oregon Health Authority may prohibit a licensee from selling any psilocybin product that in the authority’s judgment is deceptively labeled or contains injurious or adulterated ingredients. [2021 c.1 §60]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -73,7 +73,7 @@ ORS 285B.560 — Definitions for ORS 285B.560 to 285B.599. Chapter 285B (Chapter
 
 (5) “Waste water system improvement project” means a project for constructing or improving a system for waste water collection or treatment, including storm drainage systems.
 
-(6) “Water project” means a safe drinking water project or a waste water system improvement project. [Formerly 285.755; 2001 c.883 §36; 2009 c.830 §121] 
+(6) “Water project” means a safe drinking water project or a waste water system improvement project. [Formerly 285.755; 2001 c.883 §36; 2009 c.830 §121]
 
 ## Provenance & change history
 

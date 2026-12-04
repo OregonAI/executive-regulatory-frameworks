@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,27 @@ ORS 1.030 — Seal; form; custody; affixing. Chapter 1 (Courts and Judicial Offi
 
 ## Full text
 
-1.030 Seal; form; custody; affixing.
+1.030 Seal; form; custody; affixing. (1) Each of the following courts, and no other, has a seal:
 
-(1) Each of the following courts, and no other, has a seal: (a) The Supreme Court and the Court of Appeals. (b) Each circuit court and the Oregon Tax Court. (c) Each county court.
+(a) The Supreme Court and the Court of Appeals.
 
-(2) The seals shall have the arms of the state engraved in the center, with the following inscription surrounding the same: (a) For the Supreme Court, “Supreme Court, State of Oregon.” (b) For the Court of Appeals, “Court of Appeals, State of Oregon.” (c) For the circuit court, “Circuit Court, _____ County, State of Oregon,” inserting the name of the particular county. (d) For the Oregon Tax Court, “Oregon Tax Court, State of Oregon.” (e) For the county court, “County Court, _____ County, State of Oregon,” inserting the name of the particular county.
+(b) Each circuit court and the Oregon Tax Court.
 
-(3) The clerk of the court shall keep the seal, and affix it to any process, transcript, certificate or other paper required by statute. [Amended by 1957 c.246 §1; 1961 c.533 §35; 1969 c.198 §16; 1991 c.790 §1; 1995 c.658 §9] 
+(c) Each county court.
+
+(2) The seals shall have the arms of the state engraved in the center, with the following inscription surrounding the same:
+
+(a) For the Supreme Court, “Supreme Court, State of Oregon.”
+
+(b) For the Court of Appeals, “Court of Appeals, State of Oregon.”
+
+(c) For the circuit court, “Circuit Court, _____ County, State of Oregon,” inserting the name of the particular county.
+
+(d) For the Oregon Tax Court, “Oregon Tax Court, State of Oregon.”
+
+(e) For the county court, “County Court, _____ County, State of Oregon,” inserting the name of the particular county.
+
+(3) The clerk of the court shall keep the seal, and affix it to any process, transcript, certificate or other paper required by statute. [Amended by 1957 c.246 §1; 1961 c.533 §35; 1969 c.198 §16; 1991 c.790 §1; 1995 c.658 §9]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,19 @@ ORS 62.468 — Advance for expenses. Chapter 62 (Cooperatives), 2025 Edition.
 
 ## Full text
 
-62.468 Advance for expenses.
+62.468 Advance for expenses. (1) A cooperative may pay for or reimburse the reasonable expenses incurred by a director who is a party to a proceeding in advance of final disposition of the proceeding if:
 
-(1) A cooperative may pay for or reimburse the reasonable expenses incurred by a director who is a party to a proceeding in advance of final disposition of the proceeding if: (a) The director furnishes the cooperative a written affirmation of the director’s good faith belief that the director has met the standard of conduct described in ORS 62.464; and (b) The director furnishes the cooperative a written undertaking, executed personally or on the director’s behalf, to repay the advance if the director is ultimately determined not to have met the standard of conduct.
+(a) The director furnishes the cooperative a written affirmation of the director’s good faith belief that the director has met the standard of conduct described in ORS 62.464; and
+
+(b) The director furnishes the cooperative a written undertaking, executed personally or on the director’s behalf, to repay the advance if the director is ultimately determined not to have met the standard of conduct.
 
 (2) The undertaking required by subsection (1)(b) of this section must be an unlimited general obligation of the director but need not be secured and may be accepted without reference to financial ability to make repayment.
 
-(3) An authorization of payments under this section may be made by provision in the articles of incorporation or bylaws, by a resolution of the members or board of directors or by contract. (4)(a) A cooperative that authorizes payments in accordance with subsection
+(3) An authorization of payments under this section may be made by provision in the articles of incorporation or bylaws, by a resolution of the members or board of directors or by contract.
 
-(3) of this section may not amend or rescind the articles of incorporation, bylaws or resolution that authorizes the payments so as to eliminate or impair a director’s right to payments after an act or omission occurs that subjects the director to a proceeding for which the director seeks payment. (b) Notwithstanding the prohibition set forth in paragraph (a) of this subsection, a cooperative may eliminate or impair a director’s right to payments if at the time the act or omission occurred the cooperative’s articles of incorporation, bylaws or resolution explicitly authorized the cooperative to eliminate or impair the right after an act or omission occurs. [1995 c.195 §18; 2011 c.227 §4] 
+(4)(a) A cooperative that authorizes payments in accordance with subsection (3) of this section may not amend or rescind the articles of incorporation, bylaws or resolution that authorizes the payments so as to eliminate or impair a director’s right to payments after an act or omission occurs that subjects the director to a proceeding for which the director seeks payment.
+
+(b) Notwithstanding the prohibition set forth in paragraph (a) of this subsection, a cooperative may eliminate or impair a director’s right to payments if at the time the act or omission occurred the cooperative’s articles of incorporation, bylaws or resolution explicitly authorized the cooperative to eliminate or impair the right after an act or omission occurs. [1995 c.195 §18; 2011 c.227 §4]
 
 ## Provenance & change history
 

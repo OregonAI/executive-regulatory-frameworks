@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,17 @@ ORS 65.747 — Reinstatement following administrative revocation. Chapter 65 (No
 
 ## Full text
 
-65.747 Reinstatement following administrative revocation.
+65.747 Reinstatement following administrative revocation. (1) A foreign corporation which has had its authority revoked under ORS 65.737 may apply to the Secretary of State for reinstatement within five years from the date of revocation. The application shall:
 
-(1) A foreign corporation which has had its authority revoked under ORS 65.737 may apply to the Secretary of State for reinstatement within five years from the date of revocation. The application shall: (a) State the name of the corporation and the effective date its authority was revoked; and (b) State that the ground or grounds for revocation of authority either did not exist or have been eliminated.
+(a) State the name of the corporation and the effective date its authority was revoked; and
 
-(2) If the Secretary of State determines that the application contains the information required by subsection
+(b) State that the ground or grounds for revocation of authority either did not exist or have been eliminated.
 
-(1) of this section, that the information is correct and that the corporation’s name satisfies the requirements of ORS 65.717, the Secretary of State shall reinstate the authority.
+(2) If the Secretary of State determines that the application contains the information required by subsection (1) of this section, that the information is correct and that the corporation’s name satisfies the requirements of ORS 65.717, the Secretary of State shall reinstate the authority.
 
-(3) When the reinstatement is effective, it relates back to and takes effect as of the effective date of the administrative revocation of authority and the corporation resumes carrying on its business as if the administrative revocation of authority had never occurred. [1989 c.1010 §160a; 1995 c.215 §15] (Judicial Revocation of Authority) 
+(3) When the reinstatement is effective, it relates back to and takes effect as of the effective date of the administrative revocation of authority and the corporation resumes carrying on its business as if the administrative revocation of authority had never occurred. [1989 c.1010 §160a; 1995 c.215 §15]
+
+(Judicial Revocation of Authority)
 
 ## Provenance & change history
 

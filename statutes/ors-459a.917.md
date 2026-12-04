@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 459A.917 — Specifically identified materials. Chapter 459A (Chapter 459A),
 
 ## Full text
 
-459A.917 Specifically identified materials.
+459A.917 Specifically identified materials. (1) The Department of Environmental Quality, in consultation with producer responsibility organizations and the Oregon Recycling System Advisory Council, shall establish and maintain a list of specifically identified materials.
 
-(1) The Department of Environmental Quality, in consultation with producer responsibility organizations and the Oregon Recycling System Advisory Council, shall establish and maintain a list of specifically identified materials.
+(2) In determining whether a covered product is a specifically identified material, the department shall consider criteria that include, but need not be limited to:
 
-(2) In determining whether a covered product is a specifically identified material, the department shall consider criteria that include, but need not be limited to: (a) Whether recycling processing equipment improvements are needed to sort the material and when producer responsibility organizations will fund those improvements; (b) The availability of viable responsible end markets for the material; (c) Economic factors affecting the value of the material; and (d) Whether the inclusion of the covered product in recycling collection programs could cause an increase in costs. [2021 c.681 §23] 
+(a) Whether recycling processing equipment improvements are needed to sort the material and when producer responsibility organizations will fund those improvements;
+
+(b) The availability of viable responsible end markets for the material;
+
+(c) Economic factors affecting the value of the material; and
+
+(d) Whether the inclusion of the covered product in recycling collection programs could cause an increase in costs. [2021 c.681 §23]
 
 ## Provenance & change history
 

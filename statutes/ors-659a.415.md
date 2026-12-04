@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 659A.415 — Liability for damages; physical changes not required. Chapter 6
 
 ## Full text
 
-659A.415 Liability for damages; physical changes not required.
+659A.415 Liability for damages; physical changes not required. (1) Places of public accommodation, and employees of places of public accommodation, are not liable for any damages suffered by a customer, or by any person accompanying a customer, while using an employee toilet facility pursuant to ORS 659A.413 unless the damages are the result of an intentional tort or gross negligence.
 
-(1) Places of public accommodation, and employees of places of public accommodation, are not liable for any damages suffered by a customer, or by any person accompanying a customer, while using an employee toilet facility pursuant to ORS 659A.413 unless the damages are the result of an intentional tort or gross negligence.
+(2) A place of public accommodation is not required to make any physical changes to an employee toilet facility by reason of ORS 659A.413. [2009 c.415 §3]
 
-(2) A place of public accommodation is not required to make any physical changes to an employee toilet facility by reason of ORS 659A.413. [2009 c.415 §3] Note: See note under 659A.411. 
+Note: See note under 659A.411.
 
 ## Provenance & change history
 

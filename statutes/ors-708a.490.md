@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.490 — Joint account; payment to any party to account; payment to othe
 
 ## Full text
 
-708A.490 Joint account; payment to any party to account; payment to others. An insured institution may pay any sums in a joint account, on request, to any party without regard to whether any other party is incapacitated or deceased at the time the party demands payment. An insured institution may not pay the personal representative or heirs of a deceased party unless proofs of death are presented to the insured institution showing that the decedent was the last surviving party or unless no right of survivorship exists under ORS 708A.470. [1997 c.631 §179; 2015 c.244 §60] 
+708A.490 Joint account; payment to any party to account; payment to others. An insured institution may pay any sums in a joint account, on request, to any party without regard to whether any other party is incapacitated or deceased at the time the party demands payment. An insured institution may not pay the personal representative or heirs of a deceased party unless proofs of death are presented to the insured institution showing that the decedent was the last surviving party or unless no right of survivorship exists under ORS 708A.470. [1997 c.631 §179; 2015 c.244 §60]
 
 ## Provenance & change history
 

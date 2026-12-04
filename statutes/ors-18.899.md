@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 18.899 — Sanctions. Chapter 18 (Judgments), 2025 Edition.
 
 ## Full text
 
-18.899 Sanctions. A court may impose sanctions against any person who files a challenge to execution in bad faith. The sanctions a court may impose under this section are a penalty of not more than $100 and responsibility for attorney fees under ORS 20.105. [Formerly 18.518] 
+18.899 Sanctions. A court may impose sanctions against any person who files a challenge to execution in bad faith. The sanctions a court may impose under this section are a penalty of not more than $100 and responsibility for attorney fees under ORS 20.105. [Formerly 18.518]
 
 ## Provenance & change history
 

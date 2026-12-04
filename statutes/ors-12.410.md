@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,9 @@ ORS 12.410 — Definitions for ORS 12.410 to 12.480. Chapter 12 (Limitations of 
 
 (1) “Claim” means a right of action that may be asserted in a civil action or proceeding and includes a right of action created by statute.
 
-(2) “State” means a state, commonwealth, territory or possession of the United States, the District of Columbia, the Commonwealth of Puerto Rico, a foreign country or a political subdivision of any of them. [1987 c.536 §1] Note: 12.410 to 12.480 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 12 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(2) “State” means a state, commonwealth, territory or possession of the United States, the District of Columbia, the Commonwealth of Puerto Rico, a foreign country or a political subdivision of any of them. [1987 c.536 §1]
+
+Note: 12.410 to 12.480 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 12 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

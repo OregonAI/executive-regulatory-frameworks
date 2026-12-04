@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 285B.111 — Purpose of ORS 285B.109 to 285B.119. Chapter 285B (Chapter 285B
 
 ## Full text
 
-285B.111 Purpose of ORS 285B.109 to 285B.119. It is the purpose of ORS 285B.109 to 285B.119 to establish a capital access program under which the State of Oregon will provide public fiscal resources to assist Oregon financial institutions to overcome obstacles and constraints in meeting the full range of economically sound financing needs of Oregon businesses. [Formerly 285B.129] 
+285B.111 Purpose of ORS 285B.109 to 285B.119. It is the purpose of ORS 285B.109 to 285B.119 to establish a capital access program under which the State of Oregon will provide public fiscal resources to assist Oregon financial institutions to overcome obstacles and constraints in meeting the full range of economically sound financing needs of Oregon businesses. [Formerly 285B.129]
 
 ## Provenance & change history
 

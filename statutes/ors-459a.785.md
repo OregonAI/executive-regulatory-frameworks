@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,11 @@ ORS 459A.785 — Effective recycling program; standards for determining. Chapter
 
 (2) Shall require that at least 15 percent of each plastic resin type be recycled statewide in 1992; and
 
-(3) May not establish a required percentage of more than 75 percent before December 31, 1999. [Formerly 468.969] Note: See note under 459A.775. ARCHITECTURAL PAINT STEWARDSHIP PROGRAM 
+(3) May not establish a required percentage of more than 75 percent before December 31, 1999. [Formerly 468.969]
+
+Note: See note under 459A.775.
+
+ARCHITECTURAL PAINT STEWARDSHIP PROGRAM
 
 ## Provenance & change history
 

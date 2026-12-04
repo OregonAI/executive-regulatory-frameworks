@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -80,7 +80,7 @@ ORS 279A.015 — Policy. Chapter 279A (Public Contracting - General Provisions),
 
 (5) Allow impartial and open competition, protecting both the integrity of the public contracting process and the competitive nature of public procurement. In public procurement, as set out in ORS chapter 279B, meaningful competition may be obtained by evaluation of performance factors and other aspects of service and product quality, as well as pricing, in arriving at best value.
 
-(6) Provide a public contracting structure that can take full advantage of evolving procurement methods as they emerge within various industries, while preserving competitive bidding as the standard for public improvement contracts unless otherwise exempted. [2003 c.794 §3] 
+(6) Provide a public contracting structure that can take full advantage of evolving procurement methods as they emerge within various industries, while preserving competitive bidding as the standard for public improvement contracts unless otherwise exempted. [2003 c.794 §3]
 
 ## Provenance & change history
 

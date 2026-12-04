@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 65.711 — Amendment to application for authority. Chapter 65 (Nonprofit Cor
 
 ## Full text
 
-65.711 Amendment to application for authority.
+65.711 Amendment to application for authority. (1) A foreign corporation authorized to transact business in this state shall deliver an amendment to the application for authority to transact business in this state to the Secretary of State for filing if the foreign corporation changes:
 
-(1) A foreign corporation authorized to transact business in this state shall deliver an amendment to the application for authority to transact business in this state to the Secretary of State for filing if the foreign corporation changes: (a) The foreign corporation’s corporate name as shown on the Secretary of State’s records; (b) The period of the foreign corporation’s duration; or (c) The foreign corporation’s designation under ORS 65.707 as a public benefit corporation, mutual benefit corporation or religious corporation.
+(a) The foreign corporation’s corporate name as shown on the Secretary of State’s records;
 
-(2) The amendment to the application for authority to transact business in this state must set forth the corporate name shown on the Secretary of State’s records and the new corporate name, the new period of duration or the new designation as a public benefit corporation, mutual benefit corporation or religious corporation. The corporate name as changed must satisfy the requirements of ORS 65.717. [1989 c.1010 §150; 1993 c.190 §7; 2019 c.174 §100] 
+(b) The period of the foreign corporation’s duration; or
+
+(c) The foreign corporation’s designation under ORS 65.707 as a public benefit corporation, mutual benefit corporation or religious corporation.
+
+(2) The amendment to the application for authority to transact business in this state must set forth the corporate name shown on the Secretary of State’s records and the new corporate name, the new period of duration or the new designation as a public benefit corporation, mutual benefit corporation or religious corporation. The corporate name as changed must satisfy the requirements of ORS 65.717. [1989 c.1010 §150; 1993 c.190 §7; 2019 c.174 §100]
 
 ## Provenance & change history
 

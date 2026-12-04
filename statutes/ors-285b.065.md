@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 285B.065 — Loans in distressed areas exempt from security and collateral r
 
 ## Full text
 
-285B.065 Loans in distressed areas exempt from security and collateral requirements. The Oregon Business Development Department may make loans in distressed areas, as defined by the department, without regard to the requirements for security and collateral under ORS 285B.059 and 285B.062 that are otherwise applicable. [Formerly 285.416; 2009 c.830 §54] 
+285B.065 Loans in distressed areas exempt from security and collateral requirements. The Oregon Business Development Department may make loans in distressed areas, as defined by the department, without regard to the requirements for security and collateral under ORS 285B.059 and 285B.062 that are otherwise applicable. [Formerly 285.416; 2009 c.830 §54]
 
 ## Provenance & change history
 

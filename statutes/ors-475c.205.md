@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,21 +56,21 @@ ORS 475C.205 — Restrictions on delivery or receipt; waiver by commission. Chap
 
 ## Full text
 
-475C.205 Restrictions on delivery or receipt; waiver by commission.
+475C.205 Restrictions on delivery or receipt; waiver by commission. (1) Except as provided in ORS 475C.137 and 475C.850 and rules adopted pursuant to ORS 475C.065, a marijuana producer that holds a license issued under ORS 475C.065, marijuana processor that holds a license issued under ORS 475C.085 or marijuana wholesaler that holds a license issued under ORS 475C.093 may deliver marijuana items only to or on a premises for which a license has been issued under ORS 475C.065, 475C.085, 475C.093 or 475C.097, or to a registry identification cardholder or designated primary caregiver as allowed under ORS 475C.005 to 475C.525.
 
-(1) Except as provided in ORS 475C.137 and 475C.850 and rules adopted pursuant to ORS 475C.065, a marijuana producer that holds a license issued under ORS 475C.065, marijuana processor that holds a license issued under ORS 475C.085 or marijuana wholesaler that holds a license issued under ORS 475C.093 may deliver marijuana items only to or on a premises for which a license has been issued under ORS 475C.065, 475C.085, 475C.093 or 475C.097, or to a registry identification cardholder or designated primary caregiver as allowed under ORS 475C.005 to 475C.525.
+(2) A licensee to which marijuana items may be delivered under subsection (1) of this section may receive marijuana items only from:
 
-(2) A licensee to which marijuana items may be delivered under subsection
+(a) A marijuana producer that holds a license issued under ORS 475C.065, marijuana processor that holds a license issued under ORS 475C.085, marijuana wholesaler that holds a license issued under ORS 475C.093, marijuana retailer that holds a license issued under ORS 475C.097 or a laboratory licensed under ORS 475C.548;
 
-(1) of this section may receive marijuana items only from: (a) A marijuana producer that holds a license issued under ORS 475C.065, marijuana processor that holds a license issued under ORS 475C.085, marijuana wholesaler that holds a license issued under ORS 475C.093, marijuana retailer that holds a license issued under ORS 475C.097 or a laboratory licensed under ORS 475C.548; (b) A researcher of cannabis that holds a certificate issued under ORS 475C.289 and that transfers limited amounts of marijuana, usable marijuana, cannabinoid products, cannabinoid concentrates and cannabinoid extracts in accordance with procedures adopted under ORS 475C.289 (3)(d) and (e); (c) A marijuana grow site registered under ORS 475C.792, marijuana processing site registered under ORS 475C.815, or a medical marijuana dispensary registered under ORS 475C.833, acting in accordance with procedures adopted by the Oregon Liquor and Cannabis Commission under ORS 475C.169; or (d) A marijuana grow site registered under ORS 475C.792, acting in accordance with ORS 475C.800 and any procedures adopted by rule by the commission.
+(b) A researcher of cannabis that holds a certificate issued under ORS 475C.289 and that transfers limited amounts of marijuana, usable marijuana, cannabinoid products, cannabinoid concentrates and cannabinoid extracts in accordance with procedures adopted under ORS 475C.289 (3)(d) and (e);
+
+(c) A marijuana grow site registered under ORS 475C.792, marijuana processing site registered under ORS 475C.815, or a medical marijuana dispensary registered under ORS 475C.833, acting in accordance with procedures adopted by the Oregon Liquor and Cannabis Commission under ORS 475C.169; or
+
+(d) A marijuana grow site registered under ORS 475C.792, acting in accordance with ORS 475C.800 and any procedures adopted by rule by the commission.
 
 (3) Except as provided in ORS 475C.117, the sale of marijuana items by a marijuana retailer that holds a license issued under ORS 475C.097 must be restricted to the premises for which the license has been issued.
 
-(4) The commission may by order waive the requirements of subsections
-
-(1) and
-
-(2) of this section to ensure compliance with ORS 475C.005 to 475C.525 or a rule adopted under ORS 475C.005 to 475C.525. An order issued under this subsection does not constitute a waiver of any other requirement of ORS 475C.005 to 475C.525 or any other rule adopted under ORS 475C.005 to 475C.525. [Formerly 475B.206] 
+(4) The commission may by order waive the requirements of subsections (1) and (2) of this section to ensure compliance with ORS 475C.005 to 475C.525 or a rule adopted under ORS 475C.005 to 475C.525. An order issued under this subsection does not constitute a waiver of any other requirement of ORS 475C.005 to 475C.525 or any other rule adopted under ORS 475C.005 to 475C.525. [Formerly 475B.206]
 
 ## Provenance & change history
 

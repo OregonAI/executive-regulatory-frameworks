@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 285A.615 — Provision of managerial assistance and technical services; duti
 
 ## Full text
 
-285A.615 Provision of managerial assistance and technical services; duties of authority; cooperation with other agencies.
-
-(1) The Oregon Infrastructure Finance Authority shall provide managerial assistance and technical referral services to ports.
+285A.615 Provision of managerial assistance and technical services; duties of authority; cooperation with other agencies. (1) The Oregon Infrastructure Finance Authority shall provide managerial assistance and technical referral services to ports.
 
 (2) The authority shall disseminate such research and technical information as is available to the authority.
 
-(3) The authority shall work cooperatively with existing organizations and agencies that provide research and technical services, including, but not limited to: (a) The Department of State Lands; (b) The State Marine Board; and (c) The Sea Grant College and marine extension services at Oregon State University. [Formerly 285.810; 2007 c.804 §24; 2009 c.830 §33] 
+(3) The authority shall work cooperatively with existing organizations and agencies that provide research and technical services, including, but not limited to:
+
+(a) The Department of State Lands;
+
+(b) The State Marine Board; and
+
+(c) The Sea Grant College and marine extension services at Oregon State University. [Formerly 285.810; 2007 c.804 §24; 2009 c.830 §33]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475A.519 — Duty to notify Oregon Health Authority of conviction of license
 
 ## Full text
 
-475A.519 Duty to notify Oregon Health Authority of conviction of licensee. The county courts, district attorneys and municipal authorities, immediately upon the conviction of a licensee of a violation of ORS 475A.210 to 475A.722, or of a violation of any other law of this state or ordinance of a city or county located in this state an element of which is the possession, delivery or manufacture of a psilocybin product, shall notify the Oregon Health Authority of the conviction. [2021 c.1 §77] 
+475A.519 Duty to notify Oregon Health Authority of conviction of licensee. The county courts, district attorneys and municipal authorities, immediately upon the conviction of a licensee of a violation of ORS 475A.210 to 475A.722, or of a violation of any other law of this state or ordinance of a city or county located in this state an element of which is the possession, delivery or manufacture of a psilocybin product, shall notify the Oregon Health Authority of the conviction. [2021 c.1 §77]
 
 ## Provenance & change history
 

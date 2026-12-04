@@ -23,7 +23,7 @@ enacted: 2020
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 181A.483 — Prohibition on training to use physical force that impedes brea
 
 ## Full text
 
-181A.483 Prohibition on training to use physical force that impedes breathing or circulation; rules. The Board on Public Safety Standards and Training shall adopt rules prohibiting the training of police officers and reserve officers to use physical force that impedes the normal breathing or circulation of the blood of another person by applying pressure on the throat or neck of the other person, except as a defensive maneuver. [2020 s.s.1 c.3 §5] 
+181A.483 Prohibition on training to use physical force that impedes breathing or circulation; rules. The Board on Public Safety Standards and Training shall adopt rules prohibiting the training of police officers and reserve officers to use physical force that impedes the normal breathing or circulation of the blood of another person by applying pressure on the throat or neck of the other person, except as a defensive maneuver. [2020 s.s.1 c.3 §5]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,19 @@ ORS 419A.107 — Review of cases of adjudicated youths. Chapter 419A (Chapter 41
 
 ## Full text
 
-419A.107 Review of cases of adjudicated youths.
+419A.107 Review of cases of adjudicated youths. (1) Subject to the availability of funds, a local citizen review board shall review cases of adjudicated youths in the custody of the Oregon Youth Authority and placed in substitute care. The local citizen review board shall focus on public safety, adjudicated youth accountability and reformation in conducting the reviews.
 
-(1) Subject to the availability of funds, a local citizen review board shall review cases of adjudicated youths in the custody of the Oregon Youth Authority and placed in substitute care. The local citizen review board shall focus on public safety, adjudicated youth accountability and reformation in conducting the reviews.
+(2) The Judicial Department and the Oregon Youth Authority shall enter into an intergovernmental agreement regarding the reviews conducted under subsection (1) of this section. The intergovernmental agreement must outline the:
 
-(2) The Judicial Department and the Oregon Youth Authority shall enter into an intergovernmental agreement regarding the reviews conducted under subsection
+(a) Timing of the reviews;
 
-(1) of this section. The intergovernmental agreement must outline the: (a) Timing of the reviews; (b) Participants to be invited to the reviews; and (c) Process to be followed in conducting the reviews.
+(b) Participants to be invited to the reviews; and
 
-(3) The local citizen review board shall forward findings and recommendations generated at a review under subsection
+(c) Process to be followed in conducting the reviews.
 
-(1) of this section to the court and any other parties designated in the agreement under subsection
+(3) The local citizen review board shall forward findings and recommendations generated at a review under subsection (1) of this section to the court and any other parties designated in the agreement under subsection (2) of this section. The court shall cause the findings and recommendations to become part of the juvenile court file for consideration by the juvenile court judge. [1999 c.187 §1; 2001 c.241 §2; 2021 c.489 §43]
 
-(2) of this section. The court shall cause the findings and recommendations to become part of the juvenile court file for consideration by the juvenile court judge. [1999 c.187 §1; 2001 c.241 §2; 2021 c.489 §43] Note: 419A.107 was added to and made a part of ORS chapter 419A by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+Note: 419A.107 was added to and made a part of ORS chapter 419A by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

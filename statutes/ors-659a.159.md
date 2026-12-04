@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,27 @@ ORS 659A.159 — Purposes for which family leave may be taken. Chapter 659A (Cha
 
 ## Full text
 
-659A.159 Purposes for which family leave may be taken.
+659A.159 Purposes for which family leave may be taken. (1) Family leave under ORS 659A.150 to 659A.186 may be taken by an eligible employee for any of the following purposes:
 
-(1) Family leave under ORS 659A.150 to 659A.186 may be taken by an eligible employee for any of the following purposes: (a) To care for a child of the employee who is suffering from an illness, injury or condition that requires home care or who requires home care due to the closure of the child’s school or child care provider as a result of a public health emergency. (b) To deal with the death of a family member by: (A) Attending the funeral or alternative to a funeral of the family member; (B) Making arrangements necessitated by the death of the family member; or (C) Grieving the death of the family member.
+(a) To care for a child of the employee who is suffering from an illness, injury or condition that requires home care or who requires home care due to the closure of the child’s school or child care provider as a result of a public health emergency.
 
-(2) For purposes of ORS 659A.150 to 659A.186: (a) Leave under subsection (1)(a) of this section may only be taken for a child of the employee who is: (A) Under the age of 18; or (B) Substantially limited by a physical or mental impairment as described in ORS 659A.104. (b) Leave under subsection (1)(b) of this section must be completed within 60 days of the date on which the eligible employee receives notice of the death of a family member. [Formerly 659.476; 2013 c.384 §1; 2021 c.182 §3; 2024 c.20 §8; 2025 c.85 §4] 
+(b) To deal with the death of a family member by:
+
+(A) Attending the funeral or alternative to a funeral of the family member;
+
+(B) Making arrangements necessitated by the death of the family member; or
+
+(C) Grieving the death of the family member.
+
+(2) For purposes of ORS 659A.150 to 659A.186:
+
+(a) Leave under subsection (1)(a) of this section may only be taken for a child of the employee who is:
+
+(A) Under the age of 18; or
+
+(B) Substantially limited by a physical or mental impairment as described in ORS 659A.104.
+
+(b) Leave under subsection (1)(b) of this section must be completed within 60 days of the date on which the eligible employee receives notice of the death of a family member. [Formerly 659.476; 2013 c.384 §1; 2021 c.182 §3; 2024 c.20 §8; 2025 c.85 §4]
 
 ## Provenance & change history
 

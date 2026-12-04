@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,9 +49,7 @@ ORS 431A.895 — Term; meetings; rules; quorum; expenses. Chapter 431A (Chapter 
 
 ## Full text
 
-431A.895 Term; meetings; rules; quorum; expenses.
-
-(1) The term of office of each member of the Prescription Monitoring Program Advisory Commission is four years, but a member serves at the pleasure of the Oregon Health Authority. Before the expiration of the term of a member, the authority shall appoint a successor whose term begins on July 1 next following. A member is eligible for reappointment. If there is a vacancy for any cause, the authority shall make an appointment to become immediately effective.
+431A.895 Term; meetings; rules; quorum; expenses. (1) The term of office of each member of the Prescription Monitoring Program Advisory Commission is four years, but a member serves at the pleasure of the Oregon Health Authority. Before the expiration of the term of a member, the authority shall appoint a successor whose term begins on July 1 next following. A member is eligible for reappointment. If there is a vacancy for any cause, the authority shall make an appointment to become immediately effective.
 
 (2) The commission shall elect one of its members to serve as chairperson.
 
@@ -67,7 +65,7 @@ ORS 431A.895 — Term; meetings; rules; quorum; expenses. Chapter 431A (Chapter 
 
 (8) Members of the commission are not entitled to compensation, but may be reimbursed for actual and necessary travel and other expenses incurred by them in the performance of their official duties in the manner and amounts provided for in ORS 292.495. Claims for expenses incurred in performing functions of the commission shall be paid out of funds appropriated to the authority for that purpose.
 
-(9) All agencies of state government, as defined in ORS 174.111, are directed to assist the commission in the performance of its duties and, to the extent permitted by laws relating to confidentiality, to furnish such information and advice as the members of the commission consider necessary to perform their duties. [Formerly 431.978] 
+(9) All agencies of state government, as defined in ORS 174.111, are directed to assist the commission in the performance of its duties and, to the extent permitted by laws relating to confidentiality, to furnish such information and advice as the members of the commission consider necessary to perform their duties. [Formerly 431.978]
 
 ## Provenance & change history
 

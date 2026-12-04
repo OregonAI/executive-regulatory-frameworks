@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.340 — Title of proceedings by or against county; control of proceedings
 
 ## Full text
 
-30.340 Title of proceedings by or against county; control of proceedings by county court. All actions, suits or proceedings by or against a county shall be in the name of the county, but the county is represented by the county court, which has the power to control the proceeding as if it were plaintiff or defendant, as the case may be. 
+30.340 Title of proceedings by or against county; control of proceedings by county court. All actions, suits or proceedings by or against a county shall be in the name of the county, but the county is represented by the county court, which has the power to control the proceeding as if it were plaintiff or defendant, as the case may be.
 
 ## Provenance & change history
 

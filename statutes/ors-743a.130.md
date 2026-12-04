@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 743A.130 — Proton beam therapy. Chapter 743A (Chapter 743A), 2025 Edition.
 
 ## Full text
 
-743A.130 Proton beam therapy.
+743A.130 Proton beam therapy. (1) A health benefit plan, as defined in ORS 743B.005, that provides coverage of radiation therapy for the treatment of prostate cancer must provide coverage for proton beam therapy for the treatment of prostate cancer on a basis no less favorable than the coverage of radiation therapy including with respect to prior authorization or other utilization review requirements.
 
-(1) A health benefit plan, as defined in ORS 743B.005, that provides coverage of radiation therapy for the treatment of prostate cancer must provide coverage for proton beam therapy for the treatment of prostate cancer on a basis no less favorable than the coverage of radiation therapy including with respect to prior authorization or other utilization review requirements.
+(2) This section is exempt from ORS 743A.001. [2019 c.466 §2; 2021 c.384 §1; 2023 c.106 §1]
 
-(2) This section is exempt from ORS 743A.001. [2019 c.466 §2; 2021 c.384 §1; 2023 c.106 §1] Note: 743A.130 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743A or any series therein. See Preface to Oregon Revised Statutes for further explanation. 
+Note: 743A.130 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743A or any series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

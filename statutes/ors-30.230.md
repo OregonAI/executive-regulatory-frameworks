@@ -23,7 +23,7 @@ enacted: 1979
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.230 — Leave to begin action. Chapter 30 (Actions and Suits in Particula
 
 ## Full text
 
-30.230 Leave to begin action. Before an action can be commenced by a plaintiff other than the state, or the public corporation named in the undertaking or security, leave shall be obtained of the court or judge thereof where the action is triable. Such leave shall be granted upon the production of a certified copy of the undertaking or security, and an affidavit of the plaintiff or some person on behalf of the plaintiff showing the delinquency; but if the matters set forth in the affidavit are such that, if true, the party applying would clearly not be entitled to recover in the action, the leave shall not be granted. If it does not appear from the complaint that leave has been granted, the defendant on motion shall be entitled to judgment of dismissal without prejudice; if it does, the defendant may controvert the allegation, and if the issue be found in favor of the defendant, judgment shall be given accordingly. [Amended by 1979 c.284 §63] 
+30.230 Leave to begin action. Before an action can be commenced by a plaintiff other than the state, or the public corporation named in the undertaking or security, leave shall be obtained of the court or judge thereof where the action is triable. Such leave shall be granted upon the production of a certified copy of the undertaking or security, and an affidavit of the plaintiff or some person on behalf of the plaintiff showing the delinquency; but if the matters set forth in the affidavit are such that, if true, the party applying would clearly not be entitled to recover in the action, the leave shall not be granted. If it does not appear from the complaint that leave has been granted, the defendant on motion shall be entitled to judgment of dismissal without prejudice; if it does, the defendant may controvert the allegation, and if the issue be found in favor of the defendant, judgment shall be given accordingly. [Amended by 1979 c.284 §63]
 
 ## Provenance & change history
 

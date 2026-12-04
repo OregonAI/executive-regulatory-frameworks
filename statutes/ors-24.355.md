@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,21 @@ ORS 24.355 — Applicability to judgments. Chapter 24 (Enforcement and Recogniti
 
 ## Full text
 
-24.355 Applicability to judgments.
+24.355 Applicability to judgments. (1) Except as provided in subsection (2) of this section, ORS 24.350 to 24.400 apply to a foreign-country judgment to the extent that the judgment:
 
-(1) Except as provided in subsection
+(a) Grants or denies recovery of a sum of money; and
 
-(2) of this section, ORS 24.350 to 24.400 apply to a foreign-country judgment to the extent that the judgment: (a) Grants or denies recovery of a sum of money; and (b) Under the law of the foreign country where rendered, is final, conclusive and enforceable.
+(b) Under the law of the foreign country where rendered, is final, conclusive and enforceable.
 
-(2) ORS 24.350 to 24.400 do not apply to a foreign-country judgment, even if the judgment grants or denies recovery of a sum of money, to the extent that the judgment is: (a) A judgment for taxes; (b) A fine or other penalty; or (c) A judgment for divorce, support or maintenance, or other judgment rendered in connection with domestic relations.
+(2) ORS 24.350 to 24.400 do not apply to a foreign-country judgment, even if the judgment grants or denies recovery of a sum of money, to the extent that the judgment is:
 
-(3) A party seeking recognition of a foreign-country judgment has the burden of establishing that ORS 24.350 to 24.400 apply to the foreign-country judgment. [2009 c.48 §2] 
+(a) A judgment for taxes;
+
+(b) A fine or other penalty; or
+
+(c) A judgment for divorce, support or maintenance, or other judgment rendered in connection with domestic relations.
+
+(3) A party seeking recognition of a foreign-country judgment has the burden of establishing that ORS 24.350 to 24.400 apply to the foreign-country judgment. [2009 c.48 §2]
 
 ## Provenance & change history
 

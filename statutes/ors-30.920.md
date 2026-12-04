@@ -23,7 +23,7 @@ enacted: 1979
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,21 @@ ORS 30.920 — When seller or lessor of product liable; effect of liability rule
 
 ## Full text
 
-30.920 When seller or lessor of product liable; effect of liability rule.
+30.920 When seller or lessor of product liable; effect of liability rule. (1) One who sells or leases any product in a defective condition unreasonably dangerous to the user or consumer or to the property of the user or consumer is subject to liability for physical harm or damage to property caused by that condition, if:
 
-(1) One who sells or leases any product in a defective condition unreasonably dangerous to the user or consumer or to the property of the user or consumer is subject to liability for physical harm or damage to property caused by that condition, if: (a) The seller or lessor is engaged in the business of selling or leasing such a product; and (b) The product is expected to and does reach the user or consumer without substantial change in the condition in which it is sold or leased.
+(a) The seller or lessor is engaged in the business of selling or leasing such a product; and
 
-(2) The rule stated in subsection
+(b) The product is expected to and does reach the user or consumer without substantial change in the condition in which it is sold or leased.
 
-(1) of this section shall apply, even though: (a) The seller or lessor has exercised all possible care in the preparation and sale or lease of the product; and (b) The user, consumer or injured party has not purchased or leased the product from or entered into any contractual relations with the seller or lessor.
+(2) The rule stated in subsection (1) of this section shall apply, even though:
 
-(3) It is the intent of the Legislative Assembly that the rule stated in subsections
+(a) The seller or lessor has exercised all possible care in the preparation and sale or lease of the product; and
 
-(1) and
+(b) The user, consumer or injured party has not purchased or leased the product from or entered into any contractual relations with the seller or lessor.
 
-(2) of this section shall be construed in accordance with the Restatement (Second) of Torts sec. 402A, Comments a to m (1965). All references in these comments to sale, sell, selling or seller shall be construed to include lease, leases, leasing and lessor.
+(3) It is the intent of the Legislative Assembly that the rule stated in subsections (1) and (2) of this section shall be construed in accordance with the Restatement (Second) of Torts sec. 402A, Comments a to m (1965). All references in these comments to sale, sell, selling or seller shall be construed to include lease, leases, leasing and lessor.
 
-(4) Nothing in this section shall be construed to limit the rights and liabilities of sellers and lessors under principles of common law negligence or under ORS chapter 72. [1979 c.866 §2] 
+(4) Nothing in this section shall be construed to limit the rights and liabilities of sellers and lessors under principles of common law negligence or under ORS chapter 72. [1979 c.866 §2]
 
 ## Provenance & change history
 

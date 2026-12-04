@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,15 +53,23 @@ ORS 181A.855 — Qualifications for private security professional; rules. Chapte
 
 ## Full text
 
-181A.855 Qualifications for private security professional; rules.
+181A.855 Qualifications for private security professional; rules. (1) An applicant for certification as a private security professional:
 
-(1) An applicant for certification as a private security professional: (a) Must be: (A) At least 18 years of age, if an applicant for certification as an unarmed private security professional; or (B) At least 21 years of age, if an applicant for certification as an armed private security professional; (b) Must have satisfactorily completed training requirements approved by the Board on Public Safety Standards and Training; and (c) Must not be required to register or be registered as a sex offender under ORS 163A.010, 163A.015, 163A.020 or 163A.025.
+(a) Must be:
+
+(A) At least 18 years of age, if an applicant for certification as an unarmed private security professional; or
+
+(B) At least 21 years of age, if an applicant for certification as an armed private security professional;
+
+(b) Must have satisfactorily completed training requirements approved by the Board on Public Safety Standards and Training; and
+
+(c) Must not be required to register or be registered as a sex offender under ORS 163A.010, 163A.015, 163A.020 or 163A.025.
 
 (2) An applicant meets the requirements of subsection (1)(b) of this section if the applicant provides the Department of Public Safety Standards and Training with documentation of military training or experience that the department determines is substantially equivalent to the training required by subsection (1)(b) of this section.
 
 (3) The department, in consultation with the board, shall adopt rules establishing a procedure for recognition of prior law enforcement experience toward completion of the training required under subsection (1)(b) of this section. The rules must identify eligibility requirements for applicants, training that may be substituted with prior experience under the procedure and requirements for demonstrating the knowledge or skills necessary for certification as a private security professional.
 
-(4) The department, in consultation with the board, shall adopt rules specifying those crimes for which a conviction requires the denial or revocation of certification as a private security professional or instructor. [Formerly 181.875; 2025 c.72 §1] 
+(4) The department, in consultation with the board, shall adopt rules specifying those crimes for which a conviction requires the denial or revocation of certification as a private security professional or instructor. [Formerly 181.875; 2025 c.72 §1]
 
 ## Provenance & change history
 

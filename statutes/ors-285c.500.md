@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -64,9 +64,17 @@ ORS 285C.500 — Definitions for ORS 285C.500 to 285C.506. Chapter 285C (Chapter
 
 (4) “Facility” means the land, real property improvements and personal property that are used by a business firm to conduct business operations, and that are the subject of an application for preliminary certification under ORS 285C.503 or annual certification under ORS 285C.506.
 
-(5) “Qualified location” means any area that is: (a) Zoned for industrial use or is within the urban growth boundary of a city that has 15,000 or fewer residents; and (b) Located in a county that, during either of the two years preceding the date an application for preliminary certification is filed under ORS 285C.503, had both: (A) A county unemployment rate that was in the top half of county unemployment rates in this state; and (B) A county per capita personal income that was in the bottom half of county per capita personal incomes in this state.
+(5) “Qualified location” means any area that is:
 
-(6) “Urban growth boundary” means an urban growth boundary contained in a city or county comprehensive plan that has been acknowledged by the Land Conservation and Development Commission pursuant to ORS 197.251 or an urban growth boundary that has been adopted by a metropolitan service district under ORS 268.390 (3). [Formerly 285B.103; 2005 c.94 §17; 2005 c.595 §1] 
+(a) Zoned for industrial use or is within the urban growth boundary of a city that has 15,000 or fewer residents; and
+
+(b) Located in a county that, during either of the two years preceding the date an application for preliminary certification is filed under ORS 285C.503, had both:
+
+(A) A county unemployment rate that was in the top half of county unemployment rates in this state; and
+
+(B) A county per capita personal income that was in the bottom half of county per capita personal incomes in this state.
+
+(6) “Urban growth boundary” means an urban growth boundary contained in a city or county comprehensive plan that has been acknowledged by the Land Conservation and Development Commission pursuant to ORS 197.251 or an urban growth boundary that has been adopted by a metropolitan service district under ORS 268.390 (3). [Formerly 285B.103; 2005 c.94 §17; 2005 c.595 §1]
 
 ## Provenance & change history
 

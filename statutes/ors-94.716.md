@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 94.716 — Lien against two or more lots; release. Chapter 94 (Real Property
 
 ## Full text
 
-94.716 Lien against two or more lots; release. If a lien against two or more lots of the planned community becomes due, whether the lien is perfected before or after establishment of the planned community, the owner of an affected lot may pay the lienholder the portion of the lien attributable to the lot. Upon receipt of payment, the lienholder promptly shall deliver to the owner a release of the lien as to that lot. The amount of the payment shall be proportionate to the ratio which that owner’s common expense liability bears to the common expense liabilities of all owners whose lots are subject to the lien. After payment, the association may not assess or have a lien against that owner’s lot for any portion of the common expense liability representing the lien. This section applies to all liens except a mortgage. [1981 c.782 §45] 
+94.716 Lien against two or more lots; release. If a lien against two or more lots of the planned community becomes due, whether the lien is perfected before or after establishment of the planned community, the owner of an affected lot may pay the lienholder the portion of the lien attributable to the lot. Upon receipt of payment, the lienholder promptly shall deliver to the owner a release of the lien as to that lot. The amount of the payment shall be proportionate to the ratio which that owner’s common expense liability bears to the common expense liabilities of all owners whose lots are subject to the lien. After payment, the association may not assess or have a lien against that owner’s lot for any portion of the common expense liability representing the lien. This section applies to all liens except a mortgage. [1981 c.782 §45]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 73.0311 — Accord and satisfaction. Chapter 73 (Negotiable Instruments), 20
 
 ## Full text
 
-73.0311 Accord and satisfaction. The negotiation of an instrument marked “paid in full,” “payment in full,” “full payment of a claim” or words of similar meaning, or the negotiation of an instrument accompanied by a statement containing such words or words of similar meaning, does not establish an accord and satisfaction that binds the payee or prevents the collection of any remaining amount owed upon the underlying obligation unless the payee personally, or by an officer or employee with actual authority to settle claims, agrees in writing to accept the amount stated in the instrument as full payment of the obligation. [1993 c.545 §40; 1997 c.437 §1] 
+73.0311 Accord and satisfaction. The negotiation of an instrument marked “paid in full,” “payment in full,” “full payment of a claim” or words of similar meaning, or the negotiation of an instrument accompanied by a statement containing such words or words of similar meaning, does not establish an accord and satisfaction that binds the payee or prevents the collection of any remaining amount owed upon the underlying obligation unless the payee personally, or by an officer or employee with actual authority to settle claims, agrees in writing to accept the amount stated in the instrument as full payment of the obligation. [1993 c.545 §40; 1997 c.437 §1]
 
 ## Provenance & change history
 

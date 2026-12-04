@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 285B.123 — Purpose. Chapter 285B (Chapter 285B), 2025 Edition.
 
 ## Full text
 
-285B.123 Purpose.
+285B.123 Purpose. (1) The purpose of the Oregon Small Business Development Act of 1983 is to encourage and assist the development and continued growth of small business in this state.
 
-(1) The purpose of the Oregon Small Business Development Act of 1983 is to encourage and assist the development and continued growth of small business in this state.
-
-(2) As used in the Oregon Small Business Development Act of 1983, “small business” means a business having 100 or fewer employees. [Formerly 285.503; 2007 c.804 §16] 
+(2) As used in the Oregon Small Business Development Act of 1983, “small business” means a business having 100 or fewer employees. [Formerly 285.503; 2007 c.804 §16]
 
 ## Provenance & change history
 

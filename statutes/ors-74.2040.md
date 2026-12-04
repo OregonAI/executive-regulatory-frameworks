@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 74.2040 — Methods of sending and presenting; presentment. Chapter 74 (Bank
 
 ## Full text
 
-74.2040 Methods of sending and presenting; presentment.
+74.2040 Methods of sending and presenting; presentment. (1) A collecting bank shall send items by a reasonably prompt method, taking into consideration relevant instructions, the nature of the item, the number of those items on hand, the cost of collection involved, and the method generally used by it or others to present those items.
 
-(1) A collecting bank shall send items by a reasonably prompt method, taking into consideration relevant instructions, the nature of the item, the number of those items on hand, the cost of collection involved, and the method generally used by it or others to present those items.
+(2) A collecting bank may send:
 
-(2) A collecting bank may send: (a) An item directly to the payor bank; (b) An item to a nonbank payor if authorized by its transferor; and (c) An item other than documentary drafts to a nonbank payor, if authorized by Federal Reserve regulation or operating circular, clearing house rule or the like.
+(a) An item directly to the payor bank;
 
-(3) Presentment may be made by a presenting bank at a place where the payor bank or other payor has requested that presentment be made. [1961 c.726 §74.2040; 1963 c.402 §3; 1993 c.545 §87] 
+(b) An item to a nonbank payor if authorized by its transferor; and
+
+(c) An item other than documentary drafts to a nonbank payor, if authorized by Federal Reserve regulation or operating circular, clearing house rule or the like.
+
+(3) Presentment may be made by a presenting bank at a place where the payor bank or other payor has requested that presentment be made. [1961 c.726 §74.2040; 1963 c.402 §3; 1993 c.545 §87]
 
 ## Provenance & change history
 

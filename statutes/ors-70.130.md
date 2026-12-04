@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 70.130 — Voting rights. Chapter 70 (Limited Partnerships), 2025 Edition.
 
 ## Full text
 
-70.130 Voting rights. Subject to ORS 70.135, the partnership agreement may grant to all or a specified group of the limited partners the right to vote, on a per capita or other basis, upon any matter. [1985 c.677 §19] 
+70.130 Voting rights. Subject to ORS 70.135, the partnership agreement may grant to all or a specified group of the limited partners the right to vote, on a per capita or other basis, upon any matter. [1985 c.677 §19]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -65,11 +65,15 @@ ORS 431A.065 — Oregon Health Authority to adopt rules for trauma system hospit
 
 ## Full text
 
-431A.065 Oregon Health Authority to adopt rules for trauma system hospitals.
+431A.065 Oregon Health Authority to adopt rules for trauma system hospitals. (1) Prior to approval and implementation of area trauma plans submitted to the Oregon Health Authority by area trauma advisory boards, the authority shall adopt rules pursuant to ORS chapter 183 which specify state trauma objectives and standards, hospital categorization criteria and criteria and procedures to be utilized in designating trauma system hospitals.
 
-(1) Prior to approval and implementation of area trauma plans submitted to the Oregon Health Authority by area trauma advisory boards, the authority shall adopt rules pursuant to ORS chapter 183 which specify state trauma objectives and standards, hospital categorization criteria and criteria and procedures to be utilized in designating trauma system hospitals.
+(2) For approved area trauma plans recommending designation of trauma system hospitals, the authority rules shall provide for:
 
-(2) For approved area trauma plans recommending designation of trauma system hospitals, the authority rules shall provide for: (a) The transport of a member of a health maintenance organization, or other managed health care system, as defined by rule, to a hospital that contracts with the health maintenance organization when central medical control determines that the condition of the member permits such transport; and (b) The development and utilization of protocols between designated trauma hospitals and health maintenance organizations, or other managed health care systems, as defined by rule, including notification of admission of a member to a designated trauma hospital within 48 hours of admission, and coordinated discharge planning between a designated trauma hospital and a hospital that contracts with a health maintenance organization to facilitate transfer of the member when the medical condition of the member permits. [Formerly 431.611] Note: 431A.065 is repealed January 1, 2027. See sections 43 and 44, chapter 32, Oregon Laws 2024. 
+(a) The transport of a member of a health maintenance organization, or other managed health care system, as defined by rule, to a hospital that contracts with the health maintenance organization when central medical control determines that the condition of the member permits such transport; and
+
+(b) The development and utilization of protocols between designated trauma hospitals and health maintenance organizations, or other managed health care systems, as defined by rule, including notification of admission of a member to a designated trauma hospital within 48 hours of admission, and coordinated discharge planning between a designated trauma hospital and a hospital that contracts with a health maintenance organization to facilitate transfer of the member when the medical condition of the member permits. [Formerly 431.611]
+
+Note: 431A.065 is repealed January 1, 2027. See sections 43 and 44, chapter 32, Oregon Laws 2024.
 
 ## Provenance & change history
 

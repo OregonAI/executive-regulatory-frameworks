@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 279C.555 — Withholding of retainage. Chapter 279C (Public Contracting - Pu
 
 ## Full text
 
-279C.555 Withholding of retainage. The withholding of retainage by a contractor or subcontractor on public improvement contracts shall be in accordance with ORS 701.420. [2003 c.794 §147; 2013 c.410 §1] 
+279C.555 Withholding of retainage. The withholding of retainage by a contractor or subcontractor on public improvement contracts shall be in accordance with ORS 701.420. [2003 c.794 §147; 2013 c.410 §1]
 
 ## Provenance & change history
 

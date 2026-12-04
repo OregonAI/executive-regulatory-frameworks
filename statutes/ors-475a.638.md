@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 475A.638 — Authority to require preapproval of packaging; fees. Chapter 47
 
 ## Full text
 
-475A.638 Authority to require preapproval of packaging; fees.
+475A.638 Authority to require preapproval of packaging; fees. (1) The Oregon Health Authority may by rule require a licensee to submit packaging intended for a psilocybin product for preapproval by the authority before the licensee may sell or transfer a psilocybin product packaged in the packaging. The authority shall determine whether packaging submitted under this section complies with ORS 475A.634 and any rule adopted under ORS 475A.634.
 
-(1) The Oregon Health Authority may by rule require a licensee to submit packaging intended for a psilocybin product for preapproval by the authority before the licensee may sell or transfer a psilocybin product packaged in the packaging. The authority shall determine whether packaging submitted under this section complies with ORS 475A.634 and any rule adopted under ORS 475A.634.
+(2) The authority may impose a fee for submitting packaging for preapproval under this section that is reasonably calculated to not exceed the cost of administering this section. [2021 c.1 §108]
 
-(2) The authority may impose a fee for submitting packaging for preapproval under this section that is reasonably calculated to not exceed the cost of administering this section. [2021 c.1 §108] Note: As originally enacted by the people, the leadline to ORS 475A.638 read “Authority to require preapproval of packaging.” The leadline was changed by editorial action. 
+Note: As originally enacted by the people, the leadline to ORS 475A.638 read “Authority to require preapproval of packaging.” The leadline was changed by editorial action.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 459A.938 — Fees. Chapter 459A (Chapter 459A), 2025 Edition.
 
 ## Full text
 
-459A.938 Fees.
+459A.938 Fees. (1) The Environmental Quality Commission shall establish the following fees:
 
-(1) The Environmental Quality Commission shall establish the following fees: (a) A fixed, one-time fee for reviewing a producer responsibility program plan submitted under ORS 459A.875. (b)(A) Subject to subparagraph (B) of this paragraph, an annual fee charged to each producer responsibility organization for the purpose of paying the costs to the Department of Environmental Quality of administering, implementing and enforcing the provisions of ORS 459A.860 to 459A.975. (B) The costs to the department for purposes of subparagraph (A) of this paragraph do not include costs to the department for administering, implementing and enforcing ORS 459A.955, 459A.956 and 459A.959.
+(a) A fixed, one-time fee for reviewing a producer responsibility program plan submitted under ORS 459A.875.
 
-(2) The department shall provide notice to a producer responsibility organization no later than September 1 of each year of the annual fee required under subsection (1)(b) of this section for the upcoming calendar year. Fees collected by the department under this section shall be deposited in the State Treasury to the credit of the Producer Responsibility Fund established under ORS 459A.947. [2021 c.681 §31] 
+(b)(A) Subject to subparagraph (B) of this paragraph, an annual fee charged to each producer responsibility organization for the purpose of paying the costs to the Department of Environmental Quality of administering, implementing and enforcing the provisions of ORS 459A.860 to 459A.975.
+
+(B) The costs to the department for purposes of subparagraph (A) of this paragraph do not include costs to the department for administering, implementing and enforcing ORS 459A.955, 459A.956 and 459A.959.
+
+(2) The department shall provide notice to a producer responsibility organization no later than September 1 of each year of the annual fee required under subsection (1)(b) of this section for the upcoming calendar year. Fees collected by the department under this section shall be deposited in the State Treasury to the credit of the Producer Responsibility Fund established under ORS 459A.947. [2021 c.681 §31]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1963
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,33 +54,19 @@ ORS 83.030 — Contents of contract. Chapter 83 (Retail Installment Contracts), 
 
 (2) The amount of the buyer’s down payment, identifying the amounts paid in money and allowed for goods traded in;
 
-(3) The difference between subsections
-
-(1) and
-
-(2) of this section;
+(3) The difference between subsections (1) and (2) of this section;
 
 (4) The aggregate amount, if any, included for insurance, specifying the type or types of insurance and the terms of coverage;
 
 (5) The aggregate amount of official fees;
 
-(6) The principal balance, which is the sum of subsections (3),
-
-(4) and
-
-(5) of this section;
+(6) The principal balance, which is the sum of subsections (3), (4) and (5) of this section;
 
 (7) The dollar amount or rate of the service charge;
 
-(8) The amount of the time balance owed by the buyer to the seller, which is the sum of subsections
+(8) The amount of the time balance owed by the buyer to the seller, which is the sum of subsections (6) and (7) of this section, if subsection (7) is stated in a dollar amount; and
 
-(6) and
-
-(7) of this section, if subsection
-
-(7) is stated in a dollar amount; and
-
-(9) The maximum number of installment payments required, the amount of each installment and the due date of each payment necessary to pay such balance. However, if installment payments other than the final payment are stated as a series of equal scheduled amounts and if the amount of the final installment payment does not substantially exceed the scheduled amount of each preceding installment payment, the maximum number of payments and the amount and due date of each payment need not be separately stated and the amount of the scheduled final installment payment may be stated as the remaining unpaid balance. The due date of the first installment payment may be fixed by a day or date or may be fixed by reference to the date of the contract or to the time of delivery or installation. [1963 c.489 §4] 
+(9) The maximum number of installment payments required, the amount of each installment and the due date of each payment necessary to pay such balance. However, if installment payments other than the final payment are stated as a series of equal scheduled amounts and if the amount of the final installment payment does not substantially exceed the scheduled amount of each preceding installment payment, the maximum number of payments and the amount and due date of each payment need not be separately stated and the amount of the scheduled final installment payment may be stated as the remaining unpaid balance. The due date of the first installment payment may be fixed by a day or date or may be fixed by reference to the date of the contract or to the time of delivery or installation. [1963 c.489 §4]
 
 ## Provenance & change history
 

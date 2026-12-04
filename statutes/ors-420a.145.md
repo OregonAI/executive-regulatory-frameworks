@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,15 +50,19 @@ ORS 420A.145 — Regional youth accountability camps. Chapter 420A (Chapter 420A
 
 ## Full text
 
-420A.145 Regional youth accountability camps.
+420A.145 Regional youth accountability camps. (1) The Oregon Youth Authority may establish up to eight regional youth accountability camps.
 
-(1) The Oregon Youth Authority may establish up to eight regional youth accountability camps.
+(2) A regional youth accountability camp shall:
 
-(2) A regional youth accountability camp shall: (a) Be based on a military basic training model that includes discipline, physical work, physical exercise and military drill; (b) Provide for cognitive restructuring in conformance with generally accepted rehabilitative standards; and (c) Include a drug and alcohol treatment component that meets the standards promulgated by the Oregon Health Authority pursuant to ORS 430.357.
+(a) Be based on a military basic training model that includes discipline, physical work, physical exercise and military drill;
+
+(b) Provide for cognitive restructuring in conformance with generally accepted rehabilitative standards; and
+
+(c) Include a drug and alcohol treatment component that meets the standards promulgated by the Oregon Health Authority pursuant to ORS 430.357.
 
 (3) The youth authority may contract with all of the governing bodies of the counties in a region to administer cooperatively a regional youth accountability camp subject to the provisions of ORS 420.011, 420.081, 420A.108 and 420A.111 (5).
 
-(4) The youth authority may contract with any private agency to administer a regional youth accountability camp subject to the provisions of ORS 420A.108 and 420A.111 (5). [1995 c.422 §23; 2005 c.271 §5; 2009 c.595 §378] 
+(4) The youth authority may contract with any private agency to administer a regional youth accountability camp subject to the provisions of ORS 420A.108 and 420A.111 (5). [1995 c.422 §23; 2005 c.271 §5; 2009 c.595 §378]
 
 ## Provenance & change history
 

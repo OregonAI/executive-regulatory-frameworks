@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 18.884 — Levying on intangible personal property. Chapter 18 (Judgments), 
 
 ## Full text
 
-18.884 Levying on intangible personal property.
-
-(1) A sheriff shall file a notice of levy on intangible property with the court upon receiving the instructions directing the sale of intangible personal property unless the sheriff is provided with an order entered under subsection
-
-(3) of this section. The notice shall identify the nature of the property to be sold.
+18.884 Levying on intangible personal property. (1) A sheriff shall file a notice of levy on intangible property with the court upon receiving the instructions directing the sale of intangible personal property unless the sheriff is provided with an order entered under subsection (3) of this section. The notice shall identify the nature of the property to be sold.
 
 (2) A judgment creditor may seek an ex parte order from the court for the purpose of determining whether property to be levied on is tangible or intangible.
 
-(3) A judgment creditor may seek an ex parte order from the court directing the manner in which intangible personal property may be secured by the sheriff. The court shall approve the order if the proposed manner of securing the property is reasonable under the circumstances. The judgment creditor must attach a copy of the order to instructions provided to the sheriff under ORS 18.875. The sheriff shall file a notice of levy with the court upon securing the property in the manner directed by the order. [2005 c.542 §11; 2007 c.166 §14] 
+(3) A judgment creditor may seek an ex parte order from the court directing the manner in which intangible personal property may be secured by the sheriff. The court shall approve the order if the proposed manner of securing the property is reasonable under the circumstances. The judgment creditor must attach a copy of the order to instructions provided to the sheriff under ORS 18.875. The sheriff shall file a notice of levy with the court upon securing the property in the manner directed by the order. [2005 c.542 §11; 2007 c.166 §14]
 
 ## Provenance & change history
 

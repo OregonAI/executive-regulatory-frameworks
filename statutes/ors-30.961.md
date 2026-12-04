@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,35 @@ ORS 30.961 — Actions against sellers of food for food-related condition. Chapt
 
 ## Full text
 
-30.961 Actions against sellers of food for food-related condition.
+30.961 Actions against sellers of food for food-related condition. (1) As used in this section:
 
-(1) As used in this section: (a) “Food” has the meaning given that term in 21 U.S.C. 321, as in effect on January 1, 2006. (b) “Food-related condition” means: (A) Weight gain; (B) Obesity; (C) A health condition associated with weight gain or obesity; or (D) A generally recognized health condition alleged to be caused by, or alleged to likely result from, long-term consumption of food rather than a single instance of consumption of food.
+(a) “Food” has the meaning given that term in 21 U.S.C. 321, as in effect on January 1, 2006.
+
+(b) “Food-related condition” means:
+
+(A) Weight gain;
+
+(B) Obesity;
+
+(C) A health condition associated with weight gain or obesity; or
+
+(D) A generally recognized health condition alleged to be caused by, or alleged to likely result from, long-term consumption of food rather than a single instance of consumption of food.
 
 (2) A person may not maintain an action for a claim of injury or death caused by a food-related condition against a person involved in the selling of food, as described in ORS 616.210.
 
-(3) This section does not apply to a claim that includes as an element of the cause of action that a food-related condition was caused by: (a) Adulterated food, as described in ORS 616.235; (b) Reliance on information about food that has been misbranded, as described in ORS 616.250; (c) Violation of a provision of the Federal Food, Drug, and Cosmetic Act, 21 U.S.C. 301 et seq., as in effect on January 1, 2006, prohibiting adulterated or misbranded food; or (d) Knowing and willful violation of any other state or federal law related to the manufacturing, marketing, distribution, advertisement, labeling or sale of food.
+(3) This section does not apply to a claim that includes as an element of the cause of action that a food-related condition was caused by:
+
+(a) Adulterated food, as described in ORS 616.235;
+
+(b) Reliance on information about food that has been misbranded, as described in ORS 616.250;
+
+(c) Violation of a provision of the Federal Food, Drug, and Cosmetic Act, 21 U.S.C. 301 et seq., as in effect on January 1, 2006, prohibiting adulterated or misbranded food; or
+
+(d) Knowing and willful violation of any other state or federal law related to the manufacturing, marketing, distribution, advertisement, labeling or sale of food.
 
 (4) A violation of law is knowing and willful for the purposes of subsection (3)(d) of this section if the person engaged in the conduct that constituted the violation with the intent to deceive or injure or with actual knowledge that the conduct was deceptive or injurious.
 
-(5) This section does not create any claim, right of action or civil liability. This section does not affect any government agency’s statutory authority to enforce laws relating to adulteration or misbranding of food. [2005 c.658 §1] 
+(5) This section does not create any claim, right of action or civil liability. This section does not affect any government agency’s statutory authority to enforce laws relating to adulteration or misbranding of food. [2005 c.658 §1]
 
 ## Provenance & change history
 

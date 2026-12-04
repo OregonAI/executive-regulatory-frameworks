@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 475C.281 — Right of employees to organize. Chapter 475C (Chapter 475C), 20
 
 ## Full text
 
-475C.281 Right of employees to organize.
+475C.281 Right of employees to organize. (1) An employee of a licensee has the right to form, join and participate in the activities of a labor organization of the employee’s own choosing for the purpose of securing representation and collective bargaining for matters concerning employment relations with the licensee.
 
-(1) An employee of a licensee has the right to form, join and participate in the activities of a labor organization of the employee’s own choosing for the purpose of securing representation and collective bargaining for matters concerning employment relations with the licensee.
-
-(2) For purposes of this section, the provisions of ORS chapters 661 to 663 apply to relations between employees of licensees and employers that are licensees in the same manner that those provisions apply to other employment relations. [Formerly 475B.276] 
+(2) For purposes of this section, the provisions of ORS chapters 661 to 663 apply to relations between employees of licensees and employers that are licensees in the same manner that those provisions apply to other employment relations. [Formerly 475B.276]
 
 ## Provenance & change history
 

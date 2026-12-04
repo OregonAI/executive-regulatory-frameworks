@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 87.470 — Contents of notice of claim of lien. Chapter 87 (Statutory Liens)
 
 (3) A statement that the amount claimed is a true and bona fide existing debt as of the date of the filing of the notice of claim of lien; and
 
-(4) The date on which payment was due to the attorney for professional services to the client. [1975 c.648 §64 (enacted in lieu of 87.495); 2003 c.576 §189] 
+(4) The date on which payment was due to the attorney for professional services to the client. [1975 c.648 §64 (enacted in lieu of 87.495); 2003 c.576 §189]
 
 ## Provenance & change history
 

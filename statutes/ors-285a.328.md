@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,11 @@ ORS 285A.328 — Specific corporation authorized to maintain foreign trade zone.
 
 ## Full text
 
-285A.328 Specific corporation authorized to maintain foreign trade zone. Klamath International Trade & Transportation Services (KITTS), an Oregon corporation, is authorized by ORS 285A.325 and 285A.328 to establish, operate and maintain a foreign trade zone in this state. [1997 c.499 §2] Note: 285A.328 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 285A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. ASSISTANCE TO SMALL BUSINESSES 
+285A.328 Specific corporation authorized to maintain foreign trade zone. Klamath International Trade & Transportation Services (KITTS), an Oregon corporation, is authorized by ORS 285A.325 and 285A.328 to establish, operate and maintain a foreign trade zone in this state. [1997 c.499 §2]
+
+Note: 285A.328 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 285A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
+
+ASSISTANCE TO SMALL BUSINESSES
 
 ## Provenance & change history
 

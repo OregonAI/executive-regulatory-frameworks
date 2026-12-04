@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,7 @@ ORS 659A.109 — Discrimination against individual for using procedures in ORS 6
 
 ## Full text
 
-659A.109 Discrimination against individual for using procedures in ORS 659A.103 to 659A.145 prohibited. It is an unlawful employment practice for an employer to discriminate against an individual with respect to hire or tenure or any term or condition of employment because the individual has applied for benefits or invoked or used the procedures provided for in ORS 659A.103 to 659A.145 or has given testimony under the provisions of ORS 659A.103 to 659A.145. [Formerly 659.410; 2009 c.508 §5] 
+659A.109 Discrimination against individual for using procedures in ORS 659A.103 to 659A.145 prohibited. It is an unlawful employment practice for an employer to discriminate against an individual with respect to hire or tenure or any term or condition of employment because the individual has applied for benefits or invoked or used the procedures provided for in ORS 659A.103 to 659A.145 or has given testimony under the provisions of ORS 659A.103 to 659A.145. [Formerly 659.410; 2009 c.508 §5]
 
 ## Provenance & change history
 

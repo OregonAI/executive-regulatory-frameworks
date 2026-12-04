@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -73,7 +73,15 @@ ORS 86A.236 — Prohibited activities. Chapter 86A (Mortgage Lending), 2025 Edit
 
 (11) Fail to comply with a provision of ORS 86A.200 to 86A.239, a rule adopted by the Director of the Department of Consumer and Business Services or state or federal laws, rules or regulations that apply to a business that is subject to regulation under ORS 86A.200 to 86A.239;
 
-(12) Fail to conduct business as a mortgage loan originator in compliance with the provisions of: (a) The Truth in Lending Act, 15 U.S.C. 1601 et seq. and Regulation Z, 12 C.F.R. part 226, as in effect on October 1, 2009; (b) The Real Estate Settlement Procedures Act, 12 U.S.C. 2601 et seq. and Regulation X, 24 C.F.R. part 3500, as in effect on January 1, 2010; (c) The Equal Credit Opportunity Act, 15 U.S.C. 1691 et seq. and Regulation B, 12 C.F.R. 202.9, 202.11, 202.12 and 202.14, as in effect on July 30, 2009; or (d) 12 U.S.C. 5101 et seq. and regulations adopted under 12 U.S.C. 5101 et seq.;
+(12) Fail to conduct business as a mortgage loan originator in compliance with the provisions of:
+
+(a) The Truth in Lending Act, 15 U.S.C. 1601 et seq. and Regulation Z, 12 C.F.R. part 226, as in effect on October 1, 2009;
+
+(b) The Real Estate Settlement Procedures Act, 12 U.S.C. 2601 et seq. and Regulation X, 24 C.F.R. part 3500, as in effect on January 1, 2010;
+
+(c) The Equal Credit Opportunity Act, 15 U.S.C. 1691 et seq. and Regulation B, 12 C.F.R. 202.9, 202.11, 202.12 and 202.14, as in effect on July 30, 2009; or
+
+(d) 12 U.S.C. 5101 et seq. and regulations adopted under 12 U.S.C. 5101 et seq.;
 
 (13) Make, negligently or intentionally, a false or deceptive statement or representation in any manner concerning the rates, points or other financing terms or conditions for a residential mortgage loan;
 
@@ -85,7 +93,7 @@ ORS 86A.236 — Prohibited activities. Chapter 86A (Mortgage Lending), 2025 Edit
 
 (17) Cause or require a borrower to obtain property insurance in an amount that exceeds the replacement cost of the property subject to the residential mortgage loan; or
 
-(18) Fail to account truthfully for moneys that belong to a party to a residential mortgage loan transaction. [2009 c.863 §12] 
+(18) Fail to account truthfully for moneys that belong to a party to a residential mortgage loan transaction. [2009 c.863 §12]
 
 ## Provenance & change history
 

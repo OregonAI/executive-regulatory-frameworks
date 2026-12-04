@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -57,9 +57,13 @@ ORS 285C.350 — Definitions for ORS 285C.350 to 285C.370. Chapter 285C (Chapter
 
 (1) “Applicant” means the city, county or group of counties applying for designation of territory as a rural renewable energy development zone.
 
-(2) “Renewable energy” means electricity that is generated through use of a renewable energy resource, as defined in ORS 469B.130, or a liquid, gaseous or solid fuel for commercial sale or distribution that is one of the following: (a) A biofuel, such as biodiesel or ethanol, as those terms are defined in ORS 646.905, that is derived from an organic source. As used in this paragraph, “biofuel” includes, but is not limited to, raw biomass harvested for biofuel or suitable by-products, residue from agriculture, forestry or other industries and residue from commercial or municipal waste collection. (b) A fuel additive that has been verified under the United States Environmental Protection Agency’s Environmental Technology Verification Program or the California Air Resources Board verification program and is composed of at least 90 percent renewable materials.
+(2) “Renewable energy” means electricity that is generated through use of a renewable energy resource, as defined in ORS 469B.130, or a liquid, gaseous or solid fuel for commercial sale or distribution that is one of the following:
 
-(3) “Rural area” means an area in the state that is not within the urban growth boundary of a city with a population of 30,000 or more. [2003 c.662 §69; 2005 c.94 §12; 2007 c.739 §9] 
+(a) A biofuel, such as biodiesel or ethanol, as those terms are defined in ORS 646.905, that is derived from an organic source. As used in this paragraph, “biofuel” includes, but is not limited to, raw biomass harvested for biofuel or suitable by-products, residue from agriculture, forestry or other industries and residue from commercial or municipal waste collection.
+
+(b) A fuel additive that has been verified under the United States Environmental Protection Agency’s Environmental Technology Verification Program or the California Air Resources Board verification program and is composed of at least 90 percent renewable materials.
+
+(3) “Rural area” means an area in the state that is not within the urban growth boundary of a city with a population of 30,000 or more. [2003 c.662 §69; 2005 c.94 §12; 2007 c.739 §9]
 
 ## Provenance & change history
 

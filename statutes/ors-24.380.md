@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 24.380 — Stay of proceedings pending appeal of foreign-country judgment. C
 
 ## Full text
 
-24.380 Stay of proceedings pending appeal of foreign-country judgment. If a party establishes that an appeal from a foreign-country judgment is pending or that an appeal will be taken, the court may stay any proceedings with regard to the foreign-country judgment until the appeal is concluded, the time for appeal expires or the appellant has had sufficient time to prosecute the appeal and has failed to do so. [2009 c.48 §7] 
+24.380 Stay of proceedings pending appeal of foreign-country judgment. If a party establishes that an appeal from a foreign-country judgment is pending or that an appeal will be taken, the court may stay any proceedings with regard to the foreign-country judgment until the appeal is concluded, the time for appeal expires or the appellant has had sufficient time to prosecute the appeal and has failed to do so. [2009 c.48 §7]
 
 ## Provenance & change history
 

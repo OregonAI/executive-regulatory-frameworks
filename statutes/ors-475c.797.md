@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,11 @@ ORS 475C.797 — Delegation of duty to submit production data; rules. Chapter 47
 
 ## Full text
 
-475C.797 Delegation of duty to submit production data; rules.
+475C.797 Delegation of duty to submit production data; rules. (1) Notwithstanding ORS 475C.795 (2), a person designated to produce marijuana by a registry identification cardholder may delegate the person’s duty to submit to the Oregon Health Authority the information described in ORS 475C.795 to another person designated to produce marijuana by a registry identification cardholder if the marijuana grow sites for which the persons are required to submit the information are located at the same address.
 
-(1) Notwithstanding ORS 475C.795 (2), a person designated to produce marijuana by a registry identification cardholder may delegate the person’s duty to submit to the Oregon Health Authority the information described in ORS 475C.795 to another person designated to produce marijuana by a registry identification cardholder if the marijuana grow sites for which the persons are required to submit the information are located at the same address.
+(2) A person to whom the duty described in subsection (1) of this section is delegated must inform the authority of the delegation in a form and manner prescribed by the authority.
 
-(2) A person to whom the duty described in subsection
-
-(1) of this section is delegated must inform the authority of the delegation in a form and manner prescribed by the authority.
-
-(3) In adopting rules prescribing the form and manner in which information is submitted to the authority under ORS 475C.795, the authority shall adopt rules that lessen the administrative burden on persons to whom the duty described in subsection
-
-(1) of this section is delegated. [Formerly 475B.819] 
+(3) In adopting rules prescribing the form and manner in which information is submitted to the authority under ORS 475C.795, the authority shall adopt rules that lessen the administrative burden on persons to whom the duty described in subsection (1) of this section is delegated. [Formerly 475B.819]
 
 ## Provenance & change history
 

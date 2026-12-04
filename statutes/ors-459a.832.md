@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,25 @@ ORS 459A.832 — Approval or denial of new or updated plans for architectural pa
 
 ## Full text
 
-459A.832 Approval or denial of new or updated plans for architectural paint stewardship programs.
-
-(1) The Director of the Department of Environmental Quality shall approve, deny or request additional information on a new or updated plan or a plan amendment no later than 60 days after the date the director receives the plan or amendment from the stewardship organization.
+459A.832 Approval or denial of new or updated plans for architectural paint stewardship programs. (1) The Director of the Department of Environmental Quality shall approve, deny or request additional information on a new or updated plan or a plan amendment no later than 60 days after the date the director receives the plan or amendment from the stewardship organization.
 
 (2) If the director rejects, or requests additional information for, the new plan, updated plan or amendment, the director must provide the stewardship organization with the reasons in writing. The stewardship organization shall have 60 days from the date that the rejection or request for additional information is received to submit to the director any additional information necessary for the approval of the new plan, updated plan or amendment.
 
-(3) The director’s rejection of, or request for additional information for, an updated plan or amendment submitted under this section does not relieve the stewardship organization from continuing to implement the architectural paint stewardship program in compliance with the approved plan pending a final action by the director on the updated plan or amendment. (4)(a) Beginning no later than two months after a new plan, updated plan or amended plan is approved under this section, a stewardship organization must implement an architectural paint stewardship program as described in the new, updated or amended plan. (b) A stewardship organization may enter into contracts with local governments as defined in ORS 174.116, a collection service franchise holder under ORS 459A.085 or any person who provides collection service as defined in ORS 459.005
+(3) The director’s rejection of, or request for additional information for, an updated plan or amendment submitted under this section does not relieve the stewardship organization from continuing to implement the architectural paint stewardship program in compliance with the approved plan pending a final action by the director on the updated plan or amendment.
 
-(3) in order to implement a program under this subsection. In negotiating a contract with a local government, collection service franchise holder or person who provides collection service, terms of the contract may include, but are not limited to: (A) The coverage of costs for accepting post-consumer architectural paint and paint containers into the program through permanent collection sites and collection events; (B) The processing of post-consumer architectural paint at the permanent collection site; or (C) The transportation, recovery and disposal of post-consumer architectural paint.
+(4)(a) Beginning no later than two months after a new plan, updated plan or amended plan is approved under this section, a stewardship organization must implement an architectural paint stewardship program as described in the new, updated or amended plan.
 
-(5) Nothing in this section shall be construed to limit the power of a local government, a collection service franchise holder, or any person authorized by a local government to provide collection service, to offer premium service. [2013 c.677 §6] Note: See note under 459A.820. 
+(b) A stewardship organization may enter into contracts with local governments as defined in ORS 174.116, a collection service franchise holder under ORS 459A.085 or any person who provides collection service as defined in ORS 459.005 (3) in order to implement a program under this subsection. In negotiating a contract with a local government, collection service franchise holder or person who provides collection service, terms of the contract may include, but are not limited to:
+
+(A) The coverage of costs for accepting post-consumer architectural paint and paint containers into the program through permanent collection sites and collection events;
+
+(B) The processing of post-consumer architectural paint at the permanent collection site; or
+
+(C) The transportation, recovery and disposal of post-consumer architectural paint.
+
+(5) Nothing in this section shall be construed to limit the power of a local government, a collection service franchise holder, or any person authorized by a local government to provide collection service, to offer premium service. [2013 c.677 §6]
+
+Note: See note under 459A.820.
 
 ## Provenance & change history
 

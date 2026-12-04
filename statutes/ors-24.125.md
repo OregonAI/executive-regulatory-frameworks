@@ -23,7 +23,7 @@ enacted: 1979
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 24.125 — Notice of filing of judgment; delay in enforcement. Chapter 24 (E
 
 ## Full text
 
-24.125 Notice of filing of judgment; delay in enforcement.
-
-(1) At the time of the filing of the foreign judgment, the judgment creditor or the creditor’s lawyer shall make and file with the clerk of the court an affidavit or declaration under penalty of perjury in the form required by ORCP 1 E setting forth the names and last-known post-office addresses of the judgment debtor and the judgment creditor, together with the information required to be contained in a judgment under ORS 18.042.
+24.125 Notice of filing of judgment; delay in enforcement. (1) At the time of the filing of the foreign judgment, the judgment creditor or the creditor’s lawyer shall make and file with the clerk of the court an affidavit or declaration under penalty of perjury in the form required by ORCP 1 E setting forth the names and last-known post-office addresses of the judgment debtor and the judgment creditor, together with the information required to be contained in a judgment under ORS 18.042.
 
 (2) Promptly after filing the foreign judgment and the affidavit or declaration, the judgment creditor must mail notice of the filing of the foreign judgment to the judgment debtor. The notice shall include the name and post-office address of the judgment creditor and the judgment creditor’s lawyer, if any, in this state. The judgment creditor must file with the court proof of mailing the notice.
 
-(3) No execution or other process for enforcement of a foreign judgment filed pursuant to ORS 24.105 to 24.125, 24.135 and 24.155 to 24.175, except a judgment, decree or order of a court of the United States, shall issue until five days after the date the judgment and affidavit or declaration required in subsection
-
-(1) of this section are filed. [1979 c.577 §3; 1985 c.343 §6; 1987 c.873 §25; 1989 c.768 §8; 1997 c.872 §7; 2003 c.576 §168; 2025 c.256 §12] 
+(3) No execution or other process for enforcement of a foreign judgment filed pursuant to ORS 24.105 to 24.125, 24.135 and 24.155 to 24.175, except a judgment, decree or order of a court of the United States, shall issue until five days after the date the judgment and affidavit or declaration required in subsection (1) of this section are filed. [1979 c.577 §3; 1985 c.343 §6; 1987 c.873 §25; 1989 c.768 §8; 1997 c.872 §7; 2003 c.576 §168; 2025 c.256 §12]
 
 ## Provenance & change history
 

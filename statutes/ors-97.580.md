@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 97.580 — Divestiture of spouse’s right of interment. Chapter 97 (Rights 
 
 ## Full text
 
-97.580 Divestiture of spouse’s right of interment. No conveyance or other action of the owner without the written consent or joinder of the spouse of the owner divests the spouse of the vested right of interment, except that a judgment of divorce between them terminates the right unless otherwise provided in the judgment. [Amended by 2003 c.576 §357] 
+97.580 Divestiture of spouse’s right of interment. No conveyance or other action of the owner without the written consent or joinder of the spouse of the owner divests the spouse of the vested right of interment, except that a judgment of divorce between them terminates the right unless otherwise provided in the judgment. [Amended by 2003 c.576 §357]
 
 ## Provenance & change history
 

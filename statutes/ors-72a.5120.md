@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,15 @@ ORS 72A.5120 — Lessee’s duties as to rightfully rejected goods. Chapter 72A 
 
 ## Full text
 
-72A.5120 Lessee’s duties as to rightfully rejected goods.
+72A.5120 Lessee’s duties as to rightfully rejected goods. (1) Except as otherwise provided in ORS 72A.5110 with respect to goods that threaten to decline in value speedily and subject to any security interest of a lessee under ORS 72A.5080:
 
-(1) Except as otherwise provided in ORS 72A.5110 with respect to goods that threaten to decline in value speedily and subject to any security interest of a lessee under ORS 72A.5080: (a) The lessee, after rejection of goods in the lessee’s possession, shall hold them with reasonable care at the lessor’s or the supplier’s disposition for a reasonable time after the lessee’s seasonable notification of rejection; and (b) If the lessor or the supplier gives no instructions within a reasonable time after notification of rejection, the lessee may store the rejected goods for the lessor’s or the supplier’s account or ship them to the lessor or the supplier or dispose of them for the lessor’s or the supplier’s account with reimbursement in the manner provided in ORS 72A.5110.
+(a) The lessee, after rejection of goods in the lessee’s possession, shall hold them with reasonable care at the lessor’s or the supplier’s disposition for a reasonable time after the lessee’s seasonable notification of rejection; and
 
-(2) If the lessee complies with subsection
+(b) If the lessor or the supplier gives no instructions within a reasonable time after notification of rejection, the lessee may store the rejected goods for the lessor’s or the supplier’s account or ship them to the lessor or the supplier or dispose of them for the lessor’s or the supplier’s account with reimbursement in the manner provided in ORS 72A.5110.
 
-(1) of this section, the lessee has no further obligations with regard to goods rightfully rejected.
+(2) If the lessee complies with subsection (1) of this section, the lessee has no further obligations with regard to goods rightfully rejected.
 
-(3) Action by the lessee pursuant to subsection
-
-(1) of this section is not acceptance or conversion. [1989 c.676 §59] 
+(3) Action by the lessee pursuant to subsection (1) of this section is not acceptance or conversion. [1989 c.676 §59]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,25 @@ ORS 743A.036 — Services provided by licensed nurse practitioner or licensed ph
 
 ## Full text
 
-743A.036 Services provided by licensed nurse practitioner or licensed physician associate.
+743A.036 Services provided by licensed nurse practitioner or licensed physician associate. (1) Whenever any policy of health insurance provides for reimbursement for a primary care or mental health service provided by a licensed physician, the insured under the policy is entitled to reimbursement for such service if provided by a licensed physician associate or a licensed nurse practitioner if the service is within the lawful scope of practice of the physician associate or nurse practitioner.
 
-(1) Whenever any policy of health insurance provides for reimbursement for a primary care or mental health service provided by a licensed physician, the insured under the policy is entitled to reimbursement for such service if provided by a licensed physician associate or a licensed nurse practitioner if the service is within the lawful scope of practice of the physician associate or nurse practitioner. (2)(a) The reimbursement of a service described in subsection
+(2)(a) The reimbursement of a service described in subsection (1) of this section that is provided by a licensed physician associate or a licensed nurse practitioner who is in an independent practice shall be in the same amount as the reimbursement paid under the policy to a licensed physician performing the service in the area served.
 
-(1) of this section that is provided by a licensed physician associate or a licensed nurse practitioner who is in an independent practice shall be in the same amount as the reimbursement paid under the policy to a licensed physician performing the service in the area served. (b) As used in this subsection, “independent practice” means the licensed physician associate or the licensed nurse practitioner bills insurers for services provided by the physician associate or nurse practitioner using the: (A) Diagnosis and procedure codes applicable to the services; (B) Physician associate’s or nurse practitioner’s own name; and (C) National provider identifier for: (i) The physician associate or nurse practitioner; and (ii) If required by the insurer, the facility in which the physician associate or nurse practitioner provides the services.
+(b) As used in this subsection, “independent practice” means the licensed physician associate or the licensed nurse practitioner bills insurers for services provided by the physician associate or nurse practitioner using the:
+
+(A) Diagnosis and procedure codes applicable to the services;
+
+(B) Physician associate’s or nurse practitioner’s own name; and
+
+(C) National provider identifier for:
+
+(i) The physician associate or nurse practitioner; and
+
+(ii) If required by the insurer, the facility in which the physician associate or nurse practitioner provides the services.
 
 (3) This section does not apply to group practice health maintenance organizations that are federally qualified pursuant to Title XIII of the Health Maintenance Organization Act or other insurers that employ physicians, licensed physician associates or licensed nurse practitioners to provide primary care or mental health services and do not compensate such practitioners on a fee-for-service basis.
 
-(4) An insurer may not reduce the reimbursement paid to a licensed physician in order to comply with this section. [Formerly 743.712; 2013 c.430 §§1,4; 2015 c.377 §1; 2016 c.54 §1; 2019 c.358 §42; 2024 c.73 §154] 
+(4) An insurer may not reduce the reimbursement paid to a licensed physician in order to comply with this section. [Formerly 743.712; 2013 c.430 §§1,4; 2015 c.377 §1; 2016 c.54 §1; 2019 c.358 §42; 2024 c.73 §154]
 
 ## Provenance & change history
 

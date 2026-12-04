@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.340 — Petition; who may apply; fee. Chapter 34 (Writs), 2025 Edition.
 
 ## Full text
 
-34.340 Petition; who may apply; fee. The writ shall be allowed by the court or judge thereof upon the petition of the party for whose relief it is intended, or of some other person in behalf of the party, signed and verified by the oath of the plaintiff, to the effect that the plaintiff believes it to be true. The petition must be accompanied by the filing fee established under ORS 21.135. [Amended by 1995 c.657 §6; 1999 c.114 §2; 2003 c.737 §§32,33; 2005 c.702 §§37,38,39; 2011 c.595 §39] 
+34.340 Petition; who may apply; fee. The writ shall be allowed by the court or judge thereof upon the petition of the party for whose relief it is intended, or of some other person in behalf of the party, signed and verified by the oath of the plaintiff, to the effect that the plaintiff believes it to be true. The petition must be accompanied by the filing fee established under ORS 21.135. [Amended by 1995 c.657 §6; 1999 c.114 §2; 2003 c.737 §§32,33; 2005 c.702 §§37,38,39; 2011 c.595 §39]
 
 ## Provenance & change history
 

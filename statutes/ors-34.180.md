@@ -23,7 +23,7 @@ enacted: 1979
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.180 — Failure to answer or move for dismissal; additional pleadings. Ch
 
 ## Full text
 
-34.180 Failure to answer or move for dismissal; additional pleadings. If the defendant does not show cause by motion to dismiss or answer, a peremptory mandamus shall be allowed against the defendant. If the answer contains new matter, the same may be moved against or replied to by the plaintiff, within such time as the court or judge may prescribe. If the replication contains new matter, the same may be moved against by the defendant within such time as the court or judge may prescribe, or the defendant may countervail such matter on the trial or other proceedings by proof, either in direct denial or by way of avoidance. [Amended by 1979 c.284 §71] 
+34.180 Failure to answer or move for dismissal; additional pleadings. If the defendant does not show cause by motion to dismiss or answer, a peremptory mandamus shall be allowed against the defendant. If the answer contains new matter, the same may be moved against or replied to by the plaintiff, within such time as the court or judge may prescribe. If the replication contains new matter, the same may be moved against by the defendant within such time as the court or judge may prescribe, or the defendant may countervail such matter on the trial or other proceedings by proof, either in direct denial or by way of avoidance. [Amended by 1979 c.284 §71]
 
 ## Provenance & change history
 

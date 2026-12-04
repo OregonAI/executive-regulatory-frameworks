@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -63,15 +63,27 @@ ORS 431A.060 — Designation of trauma areas; rules; trauma system hospitals. Ch
 
 ## Full text
 
-431A.060 Designation of trauma areas; rules; trauma system hospitals.
+431A.060 Designation of trauma areas; rules; trauma system hospitals. (1) With the advice of the State Trauma Advisory Board, the Oregon Health Authority shall:
 
-(1) With the advice of the State Trauma Advisory Board, the Oregon Health Authority shall: (a) Develop and monitor a statewide trauma system; and (b) Designate within the state, trauma areas consistent with local resources, geography and current patient referral patterns.
+(a) Develop and monitor a statewide trauma system; and
 
-(2) Each trauma area shall have: (a) Central medical control for all field care and transportation consistent with geographic and current communications capability. (b) The development of triage protocols. (c) One or more hospitals categorized according to trauma care capabilities using standards adopted by the authority by rule. Such rules shall be modeled after the American College of Surgeons Committee on Trauma standards. (d) The establishment of area trauma advisory boards to develop trauma system plans for each trauma area.
+(b) Designate within the state, trauma areas consistent with local resources, geography and current patient referral patterns.
+
+(2) Each trauma area shall have:
+
+(a) Central medical control for all field care and transportation consistent with geographic and current communications capability.
+
+(b) The development of triage protocols.
+
+(c) One or more hospitals categorized according to trauma care capabilities using standards adopted by the authority by rule. Such rules shall be modeled after the American College of Surgeons Committee on Trauma standards.
+
+(d) The establishment of area trauma advisory boards to develop trauma system plans for each trauma area.
 
 (3) On and after July 1, 1986, the authority may designate trauma system hospitals in accordance with area trauma advisory board plans which meet state objectives and standards.
 
-(4) Trauma system plans shall be implemented by June 30, 1987, in Health Systems Area I, and June 30, 1988, in Health Systems Areas II and III. [Formerly 431.609] Note: 431A.060 is repealed January 1, 2027. See sections 43 and 44, chapter 32, Oregon Laws 2024. 
+(4) Trauma system plans shall be implemented by June 30, 1987, in Health Systems Area I, and June 30, 1988, in Health Systems Areas II and III. [Formerly 431.609]
+
+Note: 431A.060 is repealed January 1, 2027. See sections 43 and 44, chapter 32, Oregon Laws 2024.
 
 ## Provenance & change history
 

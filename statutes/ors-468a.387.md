@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 468A.387 — Operating schedules for testing stations. Chapter 468A (Chapter
 
 ## Full text
 
-468A.387 Operating schedules for testing stations.
+468A.387 Operating schedules for testing stations. (1) The Department of Environmental Quality shall establish flexible weekday operating schedules for testing stations that conduct motor vehicle pollution control system inspections described under ORS 468A.365 that extend the hours of operation beyond 5 p.m. for some testing stations for some days of the week.
 
-(1) The Department of Environmental Quality shall establish flexible weekday operating schedules for testing stations that conduct motor vehicle pollution control system inspections described under ORS 468A.365 that extend the hours of operation beyond 5 p.m. for some testing stations for some days of the week.
+(2) After determining the hours of operation for testing stations under subsection (1) of this section, the department shall advertise the hours of operation in as many ways as practicable, including but not limited to:
 
-(2) After determining the hours of operation for testing stations under subsection
+(a) Enclosing information about the hours of operation in all mailings and notices related to motor vehicle emission testing and motor vehicle registration renewal notices;
 
-(1) of this section, the department shall advertise the hours of operation in as many ways as practicable, including but not limited to: (a) Enclosing information about the hours of operation in all mailings and notices related to motor vehicle emission testing and motor vehicle registration renewal notices; (b) Posting the hours of operation at Department of Transportation field offices; (c) Broadcasting public service announcements; and (d) Using appropriate Internet and other electronic media services that may be available. [1999 c.475 §2; 2009 c.551 §1] 
+(b) Posting the hours of operation at Department of Transportation field offices;
+
+(c) Broadcasting public service announcements; and
+
+(d) Using appropriate Internet and other electronic media services that may be available. [1999 c.475 §2; 2009 c.551 §1]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 65.731 — Service on foreign corporation. Chapter 65 (Nonprofit Corporation
 
 ## Full text
 
-65.731 Service on foreign corporation. The provisions of ORS 60.731, relating to service on foreign corporations, shall apply to foreign nonprofit corporations, except that for the purpose of this section the reference therein to “this chapter” means ORS chapter 65. [1989 c.1010 §156] (Withdrawal) 
+65.731 Service on foreign corporation. The provisions of ORS 60.731, relating to service on foreign corporations, shall apply to foreign nonprofit corporations, except that for the purpose of this section the reference therein to “this chapter” means ORS chapter 65. [1989 c.1010 §156]
+
+(Withdrawal)
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 2.020 — Qualifications of judges. Chapter 2 (Supreme Court; Court of Appea
 
 ## Full text
 
-2.020 Qualifications of judges.
+2.020 Qualifications of judges. (1) The judges of the Supreme Court shall be citizens of the United States, and shall have resided in this state at least three years next preceding their election or appointment.
 
-(1) The judges of the Supreme Court shall be citizens of the United States, and shall have resided in this state at least three years next preceding their election or appointment.
-
-(2) All persons elected judges of the Supreme Court must, at time of their election, have been admitted to practice in the Supreme Court of Oregon. 
+(2) All persons elected judges of the Supreme Court must, at time of their election, have been admitted to practice in the Supreme Court of Oregon.
 
 ## Provenance & change history
 

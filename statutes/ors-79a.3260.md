@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,9 @@ ORS 79A.3260 — UCC 9-326. Priority of security interests created by new debtor
 
 ## Full text
 
-79A.3260 UCC 9-326. Priority of security interests created by new debtor.
+79A.3260 UCC 9-326. Priority of security interests created by new debtor. (1) Subject to subsection (2) of this section, a security interest that is created by a new debtor in collateral in which the new debtor has or acquires rights and is perfected solely by a filed financing statement that would be ineffective to perfect the security interest but for the application of ORS 79A.3160 (9)(a) or 79A.5080 is subordinate to a security interest in the same collateral which is perfected other than by such a filed financing statement.
 
-(1) Subject to subsection
-
-(2) of this section, a security interest that is created by a new debtor in collateral in which the new debtor has or acquires rights and is perfected solely by a filed financing statement that would be ineffective to perfect the security interest but for the application of ORS 79A.3160 (9)(a) or 79A.5080 is subordinate to a security interest in the same collateral which is perfected other than by such a filed financing statement.
-
-(2) The other provisions of ORS 79A.3010 to 79A.3420 determine the priority among conflicting security interests in the same collateral perfected by filed financing statements described in subsection
-
-(1) of this section. However, if the security agreements to which a new debtor became bound as debtor were not entered into by the same original debtor, the conflicting security interests rank according to priority in time of the new debtor’s having become bound. [Formerly 79.0326] 
+(2) The other provisions of ORS 79A.3010 to 79A.3420 determine the priority among conflicting security interests in the same collateral perfected by filed financing statements described in subsection (1) of this section. However, if the security agreements to which a new debtor became bound as debtor were not entered into by the same original debtor, the conflicting security interests rank according to priority in time of the new debtor’s having become bound. [Formerly 79.0326]
 
 ## Provenance & change history
 

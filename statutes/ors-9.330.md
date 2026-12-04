@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.330 — Authority of attorney. Chapter 9 (Oregon State Bar; Attorneys; Law
 
 ## Full text
 
-9.330 Authority of attorney. An attorney has authority to bind the attorney’s client in any of the proceedings in an action, suit or proceeding, by the attorney and client agreement, filed with the clerk or entered in the appropriate record of the court. The attorney also has authority to receive money or property claimed by the client in an action, suit or proceeding, during the pendency thereof, or within three years after judgment, and upon the payment or delivery thereof to discharge the claim or acknowledge satisfaction of the judgment. This section does not prevent a party from employing a new attorney to issue execution upon a judgment or to take other proceedings prescribed by law for its enforcement, and when the party does so, the authority of the former attorney ceases. [Amended by 1985 c.540 §23; 2003 c.576 §277] 
+9.330 Authority of attorney. An attorney has authority to bind the attorney’s client in any of the proceedings in an action, suit or proceeding, by the attorney and client agreement, filed with the clerk or entered in the appropriate record of the court. The attorney also has authority to receive money or property claimed by the client in an action, suit or proceeding, during the pendency thereof, or within three years after judgment, and upon the payment or delivery thereof to discharge the claim or acknowledge satisfaction of the judgment. This section does not prevent a party from employing a new attorney to issue execution upon a judgment or to take other proceedings prescribed by law for its enforcement, and when the party does so, the authority of the former attorney ceases. [Amended by 1985 c.540 §23; 2003 c.576 §277]
 
 ## Provenance & change history
 

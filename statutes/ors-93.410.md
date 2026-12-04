@@ -23,7 +23,7 @@ enacted: 1965
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 93.410 — Execution and acknowledgment of deeds. Chapter 93 (Conveyancing a
 
 ## Full text
 
-93.410 Execution and acknowledgment of deeds. Except as otherwise provided by law, deeds executed within this state, of lands or any interest in lands therein, shall be signed by the grantors and shall be acknowledged before any judge of the Supreme Court, circuit judge, county judge, justice of the peace or notary public within the state. No seal of the grantor, corporate or otherwise, shall be required on the deed. [Amended by 1965 c.502 §5; 1977 c.404 §1; 1999 c.654 §8] 
+93.410 Execution and acknowledgment of deeds. Except as otherwise provided by law, deeds executed within this state, of lands or any interest in lands therein, shall be signed by the grantors and shall be acknowledged before any judge of the Supreme Court, circuit judge, county judge, justice of the peace or notary public within the state. No seal of the grantor, corporate or otherwise, shall be required on the deed. [Amended by 1965 c.502 §5; 1977 c.404 §1; 1999 c.654 §8]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 285A.519 — Notification of employers under Worker Adjustment and Retrainin
 
 ## Full text
 
-285A.519 Notification of employers under Worker Adjustment and Retraining Notification Act.
+285A.519 Notification of employers under Worker Adjustment and Retraining Notification Act. (1) The Higher Education Coordinating Commission shall notify employers subject to the Worker Adjustment and Retraining Notification Act (P.L. 100-379) that the commission is the state agency that must be notified when the employers are required to provide notice of a plant closing or mass layoff under the Worker Adjustment and Retraining Notification Act (P.L. 100-379).
 
-(1) The Higher Education Coordinating Commission shall notify employers subject to the Worker Adjustment and Retraining Notification Act (P.L. 100-379) that the commission is the state agency that must be notified when the employers are required to provide notice of a plant closing or mass layoff under the Worker Adjustment and Retraining Notification Act (P.L. 100-379).
-
-(2) When notifying employers as provided in subsection
-
-(1) of this section, the commission shall provide employers with a statement of the programs, projects, expenditures and other forms of assistance the commission and other state agencies can provide to communities, employers and workers affected by a plant closing or mass layoff. [Formerly 285.460; 2001 c.684 §19; 2015 c.366 §70; 2023 c.557 §4] 
+(2) When notifying employers as provided in subsection (1) of this section, the commission shall provide employers with a statement of the programs, projects, expenditures and other forms of assistance the commission and other state agencies can provide to communities, employers and workers affected by a plant closing or mass layoff. [Formerly 285.460; 2001 c.684 §19; 2015 c.366 §70; 2023 c.557 §4]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,11 @@ ORS 70.340 — Distribution of assets. Chapter 70 (Limited Partnerships), 2025 E
 
 (2) Except as provided in the partnership agreement, to partners and former partners in satisfaction of liabilities for distributions under ORS 70.250 or 70.260.
 
-(3) Except as provided in the partnership agreement, to partners as follows: (a) First, for the return of their contributions; and (b) Secondly, respecting their partnership interests, in the proportions in which the partners share in distributions. [1985 c.677 §48]
+(3) Except as provided in the partnership agreement, to partners as follows:
+
+(a) First, for the return of their contributions; and
+
+(b) Secondly, respecting their partnership interests, in the proportions in which the partners share in distributions. [1985 c.677 §48]
 
 ## Provenance & change history
 

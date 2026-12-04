@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 63.704 — Consequences of transacting business without authority. Chapter 6
 
 ## Full text
 
-63.704 Consequences of transacting business without authority.
-
-(1) A foreign limited liability company transacting business in this state without authorization from the Secretary of State may not maintain a proceeding in any court in this state until it obtains authorization from the Secretary of State to transact business in this state.
+63.704 Consequences of transacting business without authority. (1) A foreign limited liability company transacting business in this state without authorization from the Secretary of State may not maintain a proceeding in any court in this state until it obtains authorization from the Secretary of State to transact business in this state.
 
 (2) The successor to a foreign limited liability company that transacted business in this state without authority to transact business in this state and the assignee of a cause of action arising out of that business may not maintain a proceeding based on that cause of action in any court in this state until the foreign limited liability company or its successor obtains authorization from the Secretary of State to transact business in this state.
 
@@ -58,13 +56,9 @@ ORS 63.704 — Consequences of transacting business without authority. Chapter 6
 
 (4) A foreign limited liability company that transacts business in this state without authority shall be liable to this state for the years or parts thereof during which it transacted business in this state without authority in an amount equal to all fees that would have been imposed by this chapter upon the foreign limited liability company had it duly applied for and received authority to transact business in this state as required by this chapter and thereafter filed all reports required by this chapter.
 
-(5) Notwithstanding subsections
+(5) Notwithstanding subsections (1) and (2) of this section, the failure of a foreign limited liability company to obtain authority to transact business in this state does not impair the validity of its acts or prevent it from defending any proceeding in this state.
 
-(1) and
-
-(2) of this section, the failure of a foreign limited liability company to obtain authority to transact business in this state does not impair the validity of its acts or prevent it from defending any proceeding in this state.
-
-(6) A member of a foreign limited liability company is not liable for the debts and obligations of the foreign limited liability company solely by reason of the foreign limited liability company’s having transacted business in this state without authority. [1993 c.173 §76] 
+(6) A member of a foreign limited liability company is not liable for the debts and obligations of the foreign limited liability company solely by reason of the foreign limited liability company’s having transacted business in this state without authority. [1993 c.173 §76]
 
 ## Provenance & change history
 

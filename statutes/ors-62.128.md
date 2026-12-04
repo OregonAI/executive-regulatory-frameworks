@@ -23,7 +23,7 @@ enacted: 1969
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 62.128 — Reserved name. Chapter 62 (Cooperatives), 2025 Edition.
 
 ## Full text
 
-62.128 Reserved name.
-
-(1) A person may apply to the Office of Secretary of State to reserve a corporate name. The application must set forth the name and address of the applicant and the name proposed to be reserved.
+62.128 Reserved name. (1) A person may apply to the Office of Secretary of State to reserve a corporate name. The application must set forth the name and address of the applicant and the name proposed to be reserved.
 
 (2) If the Secretary of State finds that the corporate name applied for conforms to ORS 62.131, the Secretary of State shall reserve the name for the applicant for a 120-day period.
 
-(3) A person may transfer the reservation of a corporate name to another person by delivering to the Office of Secretary of State a notice of the transfer executed by the person for whom the name was reserved and specifying the name and address of the transferee. [1969 c.364 §2; 1987 c.94 §79] 
+(3) A person may transfer the reservation of a corporate name to another person by delivering to the Office of Secretary of State a notice of the transfer executed by the person for whom the name was reserved and specifying the name and address of the transferee. [1969 c.364 §2; 1987 c.94 §79]
 
 ## Provenance & change history
 

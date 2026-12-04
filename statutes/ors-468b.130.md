@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,13 @@ ORS 468B.130 — Prohibition on sale or distribution of cleaning agents containi
 
 ## Full text
 
-468B.130 Prohibition on sale or distribution of cleaning agents containing phosphorus; rules.
-
-(1) Except as provided in subsection
-
-(2) of this section, a person may not sell, offer to sell or distribute for sale within Oregon any cleaning agent containing more than 0.5 percent phosphorus by weight.
+468B.130 Prohibition on sale or distribution of cleaning agents containing phosphorus; rules. (1) Except as provided in subsection (2) of this section, a person may not sell, offer to sell or distribute for sale within Oregon any cleaning agent containing more than 0.5 percent phosphorus by weight.
 
 (2) A cleaning agent used in automatic commercial dishwashers may be sold, offered for sale or distributed in Oregon if the cleaning agent contains 8.7 percent or less phosphorus by weight.
 
 (3) All cleaning agents that are sold in this state shall be labeled with the percent of phosphorus by weight, including equivalency in grams of phosphorus per recommended use level.
 
-(4) The Environmental Quality Commission may adopt rules governing the labeling requirements imposed by subsection
-
-(3) of this section. [1991 c.764 §4; 2003 c.14 §303; 2009 c.246 §1] 
+(4) The Environmental Quality Commission may adopt rules governing the labeling requirements imposed by subsection (3) of this section. [1991 c.764 §4; 2003 c.14 §303; 2009 c.246 §1]
 
 ## Provenance & change history
 

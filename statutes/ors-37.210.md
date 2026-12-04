@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 37.210 — Claims bar date. Chapter 37 (Receivership), 2025 Edition.
 
 ## Full text
 
-37.210 Claims bar date. A receiver may, after providing notice to all known creditors of the owner, set a deadline for the submission of claims by creditors. The receiver, upon court order, may disallow any claims submitted after the deadline. [2017 c.358 §21] 
+37.210 Claims bar date. A receiver may, after providing notice to all known creditors of the owner, set a deadline for the submission of claims by creditors. The receiver, upon court order, may disallow any claims submitted after the deadline. [2017 c.358 §21]
 
 ## Provenance & change history
 

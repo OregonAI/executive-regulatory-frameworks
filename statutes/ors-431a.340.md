@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,25 @@ ORS 431A.340 — Manufacturer notice requirements. Chapter 431A (Chapter 431A), 
 
 (1) Information that satisfies all of the labeling requirements pursuant to the Federal Food, Drug, and Cosmetic Act, 21 U.S.C. 301 et seq. and the federal Fair Packaging and Labeling Act, 15 U.S.C. 1451 et seq.; and
 
-(2) A list of chemicals or classes of chemicals intentionally added to the product if the chemicals or classes of chemicals are identified by the authority as: (a) A chemical or class of chemicals on the list of high priority chemicals of concern used in cosmetic products adopted and maintained under ORS 431A.335; or (b) A chemical or class of chemicals identified by a state agency, another state, a federal agency or an accredited research university, or by other information deemed authoritative by the Oregon Health Authority on the basis of credible scientific evidence, as known to: (A) Harm the normal development of a fetus or child or cause other developmental toxicity; (B) Cause cancer, genetic damage or reproductive harm; (C) Disrupt the endocrine system; (D) Damage the nervous system, immune system or organs or cause other systemic toxicity; (E) Be persistent, bioaccumulative and toxic; or (F) Be very persistent and very bioaccumulative as determined by the authority by rule. [2023 c.575 §3] Note: 431A.340 becomes operative January 1, 2027. See section 6, chapter 575, Oregon Laws 2023. 
+(2) A list of chemicals or classes of chemicals intentionally added to the product if the chemicals or classes of chemicals are identified by the authority as:
+
+(a) A chemical or class of chemicals on the list of high priority chemicals of concern used in cosmetic products adopted and maintained under ORS 431A.335; or
+
+(b) A chemical or class of chemicals identified by a state agency, another state, a federal agency or an accredited research university, or by other information deemed authoritative by the Oregon Health Authority on the basis of credible scientific evidence, as known to:
+
+(A) Harm the normal development of a fetus or child or cause other developmental toxicity;
+
+(B) Cause cancer, genetic damage or reproductive harm;
+
+(C) Disrupt the endocrine system;
+
+(D) Damage the nervous system, immune system or organs or cause other systemic toxicity;
+
+(E) Be persistent, bioaccumulative and toxic; or
+
+(F) Be very persistent and very bioaccumulative as determined by the authority by rule. [2023 c.575 §3]
+
+Note: 431A.340 becomes operative January 1, 2027. See section 6, chapter 575, Oregon Laws 2023.
 
 ## Provenance & change history
 

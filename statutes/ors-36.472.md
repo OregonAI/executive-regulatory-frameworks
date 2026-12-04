@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 36.472 — Number of arbitrators. Chapter 36 (Mediation and Arbitration), 20
 
 ## Full text
 
-36.472 Number of arbitrators. The parties may agree on the number of arbitrators. If the parties do not agree, the number of arbitrators shall be one. [1991 c.405 §13] 
+36.472 Number of arbitrators. The parties may agree on the number of arbitrators. If the parties do not agree, the number of arbitrators shall be one. [1991 c.405 §13]
 
 ## Provenance & change history
 

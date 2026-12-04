@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 431A.870 — Duty of pharmacist to fill prescription. Chapter 431A (Chapter 
 
 ## Full text
 
-431A.870 Duty of pharmacist to fill prescription. A pharmacist may not refuse to fill a valid prescription solely because the pharmacist cannot receive patient information from the prescription monitoring program established under ORS 431A.855 at the time the patient requests that the prescription be filled. [Formerly 431.968] 
+431A.870 Duty of pharmacist to fill prescription. A pharmacist may not refuse to fill a valid prescription solely because the pharmacist cannot receive patient information from the prescription monitoring program established under ORS 431A.855 at the time the patient requests that the prescription be filled. [Formerly 431.968]
 
 ## Provenance & change history
 

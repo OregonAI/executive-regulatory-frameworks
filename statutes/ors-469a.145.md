@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,21 +60,13 @@ ORS 469A.145 — Limitations on use of unbundled certificates to meet renewable 
 
 ## Full text
 
-469A.145 Limitations on use of unbundled certificates to meet renewable portfolio standard.
+469A.145 Limitations on use of unbundled certificates to meet renewable portfolio standard. (1) Except as otherwise provided in this section, unbundled renewable energy certificates, including banked unbundled renewable energy certificates, may not be used to meet more than 20 percent of the requirements of the large utility renewable portfolio standard described in ORS 469A.052 for any compliance year.
 
-(1) Except as otherwise provided in this section, unbundled renewable energy certificates, including banked unbundled renewable energy certificates, may not be used to meet more than 20 percent of the requirements of the large utility renewable portfolio standard described in ORS 469A.052 for any compliance year.
+(2) The limitation imposed by subsection (1) of this section does not apply to unbundled renewable energy certificates associated with electricity generated in this state from a renewable energy source by a net metering facility, as defined in ORS 757.300, or another generating facility that is not directly connected to a distribution or transmission system.
 
-(2) The limitation imposed by subsection
+(3) The limitation imposed by subsection (1) of this section does not apply to unbundled renewable energy certificates associated with electricity generated in this state by a qualifying facility under ORS 758.505 to 758.555.
 
-(1) of this section does not apply to unbundled renewable energy certificates associated with electricity generated in this state from a renewable energy source by a net metering facility, as defined in ORS 757.300, or another generating facility that is not directly connected to a distribution or transmission system.
-
-(3) The limitation imposed by subsection
-
-(1) of this section does not apply to unbundled renewable energy certificates associated with electricity generated in this state by a qualifying facility under ORS 758.505 to 758.555.
-
-(4) The limitation imposed by subsection
-
-(1) of this section does not apply to an electricity service supplier for purposes of meeting the renewable portfolio standard described in ORS 469A.065 during compliance years before 2021. [2007 c.301 §17; 2016 c.28 §10] 
+(4) The limitation imposed by subsection (1) of this section does not apply to an electricity service supplier for purposes of meeting the renewable portfolio standard described in ORS 469A.065 during compliance years before 2021. [2007 c.301 §17; 2016 c.28 §10]
 
 ## Provenance & change history
 

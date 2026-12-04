@@ -23,7 +23,7 @@ enacted: 1959
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 1.110 — Adjournment when judge does not attend. Chapter 1 (Courts and Judi
 
 ## Full text
 
-1.110 Adjournment when judge does not attend. If no judge attend on the day appointed for holding a court, before 4 p.m., the court shall stand adjourned until the next day at 9 a.m. [Amended by 1959 c.638 §2; 2015 c.212 §9] 
+1.110 Adjournment when judge does not attend. If no judge attend on the day appointed for holding a court, before 4 p.m., the court shall stand adjourned until the next day at 9 a.m. [Amended by 1959 c.638 §2; 2015 c.212 §9]
 
 ## Provenance & change history
 

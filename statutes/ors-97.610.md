@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 97.610 — Determining occupant of burial plot having co-owners. Chapter 97 
 
 ## Full text
 
-97.610 Determining occupant of burial plot having co-owners. When there are two or more owners of a burial plot or of rights of interment therein, such owners may designate one or more persons to designate the burials to be made in the plot and file written notice of such designation with the cemetery association. In the absence of such notice or of written objection to its so doing, the cemetery association is not liable to any owner for interring or permitting an interment therein upon the request or direction of any registered co-owner of the plot. 
+97.610 Determining occupant of burial plot having co-owners. When there are two or more owners of a burial plot or of rights of interment therein, such owners may designate one or more persons to designate the burials to be made in the plot and file written notice of such designation with the cemetery association. In the absence of such notice or of written objection to its so doing, the cemetery association is not liable to any owner for interring or permitting an interment therein upon the request or direction of any registered co-owner of the plot.
 
 ## Provenance & change history
 

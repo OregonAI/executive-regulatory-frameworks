@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,15 @@ ORS 475C.850 — Receipt of marijuana by nonprofit dispensary; dispensation to c
 
 ## Full text
 
-475C.850 Receipt of marijuana by nonprofit dispensary; dispensation to certain cardholders; rules.
+475C.850 Receipt of marijuana by nonprofit dispensary; dispensation to certain cardholders; rules. (1) In addition to the powers granted nonprofit corporations under ORS 65.077 and 65.081, a medical marijuana dispensary that is owned by a nonprofit corporation organized under ORS chapter 65 may receive by gift, devise or bequest:
 
-(1) In addition to the powers granted nonprofit corporations under ORS 65.077 and 65.081, a medical marijuana dispensary that is owned by a nonprofit corporation organized under ORS chapter 65 may receive by gift, devise or bequest: (a) Usable marijuana, immature marijuana plants and seeds from registry identification cardholders, designated primary caregivers, persons responsible for marijuana grow sites, persons who hold a license under ORS 475C.065 and persons who hold a certificate under ORS 475C.289; and (b) Medical cannabinoid products, cannabinoid concentrates and cannabinoid extracts from persons responsible for marijuana processing sites, persons who hold a license under ORS 475C.085 and persons who hold a certificate under ORS 475C.289.
+(a) Usable marijuana, immature marijuana plants and seeds from registry identification cardholders, designated primary caregivers, persons responsible for marijuana grow sites, persons who hold a license under ORS 475C.065 and persons who hold a certificate under ORS 475C.289; and
+
+(b) Medical cannabinoid products, cannabinoid concentrates and cannabinoid extracts from persons responsible for marijuana processing sites, persons who hold a license under ORS 475C.085 and persons who hold a certificate under ORS 475C.289.
 
 (2) If a registry identification cardholder’s annual income is at or below the federal poverty guidelines, a medical marijuana dispensary that is owned by a nonprofit corporation organized under ORS chapter 65 shall dispense usable marijuana, immature marijuana plants, seeds, medical cannabinoid products, cannabinoid concentrates and cannabinoid extracts to that registry identification cardholder or the designated primary caregiver of that registry identification cardholder free of charge or at a discounted price.
 
-(3) The Oregon Health Authority shall adopt rules necessary to implement this section. [Formerly 475B.873] 
+(3) The Oregon Health Authority shall adopt rules necessary to implement this section. [Formerly 475B.873]
 
 ## Provenance & change history
 

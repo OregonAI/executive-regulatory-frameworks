@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,23 @@ ORS 79A.6170 — UCC 9-617. Rights of transferee of collateral. Chapter 79A (Sec
 
 ## Full text
 
-79A.6170 UCC 9-617. Rights of transferee of collateral.
+79A.6170 UCC 9-617. Rights of transferee of collateral. (1) A secured party’s disposition of collateral after default:
 
-(1) A secured party’s disposition of collateral after default: (a) Transfers to a transferee for value all of the debtor’s rights in the collateral; (b) Discharges the security interest under which the disposition is made; and (c) Discharges any subordinate security interest or other subordinate lien.
+(a) Transfers to a transferee for value all of the debtor’s rights in the collateral;
 
-(2) A transferee that acts in good faith takes free of the rights and interests described in subsection
+(b) Discharges the security interest under which the disposition is made; and
 
-(1) of this section, even if the secured party fails to comply with this chapter or the requirements of any judicial proceeding.
+(c) Discharges any subordinate security interest or other subordinate lien.
 
-(3) If a transferee does not take free of the rights and interests described in subsection
+(2) A transferee that acts in good faith takes free of the rights and interests described in subsection (1) of this section, even if the secured party fails to comply with this chapter or the requirements of any judicial proceeding.
 
-(1) of this section, the transferee takes the collateral subject to: (a) The debtor’s rights in the collateral; (b) The security interest or agricultural lien under which the disposition is made; and (c) Any other security interest or other lien. [Formerly 79.0617] 
+(3) If a transferee does not take free of the rights and interests described in subsection (1) of this section, the transferee takes the collateral subject to:
+
+(a) The debtor’s rights in the collateral;
+
+(b) The security interest or agricultural lien under which the disposition is made; and
+
+(c) Any other security interest or other lien. [Formerly 79.0617]
 
 ## Provenance & change history
 

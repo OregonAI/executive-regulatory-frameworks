@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 131A.260 — Affirmative defenses in forfeiture action. Chapter 131A (Civil 
 
 ## Full text
 
-131A.260 Affirmative defenses in forfeiture action.
-
-(1) A claimant may plead as an affirmative defense that the property was seized in violation of ORS 131A.025.
+131A.260 Affirmative defenses in forfeiture action. (1) A claimant may plead as an affirmative defense that the property was seized in violation of ORS 131A.025.
 
 (2) In any forfeiture action brought against real property claimed to be an instrumentality of prohibited conduct relating to controlled substances, a claimant may plead as an affirmative defense that the controlled substance was solely for personal use.
 
-(3) If, by a preponderance of the evidence, the claimant proves a defense under this section by a preponderance of the evidence, the court shall enter judgment for the claimant. [2009 c.78 §33] (Stays and Consolidation of Actions) 
+(3) If, by a preponderance of the evidence, the claimant proves a defense under this section by a preponderance of the evidence, the court shall enter judgment for the claimant. [2009 c.78 §33]
+
+(Stays and Consolidation of Actions)
 
 ## Provenance & change history
 

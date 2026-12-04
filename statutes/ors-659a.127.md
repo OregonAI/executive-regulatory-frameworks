@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,7 +60,7 @@ ORS 659A.127 — Permitted employer action. Chapter 659A (Chapter 659A), 2025 Ed
 
 (5) An employer may hold an employee who engages in the illegal use of drugs or who is an alcoholic to the same qualification standards for employment, job performance and behavior to which the employer holds other employees, even if the unsatisfactory performance or behavior is related to the alcoholism of or the illegal use of drugs by the employee.
 
-(6) An employer may require that employees comply with all federal and state statutes and regulations regarding alcohol and the illegal use of drugs. [Formerly 659.444] 
+(6) An employer may require that employees comply with all federal and state statutes and regulations regarding alcohol and the illegal use of drugs. [Formerly 659.444]
 
 ## Provenance & change history
 

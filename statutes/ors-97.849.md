@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,23 @@ ORS 97.849 — Authority of Department of Consumer and Business Services to take
 
 ## Full text
 
-97.849 Authority of Department of Consumer and Business Services to take action regarding endowment care cemetery.
+97.849 Authority of Department of Consumer and Business Services to take action regarding endowment care cemetery. (1) The Department of Consumer and Business Services may, if a cemetery authority responsible for an endowment care cemetery violates a provision of ORS 97.810 to 97.920 with respect to the endowment care cemetery:
 
-(1) The Department of Consumer and Business Services may, if a cemetery authority responsible for an endowment care cemetery violates a provision of ORS 97.810 to 97.920 with respect to the endowment care cemetery: (a) Issue an emergency order to suspend or restrict the operations of an endowment care cemetery; or (b) Take other action deemed necessary by the Director of the Department of Consumer and Business Services.
+(a) Issue an emergency order to suspend or restrict the operations of an endowment care cemetery; or
 
-(2) After taking an action described in subsection
+(b) Take other action deemed necessary by the Director of the Department of Consumer and Business Services.
 
-(1) of this section, the director shall promptly provide opportunity for a hearing pursuant to ORS chapter 183.
+(2) After taking an action described in subsection (1) of this section, the director shall promptly provide opportunity for a hearing pursuant to ORS chapter 183.
 
-(3) An emergency order is: (a) Effective upon issuance; (b) Reviewable as provided in ORS 183.480; and (c) Enforceable in the courts of this state. [2019 c.8 §2] Note: 97.849 was added to and made a part of 97.810 to 97.920 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(3) An emergency order is:
+
+(a) Effective upon issuance;
+
+(b) Reviewable as provided in ORS 183.480; and
+
+(c) Enforceable in the courts of this state. [2019 c.8 §2]
+
+Note: 97.849 was added to and made a part of 97.810 to 97.920 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 419A.266 — Expunction forms. Chapter 419A (Chapter 419A), 2025 Edition.
 
 ## Full text
 
-419A.266 Expunction forms.
-
-(1) Applications for expunction under ORS 419A.261 and 419A.262 shall be available from the clerk of the court in a form prescribed by the State Court Administrator. The application must include a declaration under penalty of perjury as described in ORCP 1 E.
+419A.266 Expunction forms. (1) Applications for expunction under ORS 419A.261 and 419A.262 shall be available from the clerk of the court in a form prescribed by the State Court Administrator. The application must include a declaration under penalty of perjury as described in ORCP 1 E.
 
 (2) The State Court Administrator shall prescribe the content and form of expunction judgments under ORS 419A.261 and 419A.262. The judgment forms must include a place for the court to specify the method of expunction under ORS 419A.260 (1)(b) that applies to a given record.
 
-(3) The Oregon Youth Authority, in consultation with county juvenile departments and the State Court Administrator, shall develop statewide model forms for juvenile departments to use in carrying out the duties of a juvenile department under ORS 419A.261 and 419A.267. [2023 c.182 §3] 
+(3) The Oregon Youth Authority, in consultation with county juvenile departments and the State Court Administrator, shall develop statewide model forms for juvenile departments to use in carrying out the duties of a juvenile department under ORS 419A.261 and 419A.267. [2023 c.182 §3]
 
 ## Provenance & change history
 

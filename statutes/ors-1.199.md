@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 1.199 — Policies and procedures for exempting accounts from requirements o
 
 ## Full text
 
-1.199 Policies and procedures for exempting accounts from requirements of ORS 1.197 and for ceasing collection efforts.
+1.199 Policies and procedures for exempting accounts from requirements of ORS 1.197 and for ceasing collection efforts. (1) The State Court Administrator may establish policies and procedures for exempting accounts from the requirements of ORS 1.197. All policies establishing exemptions under this section must be documented and justified by the State Court Administrator.
 
-(1) The State Court Administrator may establish policies and procedures for exempting accounts from the requirements of ORS 1.197. All policies establishing exemptions under this section must be documented and justified by the State Court Administrator.
-
-(2) The State Court Administrator may establish criteria and standards by which state courts and commissions, departments and divisions in the judicial branch of state government may cease to make collection efforts for specified types of accounts. [2001 c.823 §15] 
+(2) The State Court Administrator may establish criteria and standards by which state courts and commissions, departments and divisions in the judicial branch of state government may cease to make collection efforts for specified types of accounts. [2001 c.823 §15]
 
 ## Provenance & change history
 

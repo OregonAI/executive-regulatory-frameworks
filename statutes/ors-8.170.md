@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 8.170 — Status of court officers and employees. Chapter 8 (Court Officers 
 
 ## Full text
 
-8.170 Status of court officers and employees. Officers and employees of the Supreme Court, Court of Appeals and Oregon Tax Court, and employees of the State Court Administrator, who are appointed under a personnel plan established by the Chief Justice of the Supreme Court are state officers or employees in the exempt service and not subject to ORS chapter 240. However, such personnel shall have the right to be dismissed only for just cause after hearing and appeal. [1983 c.763 §27] 
+8.170 Status of court officers and employees. Officers and employees of the Supreme Court, Court of Appeals and Oregon Tax Court, and employees of the State Court Administrator, who are appointed under a personnel plan established by the Chief Justice of the Supreme Court are state officers or employees in the exempt service and not subject to ORS chapter 240. However, such personnel shall have the right to be dismissed only for just cause after hearing and appeal. [1983 c.763 §27]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,17 @@ ORS 1.012 — State Court Technology Fund. Chapter 1 (Courts and Judicial Office
 
 ## Full text
 
-1.012 State Court Technology Fund.
+1.012 State Court Technology Fund. (1) The State Court Technology Fund is established in the State Treasury, separate and distinct from the General Fund. Interest earned by the State Court Technology Fund shall be credited to the fund.
 
-(1) The State Court Technology Fund is established in the State Treasury, separate and distinct from the General Fund. Interest earned by the State Court Technology Fund shall be credited to the fund.
+(2) All fees received on and after July 1, 2013, for the use of the Oregon Judicial Case Information Network under ORS 1.002 (8) and for the use of other state court electronic applications and systems shall be deposited into the fund.
 
-(2) All fees received on and after July 1, 2013, for the use of the Oregon Judicial Case Information Network under ORS 1.002
+(3) The fund consists of the moneys deposited into the fund under subsection (2) of this section, the moneys deposited into the fund under ORS 21.006 and the moneys allocated to the fund under ORS 137.300.
 
-(8) and for the use of other state court electronic applications and systems shall be deposited into the fund.
+(4) Moneys in the fund are continuously appropriated to the Judicial Department for the purposes of:
 
-(3) The fund consists of the moneys deposited into the fund under subsection
+(a) Developing, maintaining and supporting state court electronic applications, services and systems and for providing access to and use of those applications, services and systems; and
 
-(2) of this section, the moneys deposited into the fund under ORS 21.006 and the moneys allocated to the fund under ORS 137.300.
-
-(4) Moneys in the fund are continuously appropriated to the Judicial Department for the purposes of: (a) Developing, maintaining and supporting state court electronic applications, services and systems and for providing access to and use of those applications, services and systems; and (b) Providing electronic service and filing services. [2013 c.685 §46; 2014 c.76 §14; 2017 c.712 §6; 2021 c.199 §4; 2022 c.68 §9] 
+(b) Providing electronic service and filing services. [2013 c.685 §46; 2014 c.76 §14; 2017 c.712 §6; 2021 c.199 §4; 2022 c.68 §9]
 
 ## Provenance & change history
 

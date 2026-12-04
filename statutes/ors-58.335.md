@@ -23,7 +23,7 @@ enacted: 1969
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 58.335 — Filing of documents with professional licensing agency; rules. Ch
 
 ## Full text
 
-58.335 Filing of documents with professional licensing agency; rules. The regulatory board, by rule or regulation, may require that a professional corporation file with the board any documents the board requires to carry out its duties. [1969 c.592 §24; 1993 c.235 §20] 
+58.335 Filing of documents with professional licensing agency; rules. The regulatory board, by rule or regulation, may require that a professional corporation file with the board any documents the board requires to carry out its duties. [1969 c.592 §24; 1993 c.235 §20]
 
 ## Provenance & change history
 

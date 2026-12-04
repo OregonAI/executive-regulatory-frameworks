@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.810 — Scire facias and quo warranto. Chapter 34 (Writs), 2025 Edition.
 
 ## Full text
 
-34.810 Scire facias and quo warranto. The writ of scire facias, the writ of quo warranto, and proceedings by information in the nature of quo warranto are abolished, and the remedies heretofore obtainable under those forms may be obtained by action in the mode prescribed in ORS 30.510 to 30.640. 
+34.810 Scire facias and quo warranto. The writ of scire facias, the writ of quo warranto, and proceedings by information in the nature of quo warranto are abolished, and the remedies heretofore obtainable under those forms may be obtained by action in the mode prescribed in ORS 30.510 to 30.640.
 
 ## Provenance & change history
 

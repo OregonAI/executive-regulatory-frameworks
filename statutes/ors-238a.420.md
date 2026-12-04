@@ -23,7 +23,7 @@ enacted: 2018
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,7 @@ ORS 238A.420 — Investment options under individual account program; rules. Cha
 
 ## Full text
 
-238A.420 Investment options under individual account program; rules.
-
-(1) Except as provided in subsection
-
-(5) of this section, the Public Employees Retirement Board, in consultation with the office of the State Treasurer, shall adopt rules providing that if the Oregon Investment Council invests the assets of the individual account program in multiple risk categories depending on the characteristics of an individual member, a member of the individual account program may elect to have the moneys in the member’s individual accounts established under ORS 238A.350 deposited into an investment option approved by the council.
+238A.420 Investment options under individual account program; rules. (1) Except as provided in subsection (5) of this section, the Public Employees Retirement Board, in consultation with the office of the State Treasurer, shall adopt rules providing that if the Oregon Investment Council invests the assets of the individual account program in multiple risk categories depending on the characteristics of an individual member, a member of the individual account program may elect to have the moneys in the member’s individual accounts established under ORS 238A.350 deposited into an investment option approved by the council.
 
 (2) A member may make an election under this section once per calendar year. The board shall establish by rule the date by which a member must make an election under this section in order for the election to become effective on January 1 of the following calendar year.
 
@@ -60,9 +56,7 @@ ORS 238A.420 — Investment options under individual account program; rules. Cha
 
 (4) The board may adopt rules as necessary to implement this section, which may include rules to create a separate trust or subtrust to hold moneys that are subject to members’ investment choice and direction, but the council and the office of the State Treasurer retain authority over investment decisions required to implement this section.
 
-(5) The board may not adopt rules under subsection
-
-(1) of this section that violate state or federal laws or regulations. [2018 c.118 §2; 2019 c.355 §29] 
+(5) The board may not adopt rules under subsection (1) of this section that violate state or federal laws or regulations. [2018 c.118 §2; 2019 c.355 §29]
 
 ## Provenance & change history
 

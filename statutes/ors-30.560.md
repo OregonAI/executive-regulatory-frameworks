@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.560 — Judgment against usurper; imposition of fine. Chapter 30 (Actions
 
 ## Full text
 
-30.560 Judgment against usurper; imposition of fine. When a defendant, whether a natural person or a corporation, against whom an action has been commenced for any of the causes specified in ORS 30.510 (1), is determined to be guilty of usurping, or intruding into, or unlawfully holding or exercising any office or franchise, judgment shall be given that such defendant be excluded therefrom. The court may also impose a fine upon the defendant not exceeding $2,000. 
+30.560 Judgment against usurper; imposition of fine. When a defendant, whether a natural person or a corporation, against whom an action has been commenced for any of the causes specified in ORS 30.510 (1), is determined to be guilty of usurping, or intruding into, or unlawfully holding or exercising any office or franchise, judgment shall be given that such defendant be excluded therefrom. The court may also impose a fine upon the defendant not exceeding $2,000.
 
 ## Provenance & change history
 

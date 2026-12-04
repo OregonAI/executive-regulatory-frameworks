@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 63.784 — Certain expense reports to members. Chapter 63 (Limited Liability
 
 ## Full text
 
-63.784 Certain expense reports to members. If a limited liability company indemnifies or advances expenses to a member or manager under ORS 63.160 in connection with a proceeding by or in the right of the limited liability company, the limited liability company shall report the indemnification or advance in writing to the members. [1993 c.173 §99; 1999 c.86 §17] 
+63.784 Certain expense reports to members. If a limited liability company indemnifies or advances expenses to a member or manager under ORS 63.160 in connection with a proceeding by or in the right of the limited liability company, the limited liability company shall report the indemnification or advance in writing to the members. [1993 c.173 §99; 1999 c.86 §17]
 
 ## Provenance & change history
 

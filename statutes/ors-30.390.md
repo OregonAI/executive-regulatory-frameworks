@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,9 +54,7 @@ ORS 30.390 — Satisfaction of judgment against public corporation. Chapter 30 (
 
 (2) On the presentation of the copy, the officer shall draw an order on the treasurer for the amount of the judgment, in favor of the party for whom the judgment was given. Thereafter, the order shall be presented for payment, and paid, with like effect and in like manner as other orders upon the treasurer of the public corporation.
 
-(3) The certified copy provided for in subsection
-
-(1) of this section shall not be furnished by the clerk, unless at the time an execution might issue on the judgment if the same was against a private person, nor until satisfaction of the judgment in respect to such money or damages is acknowledged as in ordinary cases. The clerk shall provide with the copy a memorandum of such acknowledgment of satisfaction and the entry thereof. Unless the memorandum is provided, no order upon the treasurer shall issue thereon. [Amended by 2003 c.576 §185] 
+(3) The certified copy provided for in subsection (1) of this section shall not be furnished by the clerk, unless at the time an execution might issue on the judgment if the same was against a private person, nor until satisfaction of the judgment in respect to such money or damages is acknowledged as in ordinary cases. The clerk shall provide with the copy a memorandum of such acknowledgment of satisfaction and the entry thereof. Unless the memorandum is provided, no order upon the treasurer shall issue thereon. [Amended by 2003 c.576 §185]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 97.243 — Veterans’ remains coordinator to report veteran status informat
 
 ## Full text
 
-97.243 Veterans’ remains coordinator to report veteran status information to U.S. Department of Veterans Affairs and maintain list of reported eligible decedents.
+97.243 Veterans’ remains coordinator to report veteran status information to U.S. Department of Veterans Affairs and maintain list of reported eligible decedents. (1) A veterans’ remains coordinator who identifies or locates an eligible decedent shall report to the United States Department of Veterans Affairs:
 
-(1) A veterans’ remains coordinator who identifies or locates an eligible decedent shall report to the United States Department of Veterans Affairs: (a) Veteran status information known about the veteran associated with the eligible decedent; and (b) Contact information for the place and person in possession of the eligible decedent.
+(a) Veteran status information known about the veteran associated with the eligible decedent; and
 
-(2) The veterans’ remains coordinator shall establish and maintain a list of eligible decedents that are reported under subsection
+(b) Contact information for the place and person in possession of the eligible decedent.
 
-(1) of this section and make the list available in person or by telephone upon request by a county veterans’ service officer. [2023 c.402 §6] 
+(2) The veterans’ remains coordinator shall establish and maintain a list of eligible decedents that are reported under subsection (1) of this section and make the list available in person or by telephone upon request by a county veterans’ service officer. [2023 c.402 §6]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,11 @@ ORS 419B.510 — Termination upon finding child conceived as result of rape. Cha
 
 ## Full text
 
-419B.510 Termination upon finding child conceived as result of rape.
+419B.510 Termination upon finding child conceived as result of rape. (1) The rights of the parent may be terminated as provided in ORS 419B.500 if the court finds that the child or ward was conceived as the result of an act that led to the parent’s conviction for rape under ORS 163.355, 163.365 or 163.375 or other comparable law of another jurisdiction.
 
-(1) The rights of the parent may be terminated as provided in ORS 419B.500 if the court finds that the child or ward was conceived as the result of an act that led to the parent’s conviction for rape under ORS 163.355, 163.365 or 163.375 or other comparable law of another jurisdiction.
+(2) Termination of parental rights under subsection (1) of this section does not relieve the parent of any obligation to pay child support.
 
-(2) Termination of parental rights under subsection
-
-(1) of this section does not relieve the parent of any obligation to pay child support.
-
-(3) Termination of parental rights under subsection
-
-(1) of this section is an independent basis for termination of parental rights and the court need not make any of the considerations or findings described in ORS 419B.502, 419B.504, 419B.506 or 419B.508. [2011 c.438 §2; 2025 c.592 §143] 
+(3) Termination of parental rights under subsection (1) of this section is an independent basis for termination of parental rights and the court need not make any of the considerations or findings described in ORS 419B.502, 419B.504, 419B.506 or 419B.508. [2011 c.438 §2; 2025 c.592 §143]
 
 ## Provenance & change history
 

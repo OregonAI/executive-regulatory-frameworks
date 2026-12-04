@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 646A.170 — Remedies not exclusive. Chapter 646A (Chapter 646A), 2025 Editi
 
 ## Full text
 
-646A.170 Remedies not exclusive. The application of any remedy under any provision of ORS 646A.150 to 646A.172, 742.390 and 742.392 shall not preclude the application of any other remedy under ORS 646A.150 to 646A.172, 742.390 and 742.392 or any other provision of law. The application of any remedy under any provision of law shall not preclude the application of any remedy under ORS 646A.150 to 646A.172, 742.390 and 742.392. [Formerly 646.283] 
+646A.170 Remedies not exclusive. The application of any remedy under any provision of ORS 646A.150 to 646A.172, 742.390 and 742.392 shall not preclude the application of any other remedy under ORS 646A.150 to 646A.172, 742.390 and 742.392 or any other provision of law. The application of any remedy under any provision of law shall not preclude the application of any remedy under ORS 646A.150 to 646A.172, 742.390 and 742.392. [Formerly 646.283]
 
 ## Provenance & change history
 

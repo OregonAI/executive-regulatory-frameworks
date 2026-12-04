@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 431A.460 — Legislative findings. Chapter 431A (Chapter 431A), 2025 Edition
 
 ## Full text
 
-431A.460 Legislative findings. The Legislative Assembly recognizes that substance use disorders, including opioid and opiate addiction, negatively impact the residents of this state. Therefore, it is the intent of the Legislative Assembly that substance use disorders be considered as chronic illnesses for which commensurate treatment is available and provided. [2019 c.583 §1] 
+431A.460 Legislative findings. The Legislative Assembly recognizes that substance use disorders, including opioid and opiate addiction, negatively impact the residents of this state. Therefore, it is the intent of the Legislative Assembly that substance use disorders be considered as chronic illnesses for which commensurate treatment is available and provided. [2019 c.583 §1]
 
 ## Provenance & change history
 

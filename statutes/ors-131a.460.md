@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,17 @@ ORS 131A.460 — Asset Forfeiture Oversight Account. Chapter 131A (Civil Forfeit
 
 ## Full text
 
-131A.460 Asset Forfeiture Oversight Account.
+131A.460 Asset Forfeiture Oversight Account. (1) The Asset Forfeiture Oversight Account is established in the State Treasury, separate and distinct from the General Fund.
 
-(1) The Asset Forfeiture Oversight Account is established in the State Treasury, separate and distinct from the General Fund.
+(2) The following moneys shall be deposited into the State Treasury and credited to the Asset Forfeiture Oversight Account:
 
-(2) The following moneys shall be deposited into the State Treasury and credited to the Asset Forfeiture Oversight Account: (a) Moneys received from a public body under the provisions of ORS 131A.360 and 131A.365; and (b) Any other moneys appropriated to the Asset Forfeiture Oversight Account.
+(a) Moneys received from a public body under the provisions of ORS 131A.360 and 131A.365; and
+
+(b) Any other moneys appropriated to the Asset Forfeiture Oversight Account.
 
 (3) The State Treasurer may invest and reinvest moneys in the Asset Forfeiture Oversight Account in the manner provided by law. Interest earned by the account shall be credited to the account.
 
-(4) The moneys in the Asset Forfeiture Oversight Account are continuously appropriated to the Oregon Criminal Justice Commission to be used for the expenses of the Asset Forfeiture Oversight Advisory Committee. [2009 c.78 §51; 2011 c.504 §5] 
+(4) The moneys in the Asset Forfeiture Oversight Account are continuously appropriated to the Oregon Criminal Justice Commission to be used for the expenses of the Asset Forfeiture Oversight Advisory Committee. [2009 c.78 §51; 2011 c.504 §5]
 
 ## Provenance & change history
 

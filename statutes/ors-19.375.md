@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 19.375 — Cost of transcript. Chapter 19 (Appeals), 2025 Edition.
 
 ## Full text
 
-19.375 Cost of transcript.
+19.375 Cost of transcript. (1) Where more than one appeal is taken from the same judgment, only one original transcript shall be filed.
 
-(1) Where more than one appeal is taken from the same judgment, only one original transcript shall be filed.
-
-(2) The cost of preparing the transcript and copy shall be paid by the party designating it to be made, except that where a party has designated additional parts of the proceedings to be included in the transcript as provided in ORS 19.250 (2), the trial court on motion of such party may direct that the cost of preparing all or part of the additional parts of the transcript be paid by the appellant if it appears that such additional parts are necessary to the determination of the appeal. The cost of preparing the original and copy of the transcript shall be taxable as part of the costs on appeal. [Formerly 19.084] 
+(2) The cost of preparing the transcript and copy shall be paid by the party designating it to be made, except that where a party has designated additional parts of the proceedings to be included in the transcript as provided in ORS 19.250 (2), the trial court on motion of such party may direct that the cost of preparing all or part of the additional parts of the transcript be paid by the appellant if it appears that such additional parts are necessary to the determination of the appeal. The cost of preparing the original and copy of the transcript shall be taxable as part of the costs on appeal. [Formerly 19.084]
 
 ## Provenance & change history
 

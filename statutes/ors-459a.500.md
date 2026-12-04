@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 459A.500 — Definitions for ORS 459A.500 to 459A.520. Chapter 459A (Chapter
 
 (3) “Post-consumer waste” means a material that would normally be disposed of as a solid waste, having completed its life cycle as a consumer or manufacturing item.
 
-(4) “Recycled-content newsprint” means newsprint that includes post-consumer waste paper. [1991 c.385 §26; 1993 c.560 §90] 
+(4) “Recycled-content newsprint” means newsprint that includes post-consumer waste paper. [1991 c.385 §26; 1993 c.560 §90]
 
 ## Provenance & change history
 

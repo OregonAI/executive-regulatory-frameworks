@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 63.631 — Articles of dissolution. Chapter 63 (Limited Liability Companies)
 
 (1) The name of the limited liability company; and
 
-(2) The date the dissolution occurred. [1993 c.173 §60; 1995 c.93 §20] 
+(2) The date the dissolution occurred. [1993 c.173 §60; 1995 c.93 §20]
 
 ## Provenance & change history
 

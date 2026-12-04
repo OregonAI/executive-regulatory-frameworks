@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 94.965 — Effective date of registration. Chapter 94 (Real Property Develop
 
 (2) The commissioner grants the registration effective as of an earlier date; or
 
-(3) The applicant consents to a delay of the effective date. [1985 c.639 §5] 
+(3) The applicant consents to a delay of the effective date. [1985 c.639 §5]
 
 ## Provenance & change history
 

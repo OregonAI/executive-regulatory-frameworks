@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,45 @@ ORS 743A.145 — Orthotic and prosthetic devices; rules. Chapter 743A (Chapter 7
 
 ## Full text
 
-743A.145 Orthotic and prosthetic devices; rules.
+743A.145 Orthotic and prosthetic devices; rules. (1) As used in this section:
 
-(1) As used in this section: (a) “Device” means: (A) An orthotic device. (B) A prosthetic device. (b) “Orthotic device” means a rigid or semirigid device supporting a weak or deformed leg, foot, arm, hand, back or neck, or restricting or eliminating motion in a diseased or injured leg, foot, arm, hand, back or neck. (c) “Prosthetic device” means an artificial limb device or appliance designed to replace in whole or in part an arm or a leg.
+(a) “Device” means:
 
-(2) All individual and group health insurance policies providing coverage for the expenses of hospital, medical or surgical services or supplies shall provide coverage for devices. The coverage required by this subsection includes: (a) Devices that are determined to be medically necessary to restore or maintain the ability to complete activities of daily living or essential job-related activities and that are not solely for comfort or convenience. (b) All services and supplies medically necessary for the effective use of a device, including design formulation, fabrication, material and component selection, measurements, fittings, static and dynamic alignments and patient instruction in the use of the device. (c) Replacement of a device or any part of a device, if the replacement is determined to be medically necessary, based on: (A) A change in the physiological condition of the insured; (B) An irreparable change in the condition of the device or part of the device; or (C) The device, or a part of the device, requiring repair and the cost of the repair would be more than 60 percent of the cost of the replacement device or replacement part of the device. (d) Repair of a device or any part of a device, if the repair is determined to be medically necessary, based on: (A) A change in the physiological condition of the insured; or (B) A change in the condition of the device or part of the device. (e) Devices that are determined to be medically necessary and the most appropriate model that meets the medical needs of the insured for purposes of performing physical activities, including but not limited to running, biking, swimming and strength training, and that maximizes the insured’s whole-body health, including lower and upper limb function.
+(A) An orthotic device.
+
+(B) A prosthetic device.
+
+(b) “Orthotic device” means a rigid or semirigid device supporting a weak or deformed leg, foot, arm, hand, back or neck, or restricting or eliminating motion in a diseased or injured leg, foot, arm, hand, back or neck.
+
+(c) “Prosthetic device” means an artificial limb device or appliance designed to replace in whole or in part an arm or a leg.
+
+(2) All individual and group health insurance policies providing coverage for the expenses of hospital, medical or surgical services or supplies shall provide coverage for devices. The coverage required by this subsection includes:
+
+(a) Devices that are determined to be medically necessary to restore or maintain the ability to complete activities of daily living or essential job-related activities and that are not solely for comfort or convenience.
+
+(b) All services and supplies medically necessary for the effective use of a device, including design formulation, fabrication, material and component selection, measurements, fittings, static and dynamic alignments and patient instruction in the use of the device.
+
+(c) Replacement of a device or any part of a device, if the replacement is determined to be medically necessary, based on:
+
+(A) A change in the physiological condition of the insured;
+
+(B) An irreparable change in the condition of the device or part of the device; or
+
+(C) The device, or a part of the device, requiring repair and the cost of the repair would be more than 60 percent of the cost of the replacement device or replacement part of the device.
+
+(d) Repair of a device or any part of a device, if the repair is determined to be medically necessary, based on:
+
+(A) A change in the physiological condition of the insured; or
+
+(B) A change in the condition of the device or part of the device.
+
+(e) Devices that are determined to be medically necessary and the most appropriate model that meets the medical needs of the insured for purposes of performing physical activities, including but not limited to running, biking, swimming and strength training, and that maximizes the insured’s whole-body health, including lower and upper limb function.
 
 (3) The Director of the Department of Consumer and Business Services shall adopt and annually update rules listing the devices covered under this section. The list shall be no more restrictive than the list of devices and supplies in the Medicare fee schedule for Durable Medical Equipment, Prosthetics, Orthotics and Supplies, but only to the extent consistent with this section.
 
-(4) The coverage required by subsection
+(4) The coverage required by subsection (2) of this section may be made subject to, and no more restrictive than, the provisions of a health insurance policy that apply to other benefits under the policy.
 
-(2) of this section may be made subject to, and no more restrictive than, the provisions of a health insurance policy that apply to other benefits under the policy.
-
-(5) If the coverage under subsection
-
-(2) of this section is provided through a managed care organization, the insured shall have access to medically necessary clinical care and to devices and technology from not fewer than two distinct Oregon prosthetic and orthotic providers in the managed care organization’s provider network.
+(5) If the coverage under subsection (2) of this section is provided through a managed care organization, the insured shall have access to medically necessary clinical care and to devices and technology from not fewer than two distinct Oregon prosthetic and orthotic providers in the managed care organization’s provider network.
 
 (6) An individual or group health plan may not deny coverage for a prosthetic or orthotic benefit for an insured with limb loss, impairment or absence to restore or maintain the ability to perform a physical activity if a benefit would be covered for medical or surgical intervention for a person without limb loss, impairment or absence to restore or maintain the ability to perform the same physical activity.
 
@@ -70,11 +94,9 @@ ORS 743A.145 — Orthotic and prosthetic devices; rules. Chapter 743A (Chapter 7
 
 (8) This section is exempt from ORS 743A.001.
 
-(9) The coverage requirements described in subsections (2)(e),
+(9) The coverage requirements described in subsections (2)(e), (6) and (7) of this section do not apply to a health benefit plan offered by the Public Employees’ Benefit Board or the Oregon Educators Benefit Board, unless the plans offered by the Public Employees’ Benefit Board or the Oregon Educators Benefit Board elect to provide the coverage and provide notice to the Department of Consumer and Business Services in the form and manner described by the department by rule. [2023 c.113 §2; 2025 c.259 §1]
 
-(6) and
-
-(7) of this section do not apply to a health benefit plan offered by the Public Employees’ Benefit Board or the Oregon Educators Benefit Board, unless the plans offered by the Public Employees’ Benefit Board or the Oregon Educators Benefit Board elect to provide the coverage and provide notice to the Department of Consumer and Business Services in the form and manner described by the department by rule. [2023 c.113 §2; 2025 c.259 §1] Note: 743A.145 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743A or any series therein. See Preface to Oregon Revised Statutes for further explanation. 
+Note: 743A.145 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743A or any series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

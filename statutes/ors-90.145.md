@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,13 @@ ORS 90.145 — Tenant or applicant who conducts repairs, routine maintenance or 
 
 ## Full text
 
-90.145 Tenant or applicant who conducts repairs, routine maintenance or cleaning services not employee of landlord; restrictions.
+90.145 Tenant or applicant who conducts repairs, routine maintenance or cleaning services not employee of landlord; restrictions. (1) A tenant who occupies or an applicant who will occupy a dwelling unit and who conducts repairs, routine maintenance or cleaning services on that dwelling unit in exchange for a reduction in rent pursuant to a written or oral agreement with the landlord is not an employee of the landlord.
 
-(1) A tenant who occupies or an applicant who will occupy a dwelling unit and who conducts repairs, routine maintenance or cleaning services on that dwelling unit in exchange for a reduction in rent pursuant to a written or oral agreement with the landlord is not an employee of the landlord.
-
-(2) A tenant or an applicant described in subsection
-
-(1) of this section may not conduct electrical or plumbing installation, maintenance or repair unless properly licensed under ORS 479.510 to 479.945 or ORS chapter 693. The tenant or applicant is not required to obtain a plumbing contractor license under ORS 447.040 to perform work under this section.
+(2) A tenant or an applicant described in subsection (1) of this section may not conduct electrical or plumbing installation, maintenance or repair unless properly licensed under ORS 479.510 to 479.945 or ORS chapter 693. The tenant or applicant is not required to obtain a plumbing contractor license under ORS 447.040 to perform work under this section.
 
 (3) Nothing in this section diminishes the obligations of a landlord to maintain the dwelling unit in a habitable condition under ORS 90.320 or 90.730.
 
-(4) Any electrical or plumbing installation, maintenance or repair work performed by a tenant or an applicant under this section must comply with ORS 447.010 to 447.156 and 479.510 to 479.945. [1995 c.773 §2; 1999 c.676 §9; 2005 c.758 §6] 
+(4) Any electrical or plumbing installation, maintenance or repair work performed by a tenant or an applicant under this section must comply with ORS 447.010 to 447.156 and 479.510 to 479.945. [1995 c.773 §2; 1999 c.676 §9; 2005 c.758 §6]
 
 ## Provenance & change history
 

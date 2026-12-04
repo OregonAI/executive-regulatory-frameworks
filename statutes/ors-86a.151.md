@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,11 +50,15 @@ ORS 86A.151 — Liability of person that employs mortgage loan originator; recov
 
 ## Full text
 
-86A.151 Liability of person that employs mortgage loan originator; recovery of damages; limitations on proceeding; action against bond or letter of credit; attorney fees.
+86A.151 Liability of person that employs mortgage loan originator; recovery of damages; limitations on proceeding; action against bond or letter of credit; attorney fees. (1) A person that employs a mortgage loan originator or under the provisions of ORS 86A.200 to 86A.239 should employ a mortgage loan originator is liable as provided in subsection (2) of this section for an ascertainable loss of money or property, real or personal, in a residential mortgage transaction if the person engages in a residential mortgage transaction in which the person:
 
-(1) A person that employs a mortgage loan originator or under the provisions of ORS 86A.200 to 86A.239 should employ a mortgage loan originator is liable as provided in subsection
+(a) Violates a provision of ORS 86A.200 to 86A.239, except ORS 86A.236 (11), or ORS 86A.095 to 86A.198, except ORS 86A.115 (4); or
 
-(2) of this section for an ascertainable loss of money or property, real or personal, in a residential mortgage transaction if the person engages in a residential mortgage transaction in which the person: (a) Violates a provision of ORS 86A.200 to 86A.239, except ORS 86A.236 (11), or ORS 86A.095 to 86A.198, except ORS 86A.115 (4); or (b)(A)(i) Makes an untrue statement of a material fact; or (ii) Omits from a statement a material fact that would make the statement not misleading in light of the circumstances under which the person makes the statement; and (B) Fails to prove that the person did not know, or in the exercise of reasonable care could not have known, of the untrue statement or omission.
+(b)(A)(i) Makes an untrue statement of a material fact; or
+
+(ii) Omits from a statement a material fact that would make the statement not misleading in light of the circumstances under which the person makes the statement; and
+
+(B) Fails to prove that the person did not know, or in the exercise of reasonable care could not have known, of the untrue statement or omission.
 
 (2) The person suffering ascertainable loss may recover damages in an amount equal to the ascertainable loss.
 
@@ -62,21 +66,21 @@ ORS 86A.151 — Liability of person that employs mortgage loan originator; recov
 
 (4) Except as otherwise provided in this subsection, an action or suit may not be commenced under this section more than three years after the residential mortgage transaction. An action under this section for a violation under subsection (1)(b) of this section or ORS 86A.154 may be commenced within three years after the residential mortgage transaction or two years after the person bringing the action discovered or should have discovered the facts on which the action is based, whichever is later, but not later than five years after the date of the residential mortgage transaction. Failure to commence an action on a timely basis is an affirmative defense.
 
-(5) A person has a right of action under the corporate surety bond or irrevocable letter of credit required under ORS 86A.106 or 86A.227 if the person: (a) Initiates a mortgage banking loan or mortgage loan application; and (b) Has a right of action against another person under this section.
+(5) A person has a right of action under the corporate surety bond or irrevocable letter of credit required under ORS 86A.106 or 86A.227 if the person:
 
-(6) Subsection
+(a) Initiates a mortgage banking loan or mortgage loan application; and
 
-(3) of this section does not limit a person’s liability: (a) For conduct other than in the circumstances described in subsection
+(b) Has a right of action against another person under this section.
 
-(3) of this section; or (b) Under any other law.
+(6) Subsection (3) of this section does not limit a person’s liability:
 
-(7) Except as provided in subsection
+(a) For conduct other than in the circumstances described in subsection (3) of this section; or
 
-(8) of this section, the court may award reasonable attorney fees to the prevailing party in an action under this section.
+(b) Under any other law.
 
-(8) The court may not award attorney fees to a prevailing defendant under the provisions of subsection
+(7) Except as provided in subsection (8) of this section, the court may award reasonable attorney fees to the prevailing party in an action under this section.
 
-(7) of this section if the action under this section is maintained as a class action pursuant to ORCP 32. [Formerly 59.925; 2011 c.9 §5] 
+(8) The court may not award attorney fees to a prevailing defendant under the provisions of subsection (7) of this section if the action under this section is maintained as a class action pursuant to ORCP 32. [Formerly 59.925; 2011 c.9 §5]
 
 ## Provenance & change history
 

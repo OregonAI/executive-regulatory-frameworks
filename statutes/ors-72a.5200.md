@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 72A.5200 — Lessee’s incidental and consequential damages. Chapter 72A (L
 
 ## Full text
 
-72A.5200 Lessee’s incidental and consequential damages.
+72A.5200 Lessee’s incidental and consequential damages. (1) Incidental damages resulting from a lessor’s default include expenses reasonably incurred in inspection, receipt, transportation, and care and custody of goods rightfully rejected or goods the acceptance of which is justifiably revoked, any commercially reasonable charges, expenses or commissions in connection with effecting cover and any other reasonable expense incident to the default.
 
-(1) Incidental damages resulting from a lessor’s default include expenses reasonably incurred in inspection, receipt, transportation, and care and custody of goods rightfully rejected or goods the acceptance of which is justifiably revoked, any commercially reasonable charges, expenses or commissions in connection with effecting cover and any other reasonable expense incident to the default.
+(2) Consequential damages resulting from a lessor’s default include:
 
-(2) Consequential damages resulting from a lessor’s default include: (a) Any loss resulting from general or particular requirements and needs of which the lessor at the time of contracting had reason to know and which could not reasonably be prevented by cover or otherwise; and (b) Injury to person or property proximately resulting from any breach of warranty. [1989 c.676 §67] 
+(a) Any loss resulting from general or particular requirements and needs of which the lessor at the time of contracting had reason to know and which could not reasonably be prevented by cover or otherwise; and
+
+(b) Injury to person or property proximately resulting from any breach of warranty. [1989 c.676 §67]
 
 ## Provenance & change history
 

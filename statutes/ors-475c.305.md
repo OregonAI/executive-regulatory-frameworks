@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -69,7 +69,7 @@ ORS 475C.305 — Applicability of provisions to homegrown plants, homemade canna
 
 (9) To the delivery of not more than 72 ounces of cannabinoid products in liquid form at a time by a person 21 years of age or older to another person 21 years of age or older for noncommercial purposes.
 
-(10) To the delivery of not more than 16 ounces of cannabinoid concentrates at a time by a person 21 years of age or older to another person 21 years of age or older for noncommercial purposes. [Formerly 475B.301] 
+(10) To the delivery of not more than 16 ounces of cannabinoid concentrates at a time by a person 21 years of age or older to another person 21 years of age or older for noncommercial purposes. [Formerly 475B.301]
 
 ## Provenance & change history
 

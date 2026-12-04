@@ -23,7 +23,7 @@ enacted: 1955
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,17 @@ ORS 97.450 — Discontinuance of cemetery and removal of remains and markers. Ch
 
 ## Full text
 
-97.450 Discontinuance of cemetery and removal of remains and markers. (1)(a) Whenever any cemetery that is within the limits of any county, city or town has been abandoned, or it is desirable to abandon such cemetery, the governing body of any county, if the cemetery is owned by the county, or the corporate authorities of the city or town, if the cemetery is owned by the city or town, or the trustees or directors, if the cemetery is owned by an association or corporation, may order that such burial ground be discontinued, have the remains of all persons interred in the cemetery moved to some other suitable place and provide for the removal and reerection of all stones and monuments marking said graves. Each removal must be made in an appropriate manner and in accordance with the directions of the Director of the Oregon Health Authority. Prior to any removal authorized under this section, written notice must be given to the family, or next of kin of the deceased, if known, and if unknown, notice of the removal shall be published for at least four successive weeks in a newspaper of general circulation in the county in which the cemetery is located and twice in a newspaper with statewide circulation. (b) Any removal and the costs of the proceedings under this section shall be at the expense of the county, city or town, individual, corporation or association owning the cemetery to be moved.
+97.450 Discontinuance of cemetery and removal of remains and markers. (1)(a) Whenever any cemetery that is within the limits of any county, city or town has been abandoned, or it is desirable to abandon such cemetery, the governing body of any county, if the cemetery is owned by the county, or the corporate authorities of the city or town, if the cemetery is owned by the city or town, or the trustees or directors, if the cemetery is owned by an association or corporation, may order that such burial ground be discontinued, have the remains of all persons interred in the cemetery moved to some other suitable place and provide for the removal and reerection of all stones and monuments marking said graves. Each removal must be made in an appropriate manner and in accordance with the directions of the Director of the Oregon Health Authority. Prior to any removal authorized under this section, written notice must be given to the family, or next of kin of the deceased, if known, and if unknown, notice of the removal shall be published for at least four successive weeks in a newspaper of general circulation in the county in which the cemetery is located and twice in a newspaper with statewide circulation.
 
-(2) Notwithstanding subsection (1)(a) of this section, a cemetery or burial ground containing human remains that were interred before February 14, 1909, may not be discontinued or declared abandoned or have remains removed from the burial ground or cemetery without prior notice to and comment by the Oregon Commission on Historic Cemeteries. When commenting on a request to discontinue or declare abandoned a cemetery or burial ground, the commission shall consider: (a) The listing of the cemetery or burial ground under ORS 97.782; (b) The historic significance of the cemetery or graves included in the request; and (c) The findings of any archaeological survey of the cemetery or burial ground. [Amended by 1955 c.472 §1; 2003 c.237 §2; 2009 c.595 §63] 
+(b) Any removal and the costs of the proceedings under this section shall be at the expense of the county, city or town, individual, corporation or association owning the cemetery to be moved.
+
+(2) Notwithstanding subsection (1)(a) of this section, a cemetery or burial ground containing human remains that were interred before February 14, 1909, may not be discontinued or declared abandoned or have remains removed from the burial ground or cemetery without prior notice to and comment by the Oregon Commission on Historic Cemeteries. When commenting on a request to discontinue or declare abandoned a cemetery or burial ground, the commission shall consider:
+
+(a) The listing of the cemetery or burial ground under ORS 97.782;
+
+(b) The historic significance of the cemetery or graves included in the request; and
+
+(c) The findings of any archaeological survey of the cemetery or burial ground. [Amended by 1955 c.472 §1; 2003 c.237 §2; 2009 c.595 §63]
 
 ## Provenance & change history
 

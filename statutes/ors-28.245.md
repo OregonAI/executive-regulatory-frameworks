@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 28.245 — Severability. Chapter 28 (Declaratory Judgments; Certification of
 
 ## Full text
 
-28.245 Severability. If any provision of ORS 28.200 to 28.255 or the application thereof to any person, court, or circumstance is held invalid the invalidity does not affect other provisions or applications of ORS 28.200 to 28.255 which can be given effect without the invalid provision or application, and to this end the provisions of ORS 28.200 to 28.255 are severable. [1983 c.103 §10] Note: See note under 28.200. 
+28.245 Severability. If any provision of ORS 28.200 to 28.255 or the application thereof to any person, court, or circumstance is held invalid the invalidity does not affect other provisions or applications of ORS 28.200 to 28.255 which can be given effect without the invalid provision or application, and to this end the provisions of ORS 28.200 to 28.255 are severable. [1983 c.103 §10]
+
+Note: See note under 28.200.
 
 ## Provenance & change history
 

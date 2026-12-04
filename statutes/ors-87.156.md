@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 87.156 — Innkeeper’s lien. Chapter 87 (Statutory Liens), 2025 Edition.
 
 ## Full text
 
-87.156 Innkeeper’s lien.
+87.156 Innkeeper’s lien. (1) Except as provided in subsection (2) of this section, the keeper of an inn, hotel or motel has a lien on the chattels brought into the inn, hotel or motel belonging to or under the control of a guest or boarder for the reasonable or agreed charges due the keeper from the guest or boarder for accommodation, board and lodging, services, money, labor and materials furnished at the request of the guest or boarder by the keeper. The keeper may retain possession of the chattels until those charges are paid.
 
-(1) Except as provided in subsection
+(2)(a) The keeper may not retain prescription or nonprescription medications, medical equipment or apparatus, food or children’s clothing or accessories after the guest or boarder requests return of the property.
 
-(2) of this section, the keeper of an inn, hotel or motel has a lien on the chattels brought into the inn, hotel or motel belonging to or under the control of a guest or boarder for the reasonable or agreed charges due the keeper from the guest or boarder for accommodation, board and lodging, services, money, labor and materials furnished at the request of the guest or boarder by the keeper. The keeper may retain possession of the chattels until those charges are paid. (2)(a) The keeper may not retain prescription or nonprescription medications, medical equipment or apparatus, food or children’s clothing or accessories after the guest or boarder requests return of the property. (b) If the keeper retains property in violation of this subsection, the keeper waives any claim to unpaid charges against the guest or boarder. (c) In any action brought by the guest or boarder to compel the return of the property or to recover damages based on its retention, the prevailing party may recover attorney fees. [1975 c.648 §4; 1989 c.590 §2; 2009 c.599 §16] 
+(b) If the keeper retains property in violation of this subsection, the keeper waives any claim to unpaid charges against the guest or boarder.
+
+(c) In any action brought by the guest or boarder to compel the return of the property or to recover damages based on its retention, the prevailing party may recover attorney fees. [1975 c.648 §4; 1989 c.590 §2; 2009 c.599 §16]
 
 ## Provenance & change history
 

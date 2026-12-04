@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 74A.5040 — Order in which items and payment orders may be charged to accou
 
 ## Full text
 
-74A.5040 Order in which items and payment orders may be charged to account; order of withdrawals from account.
+74A.5040 Order in which items and payment orders may be charged to account; order of withdrawals from account. (1) If a receiving bank has received more than one payment order of the sender or one or more payment orders and other items that are payable from the sender’s account, the bank may charge the sender’s account with respect to the various orders and items in any sequence.
 
-(1) If a receiving bank has received more than one payment order of the sender or one or more payment orders and other items that are payable from the sender’s account, the bank may charge the sender’s account with respect to the various orders and items in any sequence.
-
-(2) In determining whether a credit to an account has been withdrawn by the holder of the account or applied to a debt of the holder of the account, credits first made to the account are first withdrawn or applied. [1991 c.442 §35] 
+(2) In determining whether a credit to an account has been withdrawn by the holder of the account or applied to a debt of the holder of the account, credits first made to the account are first withdrawn or applied. [1991 c.442 §35]
 
 ## Provenance & change history
 

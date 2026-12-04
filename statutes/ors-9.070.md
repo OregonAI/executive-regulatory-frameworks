@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 9.070 — Duties of president and president-elect; deposit and disbursement 
 
 ## Full text
 
-9.070 Duties of president and president-elect; deposit and disbursement of fees.
+9.070 Duties of president and president-elect; deposit and disbursement of fees. (1) The president shall preside at all meetings of the house of delegates and of the board of governors, and in the president’s absence or inability to act, the president shall designate another officer to preside. The board of governors may prescribe other duties of the president and president-elect.
 
-(1) The president shall preside at all meetings of the house of delegates and of the board of governors, and in the president’s absence or inability to act, the president shall designate another officer to preside. The board of governors may prescribe other duties of the president and president-elect.
-
-(2) All fees shall be paid into the treasury of the Oregon State Bar, and when so paid shall become part of its funds and shall be disbursed only on order of the board of governors. [Amended by 1981 c.193 §4; 1991 c.331 §1; 1995 c.302 §4; 2017 c.94 §14] 
+(2) All fees shall be paid into the treasury of the Oregon State Bar, and when so paid shall become part of its funds and shall be disbursed only on order of the board of governors. [Amended by 1981 c.193 §4; 1991 c.331 §1; 1995 c.302 §4; 2017 c.94 §14]
 
 ## Provenance & change history
 

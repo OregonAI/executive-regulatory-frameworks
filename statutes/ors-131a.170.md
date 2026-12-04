@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 131A.170 — Expedited hearing on claim. Chapter 131A (Civil Forfeiture), 20
 
 ## Full text
 
-131A.170 Expedited hearing on claim.
+131A.170 Expedited hearing on claim. (1) A person claiming an interest in seized property may file a petition for an expedited hearing within 15 days after service of a forfeiture notice on the person or within such further time as the court may allow for good cause shown.
 
-(1) A person claiming an interest in seized property may file a petition for an expedited hearing within 15 days after service of a forfeiture notice on the person or within such further time as the court may allow for good cause shown.
+(2) A petition for an expedited hearing must contain a claim as described in ORS 131A.165 if a claim has not previously been filed. The petition must indicate whether the petitioner seeks one or more of the following:
 
-(2) A petition for an expedited hearing must contain a claim as described in ORS 131A.165 if a claim has not previously been filed. The petition must indicate whether the petitioner seeks one or more of the following: (a) A determination at the hearing of any of the affirmative defenses provided for in ORS 131A.260. (b) An order restoring custody of seized property to the petitioner during the pendency of the proceedings. (c) Appointment of a receiver.
+(a) A determination at the hearing of any of the affirmative defenses provided for in ORS 131A.260.
+
+(b) An order restoring custody of seized property to the petitioner during the pendency of the proceedings.
+
+(c) Appointment of a receiver.
 
 (3) A person filing a petition under this section shall serve a copy of the petition on all persons known to have an interest in the property. Service must be made as provided in ORCP 7 D. Service by publication is not required before an expedited hearing.
 
@@ -62,7 +66,7 @@ ORS 131A.170 — Expedited hearing on claim. Chapter 131A (Civil Forfeiture), 20
 
 (6) If the petition is denied, and the petitioner subsequently discovers evidence relevant to the claimed relief, the petitioner may file a new petition under this section at any time before a trial in the forfeiture action. The new petition shall be served as provided in ORS 131A.230.
 
-(7) The parties in a forfeiture action may at any time stipulate to the entry of an order restoring custody of seized property to a petitioner who claims an interest in the property. The order shall comply with the requirements of ORS 131A.180 (1). [2009 c.78 §22] 
+(7) The parties in a forfeiture action may at any time stipulate to the entry of an order restoring custody of seized property to a petitioner who claims an interest in the property. The order shall comply with the requirements of ORS 131A.180 (1). [2009 c.78 §22]
 
 ## Provenance & change history
 

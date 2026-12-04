@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,21 @@ ORS 646A.832 — Exceptions to license requirement; prohibited representations; 
 
 ## Full text
 
-646A.832 Exceptions to license requirement; prohibited representations; acts of employees.
+646A.832 Exceptions to license requirement; prohibited representations; acts of employees. (1) An employee, agent or authorized representative of a vendor policyholder may issue, sell or offer for sale portable electronics insurance coverage to a customer without obtaining a limited license under ORS 646A.823 if:
 
-(1) An employee, agent or authorized representative of a vendor policyholder may issue, sell or offer for sale portable electronics insurance coverage to a customer without obtaining a limited license under ORS 646A.823 if: (a) The vendor policyholder has been issued a limited license under ORS 646A.823; and (b) The insurer or the supervising entity that issued a policy of portable electronics insurance to the vendor policyholder develops a training program for employees, agents and authorized representatives of the vendor policyholder that: (A) Is completed by employees, agents and authorized representatives of the vendor policyholder who are directly engaged in the issuing, selling or offering for sale of portable electronics insurance coverage to customers; (B) Includes basic instruction about portable electronics insurance coverage and the disclosures required under ORS 646A.829; and (C) If delivered electronically, includes a supplementary education program that is conducted and overseen by employees of the insurer or the supervising entity.
+(a) The vendor policyholder has been issued a limited license under ORS 646A.823; and
+
+(b) The insurer or the supervising entity that issued a policy of portable electronics insurance to the vendor policyholder develops a training program for employees, agents and authorized representatives of the vendor policyholder that:
+
+(A) Is completed by employees, agents and authorized representatives of the vendor policyholder who are directly engaged in the issuing, selling or offering for sale of portable electronics insurance coverage to customers;
+
+(B) Includes basic instruction about portable electronics insurance coverage and the disclosures required under ORS 646A.829; and
+
+(C) If delivered electronically, includes a supplementary education program that is conducted and overseen by employees of the insurer or the supervising entity.
 
 (2) An employee, agent or authorized representative of a vendor policyholder who is authorized to issue, sell or offer for sale portable electronics insurance coverage under this section may not advertise, represent or otherwise hold themselves out as holding a limited license under ORS 646A.823 or being a licensed insurer or insurance producer as those terms are defined in ORS 731.104 and 731.106 unless the employee, agent or authorized representative has been issued a limited license or is licensed as an insurer or insurance producer under the laws of this state.
 
-(3) The acts of an employee, agent or authorized representative of a vendor policyholder who is authorized to issue, sell or offer for sale portable electronics insurance coverage under this section are deemed to be the acts of the vendor policyholder for purposes of ORS 646A.820 to 646A.838. [Formerly 646A.585] 
+(3) The acts of an employee, agent or authorized representative of a vendor policyholder who is authorized to issue, sell or offer for sale portable electronics insurance coverage under this section are deemed to be the acts of the vendor policyholder for purposes of ORS 646A.820 to 646A.838. [Formerly 646A.585]
 
 ## Provenance & change history
 

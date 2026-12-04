@@ -23,7 +23,7 @@ enacted: 2022
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 475C.203 — License assignment program; rules. Chapter 475C (Chapter 475C),
 
 ## Full text
 
-475C.203 License assignment program; rules.
+475C.203 License assignment program; rules. (1) The Oregon Liquor and Cannabis Commission may adopt rules to establish a program to assign expired, relinquished or otherwise suspended licenses issued under ORS 475C.005 to 475C.525 to qualified applicants.
 
-(1) The Oregon Liquor and Cannabis Commission may adopt rules to establish a program to assign expired, relinquished or otherwise suspended licenses issued under ORS 475C.005 to 475C.525 to qualified applicants.
+(2) In establishing and operating the program described in subsection (1) of this section, the commission may consult with other state agencies, including the Governor’s office, as the commission determines is necessary.
 
-(2) In establishing and operating the program described in subsection
+(3) The commission may adopt other rules as necessary to carry out this section. [2022 c.108 §4]
 
-(1) of this section, the commission may consult with other state agencies, including the Governor’s office, as the commission determines is necessary.
-
-(3) The commission may adopt other rules as necessary to carry out this section. [2022 c.108 §4] (Conduct of Licensees) 
+(Conduct of Licensees)
 
 ## Provenance & change history
 

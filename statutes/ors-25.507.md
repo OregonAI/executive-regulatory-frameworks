@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 25.507 — Tribunals for establishment of parentage or for child support ord
 
 ## Full text
 
-25.507 Tribunals for establishment of parentage or for child support order.
+25.507 Tribunals for establishment of parentage or for child support order. (1) Except as otherwise provided in subsection (2) of this section, the administrator may act as the tribunal described in ORS 110.504 in the establishment of parentage or of a child support order, or in the modification or enforcement of a child support order.
 
-(1) Except as otherwise provided in subsection
+(2)(a) When a hearing is requested pursuant to ORS 25.513, the tribunal is the Office of Administrative Hearings, except as provided in ORS 25.550.
 
-(2) of this section, the administrator may act as the tribunal described in ORS 110.504 in the establishment of parentage or of a child support order, or in the modification or enforcement of a child support order. (2)(a) When a hearing is requested pursuant to ORS 25.513, the tribunal is the Office of Administrative Hearings, except as provided in ORS 25.550. (b) When an order is appealed pursuant to ORS 25.513 (6), the tribunal is a circuit court. [Formerly 416.419; 2025 c.592 §93] 
+(b) When an order is appealed pursuant to ORS 25.513 (6), the tribunal is a circuit court. [Formerly 416.419; 2025 c.592 §93]
 
 ## Provenance & change history
 

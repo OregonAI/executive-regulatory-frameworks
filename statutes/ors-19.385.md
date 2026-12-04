@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 19.385 — Audio records. Chapter 19 (Appeals), 2025 Edition.
 
 ## Full text
 
-19.385 Audio records. Where the trial proceedings are recorded on audio records, the court to which the appeal is made may waive transcription and provide for hearing of the appeal on the basis of the audio records alone under such rules as the court may prescribe. The reporter shall certify and file the audio recordings with the trial court administrator immediately upon receiving notice that the appeal is to be heard on the basis of the recordings alone. [Formerly 19.069; 1999 c.367 §15] 
+19.385 Audio records. Where the trial proceedings are recorded on audio records, the court to which the appeal is made may waive transcription and provide for hearing of the appeal on the basis of the audio records alone under such rules as the court may prescribe. The reporter shall certify and file the audio recordings with the trial court administrator immediately upon receiving notice that the appeal is to be heard on the basis of the recordings alone. [Formerly 19.069; 1999 c.367 §15]
 
 ## Provenance & change history
 

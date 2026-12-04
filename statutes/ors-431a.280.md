@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,11 +56,23 @@ ORS 431A.280 — Biennial report to Legislative Assembly. Chapter 431A (Chapter 
 
 (1) Any revisions made under ORS 431A.255 to the list of high priority chemicals of concern for children’s health used in children’s products.
 
-(2) The number of manufacturers of children’s products in compliance with ORS 431A.258 and an analysis of the information collected pursuant to ORS 431A.258 specifying: (a) The number and types of children’s products sold or offered for sale in this state that contain high priority chemicals of concern for children’s health used in children’s products. (b) The range of amounts of high priority chemicals of concern for children’s health used in children’s products, by product category, and the total number of and most frequently disclosed high priority chemicals of concern for children’s health used in children’s products. (c) The potential for exposure to high priority chemicals of concern for children’s health used in children’s products based on the number of children’s products sold or offered for sale in this state that contain chemicals on the list established under ORS 431A.255, likely exposure routes and the typical use patterns for the children’s products that contain chemicals on the list established under ORS 431A.255. (d) Recommendations to limit, reduce or prevent exposure to high priority chemicals of concern for children’s health used in children’s products based on an analysis of the information collected. (3)(a) Details about the implementation of ORS 431A.263 and 431A.265 regarding hazard assessments and waivers. In cases where the authority grants waivers for the continued use of high priority chemicals of concern for children’s health used in children’s products and the waiver application includes an alternatives assessment, the authority may develop recommendations on opportunities to provide technical assistance, provide grants and promote public-private partnerships and other actions to encourage manufacturers to produce children’s products through green chemistry and that do not contain high priority chemicals of concern for children’s health used in children’s products. (b) In developing the recommendations described in paragraph (a) of this subsection, the authority may consult with the Department of Environmental Quality, the Oregon Business Development Department and other state agencies.
+(2) The number of manufacturers of children’s products in compliance with ORS 431A.258 and an analysis of the information collected pursuant to ORS 431A.258 specifying:
+
+(a) The number and types of children’s products sold or offered for sale in this state that contain high priority chemicals of concern for children’s health used in children’s products.
+
+(b) The range of amounts of high priority chemicals of concern for children’s health used in children’s products, by product category, and the total number of and most frequently disclosed high priority chemicals of concern for children’s health used in children’s products.
+
+(c) The potential for exposure to high priority chemicals of concern for children’s health used in children’s products based on the number of children’s products sold or offered for sale in this state that contain chemicals on the list established under ORS 431A.255, likely exposure routes and the typical use patterns for the children’s products that contain chemicals on the list established under ORS 431A.255.
+
+(d) Recommendations to limit, reduce or prevent exposure to high priority chemicals of concern for children’s health used in children’s products based on an analysis of the information collected.
+
+(3)(a) Details about the implementation of ORS 431A.263 and 431A.265 regarding hazard assessments and waivers. In cases where the authority grants waivers for the continued use of high priority chemicals of concern for children’s health used in children’s products and the waiver application includes an alternatives assessment, the authority may develop recommendations on opportunities to provide technical assistance, provide grants and promote public-private partnerships and other actions to encourage manufacturers to produce children’s products through green chemistry and that do not contain high priority chemicals of concern for children’s health used in children’s products.
+
+(b) In developing the recommendations described in paragraph (a) of this subsection, the authority may consult with the Department of Environmental Quality, the Oregon Business Development Department and other state agencies.
 
 (4) A summary of compliance testing results obtained under ORS 431A.270.
 
-(5) Any recommendations submitted to the authority by manufacturers under ORS 431A.258 (7). [2015 c.786 §13] 
+(5) Any recommendations submitted to the authority by manufacturers under ORS 431A.258 (7). [2015 c.786 §13]
 
 ## Provenance & change history
 

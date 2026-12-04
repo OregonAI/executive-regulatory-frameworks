@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 181A.150 — Forensic laboratories. Chapter 181A (State Police; Public Safet
 
 ## Full text
 
-181A.150 Forensic laboratories.
+181A.150 Forensic laboratories. (1) The Department of State Police may establish forensic laboratories.
 
-(1) The Department of State Police may establish forensic laboratories.
-
-(2) Subject to available funding, the forensic laboratories shall furnish generally accepted types of forensic services to criminal justice agencies in this state. The services of the forensic laboratories must also be available to a defendant in a criminal case upon order of the court in which the criminal case is pending. [Formerly 181.080] 
+(2) Subject to available funding, the forensic laboratories shall furnish generally accepted types of forensic services to criminal justice agencies in this state. The services of the forensic laboratories must also be available to a defendant in a criminal case upon order of the court in which the criminal case is pending. [Formerly 181.080]
 
 ## Provenance & change history
 

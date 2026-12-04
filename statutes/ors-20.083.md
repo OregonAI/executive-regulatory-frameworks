@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 20.083 — Award of attorney fees under void contract, under unenforceable c
 
 ## Full text
 
-20.083 Award of attorney fees under void contract, under unenforceable contract or to person who is not party to contract. A prevailing party in a civil action relating to an express or implied contract is entitled to an award of attorney fees that is authorized by the terms of the contract or by statute, even though the party prevails by reason of a claim or defense asserting that the contract is in whole or part void, a claim or defense asserting that the contract is unenforceable or a claim or defense asserting that the prevailing party was not a party to the contract. [2003 c.393 §1; 2009 c.285 §1] 
+20.083 Award of attorney fees under void contract, under unenforceable contract or to person who is not party to contract. A prevailing party in a civil action relating to an express or implied contract is entitled to an award of attorney fees that is authorized by the terms of the contract or by statute, even though the party prevails by reason of a claim or defense asserting that the contract is in whole or part void, a claim or defense asserting that the contract is unenforceable or a claim or defense asserting that the prevailing party was not a party to the contract. [2003 c.393 §1; 2009 c.285 §1]
 
 ## Provenance & change history
 

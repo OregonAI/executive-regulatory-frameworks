@@ -23,7 +23,7 @@ enacted: 1977
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 1.560 — Procedure for employment of private counsel; terms and conditions.
 
 (2) When the judge is a defendant in an action, suit or proceeding and the State Court Administrator concludes that no party interested in the outcome of the action, suit or proceeding will provide adequate representation for the judge; or
 
-(3) In any action, suit or proceeding, when the State Court Administrator finds that employing private counsel is necessary to protect the public interest, the integrity of the judicial system, or the interests of the judge in performing duties as a state officer. [1977 c.79 §3; 2007 c.71 §2] 
+(3) In any action, suit or proceeding, when the State Court Administrator finds that employing private counsel is necessary to protect the public interest, the integrity of the judicial system, or the interests of the judge in performing duties as a state officer. [1977 c.79 §3; 2007 c.71 §2]
 
 ## Provenance & change history
 

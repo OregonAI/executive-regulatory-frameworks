@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 25.110 — Jurisdiction of designated additional court. Chapter 25 (Child Su
 
 ## Full text
 
-25.110 Jurisdiction of designated additional court.
+25.110 Jurisdiction of designated additional court. (1) Upon entry of an order designating an additional court under ORS 25.100, the additional court has jurisdiction to compel compliance with an order or judgment for payment of support the same as if it were the court that made and entered the original order or judgment.
 
-(1) Upon entry of an order designating an additional court under ORS 25.100, the additional court has jurisdiction to compel compliance with an order or judgment for payment of support the same as if it were the court that made and entered the original order or judgment.
+(2) The only courts that have jurisdiction to modify any provision of the original order or judgment are:
 
-(2) The only courts that have jurisdiction to modify any provision of the original order or judgment are: (a) The court having original jurisdiction of the cause in which the order or judgment was entered; and (b) An additional court designated under ORS 25.100.
+(a) The court having original jurisdiction of the cause in which the order or judgment was entered; and
 
-(3) When an additional court enters an order or judgment under this section, the clerk of the additional court shall forward the order or judgment to the clerk of the court in which the original order or judgment was entered. The clerk of the court in which the original order or judgment was entered shall file the additional court’s order or judgment in the original court file. [Formerly 23.800; 2003 c.576 §297; 2017 c.252 §6; 2025 c.256 §19] 
+(b) An additional court designated under ORS 25.100.
+
+(3) When an additional court enters an order or judgment under this section, the clerk of the additional court shall forward the order or judgment to the clerk of the court in which the original order or judgment was entered. The clerk of the court in which the original order or judgment was entered shall file the additional court’s order or judgment in the original court file. [Formerly 23.800; 2003 c.576 §297; 2017 c.252 §6; 2025 c.256 §19]
 
 ## Provenance & change history
 

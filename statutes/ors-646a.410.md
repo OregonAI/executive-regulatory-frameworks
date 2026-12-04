@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 646A.410 — Informal dispute settlement procedure; recordkeeping; review by
 
 ## Full text
 
-646A.410 Informal dispute settlement procedure; recordkeeping; review by Department of Justice. A manufacturer which has established or participates in an informal dispute settlement procedure shall keep records of all cases submitted to the procedure under ORS 646A.408 and shall make the records available to the Department of Justice if the department requests them. The department may review all case records kept under this section to determine whether or not the arbitrators are complying with the provisions of ORS 646A.400 to 646A.418 in reaching their decisions. [Formerly 646.357] 
+646A.410 Informal dispute settlement procedure; recordkeeping; review by Department of Justice. A manufacturer which has established or participates in an informal dispute settlement procedure shall keep records of all cases submitted to the procedure under ORS 646A.408 and shall make the records available to the Department of Justice if the department requests them. The department may review all case records kept under this section to determine whether or not the arbitrators are complying with the provisions of ORS 646A.400 to 646A.418 in reaching their decisions. [Formerly 646.357]
 
 ## Provenance & change history
 

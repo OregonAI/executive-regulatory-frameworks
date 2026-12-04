@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 181A.700 — Definitions for ORS 181A.702 and 181A.704. Chapter 181A (State 
 
 (2) “Law enforcement agency” means the Oregon State Police, a county sheriff’s office, a municipal police department or a police department established by a university under ORS 352.121 or 353.125.
 
-(3) “Law enforcement officer” means a member of the Oregon State Police, a sheriff or deputy sheriff, a municipal police officer or a police officer commissioned by a university under ORS 352.121 or 353.125. [2021 c.306 §1] 
+(3) “Law enforcement officer” means a member of the Oregon State Police, a sheriff or deputy sheriff, a municipal police officer or a police officer commissioned by a university under ORS 352.121 or 353.125. [2021 c.306 §1]
 
 ## Provenance & change history
 

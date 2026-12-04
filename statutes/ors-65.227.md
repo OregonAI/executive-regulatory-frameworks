@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 65.227 — Voting entitlement of members. Chapter 65 (Nonprofit Corporations
 
 ## Full text
 
-65.227 Voting entitlement of members.
+65.227 Voting entitlement of members. (1) Unless the articles of incorporation or bylaws provide otherwise, each member is entitled to one vote on each matter on which the members vote. Except as expressly prohibited in this chapter, the articles of incorporation or bylaws may provide for different allocations of votes among member classes or exclude the members or some or all member classes from voting on any issue on which a member or class of members would otherwise be entitled to vote under this chapter.
 
-(1) Unless the articles of incorporation or bylaws provide otherwise, each member is entitled to one vote on each matter on which the members vote. Except as expressly prohibited in this chapter, the articles of incorporation or bylaws may provide for different allocations of votes among member classes or exclude the members or some or all member classes from voting on any issue on which a member or class of members would otherwise be entitled to vote under this chapter.
+(2) Unless the articles of incorporation or bylaws provide otherwise, if a membership stands of record in the names of two or more persons, with respect to voting the persons’ acts have the following effect:
 
-(2) Unless the articles of incorporation or bylaws provide otherwise, if a membership stands of record in the names of two or more persons, with respect to voting the persons’ acts have the following effect: (a) If only one person votes, the person’s act binds all persons in whose names the membership stands; and (b) If more than one person votes, the vote is divided on a pro rata basis among the persons in whose names the membership stands.
+(a) If only one person votes, the person’s act binds all persons in whose names the membership stands; and
 
-(3) If a class is entitled to vote as a class for directors, a determination of the voting power of the class must be based on the percentage of the number of directors the class may elect out of the total number of authorized directors. [1989 c.1010 §61; 1991 c.231 §3; 2013 c.158 §29; 2013 c.274 §11; 2019 c.174 §45] 
+(b) If more than one person votes, the vote is divided on a pro rata basis among the persons in whose names the membership stands.
+
+(3) If a class is entitled to vote as a class for directors, a determination of the voting power of the class must be based on the percentage of the number of directors the class may elect out of the total number of authorized directors. [1989 c.1010 §61; 1991 c.231 §3; 2013 c.158 §29; 2013 c.274 §11; 2019 c.174 §45]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 21.235 — Document fee. Chapter 21 (State Court Fees), 2025 Edition.
 
 ## Full text
 
-21.235 Document fee.
+21.235 Document fee. (1) A circuit court shall collect a fee of $18 for:
 
-(1) A circuit court shall collect a fee of $18 for: (a) Making or entering a transcript of a judgment. (b) Preparing a certified copy of a satisfaction document under ORS 18.225 (5). (c) Issuing notices of restitution as provided in ORS 105.151. (d) Any other service that is statutorily made subject to the fee established in this section.
+(a) Making or entering a transcript of a judgment.
 
-(2) A circuit court shall collect a fee of $47 for issuing a writ of execution or a writ of garnishment. [2011 c.595 §70; 2013 c.685 §§40,40a; 2014 c.76 §12; 2017 c.663 §20; 2019 c.605 §20] 
+(b) Preparing a certified copy of a satisfaction document under ORS 18.225 (5).
+
+(c) Issuing notices of restitution as provided in ORS 105.151.
+
+(d) Any other service that is statutorily made subject to the fee established in this section.
+
+(2) A circuit court shall collect a fee of $47 for issuing a writ of execution or a writ of garnishment. [2011 c.595 §70; 2013 c.685 §§40,40a; 2014 c.76 §12; 2017 c.663 §20; 2019 c.605 §20]
 
 ## Provenance & change history
 

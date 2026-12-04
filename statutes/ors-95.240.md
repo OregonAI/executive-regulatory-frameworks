@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 95.240 — Transfer or obligation voidable as to present creditor. Chapter 9
 
 ## Full text
 
-95.240 Transfer or obligation voidable as to present creditor.
-
-(1) A transfer made or obligation incurred by a debtor is voidable as to a creditor whose claim arose before the transfer was made or the obligation was incurred if the debtor made the transfer or incurred the obligation without receiving a reasonably equivalent value in exchange for the transfer or obligation and the debtor was insolvent at that time or the debtor became insolvent as a result of the transfer or obligation.
+95.240 Transfer or obligation voidable as to present creditor. (1) A transfer made or obligation incurred by a debtor is voidable as to a creditor whose claim arose before the transfer was made or the obligation was incurred if the debtor made the transfer or incurred the obligation without receiving a reasonably equivalent value in exchange for the transfer or obligation and the debtor was insolvent at that time or the debtor became insolvent as a result of the transfer or obligation.
 
 (2) A transfer made by a debtor is voidable as to a creditor whose claim arose before the transfer was made if the transfer was made to an insider for an antecedent debt, the debtor was insolvent at that time and the insider had reasonable cause to believe that the debtor was insolvent.
 
-(3) Subject to ORS 95.210, a creditor making a claim for relief under this section has the burden of proving the elements of the claim for relief by a preponderance of the evidence. [1985 c.664 §5; 2023 c.83 §9] 
+(3) Subject to ORS 95.210, a creditor making a claim for relief under this section has the burden of proving the elements of the claim for relief by a preponderance of the evidence. [1985 c.664 §5; 2023 c.83 §9]
 
 ## Provenance & change history
 

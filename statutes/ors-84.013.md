@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,9 +52,7 @@ ORS 84.013 — Use of electronic records and electronic signatures; variation by
 
 ## Full text
 
-84.013 Use of electronic records and electronic signatures; variation by agreement.
-
-(1) ORS 84.001 to 84.061 do not require a record or signature to be created, generated, sent, communicated, received, stored or otherwise processed or used by electronic means or in electronic form.
+84.013 Use of electronic records and electronic signatures; variation by agreement. (1) ORS 84.001 to 84.061 do not require a record or signature to be created, generated, sent, communicated, received, stored or otherwise processed or used by electronic means or in electronic form.
 
 (2) ORS 84.001 to 84.061 apply only to transactions between parties, each of which has agreed to conduct transactions by electronic means. Whether the parties agree to conduct a transaction by electronic means is determined from the context and surrounding circumstances, including the parties’ conduct.
 
@@ -62,7 +60,7 @@ ORS 84.013 — Use of electronic records and electronic signatures; variation by
 
 (4) Except as otherwise provided in ORS 84.001 to 84.061, the effect of any provision of ORS 84.001 to 84.061 may be varied by agreement. The presence in certain provisions of ORS 84.001 to 84.061 of the words “unless otherwise agreed,” or words of similar import, does not imply that the effect of other provisions of ORS 84.001 to 84.061 may not be varied by agreement.
 
-(5) Whether an electronic record or electronic signature has legal consequences is determined by ORS 84.001 to 84.061 and other applicable law. [2001 c.535 §5] 
+(5) Whether an electronic record or electronic signature has legal consequences is determined by ORS 84.001 to 84.061 and other applicable law. [2001 c.535 §5]
 
 ## Provenance & change history
 

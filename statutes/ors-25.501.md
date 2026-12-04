@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -66,11 +66,17 @@ ORS 25.501 — Definitions for ORS 25.501 to 25.556. Chapter 25 (Child Support S
 
 (7) “Office” means the office of the Division of Child Support or the office of the district attorney.
 
-(8) “Parent” means: (a) The natural or adoptive parent of a dependent child; (b) A person whose parentage has been established under ORS 109.065; or (c) A stepparent when the person has an obligation to support a dependent child under ORS 108.045.
+(8) “Parent” means:
+
+(a) The natural or adoptive parent of a dependent child;
+
+(b) A person whose parentage has been established under ORS 109.065; or
+
+(c) A stepparent when the person has an obligation to support a dependent child under ORS 108.045.
 
 (9) “Past support” means the amount of child support that could have been ordered and accumulated as arrears against a parent for the benefit of a child for any period of time during which the child was not supported by the parent and for which period no support order was in effect.
 
-(10) “Relationship index” means a likelihood ratio that compares the probability of a genetic marker given a hypothesized genetic relationship and the probability of the genetic marker given a genetic relationship between the child and a random individual of the ethnic or racial group used in the hypothesized genetic relationship. [Formerly 416.400; 2021 c.489 §2; 2025 c.99 §33; 2025 c.592 §90] 
+(10) “Relationship index” means a likelihood ratio that compares the probability of a genetic marker given a hypothesized genetic relationship and the probability of the genetic marker given a genetic relationship between the child and a random individual of the ethnic or racial group used in the hypothesized genetic relationship. [Formerly 416.400; 2021 c.489 §2; 2025 c.99 §33; 2025 c.592 §90]
 
 ## Provenance & change history
 

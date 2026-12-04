@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.410 — In whose name action brought. Chapter 30 (Actions and Suits in Pa
 
 ## Full text
 
-30.410 In whose name action brought. Fines and forfeitures may be recovered by an action at law in the name of the officer or person to whom they are by law given, or in the name of the officer or person who by law is authorized to prosecute for them. 
+30.410 In whose name action brought. Fines and forfeitures may be recovered by an action at law in the name of the officer or person to whom they are by law given, or in the name of the officer or person who by law is authorized to prosecute for them.
 
 ## Provenance & change history
 

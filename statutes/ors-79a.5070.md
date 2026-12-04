@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,15 @@ ORS 79A.5070 — UCC 9-507. Effect of certain events on effectiveness of financi
 
 ## Full text
 
-79A.5070 UCC 9-507. Effect of certain events on effectiveness of financing statement.
+79A.5070 UCC 9-507. Effect of certain events on effectiveness of financing statement. (1) A filed financing statement remains effective with respect to collateral that is sold, exchanged, leased, licensed or otherwise disposed of and in which a security interest or agricultural lien continues, even if the secured party knows of or consents to the disposition.
 
-(1) A filed financing statement remains effective with respect to collateral that is sold, exchanged, leased, licensed or otherwise disposed of and in which a security interest or agricultural lien continues, even if the secured party knows of or consents to the disposition.
+(2) Except as otherwise provided in subsection (3) of this section and ORS 79A.5060 (4) and 79A.5080, a financing statement is not rendered ineffective if, after the financing statement is filed, the information provided in the financing statement becomes seriously misleading under ORS 79A.5060.
 
-(2) Except as otherwise provided in subsection
+(3) If the name that a filed financing statement provides for a debtor becomes insufficient as the name of the debtor under ORS 79A.5030 (1) so that the financing statement becomes seriously misleading under ORS 79A.5060:
 
-(3) of this section and ORS 79A.5060
+(a) The financing statement is effective to perfect a security interest in collateral acquired by the debtor before, or within four months after, the filed financing statement becomes seriously misleading; and
 
-(4) and 79A.5080, a financing statement is not rendered ineffective if, after the financing statement is filed, the information provided in the financing statement becomes seriously misleading under ORS 79A.5060.
-
-(3) If the name that a filed financing statement provides for a debtor becomes insufficient as the name of the debtor under ORS 79A.5030
-
-(1) so that the financing statement becomes seriously misleading under ORS 79A.5060: (a) The financing statement is effective to perfect a security interest in collateral acquired by the debtor before, or within four months after, the filed financing statement becomes seriously misleading; and (b) The financing statement is not effective to perfect a security interest in collateral acquired by the debtor more than four months after the filed financing statement becomes seriously misleading, unless an amendment to the financing statement which renders the financing statement not seriously misleading is filed within four months after the financing statement becomes seriously misleading. [Formerly 79.0507] 
+(b) The financing statement is not effective to perfect a security interest in collateral acquired by the debtor more than four months after the filed financing statement becomes seriously misleading, unless an amendment to the financing statement which renders the financing statement not seriously misleading is filed within four months after the financing statement becomes seriously misleading. [Formerly 79.0507]
 
 ## Provenance & change history
 

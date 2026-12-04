@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,13 +52,9 @@ ORS 59.730 — Making contract involving securities without intending a bona fid
 
 (1) Intending that the contract shall be terminated, closed or settled according to, or upon the basis of the public market quotations of or prices made on any board of trade or exchange or market which deals in such commodities or securities, and without intending a bona fide purchase or sale of the same; or
 
-(2) Intending that the contract shall be deemed terminated, closed and settled when the market quotations or prices mentioned in subsection
+(2) Intending that the contract shall be deemed terminated, closed and settled when the market quotations or prices mentioned in subsection (1) of this section for the securities or commodities named in the contract reach a certain figure, without intending a bona fide purchase or sale of the same; or
 
-(1) of this section for the securities or commodities named in the contract reach a certain figure, without intending a bona fide purchase or sale of the same; or
-
-(3) Not intending the actual bona fide receipt or delivery of such securities or commodities, but intending a settlement of the contract based upon the difference in the public market quotations or prices, mentioned in subsection
-
-(1) of this section, at which the securities or commodities are, or are asserted to be, bought or sold. The prosecution, conviction and punishment of a corporation for violation of this section shall not be deemed to be a prosecution, conviction or punishment of any of its officers, directors or stockholders. 
+(3) Not intending the actual bona fide receipt or delivery of such securities or commodities, but intending a settlement of the contract based upon the difference in the public market quotations or prices, mentioned in subsection (1) of this section, at which the securities or commodities are, or are asserted to be, bought or sold. The prosecution, conviction and punishment of a corporation for violation of this section shall not be deemed to be a prosecution, conviction or punishment of any of its officers, directors or stockholders.
 
 ## Provenance & change history
 

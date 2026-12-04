@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 98.210 — Payment to person proving ownership. Chapter 98 (Lost, Unclaimed 
 
 ## Full text
 
-98.210 Payment to person proving ownership. If the owner of the property sold, or the legal representative of the owner, furnishes satisfactory evidence to the treasurer of ownership of the property deposited in the county treasury pursuant to ORS 98.190, the owner shall be entitled to receive from the treasurer the amount deposited with the treasurer. [Amended by 1957 c.670 §30] 
+98.210 Payment to person proving ownership. If the owner of the property sold, or the legal representative of the owner, furnishes satisfactory evidence to the treasurer of ownership of the property deposited in the county treasury pursuant to ORS 98.190, the owner shall be entitled to receive from the treasurer the amount deposited with the treasurer. [Amended by 1957 c.670 §30]
 
 ## Provenance & change history
 

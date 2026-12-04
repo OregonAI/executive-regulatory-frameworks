@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.240 — Subsequent delinquencies on same bond. Chapter 30 (Actions and Su
 
 ## Full text
 
-30.240 Subsequent delinquencies on same bond. A judgment in favor of a party for one delinquency shall not preclude the same or another party from maintaining another action on the same undertaking or security for another delinquency. 
+30.240 Subsequent delinquencies on same bond. A judgment in favor of a party for one delinquency shall not preclude the same or another party from maintaining another action on the same undertaking or security for another delinquency.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 43.220 — Impeachment of judicial record. Chapter 43 (Public Writings), 202
 
 ## Full text
 
-43.220 Impeachment of judicial record. Any judicial record may be impeached and the presumption arising therefrom overcome by evidence of a want of jurisdiction, collusion between the parties, or fraud in the party offering the record. The jurisdiction sufficient to sustain a record is jurisdiction over the cause, over the parties and, when a specific thing is the subject of the determination, over the thing. 
+43.220 Impeachment of judicial record. Any judicial record may be impeached and the presumption arising therefrom overcome by evidence of a want of jurisdiction, collusion between the parties, or fraud in the party offering the record. The jurisdiction sufficient to sustain a record is jurisdiction over the cause, over the parties and, when a specific thing is the subject of the determination, over the thing.
 
 ## Provenance & change history
 

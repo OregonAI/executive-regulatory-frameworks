@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 419C.394 — Program to provide restorative services. Chapter 419C (Chapter 
 
 ## Full text
 
-419C.394 Program to provide restorative services.
+419C.394 Program to provide restorative services. (1) The Oregon Health Authority shall administer a program to provide restorative services under ORS 419C.396 to youths who:
 
-(1) The Oregon Health Authority shall administer a program to provide restorative services under ORS 419C.396 to youths who: (a) Are determined unfit to proceed as described in ORS 419C.378; and (b) Present a substantial probability of gaining or regaining fitness to proceed in the foreseeable future.
+(a) Are determined unfit to proceed as described in ORS 419C.378; and
 
-(2) The authority shall develop qualifications and standards for persons who provide restorative services under ORS 419C.396 and shall solicit qualified applicants to provide those services. [2013 c.709 §9] Note: See note under 419C.378. 
+(b) Present a substantial probability of gaining or regaining fitness to proceed in the foreseeable future.
+
+(2) The authority shall develop qualifications and standards for persons who provide restorative services under ORS 419C.396 and shall solicit qualified applicants to provide those services. [2013 c.709 §9]
+
+Note: See note under 419C.378.
 
 ## Provenance & change history
 

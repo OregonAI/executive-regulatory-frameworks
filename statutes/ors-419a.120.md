@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 419A.120 — Court use of findings and recommendations. Chapter 419A (Chapte
 
 (2) Cause the findings and recommendations of the local citizen review board to become part of the juvenile court file.
 
-(3) Give the local citizen review board written notice if the court modifies, alters or takes action on a case as a result of the board’s recommendations. [1993 c.33 §38] 
+(3) Give the local citizen review board written notice if the court modifies, alters or takes action on a case as a result of the board’s recommendations. [1993 c.33 §38]
 
 ## Provenance & change history
 

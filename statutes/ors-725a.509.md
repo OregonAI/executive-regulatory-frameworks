@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 725A.509 — Duties of licensee; assumed business name. Chapter 725A (Short-
 
 ## Full text
 
-725A.509 Duties of licensee; assumed business name.
+725A.509 Duties of licensee; assumed business name. (1) A licensee shall designate and maintain a principal place of business at or from which the licensee services student loans in this state and shall designate a registered agent in this state.
 
-(1) A licensee shall designate and maintain a principal place of business at or from which the licensee services student loans in this state and shall designate a registered agent in this state. (2)(a) If a licensee does not maintain a principal place of business in this state, the licensee shall nevertheless designate a registered agent in this state. The registered agent must be available to receive on the licensee’s behalf any notice, demand or service of process permitted by law to be given, made or delivered to, or served upon, the licensee. (b) If the licensee does not designate a registered agent in this state, or if the licensee’s registered agent cannot with reasonable diligence be located, the Director of the Department of Consumer and Business Services is the licensee’s registered agent.
+(2)(a) If a licensee does not maintain a principal place of business in this state, the licensee shall nevertheless designate a registered agent in this state. The registered agent must be available to receive on the licensee’s behalf any notice, demand or service of process permitted by law to be given, made or delivered to, or served upon, the licensee.
 
-(3) A licensee may not use or operate under an assumed business name unless the licensee first registers the assumed business name under ORS chapter 648 and lists the name on an application under ORS 725A.506 or in a notice to the director under ORS 725A.515. [2021 c.651 §4] 
+(b) If the licensee does not designate a registered agent in this state, or if the licensee’s registered agent cannot with reasonable diligence be located, the Director of the Department of Consumer and Business Services is the licensee’s registered agent.
+
+(3) A licensee may not use or operate under an assumed business name unless the licensee first registers the assumed business name under ORS chapter 648 and lists the name on an application under ORS 725A.506 or in a notice to the director under ORS 725A.515. [2021 c.651 §4]
 
 ## Provenance & change history
 

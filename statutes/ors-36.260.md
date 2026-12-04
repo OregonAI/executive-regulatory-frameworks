@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,19 @@ ORS 36.260 — Mediation agreement. Chapter 36 (Mediation and Arbitration), 2025
 
 ## Full text
 
-36.260 Mediation agreement.
+36.260 Mediation agreement. (1) If an agreement is reached between the parties in a mediation under ORS 36.252 to 36.268, the parties shall sign a written mediation agreement.
 
-(1) If an agreement is reached between the parties in a mediation under ORS 36.252 to 36.268, the parties shall sign a written mediation agreement.
+(2) The parties to a mediation agreement:
 
-(2) The parties to a mediation agreement: (a) Are bound by the terms of the agreement; (b) May enforce the mediation agreement as a legal contract; and (c) May use the mediation agreement as a defense against an action contrary to the mediation agreement.
+(a) Are bound by the terms of the agreement;
 
-(3) If the mediator drafts the agreement, the mediator shall encourage the parties to have the agreement reviewed by independent legal counsel before signing the agreement. [1989 c.967 §7; 2015 c.202 §6] Note: See note under 36.252. 
+(b) May enforce the mediation agreement as a legal contract; and
+
+(c) May use the mediation agreement as a defense against an action contrary to the mediation agreement.
+
+(3) If the mediator drafts the agreement, the mediator shall encourage the parties to have the agreement reviewed by independent legal counsel before signing the agreement. [1989 c.967 §7; 2015 c.202 §6]
+
+Note: See note under 36.252.
 
 ## Provenance & change history
 

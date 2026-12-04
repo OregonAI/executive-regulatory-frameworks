@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 90.516 — Model statement for disclosure of improvements required under ren
 
 ## Full text
 
-90.516 Model statement for disclosure of improvements required under rental agreement; rules. The Attorney General, by rule, shall adopt a model written statement for use by manufactured dwelling park and converted rental space landlords pursuant to ORS 90.514. [2001 c.282 §5; 2005 c.41 §5] 
+90.516 Model statement for disclosure of improvements required under rental agreement; rules. The Attorney General, by rule, shall adopt a model written statement for use by manufactured dwelling park and converted rental space landlords pursuant to ORS 90.514. [2001 c.282 §5; 2005 c.41 §5]
 
 ## Provenance & change history
 

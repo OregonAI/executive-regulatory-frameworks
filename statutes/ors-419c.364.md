@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 419C.364 — Waiver of future cases. Chapter 419C (Chapter 419C), 2025 Editi
 
 ## Full text
 
-419C.364 Waiver of future cases. After the juvenile court has entered an order waiving a youth to an adult court under ORS 419C.349, the court may, if the youth is 16 years of age or older, enter a subsequent order providing that in all future cases involving the same youth, the youth shall be waived to the appropriate court without further proceedings under ORS 419C.349 and 419C.370. [1993 c.33 §218; 1993 c.546 §84] 
+419C.364 Waiver of future cases. After the juvenile court has entered an order waiving a youth to an adult court under ORS 419C.349, the court may, if the youth is 16 years of age or older, enter a subsequent order providing that in all future cases involving the same youth, the youth shall be waived to the appropriate court without further proceedings under ORS 419C.349 and 419C.370. [1993 c.33 §218; 1993 c.546 §84]
 
 ## Provenance & change history
 

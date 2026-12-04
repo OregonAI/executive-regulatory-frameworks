@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,13 @@ ORS 475A.694 — Duty to return excess tax collected. Chapter 475A (Chapter 475A
 
 ## Full text
 
-475A.694 Duty to return excess tax collected. (1)(a) When an amount represented by a psilocybin service center operator at retail to a client as constituting the tax imposed under ORS 475A.658 to 475A.714 is computed upon an amount that is not taxable or is in excess of the taxable amount and is actually paid by the client to the psilocybin service center operator, the excess tax paid shall be returned by the psilocybin service center operator to the client upon written notification by the Department of Revenue or the client. (b) The written notification must contain information necessary to determine the validity of the client’s claim.
+475A.694 Duty to return excess tax collected. (1)(a) When an amount represented by a psilocybin service center operator at retail to a client as constituting the tax imposed under ORS 475A.658 to 475A.714 is computed upon an amount that is not taxable or is in excess of the taxable amount and is actually paid by the client to the psilocybin service center operator, the excess tax paid shall be returned by the psilocybin service center operator to the client upon written notification by the Department of Revenue or the client.
 
-(2) If the psilocybin service center operator does not return the excess tax within 60 days after mailing of the written notification required under subsection
+(b) The written notification must contain information necessary to determine the validity of the client’s claim.
 
-(1) of this section, the client may appeal to the department for a refund of the amount of the excess tax, in the manner and within the time allowed under rules adopted by the department.
+(2) If the psilocybin service center operator does not return the excess tax within 60 days after mailing of the written notification required under subsection (1) of this section, the client may appeal to the department for a refund of the amount of the excess tax, in the manner and within the time allowed under rules adopted by the department.
 
-(3) If excess tax is returned to the client by the department, the department may issue a notice of deficiency for the excess tax to the psilocybin service center operator in the manner provided under ORS 305.265. [2021 c.1 §122] 
+(3) If excess tax is returned to the client by the department, the department may issue a notice of deficiency for the excess tax to the psilocybin service center operator in the manner provided under ORS 305.265. [2021 c.1 §122]
 
 ## Provenance & change history
 

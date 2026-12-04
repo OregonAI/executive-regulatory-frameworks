@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 743B.102 — Certifications and disclosure of coverage. Chapter 743B (Chapte
 
 ## Full text
 
-743B.102 Certifications and disclosure of coverage. All carriers that offer individual or group health benefit plans shall provide certifications and disclosure of coverage in accordance with 42 U.S.C. 300gg(e) and 300gg-43 as amended and in effect on July 1, 1997. [Formerly 743.749] 
+743B.102 Certifications and disclosure of coverage. All carriers that offer individual or group health benefit plans shall provide certifications and disclosure of coverage in accordance with 42 U.S.C. 300gg(e) and 300gg-43 as amended and in effect on July 1, 1997. [Formerly 743.749]
 
 ## Provenance & change history
 

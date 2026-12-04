@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,27 @@ ORS 73.0104 — Negotiable instrument; other definitions. Chapter 73 (Negotiable
 
 ## Full text
 
-73.0104 Negotiable instrument; other definitions.
+73.0104 Negotiable instrument; other definitions. (1) Except as provided in subsections (3) and (4) of this section, “negotiable instrument” means an unconditional promise or order to pay a fixed amount of money, with or without interest or other charges described in the promise or order, if it:
 
-(1) Except as provided in subsections
+(a) Is payable to bearer or to order at the time it is issued or first comes into possession of a holder;
 
-(3) and
+(b) Is payable on demand or at a definite time; and
 
-(4) of this section, “negotiable instrument” means an unconditional promise or order to pay a fixed amount of money, with or without interest or other charges described in the promise or order, if it: (a) Is payable to bearer or to order at the time it is issued or first comes into possession of a holder; (b) Is payable on demand or at a definite time; and (c) Does not state any other undertaking or instruction by the person promising or ordering payment to do any act in addition to the payment of money, but the promise or order may contain: (A) An undertaking or power to give, maintain or protect collateral to secure payment; (B) An authorization or power to the holder to confess judgment or realize on or dispose of collateral; (C) A waiver of the benefit of any law intended for the advantage or protection of an obligor; (D) A term that specifies the law that governs the promise or order; or (E) An undertaking to resolve in a specified forum a dispute concerning the promise or order.
+(c) Does not state any other undertaking or instruction by the person promising or ordering payment to do any act in addition to the payment of money, but the promise or order may contain:
+
+(A) An undertaking or power to give, maintain or protect collateral to secure payment;
+
+(B) An authorization or power to the holder to confess judgment or realize on or dispose of collateral;
+
+(C) A waiver of the benefit of any law intended for the advantage or protection of an obligor;
+
+(D) A term that specifies the law that governs the promise or order; or
+
+(E) An undertaking to resolve in a specified forum a dispute concerning the promise or order.
 
 (2) “Instrument” means a negotiable instrument.
 
-(3) An order that meets all of the requirements of subsection
-
-(1) of this section, except subsection (1)(a) of this section, and otherwise falls within the definition of “check” in subsection
-
-(6) of this section, is a negotiable instrument and a check.
+(3) An order that meets all of the requirements of subsection (1) of this section, except subsection (1)(a) of this section, and otherwise falls within the definition of “check” in subsection (6) of this section, is a negotiable instrument and a check.
 
 (4) A promise or order other than a check is not an instrument if, at the time it is issued or first comes into possession of a holder, it contains a conspicuous statement, however expressed, to the effect that the promise or order is not negotiable or is not an instrument governed by this chapter.
 
@@ -72,11 +78,33 @@ ORS 73.0104 — Negotiable instrument; other definitions. Chapter 73 (Negotiable
 
 (7) “Cashier’s check” means a draft with respect to which the drawer and drawee are the same bank or branches of the same bank.
 
-(8) “Teller’s check” means a draft drawn by a bank: (a) On another bank; or (b) Payable at or through a bank.
+(8) “Teller’s check” means a draft drawn by a bank:
 
-(9) “Traveler’s check” means an instrument that: (a) Is payable on demand; (b) Is drawn on or payable at or through a bank; (c) Is designated by the term “traveler’s check” or by a substantially similar term; and (d) Requires, as a condition to payment, a countersignature by a person whose specimen signature appears on the instrument.
+(a) On another bank; or
 
-(10) “Certificate of deposit” means an instrument containing an acknowledgment by a bank that a sum of money has been received by the bank and a promise by the bank to repay the sum of money. A certificate of deposit is a note of the bank. (11)(a) “Demand draft” means a writing not signed by a customer that is created by a third party under the purported authority of the customer for the purpose of charging the customer’s account with a bank. A demand draft does not include a check drawn by a fiduciary, as defined in ORS 73.0307. A demand draft may contain any or all of the following: (A) The customer’s printed or typewritten name or account number; (B) A notation that the customer authorized the draft; and (C) The statement “No signature required” or words to that effect. (b) “Demand draft” shall not include a check purportedly drawn by and bearing the signature of a fiduciary as defined in ORS 73.0307. [1993 c.545 §7; 1997 c.822 §2; 2025 c.33 §22] 
+(b) Payable at or through a bank.
+
+(9) “Traveler’s check” means an instrument that:
+
+(a) Is payable on demand;
+
+(b) Is drawn on or payable at or through a bank;
+
+(c) Is designated by the term “traveler’s check” or by a substantially similar term; and
+
+(d) Requires, as a condition to payment, a countersignature by a person whose specimen signature appears on the instrument.
+
+(10) “Certificate of deposit” means an instrument containing an acknowledgment by a bank that a sum of money has been received by the bank and a promise by the bank to repay the sum of money. A certificate of deposit is a note of the bank.
+
+(11)(a) “Demand draft” means a writing not signed by a customer that is created by a third party under the purported authority of the customer for the purpose of charging the customer’s account with a bank. A demand draft does not include a check drawn by a fiduciary, as defined in ORS 73.0307. A demand draft may contain any or all of the following:
+
+(A) The customer’s printed or typewritten name or account number;
+
+(B) A notation that the customer authorized the draft; and
+
+(C) The statement “No signature required” or words to that effect.
+
+(b) “Demand draft” shall not include a check purportedly drawn by and bearing the signature of a fiduciary as defined in ORS 73.0307. [1993 c.545 §7; 1997 c.822 §2; 2025 c.33 §22]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,15 @@ ORS 646A.050 — Definitions. Chapter 646A (Chapter 646A), 2025 Edition.
 
 646A.050 Definitions. As used in this section and ORS 646A.052:
 
-(1) “Base price” means the total retail cost of the following unless separately disclosed as described in ORS 646A.052 (2): (a) The manufactured dwelling as provided by the manufacturer; (b) Features added by the dealer, if any; (c) Freight; and (d) Delivery and installation as stated in the purchase agreement.
+(1) “Base price” means the total retail cost of the following unless separately disclosed as described in ORS 646A.052 (2):
+
+(a) The manufactured dwelling as provided by the manufacturer;
+
+(b) Features added by the dealer, if any;
+
+(c) Freight; and
+
+(d) Delivery and installation as stated in the purchase agreement.
 
 (2) “Buyer” means a person who buys or agrees to buy a manufactured dwelling.
 
@@ -60,7 +68,7 @@ ORS 646A.050 — Definitions. Chapter 646A (Chapter 646A), 2025 Edition.
 
 (5) “Manufactured dwelling dealer” or “dealer” means a person who sells a manufactured dwelling in a manner that makes the person subject to the license requirement of ORS 446.671.
 
-(6) “Purchase agreement” means the written contract between the manufactured dwelling dealer and the buyer for the purchase of a manufactured dwelling. “Purchase agreement” does not include documents of a retail installment contract or loan agreement entered into as part of the purchase transaction. [Formerly 646.400] 
+(6) “Purchase agreement” means the written contract between the manufactured dwelling dealer and the buyer for the purchase of a manufactured dwelling. “Purchase agreement” does not include documents of a retail installment contract or loan agreement entered into as part of the purchase transaction. [Formerly 646.400]
 
 ## Provenance & change history
 

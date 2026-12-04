@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 97.246 — Veterans’ remains coordinator and county veterans’ service of
 
 ## Full text
 
-97.246 Veterans’ remains coordinator and county veterans’ service officer to carry out duties per Department of Veterans’ Affairs rules.
+97.246 Veterans’ remains coordinator and county veterans’ service officer to carry out duties per Department of Veterans’ Affairs rules. (1) A veterans’ remains coordinator or county veterans’ service officer shall carry out the duties under ORS 97.231 to 97.246 in accordance with rules adopted by the Department of Veterans’ Affairs.
 
-(1) A veterans’ remains coordinator or county veterans’ service officer shall carry out the duties under ORS 97.231 to 97.246 in accordance with rules adopted by the Department of Veterans’ Affairs.
-
-(2) The Department of Veterans’ Affairs may adopt rules to implement the provisions of ORS 97.231 to 97.246. [2025 c.14 §2] 
+(2) The Department of Veterans’ Affairs may adopt rules to implement the provisions of ORS 97.231 to 97.246. [2025 c.14 §2]
 
 ## Provenance & change history
 

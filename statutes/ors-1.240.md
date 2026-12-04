@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 1.240 — Powers of judicial officers. Chapter 1 (Courts and Judicial Office
 
 (3) To compel the attendance of persons to testify in a proceeding pending before the judicial officer in the cases and manner provided by statute.
 
-(4) To administer oaths in a proceeding pending before the judicial officer, and in all other cases where it may be necessary, in the exercise of the powers and the performance of the duties of the judicial officer. 
+(4) To administer oaths in a proceeding pending before the judicial officer, and in all other cases where it may be necessary, in the exercise of the powers and the performance of the duties of the judicial officer.
 
 ## Provenance & change history
 

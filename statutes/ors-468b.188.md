@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 468B.188 — Repeal of declaration of ground water quality management area. 
 
 ## Full text
 
-468B.188 Repeal of declaration of ground water quality management area.
+468B.188 Repeal of declaration of ground water quality management area. (1) If, after implementation of the action plan developed by the interagency team under ORS 468B.184 and 468B.186, the ground water improves so that the levels of contaminants no longer exceed the levels established under ORS 468B.180, the Environmental Quality Commission, upon the recommendation of the Department of Environmental Quality, shall determine whether to repeal the ground water quality management area declaration and to establish a ground water quality concern area.
 
-(1) If, after implementation of the action plan developed by the interagency team under ORS 468B.184 and 468B.186, the ground water improves so that the levels of contaminants no longer exceed the levels established under ORS 468B.180, the Environmental Quality Commission, upon the recommendation of the Department of Environmental Quality, shall determine whether to repeal the ground water quality management area declaration and to establish a ground water quality concern area.
+(2) Before the declaration of a ground water quality management area is repealed under subsection (1) of this section, the department must provide to the commission a finding that, according to the best information available, a new or revised local voluntary implementation plan exists that will continue to improve the ground water in the area and that the department finds can be voluntarily implemented at the local level without the necessity of state enforcement authority.
 
-(2) Before the declaration of a ground water quality management area is repealed under subsection
+(3) Before relevant state agencies, in consultation with the interagency team, terminate any mandatory controls imposed under the action plan created under ORS 468B.184 and 468B.186, the ground water management committee must produce a local voluntary implementation plan that includes provisions necessary to improve ground water quality in the area and that the interagency team finds can be voluntarily implemented at the local level without the necessity of state enforcement authority. [Formerly 536.169; 2025 c.605 §13]
 
-(1) of this section, the department must provide to the commission a finding that, according to the best information available, a new or revised local voluntary implementation plan exists that will continue to improve the ground water in the area and that the department finds can be voluntarily implemented at the local level without the necessity of state enforcement authority.
-
-(3) Before relevant state agencies, in consultation with the interagency team, terminate any mandatory controls imposed under the action plan created under ORS 468B.184 and 468B.186, the ground water management committee must produce a local voluntary implementation plan that includes provisions necessary to improve ground water quality in the area and that the interagency team finds can be voluntarily implemented at the local level without the necessity of state enforcement authority. [Formerly 536.169; 2025 c.605 §13] Note: See note under 468B.150. 
+Note: See note under 468B.150.
 
 ## Provenance & change history
 

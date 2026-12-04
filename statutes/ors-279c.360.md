@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,11 +54,23 @@ ORS 279C.360 — Requirement for public improvement advertisements. Chapter 279C
 
 ## Full text
 
-279C.360 Requirement for public improvement advertisements.
+279C.360 Requirement for public improvement advertisements. (1) An advertisement for public improvement contracts must be published at least once in at least one newspaper of general circulation in the area where the contract is to be performed and in as many additional issues and publications as the contracting agency may determine. The Director of the Oregon Department of Administrative Services, a local contract review board or, for contracts described in ORS 279A.050 (3)(b), the Director of Transportation, by rule or order, may authorize advertisements for public improvement contracts to be published electronically instead of in a newspaper of general circulation if the director or board determines that electronic advertisements are likely to be cost-effective. If the public improvement contract has an estimated cost in excess of $125,000, the advertisement must be published in at least one trade newspaper of general statewide circulation. The Director of the Oregon Department of Administrative Services, the Director of Transportation or the local contract review board may, by rule or order, require an advertisement to be published more than once or in one or more additional publications.
 
-(1) An advertisement for public improvement contracts must be published at least once in at least one newspaper of general circulation in the area where the contract is to be performed and in as many additional issues and publications as the contracting agency may determine. The Director of the Oregon Department of Administrative Services, a local contract review board or, for contracts described in ORS 279A.050 (3)(b), the Director of Transportation, by rule or order, may authorize advertisements for public improvement contracts to be published electronically instead of in a newspaper of general circulation if the director or board determines that electronic advertisements are likely to be cost-effective. If the public improvement contract has an estimated cost in excess of $125,000, the advertisement must be published in at least one trade newspaper of general statewide circulation. The Director of the Oregon Department of Administrative Services, the Director of Transportation or the local contract review board may, by rule or order, require an advertisement to be published more than once or in one or more additional publications.
+(2) All advertisements for public improvement contracts must state:
 
-(2) All advertisements for public improvement contracts must state: (a) The public improvement project; (b) The office where the specifications for the project may be reviewed; (c) The date that prequalification applications must be filed under ORS 279C.430 and the class or classes of work for which bidders must be prequalified if prequalification is a requirement; (d) The date and time after which bids will not be received, which must be at least five days after the date of the last publication of the advertisement; (e) The name and title of the person designated for receipt of bids; (f) The date, time and place that the contracting agency will publicly open the bids; and (g) If the contract is for a public works subject to ORS 279C.800 to 279C.870 or the Davis-Bacon Act (40 U.S.C. 3141 et seq.). [2003 c.794 §114; 2005 c.103 §14a; 2007 c.844 §1] 
+(a) The public improvement project;
+
+(b) The office where the specifications for the project may be reviewed;
+
+(c) The date that prequalification applications must be filed under ORS 279C.430 and the class or classes of work for which bidders must be prequalified if prequalification is a requirement;
+
+(d) The date and time after which bids will not be received, which must be at least five days after the date of the last publication of the advertisement;
+
+(e) The name and title of the person designated for receipt of bids;
+
+(f) The date, time and place that the contracting agency will publicly open the bids; and
+
+(g) If the contract is for a public works subject to ORS 279C.800 to 279C.870 or the Davis-Bacon Act (40 U.S.C. 3141 et seq.). [2003 c.794 §114; 2005 c.103 §14a; 2007 c.844 §1]
 
 ## Provenance & change history
 

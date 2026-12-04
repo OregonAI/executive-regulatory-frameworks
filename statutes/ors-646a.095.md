@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 646A.095 — Disclosure required when purchaser of product offered technical
 
 ## Full text
 
-646A.095 Disclosure required when purchaser of product offered technical support through information delivery system.
+646A.095 Disclosure required when purchaser of product offered technical support through information delivery system. (1) Whenever the purchaser of a product sold at retail is offered ongoing technical support or service relating to the operation or use of the product, and the support or service is offered exclusively or in part through an information delivery system, the product or package of the product shall contain, in clear view to the purchaser before the product is opened, a statement disclosing that the technical support or service is provided through an information delivery system and listing the cost per minute of the support or service. The manufacturer of the product is responsible for providing the statement required under this subsection.
 
-(1) Whenever the purchaser of a product sold at retail is offered ongoing technical support or service relating to the operation or use of the product, and the support or service is offered exclusively or in part through an information delivery system, the product or package of the product shall contain, in clear view to the purchaser before the product is opened, a statement disclosing that the technical support or service is provided through an information delivery system and listing the cost per minute of the support or service. The manufacturer of the product is responsible for providing the statement required under this subsection.
+(2) As used in this section:
 
-(2) As used in this section: (a) “Information delivery system” means any telephone-recorded messages, interactive program or other information services that are provided on a pay-per-call basis through an exclusive telephone number prefix or service access code; and (b) “Manufacturer” means a person who manufactures a product described in subsection
+(a) “Information delivery system” means any telephone-recorded messages, interactive program or other information services that are provided on a pay-per-call basis through an exclusive telephone number prefix or service access code; and
 
-(1) of this section. When the product is distributed or sold under a name other than that of the actual manufacturer of the product, the term “manufacturer” includes any person under whose name the product is distributed or sold. [Formerly 646.871] 
+(b) “Manufacturer” means a person who manufactures a product described in subsection (1) of this section. When the product is distributed or sold under a name other than that of the actual manufacturer of the product, the term “manufacturer” includes any person under whose name the product is distributed or sold. [Formerly 646.871]
 
 ## Provenance & change history
 

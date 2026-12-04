@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 95.283 — Governing law. Chapter 95 (Uniform Voidable Transactions Act), 20
 
 ## Full text
 
-95.283 Governing law.
+95.283 Governing law. (1) A claim for relief in the nature of a claim for relief under ORS 95.200 to 95.310 is governed by the local law of the jurisdiction in which the debtor is located at the time the transfer is made or the obligation is incurred.
 
-(1) A claim for relief in the nature of a claim for relief under ORS 95.200 to 95.310 is governed by the local law of the jurisdiction in which the debtor is located at the time the transfer is made or the obligation is incurred.
+(2) For purposes of this section, a debtor’s location is determined as follows:
 
-(2) For purposes of this section, a debtor’s location is determined as follows: (a) A debtor who is an individual is located at the individual’s principal residence. (b) A debtor that is an organization and has only one place of business is located at its place of business. (c) A debtor that is an organization and has more than one place of business is located at its chief executive office. [2023 c.83 §2] 
+(a) A debtor who is an individual is located at the individual’s principal residence.
+
+(b) A debtor that is an organization and has only one place of business is located at its place of business.
+
+(c) A debtor that is an organization and has more than one place of business is located at its chief executive office. [2023 c.83 §2]
 
 ## Provenance & change history
 

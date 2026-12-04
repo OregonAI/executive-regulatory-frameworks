@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 30.182 — Civil action for taking of or tampering with utility services. Ch
 
 (4) Tamper with any property owned or used by the utility to provide utility services; or
 
-(5) Use or receive the direct benefit of all or a portion of the utility service with knowledge of, or reason to believe that, the diversion, tampering or unauthorized connection existed at the time of the use or that the use or receipt was without the authorization or consent of the utility. [1989 c.670 §1] 
+(5) Use or receive the direct benefit of all or a portion of the utility service with knowledge of, or reason to believe that, the diversion, tampering or unauthorized connection existed at the time of the use or that the use or receipt was without the authorization or consent of the utility. [1989 c.670 §1]
 
 ## Provenance & change history
 

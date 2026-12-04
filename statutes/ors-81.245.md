@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 81.245 — When buyer of farm product, commission merchant and selling agent
 
 (2) The buyer or commission merchant or selling agent has received from the Secretary of State a copy of the master list of farm products or written notice, pursuant to ORS 81.251 or 81.254, that names the seller and specifies the farm products being sold by such seller as being subject to an effective financing statement and the buyer or commission merchant or selling agent does not secure a waiver or release of the security interest specified in such effective financing statement from the secured party by performing any payment obligation or otherwise; or
 
-(3) The buyer or commission merchant or selling agent participates in the Secretary of State’s computer access program that names the seller and specifies the farm products being sold by such seller as being subject to an effective financing statement and the buyer or commission merchant or selling agent does not secure a waiver or release of the security interest specified in such effective financing statement from the secured party by performing any payment obligation or otherwise. [Formerly 80.112] 
+(3) The buyer or commission merchant or selling agent participates in the Secretary of State’s computer access program that names the seller and specifies the farm products being sold by such seller as being subject to an effective financing statement and the buyer or commission merchant or selling agent does not secure a waiver or release of the security interest specified in such effective financing statement from the secured party by performing any payment obligation or otherwise. [Formerly 80.112]
 
 ## Provenance & change history
 

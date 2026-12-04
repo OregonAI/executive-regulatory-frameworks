@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -57,7 +57,7 @@ ORS 419B.406 — Assignment of support order to state. Chapter 419B (Chapter 419
 
 ## Full text
 
-419B.406 Assignment of support order to state. When a child or ward is in the legal custody of the Department of Human Services and the child or ward is the beneficiary of an order of support in a judgment of dissolution or other order and the department is required to provide financial assistance for the care and support of the child or ward, the state is assignee of and subrogated to the child or ward’s proportionate share of the support obligation including sums that have accrued whether or not the support order or judgment provides for separate monthly amounts for the support of each of two or more children or wards or a single monthly gross payment for the benefit of two or more children or wards, up to the amount of assistance provided by the department. The assignment shall be as provided in ORS 412.024. [1993 c.33 §124; 1999 c.80 §76; 2003 c.73 §67; 2003 c.396 §72; 2003 c.572 §18; 2003 c.576 §448] 
+419B.406 Assignment of support order to state. When a child or ward is in the legal custody of the Department of Human Services and the child or ward is the beneficiary of an order of support in a judgment of dissolution or other order and the department is required to provide financial assistance for the care and support of the child or ward, the state is assignee of and subrogated to the child or ward’s proportionate share of the support obligation including sums that have accrued whether or not the support order or judgment provides for separate monthly amounts for the support of each of two or more children or wards or a single monthly gross payment for the benefit of two or more children or wards, up to the amount of assistance provided by the department. The assignment shall be as provided in ORS 412.024. [1993 c.33 §124; 1999 c.80 §76; 2003 c.73 §67; 2003 c.396 §72; 2003 c.572 §18; 2003 c.576 §448]
 
 ## Provenance & change history
 

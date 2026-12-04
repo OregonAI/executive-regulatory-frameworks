@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.640 — Custody of party pending proceedings. Chapter 34 (Writs), 2025 Ed
 
 ## Full text
 
-34.640 Custody of party pending proceedings. Until judgment is given upon the return, the party may either be committed to the custody of the sheriff of the county, or placed in such care or custody as age and other circumstances may require. 
+34.640 Custody of party pending proceedings. Until judgment is given upon the return, the party may either be committed to the custody of the sheriff of the county, or placed in such care or custody as age and other circumstances may require.
 
 ## Provenance & change history
 

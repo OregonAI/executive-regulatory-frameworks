@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -55,13 +55,13 @@ ORS 197A.278 — Lane County accommodation of needed housing. Chapter 197A (Chap
 
 ## Full text
 
-197A.278 Lane County accommodation of needed housing.
+197A.278 Lane County accommodation of needed housing. (1) Notwithstanding an intergovernmental agreement pursuant to ORS 190.003 to 190.130 or acknowledged comprehensive plan provisions to the contrary, a city within Lane County with a population of 50,000 or greater shall meet its obligation under ORS chapter 197A separately from any other city within Lane County. The city shall, separately from any other city:
 
-(1) Notwithstanding an intergovernmental agreement pursuant to ORS 190.003 to 190.130 or acknowledged comprehensive plan provisions to the contrary, a city within Lane County with a population of 50,000 or greater shall meet its obligation under ORS chapter 197A separately from any other city within Lane County. The city shall, separately from any other city: (a) Establish an urban growth boundary, consistent with the jurisdictional area of responsibility specified in the acknowledged comprehensive plan; and (b) Demonstrate, as required by ORS 197A.270, that its comprehensive plan provides sufficient buildable lands within an urban growth boundary to accommodate needed housing.
+(a) Establish an urban growth boundary, consistent with the jurisdictional area of responsibility specified in the acknowledged comprehensive plan; and
 
-(2) Except as provided in subsection
+(b) Demonstrate, as required by ORS 197A.270, that its comprehensive plan provides sufficient buildable lands within an urban growth boundary to accommodate needed housing.
 
-(1) of this section, this section does not alter or affect an intergovernmental agreement pursuant to ORS 190.003 to 190.130 or acknowledged comprehensive plan provisions adopted by Lane County or local governments in Lane County. [Formerly 197.304] 
+(2) Except as provided in subsection (1) of this section, this section does not alter or affect an intergovernmental agreement pursuant to ORS 190.003 to 190.130 or acknowledged comprehensive plan provisions adopted by Lane County or local governments in Lane County. [Formerly 197.304]
 
 ## Provenance & change history
 

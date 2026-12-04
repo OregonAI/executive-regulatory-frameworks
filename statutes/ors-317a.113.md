@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 317A.113 — Joint and several liability. Chapter 317A (Chapter 317A), 2025 
 
 ## Full text
 
-317A.113 Joint and several liability. All members of a unitary group during the tax year or periods for which additional tax, penalty or interest is owed are jointly and severally liable for such amounts. Although the reporting person shall be assessed for the liability, amounts due may be collected by assessment against any member of the unitary group or pursued against any member of the unitary group. [2019 c.122 §62] 
+317A.113 Joint and several liability. All members of a unitary group during the tax year or periods for which additional tax, penalty or interest is owed are jointly and severally liable for such amounts. Although the reporting person shall be assessed for the liability, amounts due may be collected by assessment against any member of the unitary group or pursued against any member of the unitary group. [2019 c.122 §62]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 70.095 — Remedy for failure to execute certificate. Chapter 70 (Limited Pa
 
 ## Full text
 
-70.095 Remedy for failure to execute certificate. If a person required by ORS 70.090 to execute any certificate fails to do so, any other person who is adversely affected by the failure may petition the circuit court to direct the execution of the certificate. If the court finds that it is proper for the certificate to be executed, and that any person so designated has failed to execute the certificate, it shall order the Secretary of State to record an appropriate certificate. [1985 c.677 §13; 1987 c.543 §11] 
+70.095 Remedy for failure to execute certificate. If a person required by ORS 70.090 to execute any certificate fails to do so, any other person who is adversely affected by the failure may petition the circuit court to direct the execution of the certificate. If the court finds that it is proper for the certificate to be executed, and that any person so designated has failed to execute the certificate, it shall order the Secretary of State to record an appropriate certificate. [1985 c.677 §13; 1987 c.543 §11]
 
 ## Provenance & change history
 

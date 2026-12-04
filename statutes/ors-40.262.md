@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,9 @@ ORS 40.262 — Rule 507. Counselor-client privilege. Chapter 40 (Evidence Code),
 
 (3) When the communication reveals the intent to commit a crime or harmful act; or
 
-(4) When the communication reveals that a minor is or is suspected to be the victim of crime, abuse or neglect. [1989 c.721 §20] Note: 40.262 was added to and made a part of 40.010 to 40.585 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(4) When the communication reveals that a minor is or is suspected to be the victim of crime, abuse or neglect. [1989 c.721 §20]
+
+Note: 40.262 was added to and made a part of 40.010 to 40.585 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

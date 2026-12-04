@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.290 — Settlement of claims by local public body. Chapter 30 (Actions an
 
 ## Full text
 
-30.290 Settlement of claims by local public body. The governing body of any local public body may, subject to the provisions of any contract of liability insurance existing, compromise, adjust and settle tort claims against the public body or its officers, employees or agents acting within the scope of their employment for damages under ORS 30.260 to 30.300 and may, subject to procedural requirements imposed by law or other charter, appropriate money for the payment of amounts agreed upon. [1967 c.627 §8; 1975 c.609 §17; 1989 c.655 §1] 
+30.290 Settlement of claims by local public body. The governing body of any local public body may, subject to the provisions of any contract of liability insurance existing, compromise, adjust and settle tort claims against the public body or its officers, employees or agents acting within the scope of their employment for damages under ORS 30.260 to 30.300 and may, subject to procedural requirements imposed by law or other charter, appropriate money for the payment of amounts agreed upon. [1967 c.627 §8; 1975 c.609 §17; 1989 c.655 §1]
 
 ## Provenance & change history
 

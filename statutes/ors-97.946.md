@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 97.946 — Advertising and marketing prohibitions. Chapter 97 (Rights and Du
 
 ## Full text
 
-97.946 Advertising and marketing prohibitions.
+97.946 Advertising and marketing prohibitions. (1) A person may not engage in unsolicited door to door or telephone advertising and marketing of prearrangement sales contracts or preconstruction sales contracts. The costs of advertising and marketing may not be paid from trust funds.
 
-(1) A person may not engage in unsolicited door to door or telephone advertising and marketing of prearrangement sales contracts or preconstruction sales contracts. The costs of advertising and marketing may not be paid from trust funds.
+(2) Advertising and marketing a prearrangement sales contract or a preconstruction sales contract by a funeral service practitioner, embalmer or funeral service establishment licensed under ORS chapter 692 does not constitute a violation of ORS 692.180 (1)(c). [Formerly 128.440]
 
-(2) Advertising and marketing a prearrangement sales contract or a preconstruction sales contract by a funeral service practitioner, embalmer or funeral service establishment licensed under ORS chapter 692 does not constitute a violation of ORS 692.180 (1)(c). [Formerly 128.440] Note: See note under 97.923. 
+Note: See note under 97.923.
 
 ## Provenance & change history
 

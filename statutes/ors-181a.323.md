@@ -23,7 +23,7 @@ enacted: 2016
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,9 +58,15 @@ ORS 181A.323 — Definitions for ORS 181A.323 to 181A.328. Chapter 181A (State P
 
 (4) “Sexual assault” means the commission of or the attempted commission of an offense described in ORS 163.355 to 163.427.
 
-(5) “Sexual assault forensic evidence kit” means: (a) Forensic evidence collected using an evidence collection kit during a sexual assault medical assessment as described in ORS 147.395; and (b) If authorized by the victim, a copy of the medical-forensic examination form including the sexual assault forensic exam history, injury documentation and evidence collection documentation.
+(5) “Sexual assault forensic evidence kit” means:
 
-(6) “Victim” means a person from whom a sexual assault forensic evidence kit has been collected. [2016 c.89 §2; 2017 c.361 §1; 2022 c.101 §1] Note: See note under 181A.322. 
+(a) Forensic evidence collected using an evidence collection kit during a sexual assault medical assessment as described in ORS 147.395; and
+
+(b) If authorized by the victim, a copy of the medical-forensic examination form including the sexual assault forensic exam history, injury documentation and evidence collection documentation.
+
+(6) “Victim” means a person from whom a sexual assault forensic evidence kit has been collected. [2016 c.89 §2; 2017 c.361 §1; 2022 c.101 §1]
+
+Note: See note under 181A.322.
 
 ## Provenance & change history
 

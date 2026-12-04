@@ -23,7 +23,7 @@ enacted: 2020
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 419B.648 — Right to examine reports or documents. Chapter 419B (Chapter 41
 
 ## Full text
 
-419B.648 Right to examine reports or documents.
+419B.648 Right to examine reports or documents. (1) In any child custody proceeding under ORS 109.326 or 109.330 or ORS chapter 419B when there is reason to know that the child is an Indian child, each party has the right to timely examine all reports or other documents held by the Department of Human Services that are not otherwise subject to a discovery exception under ORS 419B.881 or precluded under state or federal law.
 
-(1) In any child custody proceeding under ORS 109.326 or 109.330 or ORS chapter 419B when there is reason to know that the child is an Indian child, each party has the right to timely examine all reports or other documents held by the Department of Human Services that are not otherwise subject to a discovery exception under ORS 419B.881 or precluded under state or federal law.
+(2) The preservation of confidentiality under this section does not relieve the court or any petitioners in an adoption proceeding from the duty to comply with the placement preferences under ORS 419B.654 (2) if the child is an Indian child. [2020 s.s.1 c.14 §21; 2021 c.398 §28]
 
-(2) The preservation of confidentiality under this section does not relieve the court or any petitioners in an adoption proceeding from the duty to comply with the placement preferences under ORS 419B.654
-
-(2) if the child is an Indian child. [2020 s.s.1 c.14 §21; 2021 c.398 §28] Note: See note under 419B.600. 
+Note: See note under 419B.600.
 
 ## Provenance & change history
 

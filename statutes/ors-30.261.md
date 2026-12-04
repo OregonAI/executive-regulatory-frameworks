@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 30.261 — Limitation on applicability of ORS 30.260 to 30.300 to certain pr
 
 ## Full text
 
-30.261 Limitation on applicability of ORS 30.260 to 30.300 to certain private, nonprofit organizations. A private, nonprofit organization described under ORS 30.260 (4)(d) is subject to ORS 30.260 to 30.300 only for the purposes of providing public transportation services. [2005 c.684 §4; 2009 c.67 §17] Note: 30.261 was added to and made a part of 30.260 to 30.300 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+30.261 Limitation on applicability of ORS 30.260 to 30.300 to certain private, nonprofit organizations. A private, nonprofit organization described under ORS 30.260 (4)(d) is subject to ORS 30.260 to 30.300 only for the purposes of providing public transportation services. [2005 c.684 §4; 2009 c.67 §17]
+
+Note: 30.261 was added to and made a part of 30.260 to 30.300 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 475C.481 — Authority to purchase, possess, seize or dispose of marijuana i
 
 ## Full text
 
-475C.481 Authority to purchase, possess, seize or dispose of marijuana items. Subject to any applicable provision of ORS chapter 131A or 183, any state officer, board, commission, corporation, institution, department or other state body, and any local officer, board, commission, institution, department or other local government body, that is authorized by the statutory laws of this state to perform a duty, function or power with respect to a marijuana item, may purchase, possess, seize or dispose of the marijuana item as the state officer, board, commission, corporation, institution, department or other state body, or the local officer, board, commission, institution, department or other local government body, considers necessary to ensure compliance with and enforce the applicable statutory law or any rule adopted under the applicable statutory law. [Formerly 475B.521] 
+475C.481 Authority to purchase, possess, seize or dispose of marijuana items. Subject to any applicable provision of ORS chapter 131A or 183, any state officer, board, commission, corporation, institution, department or other state body, and any local officer, board, commission, institution, department or other local government body, that is authorized by the statutory laws of this state to perform a duty, function or power with respect to a marijuana item, may purchase, possess, seize or dispose of the marijuana item as the state officer, board, commission, corporation, institution, department or other state body, or the local officer, board, commission, institution, department or other local government body, considers necessary to ensure compliance with and enforce the applicable statutory law or any rule adopted under the applicable statutory law. [Formerly 475B.521]
 
 ## Provenance & change history
 

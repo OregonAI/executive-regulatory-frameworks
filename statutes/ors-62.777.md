@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 62.777 — Membership powers. Chapter 62 (Cooperatives), 2025 Edition.
 
 ## Full text
 
-62.777 Membership powers.
-
-(1) No capital shares other than membership shares shall be given voting power in an employee cooperative, except as otherwise provided in ORS 62.765 to 62.792 or in the articles of incorporation.
+62.777 Membership powers. (1) No capital shares other than membership shares shall be given voting power in an employee cooperative, except as otherwise provided in ORS 62.765 to 62.792 or in the articles of incorporation.
 
 (2) The power to amend or repeal bylaws of an employee cooperative shall be in the members only, except to the extent that directors are authorized to amend or repeal the bylaws.
 
-(3) Voting on amendments to the articles of incorporation of an employee cooperative shall be limited to the members, except that amendments adversely affecting the rights of shareholders may not be adopted without the vote of such shareholders. [1987 c.677 §17] 
+(3) Voting on amendments to the articles of incorporation of an employee cooperative shall be limited to the members, except that amendments adversely affecting the rights of shareholders may not be adopted without the vote of such shareholders. [1987 c.677 §17]
 
 ## Provenance & change history
 

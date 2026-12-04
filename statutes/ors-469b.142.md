@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 469B.142 — Annual limit to cost of facility eligible for tax credits; disc
 
 ## Full text
 
-469B.142 Annual limit to cost of facility eligible for tax credits; discretion of director; rules.
+469B.142 Annual limit to cost of facility eligible for tax credits; discretion of director; rules. (1) For a facility, the total cost that receives a preliminary certification from the Director of the State Department of Energy for tax credits in any calendar year may not exceed:
 
-(1) For a facility, the total cost that receives a preliminary certification from the Director of the State Department of Energy for tax credits in any calendar year may not exceed: (a) $20 million, in the case of a facility using or producing renewable energy resources or a high-efficiency combined heat and power facility; (b) Five percent of the total cost of the facility but no more than $3 million, in the case of a facility that uses or produces renewable energy resources and is a wind facility with an installed capacity of more than 10 megawatts; or (c) $10 million, in the case of any other facility.
+(a) $20 million, in the case of a facility using or producing renewable energy resources or a high-efficiency combined heat and power facility;
 
-(2) The director shall determine the dollar amount certified for any facility and the priority between applications for certification based upon the criteria contained in ORS 469B.130 to 469B.169 and applicable rules and standards adopted under ORS 469B.130 to 469B.169. The director may consider the status of a facility as a research, development or demonstration facility of new renewable resource generating and conservation technologies or a qualified transit pass contract in the determination. [Formerly 469.200] 
+(b) Five percent of the total cost of the facility but no more than $3 million, in the case of a facility that uses or produces renewable energy resources and is a wind facility with an installed capacity of more than 10 megawatts; or
+
+(c) $10 million, in the case of any other facility.
+
+(2) The director shall determine the dollar amount certified for any facility and the priority between applications for certification based upon the criteria contained in ORS 469B.130 to 469B.169 and applicable rules and standards adopted under ORS 469B.130 to 469B.169. The director may consider the status of a facility as a research, development or demonstration facility of new renewable resource generating and conservation technologies or a qualified transit pass contract in the determination. [Formerly 469.200]
 
 ## Provenance & change history
 

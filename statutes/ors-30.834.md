@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,35 @@ ORS 30.834 — Action for transmission of intimate image by electronic means. Ch
 
 ## Full text
 
-30.834 Action for transmission of intimate image by electronic means.
+30.834 Action for transmission of intimate image by electronic means. (1) As used in this section, “intimate image” means an image depicting sexual conduct as defined in ORS 167.051 or uncovered human genitals.
 
-(1) As used in this section, “intimate image” means an image depicting sexual conduct as defined in ORS 167.051 or uncovered human genitals.
+(2) A plaintiff may bring a civil action against a person who, after attaining 18 years of age, transmits an intimate image by computer or other electronic means to the computer or other electronic communication device of the plaintiff, if:
 
-(2) A plaintiff may bring a civil action against a person who, after attaining 18 years of age, transmits an intimate image by computer or other electronic means to the computer or other electronic communication device of the plaintiff, if: (a) The person transmitted the intimate image with the intent to harass, degrade or humiliate the plaintiff and without the consent of the plaintiff; (b) The person knew or reasonably should have known that the plaintiff did not consent to the transmission of the image; (c) The plaintiff is harassed, degraded or humiliated by the transmission of the image; and (d) A reasonable person would be harassed, degraded or humiliated by the transmission of the image.
+(a) The person transmitted the intimate image with the intent to harass, degrade or humiliate the plaintiff and without the consent of the plaintiff;
 
-(3) A plaintiff who prevails in an action under this section may recover the greater of: (a) The plaintiff’s economic and noneconomic damages resulting from all transmissions of intimate images transmitted by the defendant to the plaintiff actionable under this section, in an amount not to exceed $10,000; or (b) $500.
+(b) The person knew or reasonably should have known that the plaintiff did not consent to the transmission of the image;
+
+(c) The plaintiff is harassed, degraded or humiliated by the transmission of the image; and
+
+(d) A reasonable person would be harassed, degraded or humiliated by the transmission of the image.
+
+(3) A plaintiff who prevails in an action under this section may recover the greater of:
+
+(a) The plaintiff’s economic and noneconomic damages resulting from all transmissions of intimate images transmitted by the defendant to the plaintiff actionable under this section, in an amount not to exceed $10,000; or
+
+(b) $500.
 
 (4) The court shall award reasonable attorney fees to a plaintiff who prevails in an action under this section.
 
 (5) An action under this section must be commenced not later than two years after the conduct that gives rise to the claim.
 
-(6) A person may not bring a claim under this section against: (a) An Internet service provider, mobile data provider or operator of an online or mobile application, to the extent that the provider or operator is transmitting, routing or providing connections for electronic communications initiated by or at the direction of another; (b) A service that transmits an intimate image, including an on-demand, subscription or advertising-supported service; or (c) A health care provider that transmits an intimate image for a legitimate medical purpose. [2025 c.359 §1] 
+(6) A person may not bring a claim under this section against:
+
+(a) An Internet service provider, mobile data provider or operator of an online or mobile application, to the extent that the provider or operator is transmitting, routing or providing connections for electronic communications initiated by or at the direction of another;
+
+(b) A service that transmits an intimate image, including an on-demand, subscription or advertising-supported service; or
+
+(c) A health care provider that transmits an intimate image for a legitimate medical purpose. [2025 c.359 §1]
 
 ## Provenance & change history
 

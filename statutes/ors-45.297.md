@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 45.297 — Authority to enter into service contracts. Chapter 45 (Testimony 
 
 ## Full text
 
-45.297 Authority to enter into service contracts. The State Court Administrator may enter into service contracts and may establish uniform policies and procedures, subject to the approval of the Chief Justice of the Supreme Court, governing the appointment, provision and payment of interpreters in proceedings before the circuit courts of the state, including the provision of interpreter services utilizing telecommunications methods. [1993 c.687 §5] 
+45.297 Authority to enter into service contracts. The State Court Administrator may enter into service contracts and may establish uniform policies and procedures, subject to the approval of the Chief Justice of the Supreme Court, governing the appointment, provision and payment of interpreters in proceedings before the circuit courts of the state, including the provision of interpreter services utilizing telecommunications methods. [1993 c.687 §5]
 
 ## Provenance & change history
 

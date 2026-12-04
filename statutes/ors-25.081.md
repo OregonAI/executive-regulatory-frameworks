@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,13 @@ ORS 25.081 — Access to records with Social Security number. Chapter 25 (Child 
 
 ## Full text
 
-25.081 Access to records with Social Security number.
-
-(1) Notwithstanding any other provision of law, an entity providing child support services under ORS 25.080 shall have access, using a Social Security number as an identifier, to any record required by law to contain the Social Security number of an individual.
+25.081 Access to records with Social Security number. (1) Notwithstanding any other provision of law, an entity providing child support services under ORS 25.080 shall have access, using a Social Security number as an identifier, to any record required by law to contain the Social Security number of an individual.
 
 (2) To the maximum extent feasible, a public body maintaining records described in ORS 25.785, including automated records, shall make the records accessible by Social Security number for purposes of child support services.
 
-(3) For purposes of this section, “public body” has the meaning given that term in ORS 192.311. [1997 c.746 §118; 2025 c.99 §10] Note: 25.081 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 25 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(3) For purposes of this section, “public body” has the meaning given that term in ORS 192.311. [1997 c.746 §118; 2025 c.99 §10]
+
+Note: 25.081 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 25 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

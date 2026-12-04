@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,21 @@ ORS 18.690 — Delivery of garnishee response. Chapter 18 (Judgments), 2025 Edit
 
 ## Full text
 
-18.690 Delivery of garnishee response.
+18.690 Delivery of garnishee response. (1) Except as provided in subsection (2) of this section, a garnishee who is required to deliver a garnishee response must mail or personally deliver:
 
-(1) Except as provided in subsection
+(a) The original of the response to the garnishor;
 
-(2) of this section, a garnishee who is required to deliver a garnishee response must mail or personally deliver: (a) The original of the response to the garnishor; (b) A copy of the response to the debtor; and (c) A copy of the response to the court administrator for the court specified in the writ of garnishment as having authority over the writ.
+(b) A copy of the response to the debtor; and
 
-(2) The garnishee shall not mail or personally deliver a copy of the garnishee response to the court administrator if: (a) The garnishee discovers that a voluntary or involuntary bankruptcy petition has been filed by or on behalf of the debtor after the debt was adjudicated as provided in ORS 18.605, and the garnishee will not make payments or deliver property under the writ pursuant to ORS 18.618 (3); or (b) The garnishee does not employ the debtor and the garnishee has no property of the debtor in the garnishee’s possession, control or custody that is garnishable property.
+(c) A copy of the response to the court administrator for the court specified in the writ of garnishment as having authority over the writ.
 
-(3) For the purpose of compliance with ORS 18.680, delivery of a garnishee response under this section is accomplished upon mailing or upon personal delivery of the response. [2001 c.249 §28; 2003 c.85 §10; 2003 c.576 §56; 2005 c.391 §5] 
+(2) The garnishee shall not mail or personally deliver a copy of the garnishee response to the court administrator if:
+
+(a) The garnishee discovers that a voluntary or involuntary bankruptcy petition has been filed by or on behalf of the debtor after the debt was adjudicated as provided in ORS 18.605, and the garnishee will not make payments or deliver property under the writ pursuant to ORS 18.618 (3); or
+
+(b) The garnishee does not employ the debtor and the garnishee has no property of the debtor in the garnishee’s possession, control or custody that is garnishable property.
+
+(3) For the purpose of compliance with ORS 18.680, delivery of a garnishee response under this section is accomplished upon mailing or upon personal delivery of the response. [2001 c.249 §28; 2003 c.85 §10; 2003 c.576 §56; 2005 c.391 §5]
 
 ## Provenance & change history
 

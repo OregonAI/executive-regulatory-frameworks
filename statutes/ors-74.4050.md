@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 74.4050 — Death or incompetence of customer. Chapter 74 (Bank Deposits and
 
 ## Full text
 
-74.4050 Death or incompetence of customer.
+74.4050 Death or incompetence of customer. (1) A payor or collecting bank’s authority to accept, pay or collect an item or to account for proceeds of its collection, if otherwise effective, is not rendered ineffective by incompetence of a customer of either bank existing at the time the item is issued or its collection is undertaken if the bank does not know of an adjudication of incompetence. Neither death nor incompetence of a customer revokes the authority to accept, pay, collect or account until the bank knows of the fact of death or of an adjudication of incompetence and has reasonable opportunity to act on it.
 
-(1) A payor or collecting bank’s authority to accept, pay or collect an item or to account for proceeds of its collection, if otherwise effective, is not rendered ineffective by incompetence of a customer of either bank existing at the time the item is issued or its collection is undertaken if the bank does not know of an adjudication of incompetence. Neither death nor incompetence of a customer revokes the authority to accept, pay, collect or account until the bank knows of the fact of death or of an adjudication of incompetence and has reasonable opportunity to act on it.
-
-(2) Even with knowledge, a bank may for 10 days after the date of death pay or certify checks drawn on or before that date unless ordered to stop payment by a person claiming an interest in the account. [1961 c.726 §74.4050; 1993 c.545 §107] 
+(2) Even with knowledge, a bank may for 10 days after the date of death pay or certify checks drawn on or before that date unless ordered to stop payment by a person claiming an interest in the account. [1961 c.726 §74.4050; 1993 c.545 §107]
 
 ## Provenance & change history
 

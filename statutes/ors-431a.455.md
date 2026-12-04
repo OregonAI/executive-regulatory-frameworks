@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,23 @@ ORS 431A.455 — Automated external defibrillators required at places of public 
 
 ## Full text
 
-431A.455 Automated external defibrillators required at places of public assembly; exceptions.
+431A.455 Automated external defibrillators required at places of public assembly; exceptions. (1) As used in this section, “place of public assembly” means a single building that has 50,000 square feet or more of indoor floor space and where:
 
-(1) As used in this section, “place of public assembly” means a single building that has 50,000 square feet or more of indoor floor space and where: (a)(A) The public congregates for purposes such as deliberation, shopping, entertainment, amusement or awaiting transportation; or (B) Business activities are conducted; and (b) At least 50 individuals congregate on a normal business day.
+(a)(A) The public congregates for purposes such as deliberation, shopping, entertainment, amusement or awaiting transportation; or
+
+(B) Business activities are conducted; and
+
+(b) At least 50 individuals congregate on a normal business day.
 
 (2) Notwithstanding ORS 431A.450 (3), the owner of a place of public assembly shall have on the premises at least one automated external defibrillator.
 
-(3) Notwithstanding subsection
+(3) Notwithstanding subsection (2) of this section:
 
-(2) of this section: (a) A community college or a public university listed in ORS 352.002 shall have at least one automated external defibrillator on the campus of the community college or public university; and (b) If the campus of the community college or public university contains more than one place of public assembly, the community college or public university shall ensure that at least one automated external defibrillator is readily available to each place of public assembly.
+(a) A community college or a public university listed in ORS 352.002 shall have at least one automated external defibrillator on the campus of the community college or public university; and
 
-(4) Subsection
+(b) If the campus of the community college or public university contains more than one place of public assembly, the community college or public university shall ensure that at least one automated external defibrillator is readily available to each place of public assembly.
 
-(2) of this section does not apply to a building primarily used for worship or education associated with worship. [Formerly 431.690]
+(4) Subsection (2) of this section does not apply to a building primarily used for worship or education associated with worship. [Formerly 431.690]
 
 ## Provenance & change history
 

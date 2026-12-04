@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 468B.141 — Rules. Chapter 468B (Chapter 468B), 2025 Edition.
 
 ## Full text
 
-468B.141 Rules. In accordance with applicable provisions of ORS chapter 183, the Environmental Quality Commission may adopt rules necessary for the administration of ORS 468B.139 and 468B.140. [2007 c.696 §5] 
+468B.141 Rules. In accordance with applicable provisions of ORS chapter 183, the Environmental Quality Commission may adopt rules necessary for the administration of ORS 468B.139 and 468B.140. [2007 c.696 §5]
 
 ## Provenance & change history
 

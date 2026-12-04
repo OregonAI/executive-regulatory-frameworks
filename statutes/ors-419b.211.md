@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 419B.211 — Motion to withdraw as counsel. Chapter 419B (Chapter 419B), 202
 
 ## Full text
 
-419B.211 Motion to withdraw as counsel.
-
-(1) When a parent or guardian is required to appear at a hearing related to a petition to establish jurisdiction or a petition to establish permanent guardianship or terminate parental rights, if the parent or guardian fails to appear at the hearing without reasonable explanation, the attorney for the parent or guardian may move to withdraw from representing the parent or guardian.
+419B.211 Motion to withdraw as counsel. (1) When a parent or guardian is required to appear at a hearing related to a petition to establish jurisdiction or a petition to establish permanent guardianship or terminate parental rights, if the parent or guardian fails to appear at the hearing without reasonable explanation, the attorney for the parent or guardian may move to withdraw from representing the parent or guardian.
 
 (2) The attorney shall explain to the court the basis for a motion to withdraw under this section.
 
-(3) The court may grant a motion to withdraw as counsel under this section. [2007 c.497 §2] (Educational Surrogate) 
+(3) The court may grant a motion to withdraw as counsel under this section. [2007 c.497 §2]
+
+(Educational Surrogate)
 
 ## Provenance & change history
 

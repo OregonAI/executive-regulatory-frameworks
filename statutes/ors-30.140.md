@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,35 +48,45 @@ ORS 30.140 — Void and unenforceable provisions relating to indemnification and
 
 ## Full text
 
-30.140 Void and unenforceable provisions relating to indemnification and duty to defend in construction agreements.
+30.140 Void and unenforceable provisions relating to indemnification and duty to defend in construction agreements. (1) As used in this section:
 
-(1) As used in this section: (a) “Architectural, engineering, photogrammetric mapping, transportation planning or land surveying services” has the meaning given that term in ORS 279C.100. (b) “Construction agreement” means any written agreement for the planning, design, construction, alteration, repair, improvement or maintenance of any building, highway, road excavation or other structure, project, development or improvement attached to real estate including moving, demolition or tunneling in connection therewith. (c) “Related services” has the meaning given that term in ORS 279C.100.
+(a) “Architectural, engineering, photogrammetric mapping, transportation planning or land surveying services” has the meaning given that term in ORS 279C.100.
 
-(2) Except to the extent provided under subsections
+(b) “Construction agreement” means any written agreement for the planning, design, construction, alteration, repair, improvement or maintenance of any building, highway, road excavation or other structure, project, development or improvement attached to real estate including moving, demolition or tunneling in connection therewith.
 
-(3) and
+(c) “Related services” has the meaning given that term in ORS 279C.100.
 
-(4) of this section, any provision in a construction agreement that requires a person or that person’s surety or insurer to indemnify another against liability for damage arising out of death or bodily injury to persons or damage to property caused in whole or in part by the negligence of the indemnitee is void.
+(2) Except to the extent provided under subsections (3) and (4) of this section, any provision in a construction agreement that requires a person or that person’s surety or insurer to indemnify another against liability for damage arising out of death or bodily injury to persons or damage to property caused in whole or in part by the negligence of the indemnitee is void.
 
 (3) This section does not affect any provision in a construction agreement that requires a person or that person’s surety or insurer to indemnify another against liability for damage arising out of death or bodily injury to persons or damage to property to the extent that the death or bodily injury to persons or damage to property arises out of the fault of the indemnitor, or the fault of the indemnitor’s agents, representatives or subcontractors.
 
 (4) A public body as defined in ORS 174.109, including a public body acting as part of an intergovernmental entity formed with another state or with a political subdivision of another state, may not require in a contract with a person or entity providing architectural, engineering, photogrammetric mapping, transportation planning or land surveying services or related services a duty to defend the public body or intergovernmental entity against a claim for professional negligence and relating to the professional services provided by the person or entity providing architectural, engineering, photogrammetric mapping, transportation planning or land surveying services or related services, except to the extent that the person’s or entity’s liability or fault is determined by adjudication or alternative dispute resolution or otherwise resolved by settlement agreement, and not to exceed the proportionate fault of the person or entity. A contractual provision that violates this subsection is unenforceable.
 
-(5) This section does not apply to: (a) Any real property lease or rental agreement between a landlord and tenant whether or not any provision of the lease or rental agreement relates to or involves planning, design, construction, alteration, repair, improvement or maintenance as long as the predominant purpose of the lease or rental agreement is not planning, design, construction, alteration, repair, improvement or maintenance of real property; (b) Any personal property lease or rental agreement; or (c) Any design-build contract.
+(5) This section does not apply to:
 
-(6) No provision of this section shall be construed to apply to a “railroad” as defined in ORS 824.200. [1973 c.570 §§1,2; 1987 c.774 §25; 1995 c.704 §1; 1997 c.858 §1; 2007 c.413 §1; 2024 c.112 §1] Note: The amendments to 30.140 by section 2, chapter 112, Oregon Laws 2024, become operative January 1, 2035, and apply to construction agreements and contracts entered into or renewed on or after January 1, 2035. See section 3, chapter 112, Oregon Laws 2024. The text that is operative on and after January 1, 2035, is set forth for the user’s convenience. 30.140.
+(a) Any real property lease or rental agreement between a landlord and tenant whether or not any provision of the lease or rental agreement relates to or involves planning, design, construction, alteration, repair, improvement or maintenance as long as the predominant purpose of the lease or rental agreement is not planning, design, construction, alteration, repair, improvement or maintenance of real property;
 
-(1) As used in this section, “construction agreement” means any written agreement for the planning, design, construction, alteration, repair, improvement or maintenance of any building, highway, road excavation or other structure, project, development or improvement attached to real estate including moving, demolition or tunneling in connection therewith.
+(b) Any personal property lease or rental agreement; or
 
-(2) Except to the extent provided under subsection
+(c) Any design-build contract.
 
-(3) of this section, any provision in a construction agreement that requires a person or that person’s surety or insurer to indemnify another against liability for damage arising out of death or bodily injury to persons or damage to property caused in whole or in part by the negligence of the indemnitee is void.
+(6) No provision of this section shall be construed to apply to a “railroad” as defined in ORS 824.200. [1973 c.570 §§1,2; 1987 c.774 §25; 1995 c.704 §1; 1997 c.858 §1; 2007 c.413 §1; 2024 c.112 §1]
+
+Note: The amendments to 30.140 by section 2, chapter 112, Oregon Laws 2024, become operative January 1, 2035, and apply to construction agreements and contracts entered into or renewed on or after January 1, 2035. See section 3, chapter 112, Oregon Laws 2024. The text that is operative on and after January 1, 2035, is set forth for the user’s convenience.
+
+30.140. (1) As used in this section, “construction agreement” means any written agreement for the planning, design, construction, alteration, repair, improvement or maintenance of any building, highway, road excavation or other structure, project, development or improvement attached to real estate including moving, demolition or tunneling in connection therewith.
+
+(2) Except to the extent provided under subsection (3) of this section, any provision in a construction agreement that requires a person or that person’s surety or insurer to indemnify another against liability for damage arising out of death or bodily injury to persons or damage to property caused in whole or in part by the negligence of the indemnitee is void.
 
 (3) This section does not affect any provision in a construction agreement that requires a person or that person’s surety or insurer to indemnify another against liability for damage arising out of death or bodily injury to persons or damage to property to the extent that the death or bodily injury to persons or damage to property arises out of the fault of the indemnitor, or the fault of the indemnitor’s agents, representatives or subcontractors.
 
-(4) This section does not apply to: (a) Any real property lease or rental agreement between a landlord and tenant whether or not any provision of the lease or rental agreement relates to or involves planning, design, construction, alteration, repair, improvement or maintenance as long as the predominant purpose of the lease or rental agreement is not planning, design, construction, alteration, repair, improvement or maintenance of real property; or (b) Any personal property lease or rental agreement.
+(4) This section does not apply to:
 
-(5) No provision of this section shall be construed to apply to a “railroad” as defined in ORS 824.200. 
+(a) Any real property lease or rental agreement between a landlord and tenant whether or not any provision of the lease or rental agreement relates to or involves planning, design, construction, alteration, repair, improvement or maintenance as long as the predominant purpose of the lease or rental agreement is not planning, design, construction, alteration, repair, improvement or maintenance of real property; or
+
+(b) Any personal property lease or rental agreement.
+
+(5) No provision of this section shall be construed to apply to a “railroad” as defined in ORS 824.200.
 
 ## Provenance & change history
 

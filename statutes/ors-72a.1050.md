@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 72A.1050 — Territorial application of act to goods covered by certificate 
 
 (1) Surrender of the certificate; or
 
-(2) Four months after the goods are removed from that jurisdiction and thereafter until a new certificate of title is issued by another jurisdiction. [1989 c.676 §5] 
+(2) Four months after the goods are removed from that jurisdiction and thereafter until a new certificate of title is issued by another jurisdiction. [1989 c.676 §5]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1977
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 86.175 — Scope. Chapter 86 (Mortgages; Trust Deeds), 2025 Edition.
 
 ## Full text
 
-86.175 Scope. ORS 86.160 to 86.185 shall be applicable only to late charges on loans secured by residential real property. [1977 c.427 §4] 
+86.175 Scope. ORS 86.160 to 86.185 shall be applicable only to late charges on loans secured by residential real property. [1977 c.427 §4]
 
 ## Provenance & change history
 

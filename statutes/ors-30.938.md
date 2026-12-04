@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.938 — Attorney fees and costs. Chapter 30 (Actions and Suits in Particu
 
 ## Full text
 
-30.938 Attorney fees and costs. In any action or claim for relief alleging nuisance or trespass and arising from a practice that is alleged by either party to be a farming or forest practice, the prevailing party shall be entitled to judgment for reasonable attorney fees and costs incurred at trial and on appeal. [1993 c.792 §36] 
+30.938 Attorney fees and costs. In any action or claim for relief alleging nuisance or trespass and arising from a practice that is alleged by either party to be a farming or forest practice, the prevailing party shall be entitled to judgment for reasonable attorney fees and costs incurred at trial and on appeal. [1993 c.792 §36]
 
 ## Provenance & change history
 

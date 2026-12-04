@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 40.070 — Rules 201(c) and 201(d). When mandatory or discretionary. Chapter
 
 ## Full text
 
-40.070 Rules 201(c) and 201(d). When mandatory or discretionary.
+40.070 Rules 201(c) and 201(d). When mandatory or discretionary. (1) A court may take judicial notice, whether requested or not.
 
-(1) A court may take judicial notice, whether requested or not.
-
-(2) A court shall take judicial notice if requested by a party and supplied with the necessary information. [1981 c.892 §9] 
+(2) A court shall take judicial notice if requested by a party and supplied with the necessary information. [1981 c.892 §9]
 
 ## Provenance & change history
 

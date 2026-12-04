@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 41.905 — Admissibility in subsequent civil action of procedures in traffic
 
 ## Full text
 
-41.905 Admissibility in subsequent civil action of procedures in traffic crimes. A plea to a charge of a traffic crime, as defined in ORS 801.545, and any judgment of conviction or acquittal of a person charged with a traffic crime, as defined by ORS 801.545, are not admissible in the trial of a subsequent civil action arising out of the same accident or occurrence to prove or negate the facts upon which such judgment was rendered. [1975 c.542 §1; 1981 c.892 §87; 1999 c.1051 §242; 2007 c.784 §6; 2011 c.597 §30] 
+41.905 Admissibility in subsequent civil action of procedures in traffic crimes. A plea to a charge of a traffic crime, as defined in ORS 801.545, and any judgment of conviction or acquittal of a person charged with a traffic crime, as defined by ORS 801.545, are not admissible in the trial of a subsequent civil action arising out of the same accident or occurrence to prove or negate the facts upon which such judgment was rendered. [1975 c.542 §1; 1981 c.892 §87; 1999 c.1051 §242; 2007 c.784 §6; 2011 c.597 §30]
 
 ## Provenance & change history
 

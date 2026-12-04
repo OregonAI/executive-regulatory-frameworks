@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.365 — Obligations secured by life insurance policy values. Chapter 70
 
 ## Full text
 
-708A.365 Obligations secured by life insurance policy values. In addition to obligations permitted under ORS 708A.295, an Oregon commercial bank may make loans to and acquire obligations of a person not to exceed 10 percent of the Oregon commercial bank’s capital that are secured by a life insurance policy having a cash surrender value of not less than 100 percent of the amount of the obligations, plus an amount equal to one annual premium on the insurance policy. [1997 c.631 §158] 
+708A.365 Obligations secured by life insurance policy values. In addition to obligations permitted under ORS 708A.295, an Oregon commercial bank may make loans to and acquire obligations of a person not to exceed 10 percent of the Oregon commercial bank’s capital that are secured by a life insurance policy having a cash surrender value of not less than 100 percent of the amount of the obligations, plus an amount equal to one annual premium on the insurance policy. [1997 c.631 §158]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 475C.249 — Purpose of license issued under ORS 475C.005 to 475C.525 or 475
 
 (1) Is issued for both adult use purposes and medical use purposes; and
 
-(2) Serves the purpose of exempting the person that holds the license from the criminal laws of this state for possession, delivery or manufacture of marijuana items, provided that the person complies with all state laws and rules applicable to licensees. [Formerly 475B.251; 2023 c.519 §15] 
+(2) Serves the purpose of exempting the person that holds the license from the criminal laws of this state for possession, delivery or manufacture of marijuana items, provided that the person complies with all state laws and rules applicable to licensees. [Formerly 475B.251; 2023 c.519 §15]
 
 ## Provenance & change history
 

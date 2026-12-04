@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,31 +48,15 @@ ORS 73.0415 — Obligation of indorser. Chapter 73 (Negotiable Instruments), 202
 
 ## Full text
 
-73.0415 Obligation of indorser.
+73.0415 Obligation of indorser. (1) Subject to subsections (2), (3) and (4) of this section and to ORS 73.0419 (4), if an instrument is dishonored, an indorser is obliged to pay the amount due on the instrument according to the terms of the instrument at the time it was indorsed, or if the indorser indorsed an incomplete instrument, according to its terms when completed, to the extent stated in ORS 73.0115 and 73.0407. The obligation of the indorser is owed to a person entitled to enforce the instrument or to a subsequent indorser who paid the instrument under this section.
 
-(1) Subject to subsections (2),
+(2) If an indorsement states that it is made “without recourse” or otherwise disclaims liability of the indorser, the indorser is not liable under subsection (1) of this section to pay the instrument.
 
-(3) and
+(3) If notice of dishonor of an instrument is required by ORS 73.0503 and notice of dishonor complying with that section is not given to an indorser, the liability of the indorser under subsection (1) of this section is discharged.
 
-(4) of this section and to ORS 73.0419 (4), if an instrument is dishonored, an indorser is obliged to pay the amount due on the instrument according to the terms of the instrument at the time it was indorsed, or if the indorser indorsed an incomplete instrument, according to its terms when completed, to the extent stated in ORS 73.0115 and 73.0407. The obligation of the indorser is owed to a person entitled to enforce the instrument or to a subsequent indorser who paid the instrument under this section.
+(4) If a draft is accepted by a bank after an indorsement is made, the liability of the indorser under subsection (1) of this section is discharged.
 
-(2) If an indorsement states that it is made “without recourse” or otherwise disclaims liability of the indorser, the indorser is not liable under subsection
-
-(1) of this section to pay the instrument.
-
-(3) If notice of dishonor of an instrument is required by ORS 73.0503 and notice of dishonor complying with that section is not given to an indorser, the liability of the indorser under subsection
-
-(1) of this section is discharged.
-
-(4) If a draft is accepted by a bank after an indorsement is made, the liability of the indorser under subsection
-
-(1) of this section is discharged.
-
-(5) If an indorser of a check is liable under subsection
-
-(1) of this section and the check is not presented for payment or given to a depositary bank for collection within 30 days after the day the indorsement was made, the liability of the indorser under subsection
-
-(1) of this section is discharged. [1993 c.545 §56] 
+(5) If an indorser of a check is liable under subsection (1) of this section and the check is not presented for payment or given to a depositary bank for collection within 30 days after the day the indorsement was made, the liability of the indorser under subsection (1) of this section is discharged. [1993 c.545 §56]
 
 ## Provenance & change history
 

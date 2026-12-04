@@ -23,7 +23,7 @@ enacted: 2010
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 725A.054 — Duty to report defalcation; audit. Chapter 725A (Short-Term Loa
 
 ## Full text
 
-725A.054 Duty to report defalcation; audit.
-
-(1) A director or officer of a licensee who has reason to believe that a defalcation has occurred at an office of the licensee shall report the defalcation to the local, state or federal law enforcement officer with jurisdiction.
+725A.054 Duty to report defalcation; audit. (1) A director or officer of a licensee who has reason to believe that a defalcation has occurred at an office of the licensee shall report the defalcation to the local, state or federal law enforcement officer with jurisdiction.
 
 (2) A licensee, within five days after the discovery of a defalcation that occurs at an office of the licensee, shall notify the Director of the Department of Consumer and Business Services. If the director instructs the licensee to do so, the licensee shall cause an audit to be made of the business of the licensed office where the defalcation occurred, in accordance with the director’s instructions.
 
-(3) The Director of the Department of Consumer and Business Services may report a defalcation to a federal, state or local law enforcement agency with jurisdiction if the licensee has not reported the defalcation in accordance with subsection
-
-(1) of this section. [2010 c.23 §16] 
+(3) The Director of the Department of Consumer and Business Services may report a defalcation to a federal, state or local law enforcement agency with jurisdiction if the licensee has not reported the defalcation in accordance with subsection (1) of this section. [2010 c.23 §16]
 
 ## Provenance & change history
 

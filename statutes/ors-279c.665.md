@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,7 @@ ORS 279C.665 — Contractual provisions for compensation when contract terminate
 
 ## Full text
 
-279C.665 Contractual provisions for compensation when contract terminated due to public interest. A contracting agency may provide in a public improvement contract detailed provisions under which the contractor shall be entitled, as a matter of right, to compensation upon termination of the contract on account of any reason considered to be in the public interest. [2003 c.794 §163] 
+279C.665 Contractual provisions for compensation when contract terminated due to public interest. A contracting agency may provide in a public improvement contract detailed provisions under which the contractor shall be entitled, as a matter of right, to compensation upon termination of the contract on account of any reason considered to be in the public interest. [2003 c.794 §163]
 
 ## Provenance & change history
 

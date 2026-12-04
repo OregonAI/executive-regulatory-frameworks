@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 419A.110 — Immunity of participants in case review. Chapter 419A (Chapter 
 
 (1) Immunity from any liability, civil or criminal, for defamation for statements made in good faith by the participant, orally or in writing, in the course of such case review.
 
-(2) The same immunity with respect to participating in any judicial proceeding resulting from the review or recommendation of a local board to the juvenile court. [1993 c.33 §35] 
+(2) The same immunity with respect to participating in any judicial proceeding resulting from the review or recommendation of a local board to the juvenile court. [1993 c.33 §35]
 
 ## Provenance & change history
 

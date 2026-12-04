@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 60.557 — Dissent by nominees and beneficial owners. Chapter 60 (Private Co
 
 ## Full text
 
-60.557 Dissent by nominees and beneficial owners.
+60.557 Dissent by nominees and beneficial owners. (1) A record shareholder may assert dissenters’ rights as to fewer than all the shares registered in the shareholder’s name only if the shareholder dissents with respect to all shares beneficially owned by any one person and notifies the corporation in writing of the name and address of each person on whose behalf the shareholder asserts dissenters’ rights. The rights of a partial dissenter under this subsection are determined as if the shares regarding which the shareholder dissents and the shareholder’s other shares were registered in the names of different shareholders.
 
-(1) A record shareholder may assert dissenters’ rights as to fewer than all the shares registered in the shareholder’s name only if the shareholder dissents with respect to all shares beneficially owned by any one person and notifies the corporation in writing of the name and address of each person on whose behalf the shareholder asserts dissenters’ rights. The rights of a partial dissenter under this subsection are determined as if the shares regarding which the shareholder dissents and the shareholder’s other shares were registered in the names of different shareholders.
+(2) A beneficial shareholder may assert dissenters’ rights as to shares held on the beneficial shareholder’s behalf only if:
 
-(2) A beneficial shareholder may assert dissenters’ rights as to shares held on the beneficial shareholder’s behalf only if: (a) The beneficial shareholder submits to the corporation the record shareholder’s written consent to the dissent not later than the time the beneficial shareholder asserts dissenters’ rights; and (b) The beneficial shareholder does so with respect to all shares of which such shareholder is the beneficial shareholder or over which such shareholder has power to direct the vote. [1987 c.52 §126] (Procedure for Exercise of Rights) 
+(a) The beneficial shareholder submits to the corporation the record shareholder’s written consent to the dissent not later than the time the beneficial shareholder asserts dissenters’ rights; and
+
+(b) The beneficial shareholder does so with respect to all shares of which such shareholder is the beneficial shareholder or over which such shareholder has power to direct the vote. [1987 c.52 §126]
+
+(Procedure for Exercise of Rights)
 
 ## Provenance & change history
 

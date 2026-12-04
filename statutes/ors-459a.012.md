@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,35 @@ ORS 459A.012 — Alternative recovery rate calculation methods; rules. Chapter 4
 
 ## Full text
 
-459A.012 Alternative recovery rate calculation methods; rules. (1)(a) The Environmental Quality Commission shall develop and adopt by rule a method for calculating recovery rates based on the rate of energy savings achieved by recovering materials from the general solid waste stream. The calculation method must account for: (A) The energy savings achieved from material recovery, as opposed to material disposal; (B) Recovery of energy from waste, including methane recovery at landfills; and (C) Energy saving practices implemented as part of local solid waste reduction, reuse and recycling programs or solid waste management programs, including but not limited to: (i) Fuel, efficiency and other improvements involving waste collection vehicles; (ii) Energy efficiency improvements at recycling and solid waste facilities; and (iii) Production of energy from renewable sources at solid waste facilities through means other than recovery of energy from waste, such as the use of solar energy to produce electricity. (b) A recovery rate of 100 percent under the calculation method is equivalent to the energy savings achieved if all materials in the general solid waste stream are directed to their optimal final destinations for purposes of the energy savings that can be achieved through the recovery of each type of material.
+459A.012 Alternative recovery rate calculation methods; rules. (1)(a) The Environmental Quality Commission shall develop and adopt by rule a method for calculating recovery rates based on the rate of energy savings achieved by recovering materials from the general solid waste stream. The calculation method must account for:
 
-(2) Using the calculation method developed under subsection
+(A) The energy savings achieved from material recovery, as opposed to material disposal;
 
-(1) of this section, the commission shall adopt by rule recovery goals consistent with the goals under ORS 459A.010
+(B) Recovery of energy from waste, including methane recovery at landfills; and
 
-(1) and (2). (3)(a) The commission may develop and adopt by rule other methods for calculating recovery rates from the general solid waste stream that are based on achieving outcomes that result from waste recovery and management, and may include but are not limited to the following: (A) Reductions in greenhouse gas emissions. (B) Reductions in the emissions of toxic or potentially toxic chemicals. (C) Water conservation. (b) The commission may adopt by rule other outcome-based recovery goals consistent with the goals under ORS 459A.010
+(C) Energy saving practices implemented as part of local solid waste reduction, reuse and recycling programs or solid waste management programs, including but not limited to:
 
-(1) and
+(i) Fuel, efficiency and other improvements involving waste collection vehicles;
 
-(2) using outcome-based calculation methods developed under this subsection. [2015 c.534 §9] Note: 459A.012 was added to and made a part of 459A.005 to 459A.665 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(ii) Energy efficiency improvements at recycling and solid waste facilities; and
+
+(iii) Production of energy from renewable sources at solid waste facilities through means other than recovery of energy from waste, such as the use of solar energy to produce electricity.
+
+(b) A recovery rate of 100 percent under the calculation method is equivalent to the energy savings achieved if all materials in the general solid waste stream are directed to their optimal final destinations for purposes of the energy savings that can be achieved through the recovery of each type of material.
+
+(2) Using the calculation method developed under subsection (1) of this section, the commission shall adopt by rule recovery goals consistent with the goals under ORS 459A.010 (1) and (2).
+
+(3)(a) The commission may develop and adopt by rule other methods for calculating recovery rates from the general solid waste stream that are based on achieving outcomes that result from waste recovery and management, and may include but are not limited to the following:
+
+(A) Reductions in greenhouse gas emissions.
+
+(B) Reductions in the emissions of toxic or potentially toxic chemicals.
+
+(C) Water conservation.
+
+(b) The commission may adopt by rule other outcome-based recovery goals consistent with the goals under ORS 459A.010 (1) and (2) using outcome-based calculation methods developed under this subsection. [2015 c.534 §9]
+
+Note: 459A.012 was added to and made a part of 459A.005 to 459A.665 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

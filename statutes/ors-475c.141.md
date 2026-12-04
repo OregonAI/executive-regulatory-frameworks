@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,13 +51,27 @@ ORS 475C.141 — Processing for medical purposes; rules. Chapter 475C (Chapter 4
 
 ## Full text
 
-475C.141 Processing for medical purposes; rules.
+475C.141 Processing for medical purposes; rules. (1) To process marijuana for medical purposes, a marijuana processor that holds a license issued under ORS 475C.085 must register with the Oregon Liquor and Cannabis Commission under this section.
 
-(1) To process marijuana for medical purposes, a marijuana processor that holds a license issued under ORS 475C.085 must register with the Oregon Liquor and Cannabis Commission under this section.
+(2) The commission shall register a marijuana processor for the purpose of processing marijuana for medical purposes if the marijuana processor:
 
-(2) The commission shall register a marijuana processor for the purpose of processing marijuana for medical purposes if the marijuana processor: (a) Holds a license issued under ORS 475C.085; (b) Meets any qualifications adopted by the commission by rule; (c) Applies to the commission in a form and manner prescribed by the commission; and (d) Pays any fee adopted by the commission by rule.
+(a) Holds a license issued under ORS 475C.085;
 
-(3) A marijuana processor registered under this section may: (a) Process marijuana and usable marijuana into medical grade cannabinoid products, cannabinoid concentrates and cannabinoid extracts; and (b) Notwithstanding ORS 475C.205, receive marijuana and usable marijuana from, and for a fee process that marijuana and usable marijuana into cannabinoid products, cannabinoid concentrates and cannabinoid extracts for, a registry identification cardholder or the designated primary caregiver of a registry identification cardholder, provided that the cannabinoid products, cannabinoid concentrates and cannabinoid extracts meet the requirements of ORS 475C.540 to 475C.586 and the concentration standards adopted under ORS 475C.620. (4)(a) The commission shall adopt rules necessary to administer this section. (b) The rules must provide that any fee adopted by the commission under subsection (2)(d) of this section be in an amount reasonably calculated to not exceed, together with other fees collected under ORS 475C.005 to 475C.525, the cost of administering ORS 475C.005 to 475C.525. [Formerly 475B.139] 
+(b) Meets any qualifications adopted by the commission by rule;
+
+(c) Applies to the commission in a form and manner prescribed by the commission; and
+
+(d) Pays any fee adopted by the commission by rule.
+
+(3) A marijuana processor registered under this section may:
+
+(a) Process marijuana and usable marijuana into medical grade cannabinoid products, cannabinoid concentrates and cannabinoid extracts; and
+
+(b) Notwithstanding ORS 475C.205, receive marijuana and usable marijuana from, and for a fee process that marijuana and usable marijuana into cannabinoid products, cannabinoid concentrates and cannabinoid extracts for, a registry identification cardholder or the designated primary caregiver of a registry identification cardholder, provided that the cannabinoid products, cannabinoid concentrates and cannabinoid extracts meet the requirements of ORS 475C.540 to 475C.586 and the concentration standards adopted under ORS 475C.620.
+
+(4)(a) The commission shall adopt rules necessary to administer this section.
+
+(b) The rules must provide that any fee adopted by the commission under subsection (2)(d) of this section be in an amount reasonably calculated to not exceed, together with other fees collected under ORS 475C.005 to 475C.525, the cost of administering ORS 475C.005 to 475C.525. [Formerly 475B.139]
 
 ## Provenance & change history
 

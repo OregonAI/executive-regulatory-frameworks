@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 36.179 — Mediation and other alternative dispute resolution services for p
 
 ## Full text
 
-36.179 Mediation and other alternative dispute resolution services for public bodies. The Mark O. Hatfield School of Government shall establish and operate a program to provide mediation and other alternative dispute resolution services to public bodies, as defined by ORS 174.109, and to persons who have disputes with public bodies, as defined by ORS 174.109. [2005 c.817 §11] 
+36.179 Mediation and other alternative dispute resolution services for public bodies. The Mark O. Hatfield School of Government shall establish and operate a program to provide mediation and other alternative dispute resolution services to public bodies, as defined by ORS 174.109, and to persons who have disputes with public bodies, as defined by ORS 174.109. [2005 c.817 §11]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 285A.678 — Qualifications for approval of project funding. Chapter 285A (C
 
 (4) The applicant has received all necessary permits required by federal, state or local agencies.
 
-(5) The standards under ORS 285A.055 have been met. [Formerly 285.883; 2001 c.883 §12; 2003 c.773 §12; 2009 c.830 §40; 2023 c.41 §2] 
+(5) The standards under ORS 285A.055 have been met. [Formerly 285.883; 2001 c.883 §12; 2003 c.773 §12; 2009 c.830 §40; 2023 c.41 §2]
 
 ## Provenance & change history
 

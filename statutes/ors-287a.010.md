@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 287A.010 — Powers conveyed to public bodies. Chapter 287A (Chapter 287A), 
 
 ## Full text
 
-287A.010 Powers conveyed to public bodies. The powers conveyed to public bodies by ORS 287A.001 to 287A.380 are in addition to any other powers possessed by public bodies and do not limit those other powers. [2007 c.783 §68] (General Obligation Bonds) 
+287A.010 Powers conveyed to public bodies. The powers conveyed to public bodies by ORS 287A.001 to 287A.380 are in addition to any other powers possessed by public bodies and do not limit those other powers. [2007 c.783 §68]
+
+(General Obligation Bonds)
 
 ## Provenance & change history
 

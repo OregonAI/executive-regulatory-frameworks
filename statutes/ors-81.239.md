@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,17 @@ ORS 81.239 — Establishment of central filing system for farm products; fees; r
 
 ## Full text
 
-81.239 Establishment of central filing system for farm products; fees; rules.
-
-(1) The Secretary of State shall establish, implement and operate the central filing system for farm products.
+81.239 Establishment of central filing system for farm products; fees; rules. (1) The Secretary of State shall establish, implement and operate the central filing system for farm products.
 
 (2) The Secretary of State shall ensure that the central filing system for farm products described in ORS 81.230 to 81.263 complies with the requirements for a central filing system as defined by 7 U.S.C. 1631 as that statute read on December 24, 1986.
 
-(3) The Secretary of State shall prescribe: (a) Rules, fees and forms to implement and operate the central filing system; and (b) Rules for providing and using approved unique identifiers for persons filing documents under ORS 81.230 to 81.263.
+(3) The Secretary of State shall prescribe:
 
-(4) The fees prescribed by the Secretary of State under this section shall be nonrefundable and shall not exceed the cost of administering the central filing system. [Formerly 80.106] 
+(a) Rules, fees and forms to implement and operate the central filing system; and
+
+(b) Rules for providing and using approved unique identifiers for persons filing documents under ORS 81.230 to 81.263.
+
+(4) The fees prescribed by the Secretary of State under this section shall be nonrefundable and shall not exceed the cost of administering the central filing system. [Formerly 80.106]
 
 ## Provenance & change history
 

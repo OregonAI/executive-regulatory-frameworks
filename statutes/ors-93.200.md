@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 93.200 — Trustees or executors now hold as joint tenants. Chapter 93 (Conv
 
 ## Full text
 
-93.200 Trustees or executors now hold as joint tenants. All trustees or executors holding real or personal property in trust on May 19, 1905, hold as joint tenants and not as tenants in common unless the conveyance, deed of trust, mortgage or devise, or order or decree of court creating or appointing the trustees or executors has declared otherwise. 
+93.200 Trustees or executors now hold as joint tenants. All trustees or executors holding real or personal property in trust on May 19, 1905, hold as joint tenants and not as tenants in common unless the conveyance, deed of trust, mortgage or devise, or order or decree of court creating or appointing the trustees or executors has declared otherwise.
 
 ## Provenance & change history
 

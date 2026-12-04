@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -57,15 +57,21 @@ ORS 468A.380 — Licensing of personnel and equipment; certification of motor ve
 
 ## Full text
 
-468A.380 Licensing of personnel and equipment; certification of motor vehicles; rules.
+468A.380 Licensing of personnel and equipment; certification of motor vehicles; rules. (1) The Environmental Quality Commission by rule may:
 
-(1) The Environmental Quality Commission by rule may: (a) Establish criteria and examinations for the qualification of persons eligible to inspect motor vehicles and motor vehicle pollution control systems and execute the certificates described under ORS 815.310, and for the procedures to be followed in such inspections. (b) Establish criteria and examinations for the qualification of equipment, apparatus and methods used by persons to inspect motor vehicles and motor vehicle pollution control systems. (c) Establish criteria and examinations for the testing of motor vehicles.
+(a) Establish criteria and examinations for the qualification of persons eligible to inspect motor vehicles and motor vehicle pollution control systems and execute the certificates described under ORS 815.310, and for the procedures to be followed in such inspections.
 
-(2) Subject to rules of the commission, the Department of Environmental Quality shall: (a) Issue licenses to any person, type of equipment, apparatus or method qualified pursuant to subsection
+(b) Establish criteria and examinations for the qualification of equipment, apparatus and methods used by persons to inspect motor vehicles and motor vehicle pollution control systems.
 
-(1) of this section. (b) Revoke, suspend or modify licenses issued pursuant to paragraph (a) of this subsection in accordance with the provisions of ORS chapter 183 relating to contested cases. (c) Issue certificates of compliance for motor vehicles which, after being tested in accordance with the rules of the commission, meet the criteria established under subsection
+(c) Establish criteria and examinations for the testing of motor vehicles.
 
-(1) of this section and the standards adopted pursuant to ORS 468A.350 to 468A.385 and 468A.400. [Formerly 468.390] 
+(2) Subject to rules of the commission, the Department of Environmental Quality shall:
+
+(a) Issue licenses to any person, type of equipment, apparatus or method qualified pursuant to subsection (1) of this section.
+
+(b) Revoke, suspend or modify licenses issued pursuant to paragraph (a) of this subsection in accordance with the provisions of ORS chapter 183 relating to contested cases.
+
+(c) Issue certificates of compliance for motor vehicles which, after being tested in accordance with the rules of the commission, meet the criteria established under subsection (1) of this section and the standards adopted pursuant to ORS 468A.350 to 468A.385 and 468A.400. [Formerly 468.390]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 54.100 — Drawing jury list; jury box; depositing ballots. Chapter 54 (Juri
 
 ## Full text
 
-54.100 Drawing jury list; jury box; depositing ballots. Unless juries are drawn and selected from the jury list of the district by means of electronic equipment, the justice of the peace shall keep in the office of the justice a jury box. After the jury list is filed, the justice shall destroy all ballots remaining in the box and shall prepare and deposit in such box separate ballots, containing the name and place of residence of each person named in the list, and folded as nearly alike as practicable so that the name cannot be seen. [Amended by 1983 c.673 §16] 
+54.100 Drawing jury list; jury box; depositing ballots. Unless juries are drawn and selected from the jury list of the district by means of electronic equipment, the justice of the peace shall keep in the office of the justice a jury box. After the jury list is filed, the justice shall destroy all ballots remaining in the box and shall prepare and deposit in such box separate ballots, containing the name and place of residence of each person named in the list, and folded as nearly alike as practicable so that the name cannot be seen. [Amended by 1983 c.673 §16]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,17 +56,19 @@ ORS 659A.052 — Reemployment rights of injured state workers; rules. Chapter 65
 
 ## Full text
 
-659A.052 Reemployment rights of injured state workers; rules.
+659A.052 Reemployment rights of injured state workers; rules. (1) In addition to the rights provided to injured workers under ORS 659A.043 and 659A.046, if all permanent restrictions of an injured worker are known and:
 
-(1) In addition to the rights provided to injured workers under ORS 659A.043 and 659A.046, if all permanent restrictions of an injured worker are known and: (a) The injured worker was employed at the time of injury by any agency in the legislative department of the government of this state, the injured worker shall have the right to reinstatement or reemployment at any available and suitable position in another agency in the legislative department. (b) The injured worker was employed at the time of injury by any agency in the judicial department of the government of this state, the injured worker shall have the right to reinstatement or reemployment at any available and suitable position in another agency in the judicial department. (c) The injured worker was employed at the time of injury by any agency of the executive or administrative department of the government of this state, the injured worker shall have the right to reinstatement or reemployment at any available and suitable position in another agency of the executive or administrative department.
+(a) The injured worker was employed at the time of injury by any agency in the legislative department of the government of this state, the injured worker shall have the right to reinstatement or reemployment at any available and suitable position in another agency in the legislative department.
 
-(2) Notwithstanding ORS 659A.043 and 659A.046, an injured worker referred to in subsection
+(b) The injured worker was employed at the time of injury by any agency in the judicial department of the government of this state, the injured worker shall have the right to reinstatement or reemployment at any available and suitable position in another agency in the judicial department.
 
-(1) of this section has preference for entry level and light duty assignments with agencies described in subsection
+(c) The injured worker was employed at the time of injury by any agency of the executive or administrative department of the government of this state, the injured worker shall have the right to reinstatement or reemployment at any available and suitable position in another agency of the executive or administrative department.
 
-(1) of this section. The legislative and judicial departments of the government of this state may adopt rules to define entry level and light duty assignments. The Administrator of the Personnel Division by rule shall adopt a process to identify entry level and light duty assignments within the executive or administrative department of the government of this state.
+(2) Notwithstanding ORS 659A.043 and 659A.046, an injured worker referred to in subsection (1) of this section has preference for entry level and light duty assignments with agencies described in subsection (1) of this section. The legislative and judicial departments of the government of this state may adopt rules to define entry level and light duty assignments. The Administrator of the Personnel Division by rule shall adopt a process to identify entry level and light duty assignments within the executive or administrative department of the government of this state.
 
-(3) In accordance with any applicable provision of ORS chapter 240, the Administrator of the Personnel Division shall compel compliance with this section and ORS 659A.043 and 659A.046 by any agency of the executive or administrative department of the government of this state. [Formerly 659.412; 2005 c.22 §471; 2009 c.315 §1; 2015 c.232 §1] (Benefits for Injured State Workers and Covered Dependents) 
+(3) In accordance with any applicable provision of ORS chapter 240, the Administrator of the Personnel Division shall compel compliance with this section and ORS 659A.043 and 659A.046 by any agency of the executive or administrative department of the government of this state. [Formerly 659.412; 2005 c.22 §471; 2009 c.315 §1; 2015 c.232 §1]
+
+(Benefits for Injured State Workers and Covered Dependents)
 
 ## Provenance & change history
 

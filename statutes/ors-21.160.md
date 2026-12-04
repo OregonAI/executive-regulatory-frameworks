@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,17 @@ ORS 21.160 — Filing fee for tort and contract actions. Chapter 21 (State Court
 
 ## Full text
 
-21.160 Filing fee for tort and contract actions.
+21.160 Filing fee for tort and contract actions. (1) A circuit court shall collect the following filing fees when a complaint or other document is filed for the purpose of commencing an action or other civil proceeding based on a tort or contract and when an answer or other first appearance is filed in the proceeding:
 
-(1) A circuit court shall collect the following filing fees when a complaint or other document is filed for the purpose of commencing an action or other civil proceeding based on a tort or contract and when an answer or other first appearance is filed in the proceeding: (a) If the amount claimed is $10,000 or less, the court shall collect a filing fee of $170. (b) If the amount claimed is more than $10,000 and less than $50,000, the court shall collect a filing fee of $283. (c) If the amount claimed is $50,000 or more, and less than $1 million, the court shall collect a filing fee of $594. (d) If the amount claimed is $1 million or more and less than $10 million, the court shall collect a fee of $884. (e) If the amount claimed is $10 million or more, the court shall collect a filing fee of $1,178.
+(a) If the amount claimed is $10,000 or less, the court shall collect a filing fee of $170.
+
+(b) If the amount claimed is more than $10,000 and less than $50,000, the court shall collect a filing fee of $283.
+
+(c) If the amount claimed is $50,000 or more, and less than $1 million, the court shall collect a filing fee of $594.
+
+(d) If the amount claimed is $1 million or more and less than $10 million, the court shall collect a fee of $884.
+
+(e) If the amount claimed is $10 million or more, the court shall collect a filing fee of $1,178.
 
 (2) The filing fees provided by this section apply to proceedings for the foreclosure of a mortgage, lien or other security interest. For the purposes of such proceedings, the amount claimed is the amount of the debt secured by the mortgage, lien or other security interest that is owing as of the date that the proceeding is filed.
 
@@ -60,7 +68,7 @@ ORS 21.160 — Filing fee for tort and contract actions. Chapter 21 (State Court
 
 (5) For purposes of this section, the amount claimed in a proceeding does not include any amount claimed as attorney fees or as costs and disbursements.
 
-(6) For purposes of this section, the amount claimed in a proceeding includes any penalty or forfeiture provided by statute or arising out of contract. [2011 c.595 §15; 2012 c.48 §2; 2013 c.685 §§33,33a; 2014 c.76 §7; 2017 c.663 §5; 2019 c.605 §4; 2025 c.268 §35b] 
+(6) For purposes of this section, the amount claimed in a proceeding includes any penalty or forfeiture provided by statute or arising out of contract. [2011 c.595 §15; 2012 c.48 §2; 2013 c.685 §§33,33a; 2014 c.76 §7; 2017 c.663 §5; 2019 c.605 §4; 2025 c.268 §35b]
 
 ## Provenance & change history
 

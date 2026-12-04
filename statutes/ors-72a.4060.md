@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 72A.4060 — Procedure on excused performance. Chapter 72A (Leases), 2025 Ed
 
 ## Full text
 
-72A.4060 Procedure on excused performance.
+72A.4060 Procedure on excused performance. (1) If the lessee receives notification of a material or indefinite delay or an allocation justified under ORS 72A.4050, the lessee may by written notification to the lessor as to any goods involved, and with respect to all of the goods if under an installment lease contract the value of the whole lease contract is substantially impaired as provided under ORS 72A.5100:
 
-(1) If the lessee receives notification of a material or indefinite delay or an allocation justified under ORS 72A.4050, the lessee may by written notification to the lessor as to any goods involved, and with respect to all of the goods if under an installment lease contract the value of the whole lease contract is substantially impaired as provided under ORS 72A.5100: (a) Terminate the lease contract under ORS 72A.5050; or (b) Except in a finance lease, modify the lease contract by accepting the available quota in substitution, with due allowance from the rent payable for the balance of the lease term for the deficiency but without further right against the lessor.
+(a) Terminate the lease contract under ORS 72A.5050; or
 
-(2) If, after receipt of a notification from the lessor under ORS 72A.4050, the lessee fails so to modify the lease agreement within a reasonable time not exceeding 30 days, the lease contract lapses with respect to any deliveries affected. [1989 c.676 §46] 
+(b) Except in a finance lease, modify the lease contract by accepting the available quota in substitution, with due allowance from the rent payable for the balance of the lease term for the deficiency but without further right against the lessor.
+
+(2) If, after receipt of a notification from the lessor under ORS 72A.4050, the lessee fails so to modify the lease agreement within a reasonable time not exceeding 30 days, the lease contract lapses with respect to any deliveries affected. [1989 c.676 §46]
 
 ## Provenance & change history
 

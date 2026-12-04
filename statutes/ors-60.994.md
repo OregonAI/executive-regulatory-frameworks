@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 60.994 — Liability for certain actions in connection with operation of she
 
 ## Full text
 
-60.994 Liability for certain actions in connection with operation of shell entity; actions as false claim; enforcement by civil action.
+60.994 Liability for certain actions in connection with operation of shell entity; actions as false claim; enforcement by civil action. (1) An officer, director, employee or agent of a shell entity is liable for damages to a person that suffers an ascertainable loss of money or property as a result of the officer, director, employee or agent:
 
-(1) An officer, director, employee or agent of a shell entity is liable for damages to a person that suffers an ascertainable loss of money or property as a result of the officer, director, employee or agent: (a) Making, issuing, delivering or publishing, or participating in making, issuing, delivering or publishing, a prospectus, report, circular, certificate, financial statement, balance sheet, public notice or document concerning the shell entity or the shell entity’s shares, assets, liabilities, capital, dividends, earnings, accounts or business operations that the officer, director, employee or agent knows is false in any material respect; (b) Making an entry or causing another person to make an entry in a shell entity’s books, records, minutes or accounts that the director, officer, employee or agent knows is false in any material respect; or (c) Removing, erasing, altering or canceling, or causing another person to remove, erase, alter or cancel, an entry in a shell entity’s books, records, minutes or accounts if by means of the removal, erasure, alteration or cancellation the director, officer, employee or agent intends to deceive another person.
+(a) Making, issuing, delivering or publishing, or participating in making, issuing, delivering or publishing, a prospectus, report, circular, certificate, financial statement, balance sheet, public notice or document concerning the shell entity or the shell entity’s shares, assets, liabilities, capital, dividends, earnings, accounts or business operations that the officer, director, employee or agent knows is false in any material respect;
 
-(2) An officer, director, employee or agent of a shell entity that engages in any of the actions described in subsection
+(b) Making an entry or causing another person to make an entry in a shell entity’s books, records, minutes or accounts that the director, officer, employee or agent knows is false in any material respect; or
 
-(1) of this section in a submission to, or an interaction with, a public agency, as defined in ORS 180.750, makes a false claim and is subject to a civil action as provided in ORS 180.750 to 180.785. [2017 c.705 §3] 
+(c) Removing, erasing, altering or canceling, or causing another person to remove, erase, alter or cancel, an entry in a shell entity’s books, records, minutes or accounts if by means of the removal, erasure, alteration or cancellation the director, officer, employee or agent intends to deceive another person.
+
+(2) An officer, director, employee or agent of a shell entity that engages in any of the actions described in subsection (1) of this section in a submission to, or an interaction with, a public agency, as defined in ORS 180.750, makes a false claim and is subject to a civil action as provided in ORS 180.750 to 180.785. [2017 c.705 §3]
 
 ## Provenance & change history
 

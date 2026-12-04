@@ -23,7 +23,7 @@ enacted: 1969
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 2.510 — Court of Appeals. Chapter 2 (Supreme Court; Court of Appeals), 202
 
 ## Full text
 
-2.510 Court of Appeals. As part of the judicial branch of state government, there is created a court of justice to be known as the Court of Appeals. [1969 c.198 §1; 1969 c.591 §262a; 1971 c.567 §1; 1971 c.734 §33; 1975 c.611 §22; 1977 c.158 §4] 
+2.510 Court of Appeals. As part of the judicial branch of state government, there is created a court of justice to be known as the Court of Appeals. [1969 c.198 §1; 1969 c.591 §262a; 1971 c.567 §1; 1971 c.734 §33; 1975 c.611 §22; 1977 c.158 §4]
 
 ## Provenance & change history
 

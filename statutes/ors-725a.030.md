@@ -23,7 +23,7 @@ enacted: 2010
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,9 @@ ORS 725A.030 — Annual report; contents; penalty; rules. Chapter 725A (Short-Te
 
 ## Full text
 
-725A.030 Annual report; contents; penalty; rules.
+725A.030 Annual report; contents; penalty; rules. (1) On or before February 15 of each year, or on a date the Director of the Department of Consumer and Business Services establishes by rule, a licensee shall file a report with the director in a form and with the content the director prescribes by rule. The report must contain information the director requires concerning the licensee’s business and the operations at each place of business in which the licensee conducts business in this state during the preceding calendar year under the terms of a license issued under ORS 725A.024.
 
-(1) On or before February 15 of each year, or on a date the Director of the Department of Consumer and Business Services establishes by rule, a licensee shall file a report with the director in a form and with the content the director prescribes by rule. The report must contain information the director requires concerning the licensee’s business and the operations at each place of business in which the licensee conducts business in this state during the preceding calendar year under the terms of a license issued under ORS 725A.024.
-
-(2) The director may assess against a licensee a penalty of $10 for each day after February 15, or after the date the director specifies in subsection
-
-(1) of this section, during which the licensee fails to file a report required under this section. [2010 c.23 §8] 
+(2) The director may assess against a licensee a penalty of $10 for each day after February 15, or after the date the director specifies in subsection (1) of this section, during which the licensee fails to file a report required under this section. [2010 c.23 §8]
 
 ## Provenance & change history
 

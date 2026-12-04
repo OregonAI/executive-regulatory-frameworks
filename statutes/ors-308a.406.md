@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 308A.406 — Definitions for ORS 308A.403 to 308A.430. Chapter 308A (Chapter
 
 (4) “Parcel” has the meaning given that term in ORS 215.010.
 
-(5) “Wildlife habitat conservation and management plan” or “plan” means a plan developed by a cooperating agency and landowner that specifies the conservation and management practices, including farm and forest uses consistent with the overall intent of the plan, that will be conducted to preserve and improve wildlife habitat on an affected lot or parcel. [2003 c.539 §4; 2005 c.94 §58] 
+(5) “Wildlife habitat conservation and management plan” or “plan” means a plan developed by a cooperating agency and landowner that specifies the conservation and management practices, including farm and forest uses consistent with the overall intent of the plan, that will be conducted to preserve and improve wildlife habitat on an affected lot or parcel. [2003 c.539 §4; 2005 c.94 §58]
 
 ## Provenance & change history
 

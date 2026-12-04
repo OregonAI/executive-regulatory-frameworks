@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 36.238 — Application of ORS 36.210 and 36.220 to 36.238. Chapter 36 (Media
 
 (1) All mediations, whether conducted by a publicly funded program or by a private mediation provider; and
 
-(2) Facilitated dispute resolution services conducted by the Public Records Advocate under ORS 192.464. Solely for purposes of ORS 36.210 and 36.220 to 36.238, a facilitated dispute resolution shall be deemed a mediation. [1997 c.670 §8; 2017 c.728 §7] 
+(2) Facilitated dispute resolution services conducted by the Public Records Advocate under ORS 192.464. Solely for purposes of ORS 36.210 and 36.220 to 36.238, a facilitated dispute resolution shall be deemed a mediation. [1997 c.670 §8; 2017 c.728 §7]
 
 ## Provenance & change history
 

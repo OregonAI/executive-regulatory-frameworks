@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 37.290 — Actions by or against receiver or affecting estate property. Chap
 
 ## Full text
 
-37.290 Actions by or against receiver or affecting estate property.
-
-(1) A person may not sue a receiver personally for an act or omission in administering estate property unless permitted by the court that appointed the receiver.
+37.290 Actions by or against receiver or affecting estate property. (1) A person may not sue a receiver personally for an act or omission in administering estate property unless permitted by the court that appointed the receiver.
 
 (2) A person may not initiate or continue an action seeking to dispossess the receiver of any estate property or to otherwise interfere with the receiver’s management or control of any estate property unless permitted by the court that appointed the receiver.
 
-(3) Actions by or against a receiver are adjunct to the receivership. All pleadings in adjunct actions must include the case number of the receivership. All adjunct actions shall be referred to the judge assigned to the receivership action, unless: (a) The court does not have jurisdiction over the adjunct action; or (b) The assignment would not promote judicial efficiency.
+(3) Actions by or against a receiver are adjunct to the receivership. All pleadings in adjunct actions must include the case number of the receivership. All adjunct actions shall be referred to the judge assigned to the receivership action, unless:
+
+(a) The court does not have jurisdiction over the adjunct action; or
+
+(b) The assignment would not promote judicial efficiency.
 
 (4) If an action is filed against a receiver in a court in this state other than the court in which the receivership is pending, the court in which the action is filed shall transfer the action to the court in which the receivership is pending upon the receiver’s motion if the receiver files the motion within 30 days after service of original process upon the receiver. However, if a state agency is a party to the action, the action may not be transferred under this subsection unless the agency consents to the transfer.
 
@@ -66,7 +68,7 @@ ORS 37.290 — Actions by or against receiver or affecting estate property. Chap
 
 (8) A judgment against a receiver is not a lien on the property or funds of the receivership, and no execution may issue thereon. Upon entry of the judgment in the court in which the receivership is pending, or upon filing in the receivership of a certified copy of a judgment from another jurisdiction, the judgment is treated as an allowed claim in the receivership.
 
-(9) No person other than a successor receiver duly appointed by the court has a right of action against a former receiver to recover property or the value thereof for or on behalf of the estate. [2017 c.358 §29] 
+(9) No person other than a successor receiver duly appointed by the court has a right of action against a former receiver to recover property or the value thereof for or on behalf of the estate. [2017 c.358 §29]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,11 @@ ORS 60.816 — Short title. Chapter 60 (Private Corporations), 2025 Edition.
 
 ## Full text
 
-60.816 Short title. ORS 60.801 to 60.813 shall be known and may be cited as the “Oregon Control Share Act.” [1989 c.4 §6] Note: See note under 60.801. BUSINESS COMBINATIONS WITH INTERESTED SHAREHOLDERS 
+60.816 Short title. ORS 60.801 to 60.813 shall be known and may be cited as the “Oregon Control Share Act.” [1989 c.4 §6]
+
+Note: See note under 60.801.
+
+BUSINESS COMBINATIONS WITH INTERESTED SHAREHOLDERS
 
 ## Provenance & change history
 

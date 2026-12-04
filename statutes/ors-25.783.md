@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 25.783 — Confidentiality of information. Chapter 25 (Child Support Service
 
 ## Full text
 
-25.783 Confidentiality of information. Any entity described in ORS 25.756 that receives an inquiry as to the status of a person who has had a license, certificate, permit or registration suspended under ORS 25.750 to 25.783 shall respond only that the license, certificate, permit or registration was suspended pursuant to ORS 25.750 to 25.783. The entity shall not release or make other use of information that it receives pursuant to ORS 25.750 to 25.783. [1993 c.365 §14; 1995 c.620 §10] 
+25.783 Confidentiality of information. Any entity described in ORS 25.756 that receives an inquiry as to the status of a person who has had a license, certificate, permit or registration suspended under ORS 25.750 to 25.783 shall respond only that the license, certificate, permit or registration was suspended pursuant to ORS 25.750 to 25.783. The entity shall not release or make other use of information that it receives pursuant to ORS 25.750 to 25.783. [1993 c.365 §14; 1995 c.620 §10]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 86.460 — Discharge of mortgage filed with Secretary of State; fee. Chapter
 
 ## Full text
 
-86.460 Discharge of mortgage filed with Secretary of State; fee. In the event of the satisfaction or release of any chattel mortgage, a certified copy of which has been filed with the Secretary of State prior to September 1, 1963; the person so satisfying or releasing the mortgage shall send a duly executed discharge or certified copy thereof, with a fee of 25 cents, to the Secretary of State, who shall note such discharge in an appropriate column of the index kept by the Secretary of State. All such fees received by the Secretary of State shall be promptly paid to the State Treasurer and placed in the General Fund. [Amended by 1961 c.726 §407] 
+86.460 Discharge of mortgage filed with Secretary of State; fee. In the event of the satisfaction or release of any chattel mortgage, a certified copy of which has been filed with the Secretary of State prior to September 1, 1963; the person so satisfying or releasing the mortgage shall send a duly executed discharge or certified copy thereof, with a fee of 25 cents, to the Secretary of State, who shall note such discharge in an appropriate column of the index kept by the Secretary of State. All such fees received by the Secretary of State shall be promptly paid to the State Treasurer and placed in the General Fund. [Amended by 1961 c.726 §407]
 
 ## Provenance & change history
 

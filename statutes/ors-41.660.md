@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 41.660 — Admissibility of objects cognizable by the senses. Chapter 41 (Ev
 
 ## Full text
 
-41.660 Admissibility of objects cognizable by the senses. Whenever an object, cognizable by the senses, has such a relation to the fact in dispute as to afford reasonable grounds of belief respecting it, or to make an item in the sum of the evidence, the object may be exhibited to the jury, or its existence, situation and character may be proved by witnesses. The exhibition of the object to the jury shall be regulated by the sound discretion of the court. 
+41.660 Admissibility of objects cognizable by the senses. Whenever an object, cognizable by the senses, has such a relation to the fact in dispute as to afford reasonable grounds of belief respecting it, or to make an item in the sum of the evidence, the object may be exhibited to the jury, or its existence, situation and character may be proved by witnesses. The exhibition of the object to the jury shall be regulated by the sound discretion of the court.
 
 ## Provenance & change history
 

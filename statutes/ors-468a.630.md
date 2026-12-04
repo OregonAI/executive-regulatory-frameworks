@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 468A.630 — Legislative findings. Chapter 468A (Chapter 468A), 2025 Edition
 
 ## Full text
 
-468A.630 Legislative findings.
+468A.630 Legislative findings. (1) The Legislative Assembly finds and declares that chlorofluorocarbons and halons are being unnecessarily released into the atmosphere, destroying the Earth’s protective ozone layer and causing damage to all life.
 
-(1) The Legislative Assembly finds and declares that chlorofluorocarbons and halons are being unnecessarily released into the atmosphere, destroying the Earth’s protective ozone layer and causing damage to all life.
+(2) It is therefore declared to be the policy of the State of Oregon to:
 
-(2) It is therefore declared to be the policy of the State of Oregon to: (a) Reduce the use of these compounds; (b) Recycle these compounds in use; and (c) Encourage the substitution of less dangerous substances. [Formerly 468.614] 
+(a) Reduce the use of these compounds;
+
+(b) Recycle these compounds in use; and
+
+(c) Encourage the substitution of less dangerous substances. [Formerly 468.614]
 
 ## Provenance & change history
 

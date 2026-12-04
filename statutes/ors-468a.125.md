@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 468A.125 — Board where population requirement waived. Chapter 468A (Chapte
 
 (1) One member of the governing body of each participating city having a population of 2,000 or more and located within a participating county, not to exceed five members. If the number of such cities exceeds five, the governing bodies of the cities described by this subsection shall jointly select five members from the governing bodies of such cities.
 
-(2) One member of the governing body of a participating city of less than 2,000 population, to be designated jointly by the governing bodies of participating cities, each having a population of less than 2,000. [Formerly 449.867 and then 468.525] 
+(2) One member of the governing body of a participating city of less than 2,000 population, to be designated jointly by the governing bodies of participating cities, each having a population of less than 2,000. [Formerly 449.867 and then 468.525]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 72.6050 — Waiver of buyer’s objections by failure to particularize. Chap
 
 ## Full text
 
-72.6050 Waiver of buyer’s objections by failure to particularize.
+72.6050 Waiver of buyer’s objections by failure to particularize. (1) The buyer’s failure to state in connection with rejection a particular defect which is ascertainable by reasonable inspection precludes the buyer from relying on the unstated defect to justify rejection or to establish breach:
 
-(1) The buyer’s failure to state in connection with rejection a particular defect which is ascertainable by reasonable inspection precludes the buyer from relying on the unstated defect to justify rejection or to establish breach: (a) Where the seller could have cured it if stated seasonably; or (b) Between merchants when the seller has after rejection made a request in writing for a full and final written statement of all defects on which the buyer proposes to rely.
+(a) Where the seller could have cured it if stated seasonably; or
 
-(2) Payment against documents made without reservation of rights precludes recovery of the payment for defects apparent in the documents. [1961 c.726 §72.6050; 2009 c.181 §34] 
+(b) Between merchants when the seller has after rejection made a request in writing for a full and final written statement of all defects on which the buyer proposes to rely.
+
+(2) Payment against documents made without reservation of rights precludes recovery of the payment for defects apparent in the documents. [1961 c.726 §72.6050; 2009 c.181 §34]
 
 ## Provenance & change history
 

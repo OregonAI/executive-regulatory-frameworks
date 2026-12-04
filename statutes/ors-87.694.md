@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 87.694 — Late fee; requirements. Chapter 87 (Statutory Liens), 2025 Editio
 
 ## Full text
 
-87.694 Late fee; requirements. An owner may charge and collect a reasonable fee for an occupant’s late payment of rent due for use of an individual storage space in a self-service storage facility. The rental agreement must specify the amount of the fee and the date on which the owner may charge the fee. The owner may charge the fee once in each month in which the occupant fails to pay the rent due or pays the rent due later than the due date specified in the rental agreement. For purposes of this section, a fee is reasonable if the fee does not exceed the greater of $20 or 20 percent of the monthly rent due for the individual storage space. The owner may charge and collect the late fee in addition to any other fees authorized by law or under the rental agreement. [2013 c.209 §2] 
+87.694 Late fee; requirements. An owner may charge and collect a reasonable fee for an occupant’s late payment of rent due for use of an individual storage space in a self-service storage facility. The rental agreement must specify the amount of the fee and the date on which the owner may charge the fee. The owner may charge the fee once in each month in which the occupant fails to pay the rent due or pays the rent due later than the due date specified in the rental agreement. For purposes of this section, a fee is reasonable if the fee does not exceed the greater of $20 or 20 percent of the monthly rent due for the individual storage space. The owner may charge and collect the late fee in addition to any other fees authorized by law or under the rental agreement. [2013 c.209 §2]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 65.497 — Merger with foreign corporation. Chapter 65 (Nonprofit Corporatio
 
 ## Full text
 
-65.497 Merger with foreign corporation.
+65.497 Merger with foreign corporation. (1) Except as provided in ORS 65.484, one or more foreign business or nonprofit corporations may merge with one or more domestic nonprofit corporations if:
 
-(1) Except as provided in ORS 65.484, one or more foreign business or nonprofit corporations may merge with one or more domestic nonprofit corporations if: (a) The merger is permitted by the law of the state or country under whose law each foreign business or nonprofit corporation is incorporated and each foreign business or nonprofit corporation complies with that law in effecting the merger; (b) The foreign business or nonprofit corporation complies with ORS 65.491 if it is the surviving corporation of the merger; and (c) Each domestic nonprofit corporation complies with the applicable provisions of ORS 65.481 to 65.487 and, if it is the surviving corporation of the merger, with ORS 65.491.
+(a) The merger is permitted by the law of the state or country under whose law each foreign business or nonprofit corporation is incorporated and each foreign business or nonprofit corporation complies with that law in effecting the merger;
 
-(2) Upon the merger taking effect, a surviving foreign business or nonprofit corporation is deemed to have irrevocably appointed the Secretary of State as its agent for service of process in any proceeding brought against it. [1989 c.1010 §123] 
+(b) The foreign business or nonprofit corporation complies with ORS 65.491 if it is the surviving corporation of the merger; and
+
+(c) Each domestic nonprofit corporation complies with the applicable provisions of ORS 65.481 to 65.487 and, if it is the surviving corporation of the merger, with ORS 65.491.
+
+(2) Upon the merger taking effect, a surviving foreign business or nonprofit corporation is deemed to have irrevocably appointed the Secretary of State as its agent for service of process in any proceeding brought against it. [1989 c.1010 §123]
 
 ## Provenance & change history
 

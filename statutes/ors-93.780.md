@@ -23,7 +23,7 @@ enacted: 1969
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 93.780 — Recordation of master form instrument. Chapter 93 (Conveyancing a
 
 ## Full text
 
-93.780 Recordation of master form instrument. Upon request of any person and on tender of the required fee, the county clerk shall record a master form instrument in the name of the person causing it to be recorded. [1969 c.583 §2; 2012 c.6 §3] 
+93.780 Recordation of master form instrument. Upon request of any person and on tender of the required fee, the county clerk shall record a master form instrument in the name of the person causing it to be recorded. [1969 c.583 §2; 2012 c.6 §3]
 
 ## Provenance & change history
 

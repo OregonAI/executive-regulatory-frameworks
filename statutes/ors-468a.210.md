@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,9 @@ ORS 468A.210 — Definitions for ORS 468A.200 to 468A.260. Chapter 468A (Chapter
 
 (1) “Global warming” means an increase in the average temperature of the earth’s atmosphere that is associated with the release of greenhouse gases.
 
-(2) “Greenhouse gas” means any gas that contributes to anthropogenic global warming including, but not limited to, carbon dioxide, methane, nitrous oxide, hydrofluorocarbons, perfluorocarbons and sulfur hexafluoride. [2007 c.907 §3; 2023 c.442 §39] Note: See note under 468A.200. 
+(2) “Greenhouse gas” means any gas that contributes to anthropogenic global warming including, but not limited to, carbon dioxide, methane, nitrous oxide, hydrofluorocarbons, perfluorocarbons and sulfur hexafluoride. [2007 c.907 §3; 2023 c.442 §39]
+
+Note: See note under 468A.200.
 
 ## Provenance & change history
 

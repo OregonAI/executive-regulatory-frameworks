@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 97.910 — Disuse as prima facie evidence of abandonment. Chapter 97 (Rights
 
 ## Full text
 
-97.910 Disuse as prima facie evidence of abandonment. In all cases arising under ORS 97.870 to 97.900, the fact that the owner, holder or interested party, of the unused and unimproved portion of the cemetery has not, for a term of 20 years or more, used the plot and has failed to keep it clear of weeds or brush is prima facie evidence that the owner, holder or interested party has abandoned it. 
+97.910 Disuse as prima facie evidence of abandonment. In all cases arising under ORS 97.870 to 97.900, the fact that the owner, holder or interested party, of the unused and unimproved portion of the cemetery has not, for a term of 20 years or more, used the plot and has failed to keep it clear of weeds or brush is prima facie evidence that the owner, holder or interested party has abandoned it.
 
 ## Provenance & change history
 

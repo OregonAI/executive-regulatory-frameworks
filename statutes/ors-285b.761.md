@@ -23,7 +23,7 @@ enacted: 2022
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,27 @@ ORS 285B.761 — Economic Equity Investment Program; grants; eligible projects; 
 
 ## Full text
 
-285B.761 Economic Equity Investment Program; grants; eligible projects; technical assistance.
+285B.761 Economic Equity Investment Program; grants; eligible projects; technical assistance. (1) The Oregon Business Development Department shall develop and implement an Economic Equity Investment Program under which the department shall award grants to organizations that provide culturally responsive services to support economic stability, self-sufficiency, wealth building and economic equity among disadvantaged individuals, families, businesses and communities in this state.
 
-(1) The Oregon Business Development Department shall develop and implement an Economic Equity Investment Program under which the department shall award grants to organizations that provide culturally responsive services to support economic stability, self-sufficiency, wealth building and economic equity among disadvantaged individuals, families, businesses and communities in this state. (2)(a) The department shall prescribe the form and manner in which an organization may apply for a grant under the program. (b) An organization’s application must demonstrate a proven ability to provide services as described in subsection
+(2)(a) The department shall prescribe the form and manner in which an organization may apply for a grant under the program.
 
-(3) of this section.
+(b) An organization’s application must demonstrate a proven ability to provide services as described in subsection (3) of this section.
 
-(3) Grant moneys shall be awarded to organizations only for proposals to provide outreach, support and resources to individuals, families, businesses or communities whose future is at risk because of any combination of two or more economic equity risk factors in order to improve economic equity as measured by: (a) Ownership of land, principal residences and other real property; (b) Entrepreneurship; (c) Business development; (d) Workforce development; and (e) Intergenerational wealth building, such as savings, investments and real property equity.
+(3) Grant moneys shall be awarded to organizations only for proposals to provide outreach, support and resources to individuals, families, businesses or communities whose future is at risk because of any combination of two or more economic equity risk factors in order to improve economic equity as measured by:
 
-(4) Upon request, the department shall provide technical assistance to organizations that receive grant moneys under the program and may consult with an organization about the organization’s needs to maintain capacity to carry out the proposal for which the grant moneys were awarded. [2022 c.103 §2] Note: See note under 285B.760. 
+(a) Ownership of land, principal residences and other real property;
+
+(b) Entrepreneurship;
+
+(c) Business development;
+
+(d) Workforce development; and
+
+(e) Intergenerational wealth building, such as savings, investments and real property equity.
+
+(4) Upon request, the department shall provide technical assistance to organizations that receive grant moneys under the program and may consult with an organization about the organization’s needs to maintain capacity to carry out the proposal for which the grant moneys were awarded. [2022 c.103 §2]
+
+Note: See note under 285B.760.
 
 ## Provenance & change history
 

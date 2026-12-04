@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,9 +53,7 @@ ORS 468B.047 — Fees for state certification under Federal Water Pollution Cont
 
 ## Full text
 
-468B.047 Fees for state certification under Federal Water Pollution Control Act; rules; review of department determination; disposition of fees.
-
-(1) The Environmental Quality Commission shall establish, by rule, a schedule of fees required for state certification under 33 U.S.C. 1341 of the Federal Water Pollution Control Act, as amended.
+468B.047 Fees for state certification under Federal Water Pollution Control Act; rules; review of department determination; disposition of fees. (1) The Environmental Quality Commission shall establish, by rule, a schedule of fees required for state certification under 33 U.S.C. 1341 of the Federal Water Pollution Control Act, as amended.
 
 (2) The fees authorized by this section must be based on the nature of the underlying federal license or permit, the size of the project, the estimated or actual costs incurred by the Department of Environmental Quality and any other relevant factors.
 
@@ -63,7 +61,7 @@ ORS 468B.047 — Fees for state certification under Federal Water Pollution Cont
 
 (4) The provisions of this section do not apply to fees authorized under ORS 468.065 (3).
 
-(5) Any fees received under this section shall be deposited in the State Treasury to the credit of an account of the Department of Environmental Quality and are continuously appropriated to meet the administrative expenses of the state certification program under this section. [Formerly 468.068; 2009 c.761 §1] 
+(5) Any fees received under this section shall be deposited in the State Treasury to the credit of an account of the Department of Environmental Quality and are continuously appropriated to meet the administrative expenses of the state certification program under this section. [Formerly 468.068; 2009 c.761 §1]
 
 ## Provenance & change history
 

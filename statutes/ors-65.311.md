@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 65.311 — Election, designation and appointment of directors. Chapter 65 (N
 
 ## Full text
 
-65.311 Election, designation and appointment of directors.
-
-(1) If a corporation has members entitled to vote for directors, all the directors, except the initial directors, must be elected at the first annual meeting of members, and at each annual meeting thereafter, unless the articles of incorporation or bylaws provide some other time or method of election, or provide that some of the directors are appointed by some other person or are designated.
+65.311 Election, designation and appointment of directors. (1) If a corporation has members entitled to vote for directors, all the directors, except the initial directors, must be elected at the first annual meeting of members, and at each annual meeting thereafter, unless the articles of incorporation or bylaws provide some other time or method of election, or provide that some of the directors are appointed by some other person or are designated.
 
 (2) If a corporation does not have members entitled to vote for directors, all the directors, except the initial directors, must be elected, appointed or designated as provided in the articles of incorporation or bylaws. If the articles of incorporation or bylaws do not set forth a method of election, appointment or designation, the directors, other than the initial directors, must be elected by the board.
 
-(3) If a corporation does not have directors and does not have members who can elect directors, a circuit court of this state may appoint one or more directors at the Attorney General’s request. [1989 c.1010 §73; 2019 c.174 §52] 
+(3) If a corporation does not have directors and does not have members who can elect directors, a circuit court of this state may appoint one or more directors at the Attorney General’s request. [1989 c.1010 §73; 2019 c.174 §52]
 
 ## Provenance & change history
 

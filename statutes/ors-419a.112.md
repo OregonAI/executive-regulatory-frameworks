@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,21 @@ ORS 419A.112 — Disclosure of information to participants in case review; confi
 
 ## Full text
 
-419A.112 Disclosure of information to participants in case review; confidentiality.
+419A.112 Disclosure of information to participants in case review; confidentiality. (1) The local citizen review board may disclose records disclosed to the local board under ORS 419A.102 to:
 
-(1) The local citizen review board may disclose records disclosed to the local board under ORS 419A.102 to: (a) Parents and their attorneys; (b) Foster parents; (c) Mature children; (d) Mature wards; (e) The attorneys for children and wards; and (f) Other persons authorized by the local board to participate in the case review.
+(a) Parents and their attorneys;
 
-(2) Before participating in a local citizen review board case review, each participant, other than parents, children and wards, shall swear or affirm to the board that the participant shall keep confidential the information disclosed by the board in the case review and to disclose it only as authorized by law. [1993 c.33 §34; 1997 c.328 §2; 1999 c.92 §5; 2003 c.396 §20; 2005 c.159 §3] 
+(b) Foster parents;
+
+(c) Mature children;
+
+(d) Mature wards;
+
+(e) The attorneys for children and wards; and
+
+(f) Other persons authorized by the local board to participate in the case review.
+
+(2) Before participating in a local citizen review board case review, each participant, other than parents, children and wards, shall swear or affirm to the board that the participant shall keep confidential the information disclosed by the board in the case review and to disclose it only as authorized by law. [1993 c.33 §34; 1997 c.328 §2; 1999 c.92 §5; 2003 c.396 §20; 2005 c.159 §3]
 
 ## Provenance & change history
 

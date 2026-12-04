@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 459A.075 — Exemptions. Chapter 459A (Chapter 459A), 2025 Edition.
 
 (1) Source separated by the generator; and
 
-(2) Purchased from or exchanged by the generator for fair market value for recycling or reuse. [Formerly 459.192] 
+(2) Purchased from or exchanged by the generator for fair market value for recycling or reuse. [Formerly 459.192]
 
 ## Provenance & change history
 

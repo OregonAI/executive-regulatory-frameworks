@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,13 @@ ORS 74.2150 — Final payment of item by payor bank; when provisional debits and
 
 ## Full text
 
-74.2150 Final payment of item by payor bank; when provisional debits and credits become final; when certain credits become available for withdrawal.
+74.2150 Final payment of item by payor bank; when provisional debits and credits become final; when certain credits become available for withdrawal. (1) An item is finally paid by a payor bank when the bank has first done any of the following:
 
-(1) An item is finally paid by a payor bank when the bank has first done any of the following: (a) Paid the item in cash; (b) Settled for the item without having a right to revoke the settlement under statute, clearing house rule or agreement; or (c) Made a provisional settlement for the item and failed to revoke the settlement in the time and manner permitted by statute, clearing house rule or agreement.
+(a) Paid the item in cash;
+
+(b) Settled for the item without having a right to revoke the settlement under statute, clearing house rule or agreement; or
+
+(c) Made a provisional settlement for the item and failed to revoke the settlement in the time and manner permitted by statute, clearing house rule or agreement.
 
 (2) If provisional settlement for an item does not become final, the item is not finally paid.
 
@@ -58,9 +62,13 @@ ORS 74.2150 — Final payment of item by payor bank; when provisional debits and
 
 (4) If a collecting bank receives a settlement for an item which is or becomes final, the bank is accountable to its customer for the amount of the item and any provisional credit given for the item in an account with its customer becomes final.
 
-(5) Subject to applicable law stating a time for availability of funds and any right of the bank to apply the credit to an obligation of the customer, credit given by a bank for an item in a customer’s account becomes available for withdrawal as of right: (a) If the bank has received a provisional settlement for the item, when the settlement becomes final and the bank has had a reasonable time to receive return of the item and the item has not been received within that time; or (b) If the bank is both the depositary bank and the payor bank, and the item is finally paid, at the opening of the bank’s second banking day following receipt of the item.
+(5) Subject to applicable law stating a time for availability of funds and any right of the bank to apply the credit to an obligation of the customer, credit given by a bank for an item in a customer’s account becomes available for withdrawal as of right:
 
-(6) Subject to applicable law stating a time for availability of funds and any right of a bank to apply a deposit to an obligation of the depositor, a deposit of money becomes available for withdrawal as of right at the opening of the bank’s next banking day after receipt of the deposit. [1993 c.545 §99] 
+(a) If the bank has received a provisional settlement for the item, when the settlement becomes final and the bank has had a reasonable time to receive return of the item and the item has not been received within that time; or
+
+(b) If the bank is both the depositary bank and the payor bank, and the item is finally paid, at the opening of the bank’s second banking day following receipt of the item.
+
+(6) Subject to applicable law stating a time for availability of funds and any right of a bank to apply a deposit to an obligation of the depositor, a deposit of money becomes available for withdrawal as of right at the opening of the bank’s next banking day after receipt of the deposit. [1993 c.545 §99]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 72.3030 — Allocation or division of risks. Chapter 72 (Sales), 2025 Editio
 
 ## Full text
 
-72.3030 Allocation or division of risks. Where this chapter allocates a risk or a burden as between the parties “unless otherwise agreed,” the agreement may not only shift the allocation but may also divide the risk or burden. [1961 c.726 §72.3030] 
+72.3030 Allocation or division of risks. Where this chapter allocates a risk or a burden as between the parties “unless otherwise agreed,” the agreement may not only shift the allocation but may also divide the risk or burden. [1961 c.726 §72.3030]
 
 ## Provenance & change history
 

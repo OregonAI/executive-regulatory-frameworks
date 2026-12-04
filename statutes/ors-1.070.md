@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 1.070 — When court deemed appointed for next judicial day. Chapter 1 (Cour
 
 ## Full text
 
-1.070 When court deemed appointed for next judicial day. If a day appointed for holding a court, or to which it is adjourned, is a legal holiday, the court is deemed appointed for or adjourned to the next judicial day. 
+1.070 When court deemed appointed for next judicial day. If a day appointed for holding a court, or to which it is adjourned, is a legal holiday, the court is deemed appointed for or adjourned to the next judicial day.
 
 ## Provenance & change history
 

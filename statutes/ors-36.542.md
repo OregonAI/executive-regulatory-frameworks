@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 36.542 — Conciliator not to be arbitrator or take part in arbitral or judi
 
 ## Full text
 
-36.542 Conciliator not to be arbitrator or take part in arbitral or judicial proceedings. No person who has served as conciliator may be appointed as an arbitrator for, or take part in, any arbitral or judicial proceedings in the same dispute unless all parties manifest their consent to such participation or the rules adopted for conciliation or arbitration otherwise provide. [1991 c.405 §48] 
+36.542 Conciliator not to be arbitrator or take part in arbitral or judicial proceedings. No person who has served as conciliator may be appointed as an arbitrator for, or take part in, any arbitral or judicial proceedings in the same dispute unless all parties manifest their consent to such participation or the rules adopted for conciliation or arbitration otherwise provide. [1991 c.405 §48]
 
 ## Provenance & change history
 

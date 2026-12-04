@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 83.560 — Finance charge. Chapter 83 (Retail Installment Contracts), 2025 E
 
 ## Full text
 
-83.560 Finance charge. A motor vehicle dealer may, in a retail installment contract, contract for and charge, receive and collect a finance charge agreed upon by the motor vehicle dealer and buyer. [1957 c.625 §§19,20,21; 1979 c.816 §3; 1981 c.412 §2; 2001 c.117 §7] 
+83.560 Finance charge. A motor vehicle dealer may, in a retail installment contract, contract for and charge, receive and collect a finance charge agreed upon by the motor vehicle dealer and buyer. [1957 c.625 §§19,20,21; 1979 c.816 §3; 1981 c.412 §2; 2001 c.117 §7]
 
 ## Provenance & change history
 

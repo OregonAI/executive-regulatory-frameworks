@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -61,13 +61,9 @@ ORS 285B.599 — Effect of failure to repay to Water Fund; default. Chapter 285B
 
 ## Full text
 
-285B.599 Effect of failure to repay to Water Fund; default.
+285B.599 Effect of failure to repay to Water Fund; default. (1) If a municipality fails to comply with a contract entered into under ORS 285B.581, the Oregon Business Development Department may seek appropriate legal remedies to secure any repayment due the Water Fund. If any municipality defaults on payments due the fund, the State of Oregon may withhold any amounts otherwise due the municipality to apply to the indebtedness. The department may waive the right to withhold moneys under this subsection.
 
-(1) If a municipality fails to comply with a contract entered into under ORS 285B.581, the Oregon Business Development Department may seek appropriate legal remedies to secure any repayment due the Water Fund. If any municipality defaults on payments due the fund, the State of Oregon may withhold any amounts otherwise due the municipality to apply to the indebtedness. The department may waive the right to withhold moneys under this subsection.
-
-(2) Moneys withheld under subsection
-
-(1) of this section shall be deposited in the fund and shall be used to repay any account in the fund from which funds were expended to pay obligations upon which the municipality defaulted. [Formerly 285.968; 2009 c.830 §129]
+(2) Moneys withheld under subsection (1) of this section shall be deposited in the fund and shall be used to repay any account in the fund from which funds were expended to pay obligations upon which the municipality defaulted. [Formerly 285.968; 2009 c.830 §129]
 
 ## Provenance & change history
 

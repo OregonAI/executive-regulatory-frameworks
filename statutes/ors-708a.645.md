@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.645 — Illegal guaranty or indorsement. Chapter 708A (Chapter 708A), 2
 
 ## Full text
 
-708A.645 Illegal guaranty or indorsement. An officer, director or employee of an institution shall not make or deliver any guaranty or indorsement on behalf of the institution whereby the institution becomes liable upon any of its discounted notes, bills or obligations, in any sum beyond the amount of loans and discounts that the institution may legally make. [1997 c.631 §200] 
+708A.645 Illegal guaranty or indorsement. An officer, director or employee of an institution shall not make or deliver any guaranty or indorsement on behalf of the institution whereby the institution becomes liable upon any of its discounted notes, bills or obligations, in any sum beyond the amount of loans and discounts that the institution may legally make. [1997 c.631 §200]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,21 @@ ORS 9.825 — Law library surveys; reports. Chapter 9 (Oregon State Bar; Attorne
 
 ## Full text
 
-9.825 Law library surveys; reports.
+9.825 Law library surveys; reports. (1) The State Court Administrator shall conduct every two years an electronic survey of all county law libraries and the law library services provided by counties. The survey must request information on:
 
-(1) The State Court Administrator shall conduct every two years an electronic survey of all county law libraries and the law library services provided by counties. The survey must request information on: (a) The extent to which counties provide access to statutes, rules, cases and other legal information, whether through printed materials or electronic access; (b) Staffing in county law libraries; (c) The number and types of persons who use county law libraries and other law library services; (d) The hours that county law libraries are open, or access to law library services is available; (e) The hours that law library staff assistance is available, either in person, by telephone or through the Internet; and (f) The extent to which persons who use county law libraries and law library services have free or low-cost public, on-site access to computers, printers, copiers and other electronic devices provided by the counties.
+(a) The extent to which counties provide access to statutes, rules, cases and other legal information, whether through printed materials or electronic access;
 
-(2) The State Court Administrator shall submit a report to the Legislative Assembly in the manner provided by ORS 192.245 based on each survey conducted under this section. The report must be delivered to the Legislative Assembly not later than February 1 of each odd-numbered year. [2011 c.224 §5] 
+(b) Staffing in county law libraries;
+
+(c) The number and types of persons who use county law libraries and other law library services;
+
+(d) The hours that county law libraries are open, or access to law library services is available;
+
+(e) The hours that law library staff assistance is available, either in person, by telephone or through the Internet; and
+
+(f) The extent to which persons who use county law libraries and law library services have free or low-cost public, on-site access to computers, printers, copiers and other electronic devices provided by the counties.
+
+(2) The State Court Administrator shall submit a report to the Legislative Assembly in the manner provided by ORS 192.245 based on each survey conducted under this section. The report must be delivered to the Legislative Assembly not later than February 1 of each odd-numbered year. [2011 c.224 §5]
 
 ## Provenance & change history
 

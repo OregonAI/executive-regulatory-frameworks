@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 308A.110 — Real property improvements and machinery not subject to farm us
 
 ## Full text
 
-308A.110 Real property improvements and machinery not subject to farm use special assessment. Except for property that is exempt or specially assessed under other provisions of law, real property improvements and machinery or other personal property on, attached to or in any other respect connected with property subject to assessment under ORS 308A.050 to 308A.128, including property used in operations that constitute farm use operations, shall have an assessed value determined under ORS 308.146. Real property improvements and machinery and personal property may not be assessed as provided in ORS 308A.050 to 308A.128. [1999 c.314 §21] (Disqualification) 
+308A.110 Real property improvements and machinery not subject to farm use special assessment. Except for property that is exempt or specially assessed under other provisions of law, real property improvements and machinery or other personal property on, attached to or in any other respect connected with property subject to assessment under ORS 308A.050 to 308A.128, including property used in operations that constitute farm use operations, shall have an assessed value determined under ORS 308.146. Real property improvements and machinery and personal property may not be assessed as provided in ORS 308A.050 to 308A.128. [1999 c.314 §21]
+
+(Disqualification)
 
 ## Provenance & change history
 

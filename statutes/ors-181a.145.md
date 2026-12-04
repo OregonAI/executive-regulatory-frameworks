@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 181A.145 — Criminal investigations division. Chapter 181A (State Police; P
 
 ## Full text
 
-181A.145 Criminal investigations division.
+181A.145 Criminal investigations division. (1) The Superintendent of State Police may:
 
-(1) The Superintendent of State Police may: (a) Maintain a criminal investigations division for the purpose of preventing, detecting and investigating criminal activity. (b) Enter into partnerships with local criminal justice agencies to provide expertise in the investigation and resolution of crimes and criminal activity.
+(a) Maintain a criminal investigations division for the purpose of preventing, detecting and investigating criminal activity.
 
-(2) For purposes of subsection
+(b) Enter into partnerships with local criminal justice agencies to provide expertise in the investigation and resolution of crimes and criminal activity.
 
-(1) of this section, the superintendent may use the services of such members of the state police as detectives as the superintendent considers necessary. [Formerly 181.070] 
+(2) For purposes of subsection (1) of this section, the superintendent may use the services of such members of the state police as detectives as the superintendent considers necessary. [Formerly 181.070]
 
 ## Provenance & change history
 

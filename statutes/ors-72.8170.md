@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 72.8170 — Authority of manufacturer who makes express warranty to suggest 
 
 ## Full text
 
-72.8170 Authority of manufacturer who makes express warranty to suggest methods of effectuating service and repair. ORS 72.8010 to 72.8200 do not prohibit a manufacturer who makes an express warranty from suggesting methods of effectuating service and repair, in accordance with the terms and conditions of the express warranty, other than those required by ORS 72.8010 to 72.8200. [1973 c.413 §15] Note: See note under 72.8010. 
+72.8170 Authority of manufacturer who makes express warranty to suggest methods of effectuating service and repair. ORS 72.8010 to 72.8200 do not prohibit a manufacturer who makes an express warranty from suggesting methods of effectuating service and repair, in accordance with the terms and conditions of the express warranty, other than those required by ORS 72.8010 to 72.8200. [1973 c.413 §15]
+
+Note: See note under 72.8010.
 
 ## Provenance & change history
 

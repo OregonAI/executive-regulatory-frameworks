@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 21.245 — Form fees. Chapter 21 (State Court Fees), 2025 Edition.
 
 ## Full text
 
-21.245 Form fees.
+21.245 Form fees. (1) The State Court Administrator may prescribe and charge a reasonable price, covering the costs of labor and material, for any forms provided by the courts of this state. The sums so collected shall be paid over to the State Treasurer and credited to the Court Forms Revolving Fund.
 
-(1) The State Court Administrator may prescribe and charge a reasonable price, covering the costs of labor and material, for any forms provided by the courts of this state. The sums so collected shall be paid over to the State Treasurer and credited to the Court Forms Revolving Fund.
-
-(2) Notwithstanding subsection
-
-(1) of this section, no charge shall be made for forms made available under the provisions of ORS 107.700 to 107.735 or 124.005 to 124.040 or ORS 163.760 to 163.777. [Formerly 21.361; 2013 c.687 §11] 
+(2) Notwithstanding subsection (1) of this section, no charge shall be made for forms made available under the provisions of ORS 107.700 to 107.735 or 124.005 to 124.040 or ORS 163.760 to 163.777. [Formerly 21.361; 2013 c.687 §11]
 
 ## Provenance & change history
 

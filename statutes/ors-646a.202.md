@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 646A.202 — Payment processing systems. Chapter 646A (Chapter 646A), 2025 E
 
 ## Full text
 
-646A.202 Payment processing systems. A person may not sell, lease or rent a payment processing system that provides a customer receipt that shows more information about a customer than the customer’s name and five digits of the customer’s credit or debit card number. [Formerly 646.887] 
+646A.202 Payment processing systems. A person may not sell, lease or rent a payment processing system that provides a customer receipt that shows more information about a customer than the customer’s name and five digits of the customer’s credit or debit card number. [Formerly 646.887]
 
 ## Provenance & change history
 

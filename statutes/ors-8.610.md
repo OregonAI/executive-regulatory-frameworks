@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 8.610 — Election and term of office. Chapter 8 (Court Officers and Distric
 
 ## Full text
 
-8.610 Election and term of office. A district attorney for each county shall be elected by the electors of the county, at the general election or, if applicable, at the election specified in ORS 249.088 next preceding the expiration of the term of the then incumbent. The district attorney shall hold office for the term of four years and until a successor is elected and qualified. [Amended by 1991 c.719 §2] 
+8.610 Election and term of office. A district attorney for each county shall be elected by the electors of the county, at the general election or, if applicable, at the election specified in ORS 249.088 next preceding the expiration of the term of the then incumbent. The district attorney shall hold office for the term of four years and until a successor is elected and qualified. [Amended by 1991 c.719 §2]
 
 ## Provenance & change history
 

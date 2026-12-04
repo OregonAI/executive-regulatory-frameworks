@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,23 @@ ORS 743A.063 — Ninety-day supply of prescription drug refills. Chapter 743A (C
 
 ## Full text
 
-743A.063 Ninety-day supply of prescription drug refills.
+743A.063 Ninety-day supply of prescription drug refills. (1) A prescription drug benefit program, or a prescription drug benefit offered under a health benefit plan as defined in ORS 743B.005, must provide for reimbursement for up to a 90-day supply of a prescription drug dispensed by a pharmacy, as defined in ORS 689.005, if:
 
-(1) A prescription drug benefit program, or a prescription drug benefit offered under a health benefit plan as defined in ORS 743B.005, must provide for reimbursement for up to a 90-day supply of a prescription drug dispensed by a pharmacy, as defined in ORS 689.005, if: (a) The prescription drug is covered by the program or plan; (b) An initial 30-day supply of the prescription drug has been previously dispensed to the program or plan member; and (c) The quantity of the prescription drug dispensed does not exceed the total remaining quantity of the prescription drug that the prescribing practitioner authorized to be dispensed through refills.
+(a) The prescription drug is covered by the program or plan;
 
-(2) The coverage required by subsection
+(b) An initial 30-day supply of the prescription drug has been previously dispensed to the program or plan member; and
 
-(1) of this section may be limited by the terms and conditions of a pharmacy network contract, or a prescription drug benefit program or health benefit plan, that are related to the reimbursement rate of the prescription drug.
+(c) The quantity of the prescription drug dispensed does not exceed the total remaining quantity of the prescription drug that the prescribing practitioner authorized to be dispensed through refills.
 
-(3) The coverage required by subsection
+(2) The coverage required by subsection (1) of this section may be limited by the terms and conditions of a pharmacy network contract, or a prescription drug benefit program or health benefit plan, that are related to the reimbursement rate of the prescription drug.
 
-(1) of this section may be limited by formulary restrictions that are related to the prescription drug.
+(3) The coverage required by subsection (1) of this section may be limited by formulary restrictions that are related to the prescription drug.
 
 (4) This section does not apply to the reimbursement of prescription drugs classified as a controlled substance in Schedule II.
 
-(5) This section is exempt from ORS 743A.001. [2015 c.661 §2] Note: 743A.063 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743A or any series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(5) This section is exempt from ORS 743A.001. [2015 c.661 §2]
+
+Note: 743A.063 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743A or any series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

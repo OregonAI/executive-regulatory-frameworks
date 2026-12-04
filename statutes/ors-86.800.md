@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 86.800 — Contents of trustee’s deed to purchaser. Chapter 86 (Mortgages;
 
 ## Full text
 
-86.800 Contents of trustee’s deed to purchaser. The trustee’s deed to the purchaser at the trustee’s sale shall contain, in addition to a description of the property conveyed, a recital of the facts concerning the default, the notice given, the conduct of the sale and the receipt of the purchase money from the purchaser. [Formerly 86.775] 
+86.800 Contents of trustee’s deed to purchaser. The trustee’s deed to the purchaser at the trustee’s sale shall contain, in addition to a description of the property conveyed, a recital of the facts concerning the default, the notice given, the conduct of the sale and the receipt of the purchase money from the purchaser. [Formerly 86.775]
 
 ## Provenance & change history
 

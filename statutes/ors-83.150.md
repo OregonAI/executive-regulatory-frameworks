@@ -23,7 +23,7 @@ enacted: 1963
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 83.150 — Unenforceable contract provisions. Chapter 83 (Retail Installment
 
 (1) By which the buyer agrees not to assert against the seller or against an assignee a claim or defense arising out of the sale.
 
-(2) That provides for a wage assignment. [1963 c.489 §15; 1971 c.232 §1] 
+(2) That provides for a wage assignment. [1963 c.489 §15; 1971 c.232 §1]
 
 ## Provenance & change history
 

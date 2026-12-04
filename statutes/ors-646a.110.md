@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 646A.110 — Applicability of ORS 646A.100 to 646A.110 and 646A.112. Chapter
 
 ## Full text
 
-646A.110 Applicability of ORS 646A.100 to 646A.110 and 646A.112.
+646A.110 Applicability of ORS 646A.100 to 646A.110 and 646A.112. (1) ORS 646.608 (1)(ddd), 646A.100 to 646A.110 and 646A.112 apply only to persons who engage in the retail sale of merchandise in the regular course of their business.
 
-(1) ORS 646.608 (1)(ddd), 646A.100 to 646A.110 and 646A.112 apply only to persons who engage in the retail sale of merchandise in the regular course of their business.
-
-(2) ORS 646.608 (1)(ddd), 646A.100 to 646A.110 and 646A.112 do not apply to public officials acting within the scope of their duties as public officials. [2007 c.820 §6; 2009 c.170 §2; 2009 c.604 §26] 
+(2) ORS 646.608 (1)(ddd), 646A.100 to 646A.110 and 646A.112 do not apply to public officials acting within the scope of their duties as public officials. [2007 c.820 §6; 2009 c.170 §2; 2009 c.604 §26]
 
 ## Provenance & change history
 

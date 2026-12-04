@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 52.775 — Explanation to plaintiff of how notice may be served. Chapter 52 
 
 ## Full text
 
-52.775 Explanation to plaintiff of how notice may be served. The justice of the peace shall provide to each plaintiff who files a claim with the small claims department of the court of the justice of the peace a written explanation of how notice may be served in actions in the department. [Formerly 55.055] 
+52.775 Explanation to plaintiff of how notice may be served. The justice of the peace shall provide to each plaintiff who files a claim with the small claims department of the court of the justice of the peace a written explanation of how notice may be served in actions in the department. [Formerly 55.055]
 
 ## Provenance & change history
 

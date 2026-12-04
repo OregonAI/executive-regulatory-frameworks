@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 73.0105 — Issue of instrument. Chapter 73 (Negotiable Instruments), 2025 E
 
 ## Full text
 
-73.0105 Issue of instrument.
+73.0105 Issue of instrument. (1) “Issue” means:
 
-(1) “Issue” means: (a) The first delivery of an instrument by the maker or drawer, whether to a holder or nonholder, for the purpose of giving rights on the instrument to any person; or (b) If agreed by the payee, the first transmission by the drawer to the payee of an image of an item and information derived from the item that enables the depository bank to collect the item by transferring or presenting under federal law an electronic check.
+(a) The first delivery of an instrument by the maker or drawer, whether to a holder or nonholder, for the purpose of giving rights on the instrument to any person; or
+
+(b) If agreed by the payee, the first transmission by the drawer to the payee of an image of an item and information derived from the item that enables the depository bank to collect the item by transferring or presenting under federal law an electronic check.
 
 (2) An unissued instrument, or an unissued incomplete instrument that is completed, is binding on the maker or drawer, but nonissuance is a defense. An instrument that is conditionally issued or is issued for a special purpose is binding on the maker or drawer, but failure of the condition or special purpose to be fulfilled is a defense.
 
-(3) “Issuer” applies to issued and unissued instruments and means a maker or drawer of an instrument. [1993 c.545 §8; 2025 c.33 §23] 
+(3) “Issuer” applies to issued and unissued instruments and means a maker or drawer of an instrument. [1993 c.545 §8; 2025 c.33 §23]
 
 ## Provenance & change history
 

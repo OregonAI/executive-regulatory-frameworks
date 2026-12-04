@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 14.130 — Notice to proper or more convenient court. Chapter 14 (Jurisdicti
 
 ## Full text
 
-14.130 Notice to proper or more convenient court. When the place of trial has been changed as provided in ORS 14.110, the clerk shall promptly notify the clerk of the proper or more convenient court of the change. [Amended by 2017 c.252 §8] 
+14.130 Notice to proper or more convenient court. When the place of trial has been changed as provided in ORS 14.110, the clerk shall promptly notify the clerk of the proper or more convenient court of the change. [Amended by 2017 c.252 §8]
 
 ## Provenance & change history
 

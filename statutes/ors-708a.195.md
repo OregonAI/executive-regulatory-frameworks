@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,17 +49,11 @@ ORS 708A.195 — Disposition of real and personal property. Chapter 708A (Chapte
 
 ## Full text
 
-708A.195 Disposition of real and personal property.
+708A.195 Disposition of real and personal property. (1) An institution shall promptly dispose of real and personal property that the institution may not own or hold under the Bank Act.
 
-(1) An institution shall promptly dispose of real and personal property that the institution may not own or hold under the Bank Act.
+(2) An institution shall sell or exchange real estate that the institution acquires in accordance with ORS 708A.175 (3) and (4) for other real estate within 10 years after title has vested in the real estate, unless the Director of the Department of Consumer and Business Services extends the time. Title vests for purposes of this section on the date the institution receives a deed to the real estate. An institution may not exchange real estate for other real estate without the director’s prior written consent. An institution may hold real estate the institution takes in exchange for other real estate for a period of time that the director fixes, not to exceed 10 years from the date of the exchange.
 
-(2) An institution shall sell or exchange real estate that the institution acquires in accordance with ORS 708A.175
-
-(3) and
-
-(4) for other real estate within 10 years after title has vested in the real estate, unless the Director of the Department of Consumer and Business Services extends the time. Title vests for purposes of this section on the date the institution receives a deed to the real estate. An institution may not exchange real estate for other real estate without the director’s prior written consent. An institution may hold real estate the institution takes in exchange for other real estate for a period of time that the director fixes, not to exceed 10 years from the date of the exchange.
-
-(3) An institution shall promptly dispose of personal property the institution acquires under ORS 708A.175 (3). [1997 c.631 §135; 2011 c.478 §2; 2015 c.244 §41] 
+(3) An institution shall promptly dispose of personal property the institution acquires under ORS 708A.175 (3). [1997 c.631 §135; 2011 c.478 §2; 2015 c.244 §41]
 
 ## Provenance & change history
 

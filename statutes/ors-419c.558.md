@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -66,7 +66,7 @@ ORS 419C.558 — Duties and authority of guardian. Chapter 419C (Chapter 419C), 
 
 (4) To make other decisions concerning the adjudicated youth of substantial legal significance.
 
-(5) To make such reports and to supply such information to the court as the court may from time to time require. [1993 c.33 §251; 2003 c.396 §127; 2021 c.489 §94; 2025 c.224 §8] 
+(5) To make such reports and to supply such information to the court as the court may from time to time require. [1993 c.33 §251; 2003 c.396 §127; 2021 c.489 §94; 2025 c.224 §8]
 
 ## Provenance & change history
 

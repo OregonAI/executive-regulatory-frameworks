@@ -23,7 +23,7 @@ enacted: 1955
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 92.150 — Construction of donations marked on plat. Chapter 92 (Subdivision
 
 ## Full text
 
-92.150 Construction of donations marked on plat. Every donation or grant to the public, including streets and alleys, or to any individual, religious society, corporation or body politic, marked or noted as such on the subdivision or partition plat wherein the donation or grant was made, shall be considered a general warranty to the donee or grantee for the use of the donee or grantee for the purposes intended by the donor or grantor. [Amended by 1955 c.756 §19; 1989 c.772 §21] 
+92.150 Construction of donations marked on plat. Every donation or grant to the public, including streets and alleys, or to any individual, religious society, corporation or body politic, marked or noted as such on the subdivision or partition plat wherein the donation or grant was made, shall be considered a general warranty to the donee or grantee for the use of the donee or grantee for the purposes intended by the donor or grantor. [Amended by 1955 c.756 §19; 1989 c.772 §21]
 
 ## Provenance & change history
 

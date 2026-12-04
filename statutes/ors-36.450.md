@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,43 @@ ORS 36.450 — Definitions for ORS 36.450 to 36.558. Chapter 36 (Mediation and A
 
 (4) “Arbitration agreement” means an agreement by the parties to submit to arbitration all or certain disputes which may arise between them in respect to a defined legal relationship, whether contractual or not. An arbitration agreement may be in the form of an arbitration clause in a contract or in the form of a separate agreement.
 
-(5) “Commercial” means matters arising from all relationships of a commercial nature including, but not limited to, any of the following transactions: (a) A transaction for the supply or exchange of goods or services. (b) A distribution agreement. (c) A commercial representation or agency. (d) An exploitation agreement or concession. (e) A joint venture or other forms of industrial or business cooperation. (f) The carriage of goods or passengers by air, sea, rail or road. (g) Construction. (h) Insurance. (i) Licensing. (j) Factoring. (k) Leasing. (L) Consulting. (m) Engineering. (n) Financing. (o) Banking. (p) The transfer of data or technology. (q) Intellectual or industrial property, including trademarks, patents, copyrights and software programs. (r) Professional services.
+(5) “Commercial” means matters arising from all relationships of a commercial nature including, but not limited to, any of the following transactions:
+
+(a) A transaction for the supply or exchange of goods or services.
+
+(b) A distribution agreement.
+
+(c) A commercial representation or agency.
+
+(d) An exploitation agreement or concession.
+
+(e) A joint venture or other forms of industrial or business cooperation.
+
+(f) The carriage of goods or passengers by air, sea, rail or road.
+
+(g) Construction.
+
+(h) Insurance.
+
+(i) Licensing.
+
+(j) Factoring.
+
+(k) Leasing.
+
+(L) Consulting.
+
+(m) Engineering.
+
+(n) Financing.
+
+(o) Banking.
+
+(p) The transfer of data or technology.
+
+(q) Intellectual or industrial property, including trademarks, patents, copyrights and software programs.
+
+(r) Professional services.
 
 (6) “Conciliation” means any conciliation whether or not administered by a permanent conciliation institution.
 
@@ -70,7 +106,7 @@ ORS 36.450 — Definitions for ORS 36.450 to 36.558. Chapter 36 (Mediation and A
 
 (10) “Party” means a party to an arbitration or conciliation agreement.
 
-(11) “Supreme Court” means the Supreme Court of Oregon. [1991 c.405 §4] 
+(11) “Supreme Court” means the Supreme Court of Oregon. [1991 c.405 §4]
 
 ## Provenance & change history
 

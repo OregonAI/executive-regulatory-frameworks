@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 21.020 — Seal of court; copies of appellate court and administrative recor
 
 ## Full text
 
-21.020 Seal of court; copies of appellate court and administrative records.
+21.020 Seal of court; copies of appellate court and administrative records. (1) The State Court Administrator shall collect a fee of $1 for affixing the seal of the court to a document.
 
-(1) The State Court Administrator shall collect a fee of $1 for affixing the seal of the court to a document.
-
-(2) The Chief Justice of the Supreme Court by order may establish or authorize fees for copies of records of the appellate courts and the administrative offices of the State Court Administrator, for services relating to those records and for other services that the appellate courts or administrative offices of the State Court Administrator are authorized or required to perform for which no fees are specifically provided by law. The fee established by the Chief Justice for paper copies of records may not exceed 25 cents per page, except for records for which additional services are required. If additional services are required, fees for providing the records are subject to ORS 192.324. [Amended by 1967 c.398 §4; 1969 c.198 §51; 1971 c.193 §25; 1997 c.801 §47; 2003 c.576 §286; 2005 c.385 §1] 
+(2) The Chief Justice of the Supreme Court by order may establish or authorize fees for copies of records of the appellate courts and the administrative offices of the State Court Administrator, for services relating to those records and for other services that the appellate courts or administrative offices of the State Court Administrator are authorized or required to perform for which no fees are specifically provided by law. The fee established by the Chief Justice for paper copies of records may not exceed 25 cents per page, except for records for which additional services are required. If additional services are required, fees for providing the records are subject to ORS 192.324. [Amended by 1967 c.398 §4; 1969 c.198 §51; 1971 c.193 §25; 1997 c.801 §47; 2003 c.576 §286; 2005 c.385 §1]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,7 +60,7 @@ ORS 87.700 — Definitions for ORS 87.228 and 87.700 to 87.736. Chapter 87 (Stat
 
 (5) “Purchaser” does not include a cooperative organized and operating under ORS chapter 62, including a foreign cooperative authorized to do business in this state under ORS chapter 60, if the agricultural producer is a member of the cooperative.
 
-(6) “Security interest” has the meaning given that term in ORS 71.2010 (2)(jj). [1973 c.647 §2; 1975 c.703 §6; 1999 c.612 §1; 2001 c.301 §10; 2005 c.657 §4; 2009 c.181 §105; 2009 c.294 §12; 2025 c.33 §102] 
+(6) “Security interest” has the meaning given that term in ORS 71.2010 (2)(jj). [1973 c.647 §2; 1975 c.703 §6; 1999 c.612 §1; 2001 c.301 §10; 2005 c.657 §4; 2009 c.181 §105; 2009 c.294 §12; 2025 c.33 §102]
 
 ## Provenance & change history
 

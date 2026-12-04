@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 8.445 — Fees. Chapter 8 (Court Officers and District Attorneys), 2025 Edit
 
 ## Full text
 
-8.445 Fees.
-
-(1) The State Court Administrator shall establish and collect reasonable fees for applications, examinations, certifications and renewals of certification authorized by ORS 8.415 to 8.455.
+8.445 Fees. (1) The State Court Administrator shall establish and collect reasonable fees for applications, examinations, certifications and renewals of certification authorized by ORS 8.415 to 8.455.
 
 (2) Fees collected under this section are nonrefundable.
 
-(3) The fees established under this section may not exceed the cost of administering and enforcing ORS 8.415 to 8.455. [Formerly 703.410; 2003 c.737 §99; 2013 c.155 §6; 2013 c.470 §5] 
+(3) The fees established under this section may not exceed the cost of administering and enforcing ORS 8.415 to 8.455. [Formerly 703.410; 2003 c.737 §99; 2013 c.155 §6; 2013 c.470 §5]
 
 ## Provenance & change history
 

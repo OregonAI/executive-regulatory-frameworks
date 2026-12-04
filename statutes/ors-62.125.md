@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -76,7 +76,7 @@ ORS 62.125 — General powers. Chapter 62 (Cooperatives), 2025 Edition.
 
 (13) To cease its activities and surrender its franchise.
 
-(14) To have and exercise all powers necessary or convenient to effect any or all of the purposes for which the cooperative is organized. [1957 c.716 §4; 1981 c.542 §1] 
+(14) To have and exercise all powers necessary or convenient to effect any or all of the purposes for which the cooperative is organized. [1957 c.716 §4; 1981 c.542 §1]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,13 +54,11 @@ ORS 285B.118 — Claims for reimbursement of losses; reimbursable costs; repayme
 
 ## Full text
 
-285B.118 Claims for reimbursement of losses; reimbursable costs; repayment to loss reserve account.
-
-(1) The Oregon Business Development Department shall establish procedures under which financial institutions participating in the capital access program established by ORS 285B.109 to 285B.119 may submit claims for reimbursement for losses incurred as a result of qualified loan defaults.
+285B.118 Claims for reimbursement of losses; reimbursable costs; repayment to loss reserve account. (1) The Oregon Business Development Department shall establish procedures under which financial institutions participating in the capital access program established by ORS 285B.109 to 285B.119 may submit claims for reimbursement for losses incurred as a result of qualified loan defaults.
 
 (2) Costs for which a financial institution may be reimbursed from its loss reserve account include loan principal, accrued interest on the principal, actual and necessary costs of seeking recovery of the principal amount and interest thereon and any other related costs.
 
-(3) A financial institution may seek reimbursement of loan losses prior to the liquidation of collateral from defaulted loans. The financial institution shall repay its loss reserve account for any moneys received as reimbursement under this section if the financial institution recovers moneys from the borrower or from the liquidation of collateral for the defaulted loan. [Formerly 285B.141] 
+(3) A financial institution may seek reimbursement of loan losses prior to the liquidation of collateral from defaulted loans. The financial institution shall repay its loss reserve account for any moneys received as reimbursement under this section if the financial institution recovers moneys from the borrower or from the liquidation of collateral for the defaulted loan. [Formerly 285B.141]
 
 ## Provenance & change history
 

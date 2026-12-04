@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,23 @@ ORS 19.245 — Who may appeal; appeal of default judgments and judgments taken b
 
 ## Full text
 
-19.245 Who may appeal; appeal of default judgments and judgments taken by confession; appeal of stipulated judgments.
+19.245 Who may appeal; appeal of default judgments and judgments taken by confession; appeal of stipulated judgments. (1) Except as provided in subsections (2) and (3) of this section, any party to a judgment may appeal from the judgment.
 
-(1) Except as provided in subsections
+(2) A party to a judgment given by confession or for want of an answer may not appeal from the judgment except as follows:
 
-(2) and
+(a) A plaintiff, third party plaintiff or a party who pleaded a cross-claim or counterclaim may appeal from the judgment if the judgment is not in accord with the relief demanded in the complaint.
 
-(3) of this section, any party to a judgment may appeal from the judgment.
+(b) A defendant may appeal from the judgment if the trial court has entered a default judgment against the defendant as a sanction or has denied a motion to set aside a default order or judgment.
 
-(2) A party to a judgment given by confession or for want of an answer may not appeal from the judgment except as follows: (a) A plaintiff, third party plaintiff or a party who pleaded a cross-claim or counterclaim may appeal from the judgment if the judgment is not in accord with the relief demanded in the complaint. (b) A defendant may appeal from the judgment if the trial court has entered a default judgment against the defendant as a sanction or has denied a motion to set aside a default order or judgment. (c) A defendant may appeal from the judgment if it is void.
+(c) A defendant may appeal from the judgment if it is void.
 
-(3) A party to a stipulated judgment may appeal from the judgment only if: (a) The judgment specifically provides that the party has reserved the right to appellate review of a ruling of the trial court in the cause; and (b) The appeal presents a justiciable controversy. [Formerly 19.020; 1999 c.367 §1; 2001 c.541 §1] (Notice of Appeal) 
+(3) A party to a stipulated judgment may appeal from the judgment only if:
+
+(a) The judgment specifically provides that the party has reserved the right to appellate review of a ruling of the trial court in the cause; and
+
+(b) The appeal presents a justiciable controversy. [Formerly 19.020; 1999 c.367 §1; 2001 c.541 §1]
+
+(Notice of Appeal)
 
 ## Provenance & change history
 

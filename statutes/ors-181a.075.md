@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 181A.075 — Instruction; rules and regulations for discipline and control. 
 
 (1) Provide the necessary preliminary and subsequent instruction to recruits and troopers as to their duties as police officers of the state.
 
-(2) Make rules and regulations for the discipline and control of the state police. [Formerly 181.280] 
+(2) Make rules and regulations for the discipline and control of the state police. [Formerly 181.280]
 
 ## Provenance & change history
 

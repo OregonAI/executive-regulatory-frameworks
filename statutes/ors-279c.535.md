@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 279C.535 — Condition concerning steel material; rules. Chapter 279C (Publi
 
 ## Full text
 
-279C.535 Condition concerning steel material; rules. The Department of Transportation shall adopt rules to require that public improvement contracts entered into by the department include a price escalation and de-escalation clause relating to steel material. As used in this section, “steel material” includes structural and reinforcing steel, steel studs, sheet piling, guardrail, ductile iron pipe and other steel products used for the construction, reconstruction or major renovation of a road or highway. [2005 c.557 §6] 
+279C.535 Condition concerning steel material; rules. The Department of Transportation shall adopt rules to require that public improvement contracts entered into by the department include a price escalation and de-escalation clause relating to steel material. As used in this section, “steel material” includes structural and reinforcing steel, steel studs, sheet piling, guardrail, ductile iron pipe and other steel products used for the construction, reconstruction or major renovation of a road or highway. [2005 c.557 §6]
 
 ## Provenance & change history
 

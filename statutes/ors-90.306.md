@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,9 +52,25 @@ ORS 90.306 — Prohibition on inquiring into or discriminating based upon immigr
 
 (1) A landlord may not inquire about the immigration or citizenship status of an applicant, a tenant or a member of an applicant’s or a tenant’s household.
 
-(2) If a landlord requires verification of the identity of an applicant or tenant, the landlord shall accept any of the following, or any combination thereof, necessary to verify an applicant’s name, date of birth and physical appearance: (a) A Social Security card or evidence of a Social Security number; (b) A certified copy of a record of live birth; (c) A permanent resident card issued by the United States Citizenship and Immigration Services; (d) An immigrant or nonimmigrant visa; (e) An individual taxpayer identification number card issued by the Internal Revenue Service; (f) A passport, driver license or other government-issued identification, regardless of expiration date; or (g) Any nongovernment identification or combination of identifications that would permit a reasonable verification of identity.
+(2) If a landlord requires verification of the identity of an applicant or tenant, the landlord shall accept any of the following, or any combination thereof, necessary to verify an applicant’s name, date of birth and physical appearance:
 
-(3) A landlord may not discriminate against an applicant, a tenant or a member of an applicant’s or a tenant’s household on the basis of actual or perceived immigration or citizenship status. [2025 c.226 §2] Note: 90.306 was added to and made a part of ORS chapter 90 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(a) A Social Security card or evidence of a Social Security number;
+
+(b) A certified copy of a record of live birth;
+
+(c) A permanent resident card issued by the United States Citizenship and Immigration Services;
+
+(d) An immigrant or nonimmigrant visa;
+
+(e) An individual taxpayer identification number card issued by the Internal Revenue Service;
+
+(f) A passport, driver license or other government-issued identification, regardless of expiration date; or
+
+(g) Any nongovernment identification or combination of identifications that would permit a reasonable verification of identity.
+
+(3) A landlord may not discriminate against an applicant, a tenant or a member of an applicant’s or a tenant’s household on the basis of actual or perceived immigration or citizenship status. [2025 c.226 §2]
+
+Note: 90.306 was added to and made a part of ORS chapter 90 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

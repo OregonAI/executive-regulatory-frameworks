@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,39 +48,49 @@ ORS 468A.490 — Residential Solid Fuel Heating Air Quality Improvement Fund; us
 
 ## Full text
 
-468A.490 Residential Solid Fuel Heating Air Quality Improvement Fund; uses.
-
-(1) There is established within the State Treasury a fund known as the Residential Solid Fuel Heating Air Quality Improvement Fund, separate and distinct from the General Fund.
+468A.490 Residential Solid Fuel Heating Air Quality Improvement Fund; uses. (1) There is established within the State Treasury a fund known as the Residential Solid Fuel Heating Air Quality Improvement Fund, separate and distinct from the General Fund.
 
 (2) All moneys appropriated or received from any source, public or private, for the purpose of reducing the emission of air contaminants from solid fuel burning devices shall be credited to the Residential Solid Fuel Heating Air Quality Improvement Fund.
 
 (3) The State Treasurer may invest and reinvest the moneys in the fund as provided in ORS 293.701 to 293.857. Interest from the moneys deposited in the fund and earnings from investment of the moneys in the fund shall accrue to the fund.
 
-(4) All moneys in the fund are continuously appropriated to the Department of Environmental Quality to: (a) Pay all costs incurred by the department for evaluating projects and programs, including projects and programs proposed by local communities or qualifying organizations, for project management and oversight of funds awarded for projects and programs selected in accordance with this section and for documenting the benefit to air quality from such projects; (b) Fund the programs established under subsections
+(4) All moneys in the fund are continuously appropriated to the Department of Environmental Quality to:
 
-(5) and
+(a) Pay all costs incurred by the department for evaluating projects and programs, including projects and programs proposed by local communities or qualifying organizations, for project management and oversight of funds awarded for projects and programs selected in accordance with this section and for documenting the benefit to air quality from such projects;
 
-(6) of this section; (c) Fund activities to enhance enforcement of ORS 468A.460 to 468A.515; (d) Fund public education programs related to compliance with ORS 468A.460 to 468A.515; (e) Fund public education programs related to the benefits of the use of solid fuel burning devices certified pursuant to ORS 468A.460 to 468A.515; and (f) Fund programs for replacing or removing solid fuel burning devices that are not certified by the department pursuant to ORS 468A.465.
+(b) Fund the programs established under subsections (5) and (6) of this section;
 
-(5) The department shall use moneys available under subsection
+(c) Fund activities to enhance enforcement of ORS 468A.460 to 468A.515;
 
-(4) of this section to establish a program designed to reduce the emission of air contaminants by providing grants, loans, rebates or other subsidies for the replacement or removal of solid fuel burning devices that were not certified by the department pursuant to ORS 468A.465. In addition to any other requirements established by rules adopted by the Environmental Quality Commission, the program shall provide that: (a) Forms of new high-efficiency, low air contaminant-emitting heating systems are allowed, as determined by the department; (b) Any solid fuel burning device removed under the program must be destroyed; (c) Any replacement device selected under the program must be installed in conformance with building code requirements and the manufacturer’s specifications including but not limited to venting specifications; and (d) To be eligible, program participants shall participate in any home energy audit program provided at no charge to the homeowner and shall obtain all information available regarding subsidies for cost-effective weatherization. The department shall make the information required in this subsection readily available to program participants.
+(d) Fund public education programs related to compliance with ORS 468A.460 to 468A.515;
 
-(6) The department shall use moneys available under subsection
+(e) Fund public education programs related to the benefits of the use of solid fuel burning devices certified pursuant to ORS 468A.460 to 468A.515; and
 
-(4) of this section to establish a program designed to reduce the emission of air contaminants from solid fuel burning devices by providing grants, loans, rebates or other subsidies to make dry wood or cleaner fuel available to communities or individuals.
+(f) Fund programs for replacing or removing solid fuel burning devices that are not certified by the department pursuant to ORS 468A.465.
 
-(7) In establishing the programs pursuant to subsections
+(5) The department shall use moneys available under subsection (4) of this section to establish a program designed to reduce the emission of air contaminants by providing grants, loans, rebates or other subsidies for the replacement or removal of solid fuel burning devices that were not certified by the department pursuant to ORS 468A.465. In addition to any other requirements established by rules adopted by the Environmental Quality Commission, the program shall provide that:
 
-(5) and
+(a) Forms of new high-efficiency, low air contaminant-emitting heating systems are allowed, as determined by the department;
 
-(6) of this section, the department shall prioritize allocating grants, loans, rebates or other subsidies within: (a) Nonattainment areas in this state that do not attain compliance with the standards for particulate matter established by the commission pursuant to ORS 468A.025; and (b) Areas in this state that the department determines are at substantial risk of being designated nonattainment areas due to particulate matter emissions.
+(b) Any solid fuel burning device removed under the program must be destroyed;
 
-(8) The department may: (a) Enter into an agreement with a local government or a regional authority in order to implement the program established under subsection
+(c) Any replacement device selected under the program must be installed in conformance with building code requirements and the manufacturer’s specifications including but not limited to venting specifications; and
 
-(5) of this section; and (b) Enter into an agreement with a local government in order to implement the program established under subsection
+(d) To be eligible, program participants shall participate in any home energy audit program provided at no charge to the homeowner and shall obtain all information available regarding subsidies for cost-effective weatherization. The department shall make the information required in this subsection readily available to program participants.
 
-(6) of this section. [1991 c.752 §10; 2009 c.387 §7; 2017 c.122 §1] 
+(6) The department shall use moneys available under subsection (4) of this section to establish a program designed to reduce the emission of air contaminants from solid fuel burning devices by providing grants, loans, rebates or other subsidies to make dry wood or cleaner fuel available to communities or individuals.
+
+(7) In establishing the programs pursuant to subsections (5) and (6) of this section, the department shall prioritize allocating grants, loans, rebates or other subsidies within:
+
+(a) Nonattainment areas in this state that do not attain compliance with the standards for particulate matter established by the commission pursuant to ORS 468A.025; and
+
+(b) Areas in this state that the department determines are at substantial risk of being designated nonattainment areas due to particulate matter emissions.
+
+(8) The department may:
+
+(a) Enter into an agreement with a local government or a regional authority in order to implement the program established under subsection (5) of this section; and
+
+(b) Enter into an agreement with a local government in order to implement the program established under subsection (6) of this section. [1991 c.752 §10; 2009 c.387 §7; 2017 c.122 §1]
 
 ## Provenance & change history
 

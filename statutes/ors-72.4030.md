@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,15 @@ ORS 72.4030 — Power to transfer; good faith purchase of goods; “entrusting�
 
 ## Full text
 
-72.4030 Power to transfer; good faith purchase of goods; “entrusting.”
+72.4030 Power to transfer; good faith purchase of goods; “entrusting.” (1) A purchaser of goods acquires all title which the transferor had or had power to transfer except that a purchaser of a limited interest acquires rights only to the extent of the interest purchased. A person with voidable title has power to transfer a good title to a good faith purchaser for value. When goods have been delivered under a transaction of purchase the purchaser has such power even though:
 
-(1) A purchaser of goods acquires all title which the transferor had or had power to transfer except that a purchaser of a limited interest acquires rights only to the extent of the interest purchased. A person with voidable title has power to transfer a good title to a good faith purchaser for value. When goods have been delivered under a transaction of purchase the purchaser has such power even though: (a) The transferor was deceived as to the identity of the purchaser; or (b) The delivery was in exchange for a check which is later dishonored; or (c) It was agreed that the transaction was to be a “cash sale”; or (d) The delivery was procured through fraud punishable as larcenous under the criminal law.
+(a) The transferor was deceived as to the identity of the purchaser; or
+
+(b) The delivery was in exchange for a check which is later dishonored; or
+
+(c) It was agreed that the transaction was to be a “cash sale”; or
+
+(d) The delivery was procured through fraud punishable as larcenous under the criminal law.
 
 (2) Notwithstanding any other provision of this section, when livestock has been delivered under a transaction of purchase, is transported by private, common or contract carrier and on the accompanying brand inspection certificate or memorandum of brand inspection certificate the seller has noted that as consideration for the transaction of purchase a draft, check, certificate of deposit or note was given, if the draft, check, certificate of deposit or note is later dishonored, the buyer does not have power to transfer good title to a good faith purchaser for value.
 

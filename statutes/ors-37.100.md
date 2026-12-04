@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 37.100 — Exclusive jurisdiction of appointing court. Chapter 37 (Receivers
 
 ## Full text
 
-37.100 Exclusive jurisdiction of appointing court.
+37.100 Exclusive jurisdiction of appointing court. (1) The court appointing a receiver has:
 
-(1) The court appointing a receiver has: (a) Exclusive authority over the receiver; (b) Exclusive jurisdiction over and right to control all real property and all tangible and intangible personal property constituting the estate, wherever located, to the full extent of the court’s jurisdiction; and (c) Exclusive jurisdiction to determine all controversies relating to the collection, preservation, application and distribution of the estate and all claims against the receiver arising out of the exercise of the receiver’s powers or the performance of the receiver’s duties.
+(a) Exclusive authority over the receiver;
 
-(2) Notwithstanding subsection
+(b) Exclusive jurisdiction over and right to control all real property and all tangible and intangible personal property constituting the estate, wherever located, to the full extent of the court’s jurisdiction; and
 
-(1) of this section, if any part of the estate is subject to the jurisdiction of another court under ORS 107.105, the court appointing the receiver may not exercise authority over such part of the estate unless expressly permitted by order of the other court. [2017 c.358 §10] 
+(c) Exclusive jurisdiction to determine all controversies relating to the collection, preservation, application and distribution of the estate and all claims against the receiver arising out of the exercise of the receiver’s powers or the performance of the receiver’s duties.
+
+(2) Notwithstanding subsection (1) of this section, if any part of the estate is subject to the jurisdiction of another court under ORS 107.105, the court appointing the receiver may not exercise authority over such part of the estate unless expressly permitted by order of the other court. [2017 c.358 §10]
 
 ## Provenance & change history
 

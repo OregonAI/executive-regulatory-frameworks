@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 659A.209 — Effect on public record disclosures. Chapter 659A (Chapter 659A
 
 (1) Allow disclosure of records exempt from disclosure except as provided in ORS 192.338, 192.345 and 192.355.
 
-(2) Prevent public employers from prohibiting employee disclosure of information of an advisory nature to the extent that it covers other than purely factual materials and is preliminary to any final agency determination of policy or action. [Formerly 659.520] 
+(2) Prevent public employers from prohibiting employee disclosure of information of an advisory nature to the extent that it covers other than purely factual materials and is preliminary to any final agency determination of policy or action. [Formerly 659.520]
 
 ## Provenance & change history
 

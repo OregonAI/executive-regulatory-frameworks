@@ -23,7 +23,7 @@ enacted: 2010
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 743A.044 — Services provided by physician associate. Chapter 743A (Chapter
 
 ## Full text
 
-743A.044 Services provided by physician associate.
+743A.044 Services provided by physician associate. (1) An insurer may not refuse a claim solely on the ground that the claim was submitted by a physician associate rather than by a physician, podiatric physician or employer with whom the physician associate has entered into a collaboration agreement, as defined in ORS 677.495.
 
-(1) An insurer may not refuse a claim solely on the ground that the claim was submitted by a physician associate rather than by a physician, podiatric physician or employer with whom the physician associate has entered into a collaboration agreement, as defined in ORS 677.495.
-
-(2) This section is exempt from ORS 743A.001. [Formerly 743.725; 2010 c.43 §9; 2021 c.349 §17; 2024 c.73 §155] 
+(2) This section is exempt from ORS 743A.001. [Formerly 743.725; 2010 c.43 §9; 2021 c.349 §17; 2024 c.73 §155]
 
 ## Provenance & change history
 

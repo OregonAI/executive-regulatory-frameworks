@@ -23,7 +23,7 @@ enacted: 1959
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -66,7 +66,7 @@ ORS 86.705 — Definitions for ORS 86.705 to 86.815. Chapter 86 (Mortgages; Trus
 
 (8) “Trust deed” means a deed executed in conformity with ORS 86.705 to 86.815 that conveys an interest in real property to a trustee in trust to secure the performance of an obligation the grantor or other person named in the deed owes to a beneficiary.
 
-(9) “Trustee” means a person, other than the beneficiary, to whom a trust deed conveys an interest in real property, or the person’s successor in interest, or an employee of the beneficiary, if the employee is qualified to be a trustee under ORS 86.713. [1959 c.625 §1; 1961 c.616 §1; 1975 c.618 §1; 1983 c.719 §1; 1985 c.817 §1; 1989 c.190 §1; 2011 c.712 §1; 2012 c.112 §5; 2013 c.125 §1; 2013 c.465 §4; 2013 c.625 §3] 
+(9) “Trustee” means a person, other than the beneficiary, to whom a trust deed conveys an interest in real property, or the person’s successor in interest, or an employee of the beneficiary, if the employee is qualified to be a trustee under ORS 86.713. [1959 c.625 §1; 1961 c.616 §1; 1975 c.618 §1; 1983 c.719 §1; 1985 c.817 §1; 1989 c.190 §1; 2011 c.712 §1; 2012 c.112 §5; 2013 c.125 §1; 2013 c.465 §4; 2013 c.625 §3]
 
 ## Provenance & change history
 

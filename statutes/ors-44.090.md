@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,17 @@ ORS 44.090 — Protection of witness from arrest. Chapter 44 (Witnesses), 2025 E
 
 ## Full text
 
-44.090 Protection of witness from arrest.
+44.090 Protection of witness from arrest. (1) Every person who has been, in good faith, served with a subpoena to attend as a witness before a court, judge, commissioner, referee or other officer, is exonerated from arrest, in a civil case, while going to the place of attendance, necessarily remaining there and returning. The arrest of a witness contrary to this section is void, and when willfully made is a contempt of the court; and the officer making the arrest is responsible to the witness for double the amount of the damages which may be assessed against the officer, and is also liable in an action by the party serving the witness with the subpoena, for the damages sustained by that party in consequence of the arrest.
 
-(1) Every person who has been, in good faith, served with a subpoena to attend as a witness before a court, judge, commissioner, referee or other officer, is exonerated from arrest, in a civil case, while going to the place of attendance, necessarily remaining there and returning. The arrest of a witness contrary to this section is void, and when willfully made is a contempt of the court; and the officer making the arrest is responsible to the witness for double the amount of the damages which may be assessed against the officer, and is also liable in an action by the party serving the witness with the subpoena, for the damages sustained by that party in consequence of the arrest.
+(2) But the officer is not liable in any way, unless the person claiming the exemption makes, if required, an affidavit stating:
 
-(2) But the officer is not liable in any way, unless the person claiming the exemption makes, if required, an affidavit stating: (a) That the person has been served with a subpoena to attend as a witness before a court, judge or other officer, specifying the same, the place of attendance and the action, suit or proceeding in which the subpoena was issued; and (b) That the person has not been served by the procurement of the person with the intention of avoiding an arrest.
+(a) That the person has been served with a subpoena to attend as a witness before a court, judge or other officer, specifying the same, the place of attendance and the action, suit or proceeding in which the subpoena was issued; and
+
+(b) That the person has not been served by the procurement of the person with the intention of avoiding an arrest.
 
 (3) The affidavit may be taken by the officer and exonerates the officer from liability for not making the arrest, or for discharging the witness when arrested.
 
-(4) The court, judge or officer before whom the attendance of the witness is required may discharge the witness from an arrest made in violation of this section. 
+(4) The court, judge or officer before whom the attendance of the witness is required may discharge the witness from an arrest made in violation of this section.
 
 ## Provenance & change history
 

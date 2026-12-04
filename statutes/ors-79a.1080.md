@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,29 +48,37 @@ ORS 79A.1080 — UCC 9-108. Sufficiency of description. Chapter 79A (Secured Tra
 
 ## Full text
 
-79A.1080 UCC 9-108. Sufficiency of description.
+79A.1080 UCC 9-108. Sufficiency of description. (1) Except as otherwise provided in subsections (3), (4) and (5) of this section, a description of personal or real property is sufficient, whether or not it is specific, if it reasonably identifies what is described.
 
-(1) Except as otherwise provided in subsections (3),
+(2) Except as otherwise provided in subsection (4) of this section, a description of collateral reasonably identifies the collateral if it identifies the collateral by:
 
-(4) and
+(a) Specific listing;
 
-(5) of this section, a description of personal or real property is sufficient, whether or not it is specific, if it reasonably identifies what is described.
+(b) Category;
 
-(2) Except as otherwise provided in subsection
+(c) Except as otherwise provided in subsection (5) of this section, a type of collateral defined in the Uniform Commercial Code;
 
-(4) of this section, a description of collateral reasonably identifies the collateral if it identifies the collateral by: (a) Specific listing; (b) Category; (c) Except as otherwise provided in subsection
+(d) Quantity;
 
-(5) of this section, a type of collateral defined in the Uniform Commercial Code; (d) Quantity; (e) Computational or allocational formula or procedure; or (f) Except as otherwise provided in subsection
+(e) Computational or allocational formula or procedure; or
 
-(3) of this section, any other method, if the identity of the collateral is objectively determinable.
+(f) Except as otherwise provided in subsection (3) of this section, any other method, if the identity of the collateral is objectively determinable.
 
 (3) A description of collateral as “all the debtor’s assets” or “all the debtor’s personal property” or using words of similar import does not reasonably identify the collateral.
 
-(4) Except as otherwise provided in subsection
+(4) Except as otherwise provided in subsection (5) of this section, a description of a security entitlement, securities account or commodity account is sufficient if it describes:
 
-(5) of this section, a description of a security entitlement, securities account or commodity account is sufficient if it describes: (a) The collateral by those terms or as investment property; or (b) The underlying financial asset or commodity contract.
+(a) The collateral by those terms or as investment property; or
 
-(5) A description only by type of collateral defined in the Uniform Commercial Code is an insufficient description of: (a) A commercial tort claim; or (b) In a consumer transaction, consumer goods, a security entitlement, a securities account or a commodity account. [Formerly 79.0108] (Applicability of Chapter) 
+(b) The underlying financial asset or commodity contract.
+
+(5) A description only by type of collateral defined in the Uniform Commercial Code is an insufficient description of:
+
+(a) A commercial tort claim; or
+
+(b) In a consumer transaction, consumer goods, a security entitlement, a securities account or a commodity account. [Formerly 79.0108]
+
+(Applicability of Chapter)
 
 ## Provenance & change history
 

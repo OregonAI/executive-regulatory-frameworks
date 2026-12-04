@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 91.140 — Eviction of squatter. Chapter 91 (Tenancy), 2025 Edition.
 
 ## Full text
 
-91.140 Eviction of squatter. An owner or landlord, as defined in ORS 90.100, of a premises may take possession pursuant to ORS 105.100 to 105.168 of the premises from a squatter, as defined in ORS 90.100, after giving the person 24 hours’ written notice of the termination of the occupancy. The notice must specify the date and time by which the person must vacate and state that the cause of the termination is the person’s status as a squatter. The notice does not create a right of occupancy or tenancy for the squatter. [2025 c.356 §2] RENT 
+91.140 Eviction of squatter. An owner or landlord, as defined in ORS 90.100, of a premises may take possession pursuant to ORS 105.100 to 105.168 of the premises from a squatter, as defined in ORS 90.100, after giving the person 24 hours’ written notice of the termination of the occupancy. The notice must specify the date and time by which the person must vacate and state that the cause of the termination is the person’s status as a squatter. The notice does not create a right of occupancy or tenancy for the squatter. [2025 c.356 §2]
+
+RENT
 
 ## Provenance & change history
 

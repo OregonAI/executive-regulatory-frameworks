@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,9 @@ ORS 279C.625 — Joint liability when payment bond not executed. Chapter 279C (P
 
 (1) The State of Oregon and the officers authorizing the contract shall be jointly liable for the labor and materials used in the performance of any work under the contract, and for claims due the Industrial Accident Fund, the Unemployment Compensation Trust Fund and the Department of Revenue, if the contract was entered into with the State of Oregon.
 
-(2) The public body and the officers authorizing the contract shall be jointly liable for the labor and materials used in the performance of any work under the contract and for claims due the Industrial Accident Fund, the Unemployment Compensation Trust Fund and the Department of Revenue, if the contract was entered into on behalf of a public body other than the state. [2003 c.794 §159; 2005 c.103 §35] (Termination or Suspension of Contract for Public Interest Reasons) 
+(2) The public body and the officers authorizing the contract shall be jointly liable for the labor and materials used in the performance of any work under the contract and for claims due the Industrial Accident Fund, the Unemployment Compensation Trust Fund and the Department of Revenue, if the contract was entered into on behalf of a public body other than the state. [2003 c.794 §159; 2005 c.103 §35]
+
+(Termination or Suspension of Contract for Public Interest Reasons)
 
 ## Provenance & change history
 

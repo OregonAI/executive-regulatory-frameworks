@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 35.605 — Authorization to acquire adjoining property for roadways. Chapter
 
 ## Full text
 
-35.605 Authorization to acquire adjoining property for roadways.
+35.605 Authorization to acquire adjoining property for roadways. (1) Every condemner having the right to purchase, acquire, enter upon and appropriate land and property for establishing, laying out, widening, enlarging or extending roads, streets or highways, may purchase, acquire, enter upon and appropriate, in or in connection with establishing, laying out, widening, enlarging or extending roads, streets or highways, land and property immediately adjoining the proposed boundaries of such roads, streets or highways.
 
-(1) Every condemner having the right to purchase, acquire, enter upon and appropriate land and property for establishing, laying out, widening, enlarging or extending roads, streets or highways, may purchase, acquire, enter upon and appropriate, in or in connection with establishing, laying out, widening, enlarging or extending roads, streets or highways, land and property immediately adjoining the proposed boundaries of such roads, streets or highways.
-
-(2) The authority conferred by subsection
-
-(1) of this section does not extend to the purchase, acquisition, entering upon or appropriation of any adjoining land or property situate more than 100 feet distant from or beyond the proposed boundaries of any such road, street or highway, or of any such adjoining land or property that constitutes the whole or any part of a platted lot or tract of rectangular shape and having an area of 5,000 square feet or more and its shorter dimension not less than 50 feet in length, or that constitutes the whole or any part of any tract of land in common ownership of like shape and having like minimum area and dimensions. [Formerly 281.510] 
+(2) The authority conferred by subsection (1) of this section does not extend to the purchase, acquisition, entering upon or appropriation of any adjoining land or property situate more than 100 feet distant from or beyond the proposed boundaries of any such road, street or highway, or of any such adjoining land or property that constitutes the whole or any part of a platted lot or tract of rectangular shape and having an area of 5,000 square feet or more and its shorter dimension not less than 50 feet in length, or that constitutes the whole or any part of any tract of land in common ownership of like shape and having like minimum area and dimensions. [Formerly 281.510]
 
 ## Provenance & change history
 

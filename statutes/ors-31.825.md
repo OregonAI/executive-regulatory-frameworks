@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 31.825 — Assignment of cause of action against insurer. Chapter 31 (Tort A
 
 ## Full text
 
-31.825 Assignment of cause of action against insurer. A defendant in a tort action against whom a judgment has been rendered may assign any cause of action that defendant has against the defendant’s insurer as a result of the judgment to the plaintiff in whose favor the judgment has been entered. That assignment and any release or covenant given for the assignment shall not extinguish the cause of action against the insurer unless the assignment specifically so provides. [Formerly 17.100] 
+31.825 Assignment of cause of action against insurer. A defendant in a tort action against whom a judgment has been rendered may assign any cause of action that defendant has against the defendant’s insurer as a result of the judgment to the plaintiff in whose favor the judgment has been entered. That assignment and any release or covenant given for the assignment shall not extinguish the cause of action against the insurer unless the assignment specifically so provides. [Formerly 17.100]
 
 ## Provenance & change history
 

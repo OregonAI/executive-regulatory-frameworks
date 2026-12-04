@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,29 +48,29 @@ ORS 329A.340 — Certain child care providers required to attend orientation; co
 
 ## Full text
 
-329A.340 Certain child care providers required to attend orientation; content of orientation; effect of ceasing to provide services; cost.
+329A.340 Certain child care providers required to attend orientation; content of orientation; effect of ceasing to provide services; cost. (1) A child care provider not subject to certification or registration who receives funds from the Department of Early Learning and Care for subsidized care shall attend an orientation provided by the department or a resource and referral entity under ORS 329A.100 to 329A.135 within 90 days of being approved by the department to receive funds for child care services from the department.
 
-(1) A child care provider not subject to certification or registration who receives funds from the Department of Early Learning and Care for subsidized care shall attend an orientation provided by the department or a resource and referral entity under ORS 329A.100 to 329A.135 within 90 days of being approved by the department to receive funds for child care services from the department.
+(2) The orientation required by subsection (1) of this section must provide information regarding financial resources and reimbursements available through private or public sources and information to maximize the likelihood of provider payments and reimbursements for child care services.
 
-(2) The orientation required by subsection
+(3) The department shall ensure that at least one orientation required by subsection (1) of this section is offered every quarter.
 
-(1) of this section must provide information regarding financial resources and reimbursements available through private or public sources and information to maximize the likelihood of provider payments and reimbursements for child care services.
+(4) A child care provider described in subsection (1) of this section who ceases to provide child care services for a period of one year or more must attend an orientation under this section within 90 days of being approved by the department to receive funds for child care services from the department.
 
-(3) The department shall ensure that at least one orientation required by subsection
+(5) The orientation required by subsection (1) of this section must be provided at minimal or no cost to the child care provider.
 
-(1) of this section is offered every quarter.
+(6) The orientation required by subsection (1) of this section must include, but need not be limited to, information about the following:
 
-(4) A child care provider described in subsection
+(a) Department listings, vouchers and payments;
 
-(1) of this section who ceases to provide child care services for a period of one year or more must attend an orientation under this section within 90 days of being approved by the department to receive funds for child care services from the department.
+(b) Child care provider rights and responsibilities;
 
-(5) The orientation required by subsection
+(c) Enhanced rate training options;
 
-(1) of this section must be provided at minimal or no cost to the child care provider.
+(d) Food program resources available through the United States Department of Agriculture; and
 
-(6) The orientation required by subsection
+(e) Other resources available to child care providers. [Formerly 657A.340; 2017 c.187 §6; 2023 c.554 §22]
 
-(1) of this section must include, but need not be limited to, information about the following: (a) Department listings, vouchers and payments; (b) Child care provider rights and responsibilities; (c) Enhanced rate training options; (d) Food program resources available through the United States Department of Agriculture; and (e) Other resources available to child care providers. [Formerly 657A.340; 2017 c.187 §6; 2023 c.554 §22] (Discipline; Investigation; Inspection; Enforcement) 
+(Discipline; Investigation; Inspection; Enforcement)
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 53.280 — Assignment of judgment to Department of Revenue. Chapter 53 (Crim
 
 ## Full text
 
-53.280 Assignment of judgment to Department of Revenue.
+53.280 Assignment of judgment to Department of Revenue. (1) A justice court may assign a judgment in a criminal action, as described in ORS 137.118 (1) to (5), to the Collections Unit in the Department of Revenue for the following purposes:
 
-(1) A justice court may assign a judgment in a criminal action, as described in ORS 137.118
+(a) To determine whether refunds or other sums are owed to the debtor by the department; and
 
-(1) to (5), to the Collections Unit in the Department of Revenue for the following purposes: (a) To determine whether refunds or other sums are owed to the debtor by the department; and (b) To deduct the amount of the debt from any refunds or other sums owed to the debtor by the department.
+(b) To deduct the amount of the debt from any refunds or other sums owed to the debtor by the department.
 
 (2) If the Collections Unit determines that refunds or other sums are owed to the debtor, the department shall deduct the amount of the debt from any refunds or other sums owed to the debtor by the department. After also deducting costs of its actions under this section, the department shall remit the amount deducted from refunds or other sums owed to the debtor to the justice court that assigned the judgment.
 

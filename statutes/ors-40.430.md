@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 40.430 — Rule 706. Impeachment of expert witness by learned treatise. Chap
 
 ## Full text
 
-40.430 Rule 706. Impeachment of expert witness by learned treatise. Upon cross-examination, an expert witness may be questioned concerning statements contained in a published treatise, periodical or pamphlet on a subject of history, medicine or other science or art if the treatise, periodical or pamphlet is established as a reliable authority. A treatise, periodical or pamphlet may be established as a reliable authority by the testimony or admission of the witness, by other expert testimony or by judicial notice. Statements contained in a treatise, periodical or pamphlet established as a reliable authority may be used for purposes of impeachment but may not be introduced as substantive evidence. [1999 c.85 §2] HEARSAY 
+40.430 Rule 706. Impeachment of expert witness by learned treatise. Upon cross-examination, an expert witness may be questioned concerning statements contained in a published treatise, periodical or pamphlet on a subject of history, medicine or other science or art if the treatise, periodical or pamphlet is established as a reliable authority. A treatise, periodical or pamphlet may be established as a reliable authority by the testimony or admission of the witness, by other expert testimony or by judicial notice. Statements contained in a treatise, periodical or pamphlet established as a reliable authority may be used for purposes of impeachment but may not be introduced as substantive evidence. [1999 c.85 §2]
+
+HEARSAY
 
 ## Provenance & change history
 

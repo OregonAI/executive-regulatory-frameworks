@@ -23,7 +23,7 @@ enacted: 1963
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 98.180 — Delivery of proceeds to justice. Chapter 98 (Lost, Unclaimed or A
 
 ## Full text
 
-98.180 Delivery of proceeds to justice. Upon completing the sale provided for in ORS 98.170, the constable or sheriff making the sale shall indorse upon the order provided for in ORS 98.160 a return of the proceedings. The constable or sheriff shall deliver the order to the justice, together with the inventory and the proceeds of sale, after deducting fees. [Amended by 1963 c.228 §3] 
+98.180 Delivery of proceeds to justice. Upon completing the sale provided for in ORS 98.170, the constable or sheriff making the sale shall indorse upon the order provided for in ORS 98.160 a return of the proceedings. The constable or sheriff shall deliver the order to the justice, together with the inventory and the proceeds of sale, after deducting fees. [Amended by 1963 c.228 §3]
 
 ## Provenance & change history
 

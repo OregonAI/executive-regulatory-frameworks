@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 72A.2110 — Warranties against interference and against infringement; lesse
 
 ## Full text
 
-72A.2110 Warranties against interference and against infringement; lessee’s obligation against infringement.
-
-(1) There is in a lease contract a warranty that for the lease term no person holds a claim to or interest in the goods that arose from an act or omission of the lessor, other than a claim by way of infringement or the like, which will interfere with the lessee’s enjoyment of its leasehold interest.
+72A.2110 Warranties against interference and against infringement; lessee’s obligation against infringement. (1) There is in a lease contract a warranty that for the lease term no person holds a claim to or interest in the goods that arose from an act or omission of the lessor, other than a claim by way of infringement or the like, which will interfere with the lessee’s enjoyment of its leasehold interest.
 
 (2) Except in a finance lease there is in a lease contract by a lessor who is a merchant regularly dealing in goods of the kind a warranty that the goods are delivered free of the rightful claim of any person by way of infringement or the like.
 
-(3) A lessee who furnishes specifications to a lessor or a supplier shall hold the lessor and the supplier harmless against any claim by way of infringement or the like that arises out of compliance with the specifications. [1989 c.676 §20] 
+(3) A lessee who furnishes specifications to a lessor or a supplier shall hold the lessor and the supplier harmless against any claim by way of infringement or the like that arises out of compliance with the specifications. [1989 c.676 §20]
 
 ## Provenance & change history
 

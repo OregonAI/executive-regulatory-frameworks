@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,11 @@ ORS 285A.230 — University Innovation Research Fund; grants. Chapter 285A (Chap
 
 ## Full text
 
-285A.230 University Innovation Research Fund; grants. The University Innovation Research Fund is established in the State Treasury, separate and distinct from the General Fund. Interest earned by the University Innovation Research Fund must be credited to the fund. The fund consists of all moneys appropriated, allocated, deposited or transferred to the fund by the Legislative Assembly or otherwise and any donations or grants received for the purpose of the fund. Moneys in the fund are continuously appropriated to the Oregon Business Development Department to make grants to public universities listed in ORS 352.002 or grants to the Oregon Health and Science University for the purpose of matching competitive federal research grant awards. [2019 c.643 §21] Note: 285A.230 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 285A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. PACIFIC NORTHWEST ECONOMIC REGION COMPACT 
+285A.230 University Innovation Research Fund; grants. The University Innovation Research Fund is established in the State Treasury, separate and distinct from the General Fund. Interest earned by the University Innovation Research Fund must be credited to the fund. The fund consists of all moneys appropriated, allocated, deposited or transferred to the fund by the Legislative Assembly or otherwise and any donations or grants received for the purpose of the fund. Moneys in the fund are continuously appropriated to the Oregon Business Development Department to make grants to public universities listed in ORS 352.002 or grants to the Oregon Health and Science University for the purpose of matching competitive federal research grant awards. [2019 c.643 §21]
+
+Note: 285A.230 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 285A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
+
+PACIFIC NORTHWEST ECONOMIC REGION COMPACT
 
 ## Provenance & change history
 

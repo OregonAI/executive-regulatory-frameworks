@@ -23,7 +23,7 @@ enacted: 1963
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 83.060 — Filling blanks. Chapter 83 (Retail Installment Contracts), 2025 E
 
 ## Full text
 
-83.060 Filling blanks. The seller shall not obtain the signature of the buyer to any contract when it contains blank spaces of items which are essential provisions of the transaction except as provided in ORS 83.050. However, if delivery of the goods is not made at the time of the execution of the contract, the identifying numbers or marks of the goods or similar information and the due date of the first installment may be inserted by the seller in the seller’s counterpart of the contract after it has been signed by the buyer. [1963 c.489 §7] 
+83.060 Filling blanks. The seller shall not obtain the signature of the buyer to any contract when it contains blank spaces of items which are essential provisions of the transaction except as provided in ORS 83.050. However, if delivery of the goods is not made at the time of the execution of the contract, the identifying numbers or marks of the goods or similar information and the due date of the first installment may be inserted by the seller in the seller’s counterpart of the contract after it has been signed by the buyer. [1963 c.489 §7]
 
 ## Provenance & change history
 

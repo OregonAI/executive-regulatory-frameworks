@@ -23,7 +23,7 @@ enacted: 2018
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,35 @@ ORS 329A.252 — Provision of care by persons whose record, certification or reg
 
 ## Full text
 
-329A.252 Provision of care by persons whose record, certification or registration or enrollment in registry is denied, revoked or suspended.
+329A.252 Provision of care by persons whose record, certification or registration or enrollment in registry is denied, revoked or suspended. (1) As used in this section, “exempt prohibited individual” means:
 
-(1) As used in this section, “exempt prohibited individual” means: (a) An individual whose record, certification or registration is suspended, has been denied for cause or has been revoked for cause under ORS 329A.255 or 329A.350. (b) An individual whose enrollment in the Central Background Registry established by ORS 329A.030 is suspended, has been denied for cause or has been removed for cause under ORS 329A.030. (c) An individual whose record, certification, registration or enrollment in the Central Background Registry is subject to an emergency order of suspension under ORS 183.430 (2). (d) An individual who voluntarily surrendered the individual’s record, certification, registration or enrollment in the Central Background Registry while under investigation by the Department of Early Learning and Care or at any time after the department has given notice of an administrative proceeding against the individual, the individual’s child care facility, the individual’s preschool recorded program or the individual’s school-age recorded program. (e) An individual to whom the department has issued a final order to cease and desist: (A) After a contested proceeding; or (B) That has become effective because the individual did not request a hearing.
+(a) An individual whose record, certification or registration is suspended, has been denied for cause or has been revoked for cause under ORS 329A.255 or 329A.350.
 
-(2) For five years following the date on which an individual becomes an exempt prohibited individual, the exempt prohibited individual: (a) Is ineligible for enrollment in the Central Background Registry, except for limited enrollment as provided by rule adopted by the Early Learning Council under ORS 329A.030; and (b) May not provide care to a child who is not related to the exempt prohibited individual by blood or marriage within the fourth degree as determined by civil law.
+(b) An individual whose enrollment in the Central Background Registry established by ORS 329A.030 is suspended, has been denied for cause or has been removed for cause under ORS 329A.030.
 
-(3) After the five-year period described in subsection
+(c) An individual whose record, certification, registration or enrollment in the Central Background Registry is subject to an emergency order of suspension under ORS 183.430 (2).
 
-(2) of this section, an individual ceases to be an exempt prohibited individual if the individual enrolls in the Central Background Registry.
+(d) An individual who voluntarily surrendered the individual’s record, certification, registration or enrollment in the Central Background Registry while under investigation by the Department of Early Learning and Care or at any time after the department has given notice of an administrative proceeding against the individual, the individual’s child care facility, the individual’s preschool recorded program or the individual’s school-age recorded program.
 
-(4) Notwithstanding the five-year period described in subsection
+(e) An individual to whom the department has issued a final order to cease and desist:
 
-(2) of this section, an individual shall be permanently considered an exempt prohibited individual and shall be permanently subject to the prohibitions described in subsection
+(A) After a contested proceeding; or
 
-(2) of this section if the individual: (a) Has been convicted of, in any state, a crime in which a child suffered serious physical injury, as defined in ORS 161.015, or death; or (b) Is required to report as a sex offender under ORS 163A.010, 163A.015, 163A.020 or 163A.025 or the laws of another jurisdiction. [Formerly 657A.252; 2018 c.115 §3; 2019 c.679 §§1,1a; 2021 c.343 §2; 2022 c.90 §2; 2023 c.554 §11] 
+(B) That has become effective because the individual did not request a hearing.
+
+(2) For five years following the date on which an individual becomes an exempt prohibited individual, the exempt prohibited individual:
+
+(a) Is ineligible for enrollment in the Central Background Registry, except for limited enrollment as provided by rule adopted by the Early Learning Council under ORS 329A.030; and
+
+(b) May not provide care to a child who is not related to the exempt prohibited individual by blood or marriage within the fourth degree as determined by civil law.
+
+(3) After the five-year period described in subsection (2) of this section, an individual ceases to be an exempt prohibited individual if the individual enrolls in the Central Background Registry.
+
+(4) Notwithstanding the five-year period described in subsection (2) of this section, an individual shall be permanently considered an exempt prohibited individual and shall be permanently subject to the prohibitions described in subsection (2) of this section if the individual:
+
+(a) Has been convicted of, in any state, a crime in which a child suffered serious physical injury, as defined in ORS 161.015, or death; or
+
+(b) Is required to report as a sex offender under ORS 163A.010, 163A.015, 163A.020 or 163A.025 or the laws of another jurisdiction. [Formerly 657A.252; 2018 c.115 §3; 2019 c.679 §§1,1a; 2021 c.343 §2; 2022 c.90 §2; 2023 c.554 §11]
 
 ## Provenance & change history
 

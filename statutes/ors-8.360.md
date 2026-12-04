@@ -23,7 +23,7 @@ enacted: 1955
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 8.360 — Certified report as prima facie correct; reading as deposition; pr
 
 ## Full text
 
-8.360 Certified report as prima facie correct; reading as deposition; proceedings where reporter has ceased to be official reporter.
+8.360 Certified report as prima facie correct; reading as deposition; proceedings where reporter has ceased to be official reporter. (1) The report of the official reporter, when transcribed and certified to as being a correct transcript of the notes or audio records of the testimony, exceptions taken, charge of the judge, and other proceedings in the matter, shall be prima facie a correct statement thereof, and may thereafter be read in evidence as the deposition of a witness.
 
-(1) The report of the official reporter, when transcribed and certified to as being a correct transcript of the notes or audio records of the testimony, exceptions taken, charge of the judge, and other proceedings in the matter, shall be prima facie a correct statement thereof, and may thereafter be read in evidence as the deposition of a witness.
-
-(2) When the official reporter in any cause has ceased to be the official reporter of that court, any transcript made from the notes or audio records by the former official reporter, or made by a competent person under direction of the court, and duly certified to by the maker, under oath, as a full, true and complete transcript of the notes or audio records, shall have the same force and effect as though certified in the same manner by the official reporter. [Amended by 1955 c.497 §4; 1979 c.284 §42; 1985 c.540 §44] 
+(2) When the official reporter in any cause has ceased to be the official reporter of that court, any transcript made from the notes or audio records by the former official reporter, or made by a competent person under direction of the court, and duly certified to by the maker, under oath, as a full, true and complete transcript of the notes or audio records, shall have the same force and effect as though certified in the same manner by the official reporter. [Amended by 1955 c.497 §4; 1979 c.284 §42; 1985 c.540 §44]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -62,7 +62,17 @@ ORS 285A.422 — Definitions for ORS 285A.420 to 285A.435. Chapter 285A (Chapter
 
 (6) “Eligible revenue” means the revenue or assets of an eligible agricultural project that are provided as security for a loan under ORS 285A.420 to 285A.435 by a beginning farmer, an agent of the beginning farmer or a related party to the beginning farmer.
 
-(7) “Lender” means a person or entity authorized to make loans to beginning farmers pursuant to ORS 285A.420 to 285A.435, that is one of the following: (a) An insured institution, as defined in ORS 706.008, that is authorized to do business in Oregon; (b) A person selling agricultural land to a beginning farmer pursuant to an owner-financed agreement or sales contract; (c) An institution organized and existing under the Farm Credit Act of 1971 (12 U.S.C. 2001 et seq.); and (d) Other persons or entities as defined by rule adopted by the Oregon Business Development Department. [2013 c.742 §2; 2015 c.165 §2] Note: See note under 285A.420. 
+(7) “Lender” means a person or entity authorized to make loans to beginning farmers pursuant to ORS 285A.420 to 285A.435, that is one of the following:
+
+(a) An insured institution, as defined in ORS 706.008, that is authorized to do business in Oregon;
+
+(b) A person selling agricultural land to a beginning farmer pursuant to an owner-financed agreement or sales contract;
+
+(c) An institution organized and existing under the Farm Credit Act of 1971 (12 U.S.C. 2001 et seq.); and
+
+(d) Other persons or entities as defined by rule adopted by the Oregon Business Development Department. [2013 c.742 §2; 2015 c.165 §2]
+
+Note: See note under 285A.420.
 
 ## Provenance & change history
 

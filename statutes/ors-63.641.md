@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,25 @@ ORS 63.641 — Known claims against dissolved limited liability company. Chapter
 
 ## Full text
 
-63.641 Known claims against dissolved limited liability company.
+63.641 Known claims against dissolved limited liability company. (1) A dissolved limited liability company may dispose of the known claims against it by the procedure described in this section.
 
-(1) A dissolved limited liability company may dispose of the known claims against it by the procedure described in this section.
+(2) The dissolved limited liability company shall notify its known claimants in writing of the dissolution at any time after the dissolution. The written notice must:
 
-(2) The dissolved limited liability company shall notify its known claimants in writing of the dissolution at any time after the dissolution. The written notice must: (a) Describe information that must be included in a claim; (b) Provide a mailing address where a claim may be sent; (c) State the deadline, which may not be fewer than 120 days from the effective date of the written notice, by which the dissolved limited liability company must receive the claim; and (d) State that the claim will be barred if not received by the deadline.
+(a) Describe information that must be included in a claim;
 
-(3) A claim against the dissolved limited liability company is barred: (a) If a claimant who is given written notice under subsection
+(b) Provide a mailing address where a claim may be sent;
 
-(2) of this section does not deliver the claim to the dissolved limited liability company by the deadline; or (b) If a claimant whose claim was rejected by the dissolved limited liability company does not commence a proceeding to enforce the claim within 90 days from the effective date of the rejection notice.
+(c) State the deadline, which may not be fewer than 120 days from the effective date of the written notice, by which the dissolved limited liability company must receive the claim; and
 
-(4) For purposes of this section, “claim” does not include a contingent liability or a claim based on an event occurring after the effective date of dissolution. [1993 c.173 §56] 
+(d) State that the claim will be barred if not received by the deadline.
+
+(3) A claim against the dissolved limited liability company is barred:
+
+(a) If a claimant who is given written notice under subsection (2) of this section does not deliver the claim to the dissolved limited liability company by the deadline; or
+
+(b) If a claimant whose claim was rejected by the dissolved limited liability company does not commence a proceeding to enforce the claim within 90 days from the effective date of the rejection notice.
+
+(4) For purposes of this section, “claim” does not include a contingent liability or a claim based on an event occurring after the effective date of dissolution. [1993 c.173 §56]
 
 ## Provenance & change history
 

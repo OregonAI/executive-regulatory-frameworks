@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -73,13 +73,15 @@ ORS 468A.155 — Rules authorizing regional permit programs. Chapter 468A (Chapt
 
 ## Full text
 
-468A.155 Rules authorizing regional permit programs.
+468A.155 Rules authorizing regional permit programs. (1) The Environmental Quality Commission by rule may authorize regional authorities to issue permits for air contamination sources within their areas of jurisdiction.
 
-(1) The Environmental Quality Commission by rule may authorize regional authorities to issue permits for air contamination sources within their areas of jurisdiction.
+(2) Permit programs established by regional authorities pursuant to subsection (1) of this section shall:
 
-(2) Permit programs established by regional authorities pursuant to subsection
+(a) Conform to the requirements of ORS 468.065, 468A.040, 468A.045 and 468A.300 to 468A.320;
 
-(1) of this section shall: (a) Conform to the requirements of ORS 468.065, 468A.040, 468A.045 and 468A.300 to 468A.320; (b) Be subject to review and approval by the commission; and (c) If the permit program is a Title V program, include a provision to transfer a portion of the permit fees imposed for the program to the Department of Environmental Quality, sufficient to pay the expenses of the department incurred in including the regional program in the state program and for the department’s oversight of the regional program. [Formerly 449.883 and then 468.555; 1993 c.790 §5] 
+(b) Be subject to review and approval by the commission; and
+
+(c) If the permit program is a Title V program, include a provision to transfer a portion of the permit fees imposed for the program to the Department of Environmental Quality, sufficient to pay the expenses of the department incurred in including the regional program in the state program and for the department’s oversight of the regional program. [Formerly 449.883 and then 468.555; 1993 c.790 §5]
 
 ## Provenance & change history
 

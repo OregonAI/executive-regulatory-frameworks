@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 646A.414 — Limitations on actions against dealers. Chapter 646A (Chapter 6
 
 ## Full text
 
-646A.414 Limitations on actions against dealers.
+646A.414 Limitations on actions against dealers. (1) Except as provided in ORS 646A.405, nothing in ORS 646A.400 to 646A.418 creates a cause of action by a consumer against a vehicle dealer.
 
-(1) Except as provided in ORS 646A.405, nothing in ORS 646A.400 to 646A.418 creates a cause of action by a consumer against a vehicle dealer.
-
-(2) A manufacturer may not join a dealer as a party in a proceeding brought under ORS 646A.400 to 646A.418, nor may the manufacturer try to collect from a dealer damages assessed against the manufacturer in a proceeding brought under ORS 646A.400 to 646A.418. [Formerly 646.361; 2009 c.448 §7] 
+(2) A manufacturer may not join a dealer as a party in a proceeding brought under ORS 646A.400 to 646A.418, nor may the manufacturer try to collect from a dealer damages assessed against the manufacturer in a proceeding brought under ORS 646A.400 to 646A.418. [Formerly 646.361; 2009 c.448 §7]
 
 ## Provenance & change history
 

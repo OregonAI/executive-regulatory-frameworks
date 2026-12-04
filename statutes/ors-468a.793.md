@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 468A.793 — Goal to reduce excess lifetime risk of cancer due to exposure t
 
 ## Full text
 
-468A.793 Goal to reduce excess lifetime risk of cancer due to exposure to diesel engine emissions. The Environmental Quality Commission shall establish a goal to reduce excess lifetime risk of cancer due to exposure to diesel engine emissions to no more than one case per million individuals by 2017. In setting the goal, the commission shall include a target to substantially reduce the risk to school children from diesel engine emissions produced by Oregon school buses by the end of 2013. The Department of Environmental Quality is directed to track and report to the Legislative Assembly on the progress in meeting this goal. [2007 c.855 §2] 
+468A.793 Goal to reduce excess lifetime risk of cancer due to exposure to diesel engine emissions. The Environmental Quality Commission shall establish a goal to reduce excess lifetime risk of cancer due to exposure to diesel engine emissions to no more than one case per million individuals by 2017. In setting the goal, the commission shall include a target to substantially reduce the risk to school children from diesel engine emissions produced by Oregon school buses by the end of 2013. The Department of Environmental Quality is directed to track and report to the Legislative Assembly on the progress in meeting this goal. [2007 c.855 §2]
 
 ## Provenance & change history
 

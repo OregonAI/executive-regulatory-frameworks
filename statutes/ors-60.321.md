@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 60.321 — Resignation of directors. Chapter 60 (Private Corporations), 2025
 
 ## Full text
 
-60.321 Resignation of directors.
-
-(1) A director may resign at any time by delivering written notice to the board of directors, the board’s chairperson or the corporation.
+60.321 Resignation of directors. (1) A director may resign at any time by delivering written notice to the board of directors, the board’s chairperson or the corporation.
 
 (2) A resignation is effective when the notice is effective under ORS 60.034 unless the notice specifies a later effective date.
 
-(3) Once delivered, a notice of resignation is irrevocable unless the board of directors permits the revocation. [1987 c.52 §74; 2017 c.55 §12] 
+(3) Once delivered, a notice of resignation is irrevocable unless the board of directors permits the revocation. [1987 c.52 §74; 2017 c.55 §12]
 
 ## Provenance & change history
 

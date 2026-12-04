@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 94.671 — Application of ORS 94.670 (5). Chapter 94 (Real Property Developm
 
 ## Full text
 
-94.671 Application of ORS 94.670 (5). The requirements of ORS 94.670
-
-(5) first apply:
+94.671 Application of ORS 94.670 (5). The requirements of ORS 94.670 (5) first apply:
 
 (1) Commencing with the fiscal year following the turnover meeting required by ORS 94.616 for the association of a planned community created under ORS 94.550 to 94.783.
 
-(2) Commencing with the fiscal year following the year in which owners assume responsibility for administration of a planned community described in ORS 94.574. [2003 c.803 §24; 2009 c.641 §38; 2015 c.27 §8; 2017 c.423 §14] 
+(2) Commencing with the fiscal year following the year in which owners assume responsibility for administration of a planned community described in ORS 94.574. [2003 c.803 §24; 2009 c.641 §38; 2015 c.27 §8; 2017 c.423 §14]
 
 ## Provenance & change history
 

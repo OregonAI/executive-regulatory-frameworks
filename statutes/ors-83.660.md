@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 83.660 — Acceleration provision. Chapter 83 (Retail Installment Contracts)
 
 ## Full text
 
-83.660 Acceleration provision. No provision in a retail installment contract by which, in the absence of the buyer’s default, the holder may, arbitrarily and without reasonable cause, accelerate the maturity of any part or all of the time balance is enforceable. This section does not prohibit provisions in a retail installment contract accelerating any part or all of the time balance in the event of sale or transfer, or removal outside the state of the motor vehicle covered by the contract. [1957 c.625 §13] 
+83.660 Acceleration provision. No provision in a retail installment contract by which, in the absence of the buyer’s default, the holder may, arbitrarily and without reasonable cause, accelerate the maturity of any part or all of the time balance is enforceable. This section does not prohibit provisions in a retail installment contract accelerating any part or all of the time balance in the event of sale or transfer, or removal outside the state of the motor vehicle covered by the contract. [1957 c.625 §13]
 
 ## Provenance & change history
 

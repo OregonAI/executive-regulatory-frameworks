@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 431A.200 — Proof of licensure. Chapter 431A (Chapter 431A), 2025 Edition.
 
 ## Full text
 
-431A.200 Proof of licensure. A person to which a license or other authorization has been issued under ORS 431A.198 or 431A.220 must post proof of licensure or other authorization in a clear and conspicuous place at the premises for which the license or other authorization has been issued. [2021 c.586 §6] 
+431A.200 Proof of licensure. A person to which a license or other authorization has been issued under ORS 431A.198 or 431A.220 must post proof of licensure or other authorization in a clear and conspicuous place at the premises for which the license or other authorization has been issued. [2021 c.586 §6]
 
 ## Provenance & change history
 

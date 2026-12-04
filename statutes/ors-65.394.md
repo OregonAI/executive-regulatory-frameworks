@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 65.394 — Mandatory indemnification. Chapter 65 (Nonprofit Corporations), 2
 
 ## Full text
 
-65.394 Mandatory indemnification. Unless limited by its articles of incorporation, a corporation shall indemnify a director who was wholly successful, on the merits or otherwise, in the defense of any proceeding to which the director was a party because of being a director of the corporation, against reasonable expenses actually incurred by the director in connection with the proceeding. [1989 c.1010 §100; 2005 c.22 §46] 
+65.394 Mandatory indemnification. Unless limited by its articles of incorporation, a corporation shall indemnify a director who was wholly successful, on the merits or otherwise, in the defense of any proceeding to which the director was a party because of being a director of the corporation, against reasonable expenses actually incurred by the director in connection with the proceeding. [1989 c.1010 §100; 2005 c.22 §46]
 
 ## Provenance & change history
 

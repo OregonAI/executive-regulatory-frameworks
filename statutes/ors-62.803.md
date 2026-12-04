@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,13 +50,29 @@ ORS 62.803 — Definitions for ORS 62.800 to 62.815. Chapter 62 (Cooperatives), 
 
 62.803 Definitions for ORS 62.800 to 62.815. As used in ORS 62.800 to 62.815, unless the context requires otherwise:
 
-(1) “Lienholder” means the holder of a manufactured dwelling lien: (a) That is recorded in the deed records of the county in which the manufactured dwelling is located; (b) That is perfected with the Department of Consumer and Business Services pursuant to ORS 446.611; or (c) Of which a manufactured dwelling park nonprofit cooperative has actual knowledge.
+(1) “Lienholder” means the holder of a manufactured dwelling lien:
 
-(2) “Manufactured dwelling” means: (a) A manufactured dwelling, as defined in ORS 446.003; or (b) A prefabricated structure, as defined in ORS 455.010, that is relocatable, more than eight and one-half feet wide and designed for use as a single-family dwelling.
+(a) That is recorded in the deed records of the county in which the manufactured dwelling is located;
+
+(b) That is perfected with the Department of Consumer and Business Services pursuant to ORS 446.611; or
+
+(c) Of which a manufactured dwelling park nonprofit cooperative has actual knowledge.
+
+(2) “Manufactured dwelling” means:
+
+(a) A manufactured dwelling, as defined in ORS 446.003; or
+
+(b) A prefabricated structure, as defined in ORS 455.010, that is relocatable, more than eight and one-half feet wide and designed for use as a single-family dwelling.
 
 (3) “Manufactured dwelling park” has the meaning given that term in ORS 446.003.
 
-(4) “Manufactured dwelling park nonprofit cooperative” means a cooperative corporation that: (a) Is organized to acquire or develop, and to own, an interest in one or more manufactured dwelling parks that are primarily used for the siting of manufactured dwellings owned and occupied by members of the cooperative; (b) Limits the use of all income and earnings to use by the cooperative and not for the benefit or profit of any individual; and (c) Elects to be governed by ORS 62.800 to 62.815. [2007 c.607 §3; 2009 c.609 §4; 2022 c.54 §10] 
+(4) “Manufactured dwelling park nonprofit cooperative” means a cooperative corporation that:
+
+(a) Is organized to acquire or develop, and to own, an interest in one or more manufactured dwelling parks that are primarily used for the siting of manufactured dwellings owned and occupied by members of the cooperative;
+
+(b) Limits the use of all income and earnings to use by the cooperative and not for the benefit or profit of any individual; and
+
+(c) Elects to be governed by ORS 62.800 to 62.815. [2007 c.607 §3; 2009 c.609 §4; 2022 c.54 §10]
 
 ## Provenance & change history
 

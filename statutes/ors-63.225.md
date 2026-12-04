@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 63.225 — Right to distribution. Chapter 63 (Limited Liability Companies), 
 
 ## Full text
 
-63.225 Right to distribution. When a member becomes entitled to receive a distribution, the member has the status of and is entitled to all remedies available to a creditor of the limited liability company with respect to the distribution. [1993 c.173 §45] 
+63.225 Right to distribution. When a member becomes entitled to receive a distribution, the member has the status of and is entitled to all remedies available to a creditor of the limited liability company with respect to the distribution. [1993 c.173 §45]
 
 ## Provenance & change history
 

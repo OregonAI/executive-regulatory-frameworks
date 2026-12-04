@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 52.765 — Verification and prosecution of claim. Chapter 52 (Civil Actions;
 
 ## Full text
 
-52.765 Verification and prosecution of claim. All claims shall be verified by the real party in interest, the agent or assignee of the party. Any claim may be filed and prosecuted in the small claims department by such agent or the assignee of the cause of action upon which recovery is sought. [Formerly 55.040] 
+52.765 Verification and prosecution of claim. All claims shall be verified by the real party in interest, the agent or assignee of the party. Any claim may be filed and prosecuted in the small claims department by such agent or the assignee of the cause of action upon which recovery is sought. [Formerly 55.040]
 
 ## Provenance & change history
 

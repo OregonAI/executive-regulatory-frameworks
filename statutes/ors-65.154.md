@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 65.154 — Member’s liability for dues, assessments and fees. Chapter 65 (
 
 ## Full text
 
-65.154 Member’s liability for dues, assessments and fees. A member may become liable to a corporation for dues, assessments or fees. A provision of the articles of incorporation or bylaws or a resolution the board of directors adopts to authorize or impose dues, assessments or fees does not, of itself, create liability to pay the obligation, but nonpayment may constitute grounds for expelling or suspending the member or suspending or terminating the membership without a hearing. [1989 c.1010 §45; 2019 c.174 §33] 
+65.154 Member’s liability for dues, assessments and fees. A member may become liable to a corporation for dues, assessments or fees. A provision of the articles of incorporation or bylaws or a resolution the board of directors adopts to authorize or impose dues, assessments or fees does not, of itself, create liability to pay the obligation, but nonpayment may constitute grounds for expelling or suspending the member or suspending or terminating the membership without a hearing. [1989 c.1010 §45; 2019 c.174 §33]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 67.024 — Appeal from actions of Secretary of State. Chapter 67 (Partnershi
 
 ## Full text
 
-67.024 Appeal from actions of Secretary of State.
+67.024 Appeal from actions of Secretary of State. (1) If the Secretary of State refuses to file a document delivered to the office of the Secretary of State for filing, the limited liability partnership or foreign limited liability partnership, in addition to any other legal remedy that may be available, shall have the right to appeal from the order pursuant to ORS chapter 183.
 
-(1) If the Secretary of State refuses to file a document delivered to the office of the Secretary of State for filing, the limited liability partnership or foreign limited liability partnership, in addition to any other legal remedy that may be available, shall have the right to appeal from the order pursuant to ORS chapter 183.
-
-(2) If the Secretary of State revokes the registration of a limited liability partnership or revokes the authorization of a foreign limited liability partnership, the limited liability partnership or foreign limited liability partnership, in addition to any other legal remedy that may be available, shall have the right to appeal from the order pursuant to ORS chapter 183. [Formerly 67.540] 
+(2) If the Secretary of State revokes the registration of a limited liability partnership or revokes the authorization of a foreign limited liability partnership, the limited liability partnership or foreign limited liability partnership, in addition to any other legal remedy that may be available, shall have the right to appeal from the order pursuant to ORS chapter 183. [Formerly 67.540]
 
 ## Provenance & change history
 

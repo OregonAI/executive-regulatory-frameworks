@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,19 +49,31 @@ ORS 25.333 — Contesting medical support notice. Chapter 25 (Child Support Serv
 
 ## Full text
 
-25.333 Contesting medical support notice. (1)(a) When the enforcing agency issues a medical support notice under ORS 25.325, the enforcing agency shall notify the parties: (A) That the notice has been served to the providing party’s employer; and (B) Of the providing party’s rights and duties under the notice. (b) The enforcing agency shall provide the notice required under this subsection by regular first class mail or, if authorized by the recipient, electronic mail or other electronic delivery method described by the administrator by rule.
+25.333 Contesting medical support notice. (1)(a) When the enforcing agency issues a medical support notice under ORS 25.325, the enforcing agency shall notify the parties:
+
+(A) That the notice has been served to the providing party’s employer; and
+
+(B) Of the providing party’s rights and duties under the notice.
+
+(b) The enforcing agency shall provide the notice required under this subsection by regular first class mail or, if authorized by the recipient, electronic mail or other electronic delivery method described by the administrator by rule.
 
 (2) A providing party may contest a medical support notice within 30 days after the date the premium is first withheld pursuant to the notice or, if the health benefit plan is provided at no cost to the providing party, the date the first premium is paid by the employer.
 
-(3) The only basis for contesting a medical support notice is a mistake of fact. A “mistake of fact” means any of the following: (a) No order to provide health care coverage under a health benefit plan has been issued in regard to the providing party’s child; (b) The amount to be withheld for premiums is greater than is permissible under ORS 25.331; (c) The alleged providing party is not the party from whom health care coverage is required; or (d) The providing party’s income is equal to or less than Oregon minimum wage for full-time employment.
+(3) The only basis for contesting a medical support notice is a mistake of fact. A “mistake of fact” means any of the following:
+
+(a) No order to provide health care coverage under a health benefit plan has been issued in regard to the providing party’s child;
+
+(b) The amount to be withheld for premiums is greater than is permissible under ORS 25.331;
+
+(c) The alleged providing party is not the party from whom health care coverage is required; or
+
+(d) The providing party’s income is equal to or less than Oregon minimum wage for full-time employment.
 
 (4) The providing party may contest the medical support notice by requesting an administrative review. After receiving a request for review and within 45 days after the date the premium is first withheld pursuant to the medical support notice, the enforcing agency shall determine, based on an evaluation of the facts, whether the withholding for premiums may continue. The enforcing agency shall inform the parties of the determination in writing and include information regarding the right to appeal the determination.
 
-(5) Any appeal of the enforcing agency’s determination under subsection
+(5) Any appeal of the enforcing agency’s determination under subsection (4) of this section is to the circuit court for a hearing under ORS 183.484.
 
-(4) of this section is to the circuit court for a hearing under ORS 183.484.
-
-(6) The initiation of proceedings to contest a medical support notice or an appeal of the enforcing agency’s determination under this section does not stay the withholding of premiums. [2003 c.637 §8; 2007 c.878 §11; 2009 c.351 §10; 2011 c.318 §9; 2025 c.99 §26] 
+(6) The initiation of proceedings to contest a medical support notice or an appeal of the enforcing agency’s determination under this section does not stay the withholding of premiums. [2003 c.637 §8; 2007 c.878 §11; 2009 c.351 §10; 2011 c.318 §9; 2025 c.99 §26]
 
 ## Provenance & change history
 

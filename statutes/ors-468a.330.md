@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,41 @@ ORS 468A.330 — Small Business Stationary Source Technical and Environmental Co
 
 ## Full text
 
-468A.330 Small Business Stationary Source Technical and Environmental Compliance Assistance Program.
+468A.330 Small Business Stationary Source Technical and Environmental Compliance Assistance Program. (1) Because of the extraordinary effect that the federal operating permit program may have on small business, there is hereby established within the Department of Environmental Quality a Small Business Stationary Source Technical and Environmental Compliance Assistance Program in accordance with section 507 of the Clean Air Act. This program shall include each element specified in section 507(a) of the Clean Air Act.
 
-(1) Because of the extraordinary effect that the federal operating permit program may have on small business, there is hereby established within the Department of Environmental Quality a Small Business Stationary Source Technical and Environmental Compliance Assistance Program in accordance with section 507 of the Clean Air Act. This program shall include each element specified in section 507(a) of the Clean Air Act.
+(2) A Compliance Advisory Panel is established to:
 
-(2) A Compliance Advisory Panel is established to: (a) Advise the department on the effectiveness of the Small Business Stationary Source Technical and Environmental Compliance Assistance Program; (b) Report to the Administrator of the United States Environmental Protection Agency as required by federal law; (c) Review the information to be issued by the program for small businesses to assure the information is understandable by a layperson; and (d) Perform any other function required by the Clean Air Act.
+(a) Advise the department on the effectiveness of the Small Business Stationary Source Technical and Environmental Compliance Assistance Program;
 
-(3) The Compliance Advisory Panel shall consist of not less than seven members: (a) Two members appointed by the Governor, who are not owners, or representatives of owners, of small business stationary sources, to represent the general public; (b) Four members who are owners, or who represent owners, of small business stationary sources as follows: (A) One member appointed by the President of the Senate; (B) One member appointed by the Speaker of the House; (C) One member appointed by the Senate Minority Leader; and (D) One member appointed by the House Minority Leader; and (c) One member appointed by the Director of the Department of Environmental Quality. (4)(a) On-site technical assistance for the development and implementation of the Small Business Stationary Source Technical and Environmental Compliance Assistance Program shall not result in inspections or enforcement actions, except that the department may initiate compliance and enforcement actions immediately if, during onsite technical assistance, there is reasonable cause to believe a clear and immediate danger to the public health and safety or to the environment exists. (b) As used in this subsection: (A) “Clear” means plain, evident, free from doubt. (B) “Immediate danger” means a situation in which there is substantial likelihood that serious harm may be experienced within the time frame necessary for the department to pursue an enforcement action. [1991 c.752 §12]
+(b) Report to the Administrator of the United States Environmental Protection Agency as required by federal law;
+
+(c) Review the information to be issued by the program for small businesses to assure the information is understandable by a layperson; and
+
+(d) Perform any other function required by the Clean Air Act.
+
+(3) The Compliance Advisory Panel shall consist of not less than seven members:
+
+(a) Two members appointed by the Governor, who are not owners, or representatives of owners, of small business stationary sources, to represent the general public;
+
+(b) Four members who are owners, or who represent owners, of small business stationary sources as follows:
+
+(A) One member appointed by the President of the Senate;
+
+(B) One member appointed by the Speaker of the House;
+
+(C) One member appointed by the Senate Minority Leader; and
+
+(D) One member appointed by the House Minority Leader; and
+
+(c) One member appointed by the Director of the Department of Environmental Quality.
+
+(4)(a) On-site technical assistance for the development and implementation of the Small Business Stationary Source Technical and Environmental Compliance Assistance Program shall not result in inspections or enforcement actions, except that the department may initiate compliance and enforcement actions immediately if, during onsite technical assistance, there is reasonable cause to believe a clear and immediate danger to the public health and safety or to the environment exists.
+
+(b) As used in this subsection:
+
+(A) “Clear” means plain, evident, free from doubt.
+
+(B) “Immediate danger” means a situation in which there is substantial likelihood that serious harm may be experienced within the time frame necessary for the department to pursue an enforcement action. [1991 c.752 §12]
 
 ## Provenance & change history
 

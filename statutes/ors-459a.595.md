@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,9 @@ ORS 459A.595 — Use for dust suppression or as herbicide. Chapter 459A (Chapter
 
 (1) Used on property owned by the generator; or
 
-(2) Generated and used on property leased by the generator or used on property immediately adjacent to property owned or leased by the generator with the written approval of the property owner on whose property the oil is to be applied. [Formerly 468.870] Note: See note under 459A.552. 
+(2) Generated and used on property leased by the generator or used on property immediately adjacent to property owned or leased by the generator with the written approval of the property owner on whose property the oil is to be applied. [Formerly 468.870]
+
+Note: See note under 459A.552.
 
 ## Provenance & change history
 

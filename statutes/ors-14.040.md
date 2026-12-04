@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 14.040 — Actions and suits that are to be brought where subject is situate
 
 (4) Suits for the foreclosure of a lien or mortgage upon real property.
 
-(5) Suits for the determination of an adverse claim, estate, or interest in real property, or the specific performance of an agreement in relation thereto. [Amended by 1997 c.249 §12] 
+(5) Suits for the determination of an adverse claim, estate, or interest in real property, or the specific performance of an agreement in relation thereto. [Amended by 1997 c.249 §12]
 
 ## Provenance & change history
 

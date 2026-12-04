@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,11 +49,23 @@ ORS 419C.352 — Grounds for waiving youth under 15 years of age. Chapter 419C (
 
 ## Full text
 
-419C.352 Grounds for waiving youth under 15 years of age.
+419C.352 Grounds for waiving youth under 15 years of age. (1) The juvenile court, after a hearing, except as provided in ORS 419C.364 or 419C.370, may waive a youth under 15 years of age at the time the act was committed to circuit court for prosecution as an adult if:
 
-(1) The juvenile court, after a hearing, except as provided in ORS 419C.364 or 419C.370, may waive a youth under 15 years of age at the time the act was committed to circuit court for prosecution as an adult if: (a) The youth is represented by counsel during the waiver proceedings; (b) The juvenile court makes the findings required under ORS 419C.349 (2); and (c) The youth is alleged to have committed an act or acts that if committed by an adult would constitute one or more of the following crimes: (A) Murder or any aggravated form thereof under ORS 163.095, 163.107 or 163.115; (B) Rape in the first degree under ORS 163.375 (1)(a); (C) Sodomy in the first degree under ORS 163.405 (1)(a); or (D) Unlawful sexual penetration in the first degree under ORS 163.411 (1)(a).
+(a) The youth is represented by counsel during the waiver proceedings;
 
-(2) Notwithstanding ORS 419A.255, the district attorney may provide to the victim, at the request of the victim and pursuant to a protective order, a copy of the court’s written waiver findings and determination, if any, regardless of whether the victim appeared at the hearing or presented information to the court. [1993 c.33 §214; 1993 c.546 §79; 1995 c.422 §78; 2019 c.634 §17; 2019 c.635 §24; 2021 c.474 §8] 
+(b) The juvenile court makes the findings required under ORS 419C.349 (2); and
+
+(c) The youth is alleged to have committed an act or acts that if committed by an adult would constitute one or more of the following crimes:
+
+(A) Murder or any aggravated form thereof under ORS 163.095, 163.107 or 163.115;
+
+(B) Rape in the first degree under ORS 163.375 (1)(a);
+
+(C) Sodomy in the first degree under ORS 163.405 (1)(a); or
+
+(D) Unlawful sexual penetration in the first degree under ORS 163.411 (1)(a).
+
+(2) Notwithstanding ORS 419A.255, the district attorney may provide to the victim, at the request of the victim and pursuant to a protective order, a copy of the court’s written waiver findings and determination, if any, regardless of whether the victim appeared at the hearing or presented information to the court. [1993 c.33 §214; 1993 c.546 §79; 1995 c.422 §78; 2019 c.634 §17; 2019 c.635 §24; 2021 c.474 §8]
 
 ## Provenance & change history
 

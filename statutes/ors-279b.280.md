@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 279B.280 — Use of recycled products when economically feasible. Chapter 27
 
 ## Full text
 
-279B.280 Use of recycled products when economically feasible. The Oregon Department of Administrative Services shall review and work with state agencies to develop procurement specifications that encourage the use of recycled products whenever economically feasible, if the quality of a recycled product is functionally equal to the same product manufactured with virgin resources, including but not limited to recycled paper, recycled oil and recycled PETE products. Except for specifications that have been established to preserve the public health and safety, all procurement specifications shall be established in a manner that encourages the procurement of recycled products. [2003 c.794 §81] 
+279B.280 Use of recycled products when economically feasible. The Oregon Department of Administrative Services shall review and work with state agencies to develop procurement specifications that encourage the use of recycled products whenever economically feasible, if the quality of a recycled product is functionally equal to the same product manufactured with virgin resources, including but not limited to recycled paper, recycled oil and recycled PETE products. Except for specifications that have been established to preserve the public health and safety, all procurement specifications shall be established in a manner that encourages the procurement of recycled products. [2003 c.794 §81]
 
 ## Provenance & change history
 

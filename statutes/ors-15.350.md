@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 15.350 — Choice of law made by parties. Chapter 15 (Choice of Laws), 2025 
 
 ## Full text
 
-15.350 Choice of law made by parties.
-
-(1) Except as specifically provided by ORS 15.320, 15.325, 15.330, 15.335 or 15.355, the contractual rights and duties of the parties are governed by the law or laws that the parties have chosen. The choice of law may extend to the entire contract or to part of a contract.
+15.350 Choice of law made by parties. (1) Except as specifically provided by ORS 15.320, 15.325, 15.330, 15.335 or 15.355, the contractual rights and duties of the parties are governed by the law or laws that the parties have chosen. The choice of law may extend to the entire contract or to part of a contract.
 
 (2) The choice of law must be express or clearly demonstrated from the terms of the contract. In a standard-form contract drafted primarily by only one of the parties, any choice of law must be express and conspicuous.
 
 (3) The choice of law may be made or modified after the parties enter into the contract. Any choice of law made or modified after the parties enter into the contract must be by express agreement.
 
-(4) Unless the parties provide otherwise, a choice of law or modification of that choice operates retrospectively to the time the parties entered into the contract. Retrospective operation under the provisions of this subsection may not prejudice the rights of third parties. [Formerly 81.120] 
+(4) Unless the parties provide otherwise, a choice of law or modification of that choice operates retrospectively to the time the parties entered into the contract. Retrospective operation under the provisions of this subsection may not prejudice the rights of third parties. [Formerly 81.120]
 
 ## Provenance & change history
 

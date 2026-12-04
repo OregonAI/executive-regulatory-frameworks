@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475C.910 — Applicability of ORS 475C.770 to 475C.919 to criminal causes of
 
 ## Full text
 
-475C.910 Applicability of ORS 475C.770 to 475C.919 to criminal causes of action. The provisions of ORS 475C.770 to 475C.919 do not protect a person from a criminal cause of action based on possession, delivery or manufacture of marijuana that is not described in ORS 475C.770 to 475C.919. [Formerly 475B.943] 
+475C.910 Applicability of ORS 475C.770 to 475C.919 to criminal causes of action. The provisions of ORS 475C.770 to 475C.919 do not protect a person from a criminal cause of action based on possession, delivery or manufacture of marijuana that is not described in ORS 475C.770 to 475C.919. [Formerly 475B.943]
 
 ## Provenance & change history
 

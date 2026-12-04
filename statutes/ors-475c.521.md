@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,11 +49,23 @@ ORS 475C.521 — Governor agreements with Indian tribes; requirements. Chapter 4
 
 ## Full text
 
-475C.521 Governor agreements with Indian tribes; requirements.
+475C.521 Governor agreements with Indian tribes; requirements. (1) The Governor, or the Governor’s designee, may enter into an agreement with the governing body of a federally recognized Indian tribe located in this state for the purpose of cross-jurisdictional coordination and enforcement of marijuana-related businesses licensed to conduct business on tribal trust land by the governing body of the federally recognized Indian tribe.
 
-(1) The Governor, or the Governor’s designee, may enter into an agreement with the governing body of a federally recognized Indian tribe located in this state for the purpose of cross-jurisdictional coordination and enforcement of marijuana-related businesses licensed to conduct business on tribal trust land by the governing body of the federally recognized Indian tribe.
+(2) An agreement entered into under this section:
 
-(2) An agreement entered into under this section: (a) May provide for the cross-jurisdictional coordination and enforcement of marijuana producers, marijuana processors, marijuana wholesalers, marijuana retailers and marijuana testing laboratories licensed by the governing body of the federally recognized Indian tribe. (b) May require the governing body of the federally recognized Indian tribe to establish the same or similar requirements on marijuana producers, marijuana processors, marijuana wholesalers, marijuana retailers and marijuana testing laboratories that are consistent with the policies set forth in: (A) ORS 475C.005 to 475C.525; (B) ORS 475C.540 to 475C.586; and (C) ORS 475C.600 to 475C.648. (c) Must ensure enforceable public health and safety standards and include a system to regulate and track the purchase, sale, production, processing, transportation and delivery of marijuana items for marijuana producers, marijuana processors, marijuana wholesalers, marijuana retailers and marijuana testing laboratories that are licensed by the governing body of the federally recognized Indian tribe. (d) May authorize an agency of this state to assist in the implementation and enforcement of the terms of the agreement. [Formerly 475B.543] 
+(a) May provide for the cross-jurisdictional coordination and enforcement of marijuana producers, marijuana processors, marijuana wholesalers, marijuana retailers and marijuana testing laboratories licensed by the governing body of the federally recognized Indian tribe.
+
+(b) May require the governing body of the federally recognized Indian tribe to establish the same or similar requirements on marijuana producers, marijuana processors, marijuana wholesalers, marijuana retailers and marijuana testing laboratories that are consistent with the policies set forth in:
+
+(A) ORS 475C.005 to 475C.525;
+
+(B) ORS 475C.540 to 475C.586; and
+
+(C) ORS 475C.600 to 475C.648.
+
+(c) Must ensure enforceable public health and safety standards and include a system to regulate and track the purchase, sale, production, processing, transportation and delivery of marijuana items for marijuana producers, marijuana processors, marijuana wholesalers, marijuana retailers and marijuana testing laboratories that are licensed by the governing body of the federally recognized Indian tribe.
+
+(d) May authorize an agency of this state to assist in the implementation and enforcement of the terms of the agreement. [Formerly 475B.543]
 
 ## Provenance & change history
 

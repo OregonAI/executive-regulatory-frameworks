@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,15 +53,33 @@ ORS 468B.166 — Technical advisory committee; duties; membership. Chapter 468B 
 
 ## Full text
 
-468B.166 Technical advisory committee; duties; membership.
+468B.166 Technical advisory committee; duties; membership. (1) The Department of Environmental Quality shall appoint a nine-member technical advisory committee to develop criteria and a method for the Environmental Quality Commission to apply in adopting by rule maximum measurable levels of contaminants in ground water. The technical advisory committee shall recommend criteria and a method for the development of standards that are protective of public health and the environment. If a federal standard exists, the method shall provide that the Environmental Quality Commission shall first consider the federal standard, and if the Environmental Quality Commission does not adopt the federal standard, the method shall require the Environmental Quality Commission to give a scientifically valid reason for not concurring with the federal standard. As used in this subsection, “federal standard” means a maximum contaminant level, a national primary drinking water regulation or an interim drinking water regulation adopted by the Administrator of the U.S. Environmental Protection Agency pursuant to the federal Safe Drinking Water Act, as amended, 42 U.S.C. 300g-1.
 
-(1) The Department of Environmental Quality shall appoint a nine-member technical advisory committee to develop criteria and a method for the Environmental Quality Commission to apply in adopting by rule maximum measurable levels of contaminants in ground water. The technical advisory committee shall recommend criteria and a method for the development of standards that are protective of public health and the environment. If a federal standard exists, the method shall provide that the Environmental Quality Commission shall first consider the federal standard, and if the Environmental Quality Commission does not adopt the federal standard, the method shall require the Environmental Quality Commission to give a scientifically valid reason for not concurring with the federal standard. As used in this subsection, “federal standard” means a maximum contaminant level, a national primary drinking water regulation or an interim drinking water regulation adopted by the Administrator of the U.S. Environmental Protection Agency pursuant to the federal Safe Drinking Water Act, as amended, 42 U.S.C. 300g-1.
+(2) The technical advisory committee appointed under subsection (1) of this section shall be comprised of:
 
-(2) The technical advisory committee appointed under subsection
+(a) A toxicologist;
 
-(1) of this section shall be comprised of: (a) A toxicologist; (b) A health professional; (c) A water purveyor; (d) A biologist; and (e) Technically capable members of the public representing the following groups: (A) Citizens; (B) Local governments; (C) Environmental organizations; (D) Industrial organizations; and (E) Agricultural organizations.
+(b) A health professional;
 
-(3) The technical advisory committee may appoint individuals or committees to assist in development of the criteria and maximum measurable levels of contaminants in ground water. An individual or committee appointed by the committee under this subsection shall serve in an advisory capacity only. [Formerly 536.137] Note: See note under 468B.150. 
+(c) A water purveyor;
+
+(d) A biologist; and
+
+(e) Technically capable members of the public representing the following groups:
+
+(A) Citizens;
+
+(B) Local governments;
+
+(C) Environmental organizations;
+
+(D) Industrial organizations; and
+
+(E) Agricultural organizations.
+
+(3) The technical advisory committee may appoint individuals or committees to assist in development of the criteria and maximum measurable levels of contaminants in ground water. An individual or committee appointed by the committee under this subsection shall serve in an advisory capacity only. [Formerly 536.137]
+
+Note: See note under 468B.150.
 
 ## Provenance & change history
 

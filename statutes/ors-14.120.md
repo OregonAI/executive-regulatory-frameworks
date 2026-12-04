@@ -23,7 +23,7 @@ enacted: 1963
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 14.120 — Time of motion; to what county changed; number of changes. Chapte
 
 ## Full text
 
-14.120 Time of motion; to what county changed; number of changes. The motion for a change of the place of trial may be made and allowed any time after the commencement of the action or suit and before the beginning of trial, except that, if the change sought is pursuant to the provisions of ORS 14.110 (1)(a), the motion must be made before filing of the answer. If the motion is allowed, the change shall be made to the county where the action or suit ought to have been commenced, if it is for the cause mentioned in ORS 14.110 (1)(a), and in other cases to the most convenient county where the cause assigned as the reason for the change does not exist. Neither party shall be entitled to more than one change of the place of trial, except for causes not in existence when the first change was allowed. [Amended by 1963 c.339 §1] 
+14.120 Time of motion; to what county changed; number of changes. The motion for a change of the place of trial may be made and allowed any time after the commencement of the action or suit and before the beginning of trial, except that, if the change sought is pursuant to the provisions of ORS 14.110 (1)(a), the motion must be made before filing of the answer. If the motion is allowed, the change shall be made to the county where the action or suit ought to have been commenced, if it is for the cause mentioned in ORS 14.110 (1)(a), and in other cases to the most convenient county where the cause assigned as the reason for the change does not exist. Neither party shall be entitled to more than one change of the place of trial, except for causes not in existence when the first change was allowed. [Amended by 1963 c.339 §1]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 659A.096 — Denial of leave, retaliation and discrimination prohibited. Cha
 
 (1) Deny military family leave to an employee who is entitled to such leave under ORS 659A.090 to 659A.099; or
 
-(2) Retaliate or in any way discriminate against an individual with respect to hire or tenure or any other term or condition of employment because the individual has inquired about the provisions of ORS 659A.090 to 659A.099, submitted a request for military family leave or invoked any provision of ORS 659A.090 to 659A.099. [2009 c.559 §5] 
+(2) Retaliate or in any way discriminate against an individual with respect to hire or tenure or any other term or condition of employment because the individual has inquired about the provisions of ORS 659A.090 to 659A.099, submitted a request for military family leave or invoked any provision of ORS 659A.090 to 659A.099. [2009 c.559 §5]
 
 ## Provenance & change history
 

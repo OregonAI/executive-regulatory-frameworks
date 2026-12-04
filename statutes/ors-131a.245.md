@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 131A.245 — Hearing on objections to affidavit. Chapter 131A (Civil Forfeit
 
 ## Full text
 
-131A.245 Hearing on objections to affidavit.
+131A.245 Hearing on objections to affidavit. (1) If a forfeiting agency files objections under ORS 131A.240, the court shall determine from the affidavits whether there is a genuine issue of material fact with respect to the assertions of the financial institution, transferor, conveyor or successor in interest.
 
-(1) If a forfeiting agency files objections under ORS 131A.240, the court shall determine from the affidavits whether there is a genuine issue of material fact with respect to the assertions of the financial institution, transferor, conveyor or successor in interest.
+(2) If the court determines that there is no genuine issue of material fact as to the truth of the assertions in an affidavit filed under ORS 131A.240 (2):
 
-(2) If the court determines that there is no genuine issue of material fact as to the truth of the assertions in an affidavit filed under ORS 131A.240 (2): (a) The interest of the financial institution, transferor, conveyor or successor in interest shall be conclusively established for all purposes under this chapter; (b) A transferor, conveyor or successor in interest shall be considered a financial institution for all purposes under this chapter; and (c) The court shall order the forfeiting agency to pay the costs and disbursements, as described in ORCP 68 A, and the attorney fees of the prevailing financial institution, transferor, conveyor or successor in interest.
+(a) The interest of the financial institution, transferor, conveyor or successor in interest shall be conclusively established for all purposes under this chapter;
 
-(3) If the court determines that there is a genuine issue of material fact as to the truth of the assertions in an affidavit filed under ORS 131A.240, the financial institution, transferor, conveyor or successor in interest shall, within 15 days, file a responsive pleading as provided by ORS 131A.235. The court may order the financial institution, transferor, conveyor or successor in interest to pay the attorney fees of the forfeiting agency that were incurred in contesting the affidavit of the financial institution, transferor, conveyor or successor in interest if the court determines that the affidavit of the financial institution, transferor, conveyor or successor in interest was frivolous. [2009 c.78 §30] 
+(b) A transferor, conveyor or successor in interest shall be considered a financial institution for all purposes under this chapter; and
+
+(c) The court shall order the forfeiting agency to pay the costs and disbursements, as described in ORCP 68 A, and the attorney fees of the prevailing financial institution, transferor, conveyor or successor in interest.
+
+(3) If the court determines that there is a genuine issue of material fact as to the truth of the assertions in an affidavit filed under ORS 131A.240, the financial institution, transferor, conveyor or successor in interest shall, within 15 days, file a responsive pleading as provided by ORS 131A.235. The court may order the financial institution, transferor, conveyor or successor in interest to pay the attorney fees of the forfeiting agency that were incurred in contesting the affidavit of the financial institution, transferor, conveyor or successor in interest if the court determines that the affidavit of the financial institution, transferor, conveyor or successor in interest was frivolous. [2009 c.78 §30]
 
 ## Provenance & change history
 

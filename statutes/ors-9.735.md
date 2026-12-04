@@ -23,7 +23,7 @@ enacted: 1979
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.735 — Compensation of custodian. Chapter 9 (Oregon State Bar; Attorneys;
 
 ## Full text
 
-9.735 Compensation of custodian. The court shall enter a judgment awarding reasonable compensation and expenses to the Oregon State Bar or an attorney appointed under ORS 9.725 for acting as custodian under ORS 9.705 to 9.757. The judgment shall be against the affected licensee or the estate of the affected licensee. The judgment is a lien upon all nontrust funds, office furnishings, supplies, equipment, library and other personal property used in the law practice of the affected licensee retroactive to the date of filing of the petition for jurisdiction under ORS 9.705 to 9.757. The judgment lien takes priority over all general unsecured creditors, nonpossessory liens and security interests that were unperfected on the date the court assumed jurisdiction, and may be foreclosed as provided in ORS chapter 87. [1979 c.252 §11; 1985 c.512 §9; 1989 c.1052 §20; 2003 c.576 §225; 2013 c.3 §1; 2015 c.6 §11; 2021 c.497 §6; 2023 c.72 §27; 2025 c.32 §54] 
+9.735 Compensation of custodian. The court shall enter a judgment awarding reasonable compensation and expenses to the Oregon State Bar or an attorney appointed under ORS 9.725 for acting as custodian under ORS 9.705 to 9.757. The judgment shall be against the affected licensee or the estate of the affected licensee. The judgment is a lien upon all nontrust funds, office furnishings, supplies, equipment, library and other personal property used in the law practice of the affected licensee retroactive to the date of filing of the petition for jurisdiction under ORS 9.705 to 9.757. The judgment lien takes priority over all general unsecured creditors, nonpossessory liens and security interests that were unperfected on the date the court assumed jurisdiction, and may be foreclosed as provided in ORS chapter 87. [1979 c.252 §11; 1985 c.512 §9; 1989 c.1052 §20; 2003 c.576 §225; 2013 c.3 §1; 2015 c.6 §11; 2021 c.497 §6; 2023 c.72 §27; 2025 c.32 §54]
 
 ## Provenance & change history
 

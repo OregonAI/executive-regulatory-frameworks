@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 97.600 — Descent of plot. Chapter 97 (Rights and Duties Relating to Cemete
 
 ## Full text
 
-97.600 Descent of plot. Upon the death of the owner, unless the owner has disposed of the plot either by specific direction in the will of the owner or by a written declaration filed and recorded in the office of the cemetery authority, if no interment has been made in an interment plot which has been transferred by deed or certificate of ownership to an individual owner or if all remains previously interred are lawfully removed, the plot descends to the heirs at law of the owner, subject to the rights of interment of the decedent and the surviving spouse of the decedent. 
+97.600 Descent of plot. Upon the death of the owner, unless the owner has disposed of the plot either by specific direction in the will of the owner or by a written declaration filed and recorded in the office of the cemetery authority, if no interment has been made in an interment plot which has been transferred by deed or certificate of ownership to an individual owner or if all remains previously interred are lawfully removed, the plot descends to the heirs at law of the owner, subject to the rights of interment of the decedent and the surviving spouse of the decedent.
 
 ## Provenance & change history
 

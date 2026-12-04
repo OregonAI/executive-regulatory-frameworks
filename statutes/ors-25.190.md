@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 25.190 — Continuance of proceedings; certification of matter to court; ser
 
 ## Full text
 
-25.190 Continuance of proceedings; certification of matter to court; service of notice to obligor and obligee.
+25.190 Continuance of proceedings; certification of matter to court; service of notice to obligor and obligee. (1) The examination may be continued for further review of the obligor’s financial circumstances and employment, or the matter may be certified to the court for a contempt hearing on the issue of failure to pay support as ordered. If the examination is to be continued for further review or is to be certified to the court for a contempt hearing, the obligor shall be served at the examination with a notice stating the time, date and place for further examination or hearing before the court. Service may be made by an employee of the Department of Justice or district attorney.
 
-(1) The examination may be continued for further review of the obligor’s financial circumstances and employment, or the matter may be certified to the court for a contempt hearing on the issue of failure to pay support as ordered. If the examination is to be continued for further review or is to be certified to the court for a contempt hearing, the obligor shall be served at the examination with a notice stating the time, date and place for further examination or hearing before the court. Service may be made by an employee of the Department of Justice or district attorney.
-
-(2) Any notice served upon the obligor regarding a continuation of the examination or regarding the certification of the matter to the court for a contempt hearing must also be served upon the obligee by regular first class mail or, if authorized by the obligee, by electronic mail or other electronic delivery method as described by the administrator by rule. [Formerly 23.842; 1989 c.599 §3; 1993 c.596 §6; 2025 c.99 §18] 
+(2) Any notice served upon the obligor regarding a continuation of the examination or regarding the certification of the matter to the court for a contempt hearing must also be served upon the obligee by regular first class mail or, if authorized by the obligee, by electronic mail or other electronic delivery method as described by the administrator by rule. [Formerly 23.842; 1989 c.599 §3; 1993 c.596 §6; 2025 c.99 §18]
 
 ## Provenance & change history
 

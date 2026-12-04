@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 8.720 — Receiving private fee in criminal action; acting as attorney in ci
 
 ## Full text
 
-8.720 Receiving private fee in criminal action; acting as attorney in civil action involving same controversy. A district attorney shall not receive any fee or reward from any private person for services in any criminal action, nor during the pendency of such prosecution can the district attorney act as attorney for either party in any civil action, suit or proceeding involving substantially the same controversy. 
+8.720 Receiving private fee in criminal action; acting as attorney in civil action involving same controversy. A district attorney shall not receive any fee or reward from any private person for services in any criminal action, nor during the pendency of such prosecution can the district attorney act as attorney for either party in any civil action, suit or proceeding involving substantially the same controversy.
 
 ## Provenance & change history
 

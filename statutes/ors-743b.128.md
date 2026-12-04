@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,9 @@ ORS 743B.128 — Exceptions to requirement to actively market all plans. Chapter
 
 (4) A qualified health plan sold only through the health insurance exchange, to an individual or group outside of the exchange; or
 
-(5) A policy of group health insurance that may be delivered or issued for delivery in this state without the approval of the Director of the Department of Consumer and Business Services under ORS 742.003 (1). [2015 c.515 §3] Note: 743B.128 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743B or any series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(5) A policy of group health insurance that may be delivered or issued for delivery in this state without the approval of the Director of the Department of Consumer and Business Services under ORS 742.003 (1). [2015 c.515 §3]
+
+Note: 743B.128 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743B or any series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

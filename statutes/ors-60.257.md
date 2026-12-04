@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 60.257 — Voting agreements. Chapter 60 (Private Corporations), 2025 Editio
 
 ## Full text
 
-60.257 Voting agreements.
+60.257 Voting agreements. (1) Two or more persons may provide for the manner in which they will vote their shares by signing an agreement for that purpose. A voting agreement created under this section is not a voting trust subject to the provisions of ORS 60.254.
 
-(1) Two or more persons may provide for the manner in which they will vote their shares by signing an agreement for that purpose. A voting agreement created under this section is not a voting trust subject to the provisions of ORS 60.254.
+(2) A voting agreement created under this section is specifically enforceable. [1987 c.52 §66]
 
-(2) A voting agreement created under this section is specifically enforceable. [1987 c.52 §66] (Derivative Proceedings) 
+(Derivative Proceedings)
 
 ## Provenance & change history
 

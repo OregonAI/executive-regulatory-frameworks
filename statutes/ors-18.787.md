@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 18.787 — Liability of financial institution. Chapter 18 (Judgments), 2025 
 
 (3) Customary clearing and settlement adjustments made to a debtor’s account that affect the balance in the debtor’s account; and
 
-(4) Any bona fide errors that occur under ORS 18.785 despite reasonable procedures implemented by the financial institution to prevent those errors. [2011 c.733 §5; 2024 c.100 §11] 
+(4) Any bona fide errors that occur under ORS 18.785 despite reasonable procedures implemented by the financial institution to prevent those errors. [2011 c.733 §5; 2024 c.100 §11]
 
 ## Provenance & change history
 

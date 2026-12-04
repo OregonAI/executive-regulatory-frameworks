@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 40.240 — Rule 504-2. Nurse-patient privilege. Chapter 40 (Evidence Code), 
 
 ## Full text
 
-40.240 Rule 504-2. Nurse-patient privilege. A licensed professional nurse shall not, without the consent of a patient who was cared for by such nurse, be examined in a civil action or proceeding, as to any information acquired in caring for the patient, which was necessary to enable the nurse to care for the patient. [1981 c.892 §33b] 
+40.240 Rule 504-2. Nurse-patient privilege. A licensed professional nurse shall not, without the consent of a patient who was cared for by such nurse, be examined in a civil action or proceeding, as to any information acquired in caring for the patient, which was necessary to enable the nurse to care for the patient. [1981 c.892 §33b]
 
 ## Provenance & change history
 

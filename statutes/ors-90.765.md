@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,19 @@ ORS 90.765 — Prohibitions on retaliatory conduct by landlord. Chapter 90 (Resi
 
 ## Full text
 
-90.765 Prohibitions on retaliatory conduct by landlord.
+90.765 Prohibitions on retaliatory conduct by landlord. (1) In addition to the prohibitions of ORS 90.385, a landlord who rents a space for a manufactured dwelling or floating home may not retaliate by increasing rent or decreasing services, by serving a notice to terminate the tenancy or by bringing or threatening to bring an action for possession after:
 
-(1) In addition to the prohibitions of ORS 90.385, a landlord who rents a space for a manufactured dwelling or floating home may not retaliate by increasing rent or decreasing services, by serving a notice to terminate the tenancy or by bringing or threatening to bring an action for possession after: (a) The tenant has expressed an intention to complain to agencies listed in ORS 90.385; (b) The tenant has made any complaint to the landlord which is in good faith; (c) The tenant has filed or expressed intent to file a complaint under ORS 659A.820; or (d) The tenant has performed or expressed intent to perform any other act for the purpose of asserting, protecting or invoking the protection of any right secured to tenants under any federal, state or local law.
+(a) The tenant has expressed an intention to complain to agencies listed in ORS 90.385;
 
-(2) If the landlord acts in violation of subsection
+(b) The tenant has made any complaint to the landlord which is in good faith;
 
-(1) of this section the tenant is entitled to the remedies provided in ORS 90.710
+(c) The tenant has filed or expressed intent to file a complaint under ORS 659A.820; or
 
-(1) and has a defense in any retaliatory action against the tenant for possession. [Formerly 91.870; 1991 c.67 §17; 1993 c.18 §17; 2001 c.621 §84] (Dispute Resolution) 
+(d) The tenant has performed or expressed intent to perform any other act for the purpose of asserting, protecting or invoking the protection of any right secured to tenants under any federal, state or local law.
+
+(2) If the landlord acts in violation of subsection (1) of this section the tenant is entitled to the remedies provided in ORS 90.710 (1) and has a defense in any retaliatory action against the tenant for possession. [Formerly 91.870; 1991 c.67 §17; 1993 c.18 §17; 2001 c.621 §84]
+
+(Dispute Resolution)
 
 ## Provenance & change history
 

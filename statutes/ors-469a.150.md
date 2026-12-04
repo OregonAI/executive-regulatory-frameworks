@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 469A.150 — Multistate electric companies; rules. Chapter 469A (Chapter 469
 
 ## Full text
 
-469A.150 Multistate electric companies; rules. The Public Utility Commission by rule shall establish a process for allocating the use of renewable energy certificates by an electric company that makes sales of electricity to retail customers in more than one state. [2007 c.301 §18] (Compliance Reports) 
+469A.150 Multistate electric companies; rules. The Public Utility Commission by rule shall establish a process for allocating the use of renewable energy certificates by an electric company that makes sales of electricity to retail customers in more than one state. [2007 c.301 §18]
+
+(Compliance Reports)
 
 ## Provenance & change history
 

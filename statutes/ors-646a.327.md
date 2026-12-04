@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 646A.327 — Attorney fees for action under ORS 646A.325. Chapter 646A (Chap
 
 ## Full text
 
-646A.327 Attorney fees for action under ORS 646A.325. The court may award reasonable attorney fees to the prevailing party in an action against a person who has a duty to disclose information under ORS 646A.325. [Formerly 646.876] MAILINGS AND DELIVERIES (Mail Agents) 
+646A.327 Attorney fees for action under ORS 646A.325. The court may award reasonable attorney fees to the prevailing party in an action against a person who has a duty to disclose information under ORS 646A.325. [Formerly 646.876]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,19 @@ ORS 90.230 — Rental agreements for occupancy of recreational vehicle in park; 
 
 ## Full text
 
-90.230 Rental agreements for occupancy of recreational vehicle in park; remedy for noncompliance; exception.
+90.230 Rental agreements for occupancy of recreational vehicle in park; remedy for noncompliance; exception. (1) If a tenancy is for the occupancy of a recreational vehicle in a manufactured dwelling park or mobile home park, as defined in ORS 446.003, or recreational vehicle park, as defined in ORS 197.492, the landlord shall provide a written rental agreement for a month-to-month, week-to-week or fixed-term tenancy. The rental agreement must state:
 
-(1) If a tenancy is for the occupancy of a recreational vehicle in a manufactured dwelling park or mobile home park, as defined in ORS 446.003, or recreational vehicle park, as defined in ORS 197.492, the landlord shall provide a written rental agreement for a month-to-month, week-to-week or fixed-term tenancy. The rental agreement must state: (a) If applicable, that the tenancy may be terminated by the landlord under ORS 90.427 without cause upon 30 or 60 days’ written notice for a month-to-month tenancy or upon 10 days’ written notice for a week-to-week tenancy. (b) That any accessory building or structure paid for or provided by the tenant belongs to the tenant and is subject to a demand by the landlord that the tenant remove the building or structure upon termination of the tenancy. (c) That the tenancy is subject to the requirements of ORS 197.493
+(a) If applicable, that the tenancy may be terminated by the landlord under ORS 90.427 without cause upon 30 or 60 days’ written notice for a month-to-month tenancy or upon 10 days’ written notice for a week-to-week tenancy.
 
-(1) for exemption from placement and occupancy restrictions.
+(b) That any accessory building or structure paid for or provided by the tenant belongs to the tenant and is subject to a demand by the landlord that the tenant remove the building or structure upon termination of the tenancy.
 
-(2) If a tenant described in subsection
+(c) That the tenancy is subject to the requirements of ORS 197.493 (1) for exemption from placement and occupancy restrictions.
 
-(1) of this section moves following termination of the tenancy by the landlord under ORS 90.427, and the landlord failed to provide the required written rental agreement before the beginning of the tenancy, the tenant may recover the tenant’s actual damages or twice the periodic rent, whichever is greater.
+(2) If a tenant described in subsection (1) of this section moves following termination of the tenancy by the landlord under ORS 90.427, and the landlord failed to provide the required written rental agreement before the beginning of the tenancy, the tenant may recover the tenant’s actual damages or twice the periodic rent, whichever is greater.
 
-(3) If the occupancy fails at any time to comply with the requirements of ORS 197.493
+(3) If the occupancy fails at any time to comply with the requirements of ORS 197.493 (1) for exemption from placement and occupancy restrictions, and a state agency or local government requires the tenant to move as a result of the noncompliance, the tenant may recover the tenant’s actual damages or twice the periodic rent, whichever is greater. This subsection does not apply if the noncompliance was caused by the tenant.
 
-(1) for exemption from placement and occupancy restrictions, and a state agency or local government requires the tenant to move as a result of the noncompliance, the tenant may recover the tenant’s actual damages or twice the periodic rent, whichever is greater. This subsection does not apply if the noncompliance was caused by the tenant.
-
-(4) This section does not apply to a vacation occupancy. [2005 c.619 §14; 2011 c.42 §1a; 2022 c.54 §11] 
+(4) This section does not apply to a vacation occupancy. [2005 c.619 §14; 2011 c.42 §1a; 2022 c.54 §11]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,21 @@ ORS 60.177 — Corporation’s acquisition of its own shares. Chapter 60 (Privat
 
 ## Full text
 
-60.177 Corporation’s acquisition of its own shares.
-
-(1) A corporation may acquire its own shares and shares so acquired constitute authorized but unissued shares.
+60.177 Corporation’s acquisition of its own shares. (1) A corporation may acquire its own shares and shares so acquired constitute authorized but unissued shares.
 
 (2) If the articles of incorporation prohibit the reissue of acquired shares, the number of authorized shares is reduced by the number of shares acquired, effective upon amendment of the articles of incorporation.
 
-(3) If pursuant to this section, the number of authorized shares is reduced, articles of amendment shall be adopted by the board of directors which may be without shareholder action and shall be delivered to the office for filing. The articles shall set forth: (a) The name of the corporation; (b) The reduction in the number of authorized shares, itemized by class and series; and (c) The total number of authorized shares, itemized by class and series, remaining after reduction of the shares.
+(3) If pursuant to this section, the number of authorized shares is reduced, articles of amendment shall be adopted by the board of directors which may be without shareholder action and shall be delivered to the office for filing. The articles shall set forth:
 
-(4) For purposes of this section, if shares of one class or series of a corporation are converted into shares of another class or series of the corporation, the shares so converted shall be considered to have been acquired by the corporation. [1987 c.52 §47; 1993 c.403 §1] (Distributions) 
+(a) The name of the corporation;
+
+(b) The reduction in the number of authorized shares, itemized by class and series; and
+
+(c) The total number of authorized shares, itemized by class and series, remaining after reduction of the shares.
+
+(4) For purposes of this section, if shares of one class or series of a corporation are converted into shares of another class or series of the corporation, the shares so converted shall be considered to have been acquired by the corporation. [1987 c.52 §47; 1993 c.403 §1]
+
+(Distributions)
 
 ## Provenance & change history
 

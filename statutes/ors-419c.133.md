@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419C.133 — Detention of youth under 12 years of age; judicial review requi
 
 ## Full text
 
-419C.133 Detention of youth under 12 years of age; judicial review required. No youth under 12 years of age shall be placed in detention except pursuant to judicial review and written findings describing why it is in the best interests of the youth to be placed in detention. Such review may be ex parte, and the youth does not need to be present. However, a juvenile court judge or referee must determine that the youth is eligible for detention under ORS 419C.145 or 419C.156 and that appropriate alternative methods of controlling the youth’s behavior are unavailable. A youth detained under this section shall have the right to a hearing as provided in ORS 419C.153. [1993 c.33 §168; 2001 c.686 §9] 
+419C.133 Detention of youth under 12 years of age; judicial review required. No youth under 12 years of age shall be placed in detention except pursuant to judicial review and written findings describing why it is in the best interests of the youth to be placed in detention. Such review may be ex parte, and the youth does not need to be present. However, a juvenile court judge or referee must determine that the youth is eligible for detention under ORS 419C.145 or 419C.156 and that appropriate alternative methods of controlling the youth’s behavior are unavailable. A youth detained under this section shall have the right to a hearing as provided in ORS 419C.153. [1993 c.33 §168; 2001 c.686 §9]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,9 @@ ORS 285B.329 — Review of project by commission; exception. Chapter 285B (Chapt
 
 ## Full text
 
-285B.329 Review of project by commission; exception.
+285B.329 Review of project by commission; exception. (1) The state, acting through the State Treasurer, shall not undertake to finance any economic development project pursuant to ORS 285B.320 to 285B.371 before the Oregon Business Development Commission has reviewed the project.
 
-(1) The state, acting through the State Treasurer, shall not undertake to finance any economic development project pursuant to ORS 285B.320 to 285B.371 before the Oregon Business Development Commission has reviewed the project.
-
-(2) The commission is not required to make the determination and findings described in ORS 285A.055
-
-(1) and
-
-(2) if the economic development project involves an exempt facility. [Formerly 285.325; 1999 c.509 §32; 2001 c.680 §4; 2007 c.804 §75; 2009 c.830 §86; 2012 c.59 §2] 
+(2) The commission is not required to make the determination and findings described in ORS 285A.055 (1) and (2) if the economic development project involves an exempt facility. [Formerly 285.325; 1999 c.509 §32; 2001 c.680 §4; 2007 c.804 §75; 2009 c.830 §86; 2012 c.59 §2]
 
 ## Provenance & change history
 

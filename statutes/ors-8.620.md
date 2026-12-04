@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 8.620 — Filing certificate of election. Chapter 8 (Court Officers and Dist
 
 ## Full text
 
-8.620 Filing certificate of election. A person elected to the office of district attorney must, before entering upon the office, qualify by filing with the Secretary of State the certificate of election of the person. [Amended by 1987 c.158 §3; 2005 c.22 §3; 2005 c.797 §27] 
+8.620 Filing certificate of election. A person elected to the office of district attorney must, before entering upon the office, qualify by filing with the Secretary of State the certificate of election of the person. [Amended by 1987 c.158 §3; 2005 c.22 §3; 2005 c.797 §27]
 
 ## Provenance & change history
 

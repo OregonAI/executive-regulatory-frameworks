@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 90.115 — Territorial application. Chapter 90 (Residential Landlord and Ten
 
 ## Full text
 
-90.115 Territorial application. This chapter applies to, regulates and determines rights, obligations and remedies under a rental agreement, wherever made, for a dwelling unit located within this state. [Formerly 91.715] 
+90.115 Territorial application. This chapter applies to, regulates and determines rights, obligations and remedies under a rental agreement, wherever made, for a dwelling unit located within this state. [Formerly 91.715]
 
 ## Provenance & change history
 

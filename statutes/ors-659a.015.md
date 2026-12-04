@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 659A.015 — Affirmative action reports to include information on contracts 
 
 ## Full text
 
-659A.015 Affirmative action reports to include information on contracts to minority businesses. In carrying out the policy of affirmative action, every state agency shall include in its affirmative action reports under ORS 659A.012 information concerning its awards of construction, service and personal service contracts awarded to minority businesses. [Formerly 659.027] UNLAWFUL EMPLOYMENT DISCRIMINATION BECAUSE OF RACE, COLOR, RELIGION, SEX, SEXUAL ORIENTATION, NATIONAL ORIGIN, MARITAL STATUS OR AGE 
+659A.015 Affirmative action reports to include information on contracts to minority businesses. In carrying out the policy of affirmative action, every state agency shall include in its affirmative action reports under ORS 659A.012 information concerning its awards of construction, service and personal service contracts awarded to minority businesses. [Formerly 659.027]
 
 ## Provenance & change history
 

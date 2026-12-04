@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 317A.143 — Rules; uniformity. Chapter 317A (Chapter 317A), 2025 Edition.
 
 ## Full text
 
-317A.143 Rules; uniformity. The Department of Revenue is authorized to and shall adopt rules requiring uniformity in application, reporting and collection and otherwise carrying out the purposes of ORS 317A.100 to 317A.158. [2019 c.122 §72] 
+317A.143 Rules; uniformity. The Department of Revenue is authorized to and shall adopt rules requiring uniformity in application, reporting and collection and otherwise carrying out the purposes of ORS 317A.100 to 317A.158. [2019 c.122 §72]
 
 ## Provenance & change history
 

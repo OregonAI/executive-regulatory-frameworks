@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,31 @@ ORS 459A.748 — Low-impact convenience zones. Chapter 459A (Chapter 459A), 2025
 
 ## Full text
 
-459A.748 Low-impact convenience zones. (1)(a) The Oregon Liquor and Cannabis Commission shall classify the two existing convenience zones specified under ORS 459A.738 for a full-service redemption center as a single low-impact convenience zone if: (A) In the prior year, the combined volume of beverage container returns to all dealers that occupy a space of 5,000 or more square feet in the second convenience zone specified under ORS 459A.738
+459A.748 Low-impact convenience zones. (1)(a) The Oregon Liquor and Cannabis Commission shall classify the two existing convenience zones specified under ORS 459A.738 for a full-service redemption center as a single low-impact convenience zone if:
 
-(1) is less than three percent of the annual returns to the redemption center; and (B)(i) The redemption center has been in operation for a period of three years; or (ii) The person that operates the redemption center demonstrates to the satisfaction of the commission that the redemption center has been in operation for a sufficient period of time to allow the beverage container return volumes for the redemption center and dealers described in paragraph (a)(A) of this subsection to normalize at a consistent rate. (b) The commission shall classify two existing convenience zones as one low-impact convenience zone: (A) As a result of the review required under ORS 459A.751; or (B) Upon the approval of an application for classification submitted by an operator of a full-service redemption center.
+(A) In the prior year, the combined volume of beverage container returns to all dealers that occupy a space of 5,000 or more square feet in the second convenience zone specified under ORS 459A.738 (1) is less than three percent of the annual returns to the redemption center; and
+
+(B)(i) The redemption center has been in operation for a period of three years; or
+
+(ii) The person that operates the redemption center demonstrates to the satisfaction of the commission that the redemption center has been in operation for a sufficient period of time to allow the beverage container return volumes for the redemption center and dealers described in paragraph (a)(A) of this subsection to normalize at a consistent rate.
+
+(b) The commission shall classify two existing convenience zones as one low-impact convenience zone:
+
+(A) As a result of the review required under ORS 459A.751; or
+
+(B) Upon the approval of an application for classification submitted by an operator of a full-service redemption center.
 
 (2) All dealers doing business within a low-impact convenience zone that occupy a space of 5,000 or more square feet in a single area may participate in, be served by and be charged the cost of participation in the full-service redemption center and, if such a dealer participates in, is served by and pays the cost of participation in the full-service redemption center, the dealer may, notwithstanding any other provision of ORS 459A.700 to 459A.754, refuse to accept and to pay the refund value of empty beverage containers.
 
 (3) All dealers doing business within a low-impact convenience zone that occupy a space of less than 5,000 square feet in a single area may, notwithstanding any other provision of ORS 459A.700 to 459A.754, refuse to accept and to pay the refund value of more than 24 individual empty beverage containers returned by any one person during one day.
 
-(4) The requirements of ORS 459A.738
+(4) The requirements of ORS 459A.738 (5) and the exemption provided for in ORS 459A.738 (5)(c) shall continue to apply to a dealer described in ORS 459A.738 (5)(a) doing business within a convenience zone that has been classified as a low-impact convenience zone.
 
-(5) and the exemption provided for in ORS 459A.738 (5)(c) shall continue to apply to a dealer described in ORS 459A.738 (5)(a) doing business within a convenience zone that has been classified as a low-impact convenience zone.
+(5) A dealer that plans to begin doing business within a low-impact convenience zone shall, not less than 60 days prior to the date that the dealer begins doing business:
 
-(5) A dealer that plans to begin doing business within a low-impact convenience zone shall, not less than 60 days prior to the date that the dealer begins doing business: (a) Provide notice to the commission explaining whether the dealer will or will not participate in, be served by and pay the cost of participation in the full-service redemption center; and (b) If the dealer will not participate in the redemption center and will claim an exemption under ORS 459A.738 (5)(c), provide documentation of compliance with the requirements for nonparticipating dealers under ORS 459A.738 (5)(c) and an estimate of the number of beverage containers that the dealer expects to sell during the first calendar year that the dealer does business within the low-impact convenience zone. [2025 c.266 §4] 
+(a) Provide notice to the commission explaining whether the dealer will or will not participate in, be served by and pay the cost of participation in the full-service redemption center; and
+
+(b) If the dealer will not participate in the redemption center and will claim an exemption under ORS 459A.738 (5)(c), provide documentation of compliance with the requirements for nonparticipating dealers under ORS 459A.738 (5)(c) and an estimate of the number of beverage containers that the dealer expects to sell during the first calendar year that the dealer does business within the low-impact convenience zone. [2025 c.266 §4]
 
 ## Provenance & change history
 

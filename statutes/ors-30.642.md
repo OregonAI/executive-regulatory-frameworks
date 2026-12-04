@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 30.642 — Definitions for ORS 30.642 to 30.650. Chapter 30 (Actions and Sui
 
 (2) “Adult in custody” means a person incarcerated or detained in a correctional facility who is accused of, convicted of or sentenced for a violation of criminal law or for the violation of the terms and conditions of pretrial release, probation, parole, post-prison supervision or a diversion program.
 
-(3) “Correctional facility” means a Department of Corrections institution or a jail. [1999 c.657 §1; 2011 c.262 §3; 2019 c.213 §4] 
+(3) “Correctional facility” means a Department of Corrections institution or a jail. [1999 c.657 §1; 2011 c.262 §3; 2019 c.213 §4]
 
 ## Provenance & change history
 

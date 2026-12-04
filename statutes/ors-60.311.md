@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 60.311 — Election of directors by certain classes of shareholders. Chapter
 
 ## Full text
 
-60.311 Election of directors by certain classes of shareholders. If the articles of incorporation authorize dividing the shares into classes or series, the articles may also authorize the election of all or a specified number of directors by the holders of one or more authorized classes or series of shares. Each class or classes or series of shares entitled to elect one or more directors is a separate voting group for purposes of the election of directors. [1987 c.52 §71] 
+60.311 Election of directors by certain classes of shareholders. If the articles of incorporation authorize dividing the shares into classes or series, the articles may also authorize the election of all or a specified number of directors by the holders of one or more authorized classes or series of shares. Each class or classes or series of shares entitled to elect one or more directors is a separate voting group for purposes of the election of directors. [1987 c.52 §71]
 
 ## Provenance & change history
 

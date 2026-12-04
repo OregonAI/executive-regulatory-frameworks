@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,11 @@ ORS 51.028 — Justice court ceasing operation as court of record. Chapter 51 (J
 
 ## Full text
 
-51.028 Justice court ceasing operation as court of record.
+51.028 Justice court ceasing operation as court of record. (1) Any justice court that has become a court of record under ORS 51.025 may cease to operate as a court of record only if the governing body of the county in which the court is located files a declaration with the Supreme Court identifying the date on which the justice court will cease operation as a court of record. The date identified in the declaration may not be less than 31 days after the date the declaration is filed.
 
-(1) Any justice court that has become a court of record under ORS 51.025 may cease to operate as a court of record only if the governing body of the county in which the court is located files a declaration with the Supreme Court identifying the date on which the justice court will cease operation as a court of record. The date identified in the declaration may not be less than 31 days after the date the declaration is filed.
+(2) The Supreme Court may not charge a fee for filing a declaration under subsection (1) of this section. Not later than 30 days after a declaration is filed under subsection (1) of this section, the Supreme Court shall enter an order acknowledging the filing of the declaration and give notice of the order of acknowledgment to the county and the public.
 
-(2) The Supreme Court may not charge a fee for filing a declaration under subsection
-
-(1) of this section. Not later than 30 days after a declaration is filed under subsection
-
-(1) of this section, the Supreme Court shall enter an order acknowledging the filing of the declaration and give notice of the order of acknowledgment to the county and the public.
-
-(3) The appeal from a judgment entered in a justice court after the date identified in a declaration filed under this section shall be as provided in ORS 52.815, 52.820 and 55.160 to 55.335. [2007 c.330 §2; 2025 c.268 §35c] 
+(3) The appeal from a judgment entered in a justice court after the date identified in a declaration filed under this section shall be as provided in ORS 52.815, 52.820 and 55.160 to 55.335. [2007 c.330 §2; 2025 c.268 §35c]
 
 ## Provenance & change history
 

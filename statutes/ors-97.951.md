@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,9 @@ ORS 97.951 — Short title. Chapter 97 (Rights and Duties Relating to Cemeteries
 
 ## Full text
 
-97.951 Short title. ORS 97.951 to 97.982 may be cited as the Revised Uniform Anatomical Gift Act. [2007 c.681 §1] Note: 97.951 to 97.982 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 97 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+97.951 Short title. ORS 97.951 to 97.982 may be cited as the Revised Uniform Anatomical Gift Act. [2007 c.681 §1]
+
+Note: 97.951 to 97.982 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 97 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

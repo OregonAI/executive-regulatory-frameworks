@@ -23,7 +23,7 @@ enacted: 2016
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,33 +48,45 @@ ORS 90.323 — Maximum rent increase; exceptions; notice. Chapter 90 (Residentia
 
 ## Full text
 
-90.323 Maximum rent increase; exceptions; notice.
+90.323 Maximum rent increase; exceptions; notice. (1) If a tenancy is a week-to-week tenancy, the landlord may not increase the rent without giving the tenant written notice at least seven days prior to the effective date of the rent increase.
 
-(1) If a tenancy is a week-to-week tenancy, the landlord may not increase the rent without giving the tenant written notice at least seven days prior to the effective date of the rent increase.
+(2) During any tenancy other than week-to-week, the landlord may not increase the rent:
 
-(2) During any tenancy other than week-to-week, the landlord may not increase the rent: (a) During the first year after the tenancy begins. (b) At any time after the first year of the tenancy without giving the tenant written notice at least 90 days prior to the effective date of the rent increase. (c) More than once in any 12-month period. (d) Except as permitted under subsection
+(a) During the first year after the tenancy begins.
 
-(5) of this section, by a percentage greater than the maximum calculated under ORS 90.324 (1).
+(b) At any time after the first year of the tenancy without giving the tenant written notice at least 90 days prior to the effective date of the rent increase.
 
-(3) The notices required under this section must specify: (a) The amount of the rent increase; (b) The amount of the new rent; (c) Facts supporting the exemption authorized by subsection
+(c) More than once in any 12-month period.
 
-(5) of this section, if the increase is above the amount allowed in subsection (2)(d) of this section; and (d) The date on which the increase becomes effective.
+(d) Except as permitted under subsection (5) of this section, by a percentage greater than the maximum calculated under ORS 90.324 (1).
 
-(4) A landlord terminating a tenancy with a 30-day notice without cause as authorized by ORS 90.427
+(3) The notices required under this section must specify:
 
-(3) or
+(a) The amount of the rent increase;
 
-(4) during the first year of a tenancy may not charge rent for the next tenancy in an amount greater than the maximum amount the landlord could have charged the terminated tenancy under this section.
+(b) The amount of the new rent;
 
-(5) A landlord is not subject to subsection (2)(d) or
+(c) Facts supporting the exemption authorized by subsection (5) of this section, if the increase is above the amount allowed in subsection (2)(d) of this section; and
 
-(4) of this section if: (a) The first certificate of occupancy for the dwelling unit was issued less than 15 years from the date of the notice of the rent increase; or (b) The dwelling unit is regulated or certified as affordable housing by a federal, state or local government and the change in rent: (A) Does not increase the tenant’s portion of the rent; or (B) Is required by program eligibility requirements or by a change in the tenant’s income.
+(d) The date on which the increase becomes effective.
 
-(6) A landlord that increases rent in violation of subsection (2)(d) or
+(4) A landlord terminating a tenancy with a 30-day notice without cause as authorized by ORS 90.427 (3) or (4) during the first year of a tenancy may not charge rent for the next tenancy in an amount greater than the maximum amount the landlord could have charged the terminated tenancy under this section.
 
-(4) of this section is liable to the tenant in an amount equal to three months’ rent plus actual damages suffered by the tenant.
+(5) A landlord is not subject to subsection (2)(d) or (4) of this section if:
 
-(7) This section does not apply to tenancies governed by ORS 90.505 to 90.850. [2016 c.53 §2; 2019 c.1 §2; 2021 c.252 §1; 2023 c.226 §4] Note: 90.323 was added to and made a part of ORS chapter 90 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(a) The first certificate of occupancy for the dwelling unit was issued less than 15 years from the date of the notice of the rent increase; or
+
+(b) The dwelling unit is regulated or certified as affordable housing by a federal, state or local government and the change in rent:
+
+(A) Does not increase the tenant’s portion of the rent; or
+
+(B) Is required by program eligibility requirements or by a change in the tenant’s income.
+
+(6) A landlord that increases rent in violation of subsection (2)(d) or (4) of this section is liable to the tenant in an amount equal to three months’ rent plus actual damages suffered by the tenant.
+
+(7) This section does not apply to tenancies governed by ORS 90.505 to 90.850. [2016 c.53 §2; 2019 c.1 §2; 2021 c.252 §1; 2023 c.226 §4]
+
+Note: 90.323 was added to and made a part of ORS chapter 90 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.315 — Noncommercial short-term notes. Chapter 708A (Chapter 708A), 20
 
 ## Full text
 
-708A.315 Noncommercial short-term notes. In addition to obligations permitted under ORS 708A.295, an Oregon commercial bank may acquire obligations of a person, not to exceed 15 percent of the bank’s capital, as an indorser or guarantor of notes, other than commercial or business paper excepted under ORS 708A.310, having a maturity of not more than six months, and owned by the person indorsing and negotiating the same. [1997 c.631 §148] 
+708A.315 Noncommercial short-term notes. In addition to obligations permitted under ORS 708A.295, an Oregon commercial bank may acquire obligations of a person, not to exceed 15 percent of the bank’s capital, as an indorser or guarantor of notes, other than commercial or business paper excepted under ORS 708A.310, having a maturity of not more than six months, and owned by the person indorsing and negotiating the same. [1997 c.631 §148]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,21 @@ ORS 18.078 — Notice of entry of judgment in circuit court civil action. Chapte
 
 ## Full text
 
-18.078 Notice of entry of judgment in circuit court civil action.
+18.078 Notice of entry of judgment in circuit court civil action. (1) Upon entering a judgment in a civil action, or entry of any corrected judgment under ORS 18.107, the court administrator shall mail the notice described in subsection (2) of this section to the attorneys of record for each party that is not in default for failure to appear. If a party does not have an attorney of record, and is not in default for failure to appear, the court administrator shall mail the notice to the party. The court administrator shall note in the register that the notice required by this section was mailed as required by this section.
 
-(1) Upon entering a judgment in a civil action, or entry of any corrected judgment under ORS 18.107, the court administrator shall mail the notice described in subsection
+(2) The notice required by this section must reflect:
 
-(2) of this section to the attorneys of record for each party that is not in default for failure to appear. If a party does not have an attorney of record, and is not in default for failure to appear, the court administrator shall mail the notice to the party. The court administrator shall note in the register that the notice required by this section was mailed as required by this section.
+(a) The date the judgment was entered.
 
-(2) The notice required by this section must reflect: (a) The date the judgment was entered. (b) Whether the judgment was entered as a limited judgment, a general judgment or a supplemental judgment. (c) Whether the court administrator noted in the register that the judgment contained a money award. (d) Whether the court administrator noted in the register that the judgment creates a judgment lien.
+(b) Whether the judgment was entered as a limited judgment, a general judgment or a supplemental judgment.
+
+(c) Whether the court administrator noted in the register that the judgment contained a money award.
+
+(d) Whether the court administrator noted in the register that the judgment creates a judgment lien.
 
 (3) This section does not apply to justice courts, municipal courts or county courts performing judicial functions.
 
-(4) This section does not apply to judgments in juvenile proceedings under ORS chapter 419A, 419B or 419C, civil commitment proceedings, probate proceedings, adoptions or guardianship or conservatorship proceedings under ORS chapter 125. [2003 c.576 §10; 2005 c.568 §16] 
+(4) This section does not apply to judgments in juvenile proceedings under ORS chapter 419A, 419B or 419C, civil commitment proceedings, probate proceedings, adoptions or guardianship or conservatorship proceedings under ORS chapter 125. [2003 c.576 §10; 2005 c.568 §16]
 
 ## Provenance & change history
 

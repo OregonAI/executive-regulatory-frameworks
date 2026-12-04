@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,23 @@ ORS 285A.152 — Oregon-China Sister State Committee authority. Chapter 285A (Ch
 
 ## Full text
 
-285A.152 Oregon-China Sister State Committee authority.
+285A.152 Oregon-China Sister State Committee authority. (1) The Oregon-China Sister State Committee established under ORS 285A.148 may:
 
-(1) The Oregon-China Sister State Committee established under ORS 285A.148 may: (a) Organize activities for and host visiting delegations from provinces of the People’s Republic of China; (b) Organize activities for and participate in delegations visiting provinces in China; (c) Provide for the exchange of information between the State of Oregon and provinces in China; (d) Work with representatives of provinces in China on joint projects; and (e) Take all actions necessary to coordinate and promote Oregon exports to China and Chinese investments within Oregon.
+(a) Organize activities for and host visiting delegations from provinces of the People’s Republic of China;
 
-(2) The Oregon-China Sister State Committee may visit China at least biennially for the purpose of fulfilling the objectives described in subsection
+(b) Organize activities for and participate in delegations visiting provinces in China;
 
-(1) of this section.
+(c) Provide for the exchange of information between the State of Oregon and provinces in China;
 
-(3) For purposes of this section, “province” means a province or a provincial level division as defined under the laws of the People’s Republic of China. [2007 c.246 §4; 2009 c.830 §19; 2013 c.222 §2] Note: See note under 285A.148. 
+(d) Work with representatives of provinces in China on joint projects; and
+
+(e) Take all actions necessary to coordinate and promote Oregon exports to China and Chinese investments within Oregon.
+
+(2) The Oregon-China Sister State Committee may visit China at least biennially for the purpose of fulfilling the objectives described in subsection (1) of this section.
+
+(3) For purposes of this section, “province” means a province or a provincial level division as defined under the laws of the People’s Republic of China. [2007 c.246 §4; 2009 c.830 §19; 2013 c.222 §2]
+
+Note: See note under 285A.148.
 
 ## Provenance & change history
 

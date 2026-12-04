@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.500 — When return must be made. Chapter 34 (Writs), 2025 Edition.
 
 ## Full text
 
-34.500 When return must be made. If the writ is returnable at a certain time, the return shall be made at the time and place specified therein; if it is returnable forthwith, and the place of return is within 20 miles of the place of service, the return must be made within 24 hours, and the same time is allowed for every additional 20 miles. 
+34.500 When return must be made. If the writ is returnable at a certain time, the return shall be made at the time and place specified therein; if it is returnable forthwith, and the place of return is within 20 miles of the place of service, the return must be made within 24 hours, and the same time is allowed for every additional 20 miles.
 
 ## Provenance & change history
 

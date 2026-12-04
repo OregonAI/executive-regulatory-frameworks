@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 1.004 — Supreme Court rules governing coordination of class actions. Chapt
 
 ## Full text
 
-1.004 Supreme Court rules governing coordination of class actions. Notwithstanding any other provision of law or the Oregon Rules of Civil Procedure, the Supreme Court shall provide by rule the practice and procedure for coordination of class actions under ORCP 32 in convenient courts, including provision for giving notice and presenting evidence. [Formerly 13.370] 
+1.004 Supreme Court rules governing coordination of class actions. Notwithstanding any other provision of law or the Oregon Rules of Civil Procedure, the Supreme Court shall provide by rule the practice and procedure for coordination of class actions under ORCP 32 in convenient courts, including provision for giving notice and presenting evidence. [Formerly 13.370]
 
 ## Provenance & change history
 

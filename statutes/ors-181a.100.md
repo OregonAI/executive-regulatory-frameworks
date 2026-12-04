@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 181A.100 — Organization of work of department. Chapter 181A (State Police;
 
 (2) The duties of the various officers and police of the superintendent are coordinated so that when not engaged in a particular duty specified or directed to be done or not then requiring attention such officers and police shall perform the other duties required of the department and then required to be done.
 
-(3) The cooperation of other officers and police may be secured for the purposes of avoiding duplication of time and effort. [Formerly 181.100] 
+(3) The cooperation of other officers and police may be secured for the purposes of avoiding duplication of time and effort. [Formerly 181.100]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 98.130 — Right of custodian to sell property. Chapter 98 (Lost, Unclaimed 
 
 ## Full text
 
-98.130 Right of custodian to sell property. If personal property deposited with a consignee or bailee as mentioned in ORS 98.110 or 98.120 is not claimed and taken away within one year after the time it was received, the person having possession thereof may at any time thereafter proceed to sell the property in the manner provided in ORS 98.140 to 98.240. 
+98.130 Right of custodian to sell property. If personal property deposited with a consignee or bailee as mentioned in ORS 98.110 or 98.120 is not claimed and taken away within one year after the time it was received, the person having possession thereof may at any time thereafter proceed to sell the property in the manner provided in ORS 98.140 to 98.240.
 
 ## Provenance & change history
 

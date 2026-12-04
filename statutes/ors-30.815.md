@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 30.815 — Liability of seller or lessor of law enforcement dog. Chapter 30 
 
 ## Full text
 
-30.815 Liability of seller or lessor of law enforcement dog.
+30.815 Liability of seller or lessor of law enforcement dog. (1) As used in this section, “law enforcement dog” means a dog that is sold or leased to a law enforcement agency and intended to be a law enforcement animal as defined in ORS 167.310.
 
-(1) As used in this section, “law enforcement dog” means a dog that is sold or leased to a law enforcement agency and intended to be a law enforcement animal as defined in ORS 167.310.
-
-(2) A seller or lessor of a law enforcement dog is not liable under ORS 30.920 for physical harm or damage to property caused by the law enforcement dog if the law enforcement agency to which the dog was sold or leased has begun or completed training the dog using a training program approved by the law enforcement agency or an accredited and recognized animal handling organization. [2017 c.258 §1] 
+(2) A seller or lessor of a law enforcement dog is not liable under ORS 30.920 for physical harm or damage to property caused by the law enforcement dog if the law enforcement agency to which the dog was sold or leased has begun or completed training the dog using a training program approved by the law enforcement agency or an accredited and recognized animal handling organization. [2017 c.258 §1]
 
 ## Provenance & change history
 

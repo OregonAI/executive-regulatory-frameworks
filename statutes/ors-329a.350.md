@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -57,7 +57,7 @@ ORS 329A.350 — Denial, revocation or suspension of certification or registrati
 
 (1) That the facility or its operation does not comply with ORS 181A.200, 329A.030 and 329A.250 to 329A.450 or with applicable rules or with any term or condition imposed under the certification or registration; or
 
-(2) That visitation, on-site review or inspection of a facility or its records authorized by ORS 329A.390 or 329A.400 has not been permitted. [Formerly 657A.350; 2023 c.554 §27] 
+(2) That visitation, on-site review or inspection of a facility or its records authorized by ORS 329A.390 or 329A.400 has not been permitted. [Formerly 657A.350; 2023 c.554 §27]
 
 ## Provenance & change history
 

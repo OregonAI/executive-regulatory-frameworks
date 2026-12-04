@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,29 @@ ORS 79A.2080 — UCC 9-208. Additional duties of secured party having control of
 
 ## Full text
 
-79A.2080 UCC 9-208. Additional duties of secured party having control of collateral.
+79A.2080 UCC 9-208. Additional duties of secured party having control of collateral. (1) This section applies to cases in which there is no outstanding secured obligation and the secured party is not committed to make advances, incur obligations or otherwise give value.
 
-(1) This section applies to cases in which there is no outstanding secured obligation and the secured party is not committed to make advances, incur obligations or otherwise give value.
+(2) Within 10 days after receiving a signed demand by the debtor:
 
-(2) Within 10 days after receiving a signed demand by the debtor: (a) A secured party having control of a deposit account under ORS 79A.1040 (1)(b) shall send to the bank with which the deposit account is maintained a signed record that releases the bank from any further obligation to comply with instructions originated by the secured party; (b) A secured party having control of a deposit account under ORS 79A.1040 (1)(c) shall: (A) Pay the debtor the balance on deposit in the deposit account; or (B) Transfer the balance on deposit into a deposit account in the debtor’s name; (c) A secured party, other than a buyer, having control under ORS 79A.1050 of an authoritative electronic copy of a record evidencing chattel paper shall transfer control of the electronic copy to the debtor or a person designated by the debtor; (d) A secured party having control of investment property under ORS 78.1060 (4)(b) or 79A.1060
+(a) A secured party having control of a deposit account under ORS 79A.1040 (1)(b) shall send to the bank with which the deposit account is maintained a signed record that releases the bank from any further obligation to comply with instructions originated by the secured party;
 
-(2) shall send to the securities intermediary or commodity intermediary with which the security entitlement or commodity contract is maintained a signed record that releases the securities intermediary or commodity intermediary from any further obligation to comply with entitlement orders or directions originated by the secured party; (e) A secured party having control of a letter-of-credit right under ORS 79A.1070 shall send to each person having an unfulfilled obligation to pay or deliver proceeds of the letter of credit to the secured party a signed release from any further obligation to pay or deliver proceeds of the letter of credit to the secured party; (f) A secured party having control under ORS 77.1060 of an authoritative electronic copy of an electronic document shall transfer control of the electronic copy to the debtor or a person designated by the debtor; (g) A secured party having control under ORS 79A.1053 of electronic money shall transfer control of the electronic money to the debtor or a person designated by the debtor; and (h) A secured party having control under ORS 80.1050 of a controllable electronic record, other than a buyer of a controllable account or controllable payment intangible evidenced by the controllable electronic record, shall transfer control of the controllable electronic record to the debtor or a person designated by the debtor. [Formerly 79.0208] 
+(b) A secured party having control of a deposit account under ORS 79A.1040 (1)(c) shall:
+
+(A) Pay the debtor the balance on deposit in the deposit account; or
+
+(B) Transfer the balance on deposit into a deposit account in the debtor’s name;
+
+(c) A secured party, other than a buyer, having control under ORS 79A.1050 of an authoritative electronic copy of a record evidencing chattel paper shall transfer control of the electronic copy to the debtor or a person designated by the debtor;
+
+(d) A secured party having control of investment property under ORS 78.1060 (4)(b) or 79A.1060 (2) shall send to the securities intermediary or commodity intermediary with which the security entitlement or commodity contract is maintained a signed record that releases the securities intermediary or commodity intermediary from any further obligation to comply with entitlement orders or directions originated by the secured party;
+
+(e) A secured party having control of a letter-of-credit right under ORS 79A.1070 shall send to each person having an unfulfilled obligation to pay or deliver proceeds of the letter of credit to the secured party a signed release from any further obligation to pay or deliver proceeds of the letter of credit to the secured party;
+
+(f) A secured party having control under ORS 77.1060 of an authoritative electronic copy of an electronic document shall transfer control of the electronic copy to the debtor or a person designated by the debtor;
+
+(g) A secured party having control under ORS 79A.1053 of electronic money shall transfer control of the electronic money to the debtor or a person designated by the debtor; and
+
+(h) A secured party having control under ORS 80.1050 of a controllable electronic record, other than a buyer of a controllable account or controllable payment intangible evidenced by the controllable electronic record, shall transfer control of the controllable electronic record to the debtor or a person designated by the debtor. [Formerly 79.0208]
 
 ## Provenance & change history
 

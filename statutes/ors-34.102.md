@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,9 +49,7 @@ ORS 34.102 — Review of decisions of municipal corporations; transfers between 
 
 ## Full text
 
-34.102 Review of decisions of municipal corporations; transfers between circuit court and Land Use Board of Appeals; limitations.
-
-(1) As used in this section, “municipal corporation” means a county, city, district or other municipal corporation or public corporation organized for a public purpose, including a cooperative body formed between municipal corporations.
+34.102 Review of decisions of municipal corporations; transfers between circuit court and Land Use Board of Appeals; limitations. (1) As used in this section, “municipal corporation” means a county, city, district or other municipal corporation or public corporation organized for a public purpose, including a cooperative body formed between municipal corporations.
 
 (2) Except for a proceeding resulting in a land use decision or limited land use decision as defined in ORS 197.015, for which review is provided in ORS 197.830 to 197.845, the decisions of the governing body of a municipal corporation acting in a judicial or quasi-judicial capacity and made in the transaction of municipal corporation business shall be reviewed only as provided in ORS 34.010 to 34.100, and not otherwise.
 
@@ -59,11 +57,13 @@ ORS 34.102 — Review of decisions of municipal corporations; transfers between 
 
 (4) A notice of intent to appeal filed with the Land Use Board of Appeals pursuant to ORS 197.830 and requesting review of a decision of a municipal corporation made in the transaction of municipal corporation business that is not reviewable as a land use decision or limited land use decision as defined in ORS 197.015 shall be transferred to the circuit court and treated as a petition for writ of review. If the notice was not filed with the board within the time allowed for filing a petition for writ of review pursuant to ORS 34.010 to 34.100, the court shall dismiss the petition.
 
-(5) In any case in which the Land Use Board of Appeals or circuit court to which a petition or notice is transferred under subsection
+(5) In any case in which the Land Use Board of Appeals or circuit court to which a petition or notice is transferred under subsection (3) or (4) of this section disputes whether it has authority to review the decision with which the petition or notice is concerned, the board or court before which the matter is pending shall refer the question of whether the board or court has authority to review to the Court of Appeals, which shall decide the question in a summary manner. [Formerly 19.230; 2025 c.476 §24]
 
-(3) or
+Note: 34.102 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 34 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
-(4) of this section disputes whether it has authority to review the decision with which the petition or notice is concerned, the board or court before which the matter is pending shall refer the question of whether the board or court has authority to review to the Court of Appeals, which shall decide the question in a summary manner. [Formerly 19.230; 2025 c.476 §24] Note: 34.102 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 34 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. WRIT OF MANDAMUS (Generally) 
+WRIT OF MANDAMUS
+
+(Generally)
 
 ## Provenance & change history
 

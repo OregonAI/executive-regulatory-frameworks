@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 181A.580 — Certification of certain Law Enforcement Data System employees.
 
 ## Full text
 
-181A.580 Certification of certain Law Enforcement Data System employees.
+181A.580 Certification of certain Law Enforcement Data System employees. (1) A certified police officer or certified reserve officer who leaves police service to become a full-time employee of the Law Enforcement Data System under ORS 181A.280 may retain certification, subject to satisfactory completion of any continuing training required by the Department of Public Safety Standards and Training to maintain certification.
 
-(1) A certified police officer or certified reserve officer who leaves police service to become a full-time employee of the Law Enforcement Data System under ORS 181A.280 may retain certification, subject to satisfactory completion of any continuing training required by the Department of Public Safety Standards and Training to maintain certification.
-
-(2) A full-time employee of the Law Enforcement Data System whose certification has lapsed, or who previously has had equivalent certification with another state or the federal government may, within 30 months following the lapse of certification or end of prior equivalent certification, apply to the department for certification as provided in ORS 181A.420 (2). [Formerly 181.654] 
+(2) A full-time employee of the Law Enforcement Data System whose certification has lapsed, or who previously has had equivalent certification with another state or the federal government may, within 30 months following the lapse of certification or end of prior equivalent certification, apply to the department for certification as provided in ORS 181A.420 (2). [Formerly 181.654]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 25.170 — Proceedings to require delinquent obligor to appear for examinati
 
 ## Full text
 
-25.170 Proceedings to require delinquent obligor to appear for examination of financial circumstances. When a support obligation is more than one month in arrears, the Attorney General or a district attorney may upon motion obtain an order requiring the obligor to appear for the purpose of examination regarding the obligor’s financial circumstances. The court shall require the obligor to appear at a time and date certain at such place as may be appropriate. The order to appear shall inform the obligor that the obligor’s answers may be used in subsequent enforcement and possible criminal proceedings, and that the obligor has a right to be represented by an attorney at the examination. The order shall be served upon the obligor in the same manner as service of summons. The order to appear shall also be provided to the obligee by regular first class mail or, if authorized by the obligee, by electronic mail or other electronic delivery method as described by the administrator by rule. The obligee shall have the right to attend any such examination. [Formerly 23.835; 1989 c.599 §1; 1993 c.596 §4; 2025 c.99 §17] 
+25.170 Proceedings to require delinquent obligor to appear for examination of financial circumstances. When a support obligation is more than one month in arrears, the Attorney General or a district attorney may upon motion obtain an order requiring the obligor to appear for the purpose of examination regarding the obligor’s financial circumstances. The court shall require the obligor to appear at a time and date certain at such place as may be appropriate. The order to appear shall inform the obligor that the obligor’s answers may be used in subsequent enforcement and possible criminal proceedings, and that the obligor has a right to be represented by an attorney at the examination. The order shall be served upon the obligor in the same manner as service of summons. The order to appear shall also be provided to the obligee by regular first class mail or, if authorized by the obligee, by electronic mail or other electronic delivery method as described by the administrator by rule. The obligee shall have the right to attend any such examination. [Formerly 23.835; 1989 c.599 §1; 1993 c.596 §4; 2025 c.99 §17]
 
 ## Provenance & change history
 

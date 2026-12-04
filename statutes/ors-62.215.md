@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 62.215 — Limitation of liability of members and shareholders. Chapter 62 (
 
 ## Full text
 
-62.215 Limitation of liability of members and shareholders. Except for debts lawfully contracted between a member or shareholder and the cooperative, no member or shareholder is liable for the acts or debts of the cooperative to an amount exceeding the sum remaining unpaid on the subscription of the member or shareholder for shares of the cooperative, and the sum remaining unpaid on such member’s membership fee if such fee is required by the cooperative. [1957 c.716 §17; 1995 c.195 §4] 
+62.215 Limitation of liability of members and shareholders. Except for debts lawfully contracted between a member or shareholder and the cooperative, no member or shareholder is liable for the acts or debts of the cooperative to an amount exceeding the sum remaining unpaid on the subscription of the member or shareholder for shares of the cooperative, and the sum remaining unpaid on such member’s membership fee if such fee is required by the cooperative. [1957 c.716 §17; 1995 c.195 §4]
 
 ## Provenance & change history
 

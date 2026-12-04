@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,11 @@ ORS 468A.880 — Restriction on combustion of hospital, medical or infectious wa
 
 ## Full text
 
-468A.880 Restriction on combustion of hospital, medical or infectious waste.
+468A.880 Restriction on combustion of hospital, medical or infectious waste. (1) As used in this section:
 
-(1) As used in this section: (a) “Hospital, medical or infectious waste” means hospital waste or medical/infectious waste, as those terms are defined in 40 C.F.R. 60.51c, as in effect on September 24, 2023. (b) “Municipal solid waste incinerator” means any facility operated before, on or after September 24, 2023, for the purpose of combusting municipal solid waste, regardless of whether the facility is later reclassified as another type of waste combustion facility.
+(a) “Hospital, medical or infectious waste” means hospital waste or medical/infectious waste, as those terms are defined in 40 C.F.R. 60.51c, as in effect on September 24, 2023.
+
+(b) “Municipal solid waste incinerator” means any facility operated before, on or after September 24, 2023, for the purpose of combusting municipal solid waste, regardless of whether the facility is later reclassified as another type of waste combustion facility.
 
 (2) A municipal solid waste incinerator may not combust more than 18,000 tons of hospital, medical or infectious waste during a single calendar year. [2023 c.612 §3]
 

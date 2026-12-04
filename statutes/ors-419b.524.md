@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 419B.524 — Effect of termination order. Chapter 419B (Chapter 419B), 2025 
 
 ## Full text
 
-419B.524 Effect of termination order.
+419B.524 Effect of termination order. (1) Except as provided in ORS 109.382, 109.383, 419B.532 or 419B.651, unless there is an appeal from the order terminating the rights of the parent or parents, the order permanently terminates all rights of the parent or parents whose rights are terminated and the parent or parents have no standing to appear as such in any legal proceeding concerning the ward.
 
-(1) Except as provided in ORS 109.382, 109.383, 419B.532 or 419B.651, unless there is an appeal from the order terminating the rights of the parent or parents, the order permanently terminates all rights of the parent or parents whose rights are terminated and the parent or parents have no standing to appear as such in any legal proceeding concerning the ward.
-
-(2) A parent who is the subject of an order restoring parental rights under ORS 109.382 or 419B.651 may assert that the parental rights were never terminated without incurring a penalty for perjury or false swearing under the laws of the state. [1993 c.33 §146; 2003 c.396 §89; 2018 c.89 §4; 2021 c.398 §35] 
+(2) A parent who is the subject of an order restoring parental rights under ORS 109.382 or 419B.651 may assert that the parental rights were never terminated without incurring a penalty for perjury or false swearing under the laws of the state. [1993 c.33 §146; 2003 c.396 §89; 2018 c.89 §4; 2021 c.398 §35]
 
 ## Provenance & change history
 

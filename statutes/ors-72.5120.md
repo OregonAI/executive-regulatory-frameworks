@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 72.5120 — Payment by buyer before inspection. Chapter 72 (Sales), 2025 Edi
 
 ## Full text
 
-72.5120 Payment by buyer before inspection.
+72.5120 Payment by buyer before inspection. (1) Where the contract requires payment before inspection nonconformity of the goods does not excuse the buyer from so making payment unless:
 
-(1) Where the contract requires payment before inspection nonconformity of the goods does not excuse the buyer from so making payment unless: (a) The nonconformity appears without inspection; or (b) Despite tender of the required documents the circumstances would justify injunction against honor under the provisions of ORS 75.1090.
+(a) The nonconformity appears without inspection; or
 
-(2) Payment pursuant to subsection
+(b) Despite tender of the required documents the circumstances would justify injunction against honor under the provisions of ORS 75.1090.
 
-(1) of this section does not constitute an acceptance of goods or impair the buyer’s right to inspect or any of the remedies of the buyer. [1961 c.726 §72.5120; 1997 c.150 §4] 
+(2) Payment pursuant to subsection (1) of this section does not constitute an acceptance of goods or impair the buyer’s right to inspect or any of the remedies of the buyer. [1961 c.726 §72.5120; 1997 c.150 §4]
 
 ## Provenance & change history
 

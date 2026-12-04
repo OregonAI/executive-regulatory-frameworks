@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -71,7 +71,7 @@ ORS 308A.350 — Definitions for ORS 308A.350 to 308A.383. Chapter 308A (Chapter
 
 (3) “Designated riparian land” means the beds of streams, the adjacent vegetation communities, and the land thereunder, which are predominantly influenced by their association with water, not to extend more than 100 feet landward of the line of nonaquatic vegetation, which are privately owned and which qualify for exemption under ORS 308A.350 to 308A.383.
 
-(4) “Urban growth boundary” means an urban growth boundary contained in a city or county comprehensive plan that has been acknowledged by the Land Conservation and Development Commission pursuant to ORS 197.251 or an urban growth boundary that has been adopted by a metropolitan service district council under ORS 268.390 (3). [Formerly 308.792] 
+(4) “Urban growth boundary” means an urban growth boundary contained in a city or county comprehensive plan that has been acknowledged by the Land Conservation and Development Commission pursuant to ORS 197.251 or an urban growth boundary that has been adopted by a metropolitan service district council under ORS 268.390 (3). [Formerly 308.792]
 
 ## Provenance & change history
 

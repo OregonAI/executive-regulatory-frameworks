@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 431A.250 — Short title. Chapter 431A (Chapter 431A), 2025 Edition.
 
 ## Full text
 
-431A.250 Short title. ORS 431A.253 to 431A.280 shall be known and may be cited as the Toxic-Free Kids Act. [2015 c.786 §1] 
+431A.250 Short title. ORS 431A.253 to 431A.280 shall be known and may be cited as the Toxic-Free Kids Act. [2015 c.786 §1]
 
 ## Provenance & change history
 

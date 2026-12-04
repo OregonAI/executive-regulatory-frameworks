@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 63.657 — Appeal from denial of reinstatement. Chapter 63 (Limited Liabilit
 
 ## Full text
 
-63.657 Appeal from denial of reinstatement.
+63.657 Appeal from denial of reinstatement. (1) If the Secretary of State denies a limited liability company’s application for reinstatement following administrative dissolution, the Secretary of State shall give written notice to the limited liability company that explains the reason or reasons for denial.
 
-(1) If the Secretary of State denies a limited liability company’s application for reinstatement following administrative dissolution, the Secretary of State shall give written notice to the limited liability company that explains the reason or reasons for denial.
+(2) The limited liability company may appeal the denial of the reinstatement pursuant to the provisions of ORS chapter 183. [1993 c.173 §65]
 
-(2) The limited liability company may appeal the denial of the reinstatement pursuant to the provisions of ORS chapter 183. [1993 c.173 §65] (Judicial Dissolution) 
+(Judicial Dissolution)
 
 ## Provenance & change history
 

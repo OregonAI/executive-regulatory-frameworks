@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419C.309 — Service of summons or other process. Chapter 419C (Chapter 419C
 
 ## Full text
 
-419C.309 Service of summons or other process. Summonses or other process issuing from the juvenile court may be served without further indorsement in any county of the state by an officer of the county in which the proceeding is pending, by an officer of the county in which the person to be served is found or by any person authorized by the court to serve the process. Except as otherwise provided in this chapter, the provisions of law or the Oregon Rules of Civil Procedure applicable to summonses in civil cases apply to summonses issued from juvenile court. [1993 c.33 §205] 
+419C.309 Service of summons or other process. Summonses or other process issuing from the juvenile court may be served without further indorsement in any county of the state by an officer of the county in which the proceeding is pending, by an officer of the county in which the person to be served is found or by any person authorized by the court to serve the process. Except as otherwise provided in this chapter, the provisions of law or the Oregon Rules of Civil Procedure applicable to summonses in civil cases apply to summonses issued from juvenile court. [1993 c.33 §205]
 
 ## Provenance & change history
 

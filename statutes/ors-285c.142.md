@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 285C.142 — Notice to adjacent governments of potential increased infrastru
 
 ## Full text
 
-285C.142 Notice to adjacent governments of potential increased infrastructure use. The sponsor of an enterprise zone intending to enter into an agreement with a business firm for purposes of ORS 285C.050 to 285C.250 that may increase the use of infrastructure located outside the zone sponsor’s boundaries shall provide timely notice of the intent to all adjacent local governments within whose boundaries infrastructure may be so affected. [2023 c.298 §24] 
+285C.142 Notice to adjacent governments of potential increased infrastructure use. The sponsor of an enterprise zone intending to enter into an agreement with a business firm for purposes of ORS 285C.050 to 285C.250 that may increase the use of infrastructure located outside the zone sponsor’s boundaries shall provide timely notice of the intent to all adjacent local governments within whose boundaries infrastructure may be so affected. [2023 c.298 §24]
 
 ## Provenance & change history
 

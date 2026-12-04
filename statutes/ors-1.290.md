@@ -23,7 +23,7 @@ enacted: 1965
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 1.290 — Leaves of absence. Chapter 1 (Courts and Judicial Officers General
 
 ## Full text
 
-1.290 Leaves of absence.
-
-(1) As used in this section, unless the context requires otherwise, “judge” means any judge of the Supreme Court, the Court of Appeals, the Oregon Tax Court or any circuit court, but does not include any person appointed by the Supreme Court as judge pro tempore of any of those courts who does not hold the elective office of judge of any of those courts.
+1.290 Leaves of absence. (1) As used in this section, unless the context requires otherwise, “judge” means any judge of the Supreme Court, the Court of Appeals, the Oregon Tax Court or any circuit court, but does not include any person appointed by the Supreme Court as judge pro tempore of any of those courts who does not hold the elective office of judge of any of those courts.
 
 (2) Upon receipt of the written application of any judge, the Supreme Court may grant the judge a leave of absence without salary for a period of not more than one year. The Supreme Court may grant a leave of absence only if the court is satisfied that the administration of justice in Oregon will be enhanced by granting the leave. Application for a leave of absence is considered a waiver of salary by the applicant for the period of time the applicant is absent under the leave granted by the court.
 
@@ -60,7 +58,7 @@ ORS 1.290 — Leaves of absence. Chapter 1 (Courts and Judicial Officers General
 
 (5) Absence on leave by a judge under this section does not create a vacancy in the office to which the judge was elected or appointed, nor is the judge subject to removal as a consequence thereof.
 
-(6) Absence on leave under this section by a judge who is a member of the Public Employees Retirement System under ORS chapter 238 does not break the continuity of the membership of the judge in the system. [1965 c.12 §1; 1969 c.198 §19; 1971 c.193 §8; 1991 c.815 §2] 
+(6) Absence on leave under this section by a judge who is a member of the Public Employees Retirement System under ORS chapter 238 does not break the continuity of the membership of the judge in the system. [1965 c.12 §1; 1969 c.198 §19; 1971 c.193 §8; 1991 c.815 §2]
 
 ## Provenance & change history
 

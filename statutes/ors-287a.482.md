@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,9 +50,13 @@ ORS 287A.482 — Definitions for ORS 287A.482 to 287A.488. Chapter 287A (Chapter
 
 287A.482 Definitions for ORS 287A.482 to 287A.488. As used in ORS 287A.482 to 287A.488:
 
-(1) “County fiscal officer” means: (a) The county accountant in counties where such office is established by law. (b) The county clerk in counties not having a county accountant.
+(1) “County fiscal officer” means:
 
-(2) “Master warrant” means a warrant or order issued and drawn pursuant to ORS 287A.486. [Formerly 287.482] 
+(a) The county accountant in counties where such office is established by law.
+
+(b) The county clerk in counties not having a county accountant.
+
+(2) “Master warrant” means a warrant or order issued and drawn pursuant to ORS 287A.486. [Formerly 287.482]
 
 ## Provenance & change history
 

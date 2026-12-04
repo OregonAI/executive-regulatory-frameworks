@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 181A.904 — License examination; rules. Chapter 181A (State Police; Public 
 
 ## Full text
 
-181A.904 License examination; rules. The Department of Public Safety Standards and Training may not issue a license to operate as a private security entity until an applicant for such a license has successfully passed a qualifying examination designed to test the applicant’s knowledge of the entity’s responsibility to prevent sexual assault, sexual harassment and discrimination in the workplace. The director of the department shall prescribe by rule the requirements for and the manner of testing the competency of license applicants. [2021 c.618 §8] 
+181A.904 License examination; rules. The Department of Public Safety Standards and Training may not issue a license to operate as a private security entity until an applicant for such a license has successfully passed a qualifying examination designed to test the applicant’s knowledge of the entity’s responsibility to prevent sexual assault, sexual harassment and discrimination in the workplace. The director of the department shall prescribe by rule the requirements for and the manner of testing the competency of license applicants. [2021 c.618 §8]
 
 ## Provenance & change history
 

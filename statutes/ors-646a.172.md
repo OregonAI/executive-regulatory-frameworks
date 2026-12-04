@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 646A.172 — Rules; exemption of certain obligors. Chapter 646A (Chapter 646
 
 ## Full text
 
-646A.172 Rules; exemption of certain obligors.
+646A.172 Rules; exemption of certain obligors. (1) The Director of the Department of Consumer and Business Services may adopt rules necessary to implement ORS 646A.150 to 646A.172.
 
-(1) The Director of the Department of Consumer and Business Services may adopt rules necessary to implement ORS 646A.150 to 646A.172.
-
-(2) The director may by rule exempt certain obligors or service contract sellers or specific classes of service contracts that are not otherwise exempt under ORS 646A.150
-
-(2) from any provision of ORS 646A.150 to 646A.172, 742.390 and 742.392. The director may include in the rules substitute requirements on a finding that a particular provision of ORS 646A.150 to 646A.172, 742.390 and 742.392 is not necessary for the protection of the public or that the substitute requirement is reasonably certain to provide equivalent protection to the public. [Formerly 646.285] CREDIT AND PURCHASING (Credit and Debit Card Receipts) 
+(2) The director may by rule exempt certain obligors or service contract sellers or specific classes of service contracts that are not otherwise exempt under ORS 646A.150 (2) from any provision of ORS 646A.150 to 646A.172, 742.390 and 742.392. The director may include in the rules substitute requirements on a finding that a particular provision of ORS 646A.150 to 646A.172, 742.390 and 742.392 is not necessary for the protection of the public or that the substitute requirement is reasonably certain to provide equivalent protection to the public. [Formerly 646.285]
 
 ## Provenance & change history
 

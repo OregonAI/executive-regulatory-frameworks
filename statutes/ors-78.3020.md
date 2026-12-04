@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,11 @@ ORS 78.3020 — Rights of purchaser. Chapter 78 (Investment Securities), 2025 Ed
 
 ## Full text
 
-78.3020 Rights of purchaser.
-
-(1) Except as otherwise provided in subsections
-
-(2) and
-
-(3) of this section, a purchaser of a certificated or uncertificated security acquires all rights in the security that the transferor had or had power to transfer.
+78.3020 Rights of purchaser. (1) Except as otherwise provided in subsections (2) and (3) of this section, a purchaser of a certificated or uncertificated security acquires all rights in the security that the transferor had or had power to transfer.
 
 (2) A purchaser of a limited interest acquires rights only to the extent of the interest purchased.
 
-(3) A purchaser of a certificated security who as a previous holder had notice of an adverse claim does not improve its position by taking from a protected purchaser. [1961 c.726 §78.3020; 1985 c.676 §78.3020; 1995 c.328 §28; 2001 c.445 §155] 
+(3) A purchaser of a certificated security who as a previous holder had notice of an adverse claim does not improve its position by taking from a protected purchaser. [1961 c.726 §78.3020; 1985 c.676 §78.3020; 1995 c.328 §28; 2001 c.445 §155]
 
 ## Provenance & change history
 

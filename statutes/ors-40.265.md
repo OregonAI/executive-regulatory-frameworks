@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 40.265 — Rule 508a. Stenographer-employer privilege. Chapter 40 (Evidence 
 
 ## Full text
 
-40.265 Rule 508a. Stenographer-employer privilege. A stenographer shall not, without the consent of the stenographer’s employer, be examined as to any communication or dictation made by the employer to the stenographer in the course of professional employment. [1981 c.892 §36] 
+40.265 Rule 508a. Stenographer-employer privilege. A stenographer shall not, without the consent of the stenographer’s employer, be examined as to any communication or dictation made by the employer to the stenographer in the course of professional employment. [1981 c.892 §36]
 
 ## Provenance & change history
 

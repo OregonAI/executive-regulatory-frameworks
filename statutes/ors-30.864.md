@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,11 @@ ORS 30.864 — Action for disclosure of certain education records; limitation of
 
 ## Full text
 
-30.864 Action for disclosure of certain education records; limitation of action; attorney fees.
-
-(1) Any person claiming to be aggrieved by the reckless disclosure of personally identifiable information from a student’s education records as prohibited by standards issued by the State Board of Education or the governing board of a public university listed in ORS 352.002 may file a civil action in circuit court for equitable relief or, subject to the terms and conditions of ORS 30.265 to 30.300, for damages, or both. The court may order such other relief as may be appropriate.
+30.864 Action for disclosure of certain education records; limitation of action; attorney fees. (1) Any person claiming to be aggrieved by the reckless disclosure of personally identifiable information from a student’s education records as prohibited by standards issued by the State Board of Education or the governing board of a public university listed in ORS 352.002 may file a civil action in circuit court for equitable relief or, subject to the terms and conditions of ORS 30.265 to 30.300, for damages, or both. The court may order such other relief as may be appropriate.
 
 (2) The action authorized by this section shall be filed within two years of the alleged unlawful disclosure.
 
-(3) In an action brought under this section, the court may allow the prevailing party costs, disbursements and reasonable attorney fees. [1993 c.806 §8; 1995 c.618 §30; 2013 c.768 §102; 2015 c.767 §45] 
+(3) In an action brought under this section, the court may allow the prevailing party costs, disbursements and reasonable attorney fees. [1993 c.806 §8; 1995 c.618 §30; 2013 c.768 §102; 2015 c.767 §45]
 
 ## Provenance & change history
 

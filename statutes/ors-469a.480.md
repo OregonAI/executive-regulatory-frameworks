@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 469A.480 — Electric company serving 25,000 or fewer consumers not subject 
 
 ## Full text
 
-469A.480 Electric company serving 25,000 or fewer consumers not subject to requirements. ORS 469A.400 to 469A.475 do not apply to an electric company, as defined in ORS 757.600, that serves electricity to 25,000 or fewer retail electricity consumers, as defined in ORS 757.600, located in this state. [2021 c.508 §17] 
+469A.480 Electric company serving 25,000 or fewer consumers not subject to requirements. ORS 469A.400 to 469A.475 do not apply to an electric company, as defined in ORS 757.600, that serves electricity to 25,000 or fewer retail electricity consumers, as defined in ORS 757.600, located in this state. [2021 c.508 §17]
 
 ## Provenance & change history
 

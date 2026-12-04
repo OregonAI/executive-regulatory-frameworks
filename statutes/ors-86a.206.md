@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,11 +49,21 @@ ORS 86A.206 — Application for license; information and materials required for 
 
 ## Full text
 
-86A.206 Application for license; information and materials required for application; rules.
+86A.206 Application for license; information and materials required for application; rules. (1) The Director of the Department of Consumer and Business Services by rule shall determine the manner in which an applicant must apply and the form and contents of an application for a license to conduct business as a mortgage loan originator.
 
-(1) The Director of the Department of Consumer and Business Services by rule shall determine the manner in which an applicant must apply and the form and contents of an application for a license to conduct business as a mortgage loan originator.
+(2) In connection with an application under this section, an applicant shall apply for and receive a unique identifier from the Nationwide Mortgage Licensing System and Registry. As part of the application, the director by rule shall require the applicant to submit to the director or directly to the Nationwide Mortgage Licensing System and Registry:
 
-(2) In connection with an application under this section, an applicant shall apply for and receive a unique identifier from the Nationwide Mortgage Licensing System and Registry. As part of the application, the director by rule shall require the applicant to submit to the director or directly to the Nationwide Mortgage Licensing System and Registry: (a) Fingerprints that the Federal Bureau of Investigation, or another government agency that is authorized to receive fingerprints, can use to perform a state, national and international criminal background check; (b) A summary of the applicant’s personal history and experience on a form prescribed by the Nationwide Mortgage Licensing System and Registry; (c) A document that authorizes the Nationwide Mortgage Licensing System and Registry to obtain, with reference to the applicant: (A) A credit report from a consumer reporting agency, as defined in 15 U.S.C. 1681a(f), or a consumer reporting agency that compiles and maintains files on consumers on a nationwide basis, as defined in 15 U.S.C. 1681a(p); and (B) Information about administrative, civil or criminal proceedings and findings concerning the applicant in any governmental jurisdiction; and (d) Other information the director or the Nationwide Mortgage Licensing System and Registry may require. [2009 c.863 §3] 
+(a) Fingerprints that the Federal Bureau of Investigation, or another government agency that is authorized to receive fingerprints, can use to perform a state, national and international criminal background check;
+
+(b) A summary of the applicant’s personal history and experience on a form prescribed by the Nationwide Mortgage Licensing System and Registry;
+
+(c) A document that authorizes the Nationwide Mortgage Licensing System and Registry to obtain, with reference to the applicant:
+
+(A) A credit report from a consumer reporting agency, as defined in 15 U.S.C. 1681a(f), or a consumer reporting agency that compiles and maintains files on consumers on a nationwide basis, as defined in 15 U.S.C. 1681a(p); and
+
+(B) Information about administrative, civil or criminal proceedings and findings concerning the applicant in any governmental jurisdiction; and
+
+(d) Other information the director or the Nationwide Mortgage Licensing System and Registry may require. [2009 c.863 §3]
 
 ## Provenance & change history
 

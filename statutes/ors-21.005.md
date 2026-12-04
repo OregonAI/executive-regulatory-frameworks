@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 21.005 — Transfers to General Fund. Chapter 21 (State Court Fees), 2025 Ed
 
 ## Full text
 
-21.005 Transfers to General Fund. Except as otherwise provided by law, all amounts collected as fees and charges in the Supreme Court, the Court of Appeals, the Oregon Tax Court and the circuit courts shall be transferred to the State Court Administrator for deposit in the General Fund. [2011 c.595 §1] 
+21.005 Transfers to General Fund. Except as otherwise provided by law, all amounts collected as fees and charges in the Supreme Court, the Court of Appeals, the Oregon Tax Court and the circuit courts shall be transferred to the State Court Administrator for deposit in the General Fund. [2011 c.595 §1]
 
 ## Provenance & change history
 

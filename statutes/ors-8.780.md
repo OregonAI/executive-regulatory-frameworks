@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 8.780 — Appointment of deputies; qualifications; duties. Chapter 8 (Court 
 
 ## Full text
 
-8.780 Appointment of deputies; qualifications; duties. A district attorney shall appoint deputies. A deputy district attorney shall have the same qualifications as the district attorney, and subject to the direction of the district attorney, has the same functions as the district attorney. [Amended by 1961 c.586 §5] 
+8.780 Appointment of deputies; qualifications; duties. A district attorney shall appoint deputies. A deputy district attorney shall have the same qualifications as the district attorney, and subject to the direction of the district attorney, has the same functions as the district attorney. [Amended by 1961 c.586 §5]
 
 ## Provenance & change history
 

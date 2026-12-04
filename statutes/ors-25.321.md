@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -72,11 +72,15 @@ ORS 25.321 — Definitions for ORS 25.321 to 25.343. Chapter 25 (Child Support S
 
 (9) “Medical support notice” means a notice in the form prescribed under ORS 25.325 (5).
 
-(10) “Plan administrator” means: (a) The employer, union or other provider that offers a health benefit plan; or (b) The person to whom, under a written agreement of the parties, the duty of plan administrator is delegated by the employer, union or other provider that offers a health benefit plan.
+(10) “Plan administrator” means:
+
+(a) The employer, union or other provider that offers a health benefit plan; or
+
+(b) The person to whom, under a written agreement of the parties, the duty of plan administrator is delegated by the employer, union or other provider that offers a health benefit plan.
 
 (11) “Providing party” means a party to a child support order who has been ordered by the court or the enforcing agency to provide medical support.
 
-(12) “Public body” has the meaning given that term in ORS 174.109. [2003 c.637 §2; 2007 c.878 §5; 2009 c.351 §1; 2011 c.318 §13; 2017 c.467 §2; 2021 c.597 §52; 2025 c.99 §55] 
+(12) “Public body” has the meaning given that term in ORS 174.109. [2003 c.637 §2; 2007 c.878 §5; 2009 c.351 §1; 2011 c.318 §13; 2017 c.467 §2; 2021 c.597 §52; 2025 c.99 §55]
 
 ## Provenance & change history
 

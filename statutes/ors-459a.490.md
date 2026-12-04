@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,17 @@ ORS 459A.490 — Paper conservation. Chapter 459A (Chapter 459A), 2025 Edition.
 
 ## Full text
 
-459A.490 Paper conservation.
-
-(1) The Oregon Department of Administrative Services shall encourage paper conservation.
+459A.490 Paper conservation. (1) The Oregon Department of Administrative Services shall encourage paper conservation.
 
 (2) The department shall provide guidelines to state agencies and contractors on the availability of recycled paper and paper products, including the sources of supply and the potential uses of various grades of recycled paper.
 
 (3) The department shall review the total paper purchases and utilization of each state agency.
 
-(4) The department shall, in conjunction with the administrative heads of state agencies, develop procedures to eliminate excessive or unnecessary paper use, including but not limited to overpurchase of paper, overprinting of materials, purchase of too high a grade of paper, purchase of paper that is not recyclable and purchase of virgin paper when recycled paper is available in the same grade. [2003 c.794 §191] Note: See note under 459A.475. (Newsprint and Directories) 
+(4) The department shall, in conjunction with the administrative heads of state agencies, develop procedures to eliminate excessive or unnecessary paper use, including but not limited to overpurchase of paper, overprinting of materials, purchase of too high a grade of paper, purchase of paper that is not recyclable and purchase of virgin paper when recycled paper is available in the same grade. [2003 c.794 §191]
+
+Note: See note under 459A.475.
+
+(Newsprint and Directories)
 
 ## Provenance & change history
 

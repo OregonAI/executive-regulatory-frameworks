@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,49 @@ ORS 20.075 — Factors to be considered by court in awarding attorney fees; limi
 
 ## Full text
 
-20.075 Factors to be considered by court in awarding attorney fees; limitation on appellate review of attorney fee award; definition of “attorney” for purposes of laws authorizing award of attorney fees.
+20.075 Factors to be considered by court in awarding attorney fees; limitation on appellate review of attorney fee award; definition of “attorney” for purposes of laws authorizing award of attorney fees. (1) A court shall consider the following factors in determining whether to award attorney fees in any case in which an award of attorney fees is authorized by statute and in which the court has discretion to decide whether to award attorney fees:
 
-(1) A court shall consider the following factors in determining whether to award attorney fees in any case in which an award of attorney fees is authorized by statute and in which the court has discretion to decide whether to award attorney fees: (a) The conduct of the parties in the transactions or occurrences that gave rise to the litigation, including any conduct of a party that was reckless, willful, malicious, in bad faith or illegal. (b) The objective reasonableness of the claims and defenses asserted by the parties. (c) The extent to which an award of an attorney fee in the case would deter others from asserting good faith claims or defenses in similar cases. (d) The extent to which an award of an attorney fee in the case would deter others from asserting meritless claims and defenses. (e) The objective reasonableness of the parties and the diligence of the parties and their attorneys during the proceedings. (f) The objective reasonableness of the parties and the diligence of the parties in pursuing settlement of the dispute. (g) The amount that the court has awarded as a prevailing party fee under ORS 20.190. (h) Such other factors as the court may consider appropriate under the circumstances of the case.
+(a) The conduct of the parties in the transactions or occurrences that gave rise to the litigation, including any conduct of a party that was reckless, willful, malicious, in bad faith or illegal.
 
-(2) A court shall consider the factors specified in subsection
+(b) The objective reasonableness of the claims and defenses asserted by the parties.
 
-(1) of this section in determining the amount of an award of attorney fees in any case in which an award of attorney fees is authorized or required by statute. In addition, the court shall consider the following factors in determining the amount of an award of attorney fees in those cases: (a) The time and labor required in the proceeding, the novelty and difficulty of the questions involved in the proceeding and the skill needed to properly perform the legal services. (b) The likelihood, if apparent to the client, that the acceptance of the particular employment by the attorney would preclude the attorney from taking other cases. (c) The fee customarily charged in the locality for similar legal services. (d) The amount involved in the controversy and the results obtained. (e) The time limitations imposed by the client or the circumstances of the case. (f) The nature and length of the attorney’s professional relationship with the client. (g) The experience, reputation and ability of the attorney performing the services. (h) Whether the fee of the attorney is fixed or contingent. (i) Whether the attorney performed the services on a pro bono basis or the award of attorney fees otherwise promotes access to justice.
+(c) The extent to which an award of an attorney fee in the case would deter others from asserting good faith claims or defenses in similar cases.
+
+(d) The extent to which an award of an attorney fee in the case would deter others from asserting meritless claims and defenses.
+
+(e) The objective reasonableness of the parties and the diligence of the parties and their attorneys during the proceedings.
+
+(f) The objective reasonableness of the parties and the diligence of the parties in pursuing settlement of the dispute.
+
+(g) The amount that the court has awarded as a prevailing party fee under ORS 20.190.
+
+(h) Such other factors as the court may consider appropriate under the circumstances of the case.
+
+(2) A court shall consider the factors specified in subsection (1) of this section in determining the amount of an award of attorney fees in any case in which an award of attorney fees is authorized or required by statute. In addition, the court shall consider the following factors in determining the amount of an award of attorney fees in those cases:
+
+(a) The time and labor required in the proceeding, the novelty and difficulty of the questions involved in the proceeding and the skill needed to properly perform the legal services.
+
+(b) The likelihood, if apparent to the client, that the acceptance of the particular employment by the attorney would preclude the attorney from taking other cases.
+
+(c) The fee customarily charged in the locality for similar legal services.
+
+(d) The amount involved in the controversy and the results obtained.
+
+(e) The time limitations imposed by the client or the circumstances of the case.
+
+(f) The nature and length of the attorney’s professional relationship with the client.
+
+(g) The experience, reputation and ability of the attorney performing the services.
+
+(h) Whether the fee of the attorney is fixed or contingent.
+
+(i) Whether the attorney performed the services on a pro bono basis or the award of attorney fees otherwise promotes access to justice.
 
 (3) In any appeal from the award or denial of an attorney fee subject to this section, the court reviewing the award may not modify the decision of the court in making or denying an award, or the decision of the court as to the amount of the award, except upon a finding of an abuse of discretion.
 
 (4) Nothing in this section authorizes the award of an attorney fee in excess of a reasonable attorney fee.
 
-(5) As used in this section and in any provision of law authorizing an award of attorney fees, “attorney” includes an associate licensee of the Oregon State Bar practicing law in the licensee’s approved scope of practice. [1995 c.618 §6; 2001 c.417 §3; 2021 c.325 §1; 2023 c.72 §32; 2025 c.32 §68] 
+(5) As used in this section and in any provision of law authorizing an award of attorney fees, “attorney” includes an associate licensee of the Oregon State Bar practicing law in the licensee’s approved scope of practice. [1995 c.618 §6; 2001 c.417 §3; 2021 c.325 §1; 2023 c.72 §32; 2025 c.32 §68]
 
 ## Provenance & change history
 

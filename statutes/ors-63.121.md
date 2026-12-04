@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,21 @@ ORS 63.121 — Service on limited liability company. Chapter 63 (Limited Liabili
 
 ## Full text
 
-63.121 Service on limited liability company.
-
-(1) The registered agent appointed by a limited liability company shall be an agent of the limited liability company upon whom any process, notice or demand required or permitted by law to be served upon the limited liability company may be served.
+63.121 Service on limited liability company. (1) The registered agent appointed by a limited liability company shall be an agent of the limited liability company upon whom any process, notice or demand required or permitted by law to be served upon the limited liability company may be served.
 
 (2) The Secretary of State shall be an agent of a limited liability company including a dissolved limited liability company upon whom any such process, notice or demand may be served whenever the limited liability company fails to appoint or maintain a registered agent in this state or whenever the limited liability company’s registered agent cannot with reasonable diligence be found at the registered office.
 
-(3) Service shall be made on the Secretary of State by: (a) Serving on the Secretary of State or a clerk on duty at the office a copy of the process, notice or demand, with any papers required by law to be delivered in connection with the service, and the required fee for each party being served or by mailing to the office a copy of the process, notice or demand and the required fee for each party being served by certified or registered mail. (b) Transmittal by the person instituting the proceedings of notice of the service on the Secretary of State and copy of the process, notice or demand and accompanying papers to the limited liability company being served by certified or registered mail: (A) At the last registered office of the limited liability company as shown by the records on file in the office of the Secretary of State; and (B) At such address of the use of which the person initiating the proceedings knows or, on the basis of reasonable inquiry, has reason to believe is most likely to result in actual notice. (c) Filing with the appropriate court or other body, as part of the return of service, the return receipt of mailing and an affidavit of the person initiating the proceedings stating that this section has been complied with.
+(3) Service shall be made on the Secretary of State by:
+
+(a) Serving on the Secretary of State or a clerk on duty at the office a copy of the process, notice or demand, with any papers required by law to be delivered in connection with the service, and the required fee for each party being served or by mailing to the office a copy of the process, notice or demand and the required fee for each party being served by certified or registered mail.
+
+(b) Transmittal by the person instituting the proceedings of notice of the service on the Secretary of State and copy of the process, notice or demand and accompanying papers to the limited liability company being served by certified or registered mail:
+
+(A) At the last registered office of the limited liability company as shown by the records on file in the office of the Secretary of State; and
+
+(B) At such address of the use of which the person initiating the proceedings knows or, on the basis of reasonable inquiry, has reason to believe is most likely to result in actual notice.
+
+(c) Filing with the appropriate court or other body, as part of the return of service, the return receipt of mailing and an affidavit of the person initiating the proceedings stating that this section has been complied with.
 
 (4) The Secretary of State shall keep a record of all processes, notices and demands served upon the Secretary of State under this section.
 

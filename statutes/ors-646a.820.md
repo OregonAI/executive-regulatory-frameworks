@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -62,13 +62,25 @@ ORS 646A.820 — Definitions. Chapter 646A (Chapter 646A), 2025 Edition.
 
 (6) “Person” means an individual, partnership, corporation, incorporated or unincorporated association, joint stock company or any similar entity or combination of entities acting in concert.
 
-(7) “Portable electronics” means an electronics device that is portable and includes accessories and services, including but not limited to wireless services, related to use of the device. (8)(a) “Portable electronics insurance coverage” means insurance that provides coverage for the repair or replacement of portable electronics in the event of loss, theft, inoperability due to mechanical failure, malfunction, damage or need for repair or replacement as a result of some other covered source of peril. (b) “Portable electronics insurance coverage” does not include: (A) A service contract as defined in ORS 646A.152 that is governed by ORS 646A.150 to 646A.172; (B) A warranty; (C) A maintenance agreement as defined in ORS 646A.152; or (D) A policy of insurance covering the obligations of a vendor or of a portable electronics manufacturer under a warranty.
+(7) “Portable electronics” means an electronics device that is portable and includes accessories and services, including but not limited to wireless services, related to use of the device.
+
+(8)(a) “Portable electronics insurance coverage” means insurance that provides coverage for the repair or replacement of portable electronics in the event of loss, theft, inoperability due to mechanical failure, malfunction, damage or need for repair or replacement as a result of some other covered source of peril.
+
+(b) “Portable electronics insurance coverage” does not include:
+
+(A) A service contract as defined in ORS 646A.152 that is governed by ORS 646A.150 to 646A.172;
+
+(B) A warranty;
+
+(C) A maintenance agreement as defined in ORS 646A.152; or
+
+(D) A policy of insurance covering the obligations of a vendor or of a portable electronics manufacturer under a warranty.
 
 (9) “Supervising entity” means an insurer as defined in ORS 731.106, or an insurance producer as defined in ORS 731.104, that may or may not issue, sell or offer for sale policies of portable electronics insurance to vendor policyholders.
 
 (10) “Vendor” means a person engaged in the business of selling or leasing or offering for sale or lease portable electronics.
 
-(11) “Vendor policyholder” means a vendor that holds a limited license under ORS 646A.823 and that has been issued a policy by an insurer or a supervising entity pursuant to which the vendor may issue, sell or offer for sale portable electronics insurance coverage to customers. [Formerly 646A.575] 
+(11) “Vendor policyholder” means a vendor that holds a limited license under ORS 646A.823 and that has been issued a policy by an insurer or a supervising entity pursuant to which the vendor may issue, sell or offer for sale portable electronics insurance coverage to customers. [Formerly 646A.575]
 
 ## Provenance & change history
 

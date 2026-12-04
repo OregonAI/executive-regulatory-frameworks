@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 30.407 — Request for hearing following issuance of order under ORS 30.405.
 
 ## Full text
 
-30.407 Request for hearing following issuance of order under ORS 30.405.
+30.407 Request for hearing following issuance of order under ORS 30.405. (1) A person against whom an order is issued under ORS 30.405 may file a request for hearing with the court that issued the order within 30 days after the order is served on the person. A request under this section shall be in writing, shall be signed by the person and shall include the printed name, telephone number and mailing address of the person.
 
-(1) A person against whom an order is issued under ORS 30.405 may file a request for hearing with the court that issued the order within 30 days after the order is served on the person. A request under this section shall be in writing, shall be signed by the person and shall include the printed name, telephone number and mailing address of the person.
+(2) Upon the filing of a request under this section, the clerk of the court shall mail a copy of the request to the petitioner in the matter and shall notify the petitioner and the person filing the request of the date and time set for the hearing. [2005 c.158 §2]
 
-(2) Upon the filing of a request under this section, the clerk of the court shall mail a copy of the request to the petitioner in the matter and shall notify the petitioner and the person filing the request of the date and time set for the hearing. [2005 c.158 §2] Note: See note under 30.405. RECOVERY OF FINES AND FORFEITURES 
+Note: See note under 30.405.
+
+RECOVERY OF FINES AND FORFEITURES
 
 ## Provenance & change history
 

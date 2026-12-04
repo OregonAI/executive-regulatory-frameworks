@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 468B.330 — Action to collect costs. Chapter 468B (Chapter 468B), 2025 Edit
 
 ## Full text
 
-468B.330 Action to collect costs.
+468B.330 Action to collect costs. (1) If the amount of state-incurred expenses under ORS 468B.320 is not paid by the responsible person to the Environmental Quality Commission at the time provided in subsection (2) of this section, the Attorney General, upon the request of the Director of the Department of Environmental Quality, shall bring action in the name of the State of Oregon in the Circuit Court of Marion County or the circuit court of any other county in which the violation may have taken place to recover the amount specified in the order of the commission.
 
-(1) If the amount of state-incurred expenses under ORS 468B.320 is not paid by the responsible person to the Environmental Quality Commission at the time provided in subsection
-
-(2) of this section, the Attorney General, upon the request of the Director of the Department of Environmental Quality, shall bring action in the name of the State of Oregon in the Circuit Court of Marion County or the circuit court of any other county in which the violation may have taken place to recover the amount specified in the order of the commission.
-
-(2) Payment must be made within 15 days after the end of the appeal period or, if an appeal is filed, within 15 days after the court renders its decision if the decision affirms the order. [Formerly 449.165 and then 468.805] 
+(2) Payment must be made within 15 days after the end of the appeal period or, if an appeal is filed, within 15 days after the court renders its decision if the decision affirms the order. [Formerly 449.165 and then 468.805]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.186 — Remedies not exclusive. Chapter 30 (Actions and Suits in Particul
 
 ## Full text
 
-30.186 Remedies not exclusive. The remedies provided in ORS 30.180 to 30.186 are in addition to, and not in lieu of, any and all other remedies, both civil and criminal, provided by law. [1989 c.670 §4] 
+30.186 Remedies not exclusive. The remedies provided in ORS 30.180 to 30.186 are in addition to, and not in lieu of, any and all other remedies, both civil and criminal, provided by law. [1989 c.670 §4]
 
 ## Provenance & change history
 

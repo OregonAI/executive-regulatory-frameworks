@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -59,7 +59,7 @@ ORS 279A.155 — State procurement of paper. Chapter 279A (Public Contracting - 
 
 ## Full text
 
-279A.155 State procurement of paper. No less than 35 percent of state agency procurements of paper products may be from recycled paper products. [2003 c.794 §21] 
+279A.155 State procurement of paper. No less than 35 percent of state agency procurements of paper products may be from recycled paper products. [2003 c.794 §21]
 
 ## Provenance & change history
 

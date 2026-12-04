@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 79A.1073 — UCC 9-107A. Control of controllable electronic record, controll
 
 ## Full text
 
-79A.1073 UCC 9-107A. Control of controllable electronic record, controllable account or controllable payment intangible.
+79A.1073 UCC 9-107A. Control of controllable electronic record, controllable account or controllable payment intangible. (1) A secured party has control of a controllable electronic record as provided in ORS 80.1050.
 
-(1) A secured party has control of a controllable electronic record as provided in ORS 80.1050.
-
-(2) A secured party has control of a controllable account or controllable payment intangible if the secured party has control of the controllable electronic record that evidences the controllable account or controllable payment intangible. [2025 c.33 §48] 
+(2) A secured party has control of a controllable account or controllable payment intangible if the secured party has control of the controllable electronic record that evidences the controllable account or controllable payment intangible. [2025 c.33 §48]
 
 ## Provenance & change history
 

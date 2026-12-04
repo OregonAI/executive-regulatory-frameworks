@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 646A.072 — Exceptions to disclosure requirements. Chapter 646A (Chapter 64
 
 ## Full text
 
-646A.072 Exceptions to disclosure requirements.
+646A.072 Exceptions to disclosure requirements. (1) The requirement of disclosure under ORS 646A.070 does not apply:
 
-(1) The requirement of disclosure under ORS 646A.070 does not apply: (a) To any medium of advertising that accepts advertising in good faith without knowledge that the advertising violates any requirement under ORS 646A.070. (b) To the sale or the offering for sale of radio equipment used for land, marine or air mobile service or any like service, regardless of whether such equipment is capable of interconnection by manual or automatic means to a telephone line. (c) To equipment not intended for connection to the telephone network or to used equipment located on the customer’s premises.
+(a) To any medium of advertising that accepts advertising in good faith without knowledge that the advertising violates any requirement under ORS 646A.070.
 
-(2) The requirement of disclosure under ORS 646A.070 (1)(d), (e) and (f) does not apply if the seller satisfies applicable requirements under the federal Magnuson-Moss Warranty Act (15 U.S.C. 2301 to 2312), except that the seller must provide the purchaser a copy of the warranty at the time of sale. [Formerly 646.855] (Retail Pet Stores) 
+(b) To the sale or the offering for sale of radio equipment used for land, marine or air mobile service or any like service, regardless of whether such equipment is capable of interconnection by manual or automatic means to a telephone line.
+
+(c) To equipment not intended for connection to the telephone network or to used equipment located on the customer’s premises.
+
+(2) The requirement of disclosure under ORS 646A.070 (1)(d), (e) and (f) does not apply if the seller satisfies applicable requirements under the federal Magnuson-Moss Warranty Act (15 U.S.C. 2301 to 2312), except that the seller must provide the purchaser a copy of the warranty at the time of sale. [Formerly 646.855]
+
+(Retail Pet Stores)
 
 ## Provenance & change history
 

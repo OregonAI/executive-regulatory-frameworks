@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,11 @@ ORS 459A.330 — Prohibition against charging fee for collection, transportation
 
 ## Full text
 
-459A.330 Prohibition against charging fee for collection, transportation or recycling of covered electronic devices; exception.
+459A.330 Prohibition against charging fee for collection, transportation or recycling of covered electronic devices; exception. (1) Except as authorized in subsection (2) of this section, an electronics producer responsibility program or a collector participating in an electronics producer responsibility program may not charge a fee to covered entities for the collection, transportation or recycling of covered electronic devices.
 
-(1) Except as authorized in subsection
+(2) A collector that provides a premium service to a covered entity may charge for the additional cost of providing the premium service. [2007 c.302 §8; 2023 c.259 §17]
 
-(2) of this section, an electronics producer responsibility program or a collector participating in an electronics producer responsibility program may not charge a fee to covered entities for the collection, transportation or recycling of covered electronic devices.
-
-(2) A collector that provides a premium service to a covered entity may charge for the additional cost of providing the premium service. [2007 c.302 §8; 2023 c.259 §17] Note: See note under 459A.300. 
+Note: See note under 459A.300.
 
 ## Provenance & change history
 

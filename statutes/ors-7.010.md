@@ -23,7 +23,7 @@ enacted: 1969
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,13 @@ ORS 7.010 — Records of court; minimum record retention schedules. Chapter 7 (R
 
 ## Full text
 
-7.010 Records of court; minimum record retention schedules.
-
-(1) The records of the circuit courts include a register and jury register.
+7.010 Records of court; minimum record retention schedules. (1) The records of the circuit courts include a register and jury register.
 
 (2) The record of the Supreme Court and the Court of Appeals is a register.
 
 (3) All references in this chapter to the clerk or court administrator relate to the office of the clerk or court administrator of the appropriate trial or appellate court.
 
-(4) Minimum record retention schedules and standards for all records of the state courts and the administrative offices of the state courts may be prescribed by the State Court Administrator pursuant to ORS 8.125. The State Court Administrator shall ensure that the minimum record retention schedules and standards prescribed under ORS 8.125 conform with policies and standards established by the State Archivist under ORS 192.105, 357.825 and 357.835
-
-(1) for public records valued for legal, administrative, fiscal, tribal cultural, historical or research purposes. [Amended by 1969 c.198 §34; 1975 c.588 §3; 1985 c.540 §1; 1989 c.768 §2; 1995 c.244 §9; 2003 c.576 §174; 2023 c.35 §8] 
+(4) Minimum record retention schedules and standards for all records of the state courts and the administrative offices of the state courts may be prescribed by the State Court Administrator pursuant to ORS 8.125. The State Court Administrator shall ensure that the minimum record retention schedules and standards prescribed under ORS 8.125 conform with policies and standards established by the State Archivist under ORS 192.105, 357.825 and 357.835 (1) for public records valued for legal, administrative, fiscal, tribal cultural, historical or research purposes. [Amended by 1969 c.198 §34; 1975 c.588 §3; 1985 c.540 §1; 1989 c.768 §2; 1995 c.244 §9; 2003 c.576 §174; 2023 c.35 §8]
 
 ## Provenance & change history
 

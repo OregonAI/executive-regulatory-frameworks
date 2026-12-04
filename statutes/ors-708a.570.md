@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.570 — Community development corporations. Chapter 708A (Chapter 708A)
 
 ## Full text
 
-708A.570 Community development corporations. Investments in community development corporations under ORS 708A.150 must be accounted for on an institution’s books as “other assets.” If the community development corporation is organized under the Oregon Nonprofit Corporation Law, the stock of the corporation purchased by the institution, or the institution’s membership in the corporation if it does not issue stock, shall be carried on the books of the institution at a value not exceeding $1. [1997 c.631 §189] 
+708A.570 Community development corporations. Investments in community development corporations under ORS 708A.150 must be accounted for on an institution’s books as “other assets.” If the community development corporation is organized under the Oregon Nonprofit Corporation Law, the stock of the corporation purchased by the institution, or the institution’s membership in the corporation if it does not issue stock, shall be carried on the books of the institution at a value not exceeding $1. [1997 c.631 §189]
 
 ## Provenance & change history
 

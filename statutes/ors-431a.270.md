@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,11 +49,9 @@ ORS 431A.270 — Testing for compliance; fee schedule; rules. Chapter 431A (Chap
 
 ## Full text
 
-431A.270 Testing for compliance; fee schedule; rules.
+431A.270 Testing for compliance; fee schedule; rules. (1) The Oregon Health Authority may conduct testing of children’s products sold or offered for sale in this state in order to determine compliance with ORS 431A.258, 431A.260 and 431A.263.
 
-(1) The Oregon Health Authority may conduct testing of children’s products sold or offered for sale in this state in order to determine compliance with ORS 431A.258, 431A.260 and 431A.263.
-
-(2) The authority may establish by rule a schedule of fees for manufacturers of children’s products that are based on the costs to the authority for administering ORS 431A.253 to 431A.280. Fees collected by the authority under this subsection shall be deposited in the High Priority Chemicals of Concern for Children’s Health Fund established under ORS 431A.278. [2015 c.786 §9] 
+(2) The authority may establish by rule a schedule of fees for manufacturers of children’s products that are based on the costs to the authority for administering ORS 431A.253 to 431A.280. Fees collected by the authority under this subsection shall be deposited in the High Priority Chemicals of Concern for Children’s Health Fund established under ORS 431A.278. [2015 c.786 §9]
 
 ## Provenance & change history
 

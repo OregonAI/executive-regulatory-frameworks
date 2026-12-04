@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 70.990 — Penalty for signing false document. Chapter 70 (Limited Partnersh
 
 ## Full text
 
-70.990 Penalty for signing false document.
+70.990 Penalty for signing false document. (1) A person commits the crime of signing a false document for filing if the person:
 
-(1) A person commits the crime of signing a false document for filing if the person: (a) Knows the document is false in any material respect; and (b) Signs the document with an intent that the document be delivered to the office of the Secretary of State for filing under this chapter.
+(a) Knows the document is false in any material respect; and
 
-(2) Signing a false document for filing is a Class A misdemeanor. [2013 c.158 §10] 
+(b) Signs the document with an intent that the document be delivered to the office of the Secretary of State for filing under this chapter.
+
+(2) Signing a false document for filing is a Class A misdemeanor. [2013 c.158 §10]
 
 ## Provenance & change history
 

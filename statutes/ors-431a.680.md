@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 431A.680 — Dissemination of informational materials. Chapter 431A (Chapter
 
 ## Full text
 
-431A.680 Dissemination of informational materials.
+431A.680 Dissemination of informational materials. (1) Physicians, nurse midwives, naturopathic physicians and other licensed health care professionals who provide prenatal and postnatal care to patients may provide to each patient, and family members of the patient, if appropriate, the informational materials published by the Oregon Health Authority under ORS 431A.675 or other maternal mental health education materials that are approved by the authority.
 
-(1) Physicians, nurse midwives, naturopathic physicians and other licensed health care professionals who provide prenatal and postnatal care to patients may provide to each patient, and family members of the patient, if appropriate, the informational materials published by the Oregon Health Authority under ORS 431A.675 or other maternal mental health education materials that are approved by the authority.
-
-(2) Hospitals and other health care facilities that provide maternity care may give postnatal and post-pregnancy loss patients, and family members of the patients, if appropriate, prior to the discharge of the patient, the informational materials published by the authority under ORS 431A.675 or other maternal mental health education materials that are approved by the authority. [Formerly 431.864; 2017 c.356 §60] 
+(2) Hospitals and other health care facilities that provide maternity care may give postnatal and post-pregnancy loss patients, and family members of the patients, if appropriate, prior to the discharge of the patient, the informational materials published by the authority under ORS 431A.675 or other maternal mental health education materials that are approved by the authority. [Formerly 431.864; 2017 c.356 §60]
 
 ## Provenance & change history
 

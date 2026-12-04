@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 65.234 — Adjournment. Chapter 65 (Nonprofit Corporations), 2025 Edition.
 
 ## Full text
 
-65.234 Adjournment. Unless otherwise provided in the articles of incorporation or bylaws, a majority of votes represented at a meeting of members, whether or not a quorum, may adjourn the meeting from time to time to a different time and place without further notice to any member of any adjournment, except as such notice may be required by ORS 65.214 (4). At the adjourned meeting at which a quorum is present, any business may be transacted that might have been transacted at the meeting originally held. [1989 c.1010 §68] 
+65.234 Adjournment. Unless otherwise provided in the articles of incorporation or bylaws, a majority of votes represented at a meeting of members, whether or not a quorum, may adjourn the meeting from time to time to a different time and place without further notice to any member of any adjournment, except as such notice may be required by ORS 65.214 (4). At the adjourned meeting at which a quorum is present, any business may be transacted that might have been transacted at the meeting originally held. [1989 c.1010 §68]
 
 ## Provenance & change history
 

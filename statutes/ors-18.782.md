@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 18.782 — Hearing. Chapter 18 (Judgments), 2025 Edition.
 
 ## Full text
 
-18.782 Hearing. Witnesses, including the debtor and garnishee, may be required to appear and testify at a hearing held pursuant to an order issued under ORS 18.778. The proceedings against a garnishee shall be tried by the court as upon the trial of an issue of law between a plaintiff and defendant. [2001 c.249 §54] 
+18.782 Hearing. Witnesses, including the debtor and garnishee, may be required to appear and testify at a hearing held pursuant to an order issued under ORS 18.778. The proceedings against a garnishee shall be tried by the court as upon the trial of an issue of law between a plaintiff and defendant. [2001 c.249 §54]
 
 ## Provenance & change history
 

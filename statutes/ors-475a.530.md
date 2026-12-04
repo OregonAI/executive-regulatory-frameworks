@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,19 @@ ORS 475A.530 — Local time, place and manner regulations. Chapter 475A (Chapter
 
 ## Full text
 
-475A.530 Local time, place and manner regulations.
+475A.530 Local time, place and manner regulations. (1) For purposes of this section, “reasonable regulations” includes:
 
-(1) For purposes of this section, “reasonable regulations” includes: (a) Reasonable conditions on the manner in which a psilocybin product manufacturer that holds a license issued under ORS 475A.290 may manufacture psilocybin products; (b) Reasonable conditions on the manner in which a psilocybin service center operator that holds a license issued under ORS 475A.305 may provide psilocybin services; (c) Reasonable limitations on the hours during which a premises for which a license has been issued under ORS 475A.210 to 475A.722 may operate; (d) Reasonable requirements related to the public’s access to a premises for which a license has been issued under ORS 475A.210 to 475A.722; and (e) Reasonable limitations on where a premises for which a license may be issued under ORS 475A.210 to 475A.722 may be located.
+(a) Reasonable conditions on the manner in which a psilocybin product manufacturer that holds a license issued under ORS 475A.290 may manufacture psilocybin products;
 
-(2) Notwithstanding ORS 30.935, 215.253
+(b) Reasonable conditions on the manner in which a psilocybin service center operator that holds a license issued under ORS 475A.305 may provide psilocybin services;
 
-(1) or 633.738, the governing body of a city or county may adopt ordinances that impose reasonable regulations on the operation of businesses located at premises for which a license has been issued under ORS 475A.210 to 475A.722 if the premises are located in the area subject to the jurisdiction of the city or county, except that the governing body of a city or county may not adopt an ordinance that prohibits a premises for which a license has been issued under ORS 475A.305 from being located within a distance that is greater than 1,000 feet of another premises for which a license has been issued under ORS 475A.305. [2021 c.1 §81] 
+(c) Reasonable limitations on the hours during which a premises for which a license has been issued under ORS 475A.210 to 475A.722 may operate;
+
+(d) Reasonable requirements related to the public’s access to a premises for which a license has been issued under ORS 475A.210 to 475A.722; and
+
+(e) Reasonable limitations on where a premises for which a license may be issued under ORS 475A.210 to 475A.722 may be located.
+
+(2) Notwithstanding ORS 30.935, 215.253 (1) or 633.738, the governing body of a city or county may adopt ordinances that impose reasonable regulations on the operation of businesses located at premises for which a license has been issued under ORS 475A.210 to 475A.722 if the premises are located in the area subject to the jurisdiction of the city or county, except that the governing body of a city or county may not adopt an ordinance that prohibits a premises for which a license has been issued under ORS 475A.305 from being located within a distance that is greater than 1,000 feet of another premises for which a license has been issued under ORS 475A.305. [2021 c.1 §81]
 
 ## Provenance & change history
 

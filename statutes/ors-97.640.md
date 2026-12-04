@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 97.640 — Waiver or termination of vested right of interment. Chapter 97 (R
 
 ## Full text
 
-97.640 Waiver or termination of vested right of interment. A vested right of interment may be waived and is terminated upon the interment elsewhere of the remains of the person in whom it is vested. 
+97.640 Waiver or termination of vested right of interment. A vested right of interment may be waived and is terminated upon the interment elsewhere of the remains of the person in whom it is vested.
 
 ## Provenance & change history
 

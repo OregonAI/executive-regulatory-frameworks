@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 70.065 — Filing, service, copying and certification fees. Chapter 70 (Limi
 
 ## Full text
 
-70.065 Filing, service, copying and certification fees. The Secretary of State shall collect the fees described in ORS 56.140 for each document delivered for filing under this chapter and for process served on the secretary under this chapter. The secretary may collect the fees described in ORS 56.140 for copying any public record under this chapter, certifying the copy or certifying to other facts of record under this chapter. [1991 c.132 §12; 1999 c.362 §§54,54a] 
+70.065 Filing, service, copying and certification fees. The Secretary of State shall collect the fees described in ORS 56.140 for each document delivered for filing under this chapter and for process served on the secretary under this chapter. The secretary may collect the fees described in ORS 56.140 for copying any public record under this chapter, certifying the copy or certifying to other facts of record under this chapter. [1991 c.132 §12; 1999 c.362 §§54,54a]
 
 ## Provenance & change history
 

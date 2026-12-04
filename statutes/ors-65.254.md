@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 65.254 — Voting agreements. Chapter 65 (Nonprofit Corporations), 2025 Edit
 
 ## Full text
 
-65.254 Voting agreements.
-
-(1) Two or more members may provide for the manner in which they will vote by signing an agreement for that purpose. Such agreements may be valid for a period of up to 10 years. For public benefit corporations such agreements must have a reasonable purpose not inconsistent with the corporation’s public or charitable purposes.
+65.254 Voting agreements. (1) Two or more members may provide for the manner in which they will vote by signing an agreement for that purpose. Such agreements may be valid for a period of up to 10 years. For public benefit corporations such agreements must have a reasonable purpose not inconsistent with the corporation’s public or charitable purposes.
 
 (2) A voting agreement created under this section is specifically enforceable. [1989 c.1010 §69]
 

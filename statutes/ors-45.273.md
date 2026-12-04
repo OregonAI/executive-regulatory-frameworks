@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,11 +53,9 @@ ORS 45.273 — Policy. Chapter 45 (Testimony Generally), 2025 Edition.
 
 ## Full text
 
-45.273 Policy.
+45.273 Policy. (1) It is declared to be the policy of this state to secure the constitutional rights and other rights of persons who are unable to readily understand or communicate in the English language because of a non-English-speaking cultural background or a disability, and who as a result cannot be fully protected in administrative and court proceedings unless qualified interpreters are available to provide assistance.
 
-(1) It is declared to be the policy of this state to secure the constitutional rights and other rights of persons who are unable to readily understand or communicate in the English language because of a non-English-speaking cultural background or a disability, and who as a result cannot be fully protected in administrative and court proceedings unless qualified interpreters are available to provide assistance.
-
-(2) It is the intent of the Legislative Assembly in passing ORS 45.272 to 45.297 to provide a procedure for the qualification and use of court interpreters. Nothing in ORS 45.272 to 45.297 abridges the rights or obligations of parties under other laws or court rules. [1993 c.687 §1; 1999 c.1041 §1] 
+(2) It is the intent of the Legislative Assembly in passing ORS 45.272 to 45.297 to provide a procedure for the qualification and use of court interpreters. Nothing in ORS 45.272 to 45.297 abridges the rights or obligations of parties under other laws or court rules. [1993 c.687 §1; 1999 c.1041 §1]
 
 ## Provenance & change history
 

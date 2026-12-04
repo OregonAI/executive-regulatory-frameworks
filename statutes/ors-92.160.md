@@ -23,7 +23,7 @@ enacted: 1965
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 92.160 — Notice to Real Estate Commissioner of receipt of subdivision plat
 
 ## Full text
 
-92.160 Notice to Real Estate Commissioner of receipt of subdivision plat. If the comprehensive plan and land use regulations of a city or county have not been acknowledged under ORS 197.251, the city engineer, city surveyor or county surveyor shall immediately notify the Real Estate Commissioner in writing of receipt for approval of any subdivision plat pursuant to ORS 92.100 (1). The notification shall include a general description of the land with the number of lots and total acreage covered by the subdivision plat and the names of the persons submitting the subdivision plat for approval. [1965 c.584 §2; 1983 c.570 §6a; 1989 c.772 §22] 
+92.160 Notice to Real Estate Commissioner of receipt of subdivision plat. If the comprehensive plan and land use regulations of a city or county have not been acknowledged under ORS 197.251, the city engineer, city surveyor or county surveyor shall immediately notify the Real Estate Commissioner in writing of receipt for approval of any subdivision plat pursuant to ORS 92.100 (1). The notification shall include a general description of the land with the number of lots and total acreage covered by the subdivision plat and the names of the persons submitting the subdivision plat for approval. [1965 c.584 §2; 1983 c.570 §6a; 1989 c.772 §22]
 
 ## Provenance & change history
 

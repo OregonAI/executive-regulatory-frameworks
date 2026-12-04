@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 80.1030 — UCC 12.103. Relation to Article 9 and consumer laws. Chapter 80 
 
 ## Full text
 
-80.1030 UCC 12.103. Relation to Article 9 and consumer laws.
+80.1030 UCC 12.103. Relation to Article 9 and consumer laws. (1) If there is a conflict between ORS 80.1010 to 80.1070 and ORS chapter 79A, ORS chapter 79A governs.
 
-(1) If there is a conflict between ORS 80.1010 to 80.1070 and ORS chapter 79A, ORS chapter 79A governs.
-
-(2) A transaction subject to ORS 80.1010 to 80.1070 is subject to any applicable rule of law that establishes a different rule for consumers. [2025 c.33 §96] 
+(2) A transaction subject to ORS 80.1010 to 80.1070 is subject to any applicable rule of law that establishes a different rule for consumers. [2025 c.33 §96]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 475C.021 — Authority to purchase, possess, seize, transfer to licensee or 
 
 ## Full text
 
-475C.021 Authority to purchase, possess, seize, transfer to licensee or dispose of marijuana items. Subject to any applicable provision of ORS chapter 183, the Oregon Liquor and Cannabis Commission may purchase, possess, seize, transfer to a licensee or dispose of marijuana items as is necessary for the commission to ensure compliance with and enforce the provisions of ORS 475C.005 to 475C.525 and 475C.540 to 475C.586 and any rule adopted under ORS 475C.005 to 475C.525 and 475C.540 to 475C.586. [Formerly 475B.030; 2023 c.519 §6] 
+475C.021 Authority to purchase, possess, seize, transfer to licensee or dispose of marijuana items. Subject to any applicable provision of ORS chapter 183, the Oregon Liquor and Cannabis Commission may purchase, possess, seize, transfer to a licensee or dispose of marijuana items as is necessary for the commission to ensure compliance with and enforce the provisions of ORS 475C.005 to 475C.525 and 475C.540 to 475C.586 and any rule adopted under ORS 475C.005 to 475C.525 and 475C.540 to 475C.586. [Formerly 475B.030; 2023 c.519 §6]
 
 ## Provenance & change history
 

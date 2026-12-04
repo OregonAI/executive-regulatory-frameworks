@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 87.081 — Filing affidavit with county officer. Chapter 87 (Statutory Liens
 
 ## Full text
 
-87.081 Filing affidavit with county officer.
+87.081 Filing affidavit with county officer. (1) When a person files a bond with the recording officer of the county under ORS 87.076 and serves notice of the filing upon the lien claimant, the person shall file with the same recording officer an affidavit stating that such notice was served.
 
-(1) When a person files a bond with the recording officer of the county under ORS 87.076 and serves notice of the filing upon the lien claimant, the person shall file with the same recording officer an affidavit stating that such notice was served.
-
-(2) When a person deposits money with the treasurer of a county under ORS 87.076 and serves notice of the deposit upon the lien claimant, the person shall file with the recording officer of the same county an affidavit stating that the deposit was made and notice was served. [1975 c.466 §19; 2005 c.22 §54] 
+(2) When a person deposits money with the treasurer of a county under ORS 87.076 and serves notice of the deposit upon the lien claimant, the person shall file with the recording officer of the same county an affidavit stating that the deposit was made and notice was served. [1975 c.466 §19; 2005 c.22 §54]
 
 ## Provenance & change history
 

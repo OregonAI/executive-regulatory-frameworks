@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 468A.597 — Duty to dispose of straw. Chapter 468A (Chapter 468A), 2025 Edi
 
 ## Full text
 
-468A.597 Duty to dispose of straw. Unless otherwise specifically agreed by the parties, after straw is removed from the fields of the grower, the responsibility for the further disposition of the straw, including burning or disposal, shall be upon the person who bales or removes the straw. [1993 c.414 §2] 
+468A.597 Duty to dispose of straw. Unless otherwise specifically agreed by the parties, after straw is removed from the fields of the grower, the responsibility for the further disposition of the straw, including burning or disposal, shall be upon the person who bales or removes the straw. [1993 c.414 §2]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 53.275 — Payment of fine and costs by defendant. Chapter 53 (Criminal Acti
 
 ## Full text
 
-53.275 Payment of fine and costs by defendant. If the fine and costs, or any part thereof, are paid before commitment, they shall be paid to the justice. Thereafter they shall be paid to the officer in whose custody the defendant is at the time of the payment, which officer shall immediately pay the same to the justice. [Formerly 156.310] 
+53.275 Payment of fine and costs by defendant. If the fine and costs, or any part thereof, are paid before commitment, they shall be paid to the justice. Thereafter they shall be paid to the officer in whose custody the defendant is at the time of the payment, which officer shall immediately pay the same to the justice. [Formerly 156.310]
 
 ## Provenance & change history
 

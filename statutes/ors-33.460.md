@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 33.460 — Jurisdiction; grounds; procedure. Chapter 33 (Special Proceedings
 
 ## Full text
 
-33.460 Jurisdiction; grounds; procedure.
-
-(1) Application for legal change of sex of a person may be heard and determined by any circuit court in this state. A circuit court may order a legal change of sex and enter a judgment indicating the change of sex if the individual attests that the individual has undergone surgical, hormonal or other treatment appropriate for the individual for the purpose of affirming gender identity.
+33.460 Jurisdiction; grounds; procedure. (1) Application for legal change of sex of a person may be heard and determined by any circuit court in this state. A circuit court may order a legal change of sex and enter a judgment indicating the change of sex if the individual attests that the individual has undergone surgical, hormonal or other treatment appropriate for the individual for the purpose of affirming gender identity.
 
 (2) The court may order a legal change of sex and enter the judgment in the same manner as that provided for change of name of a person under ORS 33.410.
 

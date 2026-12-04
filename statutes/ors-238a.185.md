@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 238A.185 — Early retirement. Chapter 238A (Chapter 238A), 2025 Edition.
 
 ## Full text
 
-238A.185 Early retirement. A member of the pension program who is vested may retire with a reduced pension that is the actuarial equivalent of the pension provided for in ORS 238A.180 at any time on or after the member’s earliest retirement date as described in ORS 238A.165. [2003 c.733 §19] 
+238A.185 Early retirement. A member of the pension program who is vested may retire with a reduced pension that is the actuarial equivalent of the pension provided for in ORS 238A.180 at any time on or after the member’s earliest retirement date as described in ORS 238A.165. [2003 c.733 §19]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,31 @@ ORS 90.572 — Submeter billing. Chapter 90 (Residential Landlord and Tenant), 2
 
 ## Full text
 
-90.572 Submeter billing.
+90.572 Submeter billing. (1) If allowed by a written rental agreement, a landlord using submeter billing may require a tenant to pay to the landlord a utility or service charge that has been billed by a utility or service provider to the landlord for utility or service provided directly to the tenant’s space as measured by a submeter.
 
-(1) If allowed by a written rental agreement, a landlord using submeter billing may require a tenant to pay to the landlord a utility or service charge that has been billed by a utility or service provider to the landlord for utility or service provided directly to the tenant’s space as measured by a submeter.
+(2) A utility or service charge to be assessed to a tenant under this section may consist of only:
 
-(2) A utility or service charge to be assessed to a tenant under this section may consist of only: (a) The cost of the utility or service provided to the tenant’s space and under the tenant’s control, as measured by the submeter, at a rate no greater than the average rate billed to the landlord by the utility or service provider, not including any base or service charge; (b) The cost of any sewer service for wastewater as a percentage of the tenant’s water charge as measured by a submeter, if the utility or service provider charges the landlord for sewer service as a percentage of water provided; (c) A pro rata portion of the cost of sewer service for storm water and wastewater if the utility or service provider does not charge the landlord for sewer service as a percentage of water provided; (d) A pro rata portion of any public service charge assessed to the landlord under ORS 90.570; (e) A pro rata portion of costs to provide a utility or service to a common area; (f) A pro rata portion of any base or service charge billed to the landlord by the utility or service provider, including but not limited to any tax passed through by the provider; and (g) A pro rata portion of the cost to read water meters and to bill tenants for water if: (A) A third party service reads the meters and bills tenants for the landlord; (B) The third party service charge does not include any other costs, including costs for repairs, maintenance, inspections or collection efforts; and (C) The landlord allows the tenants to inspect the third party’s billing records as provided by ORS 90.582.
+(a) The cost of the utility or service provided to the tenant’s space and under the tenant’s control, as measured by the submeter, at a rate no greater than the average rate billed to the landlord by the utility or service provider, not including any base or service charge;
 
-(3) Except as provided in subsection
+(b) The cost of any sewer service for wastewater as a percentage of the tenant’s water charge as measured by a submeter, if the utility or service provider charges the landlord for sewer service as a percentage of water provided;
 
-(2) of this section, the landlord may not bill or collect more money from tenants for utilities or services than the utility or service provider charges the landlord. A utility or service charge to be assessed to a tenant under this section may not include any additional charge, including any costs of the landlord, for the installation or maintenance of the utility or service system or any profit for the landlord. [Formerly 90.536] 
+(c) A pro rata portion of the cost of sewer service for storm water and wastewater if the utility or service provider does not charge the landlord for sewer service as a percentage of water provided;
+
+(d) A pro rata portion of any public service charge assessed to the landlord under ORS 90.570;
+
+(e) A pro rata portion of costs to provide a utility or service to a common area;
+
+(f) A pro rata portion of any base or service charge billed to the landlord by the utility or service provider, including but not limited to any tax passed through by the provider; and
+
+(g) A pro rata portion of the cost to read water meters and to bill tenants for water if:
+
+(A) A third party service reads the meters and bills tenants for the landlord;
+
+(B) The third party service charge does not include any other costs, including costs for repairs, maintenance, inspections or collection efforts; and
+
+(C) The landlord allows the tenants to inspect the third party’s billing records as provided by ORS 90.582.
+
+(3) Except as provided in subsection (2) of this section, the landlord may not bill or collect more money from tenants for utilities or services than the utility or service provider charges the landlord. A utility or service charge to be assessed to a tenant under this section may not include any additional charge, including any costs of the landlord, for the installation or maintenance of the utility or service system or any profit for the landlord. [Formerly 90.536]
 
 ## Provenance & change history
 

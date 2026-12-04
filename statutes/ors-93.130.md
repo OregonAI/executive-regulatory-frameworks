@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 93.130 — Conveyance of land in adverse possession of another. Chapter 93 (
 
 ## Full text
 
-93.130 Conveyance of land in adverse possession of another. No grant or conveyance of lands or interest therein is void for the reason that at the time of its execution the lands were in the actual possession of another claiming adversely. 
+93.130 Conveyance of land in adverse possession of another. No grant or conveyance of lands or interest therein is void for the reason that at the time of its execution the lands were in the actual possession of another claiming adversely.
 
 ## Provenance & change history
 

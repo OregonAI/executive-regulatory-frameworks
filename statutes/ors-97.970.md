@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 97.970 — Search for document of anatomical gift or refusal; duty to send d
 
 ## Full text
 
-97.970 Search for document of anatomical gift or refusal; duty to send document or refusal to hospital.
+97.970 Search for document of anatomical gift or refusal; duty to send document or refusal to hospital. (1) The following persons shall make a reasonable search of an individual who the persons reasonably believe is dead or near death for a document of gift or other information identifying the individual as a donor or as an individual who made a refusal:
 
-(1) The following persons shall make a reasonable search of an individual who the persons reasonably believe is dead or near death for a document of gift or other information identifying the individual as a donor or as an individual who made a refusal: (a) A law enforcement officer, firefighter, emergency medical services provider or other emergency rescuer finding the individual; and (b) If no other source of the information is immediately available, a hospital, as soon as practicable after the individual’s arrival at the hospital.
+(a) A law enforcement officer, firefighter, emergency medical services provider or other emergency rescuer finding the individual; and
+
+(b) If no other source of the information is immediately available, a hospital, as soon as practicable after the individual’s arrival at the hospital.
 
 (2) If a document of gift or a refusal to make an anatomical gift is located by the search required by subsection (1)(a) of this section and the individual or deceased individual to whom it relates is taken to a hospital, the person responsible for conducting the search shall send the document of gift or the refusal to the hospital.
 
-(3) A person is not subject to criminal or civil liability for failing to discharge the duties imposed by this section but may be subject to administrative sanctions. [2007 c.681 §11; 2011 c.703 §22] Note: See note under 97.951. 
+(3) A person is not subject to criminal or civil liability for failing to discharge the duties imposed by this section but may be subject to administrative sanctions. [2007 c.681 §11; 2011 c.703 §22]
+
+Note: See note under 97.951.
 
 ## Provenance & change history
 

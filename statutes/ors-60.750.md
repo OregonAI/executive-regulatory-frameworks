@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,7 +60,27 @@ ORS 60.750 — Definitions for ORS 60.750 to 60.770. Chapter 60 (Private Corpora
 
 (5) “Minimum status vote” means a decision that an entity makes in accordance with ORS 60.756.
 
-(6) “Third-party standard” means a recognized standard for defining, reporting and assessing an entity’s social and environmental performance that: (a) Establishes criteria that apply to all of the interests described in ORS 60.760 (1)(b), (c), (d), (e) and (f); (b) Is developed by an organization that is not under the control of the benefit company or any of the benefit company’s affiliates; and (c) Has information publicly available concerning: (A) The criteria the standard uses to measure an entity’s overall social and environmental performance and the relative weight the standard gives to each criterion; (B) The process by which the standard is developed and revised; and (C) The organization that developed the standard that is sufficient in detail to disclose any relationships that might compromise the organization’s independence, including: (i) The material owners and members of the organization’s governing body; (ii) How the organization selects members of the organization’s governing body; and (iii) The organization’s sources of financial support. [2013 c.269 §1] Note: 60.750 to 60.770 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 60 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(6) “Third-party standard” means a recognized standard for defining, reporting and assessing an entity’s social and environmental performance that:
+
+(a) Establishes criteria that apply to all of the interests described in ORS 60.760 (1)(b), (c), (d), (e) and (f);
+
+(b) Is developed by an organization that is not under the control of the benefit company or any of the benefit company’s affiliates; and
+
+(c) Has information publicly available concerning:
+
+(A) The criteria the standard uses to measure an entity’s overall social and environmental performance and the relative weight the standard gives to each criterion;
+
+(B) The process by which the standard is developed and revised; and
+
+(C) The organization that developed the standard that is sufficient in detail to disclose any relationships that might compromise the organization’s independence, including:
+
+(i) The material owners and members of the organization’s governing body;
+
+(ii) How the organization selects members of the organization’s governing body; and
+
+(iii) The organization’s sources of financial support. [2013 c.269 §1]
+
+Note: 60.750 to 60.770 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 60 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

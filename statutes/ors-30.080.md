@@ -23,7 +23,7 @@ enacted: 1953
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.080 — Effect of death of wrongdoer. Chapter 30 (Actions and Suits in Pa
 
 ## Full text
 
-30.080 Effect of death of wrongdoer. Claims for relief arising out of injury to or death of a person, caused by the wrongful act or negligence of another, shall not abate upon the death of the wrongdoer, and the injured person or the personal representatives of the one meeting death, as above stated, shall have a claim for relief against the personal representatives of the wrongdoer as if the wrongdoer had survived, except for those damages provided for in ORS 30.020 (2)(e). [Amended by 1953 c.600 §3; 1961 c.437 §2; 1967 c.544 §2; 1973 c.742 §1; 1983 c.662 §1] 
+30.080 Effect of death of wrongdoer. Claims for relief arising out of injury to or death of a person, caused by the wrongful act or negligence of another, shall not abate upon the death of the wrongdoer, and the injured person or the personal representatives of the one meeting death, as above stated, shall have a claim for relief against the personal representatives of the wrongdoer as if the wrongdoer had survived, except for those damages provided for in ORS 30.020 (2)(e). [Amended by 1953 c.600 §3; 1961 c.437 §2; 1967 c.544 §2; 1973 c.742 §1; 1983 c.662 §1]
 
 ## Provenance & change history
 

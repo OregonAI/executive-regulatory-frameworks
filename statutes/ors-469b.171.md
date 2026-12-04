@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 469B.171 — Assistance with facility purchase for investor-owned utility cu
 
 ## Full text
 
-469B.171 Assistance with facility purchase for investor-owned utility customers.
-
-(1) An investor-owned utility may offer cash payments to assist the utility’s commercial and industrial customers in purchasing a facility as defined in ORS 469B.130, including but not limited to an alternative fuel vehicle refueling station. The utility may pay the customer the present value to the utility of the tax credit to which the customer would be entitled under ORS 469B.130 to 469B.169.
+469B.171 Assistance with facility purchase for investor-owned utility customers. (1) An investor-owned utility may offer cash payments to assist the utility’s commercial and industrial customers in purchasing a facility as defined in ORS 469B.130, including but not limited to an alternative fuel vehicle refueling station. The utility may pay the customer the present value to the utility of the tax credit to which the customer would be entitled under ORS 469B.130 to 469B.169.
 
 (2) As used in this section, “cash payment” and “investor-owned utility” have the meanings given those terms in ORS 469.631. [Formerly 469.878]
 

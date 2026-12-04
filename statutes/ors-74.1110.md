@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 74.1110 — Statute of limitations. Chapter 74 (Bank Deposits and Collection
 
 ## Full text
 
-74.1110 Statute of limitations. An action to enforce an obligation, duty or right arising under this chapter must be commenced within three years after the claim for relief accrues. [1993 c.545 §83] 
+74.1110 Statute of limitations. An action to enforce an obligation, duty or right arising under this chapter must be commenced within three years after the claim for relief accrues. [1993 c.545 §83]
 
 ## Provenance & change history
 

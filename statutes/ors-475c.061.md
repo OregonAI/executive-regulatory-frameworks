@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 475C.061 — Authority for licensee other than laboratory licensee to hold m
 
 ## Full text
 
-475C.061 Authority for licensee other than laboratory licensee to hold multiple licenses.
+475C.061 Authority for licensee other than laboratory licensee to hold multiple licenses. (1) A person may hold:
 
-(1) A person may hold: (a) Multiple licenses to conduct at different premises the same activity for which a license is required under ORS 475C.005 to 475C.525; and (b) Multiple types of licenses to conduct at the same or different premises different activities for which a license is required under ORS 475C.005 to 475C.525.
+(a) Multiple licenses to conduct at different premises the same activity for which a license is required under ORS 475C.005 to 475C.525; and
 
-(2) A person that holds a license issued under ORS 475C.548 may not hold a license issued under ORS 475C.005 to 475C.525. [Formerly 475B.068; 2023 c.519 §11] (License to Produce Marijuana) 
+(b) Multiple types of licenses to conduct at the same or different premises different activities for which a license is required under ORS 475C.005 to 475C.525.
+
+(2) A person that holds a license issued under ORS 475C.548 may not hold a license issued under ORS 475C.005 to 475C.525. [Formerly 475B.068; 2023 c.519 §11]
+
+(License to Produce Marijuana)
 
 ## Provenance & change history
 

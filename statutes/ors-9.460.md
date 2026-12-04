@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 9.460 — Duties of attorneys. Chapter 9 (Oregon State Bar; Attorneys; Law L
 
 (3) Maintain the confidences and secrets of the attorney’s clients consistent with the rules of professional conduct established pursuant to ORS 9.490; and
 
-(4) Never reject, for any personal consideration, the cause of the defenseless or the oppressed. [Amended by 1989 c.1052 §9; 1991 c.726 §5] 
+(4) Never reject, for any personal consideration, the cause of the defenseless or the oppressed. [Amended by 1989 c.1052 §9; 1991 c.726 §5]
 
 ## Provenance & change history
 

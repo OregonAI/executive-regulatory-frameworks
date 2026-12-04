@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 197A.431 — Policy. Chapter 197A (Chapter 197A), 2025 Edition.
 
 ## Full text
 
-197A.431 Policy. The Legislative Assembly declares that it is the policy of this state to provide for mobile home or manufactured dwelling parks within all urban growth boundaries to allow persons and families a choice of residential settings. [Formerly 197.475] 
+197A.431 Policy. The Legislative Assembly declares that it is the policy of this state to provide for mobile home or manufactured dwelling parks within all urban growth boundaries to allow persons and families a choice of residential settings. [Formerly 197.475]
 
 ## Provenance & change history
 

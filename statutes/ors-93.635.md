@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,15 @@ ORS 93.635 — Acknowledgment and recording of instruments contracting to convey
 
 ## Full text
 
-93.635 Acknowledgment and recording of instruments contracting to convey fee title.
+93.635 Acknowledgment and recording of instruments contracting to convey fee title. (1) All instruments contracting to convey fee title to any real property, at a time more than 12 months from the date that the instrument is executed and the parties are bound, shall be acknowledged, in the manner provided for acknowledgment of deeds, by the conveyor of the title to be conveyed. Except for those instruments listed in subsection (2) of this section, all such instruments, or a memorandum thereof, shall be recorded by the conveyor not later than 15 days after the instrument is executed and the parties are bound thereby.
 
-(1) All instruments contracting to convey fee title to any real property, at a time more than 12 months from the date that the instrument is executed and the parties are bound, shall be acknowledged, in the manner provided for acknowledgment of deeds, by the conveyor of the title to be conveyed. Except for those instruments listed in subsection
+(2) The following instruments contracting to convey fee title to any real property may be recorded as provided in subsection (1) of this section, but that subsection does not require such recordation of:
 
-(2) of this section, all such instruments, or a memorandum thereof, shall be recorded by the conveyor not later than 15 days after the instrument is executed and the parties are bound thereby.
+(a) Earnest money or preliminary sales agreements;
 
-(2) The following instruments contracting to convey fee title to any real property may be recorded as provided in subsection
+(b) Options; or
 
-(1) of this section, but that subsection does not require such recordation of: (a) Earnest money or preliminary sales agreements; (b) Options; or (c) Rights of first refusal. [1975 c.618 §4; 1977 c.724 §1; 1987 c.586 §23] 
+(c) Rights of first refusal. [1975 c.618 §4; 1977 c.724 §1; 1987 c.586 §23]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 75.1120 — Transfer of letter of credit. Chapter 75 (Letters of Credit), 20
 
 ## Full text
 
-75.1120 Transfer of letter of credit.
+75.1120 Transfer of letter of credit. (1) Except as provided in ORS 75.1130, unless a letter of credit provides that it is transferable, the right of a beneficiary to draw or otherwise demand performance under a letter of credit may not be transferred.
 
-(1) Except as provided in ORS 75.1130, unless a letter of credit provides that it is transferable, the right of a beneficiary to draw or otherwise demand performance under a letter of credit may not be transferred.
+(2) Even if a letter of credit provides that it is transferable, the issuer may refuse to recognize or carry out a transfer if:
 
-(2) Even if a letter of credit provides that it is transferable, the issuer may refuse to recognize or carry out a transfer if: (a) The transfer would violate applicable law; or (b) The transferor or transferee has failed to comply with any requirement stated in the letter of credit or any other requirement relating to transfer imposed by the issuer that is within the standard practice referred to in ORS 75.1080
+(a) The transfer would violate applicable law; or
 
-(5) or is otherwise reasonable under the circumstances. [1961 c.726 §75.1120; 1997 c.150 §15] 
+(b) The transferor or transferee has failed to comply with any requirement stated in the letter of credit or any other requirement relating to transfer imposed by the issuer that is within the standard practice referred to in ORS 75.1080 (5) or is otherwise reasonable under the circumstances. [1961 c.726 §75.1120; 1997 c.150 §15]
 
 ## Provenance & change history
 

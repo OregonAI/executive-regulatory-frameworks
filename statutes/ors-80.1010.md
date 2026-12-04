@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 80.1010 — UCC 12.101. Title. Chapter 80 (Controllable Electronic Records),
 
 ## Full text
 
-80.1010 UCC 12.101. Title. ORS 80.1010 to 80.1070 may be cited as Uniform Commercial Code–Controllable Electronic Records. [2025 c.33 §94] 
+80.1010 UCC 12.101. Title. ORS 80.1010 to 80.1070 may be cited as Uniform Commercial Code–Controllable Electronic Records. [2025 c.33 §94]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,19 +53,19 @@ ORS 657B.340 — Family and medical leave insurance program; administration of p
 
 ## Full text
 
-657B.340 Family and medical leave insurance program; administration of program; rules; state agency assistance.
+657B.340 Family and medical leave insurance program; administration of program; rules; state agency assistance. (1) The Director of the Employment Department shall establish a family and medical leave insurance program to provide family and medical leave insurance benefits to a covered individual as specified in this chapter.
 
-(1) The Director of the Employment Department shall establish a family and medical leave insurance program to provide family and medical leave insurance benefits to a covered individual as specified in this chapter.
+(2) Not later than September 1, 2022, the director shall adopt rules that are necessary to establish the program under subsection (1) of this section, including but not limited to rules that:
 
-(2) Not later than September 1, 2022, the director shall adopt rules that are necessary to establish the program under subsection
+(a) Establish an outreach plan for the program to receive input from, and disseminate information to, employers and eligible employees.
 
-(1) of this section, including but not limited to rules that: (a) Establish an outreach plan for the program to receive input from, and disseminate information to, employers and eligible employees. (b) Establish a process by which employers may apply for approval of an employer-offered benefit plan under ORS 657B.210.
+(b) Establish a process by which employers may apply for approval of an employer-offered benefit plan under ORS 657B.210.
 
 (3) The director may enter into interagency agreements to perform the duties and functions necessary to implement and administer this chapter.
 
 (4) Whenever possible, the director shall use existing employer and public infrastructure to maintain records, conduct outreach and facilitate contributions made to the program.
 
-(5) All agencies of state government, as defined in ORS 174.111, shall, upon request of the director, assist in the performance of the director’s duties under this chapter, including but not limited to outreach, technical assistance and training. [2019 c.700 §33; 2021 c.639 §1; 2022 c.24 §2] 
+(5) All agencies of state government, as defined in ORS 174.111, shall, upon request of the director, assist in the performance of the director’s duties under this chapter, including but not limited to outreach, technical assistance and training. [2019 c.700 §33; 2021 c.639 §1; 2022 c.24 §2]
 
 ## Provenance & change history
 

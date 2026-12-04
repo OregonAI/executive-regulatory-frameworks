@@ -23,7 +23,7 @@ enacted: 1959
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 1.006 — Supreme Court rules. Chapter 1 (Courts and Judicial Officers Gener
 
 ## Full text
 
-1.006 Supreme Court rules.
+1.006 Supreme Court rules. (1) The Supreme Court may prescribe by rule the form of written process, notices, motions and pleadings used or submitted in civil proceedings and criminal proceedings in the courts of this state. The rules shall be designed to prescribe standardized forms of those writings for use throughout the state. The forms so prescribed shall be consistent with applicable provisions of law and the Oregon Rules of Civil Procedure. The form of written process, notices, motions and pleadings submitted to or used in the courts of this state shall comply with rules made under this section.
 
-(1) The Supreme Court may prescribe by rule the form of written process, notices, motions and pleadings used or submitted in civil proceedings and criminal proceedings in the courts of this state. The rules shall be designed to prescribe standardized forms of those writings for use throughout the state. The forms so prescribed shall be consistent with applicable provisions of law and the Oregon Rules of Civil Procedure. The form of written process, notices, motions and pleadings submitted to or used in the courts of this state shall comply with rules made under this section.
-
-(2) The Supreme Court may delegate the authority granted in subsection
-
-(1) of this section to the Chief Justice. [1959 c.552 §3; 1973 c.630 §1; 1981 s.s. c.1 §19; 1989 c.295 §2; 2025 c.256 §7] 
+(2) The Supreme Court may delegate the authority granted in subsection (1) of this section to the Chief Justice. [1959 c.552 §3; 1973 c.630 §1; 1981 s.s. c.1 §19; 1989 c.295 §2; 2025 c.256 §7]
 
 ## Provenance & change history
 

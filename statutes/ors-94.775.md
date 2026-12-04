@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,15 @@ ORS 94.775 — Judicial partition of lots. Chapter 94 (Real Property Development
 
 ## Full text
 
-94.775 Judicial partition of lots.
+94.775 Judicial partition of lots. (1) Judicial partition by division of a lot in a planned community is not allowed under ORS 105.205, unless:
 
-(1) Judicial partition by division of a lot in a planned community is not allowed under ORS 105.205, unless: (a) The declaration expressly allows the division of lots in a planned community; or (b) The lot may be divided under ORS 94.776.
+(a) The declaration expressly allows the division of lots in a planned community; or
+
+(b) The lot may be divided under ORS 94.776.
 
 (2) The lot may be partitioned by sale and division of the proceeds under ORS 105.245.
 
-(3) The restriction specified in subsection
-
-(1) of this section does not apply if the homeowners association has removed the property from the provisions of the declaration. [1981 c.782 §87; 2003 c.569 §20; 2021 c.103 §5] 
+(3) The restriction specified in subsection (1) of this section does not apply if the homeowners association has removed the property from the provisions of the declaration. [1981 c.782 §87; 2003 c.569 §20; 2021 c.103 §5]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 431A.273 — Participation in Interstate Chemicals Clearinghouse. Chapter 43
 
 ## Full text
 
-431A.273 Participation in Interstate Chemicals Clearinghouse. The Oregon Health Authority is authorized to participate in the Interstate Chemicals Clearinghouse in cooperation with other states and government entities to assist the authority in carrying out ORS 431A.253 to 431A.280. [2015 c.786 §10] 
+431A.273 Participation in Interstate Chemicals Clearinghouse. The Oregon Health Authority is authorized to participate in the Interstate Chemicals Clearinghouse in cooperation with other states and government entities to assist the authority in carrying out ORS 431A.253 to 431A.280. [2015 c.786 §10]
 
 ## Provenance & change history
 

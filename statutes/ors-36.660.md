@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,21 @@ ORS 36.660 — Immunity of arbitrator; competency to testify; attorney fees and 
 
 ## Full text
 
-36.660 Immunity of arbitrator; competency to testify; attorney fees and costs.
-
-(1) An arbitrator or an arbitration organization acting in that capacity is immune from civil liability to the same extent as a judge of a court of this state acting in a judicial capacity.
+36.660 Immunity of arbitrator; competency to testify; attorney fees and costs. (1) An arbitrator or an arbitration organization acting in that capacity is immune from civil liability to the same extent as a judge of a court of this state acting in a judicial capacity.
 
 (2) The immunity afforded by this section supplements any immunity under other law.
 
 (3) The failure of an arbitrator to make a disclosure required by ORS 36.650 does not cause any loss of immunity under this section.
 
-(4) In a judicial, administrative or similar proceeding, an arbitrator or representative of an arbitration organization is not competent to testify, and may not be required to produce records as to any statement, conduct, decision or ruling occurring during the arbitration proceeding, to the same extent as a judge of a court of this state acting in a judicial capacity. This subsection does not apply: (a) To the extent necessary to determine the claim of an arbitrator, arbitration organization or representative of the arbitration organization against a party to the arbitration proceeding; or (b) To a hearing on a petition to vacate an award under ORS 36.705 (1)(a) or (b) if the petitioner establishes prima facie that a ground for vacating the award exists.
+(4) In a judicial, administrative or similar proceeding, an arbitrator or representative of an arbitration organization is not competent to testify, and may not be required to produce records as to any statement, conduct, decision or ruling occurring during the arbitration proceeding, to the same extent as a judge of a court of this state acting in a judicial capacity. This subsection does not apply:
 
-(5) If a person commences a civil action against an arbitrator, arbitration organization or representative of an arbitration organization arising from the services of the arbitrator, organization or representative, or if a person seeks to compel an arbitrator or a representative of an arbitration organization to testify or produce records in violation of subsection
+(a) To the extent necessary to determine the claim of an arbitrator, arbitration organization or representative of the arbitration organization against a party to the arbitration proceeding; or
 
-(4) of this section, and the court decides that the arbitrator, arbitration organization or representative of an arbitration organization is immune from civil liability or that the arbitrator or representative of the organization is not competent to testify, the court shall award to the arbitrator, organization or representative reasonable attorney fees. [2003 c.598 §14] Note: See note under 36.600. 
+(b) To a hearing on a petition to vacate an award under ORS 36.705 (1)(a) or (b) if the petitioner establishes prima facie that a ground for vacating the award exists.
+
+(5) If a person commences a civil action against an arbitrator, arbitration organization or representative of an arbitration organization arising from the services of the arbitrator, organization or representative, or if a person seeks to compel an arbitrator or a representative of an arbitration organization to testify or produce records in violation of subsection (4) of this section, and the court decides that the arbitrator, arbitration organization or representative of an arbitration organization is immune from civil liability or that the arbitrator or representative of the organization is not competent to testify, the court shall award to the arbitrator, organization or representative reasonable attorney fees. [2003 c.598 §14]
+
+Note: See note under 36.600.
 
 ## Provenance & change history
 

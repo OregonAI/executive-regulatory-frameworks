@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,9 +56,19 @@ ORS 30.671 — Definitions for ORS 30.671 to 30.677. Chapter 30 (Actions and Sui
 
 (3) “Farm or ranch” means an area of land used for the production, cultivation, growing, harvesting or processing of agricultural products.
 
-(4) “Inherent risks of agri-tourism activity” means those dangers or conditions that are an integral part of an agri-tourism activity, including: (a) Surface and subsurface conditions; (b) Natural conditions of land, vegetation and waters; (c) The behavior of wild or domestic animals; (d) Ordinary dangers of structures or equipment ordinarily used in farming and ranching operations; and (e) The potential of a participant to act in a negligent manner that may contribute to injury to the participant or others, including failing to follow instructions given by the agri-tourism professional or failing to exercise reasonable caution while engaging in the agri-tourism activity.
+(4) “Inherent risks of agri-tourism activity” means those dangers or conditions that are an integral part of an agri-tourism activity, including:
 
-(5) “Participant” means an individual other than an agri-tourism professional who engages in an agri-tourism activity. [2015 c.535 §1] 
+(a) Surface and subsurface conditions;
+
+(b) Natural conditions of land, vegetation and waters;
+
+(c) The behavior of wild or domestic animals;
+
+(d) Ordinary dangers of structures or equipment ordinarily used in farming and ranching operations; and
+
+(e) The potential of a participant to act in a negligent manner that may contribute to injury to the participant or others, including failing to follow instructions given by the agri-tourism professional or failing to exercise reasonable caution while engaging in the agri-tourism activity.
+
+(5) “Participant” means an individual other than an agri-tourism professional who engages in an agri-tourism activity. [2015 c.535 §1]
 
 ## Provenance & change history
 

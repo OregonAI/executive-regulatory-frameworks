@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -64,7 +64,9 @@ ORS 475A.215 — Construction of ORS 475A.210 to 475A.722. Chapter 475A (Chapter
 
 (7) To exempt a person from a federal law or obstruct the enforcement of a federal law; or
 
-(8) To amend or affect state law, to the extent that a person does not manufacture, deliver, or possess psilocybin products in accordance with the provisions of ORS 475A.210 to 475A.722 and rules adopted under ORS 475A.210 to 475A.722. [2021 c.1 §4] Note: As originally enacted by the people, the leadline to ORS 475A.215 read “Construction.” The leadline was changed by editorial action. 
+(8) To amend or affect state law, to the extent that a person does not manufacture, deliver, or possess psilocybin products in accordance with the provisions of ORS 475A.210 to 475A.722 and rules adopted under ORS 475A.210 to 475A.722. [2021 c.1 §4]
+
+Note: As originally enacted by the people, the leadline to ORS 475A.215 read “Construction.” The leadline was changed by editorial action.
 
 ## Provenance & change history
 

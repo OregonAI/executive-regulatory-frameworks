@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 35.570 — Payment of expenses of proceeding, value and damages. Chapter 35 
 
 ## Full text
 
-35.570 Payment of expenses of proceeding, value and damages. The expenses of the condemnation proceeding, the value of the property, and the damages for the taking thereof, shall be paid out of the funds provided for the department or institution for which the property is acquired in the same manner as other expenses for like purposes of such department or institution are paid. If no funds have been provided out of which the same can be paid, payment shall be made out of any funds in the treasury not otherwise appropriated, and the Oregon Department of Administrative Services is authorized to draw a warrant on the treasurer therefor. [Formerly 281.250] 
+35.570 Payment of expenses of proceeding, value and damages. The expenses of the condemnation proceeding, the value of the property, and the damages for the taking thereof, shall be paid out of the funds provided for the department or institution for which the property is acquired in the same manner as other expenses for like purposes of such department or institution are paid. If no funds have been provided out of which the same can be paid, payment shall be made out of any funds in the treasury not otherwise appropriated, and the Oregon Department of Administrative Services is authorized to draw a warrant on the treasurer therefor. [Formerly 281.250]
 
 ## Provenance & change history
 

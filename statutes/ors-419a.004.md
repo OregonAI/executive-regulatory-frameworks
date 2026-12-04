@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -71,11 +71,21 @@ ORS 419A.004 — Definitions. Chapter 419A (Juvenile Code: General Provisions an
 
 (1) “Adjudicated youth” means a person who has been found to be within the jurisdiction of the juvenile court under ORS 419C.005 for an act committed when the person was under 18 years of age.
 
-(2) “Age-appropriate or developmentally appropriate activities” means: (a) Activities or items that are generally accepted as suitable for children of the same chronological age or level of maturity or that are determined to be developmentally appropriate for a child, based on the development of cognitive, emotional, physical and behavioral capacities that are typical for an age or age group; and (b) In the case of a specific child, activities or items that are suitable for the child based on the developmental stages attained by the child with respect to the cognitive, emotional, physical and behavioral capacities of the child.
+(2) “Age-appropriate or developmentally appropriate activities” means:
+
+(a) Activities or items that are generally accepted as suitable for children of the same chronological age or level of maturity or that are determined to be developmentally appropriate for a child, based on the development of cognitive, emotional, physical and behavioral capacities that are typical for an age or age group; and
+
+(b) In the case of a specific child, activities or items that are suitable for the child based on the developmental stages attained by the child with respect to the cognitive, emotional, physical and behavioral capacities of the child.
 
 (3) “Alleged genetic parent” has the meaning given that term in ORS 109.002.
 
-(4) “Another planned permanent living arrangement” means an out-of-home placement for a ward 16 years of age or older that is consistent with the case plan and in the best interests of the ward other than placement: (a) By adoption; (b) With a legal guardian; or (c) With a fit and willing relative.
+(4) “Another planned permanent living arrangement” means an out-of-home placement for a ward 16 years of age or older that is consistent with the case plan and in the best interests of the ward other than placement:
+
+(a) By adoption;
+
+(b) With a legal guardian; or
+
+(c) With a fit and willing relative.
 
 (5) “CASA Volunteer Program” means a program that is approved or sanctioned by a juvenile court and has entered into a contract with the statewide coordinating entity contracted with by the Oregon Department of Administrative Services under ORS 184.492 to recruit, train and supervise diverse and culturally responsive volunteers to serve as court appointed special advocates.
 
@@ -93,7 +103,11 @@ ORS 419A.004 — Definitions. Chapter 419A (Juvenile Code: General Provisions an
 
 (12) “Court facility” has the meaning given that term in ORS 166.360.
 
-(13) “Current caretaker” means a foster parent: (a) Who is currently caring for a ward who is in the legal custody of the Department of Human Services and who has a permanency plan or concurrent permanent plan of adoption; and (b) Who has cared for the ward, or at least one sibling of the ward, for at least 12 cumulative months or for one-half of the ward’s or sibling’s life where the ward or sibling is younger than two years of age, calculated cumulatively.
+(13) “Current caretaker” means a foster parent:
+
+(a) Who is currently caring for a ward who is in the legal custody of the Department of Human Services and who has a permanency plan or concurrent permanent plan of adoption; and
+
+(b) Who has cared for the ward, or at least one sibling of the ward, for at least 12 cumulative months or for one-half of the ward’s or sibling’s life where the ward or sibling is younger than two years of age, calculated cumulatively.
 
 (14) “Department” means the Department of Human Services.
 
@@ -109,7 +123,11 @@ ORS 419A.004 — Definitions. Chapter 419A (Juvenile Code: General Provisions an
 
 (20) “Local citizen review board” means the board specified by ORS 419A.090 and 419A.092.
 
-(21) “Parent” means the genetic or adoptive mother and the legal parent of the child, ward, youth or adjudicated youth. As used in this subsection, “legal parent” means: (a) A person who has adopted the child, ward, youth or adjudicated youth or whose parentage has been established or declared under ORS 25.501 to 25.556 or 109.065 or by a juvenile court; and (b) If the child is an Indian child, a man whose parentage has been established as described in ORS 419B.609.
+(21) “Parent” means the genetic or adoptive mother and the legal parent of the child, ward, youth or adjudicated youth. As used in this subsection, “legal parent” means:
+
+(a) A person who has adopted the child, ward, youth or adjudicated youth or whose parentage has been established or declared under ORS 25.501 to 25.556 or 109.065 or by a juvenile court; and
+
+(b) If the child is an Indian child, a man whose parentage has been established as described in ORS 419B.609.
 
 (22) “Permanent foster care” means an out-of-home placement in which there is a long-term contractual foster care agreement between the foster parents and the department that is approved by the juvenile court and in which the foster parents commit to raise a ward in substitute care or adjudicated youth until the age of majority.
 
@@ -129,15 +147,41 @@ ORS 419A.004 — Definitions. Chapter 419A (Juvenile Code: General Provisions an
 
 (30) “Restitution” has the meaning given that term in ORS 137.103.
 
-(31) “Serious physical injury” means: (a) A serious physical injury as defined in ORS 161.015; or (b) A physical injury that: (A) Has a permanent or protracted significant effect on a child’s daily activities; (B) Results in substantial and recurring pain; or (C) In the case of a child under 10 years of age, is a broken bone.
+(31) “Serious physical injury” means:
+
+(a) A serious physical injury as defined in ORS 161.015; or
+
+(b) A physical injury that:
+
+(A) Has a permanent or protracted significant effect on a child’s daily activities;
+
+(B) Results in substantial and recurring pain; or
+
+(C) In the case of a child under 10 years of age, is a broken bone.
 
 (32) “Shelter care” means a home or other facility suitable for the safekeeping of a child, ward, youth or adjudicated youth who is taken into temporary custody pending investigation and disposition.
 
-(33) “Short-term detention facility” means a facility established under ORS 419A.050
+(33) “Short-term detention facility” means a facility established under ORS 419A.050 (3) for holding youths and adjudicated youths pending further placement.
 
-(3) for holding youths and adjudicated youths pending further placement.
+(34) “Sibling” means one of two or more children or wards related:
 
-(34) “Sibling” means one of two or more children or wards related: (a) By blood or adoption through a common legal parent; or (b) Through the marriage of the children’s or wards’ legal or genetic parents. (35)(a) “Substitute care” means an out-of-home placement directly supervised by the department or other agency, including placement in a foster family home, group home, child-caring agency as defined in ORS 418.205 or other child caring institution or facility. (b) “Substitute care” does not include care in: (A) A detention facility, forestry camp or youth correction facility; (B) A family home that the court has approved as a ward’s permanent placement, when a child-caring agency as defined in ORS 418.205 has been appointed guardian of the ward and when the ward’s care is entirely privately financed; (C) In-home placement subject to conditions or limitations; (D) A facility or other entity that houses or provides services only to adjudicated youths committed to the custody of the Oregon Youth Authority by the juvenile court; or (E) An adjudicated youth foster home as that term is defined in ORS 420.888.
+(a) By blood or adoption through a common legal parent; or
+
+(b) Through the marriage of the children’s or wards’ legal or genetic parents.
+
+(35)(a) “Substitute care” means an out-of-home placement directly supervised by the department or other agency, including placement in a foster family home, group home, child-caring agency as defined in ORS 418.205 or other child caring institution or facility.
+
+(b) “Substitute care” does not include care in:
+
+(A) A detention facility, forestry camp or youth correction facility;
+
+(B) A family home that the court has approved as a ward’s permanent placement, when a child-caring agency as defined in ORS 418.205 has been appointed guardian of the ward and when the ward’s care is entirely privately financed;
+
+(C) In-home placement subject to conditions or limitations;
+
+(D) A facility or other entity that houses or provides services only to adjudicated youths committed to the custody of the Oregon Youth Authority by the juvenile court; or
+
+(E) An adjudicated youth foster home as that term is defined in ORS 420.888.
 
 (36) “Surrogate” means a person appointed by the court to protect the right of the child, ward, youth or adjudicated youth to receive procedural safeguards with respect to the provision of free appropriate public education.
 
@@ -145,7 +189,11 @@ ORS 419A.004 — Definitions. Chapter 419A (Juvenile Code: General Provisions an
 
 (38) “Victim” means any person determined by the district attorney, the juvenile department or the court to have suffered direct financial, psychological or physical harm as a result of the act that has brought the youth or adjudicated youth before the juvenile court. When the victim is a minor, “victim” includes the legal guardian of the minor. The youth or adjudicated youth may not be considered the victim. When the victim of the crime cannot be determined, the people of Oregon, as represented by the district attorney, are considered the victims.
 
-(39) “Violent felony” means any offense that, if committed by an adult, would constitute a felony and: (a) Involves actual or threatened serious physical injury to a victim; or (b) Is a sexual offense. As used in this paragraph, “sexual offense” has the meaning given the term “sex crime” in ORS 163A.005.
+(39) “Violent felony” means any offense that, if committed by an adult, would constitute a felony and:
+
+(a) Involves actual or threatened serious physical injury to a victim; or
+
+(b) Is a sexual offense. As used in this paragraph, “sexual offense” has the meaning given the term “sex crime” in ORS 163A.005.
 
 (40) “Ward” means a person within the jurisdiction of the juvenile court under ORS 419B.100.
 

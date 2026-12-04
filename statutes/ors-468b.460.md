@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 468B.460 — Rules. Chapter 468B (Chapter 468B), 2025 Edition.
 
 ## Full text
 
-468B.460 Rules. The Environmental Quality Commission shall adopt rules necessary to carry out the provisions of ORS 468B.450 and 468B.455. [Formerly 468.821] (Shipping) 
+468B.460 Rules. The Environmental Quality Commission shall adopt rules necessary to carry out the provisions of ORS 468B.450 and 468B.455. [Formerly 468.821]
+
+(Shipping)
 
 ## Provenance & change history
 

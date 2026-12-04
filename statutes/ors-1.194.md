@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 1.194 — Definitions for ORS 1.194 to 1.200. Chapter 1 (Courts and Judicial
 
 (1) “Payment” means an amount of money voluntarily paid by a debtor or an amount of money involuntarily paid by a debtor through offset or garnishment.
 
-(2) “State court” means a circuit court, the Oregon Tax Court, the Court of Appeals or the Supreme Court. [2001 c.823 §11; 2003 c.14 §3] 
+(2) “State court” means a circuit court, the Oregon Tax Court, the Court of Appeals or the Supreme Court. [2001 c.823 §11; 2003 c.14 §3]
 
 ## Provenance & change history
 

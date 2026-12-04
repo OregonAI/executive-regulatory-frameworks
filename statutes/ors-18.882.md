@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 18.882 — Criminal penalty for moving, using or damaging secured property. 
 
 (2) Damages the property; or
 
-(3) If the sheriff has rendered the property inoperable, uses the property without authorization from the sheriff. [2005 c.542 §10] 
+(3) If the sheriff has rendered the property inoperable, uses the property without authorization from the sheriff. [2005 c.542 §10]
 
 ## Provenance & change history
 

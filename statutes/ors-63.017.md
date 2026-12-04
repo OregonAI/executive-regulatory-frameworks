@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,19 @@ ORS 63.017 — Filing duty of Secretary of State. Chapter 63 (Limited Liability 
 
 ## Full text
 
-63.017 Filing duty of Secretary of State.
-
-(1) If a document delivered to the Office of the Secretary of State for filing satisfies the requirements of ORS 63.004, the Secretary of State shall file the document.
+63.017 Filing duty of Secretary of State. (1) If a document delivered to the Office of the Secretary of State for filing satisfies the requirements of ORS 63.004, the Secretary of State shall file the document.
 
 (2) The Secretary of State files a document by indicating on the document that the Secretary of State filed the document, along with the date of filing. Except as provided in ORS 63.114, 63.117, 63.671, 63.674, 63.724, 63.727 and 63.787, after filing a document the Secretary of State shall return an acknowledgment of filing to the domestic or foreign limited liability company or the representative of the domestic or foreign limited liability company.
 
 (3) If the Secretary of State refuses to file a document, the Secretary of State shall return the document to the domestic or foreign limited liability company or the representative of the domestic or foreign limited liability company within 10 business days after the document was delivered, together with a brief written explanation of the reason for the refusal.
 
-(4) The Secretary of State’s duty to file documents under this section is ministerial. The Secretary of State is not required to verify or inquire into the legality or truth of any matter included in any document delivered to the office for filing. The Secretary of State’s filing or refusing to file a document does not: (a) Affect the validity or invalidity of the document in whole or part; or (b) Relate to the correctness or incorrectness of information contained in the document.
+(4) The Secretary of State’s duty to file documents under this section is ministerial. The Secretary of State is not required to verify or inquire into the legality or truth of any matter included in any document delivered to the office for filing. The Secretary of State’s filing or refusing to file a document does not:
 
-(5) The Secretary of State’s refusal to file a document does not create a presumption that the document is invalid or that information contained in the document is incorrect. [1993 c.173 §8; 1999 c.486 §9; 2013 c.159 §7] 
+(a) Affect the validity or invalidity of the document in whole or part; or
+
+(b) Relate to the correctness or incorrectness of information contained in the document.
+
+(5) The Secretary of State’s refusal to file a document does not create a presumption that the document is invalid or that information contained in the document is incorrect. [1993 c.173 §8; 1999 c.486 §9; 2013 c.159 §7]
 
 ## Provenance & change history
 

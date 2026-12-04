@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,11 @@ ORS 181A.663 — National Use-of-Force Data Collection. Chapter 181A (State Poli
 
 ## Full text
 
-181A.663 National Use-of-Force Data Collection. A law enforcement unit, as defined in ORS 181A.355, shall participate in the National Use-of-Force Data Collection operated by the Federal Bureau of Investigation. [2021 c.625 §1] Note: 181A.663 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 181A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. (Police Standards and Training Account) 
+181A.663 National Use-of-Force Data Collection. A law enforcement unit, as defined in ORS 181A.355, shall participate in the National Use-of-Force Data Collection operated by the Federal Bureau of Investigation. [2021 c.625 §1]
+
+Note: 181A.663 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 181A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
+
+(Police Standards and Training Account)
 
 ## Provenance & change history
 

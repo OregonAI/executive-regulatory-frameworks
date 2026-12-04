@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.803 — Liability of licensed emergency medical services provider acting 
 
 ## Full text
 
-30.803 Liability of licensed emergency medical services provider acting as volunteer. A person may not maintain a cause of action for injury, death or loss against a licensed emergency medical services provider who acts as a volunteer without expectation of compensation, based on a claim of negligence unless the person shows that the injury, death or loss resulted from willful and wanton misconduct or intentional act or omission of the emergency medical services provider. [1987 c.915 §11; 2011 c.703 §19] 
+30.803 Liability of licensed emergency medical services provider acting as volunteer. A person may not maintain a cause of action for injury, death or loss against a licensed emergency medical services provider who acts as a volunteer without expectation of compensation, based on a claim of negligence unless the person shows that the injury, death or loss resulted from willful and wanton misconduct or intentional act or omission of the emergency medical services provider. [1987 c.915 §11; 2011 c.703 §19]
 
 ## Provenance & change history
 

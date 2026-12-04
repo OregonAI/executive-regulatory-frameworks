@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.565 — Certain stock. Chapter 708A (Chapter 708A), 2025 Edition.
 
 ## Full text
 
-708A.565 Certain stock. An institution shall carry on the institution’s books, at a value that does not exceed 15 percent of the stockholders’ equity in the institution, any investments in stock of or membership interests in a company that engages in activities in which a financial holding company, a bank holding company or a nonbanking subsidiary of a financial holding company or bank holding company could engage under ORS 708A.120 (4). [1997 c.631 §188; 1999 c.59 §217; 2001 c.377 §49; 2015 c.244 §67] 
+708A.565 Certain stock. An institution shall carry on the institution’s books, at a value that does not exceed 15 percent of the stockholders’ equity in the institution, any investments in stock of or membership interests in a company that engages in activities in which a financial holding company, a bank holding company or a nonbanking subsidiary of a financial holding company or bank holding company could engage under ORS 708A.120 (4). [1997 c.631 §188; 1999 c.59 §217; 2001 c.377 §49; 2015 c.244 §67]
 
 ## Provenance & change history
 

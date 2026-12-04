@@ -23,7 +23,7 @@ enacted: 1955
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 93.300 — Short title. Chapter 93 (Conveyancing and Recording), 2025 Editio
 
 ## Full text
 
-93.300 Short title. ORS 93.290 to 93.300 may be cited as the Uniform Vendor and Purchaser Risk Act. [1955 c.144 §3] DESCRIPTIONS, INCLUDING THE OREGON COORDINATE SYSTEM 
+93.300 Short title. ORS 93.290 to 93.300 may be cited as the Uniform Vendor and Purchaser Risk Act. [1955 c.144 §3]
+
+DESCRIPTIONS, INCLUDING THE OREGON COORDINATE SYSTEM
 
 ## Provenance & change history
 

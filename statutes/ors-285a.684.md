@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 285A.684 — Payment from fund upon loan approval. Chapter 285A (Chapter 285
 
 ## Full text
 
-285A.684 Payment from fund upon loan approval. If the Oregon Infrastructure Finance Authority approves a loan for a project, the authority shall pay moneys for the project from the Oregon Port Revolving Fund, in accordance with the terms of the loan contract as prescribed by the authority. [Formerly 285.887; 2001 c.883 §14; 2009 c.830 §42] 
+285A.684 Payment from fund upon loan approval. If the Oregon Infrastructure Finance Authority approves a loan for a project, the authority shall pay moneys for the project from the Oregon Port Revolving Fund, in accordance with the terms of the loan contract as prescribed by the authority. [Formerly 285.887; 2001 c.883 §14; 2009 c.830 §42]
 
 ## Provenance & change history
 

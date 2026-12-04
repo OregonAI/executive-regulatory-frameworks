@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 475C.803 — Marijuana grow site security systems. Chapter 475C (Chapter 475
 
 ## Full text
 
-475C.803 Marijuana grow site security systems. ORS 475C.871 does not authorize the Oregon Health Authority or the Oregon Liquor and Cannabis Commission to require a marijuana grow site to use a security system or any component of a security system, such as video surveillance, an alarm system, sensors or physical barriers. [Formerly 475B.828] (Possession Limits for Registry Identification Cardholders, Designated Primary Caregivers and Marijuana Grow Sites) 
+475C.803 Marijuana grow site security systems. ORS 475C.871 does not authorize the Oregon Health Authority or the Oregon Liquor and Cannabis Commission to require a marijuana grow site to use a security system or any component of a security system, such as video surveillance, an alarm system, sensors or physical barriers. [Formerly 475B.828]
+
+(Possession Limits for Registry Identification Cardholders, Designated Primary Caregivers and Marijuana Grow Sites)
 
 ## Provenance & change history
 

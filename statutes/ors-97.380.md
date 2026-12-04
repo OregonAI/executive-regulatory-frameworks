@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 97.380 — Hearing; order allowing replatting. Chapter 97 (Rights and Duties
 
 ## Full text
 
-97.380 Hearing; order allowing replatting. At the hearing mentioned in ORS 97.370 the court or board shall consider and hear any evidence introduced in favor of the proposed change and all objections thereto and, after a full hearing thereon, may allow the proposed change and replat in whole or in part. If the proposed change is allowed, either in whole or in part, an order allowing it shall be made providing that title to any new lot created by the alteration or vacation of any avenues, streets, alleys, driveways, walks or parks, or any part thereof, shall be vested in the owner of the fee of the part of the cemetery sought to be vacated in trust for burial purposes, or vested in any association which may be formed for the purpose of taking over the cemetery and operating and maintaining it in accordance with the provisions of ORS 97.400. [Amended by 1985 c.582 §4; 1999 c.381 §2] 
+97.380 Hearing; order allowing replatting. At the hearing mentioned in ORS 97.370 the court or board shall consider and hear any evidence introduced in favor of the proposed change and all objections thereto and, after a full hearing thereon, may allow the proposed change and replat in whole or in part. If the proposed change is allowed, either in whole or in part, an order allowing it shall be made providing that title to any new lot created by the alteration or vacation of any avenues, streets, alleys, driveways, walks or parks, or any part thereof, shall be vested in the owner of the fee of the part of the cemetery sought to be vacated in trust for burial purposes, or vested in any association which may be formed for the purpose of taking over the cemetery and operating and maintaining it in accordance with the provisions of ORS 97.400. [Amended by 1985 c.582 §4; 1999 c.381 §2]
 
 ## Provenance & change history
 

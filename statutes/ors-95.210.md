@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 95.210 — Insolvency. Chapter 95 (Uniform Voidable Transactions Act), 2025 
 
 ## Full text
 
-95.210 Insolvency.
-
-(1) A debtor is insolvent if, at a fair valuation, the sum of the debtor’s debts is greater than the sum of the debtor’s assets.
+95.210 Insolvency. (1) A debtor is insolvent if, at a fair valuation, the sum of the debtor’s debts is greater than the sum of the debtor’s assets.
 
 (2) A debtor that is generally not paying the debtor’s debts as they become due, other than as a result of a bona fide dispute, is rebuttably presumed to be insolvent.
 
 (3) Assets under this section do not include property that has been transferred, concealed or removed with intent to hinder, delay, or defraud creditors or that has been transferred in a manner making the transfer voidable under ORS 95.200 to 95.310.
 
-(4) Debts under this section do not include an obligation to the extent the obligation is secured by a valid lien on property of the debtor not included as an asset. [1985 c.664 §2; 2023 c.83 §6] 
+(4) Debts under this section do not include an obligation to the extent the obligation is secured by a valid lien on property of the debtor not included as an asset. [1985 c.664 §2; 2023 c.83 §6]
 
 ## Provenance & change history
 

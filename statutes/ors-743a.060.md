@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 743A.060 — Definition for ORS 743A.062. Chapter 743A (Chapter 743A), 2025 
 
 ## Full text
 
-743A.060 Definition for ORS 743A.062. As used in ORS 743A.062, “peer-reviewed medical literature” means scientific studies printed in journals or other publications that publish original manuscripts only after the manuscripts have been critically reviewed by unbiased independent experts for scientific accuracy, validity and reliability. “Peer-reviewed medical literature” does not include internal publications of pharmaceutical manufacturers. [Formerly 743.695] 
+743A.060 Definition for ORS 743A.062. As used in ORS 743A.062, “peer-reviewed medical literature” means scientific studies printed in journals or other publications that publish original manuscripts only after the manuscripts have been critically reviewed by unbiased independent experts for scientific accuracy, validity and reliability. “Peer-reviewed medical literature” does not include internal publications of pharmaceutical manufacturers. [Formerly 743.695]
 
 ## Provenance & change history
 

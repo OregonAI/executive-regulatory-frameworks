@@ -23,7 +23,7 @@ enacted: 2010
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -59,13 +59,37 @@ ORS 725A.056 — Loan disclosure requirements; receipt; procedure after full loa
 
 725A.056 Loan disclosure requirements; receipt; procedure after full loan repayment. A licensee shall:
 
-(1) Deliver to the borrower at the time the licensee makes a loan a statement in the English language that shows in clear and distinct terms: (a) The borrower’s and the licensee’s names and addresses. (b) The amount of the loan, the date on which the licensee made the loan and the maturity of or payment terms for the loan. (c) The interest rate to which the licensee and borrower agreed and the consideration the licensee will charge for the loan. (d) The nature of the security for the loan, if the licensee has taken a lien on personal property by chattel mortgage, bill of sale, collateral agreement or otherwise.
+(1) Deliver to the borrower at the time the licensee makes a loan a statement in the English language that shows in clear and distinct terms:
 
-(2) Make available to the borrower upon request a plain and complete receipt for all payments the borrower made on a loan at the time the licensee receives the payments. The receipt must: (a) Specify the amount, if any, that the licensee applied toward interest; (b) Identify the date to which the interest is paid; (c) Specify the amount, if any, the licensee applied toward principal; and (d) State the unpaid principal balance for the loan, if a principal balance remains.
+(a) The borrower’s and the licensee’s names and addresses.
+
+(b) The amount of the loan, the date on which the licensee made the loan and the maturity of or payment terms for the loan.
+
+(c) The interest rate to which the licensee and borrower agreed and the consideration the licensee will charge for the loan.
+
+(d) The nature of the security for the loan, if the licensee has taken a lien on personal property by chattel mortgage, bill of sale, collateral agreement or otherwise.
+
+(2) Make available to the borrower upon request a plain and complete receipt for all payments the borrower made on a loan at the time the licensee receives the payments. The receipt must:
+
+(a) Specify the amount, if any, that the licensee applied toward interest;
+
+(b) Identify the date to which the interest is paid;
+
+(c) Specify the amount, if any, the licensee applied toward principal; and
+
+(d) State the unpaid principal balance for the loan, if a principal balance remains.
 
 (3) Permit a borrower at any time to pay any amount in advance on any loan.
 
-(4) Mark the word “Paid” or “Renewed” indelibly on the note, or on other evidence of the debt or obligation that bears the borrower’s signature, whenever the borrower pays the loan in full or renews the loan. If the borrower repays the loan in full, the licensee shall also: (a) Release a mortgage or security agreement that no longer secures the loan and restore any security or collateral, to the extent and in the manner required by law. (b) Release a Uniform Commercial Code filing that no longer secures the loan, to the extent and in the manner required under ORS 79A.5130. (c) Return any assignment the borrower gave. (d) Return to the borrower the canceled note or other evidence of the loan or, alternatively, acknowledge to the borrower in writing that the borrower has repaid the loan. [2010 c.23 §17] 
+(4) Mark the word “Paid” or “Renewed” indelibly on the note, or on other evidence of the debt or obligation that bears the borrower’s signature, whenever the borrower pays the loan in full or renews the loan. If the borrower repays the loan in full, the licensee shall also:
+
+(a) Release a mortgage or security agreement that no longer secures the loan and restore any security or collateral, to the extent and in the manner required by law.
+
+(b) Release a Uniform Commercial Code filing that no longer secures the loan, to the extent and in the manner required under ORS 79A.5130.
+
+(c) Return any assignment the borrower gave.
+
+(d) Return to the borrower the canceled note or other evidence of the loan or, alternatively, acknowledge to the borrower in writing that the borrower has repaid the loan. [2010 c.23 §17]
 
 ## Provenance & change history
 

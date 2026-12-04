@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 18.107 — Corrections to civil judgments. Chapter 18 (Judgments), 2025 Edit
 
 ## Full text
 
-18.107 Corrections to civil judgments.
-
-(1) A court may correct the terms of a civil judgment previously entered as provided in ORCP 71. The court may make the correction by signing a corrected judgment document and filing the document with the court administrator. The title of the judgment document must reflect that the judgment is a corrected limited judgment, corrected general judgment or a corrected supplemental judgment.
+18.107 Corrections to civil judgments. (1) A court may correct the terms of a civil judgment previously entered as provided in ORCP 71. The court may make the correction by signing a corrected judgment document and filing the document with the court administrator. The title of the judgment document must reflect that the judgment is a corrected limited judgment, corrected general judgment or a corrected supplemental judgment.
 
 (2) Unless a correction to a judgment affects a substantial right of a party, the time for appeal of the judgment commences upon entry of the original judgment.
 
@@ -58,7 +56,7 @@ ORS 18.107 — Corrections to civil judgments. Chapter 18 (Judgments), 2025 Edit
 
 (4) This section does not apply to justice courts, municipal courts or county courts performing judicial functions.
 
-(5) This section does not apply to juvenile proceedings under ORS chapter 419B. [2003 c.576 §12] 
+(5) This section does not apply to juvenile proceedings under ORS chapter 419B. [2003 c.576 §12]
 
 ## Provenance & change history
 

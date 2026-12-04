@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 35.560 — Action by district attorney. Chapter 35 (Eminent Domain; Public A
 
 (1) Commence and prosecute the suit, action or proceeding in the circuit court of such district, when requested by the board; or
 
-(2) Aid the Attorney General in so doing in any manner requested by the Attorney General. [Formerly 281.230] 
+(2) Aid the Attorney General in so doing in any manner requested by the Attorney General. [Formerly 281.230]
 
 ## Provenance & change history
 

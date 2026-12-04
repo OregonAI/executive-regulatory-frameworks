@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,9 @@ ORS 475A.285 — Authority to hold multiple licenses. Chapter 475A (Chapter 475A
 
 (1) A person may hold multiple service center operator licenses under ORS 475A.305; and
 
-(2) A person may hold both a manufacturer license under ORS 475A.290 and a service center operator license under ORS 475A.305 at the same or different premises. [2021 c.1 §22] (License to Manufacture Psilocybin Products) 
+(2) A person may hold both a manufacturer license under ORS 475A.290 and a service center operator license under ORS 475A.305 at the same or different premises. [2021 c.1 §22]
+
+(License to Manufacture Psilocybin Products)
 
 ## Provenance & change history
 

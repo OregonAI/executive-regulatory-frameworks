@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 1.160 — Means to carry jurisdiction into effect; adoption of suitable proc
 
 ## Full text
 
-1.160 Means to carry jurisdiction into effect; adoption of suitable process or mode of proceeding. When jurisdiction is, by the Constitution or by statute, conferred on a court or judicial officer, all the means to carry it into effect are also given; and in the exercise of the jurisdiction, if the course of proceeding is not specifically pointed out by the procedural statutes, any suitable process or mode of proceeding may be adopted which may appear most conformable to the spirit of the procedural statutes. 
+1.160 Means to carry jurisdiction into effect; adoption of suitable process or mode of proceeding. When jurisdiction is, by the Constitution or by statute, conferred on a court or judicial officer, all the means to carry it into effect are also given; and in the exercise of the jurisdiction, if the course of proceeding is not specifically pointed out by the procedural statutes, any suitable process or mode of proceeding may be adopted which may appear most conformable to the spirit of the procedural statutes.
 
 ## Provenance & change history
 

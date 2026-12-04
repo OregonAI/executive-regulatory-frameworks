@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -72,7 +72,7 @@ ORS 419B.335 — Department of Human Services reports regarding out-of-state pla
 
 (11) The number of children or wards the department currently has placed in out-of-state facilities who have autism, intellectual disabilities or developmental disabilities; and
 
-(12) Aggregate travel costs for the department to support out-of-state placements during the previous month. [2019 c.619 §4; 2021 c.387 §5; 2021 c.489 §58] 
+(12) Aggregate travel costs for the department to support out-of-state placements during the previous month. [2019 c.619 §4; 2021 c.387 §5; 2021 c.489 §58]
 
 ## Provenance & change history
 

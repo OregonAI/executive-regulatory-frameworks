@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,53 @@ ORS 10.125 — Security for jury sequestered or kept overnight. Chapter 10 (Juri
 
 ## Full text
 
-10.125 Security for jury sequestered or kept overnight. When a jury is kept overnight or otherwise sequestered and the sheriff is ordered to provide security for the jury by a judge or clerk of court of the court to which the jurors were summoned, the sheriff shall provide that security. The cost of providing the security shall be paid by the county. [1985 c.703 §10] Note: Sections 1 and 2, chapter 145, Oregon Laws 2025, provide: Sec. 1. Task Force on Removing Barriers to Jury Service.
+10.125 Security for jury sequestered or kept overnight. When a jury is kept overnight or otherwise sequestered and the sheriff is ordered to provide security for the jury by a judge or clerk of court of the court to which the jurors were summoned, the sheriff shall provide that security. The cost of providing the security shall be paid by the county. [1985 c.703 §10]
 
-(1) The Task Force on Removing Barriers to Jury Service is established.
+Note: Sections 1 and 2, chapter 145, Oregon Laws 2025, provide:
 
-(2) The task force consists of 15 members appointed as follows: (a) The President of the Senate shall appoint two members from among members of the Senate. (b) The Speaker of the House of Representatives shall appoint two members from among members of the House of Representatives. (c) The Governor shall appoint five representatives as follows: (A) One member representing district attorneys; (B) One member representing attorneys who provide legal defense in criminal proceedings; (C) One representative of an association representing businesses; (D) One member of the Racial Justice Council established in ORS 176.350; and (E) One representative of the Association of Oregon Counties. (d) The Chief Justice of the Supreme Court shall appoint five members as follows: (A) Two judges with experience presiding over criminal or civil jury trials; (B) One attorney with experience with civil jury trials or a representative from an organization representing civil litigation attorneys; (C) One justice of the peace or municipal court judge with experience presiding over criminal or civil jury trials; and (D) One representative of the Oregon State Bar. (e) The Chief Justice, or the Chief Justice’s designee, shall be chairperson of the task force and shall act as a nonvoting member of the task force.
+Sec. 1. Task Force on Removing Barriers to Jury Service. (1) The Task Force on Removing Barriers to Jury Service is established.
+
+(2) The task force consists of 15 members appointed as follows:
+
+(a) The President of the Senate shall appoint two members from among members of the Senate.
+
+(b) The Speaker of the House of Representatives shall appoint two members from among members of the House of Representatives.
+
+(c) The Governor shall appoint five representatives as follows:
+
+(A) One member representing district attorneys;
+
+(B) One member representing attorneys who provide legal defense in criminal proceedings;
+
+(C) One representative of an association representing businesses;
+
+(D) One member of the Racial Justice Council established in ORS 176.350; and
+
+(E) One representative of the Association of Oregon Counties.
+
+(d) The Chief Justice of the Supreme Court shall appoint five members as follows:
+
+(A) Two judges with experience presiding over criminal or civil jury trials;
+
+(B) One attorney with experience with civil jury trials or a representative from an organization representing civil litigation attorneys;
+
+(C) One justice of the peace or municipal court judge with experience presiding over criminal or civil jury trials; and
+
+(D) One representative of the Oregon State Bar.
+
+(e) The Chief Justice, or the Chief Justice’s designee, shall be chairperson of the task force and shall act as a nonvoting member of the task force.
 
 (3) In evaluating members for appointment, the appointing authority shall consider the need for diverse task force membership in the areas of gender, race and ethnicity, geography, age, disability and lived experience as a juror or participant in jury trials.
 
-(4) The task force shall: (a) Examine this state’s current structure of jury compensation and resulting participation levels and how this state’s structure and participation levels compare to the structure and participation levels in other states; (b) Propose recommendations to modify this state’s structure of jury compensation to improve jury participation levels; (c) Recommend public outreach and education strategies that will inform the public regarding jury compensation and participation; and (d) Examine and propose recommendations to address additional barriers to jury service.
+(4) The task force shall:
+
+(a) Examine this state’s current structure of jury compensation and resulting participation levels and how this state’s structure and participation levels compare to the structure and participation levels in other states;
+
+(b) Propose recommendations to modify this state’s structure of jury compensation to improve jury participation levels;
+
+(c) Recommend public outreach and education strategies that will inform the public regarding jury compensation and participation; and
+
+(d) Examine and propose recommendations to address additional barriers to jury service.
 
 (5) A majority of the voting members of the task force constitutes a quorum for the transaction of business.
 
@@ -78,7 +116,9 @@ ORS 10.125 — Security for jury sequestered or kept overnight. Chapter 10 (Juri
 
 (14) Members of the task force who are not members of the Legislative Assembly are not entitled to compensation or reimbursement for expenses and serve as volunteers on the task force.
 
-(15) All agencies of state government, as defined in ORS 174.111, are directed to assist the task force in the performance of the duties of the task force and, to the extent permitted by laws relating to confidentiality, to furnish information and advice the members of the task force consider necessary to perform their duties. [2025 c.145 §1] Sec. 2. Section 1 of this 2025 Act is repealed on December 31, 2026. [2025 c.145 §2] 
+(15) All agencies of state government, as defined in ORS 174.111, are directed to assist the task force in the performance of the duties of the task force and, to the extent permitted by laws relating to confidentiality, to furnish information and advice the members of the task force consider necessary to perform their duties. [2025 c.145 §1]
+
+Sec. 2. Section 1 of this 2025 Act is repealed on December 31, 2026. [2025 c.145 §2]
 
 ## Provenance & change history
 

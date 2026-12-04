@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,27 +48,21 @@ ORS 98.309 — Traveler’s check or money order presumed abandoned. Chapter 98 
 
 ## Full text
 
-98.309 Traveler’s check or money order presumed abandoned.
+98.309 Traveler’s check or money order presumed abandoned. (1) Subject to subsection (4) of this section, any sum payable on a traveler’s check that has been outstanding for more than 15 years after its issuance is presumed abandoned unless the owner, within 15 years, has communicated electronically or in writing with the issuer concerning it or otherwise indicated an interest as evidenced by a memorandum or other record on file with the issuer.
 
-(1) Subject to subsection
-
-(4) of this section, any sum payable on a traveler’s check that has been outstanding for more than 15 years after its issuance is presumed abandoned unless the owner, within 15 years, has communicated electronically or in writing with the issuer concerning it or otherwise indicated an interest as evidenced by a memorandum or other record on file with the issuer.
-
-(2) Subject to subsection
-
-(4) of this section, any sum payable on a money order or similar written instrument, other than a third party bank check, that has been outstanding for more than seven years after its issuance is presumed abandoned unless the owner, within that seven years, has communicated electronically or in writing with the issuer concerning it or otherwise indicated an interest as evidenced by a memorandum or other record on file with the issuer.
+(2) Subject to subsection (4) of this section, any sum payable on a money order or similar written instrument, other than a third party bank check, that has been outstanding for more than seven years after its issuance is presumed abandoned unless the owner, within that seven years, has communicated electronically or in writing with the issuer concerning it or otherwise indicated an interest as evidenced by a memorandum or other record on file with the issuer.
 
 (3) A holder may not deduct from the amount of a traveler’s check or money order any charge imposed by reason of the failure to present the instrument for payment unless there is a valid and enforceable written contract between the issuer and the owner of the instrument pursuant to which the issuer may impose a charge and the issuer regularly imposes such charges and does not regularly reverse or otherwise cancel them.
 
-(4) Other than a third party bank check, no sum payable on a traveler’s check, money order or similar written instrument described in subsections
+(4) Other than a third party bank check, no sum payable on a traveler’s check, money order or similar written instrument described in subsections (1) and (2) of this section may be subjected to the custody of this state as unclaimed property unless:
 
-(1) and
+(a) The records of the issuer show that the traveler’s check, money order or similar written instrument was purchased in this state;
 
-(2) of this section may be subjected to the custody of this state as unclaimed property unless: (a) The records of the issuer show that the traveler’s check, money order or similar written instrument was purchased in this state; (b) The issuer has its principal place of business in this state and the records of the issuer do not show the state in which the traveler’s check, money order or similar written instrument was purchased; or (c) The issuer has its principal place of business in this state, the records of the issuer show the state in which the traveler’s check, money order or similar written instrument was purchased and the laws of the state of purchase do not provide for the escheat or custodial taking of the property or its escheat or unclaimed property law is not applicable to the property.
+(b) The issuer has its principal place of business in this state and the records of the issuer do not show the state in which the traveler’s check, money order or similar written instrument was purchased; or
 
-(5) Notwithstanding any other provision of ORS 98.302 to 98.436 and 98.992, subsection
+(c) The issuer has its principal place of business in this state, the records of the issuer show the state in which the traveler’s check, money order or similar written instrument was purchased and the laws of the state of purchase do not provide for the escheat or custodial taking of the property or its escheat or unclaimed property law is not applicable to the property.
 
-(4) of this section applies to sums payable on traveler’s checks, money orders and similar written instruments presumed abandoned on or after February 1, 1965, except to the extent that those sums have been paid over to a state prior to January 1, 1974. [1983 c.716 §29; 2021 c.196 §2] 
+(5) Notwithstanding any other provision of ORS 98.302 to 98.436 and 98.992, subsection (4) of this section applies to sums payable on traveler’s checks, money orders and similar written instruments presumed abandoned on or after February 1, 1965, except to the extent that those sums have been paid over to a state prior to January 1, 1974. [1983 c.716 §29; 2021 c.196 §2]
 
 ## Provenance & change history
 

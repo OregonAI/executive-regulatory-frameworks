@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 468B.195 — Underground injection control program of federal Safe Drinking 
 
 ## Full text
 
-468B.195 Underground injection control program of federal Safe Drinking Water Act; rules; fees.
-
-(1) The Environmental Quality Commission may perform or cause to be performed any acts necessary for the implementation within this state of the underground injection control program of the federal Safe Drinking Water Act, 42 U.S.C. 300h et seq., as in effect on June 4, 2007, and federal regulations or guidelines issued pursuant to the Safe Drinking Water Act. The commission may adopt all rules necessary for the administration and implementation of this subsection.
+468B.195 Underground injection control program of federal Safe Drinking Water Act; rules; fees. (1) The Environmental Quality Commission may perform or cause to be performed any acts necessary for the implementation within this state of the underground injection control program of the federal Safe Drinking Water Act, 42 U.S.C. 300h et seq., as in effect on June 4, 2007, and federal regulations or guidelines issued pursuant to the Safe Drinking Water Act. The commission may adopt all rules necessary for the administration and implementation of this subsection.
 
 (2) The commission by rule may establish a schedule of fees for the subsurface injection of fluids. Fees established under this section are in addition to fees imposed pursuant to ORS 468.065 for permits issued pursuant to ORS 468B.050.
 
-(3) Any fees received under subsection
-
-(2) of this section shall be deposited in the State Treasury to the credit of the Subsurface Injection Fluids Account established under ORS 468B.197. [2007 c.297 §2] 
+(3) Any fees received under subsection (2) of this section shall be deposited in the State Treasury to the credit of the Subsurface Injection Fluids Account established under ORS 468B.197. [2007 c.297 §2]
 
 ## Provenance & change history
 

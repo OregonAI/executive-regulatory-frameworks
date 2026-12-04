@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 87.633 — Foreclosure. Chapter 87 (Statutory Liens), 2025 Edition.
 
 ## Full text
 
-87.633 Foreclosure. The lien described in ORS 87.607 may be foreclosed by a suit in the circuit court. [1983 c.821 §8] 
+87.633 Foreclosure. The lien described in ORS 87.607 may be foreclosed by a suit in the circuit court. [1983 c.821 §8]
 
 ## Provenance & change history
 

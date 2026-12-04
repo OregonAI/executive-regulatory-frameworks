@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 53.190 — Action to be tried within one day unless continued. Chapter 53 (C
 
 ## Full text
 
-53.190 Action to be tried within one day unless continued. When the defendant is brought before the justice upon the warrant of arrest, the action shall be tried within one day thereafter, unless continued for cause. [Formerly 156.090] 
+53.190 Action to be tried within one day unless continued. When the defendant is brought before the justice upon the warrant of arrest, the action shall be tried within one day thereafter, unless continued for cause. [Formerly 156.090]
 
 ## Provenance & change history
 

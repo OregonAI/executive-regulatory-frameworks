@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,11 +54,9 @@ ORS 659A.012 — State agencies to carry out policy against discrimination in em
 
 ## Full text
 
-659A.012 State agencies to carry out policy against discrimination in employment; evaluation of supervisors; affirmative action reports.
+659A.012 State agencies to carry out policy against discrimination in employment; evaluation of supervisors; affirmative action reports. (1) To achieve the public policy of the State of Oregon for persons in the state to attain employment and advancement without discrimination because of race, religion, color, sex, marital status, national origin, disability or age, every state agency shall be required to include in the evaluation of all management personnel the manager’s or supervisor’s effectiveness in achieving affirmative action objectives as a key consideration of the manager’s or supervisor’s performance.
 
-(1) To achieve the public policy of the State of Oregon for persons in the state to attain employment and advancement without discrimination because of race, religion, color, sex, marital status, national origin, disability or age, every state agency shall be required to include in the evaluation of all management personnel the manager’s or supervisor’s effectiveness in achieving affirmative action objectives as a key consideration of the manager’s or supervisor’s performance.
-
-(2) To achieve the public policy of the State of Oregon for persons in the state to attain employment and advancement without discrimination because of race, religion, color, sex, marital status, national origin, age or disability, every state agency shall be required to present the affirmative action objectives and performance of that agency of the current biennium and those for the following biennium to the Governor of the State of Oregon and to the Legislative Assembly. These plans shall be reviewed as part of the budget review process. [Formerly 659.025] 
+(2) To achieve the public policy of the State of Oregon for persons in the state to attain employment and advancement without discrimination because of race, religion, color, sex, marital status, national origin, age or disability, every state agency shall be required to present the affirmative action objectives and performance of that agency of the current biennium and those for the following biennium to the Governor of the State of Oregon and to the Legislative Assembly. These plans shall be reviewed as part of the budget review process. [Formerly 659.025]
 
 ## Provenance & change history
 

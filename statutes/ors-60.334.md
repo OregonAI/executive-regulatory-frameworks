@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 60.334 — Compensation of directors. Chapter 60 (Private Corporations), 202
 
 ## Full text
 
-60.334 Compensation of directors. Unless the articles of incorporation or bylaws provide otherwise, the board of directors may fix the compensation of directors. [1987 c.52 §78] (Meetings and Action of Board) 
+60.334 Compensation of directors. Unless the articles of incorporation or bylaws provide otherwise, the board of directors may fix the compensation of directors. [1987 c.52 §78]
+
+(Meetings and Action of Board)
 
 ## Provenance & change history
 

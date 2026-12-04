@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -136,13 +136,27 @@ ORS 468B.048 — Rules for standards of quality and purity; factors to be consid
 
 ## Full text
 
-468B.048 Rules for standards of quality and purity; factors to be considered; meeting standards.
+468B.048 Rules for standards of quality and purity; factors to be considered; meeting standards. (1) The Environmental Quality Commission by rule may establish standards of quality and purity for the waters of the state in accordance with the public policy set forth in ORS 468B.015. In establishing such standards, the commission shall consider the following factors:
 
-(1) The Environmental Quality Commission by rule may establish standards of quality and purity for the waters of the state in accordance with the public policy set forth in ORS 468B.015. In establishing such standards, the commission shall consider the following factors: (a) The extent, if any, to which floating solids may be permitted in the water; (b) The extent, if any, to which suspended solids, settleable solids, colloids or a combination of solids with other substances suspended in water may be permitted; (c) The extent, if any, to which organisms of the coliform group, and other bacteriological organisms or virus may be permitted in the waters; (d) The extent of the oxygen demand which may be permitted in the receiving waters; (e) The minimum dissolved oxygen content of the waters that shall be maintained; (f) The limits of other physical, chemical, biological or radiological properties that may be necessary for preserving the quality and purity of the waters of the state; (g) The extent to which any substance must be excluded from the waters for the protection and preservation of public health; and (h) The value of stability and the public’s right to rely upon standards as adopted for a reasonable period of time to permit institutions, municipalities, commerce, industries and others to plan, schedule, finance and operate improvements in an orderly and practical manner.
+(a) The extent, if any, to which floating solids may be permitted in the water;
+
+(b) The extent, if any, to which suspended solids, settleable solids, colloids or a combination of solids with other substances suspended in water may be permitted;
+
+(c) The extent, if any, to which organisms of the coliform group, and other bacteriological organisms or virus may be permitted in the waters;
+
+(d) The extent of the oxygen demand which may be permitted in the receiving waters;
+
+(e) The minimum dissolved oxygen content of the waters that shall be maintained;
+
+(f) The limits of other physical, chemical, biological or radiological properties that may be necessary for preserving the quality and purity of the waters of the state;
+
+(g) The extent to which any substance must be excluded from the waters for the protection and preservation of public health; and
+
+(h) The value of stability and the public’s right to rely upon standards as adopted for a reasonable period of time to permit institutions, municipalities, commerce, industries and others to plan, schedule, finance and operate improvements in an orderly and practical manner.
 
 (2) Standards established under this section shall be consistent with policies and programs for the use and control of water resources of the state adopted by the Water Resources Commission under ORS 536.220 to 536.540.
 
-(3) Subject to the approval of the Department of Environmental Quality, any person responsible for complying with the standards of water quality or purity established under this section shall determine the means, methods, processes, equipment and operation to meet the standards. [Formerly 449.086 and then 468.735] 
+(3) Subject to the approval of the Department of Environmental Quality, any person responsible for complying with the standards of water quality or purity established under this section shall determine the means, methods, processes, equipment and operation to meet the standards. [Formerly 449.086 and then 468.735]
 
 ## Provenance & change history
 

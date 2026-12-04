@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 25.387 — Withholding more than amount authorized by law. Chapter 25 (Child
 
 ## Full text
 
-25.387 Withholding more than amount authorized by law. Notwithstanding ORS 25.414 and 656.234, the court upon motion of a party holding the support rights, the Division of Child Support or the district attorney, and after a hearing, may order the withholding of more than the amount otherwise authorized by law. In no case may an order require payment of an amount that exceeds the limits imposed by the Consumer Credit Protection Act (15 U.S.C. 1673(b)). [Formerly 25.354] 
+25.387 Withholding more than amount authorized by law. Notwithstanding ORS 25.414 and 656.234, the court upon motion of a party holding the support rights, the Division of Child Support or the district attorney, and after a hearing, may order the withholding of more than the amount otherwise authorized by law. In no case may an order require payment of an amount that exceeds the limits imposed by the Consumer Credit Protection Act (15 U.S.C. 1673(b)). [Formerly 25.354]
 
 ## Provenance & change history
 

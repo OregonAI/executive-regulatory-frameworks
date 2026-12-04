@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 197A.438 — Restriction on parks in commercial or industrial zones. Chapter
 
 ## Full text
 
-197A.438 Restriction on parks in commercial or industrial zones.
+197A.438 Restriction on parks in commercial or industrial zones. (1) Except as provided by ORS 446.105, a mobile home or manufactured dwelling park shall not be established on land, within an urban growth boundary, which is planned or zoned for commercial or industrial use.
 
-(1) Except as provided by ORS 446.105, a mobile home or manufactured dwelling park shall not be established on land, within an urban growth boundary, which is planned or zoned for commercial or industrial use.
-
-(2) Notwithstanding the provisions of subsection
-
-(1) of this section, if no other access is available, access to a mobile home or manufactured dwelling park may be provided through a commercial or industrial zone. [Formerly 197.490] 
+(2) Notwithstanding the provisions of subsection (1) of this section, if no other access is available, access to a mobile home or manufactured dwelling park may be provided through a commercial or industrial zone. [Formerly 197.490]
 
 ## Provenance & change history
 

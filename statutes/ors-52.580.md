@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 52.580 — Judgment. Chapter 52 (Civil Actions; Small Claims), 2025 Edition.
 
 ## Full text
 
-52.580 Judgment. When an issue of fact is tried by the justice, it is not necessary that there be any special statement of the facts found or law determined on the trial. It is sufficient for the justice to give judgment generally, as the law and evidence may require, for the plaintiff or the defendant, stating therein for what amount or what relief or to what effect the same is given. 
+52.580 Judgment. When an issue of fact is tried by the justice, it is not necessary that there be any special statement of the facts found or law determined on the trial. It is sufficient for the justice to give judgment generally, as the law and evidence may require, for the plaintiff or the defendant, stating therein for what amount or what relief or to what effect the same is given.
 
 ## Provenance & change history
 

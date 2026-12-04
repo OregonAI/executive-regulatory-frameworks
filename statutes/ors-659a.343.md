@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,11 @@ ORS 659A.343 — Discrimination based on individual’s presentation of identifi
 
 ## Full text
 
-659A.343 Discrimination based on individual’s presentation of identification other than Real ID prohibited; remedies.
-
-(1) As used in this section, “Real ID” has the meaning given that term in ORS 807.450.
+659A.343 Discrimination based on individual’s presentation of identification other than Real ID prohibited; remedies. (1) As used in this section, “Real ID” has the meaning given that term in ORS 807.450.
 
 (2) A person may not discriminate against an individual because the individual holds or presents a form of government issued identification other than a Real ID.
 
-(3) An individual claiming to be aggrieved by a violation of subsection
-
-(2) of this section may bring a civil action under ORS 659A.885 and recover the relief as provided by ORS 659A.885
-
-(1) and (3). [2019 c.701 §11] 
+(3) An individual claiming to be aggrieved by a violation of subsection (2) of this section may bring a civil action under ORS 659A.885 and recover the relief as provided by ORS 659A.885 (1) and (3). [2019 c.701 §11]
 
 ## Provenance & change history
 

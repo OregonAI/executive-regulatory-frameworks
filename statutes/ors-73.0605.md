@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 73.0605 — Discharge of indorsers and accommodation parties. Chapter 73 (Ne
 
 ## Full text
 
-73.0605 Discharge of indorsers and accommodation parties.
-
-(1) In this section, the term “indorser” includes a drawer having the obligation described in ORS 73.0414.
+73.0605 Discharge of indorsers and accommodation parties. (1) In this section, the term “indorser” includes a drawer having the obligation described in ORS 73.0414.
 
 (2) Discharge, under ORS 73.0604, of the obligation of a party to pay an instrument does not discharge the obligation of an indorser or accommodation party having a right of recourse against the discharged party.
 
@@ -60,25 +58,25 @@ ORS 73.0605 — Discharge of indorsers and accommodation parties. Chapter 73 (Ne
 
 (5) If the obligation of a party to pay an instrument is secured by an interest in collateral and a person entitled to enforce the instrument impairs the value of the interest in collateral, the obligation of an indorser or accommodation party having a right of recourse against the obligor is discharged to the extent of the impairment. The value of an interest in collateral is impaired to the extent the value of the interest is reduced to an amount less than the amount of the right of recourse of the party asserting discharge, or to the extent the reduction in value of the interest causes an increase in the amount by which the amount of the right of recourse exceeds the value of the interest. The burden of proving impairment is on the party asserting discharge.
 
-(6) If the obligation of a party is secured by an interest in collateral not provided by an accommodation party and a person entitled to enforce the instrument impairs the value of the interest in collateral, the obligation of any party who is jointly and severally liable with respect to the secured obligation is discharged to the extent the impairment causes the party asserting discharge to pay more than that party would have been obliged to pay, taking into account rights of contribution, if impairment had not occurred. If the party asserting discharge is an accommodation party not entitled to discharge under subsection
+(6) If the obligation of a party is secured by an interest in collateral not provided by an accommodation party and a person entitled to enforce the instrument impairs the value of the interest in collateral, the obligation of any party who is jointly and severally liable with respect to the secured obligation is discharged to the extent the impairment causes the party asserting discharge to pay more than that party would have been obliged to pay, taking into account rights of contribution, if impairment had not occurred. If the party asserting discharge is an accommodation party not entitled to discharge under subsection (5) of this section, the party is deemed to have a right to contribution based on joint and several liability rather than a right to reimbursement. The burden of proving impairment is on the party asserting discharge.
 
-(5) of this section, the party is deemed to have a right to contribution based on joint and several liability rather than a right to reimbursement. The burden of proving impairment is on the party asserting discharge.
+(7) Under subsection (5) or (6) of this section, impairing value of an interest in collateral includes:
 
-(7) Under subsection
+(a) Failure to obtain or maintain perfection or recordation of the interest in collateral;
 
-(5) or
+(b) Release of collateral without substitution of collateral of equal value;
 
-(6) of this section, impairing value of an interest in collateral includes: (a) Failure to obtain or maintain perfection or recordation of the interest in collateral; (b) Release of collateral without substitution of collateral of equal value; (c) Failure to perform a duty to preserve the value of collateral owed, under ORS chapter 79A or other law, to a debtor or surety or other person secondarily liable; or (d) Failure to comply with applicable law in disposing of collateral.
+(c) Failure to perform a duty to preserve the value of collateral owed, under ORS chapter 79A or other law, to a debtor or surety or other person secondarily liable; or
 
-(8) An accommodation party is not discharged under subsection (3),
+(d) Failure to comply with applicable law in disposing of collateral.
 
-(4) or
+(8) An accommodation party is not discharged under subsection (3), (4) or (5) of this section unless a person entitled to enforce the instrument knows of the accommodation or has notice under ORS 73.0419 (3) that the instrument was signed for accommodation.
 
-(5) of this section unless a person entitled to enforce the instrument knows of the accommodation or has notice under ORS 73.0419
+(9) A party is not discharged under this section if:
 
-(3) that the instrument was signed for accommodation.
+(a) The party asserting discharge consents to the event or conduct that is the basis of the discharge; or
 
-(9) A party is not discharged under this section if: (a) The party asserting discharge consents to the event or conduct that is the basis of the discharge; or (b) The instrument or a separate agreement of the party provides for waiver of discharge under this section either specifically or by general language indicating that parties waive defenses based on suretyship or impairment of collateral. [1993 c.545 §71] 
+(b) The instrument or a separate agreement of the party provides for waiver of discharge under this section either specifically or by general language indicating that parties waive defenses based on suretyship or impairment of collateral. [1993 c.545 §71]
 
 ## Provenance & change history
 

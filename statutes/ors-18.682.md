@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 18.682 — When response not required. Chapter 18 (Judgments), 2025 Edition.
 
 (3) The garnishee receives a release of garnishment issued under ORS 18.770; or
 
-(4) Any other law or court order directs that the response not be made. [2001 c.249 §25] 
+(4) Any other law or court order directs that the response not be made. [2001 c.249 §25]
 
 ## Provenance & change history
 

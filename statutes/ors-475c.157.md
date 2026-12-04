@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,15 +49,13 @@ ORS 475C.157 — Authority to inspect books and premises; notice. Chapter 475C (
 
 ## Full text
 
-475C.157 Authority to inspect books and premises; notice.
-
-(1) The Oregon Liquor and Cannabis Commission may, after 72 hours’ notice, make an examination of the books of a licensee for the purpose of determining compliance with ORS 475C.005 to 475C.525 and 475C.540 to 475C.586 and rules adopted under ORS 475C.005 to 475C.525 and 475C.540 to 475C.586.
+475C.157 Authority to inspect books and premises; notice. (1) The Oregon Liquor and Cannabis Commission may, after 72 hours’ notice, make an examination of the books of a licensee for the purpose of determining compliance with ORS 475C.005 to 475C.525 and 475C.540 to 475C.586 and rules adopted under ORS 475C.005 to 475C.525 and 475C.540 to 475C.586.
 
 (2) The commission may at any time make an examination of a premises for which a license has been issued under ORS 475C.005 to 475C.525 or 475C.548 for the purpose of determining compliance with ORS 475C.005 to 475C.525 and 475C.540 to 475C.586 and rules adopted under ORS 475C.005 to 475C.525 and 475C.540 to 475C.586.
 
 (3) The commission may not require the books of a licensee to be maintained on a premises of the licensee.
 
-(4) This section does not authorize the commission to make an examination of a premises of a person registered under ORS 475C.770 to 475C.919. [Formerly 475B.154; 2023 c.519 §12] 
+(4) This section does not authorize the commission to make an examination of a premises of a person registered under ORS 475C.770 to 475C.919. [Formerly 475B.154; 2023 c.519 §12]
 
 ## Provenance & change history
 

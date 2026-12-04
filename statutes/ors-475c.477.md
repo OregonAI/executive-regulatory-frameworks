@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475C.477 — Immunity for state agencies, officers and employees in performa
 
 ## Full text
 
-475C.477 Immunity for state agencies, officers and employees in performance of duties. A person may not sue the Oregon Liquor and Cannabis Commission or a member of the commission, the State Department of Agriculture or the Oregon Health Authority, or any employee of the commission, department or authority, for performing or omitting to perform any duty, function or power of the commission, department or authority set forth in ORS 475C.005 to 475C.525 or 475C.540 to 475C.586 or in any other law of this state requiring the commission, department or authority to perform a duty, function or power related to marijuana items. [Formerly 475B.518; 2023 c.519 §21] 
+475C.477 Immunity for state agencies, officers and employees in performance of duties. A person may not sue the Oregon Liquor and Cannabis Commission or a member of the commission, the State Department of Agriculture or the Oregon Health Authority, or any employee of the commission, department or authority, for performing or omitting to perform any duty, function or power of the commission, department or authority set forth in ORS 475C.005 to 475C.525 or 475C.540 to 475C.586 or in any other law of this state requiring the commission, department or authority to perform a duty, function or power related to marijuana items. [Formerly 475B.518; 2023 c.519 §21]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 43.170 — Effect on principal of judgment against surety. Chapter 43 (Publi
 
 ## Full text
 
-43.170 Effect on principal of judgment against surety. Whenever, pursuant to ORS 43.130 to 43.160, a party is bound by a record, and stands in the relation of surety for another, the latter is also bound from the time that the latter has notice of the action, suit or proceeding and a request from the surety to defend against it. 
+43.170 Effect on principal of judgment against surety. Whenever, pursuant to ORS 43.130 to 43.160, a party is bound by a record, and stands in the relation of surety for another, the latter is also bound from the time that the latter has notice of the action, suit or proceeding and a request from the surety to defend against it.
 
 ## Provenance & change history
 

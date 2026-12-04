@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,13 +50,15 @@ ORS 659A.306 — Requiring employee to pay for medical examination as condition 
 
 ## Full text
 
-659A.306 Requiring employee to pay for medical examination as condition of continued employment prohibited; exceptions.
+659A.306 Requiring employee to pay for medical examination as condition of continued employment prohibited; exceptions. (1) It is an unlawful employment practice for any employer to require an employee, as a condition of continuation of employment, to pay the cost of any medical examination or the cost of furnishing any health certificate.
 
-(1) It is an unlawful employment practice for any employer to require an employee, as a condition of continuation of employment, to pay the cost of any medical examination or the cost of furnishing any health certificate.
+(2) Notwithstanding subsection (1) of this section, it is not an unlawful employment practice for an employer to require the payment of medical examination or health certificate costs:
 
-(2) Notwithstanding subsection
+(a) From health and welfare fringe benefit moneys contributed entirely by the employer; or
 
-(1) of this section, it is not an unlawful employment practice for an employer to require the payment of medical examination or health certificate costs: (a) From health and welfare fringe benefit moneys contributed entirely by the employer; or (b) By the employee if the medical examination or health certificate is required pursuant to a collective bargaining agreement, state or federal statute or city or county ordinance. [Formerly 659.330] (Miscellaneous Provisions) 
+(b) By the employee if the medical examination or health certificate is required pursuant to a collective bargaining agreement, state or federal statute or city or county ordinance. [Formerly 659.330]
+
+(Miscellaneous Provisions)
 
 ## Provenance & change history
 

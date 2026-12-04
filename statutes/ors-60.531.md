@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 60.531 — Sale of assets in regular course of business; mortgage of assets.
 
 ## Full text
 
-60.531 Sale of assets in regular course of business; mortgage of assets.
+60.531 Sale of assets in regular course of business; mortgage of assets. (1) A corporation may, on the terms and conditions and for the consideration determined by the board of directors:
 
-(1) A corporation may, on the terms and conditions and for the consideration determined by the board of directors: (a) Sell, lease, exchange or otherwise dispose of all or substantially all of its property in the usual and regular course of business; (b) Mortgage, pledge, dedicate to the repayment of indebtedness, whether with or without recourse, or otherwise encumber any or all of its property whether or not in the usual and regular course of business; or (c) Transfer any or all of its property to a corporation all the shares of which are owned by the corporation.
+(a) Sell, lease, exchange or otherwise dispose of all or substantially all of its property in the usual and regular course of business;
 
-(2) Unless required by the articles of incorporation, approval by the shareholders of a transaction described in subsection
+(b) Mortgage, pledge, dedicate to the repayment of indebtedness, whether with or without recourse, or otherwise encumber any or all of its property whether or not in the usual and regular course of business; or
 
-(1) of this section is not required. [1987 c.52 §122] 
+(c) Transfer any or all of its property to a corporation all the shares of which are owned by the corporation.
+
+(2) Unless required by the articles of incorporation, approval by the shareholders of a transaction described in subsection (1) of this section is not required. [1987 c.52 §122]
 
 ## Provenance & change history
 

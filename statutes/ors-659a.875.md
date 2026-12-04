@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,11 +50,11 @@ ORS 659A.875 — Time limitations. Chapter 659A (Chapter 659A), 2025 Edition.
 
 ## Full text
 
-659A.875 Time limitations.
+659A.875 Time limitations. (1) Except as provided in subsection (2) of this section:
 
-(1) Except as provided in subsection
+(a) A civil action under ORS 659A.885 alleging an unlawful employment practice other than a violation of ORS 243.323, 659A.030, 659A.082, 659A.112 or 659A.370 must be commenced within one year after the occurrence of the unlawful employment practice unless a complaint has been timely filed under ORS 659A.820.
 
-(2) of this section: (a) A civil action under ORS 659A.885 alleging an unlawful employment practice other than a violation of ORS 243.323, 659A.030, 659A.082, 659A.112 or 659A.370 must be commenced within one year after the occurrence of the unlawful employment practice unless a complaint has been timely filed under ORS 659A.820. (b) A civil action under ORS 659A.885 alleging a violation of ORS 243.323, 659A.030, 659A.082, 659A.112 or 659A.370 must be commenced not later than five years after the occurrence of the alleged violation.
+(b) A civil action under ORS 659A.885 alleging a violation of ORS 243.323, 659A.030, 659A.082, 659A.112 or 659A.370 must be commenced not later than five years after the occurrence of the alleged violation.
 
 (2) A person who has filed a complaint under ORS 659A.820 must commence a civil action under ORS 659A.885 within the applicable time period after a notice is mailed to the complainant under ORS 659A.880. This subsection does not apply to a complainant alleging an unlawful practice under ORS 659A.145 or 659A.421 or discrimination under federal housing law.
 
@@ -64,11 +64,19 @@ ORS 659A.875 — Time limitations. Chapter 659A (Chapter 659A), 2025 Edition.
 
 (5) The notice of claim required under ORS 30.275 must be given in any civil action under ORS 659A.885 against a public body, as defined in ORS 30.260, or any officer, employee or agent of a public body as defined in ORS 30.260.
 
-(6) Notwithstanding ORS 30.275 (9): (a) A civil action under ORS 659A.885 against a public body, as defined in ORS 30.260, or any officer, employee or agent of a public body as defined in ORS 30.260, based on an unlawful employment practice other than a violation of ORS 243.323, 659A.030, 659A.082, 659A.112 or 659A.370 must be commenced within one year after the occurrence of the unlawful employment practice unless a complaint has been timely filed under ORS 659A.820. (b) A civil action under ORS 659A.885 alleging a violation of ORS 659A.030, 659A.082, 659A.112 or 659A.370 must be commenced not later than five years after the occurrence of the alleged violation unless a complaint has been timely filed under ORS 659A.820. (c) A civil action under ORS 659A.885 against a public body, as defined in ORS 30.260, or any officer, employee or agent of a public body as defined in ORS 30.260, alleging a violation of ORS 243.323, 659A.030, 659A.082 or 659A.112 must be commenced not later than five years after the occurrence of the alleged violation unless a complaint has been timely filed under ORS 659A.820.
+(6) Notwithstanding ORS 30.275 (9):
+
+(a) A civil action under ORS 659A.885 against a public body, as defined in ORS 30.260, or any officer, employee or agent of a public body as defined in ORS 30.260, based on an unlawful employment practice other than a violation of ORS 243.323, 659A.030, 659A.082, 659A.112 or 659A.370 must be commenced within one year after the occurrence of the unlawful employment practice unless a complaint has been timely filed under ORS 659A.820.
+
+(b) A civil action under ORS 659A.885 alleging a violation of ORS 659A.030, 659A.082, 659A.112 or 659A.370 must be commenced not later than five years after the occurrence of the alleged violation unless a complaint has been timely filed under ORS 659A.820.
+
+(c) A civil action under ORS 659A.885 against a public body, as defined in ORS 30.260, or any officer, employee or agent of a public body as defined in ORS 30.260, alleging a violation of ORS 243.323, 659A.030, 659A.082 or 659A.112 must be commenced not later than five years after the occurrence of the alleged violation unless a complaint has been timely filed under ORS 659A.820.
 
 (7) For the purpose of time limitations, a compensation practice that is unlawful under ORS 652.220 occurs each time compensation is paid under a discriminatory compensation decision or other practice.
 
-(8) Notwithstanding ORS 30.275 (2)(b), notice of claim against a public body under ORS 652.220 or 659A.355 must be given within 300 days of discovery of the alleged loss or injury. [2001 c.621 §13; 2005 c.452 §1; 2008 c.36 §14; 2017 c.197 §8; 2019 c.343 §6; 2019 c.463 §6a; 2025 c.379 §6] Note: See note under 659A.830. 
+(8) Notwithstanding ORS 30.275 (2)(b), notice of claim against a public body under ORS 652.220 or 659A.355 must be given within 300 days of discovery of the alleged loss or injury. [2001 c.621 §13; 2005 c.452 §1; 2008 c.36 §14; 2017 c.197 §8; 2019 c.343 §6; 2019 c.463 §6a; 2025 c.379 §6]
+
+Note: See note under 659A.830.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 65.737 — Grounds for administrative revocation. Chapter 65 (Nonprofit Corp
 
 (4) The foreign corporation does not inform the Secretary of State under ORS 65.724 or 65.727 that its registered agent or registered office has changed, that its registered agent has resigned, or that its registered office has been discontinued; or
 
-(5) The Secretary of State receives a duly authenticated certificate from the official having custody of corporate records in the state or country under whose law the foreign corporation is incorporated stating that the foreign corporation has been dissolved or disappeared as the result of a merger. [1989 c.1010 §158; 2005 c.22 §50] 
+(5) The Secretary of State receives a duly authenticated certificate from the official having custody of corporate records in the state or country under whose law the foreign corporation is incorporated stating that the foreign corporation has been dissolved or disappeared as the result of a merger. [1989 c.1010 §158; 2005 c.22 §50]
 
 ## Provenance & change history
 

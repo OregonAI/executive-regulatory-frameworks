@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 65.431 — Authority. Chapter 65 (Nonprofit Corporations), 2025 Edition.
 
 ## Full text
 
-65.431 Authority.
+65.431 Authority. (1) A corporation may amend the corporation’s articles of incorporation at any time to add, change or delete any provision if the articles of incorporation as amended would be permitted under ORS 65.431 to 65.467 as of the effective date of the amendment.
 
-(1) A corporation may amend the corporation’s articles of incorporation at any time to add, change or delete any provision if the articles of incorporation as amended would be permitted under ORS 65.431 to 65.467 as of the effective date of the amendment.
-
-(2) A corporation designated on the records of the Secretary of State as a public benefit corporation or religious corporation may amend or restate the public benefit corporation’s or religious corporation’s articles of incorporation so that the public benefit corporation or religious corporation becomes designated as a mutual benefit corporation only if notice, including a copy of the proposed amendment or restatement, has been delivered to the Attorney General at least 20 days before consummation of the amendment or restatement. [1989 c.1010 §107; 2019 c.174 §72] 
+(2) A corporation designated on the records of the Secretary of State as a public benefit corporation or religious corporation may amend or restate the public benefit corporation’s or religious corporation’s articles of incorporation so that the public benefit corporation or religious corporation becomes designated as a mutual benefit corporation only if notice, including a copy of the proposed amendment or restatement, has been delivered to the Attorney General at least 20 days before consummation of the amendment or restatement. [1989 c.1010 §107; 2019 c.174 §72]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 54.030 — Service and return of order; persons to be summoned. Chapter 54 (
 
 ## Full text
 
-54.030 Service and return of order; persons to be summoned. The officer serving the order for a jury must do so impartially by selecting only such persons as the officer knows, or has good reason to believe, are qualified according to law to serve as jurors in the court to which they are summoned and in the particular action for which they are selected. The officer must serve the order, by giving notice to each person selected of the time and place the person is required to appear and for what purpose, and return the same, according to the direction therein, with the names of the persons summoned, verified by the certificate of the officer. 
+54.030 Service and return of order; persons to be summoned. The officer serving the order for a jury must do so impartially by selecting only such persons as the officer knows, or has good reason to believe, are qualified according to law to serve as jurors in the court to which they are summoned and in the particular action for which they are selected. The officer must serve the order, by giving notice to each person selected of the time and place the person is required to appear and for what purpose, and return the same, according to the direction therein, with the names of the persons summoned, verified by the certificate of the officer.
 
 ## Provenance & change history
 

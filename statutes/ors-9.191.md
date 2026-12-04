@@ -23,7 +23,7 @@ enacted: 1969
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,11 @@ ORS 9.191 — Annual licensure fees; professional liability assessments. Chapter
 
 ## Full text
 
-9.191 Annual licensure fees; professional liability assessments.
+9.191 Annual licensure fees; professional liability assessments. (1) Except as provided in subsection (2) of this section, the annual licensure fees to be paid by licensees of the Oregon State Bar shall be established by the Board of Governors of the Oregon State Bar, and each year notice of the proposed fees for the coming year shall be published and distributed to the licensees not later than 20 days before the annual meeting of the house of delegates. Any increase in annual licensure fees over the amount established for the preceding year must be approved by a majority of delegates of the house of delegates voting thereon at the annual meeting of the house of delegates. The board shall establish the date by which annual licensure fees must be paid.
 
-(1) Except as provided in subsection
+(2) The board shall establish prorated licensure fees payable for the year that a licensee is admitted to the practice of law in this state. If the new licensee is admitted on or before the date established by the board for the payment of annual licensure fees under subsection (1) of this section, the new licensee must pay the full annual licensure fees established under subsection (1) of this section.
 
-(2) of this section, the annual licensure fees to be paid by licensees of the Oregon State Bar shall be established by the Board of Governors of the Oregon State Bar, and each year notice of the proposed fees for the coming year shall be published and distributed to the licensees not later than 20 days before the annual meeting of the house of delegates. Any increase in annual licensure fees over the amount established for the preceding year must be approved by a majority of delegates of the house of delegates voting thereon at the annual meeting of the house of delegates. The board shall establish the date by which annual licensure fees must be paid.
-
-(2) The board shall establish prorated licensure fees payable for the year that a licensee is admitted to the practice of law in this state. If the new licensee is admitted on or before the date established by the board for the payment of annual licensure fees under subsection
-
-(1) of this section, the new licensee must pay the full annual licensure fees established under subsection
-
-(1) of this section.
-
-(3) In establishing annual licensure fees, the board shall consider and be guided by the anticipated financial needs of the state bar for the year for which the fees are established, time periods of licensure and active or inactive status of licensees. Annual licensure fees may include any amount assessed under any plan for professional liability insurance for active licensees engaged in the private practice of law whose principal offices are in Oregon as provided in ORS 9.080 (2). [1969 c.602 §2 (enacted in lieu of 9.190); 1973 c.21 §1; 1975 c.641 §5; 1977 c.527 §2; 1979 c.508 §3; 1985 c.486 §2; 1985 c.512 §3; 1995 c.302 §18; 1999 c.171 §7; 2001 c.104 §2; 2003 c.192 §3; 2019 c.248 §1; 2025 c.32 §20] 
+(3) In establishing annual licensure fees, the board shall consider and be guided by the anticipated financial needs of the state bar for the year for which the fees are established, time periods of licensure and active or inactive status of licensees. Annual licensure fees may include any amount assessed under any plan for professional liability insurance for active licensees engaged in the private practice of law whose principal offices are in Oregon as provided in ORS 9.080 (2). [1969 c.602 §2 (enacted in lieu of 9.190); 1973 c.21 §1; 1975 c.641 §5; 1977 c.527 §2; 1979 c.508 §3; 1985 c.486 §2; 1985 c.512 §3; 1995 c.302 §18; 1999 c.171 §7; 2001 c.104 §2; 2003 c.192 §3; 2019 c.248 §1; 2025 c.32 §20]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 86.270 — ORS 86.205 to 86.275 inapplicable to certain loan agreements; not
 
 ## Full text
 
-86.270 ORS 86.205 to 86.275 inapplicable to certain loan agreements; notice to borrower. ORS 86.205 to 86.275 shall not apply to a real estate loan agreement which is serviced or held for sale within one year by a mortgage servicing company neither affiliated with nor owned in whole or in part by the purchaser and which is made, extended or held by a purchaser whose principal place of business is outside this state; provided that if the purchaser requires a lender’s security protection provision, prior to entering into such agreement, the mortgage servicing company shall furnish the borrower a statement in writing, which may be set forth in the loan application, that the mortgage servicing company is not required by the laws of this state to pay interest on the lender’s security protection provision, and specifically informing the borrower why the borrower is not entitled to interest on the account. [1975 c.337 §15] 
+86.270 ORS 86.205 to 86.275 inapplicable to certain loan agreements; notice to borrower. ORS 86.205 to 86.275 shall not apply to a real estate loan agreement which is serviced or held for sale within one year by a mortgage servicing company neither affiliated with nor owned in whole or in part by the purchaser and which is made, extended or held by a purchaser whose principal place of business is outside this state; provided that if the purchaser requires a lender’s security protection provision, prior to entering into such agreement, the mortgage servicing company shall furnish the borrower a statement in writing, which may be set forth in the loan application, that the mortgage servicing company is not required by the laws of this state to pay interest on the lender’s security protection provision, and specifically informing the borrower why the borrower is not entitled to interest on the account. [1975 c.337 §15]
 
 ## Provenance & change history
 

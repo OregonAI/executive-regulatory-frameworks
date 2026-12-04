@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 65.371 — Required officers. Chapter 65 (Nonprofit Corporations), 2025 Edit
 
 ## Full text
 
-65.371 Required officers.
+65.371 Required officers. (1) A corporation must have a president, a secretary, a treasurer and such other officers as are elected or appointed by the board of directors or by any other person as the articles of incorporation or bylaws may authorize, provided that the articles of incorporation or bylaws may designate other titles in lieu of president, secretary and treasurer.
 
-(1) A corporation must have a president, a secretary, a treasurer and such other officers as are elected or appointed by the board of directors or by any other person as the articles of incorporation or bylaws may authorize, provided that the articles of incorporation or bylaws may designate other titles in lieu of president, secretary and treasurer.
+(2) The bylaws or the board of directors shall delegate to one of the officers responsibility for preparing minutes of the board of directors’ meetings and membership meetings and for authenticating records of the corporation.
 
-(2) The bylaws or the board of directors shall delegate to one of the officers responsibility for preparing minutes of the board of directors’ meetings and membership meetings and for authenticating records of the corporation. (3)(a) Except as provided in paragraph (b) of this subsection, the same individual may simultaneously hold more than one office in a corporation and an officer may be, but need not be, a member of the board of directors. (b) The same individual may not serve simultaneously as the president, secretary and treasurer of a public benefit corporation. [1989 c.1010 §93; 1991 c.231 §7; 2019 c.174 §69] 
+(3)(a) Except as provided in paragraph (b) of this subsection, the same individual may simultaneously hold more than one office in a corporation and an officer may be, but need not be, a member of the board of directors.
+
+(b) The same individual may not serve simultaneously as the president, secretary and treasurer of a public benefit corporation. [1989 c.1010 §93; 1991 c.231 §7; 2019 c.174 §69]
 
 ## Provenance & change history
 

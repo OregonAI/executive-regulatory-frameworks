@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 72.5110 — Tender of payment by buyer; payment by check. Chapter 72 (Sales)
 
 ## Full text
 
-72.5110 Tender of payment by buyer; payment by check.
-
-(1) Unless otherwise agreed tender of payment is a condition to the seller’s duty to tender and complete any delivery.
+72.5110 Tender of payment by buyer; payment by check. (1) Unless otherwise agreed tender of payment is a condition to the seller’s duty to tender and complete any delivery.
 
 (2) Tender of payment is sufficient when made by any means or in any manner current in the ordinary course of business unless the seller demands payment in legal tender and gives any extension of time reasonably necessary to procure it.
 
-(3) Subject to the provisions of ORS 73.0310 on the effect of an instrument on an obligation, payment by check is conditional and is defeated as between the parties by dishonor of the check on due presentment. [1961 c.726 §72.5110; 1993 c.545 §118] 
+(3) Subject to the provisions of ORS 73.0310 on the effect of an instrument on an obligation, payment by check is conditional and is defeated as between the parties by dishonor of the check on due presentment. [1961 c.726 §72.5110; 1993 c.545 §118]
 
 ## Provenance & change history
 

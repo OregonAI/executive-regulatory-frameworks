@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 25.335 — Termination of support order. Chapter 25 (Child Support Services)
 
 ## Full text
 
-25.335 Termination of support order. When child support services are being provided under ORS 25.080, the enforcing agency shall notify the employer when there is no longer in effect a support order requiring health care coverage for which the enforcing agency is responsible. However, termination of the health care coverage is governed by the health benefit plan’s provisions for termination and by applicable federal law. [2003 c.637 §9; 2025 c.99 §27] 
+25.335 Termination of support order. When child support services are being provided under ORS 25.080, the enforcing agency shall notify the employer when there is no longer in effect a support order requiring health care coverage for which the enforcing agency is responsible. However, termination of the health care coverage is governed by the health benefit plan’s provisions for termination and by applicable federal law. [2003 c.637 §9; 2025 c.99 §27]
 
 ## Provenance & change history
 

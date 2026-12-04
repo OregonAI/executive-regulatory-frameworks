@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 181A.914 — Prohibitions relating to discharge of or discrimination against
 
 (3) The private security provider has testified or is about to testify in any such proceedings; or
 
-(4) The private security provider has discussed or consulted with anyone concerning the private security provider’s rights under ORS 181A.840 to 181A.918. [2021 c.618 §7] 
+(4) The private security provider has discussed or consulted with anyone concerning the private security provider’s rights under ORS 181A.840 to 181A.918. [2021 c.618 §7]
 
 ## Provenance & change history
 

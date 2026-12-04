@@ -23,7 +23,7 @@ enacted: 1969
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 58.035 — Application to persons licensed to render professional services. 
 
 ## Full text
 
-58.035 Application to persons licensed to render professional services. Except as provided in ORS 58.037, this chapter does not affect the right of persons licensed to render professional service or services within this state from so doing in any other business form permitted them by law, rules and regulations of the regulatory board of their profession and standards of professional conduct of their profession. [1969 c.592 §4; 1993 c.235 §2] 
+58.035 Application to persons licensed to render professional services. Except as provided in ORS 58.037, this chapter does not affect the right of persons licensed to render professional service or services within this state from so doing in any other business form permitted them by law, rules and regulations of the regulatory board of their profession and standards of professional conduct of their profession. [1969 c.592 §4; 1993 c.235 §2]
 
 ## Provenance & change history
 

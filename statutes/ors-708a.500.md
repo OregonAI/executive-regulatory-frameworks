@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.500 — Trust account; payment to any trustee; payment to others. Chapt
 
 ## Full text
 
-708A.500 Trust account; payment to any trustee; payment to others. An insured institution may pay any trust account, on request, to any trustee. Unless the insured institution has received written notice that the beneficiary has a vested interest that does not depend upon the beneficiary’s surviving the trustee, the insured institution may pay the personal representative or heirs of a deceased trustee if proof of death is presented to the insured institution showing that the decedent survived all other persons named on the account either as trustee or beneficiary. The insured institution may pay, on request, the beneficiary upon presentation to the insured institution of proof of death showing that the beneficiary or beneficiaries survived all persons named as trustees. [1997 c.631 §181; 2015 c.244 §62] 
+708A.500 Trust account; payment to any trustee; payment to others. An insured institution may pay any trust account, on request, to any trustee. Unless the insured institution has received written notice that the beneficiary has a vested interest that does not depend upon the beneficiary’s surviving the trustee, the insured institution may pay the personal representative or heirs of a deceased trustee if proof of death is presented to the insured institution showing that the decedent survived all other persons named on the account either as trustee or beneficiary. The insured institution may pay, on request, the beneficiary upon presentation to the insured institution of proof of death showing that the beneficiary or beneficiaries survived all persons named as trustees. [1997 c.631 §181; 2015 c.244 §62]
 
 ## Provenance & change history
 

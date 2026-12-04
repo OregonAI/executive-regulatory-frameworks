@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,11 @@ ORS 63.074 — Purposes; prohibition on illegal purposes. Chapter 63 (Limited Li
 
 ## Full text
 
-63.074 Purposes; prohibition on illegal purposes.
-
-(1) Except as otherwise provided by the laws of the state and in this section, a limited liability company formed under this chapter may conduct or promote any lawful business or purpose that a partnership, corporation or professional corporation as defined in ORS 58.015 may conduct or promote, unless the articles of organization set forth a more limited purpose. A person may not organize a limited liability company under this chapter for any illegal purpose or with an intent to fraudulently conceal any business activity from another person or a governmental agency.
+63.074 Purposes; prohibition on illegal purposes. (1) Except as otherwise provided by the laws of the state and in this section, a limited liability company formed under this chapter may conduct or promote any lawful business or purpose that a partnership, corporation or professional corporation as defined in ORS 58.015 may conduct or promote, unless the articles of organization set forth a more limited purpose. A person may not organize a limited liability company under this chapter for any illegal purpose or with an intent to fraudulently conceal any business activity from another person or a governmental agency.
 
 (2) Subject to the laws of the state, the rules and regulations of a regulatory board of a profession, if any, and the standards of professional conduct of the profession, if any, a limited liability company or members of the limited liability company may render professional service in this state. Notwithstanding any other law, members of a limited liability company, including members who are managers, and who are also professionals, as defined in ORS 58.015, are personally liable as members of the limited liability company to the same extent and in the same manner as provided for shareholders of a professional corporation in ORS 58.185 and 58.187 and as otherwise provided in this chapter.
 
-(3) A business that is subject to regulation under another statute of the state may not be organized under this chapter if the business is required to be organized only under the other statute. [1993 c.173 §19; 1995 c.93 §4; 1995 c.327 §4a; 1997 c.774 §11; 2017 c.705 §21] 
+(3) A business that is subject to regulation under another statute of the state may not be organized under this chapter if the business is required to be organized only under the other statute. [1993 c.173 §19; 1995 c.93 §4; 1995 c.327 §4a; 1997 c.774 §11; 2017 c.705 §21]
 
 ## Provenance & change history
 

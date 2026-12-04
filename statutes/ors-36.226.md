@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 36.226 — Public bodies other than state agencies; confidentiality of media
 
 ## Full text
 
-36.226 Public bodies other than state agencies; confidentiality of mediation communications.
+36.226 Public bodies other than state agencies; confidentiality of mediation communications. (1) Except as provided in subsection (2) of this section, mediation communications in mediations in which a public body other than a state agency is a party are confidential and may not be disclosed or admitted as evidence in subsequent adjudicatory proceedings, as described in ORS 36.222 (7).
 
-(1) Except as provided in subsection
-
-(2) of this section, mediation communications in mediations in which a public body other than a state agency is a party are confidential and may not be disclosed or admitted as evidence in subsequent adjudicatory proceedings, as described in ORS 36.222 (7).
-
-(2) A public body other than a state agency may adopt a policy that provides that all or part of mediation communications in mediations in which the public body is a party will not be confidential. If a public body adopts a policy under this subsection, notice of the policy must be provided to all other parties in mediations that are subject to the policy. [1997 c.670 §4] 
+(2) A public body other than a state agency may adopt a policy that provides that all or part of mediation communications in mediations in which the public body is a party will not be confidential. If a public body adopts a policy under this subsection, notice of the policy must be provided to all other parties in mediations that are subject to the policy. [1997 c.670 §4]
 
 ## Provenance & change history
 

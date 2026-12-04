@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,9 +50,19 @@ ORS 52.780 — Admission or denial of claim; request for jury trial. Chapter 52 
 
 52.780 Admission or denial of claim; request for jury trial. Within 30 days after the date of service of the notice and claim upon the defendant as provided in ORS 52.770:
 
-(1) If the defendant admits the claim, the defendant may settle it by: (a) Paying to the court the amount of the claim plus the amount of the small claims fee and service expenses paid by the plaintiff. The court shall pay to the plaintiff the amounts paid by the defendant. (b) If the claim is for recovery of specific personal property, delivering the property to the plaintiff and paying to the plaintiff the amount of the small claims fee and service expenses paid by the plaintiff.
+(1) If the defendant admits the claim, the defendant may settle it by:
 
-(2) If the defendant denies the claim, the defendant: (a) May demand a hearing in the small claims department in a written request to the court in the form prescribed by the court, accompanied by payment of the defendant’s fee prescribed; and (b) When demanding a hearing, may assert a counterclaim in the form provided by the court; or (c) If the total amount or value claimed, including identified prejudgment or preaward interest, fees and costs, exceeds $750, may demand a jury trial in a written request to the court in the form prescribed by the court, accompanied by payment of the appearance fee prescribed by ORS 51.310 (1)(b) together with the trial fee prescribed by ORS 52.410. The request shall designate a mailing address to which a summons and copy of the complaint may be served by mail. Thereafter, the plaintiff’s claim will not be limited to the amount stated in the claim, though it must involve the same controversy. [Formerly 55.065] 
+(a) Paying to the court the amount of the claim plus the amount of the small claims fee and service expenses paid by the plaintiff. The court shall pay to the plaintiff the amounts paid by the defendant.
+
+(b) If the claim is for recovery of specific personal property, delivering the property to the plaintiff and paying to the plaintiff the amount of the small claims fee and service expenses paid by the plaintiff.
+
+(2) If the defendant denies the claim, the defendant:
+
+(a) May demand a hearing in the small claims department in a written request to the court in the form prescribed by the court, accompanied by payment of the defendant’s fee prescribed; and
+
+(b) When demanding a hearing, may assert a counterclaim in the form provided by the court; or
+
+(c) If the total amount or value claimed, including identified prejudgment or preaward interest, fees and costs, exceeds $750, may demand a jury trial in a written request to the court in the form prescribed by the court, accompanied by payment of the appearance fee prescribed by ORS 51.310 (1)(b) together with the trial fee prescribed by ORS 52.410. The request shall designate a mailing address to which a summons and copy of the complaint may be served by mail. Thereafter, the plaintiff’s claim will not be limited to the amount stated in the claim, though it must involve the same controversy. [Formerly 55.065]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 18.688 — Response of garnishee who is employer of debtor. Chapter 18 (Judg
 
 ## Full text
 
-18.688 Response of garnishee who is employer of debtor. In addition to the requirements of ORS 18.685, if a garnishee employs the debtor, the garnishee must so note on the garnishee response and indicate the pay period and the next payday for the debtor. [2001 c.249 §27] 
+18.688 Response of garnishee who is employer of debtor. In addition to the requirements of ORS 18.685, if a garnishee employs the debtor, the garnishee must so note on the garnishee response and indicate the pay period and the next payday for the debtor. [2001 c.249 §27]
 
 ## Provenance & change history
 

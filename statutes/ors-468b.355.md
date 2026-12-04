@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,13 +50,17 @@ ORS 468B.355 — Contingency plans; participation in maritime association; lien;
 
 ## Full text
 
-468B.355 Contingency plans; participation in maritime association; lien; liability of maritime association; exemption from liability.
-
-(1) A contingency plan for a facility or covered vessel shall be submitted to the Department of Environmental Quality within 12 months after the Environmental Quality Commission adopts rules under ORS 468B.350. The department may adopt a schedule for submission of an oil contingency plan within the 12-month period. The schedule for the Columbia River shall be coordinated with the State of Washington. The department may adopt an alternative schedule for the Oregon coast and the Willamette River.
+468B.355 Contingency plans; participation in maritime association; lien; liability of maritime association; exemption from liability. (1) A contingency plan for a facility or covered vessel shall be submitted to the Department of Environmental Quality within 12 months after the Environmental Quality Commission adopts rules under ORS 468B.350. The department may adopt a schedule for submission of an oil contingency plan within the 12-month period. The schedule for the Columbia River shall be coordinated with the State of Washington. The department may adopt an alternative schedule for the Oregon coast and the Willamette River.
 
 (2) The contingency plan for a facility shall be submitted by the owner or operator of the facility or by a qualified oil spill response cooperative in which the facility owner or operator is a participating member.
 
-(3) The contingency plan for a tank vessel shall be submitted by: (a) The owner or operator of the tank vessel; (b) The owner or operator of the facility at which the vessel will be loading or unloading its cargo; or (c) A qualified oil spill response cooperative in which the tank vessel owner or operator is a participating member.
+(3) The contingency plan for a tank vessel shall be submitted by:
+
+(a) The owner or operator of the tank vessel;
+
+(b) The owner or operator of the facility at which the vessel will be loading or unloading its cargo; or
+
+(c) A qualified oil spill response cooperative in which the tank vessel owner or operator is a participating member.
 
 (4) Subject to conditions imposed by the department, the contingency plan for a tank vessel, if submitted by the owner or operator of a facility, may be submitted as a single plan for all tank vessels of a particular class that will be loading or unloading cargo at the facility.
 
@@ -80,7 +84,7 @@ ORS 468B.355 — Contingency plans; participation in maritime association; lien;
 
 (14) Assessment participation in a maritime association does not constitute a defense to liability imposed under ORS 468B.345 to 468B.415 or other state or federal law. Such assessment participation shall not relieve a covered vessel from complying with those portions of the approved maritime association contingency plan that may require vessel specific oil spill response equipment, training or capabilities for that vessel.
 
-(15) A person providing a contingency plan for a cargo or passenger vessel under this section shall be exempt from liability as provided under ORS 468B.425 for any action taken or omitted in the course of providing contingency planning service. [1991 c.651 §6; 1995 c.535 §3] 
+(15) A person providing a contingency plan for a cargo or passenger vessel under this section shall be exempt from liability as provided under ORS 468B.425 for any action taken or omitted in the course of providing contingency planning service. [1991 c.651 §6; 1995 c.535 §3]
 
 ## Provenance & change history
 

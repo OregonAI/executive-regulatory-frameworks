@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 317A.134 — Records. Chapter 317A (Chapter 317A), 2025 Edition.
 
 ## Full text
 
-317A.134 Records. Every person doing business in this state shall keep records, receipts, invoices and other pertinent papers related to the corporate activity tax imposed under ORS 317A.116 in a form required by the Department of Revenue. [2019 c.122 §69] 
+317A.134 Records. Every person doing business in this state shall keep records, receipts, invoices and other pertinent papers related to the corporate activity tax imposed under ORS 317A.116 in a form required by the Department of Revenue. [2019 c.122 §69]
 
 ## Provenance & change history
 

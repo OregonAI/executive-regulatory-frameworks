@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 18.934 — Amount of property to be sold; sheriff and deputies may not purch
 
 ## Full text
 
-18.934 Amount of property to be sold; sheriff and deputies may not purchase. At an execution sale, the sheriff shall sell only the property necessary to satisfy the judgment. A sheriff conducting an execution sale and deputies of the sheriff may not purchase property at the sale or acquire any interest in property by reason of the sale. [2005 c.542 §27] 
+18.934 Amount of property to be sold; sheriff and deputies may not purchase. At an execution sale, the sheriff shall sell only the property necessary to satisfy the judgment. A sheriff conducting an execution sale and deputies of the sheriff may not purchase property at the sale or acquire any interest in property by reason of the sale. [2005 c.542 §27]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 37.320 — Participation of creditors and other interested persons in receiv
 
 ## Full text
 
-37.320 Participation of creditors and other interested persons in receivership; effect of receivership on nonparties.
-
-(1) Any interested person may appear in a receivership, either in person or by an attorney. Before appearing in the receivership, an interested person who is not party to the receivership must file with the court a written notice of appearance, including the name and mailing address of the interested person, and the name and address of the person’s attorney, if any, and serve a copy of the notice upon the receiver. A creditor or other interested person may be heard with respect to all matters affecting the person, whether or not the person is joined as a party to the receivership.
+37.320 Participation of creditors and other interested persons in receivership; effect of receivership on nonparties. (1) Any interested person may appear in a receivership, either in person or by an attorney. Before appearing in the receivership, an interested person who is not party to the receivership must file with the court a written notice of appearance, including the name and mailing address of the interested person, and the name and address of the person’s attorney, if any, and serve a copy of the notice upon the receiver. A creditor or other interested person may be heard with respect to all matters affecting the person, whether or not the person is joined as a party to the receivership.
 
 (2) Persons who receive notice of the pendency of a receivership, whether actual or constructive, and creditors or other persons submitting written claims in the receivership or otherwise appearing and participating in the receivership, are bound by the acts of the receiver with respect to management and disposition of estate property, regardless of whether they are formally joined as parties to the receivership.
 
@@ -58,7 +56,7 @@ ORS 37.320 — Participation of creditors and other interested persons in receiv
 
 (4) A person duly notified by the receiver of a proposed act by the receiver is bound with respect to the act, regardless of whether the person objected to the act or is joined formally as a party in the receivership.
 
-(5) As used in this section, “bound” means barred from bringing a motion or proceeding to contest an act or order, either within or outside of the receivership. [2017 c.358 §32] 
+(5) As used in this section, “bound” means barred from bringing a motion or proceeding to contest an act or order, either within or outside of the receivership. [2017 c.358 §32]
 
 ## Provenance & change history
 

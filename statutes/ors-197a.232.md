@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,9 +50,13 @@ ORS 197A.232 — Findings regarding long-range planning. Chapter 197A (Chapter 1
 
 197A.232 Findings regarding long-range planning. The Legislative Assembly finds that:
 
-(1) Long-range planning for population and employment growth by local governments can offer greater certainty for: (a) The agricultural and forest industries, by offering long-term protection of large blocks of land with the characteristics necessary to maintain their viability; and (b) Commerce, other industries, other private landowners and providers of public services, by determining the more and less likely locations of future expansion of urban growth boundaries and urban development.
+(1) Long-range planning for population and employment growth by local governments can offer greater certainty for:
 
-(2) State planning laws must support and facilitate long-range planning to provide this greater certainty. [Formerly 195.139] 
+(a) The agricultural and forest industries, by offering long-term protection of large blocks of land with the characteristics necessary to maintain their viability; and
+
+(b) Commerce, other industries, other private landowners and providers of public services, by determining the more and less likely locations of future expansion of urban growth boundaries and urban development.
+
+(2) State planning laws must support and facilitate long-range planning to provide this greater certainty. [Formerly 195.139]
 
 ## Provenance & change history
 

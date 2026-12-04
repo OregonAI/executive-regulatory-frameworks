@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,13 @@ ORS 276A.368 — Purpose of data; limitation of liability; publishable data in p
 
 ## Full text
 
-276A.368 Purpose of data; limitation of liability; publishable data in public domain.
-
-(1) Publishable data available on the web portal maintained under ORS 276A.353 is provided for informational purposes only. The state does not warrant the completeness, accuracy, content or fitness for any particular purpose or use of publishable data made available on the web portal. No warranties may be implied or inferred with respect to the publishable data made available on the web portal.
+276A.368 Purpose of data; limitation of liability; publishable data in public domain. (1) Publishable data available on the web portal maintained under ORS 276A.353 is provided for informational purposes only. The state does not warrant the completeness, accuracy, content or fitness for any particular purpose or use of publishable data made available on the web portal. No warranties may be implied or inferred with respect to the publishable data made available on the web portal.
 
 (2) The state is not liable for any deficiencies in the completeness, accuracy, content or fitness for any particular purpose or use of publishable data made available on the web portal or by any third-party application utilizing publishable data.
 
 (3) All publishable data is in the public domain for purposes of applicable copyright laws.
 
-(4) The Chief Data Officer shall post the text of subsections
-
-(1) to
-
-(3) of this section on the web portal home page. [2017 c.720 §7] 
+(4) The Chief Data Officer shall post the text of subsections (1) to (3) of this section on the web portal home page. [2017 c.720 §7]
 
 ## Provenance & change history
 

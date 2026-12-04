@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 468A.305 — Purpose. Chapter 468A (Chapter 468A), 2025 Edition.
 
 (3) Prevent imposition of Clean Air Act sanctions which would impound federal highway funds appropriated for the state and increase emission offset requirements for new and expanding major industrial sources of air pollution.
 
-(4) Provide adequate resources to fully cover the costs of the Department of Environmental Quality to develop and administer an approvable federal operating permit program in accordance with the Clean Air Act, including costs of permitting, compliance, rule development, emission inventorying, monitoring and modeling and related activities. [1991 c.752 §2] 
+(4) Provide adequate resources to fully cover the costs of the Department of Environmental Quality to develop and administer an approvable federal operating permit program in accordance with the Clean Air Act, including costs of permitting, compliance, rule development, emission inventorying, monitoring and modeling and related activities. [1991 c.752 §2]
 
 ## Provenance & change history
 

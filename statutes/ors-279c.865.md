@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -90,15 +90,13 @@ ORS 279C.865 — Civil penalties. Chapter 279C (Public Contracting - Public Impr
 
 ## Full text
 
-279C.865 Civil penalties.
-
-(1) In addition to any other penalty provided by law, the Commissioner of the Bureau of Labor and Industries may assess a civil penalty not to exceed $5,000 for each violation of any provision of ORS 279C.800 to 279C.870 or any rule the commissioner adopted under ORS 279C.800 to 279C.870.
+279C.865 Civil penalties. (1) In addition to any other penalty provided by law, the Commissioner of the Bureau of Labor and Industries may assess a civil penalty not to exceed $5,000 for each violation of any provision of ORS 279C.800 to 279C.870 or any rule the commissioner adopted under ORS 279C.800 to 279C.870.
 
 (2) For purposes of this section, a failure to pay the required prevailing rate of wage and a failure to pay required fringe benefits are separate violations.
 
 (3) Civil penalties under this section must be imposed as provided in ORS 183.745.
 
-(4) All moneys collected as penalties under this section must be applied first toward reimbursing costs incurred in determining violations, conducting hearings and assessing and collecting the penalties. The remainder, if any, of moneys collected as penalties under this section must be paid into the State Treasury and credited to the General Fund and are available for general governmental expenses. [2003 c.794 §177; 2017 c.334 §6] 
+(4) All moneys collected as penalties under this section must be applied first toward reimbursing costs incurred in determining violations, conducting hearings and assessing and collecting the penalties. The remainder, if any, of moneys collected as penalties under this section must be paid into the State Treasury and credited to the General Fund and are available for general governmental expenses. [2003 c.794 §177; 2017 c.334 §6]
 
 ## Provenance & change history
 

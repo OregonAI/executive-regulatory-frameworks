@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 72.6080 — Revocation of acceptance in whole or in part. Chapter 72 (Sales)
 
 ## Full text
 
-72.6080 Revocation of acceptance in whole or in part.
+72.6080 Revocation of acceptance in whole or in part. (1) The buyer may revoke acceptance of a lot or commercial unit whose nonconformity substantially impairs its value to the buyer if the buyer has accepted it:
 
-(1) The buyer may revoke acceptance of a lot or commercial unit whose nonconformity substantially impairs its value to the buyer if the buyer has accepted it: (a) On the reasonable assumption that its nonconformity would be cured and it has not been seasonably cured; or (b) Without discovery of such nonconformity if the acceptance was reasonably induced either by the difficulty of discovery before acceptance or by the seller’s assurances.
+(a) On the reasonable assumption that its nonconformity would be cured and it has not been seasonably cured; or
+
+(b) Without discovery of such nonconformity if the acceptance was reasonably induced either by the difficulty of discovery before acceptance or by the seller’s assurances.
 
 (2) Revocation of acceptance must occur within a reasonable time after the buyer discovers or should have discovered the ground for it and before any substantial change in condition of the goods which is not caused by their own defects. It is not effective until the buyer notifies the seller of it.
 
-(3) A buyer who so revokes has the same rights and duties with regard to the goods involved as if the buyer had rejected them. [1961 c.726 §72.6080] 
+(3) A buyer who so revokes has the same rights and duties with regard to the goods involved as if the buyer had rejected them. [1961 c.726 §72.6080]
 
 ## Provenance & change history
 

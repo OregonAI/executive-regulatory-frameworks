@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -61,9 +61,21 @@ ORS 94.803 — Definitions for ORS 94.803 and 94.807 to 94.945. Chapter 94 (Real
 
 (5) “Commissioner” means the Real Estate Commissioner.
 
-(6) “Common expenses” means: (a) Expenses of administration, maintenance, repair or replacement of the accommodations and facilities of the timeshare plan; (b) Expenses agreed upon as common by all the timeshare owners in the timeshare plan; and (c) Expenses declared common by the timeshare instrument or bylaws of the timeshare plan.
+(6) “Common expenses” means:
 
-(7) “Developer” means a person that: (a) Creates a timeshare plan; (b) Succeeds to the interest of a person that creates a timeshare plan; or (c) Purchases a timeshare from a person described in paragraph (a) or (b) of this subsection for the primary purpose of resale.
+(a) Expenses of administration, maintenance, repair or replacement of the accommodations and facilities of the timeshare plan;
+
+(b) Expenses agreed upon as common by all the timeshare owners in the timeshare plan; and
+
+(c) Expenses declared common by the timeshare instrument or bylaws of the timeshare plan.
+
+(7) “Developer” means a person that:
+
+(a) Creates a timeshare plan;
+
+(b) Succeeds to the interest of a person that creates a timeshare plan; or
+
+(c) Purchases a timeshare from a person described in paragraph (a) or (b) of this subsection for the primary purpose of resale.
 
 (8) “Exchange program” means any opportunity for a purchaser to exchange timeshare periods among purchasers in the same or other timeshare plans.
 
@@ -99,7 +111,7 @@ ORS 94.803 — Definitions for ORS 94.803 and 94.807 to 94.945. Chapter 94 (Real
 
 (24) “Timeshare plan” means an arrangement, whether by membership, agreement, tenancy in common, sale, lease, deed, rental agreement, license, right to use agreement or otherwise, in which an owner receives a timeshare estate or a timeshare license and the right to use accommodations and facilities that are part of the timeshare property. A timeshare plan does not include an exchange program.
 
-(25) “Timeshare property” means one or more accommodations subject to the same timeshare instrument and any other real estate or rights appurtenant to those accommodations. [1983 c.530 §2; 1987 c.414 §144b; 1991 c.64 §1; 2017 c.354 §1] 
+(25) “Timeshare property” means one or more accommodations subject to the same timeshare instrument and any other real estate or rights appurtenant to those accommodations. [1983 c.530 §2; 1987 c.414 §144b; 1991 c.64 §1; 2017 c.354 §1]
 
 ## Provenance & change history
 

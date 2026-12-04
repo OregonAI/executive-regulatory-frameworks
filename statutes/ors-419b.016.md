@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 419B.016 — Offense of false report of child abuse. Chapter 419B (Chapter 4
 
 ## Full text
 
-419B.016 Offense of false report of child abuse.
+419B.016 Offense of false report of child abuse. (1) A person commits the offense of making a false report of child abuse if, with the intent to influence a custody, parenting time, visitation or child support decision, the person:
 
-(1) A person commits the offense of making a false report of child abuse if, with the intent to influence a custody, parenting time, visitation or child support decision, the person: (a) Makes a false report of child abuse to the Department of Human Services or a law enforcement agency, knowing that the report is false; or (b) With the intent that a public or private official make a report of child abuse to the Department of Human Services or a law enforcement agency, makes a false report of child abuse to the public or private official, knowing that the report is false.
+(a) Makes a false report of child abuse to the Department of Human Services or a law enforcement agency, knowing that the report is false; or
 
-(2) Making a false report of child abuse is a Class A violation. [2011 c.606 §2] Note: 419B.016 was added to and made a part of 419B.005 to 419B.050 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(b) With the intent that a public or private official make a report of child abuse to the Department of Human Services or a law enforcement agency, makes a false report of child abuse to the public or private official, knowing that the report is false.
+
+(2) Making a false report of child abuse is a Class A violation. [2011 c.606 §2]
+
+Note: 419B.016 was added to and made a part of 419B.005 to 419B.050 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

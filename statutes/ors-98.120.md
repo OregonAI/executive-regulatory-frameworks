@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 98.120 — Notice to owner of receipt of property by consignee or bailee. Ch
 
 ## Full text
 
-98.120 Notice to owner of receipt of property by consignee or bailee. If personal property left with a consignee or bailee referred to in ORS 98.110 was not left for the purpose of being forwarded or disposed of according to directions received by the consignee or bailee at or before the time of its reception, and if the name and residence of the owner of the property is known to the person having the property in the possession of the person, the person shall immediately notify the owner, by letter directed to the owner and deposited in the post office, of the reception of such property. 
+98.120 Notice to owner of receipt of property by consignee or bailee. If personal property left with a consignee or bailee referred to in ORS 98.110 was not left for the purpose of being forwarded or disposed of according to directions received by the consignee or bailee at or before the time of its reception, and if the name and residence of the owner of the property is known to the person having the property in the possession of the person, the person shall immediately notify the owner, by letter directed to the owner and deposited in the post office, of the reception of such property.
 
 ## Provenance & change history
 

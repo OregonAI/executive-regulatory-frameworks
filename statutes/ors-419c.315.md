@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419C.315 — Travel expenses of party summoned. Chapter 419C (Chapter 419C),
 
 ## Full text
 
-419C.315 Travel expenses of party summoned. The court may authorize payment of travel expenses of any party summoned. Except as provided in this section, responsibility for the payment of the cost of service of summons or other process on any party, and for payment of travel expenses so authorized, shall be borne by the party issuing the summons or requesting the court to issue the summons. When the Oregon Youth Authority issues the summons or requests the court to issue the summons, responsibility for such payment shall be borne by the county. When the court-appointed counsel for a youth, youth offender or young person issues the summons or requests the court to issue the summons, responsibility for the fees and costs associated with that summons shall be paid pursuant to ORS 135.055. [1993 c.33 §207; 2021 c.597 §17] 
+419C.315 Travel expenses of party summoned. The court may authorize payment of travel expenses of any party summoned. Except as provided in this section, responsibility for the payment of the cost of service of summons or other process on any party, and for payment of travel expenses so authorized, shall be borne by the party issuing the summons or requesting the court to issue the summons. When the Oregon Youth Authority issues the summons or requests the court to issue the summons, responsibility for such payment shall be borne by the county. When the court-appointed counsel for a youth, youth offender or young person issues the summons or requests the court to issue the summons, responsibility for the fees and costs associated with that summons shall be paid pursuant to ORS 135.055. [1993 c.33 §207; 2021 c.597 §17]
 
 ## Provenance & change history
 

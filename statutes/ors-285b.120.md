@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 285B.120 — Oregon Small Business Development Act. Chapter 285B (Chapter 28
 
 ## Full text
 
-285B.120 Oregon Small Business Development Act. ORS 271.510, 271.520, 285B.092, 285B.123, 285B.165 to 285B.171, 285B.320 to 285B.326, 285B.335, 285B.341, 285B.344, 285B.350, 285B.365, 285B.371, 657.471, 659A.015 and 777.250 shall be known as the Oregon Small Business Development Act of 1983. [Formerly 285.500] 
+285B.120 Oregon Small Business Development Act. ORS 271.510, 271.520, 285B.092, 285B.123, 285B.165 to 285B.171, 285B.320 to 285B.326, 285B.335, 285B.341, 285B.344, 285B.350, 285B.365, 285B.371, 657.471, 659A.015 and 777.250 shall be known as the Oregon Small Business Development Act of 1983. [Formerly 285.500]
 
 ## Provenance & change history
 

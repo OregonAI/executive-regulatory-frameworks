@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 285B.590 — Other forms of financial assistance. Chapter 285B (Chapter 285B
 
 ## Full text
 
-285B.590 Other forms of financial assistance. In addition to making loans to municipalities for water projects, the Oregon Infrastructure Finance Authority may provide any other form of financial or other assistance that the authority may consider appropriate to assist municipalities with water projects, including direct purchase by the authority of goods and services related to a water project. [Formerly 285.962; 2001 c.883 §39a; 2009 c.830 §127] 
+285B.590 Other forms of financial assistance. In addition to making loans to municipalities for water projects, the Oregon Infrastructure Finance Authority may provide any other form of financial or other assistance that the authority may consider appropriate to assist municipalities with water projects, including direct purchase by the authority of goods and services related to a water project. [Formerly 285.962; 2001 c.883 §39a; 2009 c.830 §127]
 
 ## Provenance & change history
 

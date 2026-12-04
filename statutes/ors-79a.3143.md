@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,23 +48,13 @@ ORS 79A.3143 — UCC 9-314A. Perfection by possession and control of chattel pap
 
 ## Full text
 
-79A.3143 UCC 9-314A. Perfection by possession and control of chattel paper.
+79A.3143 UCC 9-314A. Perfection by possession and control of chattel paper. (1) A secured party may perfect a security interest in chattel paper by taking possession of each authoritative tangible copy of the record evidencing the chattel paper and obtaining control of each authoritative electronic copy of the electronic record evidencing the chattel paper.
 
-(1) A secured party may perfect a security interest in chattel paper by taking possession of each authoritative tangible copy of the record evidencing the chattel paper and obtaining control of each authoritative electronic copy of the electronic record evidencing the chattel paper.
+(2) A security interest is perfected under subsection (1) of this section not earlier than the time the secured party takes possession and obtains control and remains perfected under subsection (1) of this section only while the secured party retains possession and control.
 
-(2) A security interest is perfected under subsection
+(3) ORS 79A.3130 (3) and (6) to (9) apply to perfection by possession of an authoritative tangible copy of a record evidencing chattel paper. [2025 c.33 §65]
 
-(1) of this section not earlier than the time the secured party takes possession and obtains control and remains perfected under subsection
-
-(1) of this section only while the secured party retains possession and control.
-
-(3) ORS 79A.3130
-
-(3) and
-
-(6) to
-
-(9) apply to perfection by possession of an authoritative tangible copy of a record evidencing chattel paper. [2025 c.33 §65] Note: 79A.3143 was added to and made a part of ORS chapter 79A by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+Note: 79A.3143 was added to and made a part of ORS chapter 79A by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

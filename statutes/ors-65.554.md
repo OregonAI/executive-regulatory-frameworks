@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,11 @@ ORS 65.554 — Authorized distributions. Chapter 65 (Nonprofit Corporations), 20
 
 65.554 Authorized distributions. Unless prohibited by the corporation’s articles of incorporation or bylaws:
 
-(1) A mutual benefit corporation may purchase the mutual benefit corporation’s memberships and, under the circumstances indicated in ORS 65.147 and 65.171, a public benefit corporation or religious corporation may purchase the public benefit corporation’s or religious corporation’s memberships, if after the purchase is completed: (a) The corporation would be able to pay the corporation’s debts as they become due in the usual course of the corporation’s activities; and (b) The corporation’s total assets would at least equal the sum of the corporation’s total liabilities.
+(1) A mutual benefit corporation may purchase the mutual benefit corporation’s memberships and, under the circumstances indicated in ORS 65.147 and 65.171, a public benefit corporation or religious corporation may purchase the public benefit corporation’s or religious corporation’s memberships, if after the purchase is completed:
+
+(a) The corporation would be able to pay the corporation’s debts as they become due in the usual course of the corporation’s activities; and
+
+(b) The corporation’s total assets would at least equal the sum of the corporation’s total liabilities.
 
 (2) A corporation may make distributions upon dissolution in conformity with ORS 65.621 to 65.674.
 

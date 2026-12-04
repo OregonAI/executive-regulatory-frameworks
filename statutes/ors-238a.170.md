@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 238A.170 — Latest retirement date; required minimum distributions; rules. 
 
 ## Full text
 
-238A.170 Latest retirement date; required minimum distributions; rules.
+238A.170 Latest retirement date; required minimum distributions; rules. (1) An active member of the pension program who is 72 years of age or older must retire not later than April 1 of the calendar year following the calendar year in which the member terminates employment with all participating public employers. An inactive member of the pension program must retire not later than April 1 of the calendar year following the calendar year in which the member attains 72 years of age.
 
-(1) An active member of the pension program who is 72 years of age or older must retire not later than April 1 of the calendar year following the calendar year in which the member terminates employment with all participating public employers. An inactive member of the pension program must retire not later than April 1 of the calendar year following the calendar year in which the member attains 72 years of age.
+(2) Notwithstanding any other provision of ORS 238A.100 to 238A.250, the entire interest of a member of the pension program must be distributed over a time period commencing no later than the required beginning date set forth in subsection (1) of this section, and must be distributed in a manner that satisfies all other minimum distribution requirements of 26 U.S.C. 401(a)(9) and regulations implementing that section, as in effect on January 1, 2024. The Public Employees Retirement Board shall adopt rules implementing those minimum distribution requirements. [2003 c.733 §17; 2009 c.5 §4; 2009 c.909 §4; 2010 c.82 §4; 2011 c.7 §4; 2012 c.31 §4; 2013 c.377 §4; 2014 c.52 §4; 2015 c.442 §4; 2016 c.33 §5; 2017 c.527 §5; 2018 c.101 §5; 2019 c.319 §5; 2021 c.456 §6; 2022 c.83 §6; 2023 c.171 §6; 2024 c.75 §6]
 
-(2) Notwithstanding any other provision of ORS 238A.100 to 238A.250, the entire interest of a member of the pension program must be distributed over a time period commencing no later than the required beginning date set forth in subsection
-
-(1) of this section, and must be distributed in a manner that satisfies all other minimum distribution requirements of 26 U.S.C. 401(a)(9) and regulations implementing that section, as in effect on January 1, 2024. The Public Employees Retirement Board shall adopt rules implementing those minimum distribution requirements. [2003 c.733 §17; 2009 c.5 §4; 2009 c.909 §4; 2010 c.82 §4; 2011 c.7 §4; 2012 c.31 §4; 2013 c.377 §4; 2014 c.52 §4; 2015 c.442 §4; 2016 c.33 §5; 2017 c.527 §5; 2018 c.101 §5; 2019 c.319 §5; 2021 c.456 §6; 2022 c.83 §6; 2023 c.171 §6; 2024 c.75 §6] (Pension) 
+(Pension)
 
 ## Provenance & change history
 

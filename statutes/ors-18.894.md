@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 18.894 — Notice of challenge to execution. Chapter 18 (Judgments), 2025 Ed
 
 ## Full text
 
-18.894 Notice of challenge to execution. Without unreasonable delay, a court administrator who has received a challenge to execution under ORS 18.892 shall provide written notice of the challenge to all sheriffs for counties to which writs of execution have been issued and no return made, and to the person that requested issuance of the writ. The notice may include the notice of hearing required by ORS 18.898. [Formerly 18.508] 
+18.894 Notice of challenge to execution. Without unreasonable delay, a court administrator who has received a challenge to execution under ORS 18.892 shall provide written notice of the challenge to all sheriffs for counties to which writs of execution have been issued and no return made, and to the person that requested issuance of the writ. The notice may include the notice of hearing required by ORS 18.898. [Formerly 18.508]
 
 ## Provenance & change history
 

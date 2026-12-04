@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,17 @@ ORS 72.8070 — Right to make express warranty; effect of express warranty upon 
 
 ## Full text
 
-72.8070 Right to make express warranty; effect of express warranty upon disclaimer; duration of implied warranty of merchantability or implied warranty of fitness.
+72.8070 Right to make express warranty; effect of express warranty upon disclaimer; duration of implied warranty of merchantability or implied warranty of fitness. (1) Nothing in ORS 72.8010 to 72.8200 affects the right of a manufacturer, distributor or retailer to make an express warranty with respect to a consumer good. Effective disclaimer of the implied warranty of merchantability or the implied warranty of fitness by a manufacturer, distributor or retailer making an express warranty with respect to a consumer good requires compliance with ORS 72.8050.
 
-(1) Nothing in ORS 72.8010 to 72.8200 affects the right of a manufacturer, distributor or retailer to make an express warranty with respect to a consumer good. Effective disclaimer of the implied warranty of merchantability or the implied warranty of fitness by a manufacturer, distributor or retailer making an express warranty with respect to a consumer good requires compliance with ORS 72.8050.
+(2) When with respect to sale of a consumer good to a retail buyer no express warranty is made or the duration of an express warranty is not stated, the implied warranty of merchantability or, if applicable, the implied warranty of fitness endures:
 
-(2) When with respect to sale of a consumer good to a retail buyer no express warranty is made or the duration of an express warranty is not stated, the implied warranty of merchantability or, if applicable, the implied warranty of fitness endures: (a) Except if the good is a motor vehicle, for one year after the sale; or (b) If the good is a motor vehicle, until expiration of one year after the sale or until 12,000 miles of use, whichever first occurs.
+(a) Except if the good is a motor vehicle, for one year after the sale; or
 
-(3) When with respect to sale of a consumer good to a retail buyer an express warranty of a stated duration is made, the implied warranty of merchantability or, if applicable, the implied warranty of fitness endures for not less than 60 days after the sale and for the duration of the express warranty or the duration prescribed for the good under subsection
+(b) If the good is a motor vehicle, until expiration of one year after the sale or until 12,000 miles of use, whichever first occurs.
 
-(2) of this section, whichever first occurs. [1973 c.413 §7] Note: See note under 72.8010. 
+(3) When with respect to sale of a consumer good to a retail buyer an express warranty of a stated duration is made, the implied warranty of merchantability or, if applicable, the implied warranty of fitness endures for not less than 60 days after the sale and for the duration of the express warranty or the duration prescribed for the good under subsection (2) of this section, whichever first occurs. [1973 c.413 §7]
+
+Note: See note under 72.8010.
 
 ## Provenance & change history
 

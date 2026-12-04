@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 59.790 — Insolvent broker-dealer receiving securities from customer. Chapt
 
 ## Full text
 
-59.790 Insolvent broker-dealer receiving securities from customer. No broker-dealer engaged in the business of purchasing and selling stocks or bonds as a broker-dealer, knowing that the broker-dealer is insolvent, shall accept or receive from a customer ignorant of the insolvency, money, stocks or bonds belonging to the customer, except in liquidation or as security for an existing indebtedness, and thereby cause the customer to lose in whole or in part such money, stocks or bonds. A broker-dealer shall be deemed insolvent within the meaning of this section whenever the aggregate of the property of the broker-dealer is not, at a fair valuation, sufficient in amount to pay the debts of the broker-dealer. [Amended by 1987 c.158 §12] 
+59.790 Insolvent broker-dealer receiving securities from customer. No broker-dealer engaged in the business of purchasing and selling stocks or bonds as a broker-dealer, knowing that the broker-dealer is insolvent, shall accept or receive from a customer ignorant of the insolvency, money, stocks or bonds belonging to the customer, except in liquidation or as security for an existing indebtedness, and thereby cause the customer to lose in whole or in part such money, stocks or bonds. A broker-dealer shall be deemed insolvent within the meaning of this section whenever the aggregate of the property of the broker-dealer is not, at a fair valuation, sufficient in amount to pay the debts of the broker-dealer. [Amended by 1987 c.158 §12]
 
 ## Provenance & change history
 

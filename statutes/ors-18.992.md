@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 18.992 — Referral of disputes to court. Chapter 18 (Judgments), 2025 Editi
 
 ## Full text
 
-18.992 Referral of disputes to court. If at any time a judgment debtor, judgment creditor, purchaser or lien claimant objects to the performance by a sheriff of any duty imposed on the sheriff under ORS 18.860 to 18.993, the sheriff may give written notice of the objection to the court and request that the court resolve the dispute. If written notice is given to the court under this section, the court shall resolve the dispute and provide such additional instructions to the sheriff as may be necessary. [2005 c.542 §53] 
+18.992 Referral of disputes to court. If at any time a judgment debtor, judgment creditor, purchaser or lien claimant objects to the performance by a sheriff of any duty imposed on the sheriff under ORS 18.860 to 18.993, the sheriff may give written notice of the objection to the court and request that the court resolve the dispute. If written notice is given to the court under this section, the court shall resolve the dispute and provide such additional instructions to the sheriff as may be necessary. [2005 c.542 §53]
 
 ## Provenance & change history
 

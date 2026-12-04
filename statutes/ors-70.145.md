@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,13 @@ ORS 70.145 — Powers of limited partner. Chapter 70 (Limited Partnerships), 202
 
 (1) Inspect and copy any of the partnership records required to be maintained by ORS 70.050.
 
-(2) Obtain from the general partners from time to time upon reasonable demand: (a) True and full information regarding the state of the business and financial condition of the limited partnership; (b) A copy of the limited partnership’s federal, state and local income tax returns for each year promptly after they become available; and (c) Other information regarding the affairs of the limited partnership as is just and reasonable. [1985 c.677 §22]
+(2) Obtain from the general partners from time to time upon reasonable demand:
+
+(a) True and full information regarding the state of the business and financial condition of the limited partnership;
+
+(b) A copy of the limited partnership’s federal, state and local income tax returns for each year promptly after they become available; and
+
+(c) Other information regarding the affairs of the limited partnership as is just and reasonable. [1985 c.677 §22]
 
 ## Provenance & change history
 

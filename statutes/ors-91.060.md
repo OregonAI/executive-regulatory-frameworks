@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 91.060 — Tenancy from year to year. Chapter 91 (Tenancy), 2025 Edition.
 
 ## Full text
 
-91.060 Tenancy from year to year. One who enters into the possession of real estate with the consent of the owner, and no certain time is mentioned, but an annual rent is reserved, is considered a tenant from year to year. A notice to terminate a tenancy from year to year is sufficient if it is given 60 days prior to the expiration of the period for which, by the terms of the lease and holding, rents are to be paid. 
+91.060 Tenancy from year to year. One who enters into the possession of real estate with the consent of the owner, and no certain time is mentioned, but an annual rent is reserved, is considered a tenant from year to year. A notice to terminate a tenancy from year to year is sufficient if it is given 60 days prior to the expiration of the period for which, by the terms of the lease and holding, rents are to be paid.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -81,7 +81,7 @@ ORS 197A.302 — Purpose; rules. Chapter 197A (Chapter 197A), 2025 Edition.
 
 (5) Encourage the provision of an adequate supply of serviceable land that is planned for needed urban residential and industrial development; and
 
-(6) Assist residents in understanding the major local government decisions that are likely to determine the form of a city’s growth. [2013 c.575 §2; 2024 c.102 §41] 
+(6) Assist residents in understanding the major local government decisions that are likely to determine the form of a city’s growth. [2013 c.575 §2; 2024 c.102 §41]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 459A.908 — Roll carts. Chapter 459A (Chapter 459A), 2025 Edition.
 
 ## Full text
 
-459A.908 Roll carts. A local government shall ensure that roll carts, bins and containers purchased by the local government’s service providers are manufactured from at least 10 percent post-consumer recycled material and are certified by an independent verification standard, such as the Postconsumer Resin Certification Program established by the Association of Plastic Recyclers. [2021 c.681 §21] 
+459A.908 Roll carts. A local government shall ensure that roll carts, bins and containers purchased by the local government’s service providers are manufactured from at least 10 percent post-consumer recycled material and are certified by an independent verification standard, such as the Postconsumer Resin Certification Program established by the Association of Plastic Recyclers. [2021 c.681 §21]
 
 ## Provenance & change history
 

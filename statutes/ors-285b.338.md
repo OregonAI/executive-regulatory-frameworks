@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 285B.338 — Powers of commission. Chapter 285B (Chapter 285B), 2025 Edition
 
 (1) Acquire, construct and hold in whole or in part any lands, buildings, easements, water and air rights, improvements to lands and buildings and capital equipment to be located permanently or used exclusively on such lands or in such buildings, which are deemed necessary in connection with an eligible project to be situated within the state, and construct, reconstruct, improve, better and extend such projects, and enter into contracts therefor; and
 
-(2) Sell and convey all properties acquired in connection with eligible projects, including without limitation the sale and conveyance thereof subject to any mortgage and the sale and conveyance thereof under an option granted to the lessee of the eligible project, for such price, and at such time as the state may determine. However, no sale or conveyance of such properties shall ever be made in such manner as to impair the rights of interests of the holder, or holders, or any bonds issued under the authority of ORS 285B.320 to 285B.371. [Formerly 285.340; 1999 c.509 §35; 2009 c.830 §88] 
+(2) Sell and convey all properties acquired in connection with eligible projects, including without limitation the sale and conveyance thereof subject to any mortgage and the sale and conveyance thereof under an option granted to the lessee of the eligible project, for such price, and at such time as the state may determine. However, no sale or conveyance of such properties shall ever be made in such manner as to impair the rights of interests of the holder, or holders, or any bonds issued under the authority of ORS 285B.320 to 285B.371. [Formerly 285.340; 1999 c.509 §35; 2009 c.830 §88]
 
 ## Provenance & change history
 

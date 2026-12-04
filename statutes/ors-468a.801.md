@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,19 @@ ORS 468A.801 — Clean Diesel Engine Fund; interest. Chapter 468A (Chapter 468A)
 
 ## Full text
 
-468A.801 Clean Diesel Engine Fund; interest.
+468A.801 Clean Diesel Engine Fund; interest. (1) The Clean Diesel Engine Fund is established in the State Treasury separate and distinct from the General Fund. Interest earned by the Clean Diesel Engine Fund shall be credited to the fund. The moneys in the fund are continuously appropriated to the Department of Environmental Quality to be used for the purposes described in ORS 468A.803.
 
-(1) The Clean Diesel Engine Fund is established in the State Treasury separate and distinct from the General Fund. Interest earned by the Clean Diesel Engine Fund shall be credited to the fund. The moneys in the fund are continuously appropriated to the Department of Environmental Quality to be used for the purposes described in ORS 468A.803.
+(2) The Clean Diesel Engine Fund consists of:
 
-(2) The Clean Diesel Engine Fund consists of: (a) Funds appropriated by the Legislative Assembly; (b) Grants provided by the federal government pursuant to the federal Clean Air Act, 42 U.S.C. 7401 et seq., or other federal laws; (c) Moneys paid to the State of Oregon pursuant to the Environmental Mitigation Trust Agreement; (d) Any other moneys received by the state for the purpose of providing financial and technical assistance to owners or operators of diesel engines for the purpose of reducing emissions from diesel engines; and (e) Any moneys deposited in the fund from any other public or private source. [2007 c.855 §9; 2017 c.742 §7] 
+(a) Funds appropriated by the Legislative Assembly;
+
+(b) Grants provided by the federal government pursuant to the federal Clean Air Act, 42 U.S.C. 7401 et seq., or other federal laws;
+
+(c) Moneys paid to the State of Oregon pursuant to the Environmental Mitigation Trust Agreement;
+
+(d) Any other moneys received by the state for the purpose of providing financial and technical assistance to owners or operators of diesel engines for the purpose of reducing emissions from diesel engines; and
+
+(e) Any moneys deposited in the fund from any other public or private source. [2007 c.855 §9; 2017 c.742 §7]
 
 ## Provenance & change history
 

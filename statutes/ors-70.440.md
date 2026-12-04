@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,19 +49,17 @@ ORS 70.440 — Reinstatement following administrative inactivation. Chapter 70 (
 
 ## Full text
 
-70.440 Reinstatement following administrative inactivation.
+70.440 Reinstatement following administrative inactivation. (1) A limited partnership that the Secretary of State administratively inactivated under ORS 70.430 may apply to the Secretary of State for reinstatement within five years from the date of inactivation. The application must:
 
-(1) A limited partnership that the Secretary of State administratively inactivated under ORS 70.430 may apply to the Secretary of State for reinstatement within five years from the date of inactivation. The application must: (a) State the name of the limited partnership and effective date of the limited partnership’s administrative inactivation; and (b) State that the ground or grounds for inactivation either did not exist or have been eliminated.
+(a) State the name of the limited partnership and effective date of the limited partnership’s administrative inactivation; and
 
-(2) If the Secretary of State determines that the application contains the information required by subsection
+(b) State that the ground or grounds for inactivation either did not exist or have been eliminated.
 
-(1) of this section, that the information is correct and that the limited partnership’s name satisfies the requirements of ORS 70.010, the Secretary of State shall reinstate the limited partnership.
+(2) If the Secretary of State determines that the application contains the information required by subsection (1) of this section, that the information is correct and that the limited partnership’s name satisfies the requirements of ORS 70.010, the Secretary of State shall reinstate the limited partnership.
 
 (3) When effective, the reinstatement relates back to and takes effect as of the effective date of the administrative inactivation and the limited partnership is considered to resume carrying on the limited partnership’s business as if the administrative inactivation had never occurred.
 
-(4) The Secretary of State may waive the requirement under subsection
-
-(1) of this section that the limited partnership apply for reinstatement within five years after the date of administrative inactivation if the limited partnership requests the waiver and provides evidence of the limited partnership’s continued existence as an active concern during the period of administrative inactivation. [1995 c.215 §20; 2011 c.147 §22] 
+(4) The Secretary of State may waive the requirement under subsection (1) of this section that the limited partnership apply for reinstatement within five years after the date of administrative inactivation if the limited partnership requests the waiver and provides evidence of the limited partnership’s continued existence as an active concern during the period of administrative inactivation. [1995 c.215 §20; 2011 c.147 §22]
 
 ## Provenance & change history
 

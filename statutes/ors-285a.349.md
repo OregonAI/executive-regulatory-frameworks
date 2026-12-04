@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,9 @@ ORS 285A.349 — Evaluation of effectiveness of assistance. Chapter 285A (Chapte
 
 ## Full text
 
-285A.349 Evaluation of effectiveness of assistance. The Oregon Business Development Department shall evaluate the efficiency and effectiveness of the delivery of business assistance services to small businesses. [Formerly 285.127; 2003 c.773 §7; 2007 c.804 §15; 2009 c.830 §31] Note: See note under 285A.340. 
+285A.349 Evaluation of effectiveness of assistance. The Oregon Business Development Department shall evaluate the efficiency and effectiveness of the delivery of business assistance services to small businesses. [Formerly 285.127; 2003 c.773 §7; 2007 c.804 §15; 2009 c.830 §31]
+
+Note: See note under 285A.340.
 
 ## Provenance & change history
 

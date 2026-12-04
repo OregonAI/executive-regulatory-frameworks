@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 28.140 — Provisions severable. Chapter 28 (Declaratory Judgments; Certific
 
 ## Full text
 
-28.140 Provisions severable. The several sections and provisions of this chapter, except ORS 28.010 and 28.020, are hereby declared independent and severable, and the invalidity, if any, of any part or feature thereof shall not affect or render the remainder of the chapter invalid or inoperative. 
+28.140 Provisions severable. The several sections and provisions of this chapter, except ORS 28.010 and 28.020, are hereby declared independent and severable, and the invalidity, if any, of any part or feature thereof shall not affect or render the remainder of the chapter invalid or inoperative.
 
 ## Provenance & change history
 

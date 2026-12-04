@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 90.456 — Continuing tenancy after release of victim. Chapter 90 (Residenti
 
 ## Full text
 
-90.456 Continuing tenancy after release of victim. Notwithstanding the release of a tenant who is a victim of domestic violence, sexual assault, bias crime or stalking, and any immediate family members of that tenant, from a rental agreement under ORS 90.453 or the exclusion of a perpetrator of domestic violence, sexual assault, bias crime or stalking as provided in ORS 90.459 or 105.128, if there are any remaining tenants of the dwelling unit, the tenancy shall continue for those tenants. Any fee, security deposit or prepaid rent paid by the victim, perpetrator or other tenants shall be applied, accounted for or refunded by the landlord following termination of the tenancy and delivery of possession by the remaining tenants as provided in ORS 90.300 and 90.302. [2003 c.378 §6; 2007 c.508 §10; 2007 c.508 §11; 2011 c.42 §9b; 2023 c.549 §2a] 
+90.456 Continuing tenancy after release of victim. Notwithstanding the release of a tenant who is a victim of domestic violence, sexual assault, bias crime or stalking, and any immediate family members of that tenant, from a rental agreement under ORS 90.453 or the exclusion of a perpetrator of domestic violence, sexual assault, bias crime or stalking as provided in ORS 90.459 or 105.128, if there are any remaining tenants of the dwelling unit, the tenancy shall continue for those tenants. Any fee, security deposit or prepaid rent paid by the victim, perpetrator or other tenants shall be applied, accounted for or refunded by the landlord following termination of the tenancy and delivery of possession by the remaining tenants as provided in ORS 90.300 and 90.302. [2003 c.378 §6; 2007 c.508 §10; 2007 c.508 §11; 2011 c.42 §9b; 2023 c.549 §2a]
 
 ## Provenance & change history
 

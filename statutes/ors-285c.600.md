@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -63,7 +63,11 @@ ORS 285C.600 — Definitions for ORS 285C.600 to 285C.635. Chapter 285C (Chapter
 
 285C.600 Definitions for ORS 285C.600 to 285C.635. As used in ORS 285C.600 to 285C.635:
 
-(1) “Affected port” means: (a) A port district located east of the westernmost dam on the Columbia River; or (b) A port district that owns land on which any part of a proposed eligible project will be located.
+(1) “Affected port” means:
+
+(a) A port district located east of the westernmost dam on the Columbia River; or
+
+(b) A port district that owns land on which any part of a proposed eligible project will be located.
 
 (2) “Business firm” has the meaning given that term in ORS 285C.050.
 
@@ -79,11 +83,15 @@ ORS 285C.600 — Definitions for ORS 285C.600 to 285C.635. Chapter 285C (Chapter
 
 (8) “Rural area” means an area located entirely outside of the urban growth boundary of a city with a population of 40,000 or more, as the urban growth boundary is acknowledged on the date on which an applicant submits an application, pursuant to rules adopted by the Oregon Business Development Department, for property tax exemption under ORS 307.123.
 
-(9) “Strategic investment zone” means a geographic area established under ORS 285C.623, within which the property of eligible projects may be exempt from property taxation under ORS 307.123. [Formerly 285B.380; 2005 c.237 §1; 2015 c.518 §1; 2015 c.757 §1; 2023 c.298 §40; 2025 c.489 §2] Note: Section 2, chapter 518, Oregon Laws 2015, provides: Sec. 2. The amendments to ORS 285C.600 by section 1 of this 2015 Act do not apply to:
+(9) “Strategic investment zone” means a geographic area established under ORS 285C.623, within which the property of eligible projects may be exempt from property taxation under ORS 307.123. [Formerly 285B.380; 2005 c.237 §1; 2015 c.518 §1; 2015 c.757 §1; 2023 c.298 §40; 2025 c.489 §2]
+
+Note: Section 2, chapter 518, Oregon Laws 2015, provides:
+
+Sec. 2. The amendments to ORS 285C.600 by section 1 of this 2015 Act do not apply to:
 
 (1) An eligible project located, or an application for a project to be located, within a strategic investment zone designated before the effective date of this 2015 Act [October 5, 2015].
 
-(2) A parcel of land on which an eligible project is located on the effective date of this 2015 Act. [2015 c.518 §2] 
+(2) A parcel of land on which an eligible project is located on the effective date of this 2015 Act. [2015 c.518 §2]
 
 ## Provenance & change history
 

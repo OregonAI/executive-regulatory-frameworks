@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 1.178 — State Court Facilities and Security Account. Chapter 1 (Courts and
 
 ## Full text
 
-1.178 State Court Facilities and Security Account.
+1.178 State Court Facilities and Security Account. (1) The State Court Facilities and Security Account is established separate and distinct from the General Fund. The account consists of moneys allocated to the account under the provisions of ORS 137.300. Moneys in the account are continuously appropriated to the State Court Administrator for the purposes described in subsection (2) of this section.
 
-(1) The State Court Facilities and Security Account is established separate and distinct from the General Fund. The account consists of moneys allocated to the account under the provisions of ORS 137.300. Moneys in the account are continuously appropriated to the State Court Administrator for the purposes described in subsection
+(2) Expenditures by the State Court Administrator from the State Court Facilities and Security Account shall be made only for the following purposes:
 
-(2) of this section.
+(a) Developing or implementing the plan for state court security, emergency preparedness, business continuity and physical security adopted under ORS 1.177.
 
-(2) Expenditures by the State Court Administrator from the State Court Facilities and Security Account shall be made only for the following purposes: (a) Developing or implementing the plan for state court security, emergency preparedness, business continuity and physical security adopted under ORS 1.177. (b) Statewide training on state court security. (c) Distributions to court facilities security accounts maintained under ORS 1.179. (d) Capital improvements for courthouses and other state court facilities. [2005 c.804 §4; 2011 c.597 §61; 2012 c.107 §76; 2013 c.154 §§2,3] 
+(b) Statewide training on state court security.
+
+(c) Distributions to court facilities security accounts maintained under ORS 1.179.
+
+(d) Capital improvements for courthouses and other state court facilities. [2005 c.804 §4; 2011 c.597 §61; 2012 c.107 §76; 2013 c.154 §§2,3]
 
 ## Provenance & change history
 

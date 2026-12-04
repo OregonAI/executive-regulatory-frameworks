@@ -23,7 +23,7 @@ enacted: 1974
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 92.495 — Cease and desist order; injunction. Chapter 92 (Subdivisions and 
 
 ## Full text
 
-92.495 Cease and desist order; injunction.
+92.495 Cease and desist order; injunction. (1) Whenever the Real Estate Commissioner finds that any owner, subdivider, series partitioner, developer or other person is violating any of the provisions of ORS 92.305 to 92.495 or of the alternative requirements of the commissioner prescribed pursuant to ORS 92.425 (3), the commissioner may order the persons to desist and refrain from violating the provisions or requirements, or from the further sale or lease of lots, parcels or interests within the subdivision or series partition.
 
-(1) Whenever the Real Estate Commissioner finds that any owner, subdivider, series partitioner, developer or other person is violating any of the provisions of ORS 92.305 to 92.495 or of the alternative requirements of the commissioner prescribed pursuant to ORS 92.425 (3), the commissioner may order the persons to desist and refrain from violating the provisions or requirements, or from the further sale or lease of lots, parcels or interests within the subdivision or series partition.
-
-(2) Whenever the commissioner finds that any subdivider, series partitioner, developer or other person is violating, or has violated or is about to violate, any of the provisions of ORS 92.305 to 92.495 or the alternative requirements of the commissioner prescribed pursuant to ORS 92.425
-
-(3) the commissioner may bring proceedings in the circuit court within the county in which the violation or threatened violation has occurred or is about to occur, or in the county where the person, firm or corporation resides or carries on business, in the name of and on behalf of the people of the State of Oregon against the person, firm or corporation, and any other person or persons concerned in or in any way participating or about to participate in the violation, to enjoin the person, firm or corporation or any other person from continuing the violation or engaging in the violation or doing any act or acts in furtherance of the violation, and to apply for the appointment of a receiver or conservator of the assets of the defendant where an appointment is appropriate. [1974 c.1 §§19,20; 1975 c.643 §14; 1983 c.570 §28] 
+(2) Whenever the commissioner finds that any subdivider, series partitioner, developer or other person is violating, or has violated or is about to violate, any of the provisions of ORS 92.305 to 92.495 or the alternative requirements of the commissioner prescribed pursuant to ORS 92.425 (3) the commissioner may bring proceedings in the circuit court within the county in which the violation or threatened violation has occurred or is about to occur, or in the county where the person, firm or corporation resides or carries on business, in the name of and on behalf of the people of the State of Oregon against the person, firm or corporation, and any other person or persons concerned in or in any way participating or about to participate in the violation, to enjoin the person, firm or corporation or any other person from continuing the violation or engaging in the violation or doing any act or acts in furtherance of the violation, and to apply for the appointment of a receiver or conservator of the assets of the defendant where an appointment is appropriate. [1974 c.1 §§19,20; 1975 c.643 §14; 1983 c.570 §28]
 
 ## Provenance & change history
 

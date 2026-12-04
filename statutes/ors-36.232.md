@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -86,15 +86,23 @@ ORS 36.232 — Disclosures allowed for reporting, research, training and educati
 
 ## Full text
 
-36.232 Disclosures allowed for reporting, research, training and educational purposes.
-
-(1) If a public body conducts or makes available a mediation, ORS 36.220 to 36.238 do not limit the ability of the mediator to report the disposition of the mediation to that public body at the conclusion of the mediation proceeding. The report made by a mediator to a public body under this subsection may not disclose specific confidential mediation communications made in the mediation.
+36.232 Disclosures allowed for reporting, research, training and educational purposes. (1) If a public body conducts or makes available a mediation, ORS 36.220 to 36.238 do not limit the ability of the mediator to report the disposition of the mediation to that public body at the conclusion of the mediation proceeding. The report made by a mediator to a public body under this subsection may not disclose specific confidential mediation communications made in the mediation.
 
 (2) If a public body conducts or makes available a mediation, ORS 36.220 to 36.238 do not limit the ability of the public body to compile and disclose general statistical information concerning matters that have gone to mediation if the information does not identify specific cases.
 
-(3) In any mediation in a case that has been filed in court, ORS 36.220 to 36.238 do not limit the ability of the court to: (a) Require the parties or the mediator to report to the court the disposition of the mediation at the conclusion of the mediation proceeding; (b) Disclose records reflecting which matters have been referred for mediation; or (c) Disclose the disposition of the matter as reported to the court.
+(3) In any mediation in a case that has been filed in court, ORS 36.220 to 36.238 do not limit the ability of the court to:
 
-(4) ORS 36.220 to 36.238 do not limit the ability of a mediator or mediation program to use or disclose confidential mediation communications, the disposition of matters referred for mediation and the terms of mediation agreements to another person for use in research, training or educational purposes, subject to the following: (a) A mediator or mediation program may only use or disclose confidential mediation communications if the communications are used or disclosed in a manner that does not identify individual mediations or parties. (b) A mediator or mediation program may use or disclose confidential mediation communications that identify individual mediations or parties only if and to the extent allowed by a written agreement with, or written waiver of confidentiality by, the parties. [1997 c.670 §6] 
+(a) Require the parties or the mediator to report to the court the disposition of the mediation at the conclusion of the mediation proceeding;
+
+(b) Disclose records reflecting which matters have been referred for mediation; or
+
+(c) Disclose the disposition of the matter as reported to the court.
+
+(4) ORS 36.220 to 36.238 do not limit the ability of a mediator or mediation program to use or disclose confidential mediation communications, the disposition of matters referred for mediation and the terms of mediation agreements to another person for use in research, training or educational purposes, subject to the following:
+
+(a) A mediator or mediation program may only use or disclose confidential mediation communications if the communications are used or disclosed in a manner that does not identify individual mediations or parties.
+
+(b) A mediator or mediation program may use or disclose confidential mediation communications that identify individual mediations or parties only if and to the extent allowed by a written agreement with, or written waiver of confidentiality by, the parties. [1997 c.670 §6]
 
 ## Provenance & change history
 

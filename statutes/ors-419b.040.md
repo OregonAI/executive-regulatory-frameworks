@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 419B.040 — Certain privileges not grounds for excluding evidence in court 
 
 ## Full text
 
-419B.040 Certain privileges not grounds for excluding evidence in court proceedings on child abuse.
+419B.040 Certain privileges not grounds for excluding evidence in court proceedings on child abuse. (1) In the case of abuse of a child, the privileges created in ORS 40.230 to 40.255, including the psychotherapist-patient privilege, the physician-patient privilege, the privileges extended to nurses, to staff members of schools and to regulated social workers and the spousal privilege, shall not be a ground for excluding evidence regarding a child’s abuse, or the cause thereof, in any judicial proceeding resulting from a report made pursuant to ORS 419B.010 to 419B.050.
 
-(1) In the case of abuse of a child, the privileges created in ORS 40.230 to 40.255, including the psychotherapist-patient privilege, the physician-patient privilege, the privileges extended to nurses, to staff members of schools and to regulated social workers and the spousal privilege, shall not be a ground for excluding evidence regarding a child’s abuse, or the cause thereof, in any judicial proceeding resulting from a report made pursuant to ORS 419B.010 to 419B.050.
-
-(2) In any judicial proceedings resulting from a report made pursuant to ORS 419B.010 to 419B.050, either spouse shall be a competent and compellable witness against the other. [1993 c.546 §21; 2009 c.442 §37; 2015 c.629 §49] 
+(2) In any judicial proceedings resulting from a report made pursuant to ORS 419B.010 to 419B.050, either spouse shall be a competent and compellable witness against the other. [1993 c.546 §21; 2009 c.442 §37; 2015 c.629 §49]
 
 ## Provenance & change history
 

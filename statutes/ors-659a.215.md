@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 659A.215 — Remedies not exclusive. Chapter 659A (Chapter 659A), 2025 Editi
 
 ## Full text
 
-659A.215 Remedies not exclusive. The remedies provided for violations of ORS 659A.203 and 659A.218 under this chapter are in addition to any appeal proceeding available under ORS 240.560 for a state employee or under any comparable provisions for employees of political subdivisions. [Formerly 659.530] 
+659A.215 Remedies not exclusive. The remedies provided for violations of ORS 659A.203 and 659A.218 under this chapter are in addition to any appeal proceeding available under ORS 240.560 for a state employee or under any comparable provisions for employees of political subdivisions. [Formerly 659.530]
 
 ## Provenance & change history
 

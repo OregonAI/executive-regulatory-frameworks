@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -100,13 +100,9 @@ ORS 36.224 — State agencies; confidentiality of mediation communications; rule
 
 ## Full text
 
-36.224 State agencies; confidentiality of mediation communications; rules.
+36.224 State agencies; confidentiality of mediation communications; rules. (1) Except as provided in this section, mediation communications in mediations in which a state agency is a party, or in which a state agency is mediating a dispute as to which the state agency has regulatory authority, are not confidential and may be disclosed or admitted as evidence in subsequent adjudicatory proceedings, as described in ORS 36.222 (7).
 
-(1) Except as provided in this section, mediation communications in mediations in which a state agency is a party, or in which a state agency is mediating a dispute as to which the state agency has regulatory authority, are not confidential and may be disclosed or admitted as evidence in subsequent adjudicatory proceedings, as described in ORS 36.222 (7).
-
-(2) The Attorney General shall develop model rules that provide for the confidentiality of mediation communications in mediations described in subsection
-
-(1) of this section. The rules shall also provide for limitations on admissibility and disclosure in subsequent adjudicatory proceedings, as described in ORS 36.222 (7). The rules shall contain provisions governing mediations of workplace interpersonal disputes. The rules may be amended by the Attorney General after notice and opportunity for hearing as required by rulemaking procedures under ORS chapter 183.
+(2) The Attorney General shall develop model rules that provide for the confidentiality of mediation communications in mediations described in subsection (1) of this section. The rules shall also provide for limitations on admissibility and disclosure in subsequent adjudicatory proceedings, as described in ORS 36.222 (7). The rules shall contain provisions governing mediations of workplace interpersonal disputes. The rules may be amended by the Attorney General after notice and opportunity for hearing as required by rulemaking procedures under ORS chapter 183.
 
 (3) Model rules developed by the Attorney General under this section must include a provision for notice to the parties to a mediation regarding the extent to which the mediation communications are confidential or subject to disclosure or introduction as evidence in subsequent adjudicatory proceedings.
 
@@ -114,7 +110,7 @@ ORS 36.224 — State agencies; confidentiality of mediation communications; rule
 
 (5) Except as provided in ORS 36.222, mediation communications in any mediation regarding a claim for workers’ compensation benefits conducted pursuant to rules adopted by the Workers’ Compensation Board are confidential, are not subject to disclosure under ORS 192.311 to 192.478 and may not be disclosed or admitted as evidence in subsequent adjudicatory proceedings, as described in ORS 36.222 (7), without regard to whether a state agency or other public body is a party to the mediation or is the mediator in the mediation.
 
-(6) Mediation communications made confidential by a rule adopted by a state agency are not subject to disclosure under ORS 192.311 to 192.478. [1997 c.670 §3; 2003 c.791 §23; 2005 c.333 §1; 2015 c.114 §1] 
+(6) Mediation communications made confidential by a rule adopted by a state agency are not subject to disclosure under ORS 192.311 to 192.478. [1997 c.670 §3; 2003 c.791 §23; 2005 c.333 §1; 2015 c.114 §1]
 
 ## Provenance & change history
 

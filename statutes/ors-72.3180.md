@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 72.3180 — Third party beneficiaries of warranties express or implied. Chap
 
 ## Full text
 
-72.3180 Third party beneficiaries of warranties express or implied. A seller’s warranty whether express or implied extends to any natural person who is in the family or household of the buyer or who is a guest in the home of the buyer if it is reasonable to expect that such person may use, consume or be affected by the goods and who is injured in person by breach of the warranty. A seller may not exclude or limit the operation of this section. [1961 c.726 §72.3180] 
+72.3180 Third party beneficiaries of warranties express or implied. A seller’s warranty whether express or implied extends to any natural person who is in the family or household of the buyer or who is a guest in the home of the buyer if it is reasonable to expect that such person may use, consume or be affected by the goods and who is injured in person by breach of the warranty. A seller may not exclude or limit the operation of this section. [1961 c.726 §72.3180]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -77,13 +77,9 @@ ORS 659A.103 — Policy. Chapter 659A (Chapter 659A), 2025 Edition.
 
 ## Full text
 
-659A.103 Policy.
+659A.103 Policy. (1) It is declared to be the public policy of Oregon to guarantee individuals the fullest possible participation in the social and economic life of the state, to engage in remunerative employment, to use and enjoy places of public accommodation, resort or amusement, to participate in and receive the benefits of the services, programs and activities of state government and to secure housing accommodations of their choice, without discrimination on the basis of disability.
 
-(1) It is declared to be the public policy of Oregon to guarantee individuals the fullest possible participation in the social and economic life of the state, to engage in remunerative employment, to use and enjoy places of public accommodation, resort or amusement, to participate in and receive the benefits of the services, programs and activities of state government and to secure housing accommodations of their choice, without discrimination on the basis of disability.
-
-(2) The guarantees expressed in subsection
-
-(1) of this section are hereby declared to be the policy of the State of Oregon to protect, and ORS 659A.103 to 659A.145 shall be construed to effectuate such policy. [Formerly 659.405; 2003 c.254 §2; 2007 c.70 §290; 2009 c.508 §4] 
+(2) The guarantees expressed in subsection (1) of this section are hereby declared to be the policy of the State of Oregon to protect, and ORS 659A.103 to 659A.145 shall be construed to effectuate such policy. [Formerly 659.405; 2003 c.254 §2; 2007 c.70 §290; 2009 c.508 §4]
 
 ## Provenance & change history
 

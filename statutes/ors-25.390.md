@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 25.390 — Amendment of support order not required for withholding. Chapter 
 
 ## Full text
 
-25.390 Amendment of support order not required for withholding. Disposable income is subject to an order to withhold to satisfy a support obligation without the need for any amendment to the support order involved or for any further action, other than those actions required or permitted under ORS 25.378. [Formerly 25.318] 
+25.390 Amendment of support order not required for withholding. Disposable income is subject to an order to withhold to satisfy a support obligation without the need for any amendment to the support order involved or for any further action, other than those actions required or permitted under ORS 25.378. [Formerly 25.318]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,33 +48,37 @@ ORS 287A.150 — Authority of public body to issue revenue bonds. Chapter 287A (
 
 ## Full text
 
-287A.150 Authority of public body to issue revenue bonds.
-
-(1) In addition to any other authority to issue revenue bonds, a public body may authorize revenue bonds by resolution or nonemergency ordinance pursuant to this section for a public purpose.
+287A.150 Authority of public body to issue revenue bonds. (1) In addition to any other authority to issue revenue bonds, a public body may authorize revenue bonds by resolution or nonemergency ordinance pursuant to this section for a public purpose.
 
 (2) If revenue bonds are authorized by nonemergency ordinance, a public body may not sell the revenue bonds pursuant to this section until the period for referral of the ordinance has expired. If electors of a public body refer a nonemergency ordinance authorizing issuance of revenue bonds, the public body may not sell the revenue bonds unless the electors approve issuance of the revenue bonds.
 
-(3) If revenue bonds are authorized by resolution: (a) A public body may not sell the revenue bonds until at least 60 days following publication of the notice required in subsection
+(3) If revenue bonds are authorized by resolution:
 
-(4) of this section. (b) The resolution must provide that electors residing within the public body may file a petition with the public body asking the public body to refer the question of whether to issue the revenue bonds to a vote. If within 60 days after the publication of the notice described in subsection
+(a) A public body may not sell the revenue bonds until at least 60 days following publication of the notice required in subsection (4) of this section.
 
-(4) of this section, electors file petitions with the public body containing valid signatures of at least five percent of the public body’s electors, the public body: (A) Shall place the question of issuing the revenue bonds on the ballot at the next lawfully available election date; and (B) May not sell the revenue bonds described in the notice unless a majority of the electors voting on the question of issuing the revenue bonds approve.
+(b) The resolution must provide that electors residing within the public body may file a petition with the public body asking the public body to refer the question of whether to issue the revenue bonds to a vote. If within 60 days after the publication of the notice described in subsection (4) of this section, electors file petitions with the public body containing valid signatures of at least five percent of the public body’s electors, the public body:
 
-(4) A public body authorizing revenue bonds by resolution shall publish a notice describing the purposes for which the revenue bonds will be sold in at least one newspaper of general circulation within the boundaries of the public body in the same manner as other public notices of the public body. At a minimum, the notice must contain: (a) The date the resolution was adopted and the number thereof, if any; (b) The expected source of revenue for repayment of the revenue bonds; (c) The estimated principal amount of the revenue bonds to be sold; (d) The procedures by which electors may cause the question of issuing the revenue bonds to be referred to a vote; (e) The period within which electors must file signed petitions to cause referral; and (f) The fact that the resolution is available for inspection at the appropriate office of the public body.
+(A) Shall place the question of issuing the revenue bonds on the ballot at the next lawfully available election date; and
 
-(5) If revenue bonds are authorized by nonemergency ordinance under subsection
+(B) May not sell the revenue bonds described in the notice unless a majority of the electors voting on the question of issuing the revenue bonds approve.
 
-(2) of this section, the revenue bonds may be secured by the revenues or other property of the public body that is described in the nonemergency ordinance. If revenue bonds are authorized by resolution under subsection
+(4) A public body authorizing revenue bonds by resolution shall publish a notice describing the purposes for which the revenue bonds will be sold in at least one newspaper of general circulation within the boundaries of the public body in the same manner as other public notices of the public body. At a minimum, the notice must contain:
 
-(3) of this section, the revenue bonds may be secured by the revenues or other property of the public body that is described in the notice required under subsection
+(a) The date the resolution was adopted and the number thereof, if any;
 
-(4) of this section.
+(b) The expected source of revenue for repayment of the revenue bonds;
 
-(6) A public body may issue refunding bonds under ORS 287A.360 to 287A.380 to pay revenue bonds that were authorized by this section. The procedures and limitations of subsections
+(c) The estimated principal amount of the revenue bonds to be sold;
 
-(1) to
+(d) The procedures by which electors may cause the question of issuing the revenue bonds to be referred to a vote;
 
-(5) of this section do not apply to refunding bonds. [2007 c.783 §46] 
+(e) The period within which electors must file signed petitions to cause referral; and
+
+(f) The fact that the resolution is available for inspection at the appropriate office of the public body.
+
+(5) If revenue bonds are authorized by nonemergency ordinance under subsection (2) of this section, the revenue bonds may be secured by the revenues or other property of the public body that is described in the nonemergency ordinance. If revenue bonds are authorized by resolution under subsection (3) of this section, the revenue bonds may be secured by the revenues or other property of the public body that is described in the notice required under subsection (4) of this section.
+
+(6) A public body may issue refunding bonds under ORS 287A.360 to 287A.380 to pay revenue bonds that were authorized by this section. The procedures and limitations of subsections (1) to (5) of this section do not apply to refunding bonds. [2007 c.783 §46]
 
 ## Provenance & change history
 

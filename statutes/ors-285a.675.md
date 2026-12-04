@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 285A.675 — Private contract for project not prohibited. Chapter 285A (Chap
 
 ## Full text
 
-285A.675 Private contract for project not prohibited. Nothing in ORS 285A.666 to 285A.732 is intended to prevent an applicant from employing a private engineering firm and construction firm to perform the engineering and construction work on a proposed project. [Formerly 285.880; 2001 c.883 §11] 
+285A.675 Private contract for project not prohibited. Nothing in ORS 285A.666 to 285A.732 is intended to prevent an applicant from employing a private engineering firm and construction firm to perform the engineering and construction work on a proposed project. [Formerly 285.880; 2001 c.883 §11]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 52.510 — Postponement of trial. Chapter 52 (Civil Actions; Small Claims), 
 
 ## Full text
 
-52.510 Postponement of trial. When a cause is at issue upon a question of fact, the justice must, upon sufficient cause shown on the application of either party, postpone the trial for a period not exceeding 60 days. 
+52.510 Postponement of trial. When a cause is at issue upon a question of fact, the justice must, upon sufficient cause shown on the application of either party, postpone the trial for a period not exceeding 60 days.
 
 ## Provenance & change history
 

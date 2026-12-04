@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 44.080 — Protection of witness from improper questions and excessive deten
 
 ## Full text
 
-44.080 Protection of witness from improper questions and excessive detention. It is the right of a witness to be protected from irrelevant, insulting or improper questions, and from harsh or insulting demeanor. The witness is to be detained only so long as the interests of justice require. 
+44.080 Protection of witness from improper questions and excessive detention. It is the right of a witness to be protected from irrelevant, insulting or improper questions, and from harsh or insulting demeanor. The witness is to be detained only so long as the interests of justice require.
 
 ## Provenance & change history
 

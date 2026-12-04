@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.800 — Sale of surplus codes and session laws. Chapter 9 (Oregon State Ba
 
 ## Full text
 
-9.800 Sale of surplus codes and session laws. The State Court Administrator may sell the unused sets of Oregon codes and session laws which are not needed for the purpose of exchanging for the codes and session laws of other states and for other books. The sales shall be for cash and the proceeds deposited as provided by ORS 8.130. [Amended by 1985 c.308 §5] 
+9.800 Sale of surplus codes and session laws. The State Court Administrator may sell the unused sets of Oregon codes and session laws which are not needed for the purpose of exchanging for the codes and session laws of other states and for other books. The sales shall be for cash and the proceeds deposited as provided by ORS 8.130. [Amended by 1985 c.308 §5]
 
 ## Provenance & change history
 

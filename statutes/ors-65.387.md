@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -62,7 +62,7 @@ ORS 65.387 — Definitions for ORS 65.387 to 65.414. Chapter 65 (Nonprofit Corpo
 
 (6) “Party” includes an individual who was, is or is threatened to be made a named defendant or respondent in a proceeding.
 
-(7) “Proceeding” means any threatened, pending or completed action, suit or proceeding whether civil, criminal, administrative or investigative and whether formal or informal. [1989 c.1010 §98] 
+(7) “Proceeding” means any threatened, pending or completed action, suit or proceeding whether civil, criminal, administrative or investigative and whether formal or informal. [1989 c.1010 §98]
 
 ## Provenance & change history
 

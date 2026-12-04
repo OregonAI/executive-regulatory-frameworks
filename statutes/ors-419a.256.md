@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,15 +49,15 @@ ORS 419A.256 — When transcript of proceeding is part of record of case; access
 
 ## Full text
 
-419A.256 When transcript of proceeding is part of record of case; access to transcript; disclosure. (1)(a) Once prepared and filed with the court, a transcript of a juvenile court proceeding is part of the record of the case maintained by the clerk of the court under ORS 419A.255
+419A.256 When transcript of proceeding is part of record of case; access to transcript; disclosure. (1)(a) Once prepared and filed with the court, a transcript of a juvenile court proceeding is part of the record of the case maintained by the clerk of the court under ORS 419A.255 (1) and is subject to the provisions of ORS 419A.255 governing access and disclosure.
 
-(1) and is subject to the provisions of ORS 419A.255 governing access and disclosure. (b) Notwithstanding ORS 419A.255, if a transcript, audio recording or video recording has been prepared in any proceeding under ORS chapter 419C, the victim, child, ward, youth, adjudicated youth or young person or the parent or guardian of the child, ward, youth, adjudicated youth or young person may obtain a copy at no cost.
+(b) Notwithstanding ORS 419A.255, if a transcript, audio recording or video recording has been prepared in any proceeding under ORS chapter 419C, the victim, child, ward, youth, adjudicated youth or young person or the parent or guardian of the child, ward, youth, adjudicated youth or young person may obtain a copy at no cost.
 
 (2) If the court finds that the child, ward, youth, adjudicated youth or parent or guardian of the child, ward, youth or adjudicated youth is eligible for court-appointed counsel at state expense, the court shall order, upon motion, the transcript or part of the transcript to be furnished. The transcript or part of the transcript furnished under this subsection must be paid for in the same manner as furnished transcripts are paid for in criminal cases.
 
 (3) The official audio, video or other recording of a juvenile court proceeding shall be withheld from public inspection but is open to inspection by the persons described in ORS 419A.255 (1)(b)(A) to (Q).
 
-(4) With a finding of good cause and subject to any conditions the court finds appropriate, the court may provide a copy of the audio or video recording of a juvenile court proceeding to persons described in ORS 419A.255 (1)(b)(A), (I), (J) and (M) to (Q). [2005 c.451 §3; 2007 c.609 §9; 2013 c.417 §4; 2014 c.71 §§4,5; 2021 c.489 §53; 2021 c.597 §27a] 
+(4) With a finding of good cause and subject to any conditions the court finds appropriate, the court may provide a copy of the audio or video recording of a juvenile court proceeding to persons described in ORS 419A.255 (1)(b)(A), (I), (J) and (M) to (Q). [2005 c.451 §3; 2007 c.609 §9; 2013 c.417 §4; 2014 c.71 §§4,5; 2021 c.489 §53; 2021 c.597 §27a]
 
 ## Provenance & change history
 

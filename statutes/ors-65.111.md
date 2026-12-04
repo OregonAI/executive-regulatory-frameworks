@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,19 @@ ORS 65.111 — Registered office and registered agent. Chapter 65 (Nonprofit Cor
 
 ## Full text
 
-65.111 Registered office and registered agent.
+65.111 Registered office and registered agent. (1) Each corporation shall continuously maintain in this state both:
 
-(1) Each corporation shall continuously maintain in this state both: (a) A registered agent, who must be: (A) An individual who resides in this state; (B) A corporation, domestic business corporation, domestic limited liability company or domestic professional corporation with an office in this state; or (C) A foreign corporation, foreign business corporation, foreign limited liability company or foreign professional corporation authorized to transact business in this state with an office in this state; and (b) A registered office of the corporation, which must be the residence or office address of the registered agent.
+(a) A registered agent, who must be:
 
-(2) A registered office under this section must be located at a physical street address where process may be personally served on the registered agent. The registered office may not be a commercial mail receiving agency, a mail forwarding business or a virtual office. [1989 c.1010 §35; 2001 c.315 §29; 2017 c.705 §27] 
+(A) An individual who resides in this state;
+
+(B) A corporation, domestic business corporation, domestic limited liability company or domestic professional corporation with an office in this state; or
+
+(C) A foreign corporation, foreign business corporation, foreign limited liability company or foreign professional corporation authorized to transact business in this state with an office in this state; and
+
+(b) A registered office of the corporation, which must be the residence or office address of the registered agent.
+
+(2) A registered office under this section must be located at a physical street address where process may be personally served on the registered agent. The registered office may not be a commercial mail receiving agency, a mail forwarding business or a virtual office. [1989 c.1010 §35; 2001 c.315 §29; 2017 c.705 §27]
 
 ## Provenance & change history
 

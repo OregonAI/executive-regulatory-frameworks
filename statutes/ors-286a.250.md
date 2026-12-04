@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 286A.250 — State Debt Policy Advisory Commission; membership; compensation
 
 ## Full text
 
-286A.250 State Debt Policy Advisory Commission; membership; compensation; quorum; meetings; personnel; consultation with other agencies.
-
-(1) There is established a State Debt Policy Advisory Commission, consisting of five members.
+286A.250 State Debt Policy Advisory Commission; membership; compensation; quorum; meetings; personnel; consultation with other agencies. (1) There is established a State Debt Policy Advisory Commission, consisting of five members.
 
 (2) The State Treasurer and the Director of the Oregon Department of Administrative Services shall serve as ex officio members of the commission. One member of the commission must be a member of the Senate appointed by the President of the Senate. One member of the commission must be a member of the House of Representatives appointed by the Speaker of the House. One member of the commission must be a public member, knowledgeable on matters of public finance, appointed by the Governor from among those persons recommended by the State Treasurer.
 
@@ -66,7 +64,9 @@ ORS 286A.250 — State Debt Policy Advisory Commission; membership; compensation
 
 (8) The office of the State Treasurer shall provide the commission with office space and clerical and other administrative support.
 
-(9) When preparing documents or reports or other materials for or by the State Debt Policy Advisory Commission, and prior to the release of the documents, reports or other materials to the public, the State Treasurer shall consult and share the documents, reports or other materials with the Oregon Department of Administrative Services and the Legislative Fiscal Office. [Formerly 286.550; 2015 c.40 §1; 2016 c.118 §5] Note: 286A.250 and 286A.255 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 286A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(9) When preparing documents or reports or other materials for or by the State Debt Policy Advisory Commission, and prior to the release of the documents, reports or other materials to the public, the State Treasurer shall consult and share the documents, reports or other materials with the Oregon Department of Administrative Services and the Legislative Fiscal Office. [Formerly 286.550; 2015 c.40 §1; 2016 c.118 §5]
+
+Note: 286A.250 and 286A.255 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 286A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475C.429 — Preemption of municipal charter amendments and local ordinances
 
 ## Full text
 
-475C.429 Preemption of municipal charter amendments and local ordinances. The provisions of ORS 475C.005 to 475C.525 are designed to operate uniformly throughout the state and are paramount and superior to and fully replace and supersede any municipal charter amendment or local ordinance inconsistent with the provisions of ORS 475C.005 to 475C.525. Amendments and ordinances that are inconsistent with the provisions of ORS 475C.005 to 475C.525 are repealed. [Formerly 475B.454] 
+475C.429 Preemption of municipal charter amendments and local ordinances. The provisions of ORS 475C.005 to 475C.525 are designed to operate uniformly throughout the state and are paramount and superior to and fully replace and supersede any municipal charter amendment or local ordinance inconsistent with the provisions of ORS 475C.005 to 475C.525. Amendments and ordinances that are inconsistent with the provisions of ORS 475C.005 to 475C.525 are repealed. [Formerly 475B.454]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475A.558 — Immunity for state agencies, officers and employees in performa
 
 ## Full text
 
-475A.558 Immunity for state agencies, officers and employees in performance of duties. A person may not sue the Oregon Health Authority, the State Department of Agriculture, the Higher Education Coordinating Commission or a member of the commission or the Oregon Liquor and Cannabis Commission or a member of the commission, or any employee of the authority, department or commissions, for performing or omitting to perform any duty, function or power of the authority, department or commissions set forth in ORS 475A.210 to 475A.722 or in any other law of this state requiring the authority, department or commissions to perform a duty, function or power related to psilocybin products. [2021 c.1 §88; 2023 c.555 §1] 
+475A.558 Immunity for state agencies, officers and employees in performance of duties. A person may not sue the Oregon Health Authority, the State Department of Agriculture, the Higher Education Coordinating Commission or a member of the commission or the Oregon Liquor and Cannabis Commission or a member of the commission, or any employee of the authority, department or commissions, for performing or omitting to perform any duty, function or power of the authority, department or commissions set forth in ORS 475A.210 to 475A.722 or in any other law of this state requiring the authority, department or commissions to perform a duty, function or power related to psilocybin products. [2021 c.1 §88; 2023 c.555 §1]
 
 ## Provenance & change history
 

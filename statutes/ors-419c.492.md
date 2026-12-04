@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419C.492 — Court’s authority to review placement. Chapter 419C (Chapter 
 
 ## Full text
 
-419C.492 Court’s authority to review placement. Commitment of an adjudicated youth to the Oregon Youth Authority or the Department of Human Services does not terminate the court’s continuing jurisdiction to protect the rights of the adjudicated youth or the adjudicated youth’s parents or guardians. Notwithstanding ORS 419C.478 (5), if upon review of a placement of an adjudicated youth made by the youth authority or the department, the court determines that the placement is so inappropriate as to violate the rights of the adjudicated youth or the adjudicated youth’s parents or guardians, the court may direct the youth authority or the department to place the adjudicated youth in a specific type of residential placement, but the actual planning and placement of the adjudicated youth shall be the responsibility of the youth authority or the department. Nothing in this section affects any contractual right of a private agency to refuse or terminate a placement. [1993 c.33 §243; 1995 c.422 §131; 2021 c.489 §86] 
+419C.492 Court’s authority to review placement. Commitment of an adjudicated youth to the Oregon Youth Authority or the Department of Human Services does not terminate the court’s continuing jurisdiction to protect the rights of the adjudicated youth or the adjudicated youth’s parents or guardians. Notwithstanding ORS 419C.478 (5), if upon review of a placement of an adjudicated youth made by the youth authority or the department, the court determines that the placement is so inappropriate as to violate the rights of the adjudicated youth or the adjudicated youth’s parents or guardians, the court may direct the youth authority or the department to place the adjudicated youth in a specific type of residential placement, but the actual planning and placement of the adjudicated youth shall be the responsibility of the youth authority or the department. Nothing in this section affects any contractual right of a private agency to refuse or terminate a placement. [1993 c.33 §243; 1995 c.422 §131; 2021 c.489 §86]
 
 ## Provenance & change history
 

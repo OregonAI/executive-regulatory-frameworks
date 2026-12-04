@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 1.675 — Judge pro tempore ineligible to participate in selection or remova
 
 ## Full text
 
-1.675 Judge pro tempore ineligible to participate in selection or removal of Chief Justice, Chief Judge or presiding judge. A person appointed or assigned to serve and serving as judge pro tempore of a court under ORS 1.600, 1.615 or 1.635 is not eligible to be, or to participate in the selection or removal of, the Chief Justice, Chief Judge or presiding judge of the court to which the person is appointed or assigned. [1981 s.s. c.1 §6] 
+1.675 Judge pro tempore ineligible to participate in selection or removal of Chief Justice, Chief Judge or presiding judge. A person appointed or assigned to serve and serving as judge pro tempore of a court under ORS 1.600, 1.615 or 1.635 is not eligible to be, or to participate in the selection or removal of, the Chief Justice, Chief Judge or presiding judge of the court to which the person is appointed or assigned. [1981 s.s. c.1 §6]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,13 @@ ORS 60.201 — Annual meeting. Chapter 60 (Private Corporations), 2025 Edition.
 
 ## Full text
 
-60.201 Annual meeting.
-
-(1) Except as provided in subsection
-
-(4) of this section, a corporation shall hold an annual meeting of the shareholders at a time stated in or fixed in accordance with the bylaws.
+60.201 Annual meeting. (1) Except as provided in subsection (4) of this section, a corporation shall hold an annual meeting of the shareholders at a time stated in or fixed in accordance with the bylaws.
 
 (2) An annual shareholders’ meeting may be held in or out of this state at the place stated in or fixed in accordance with the bylaws or at a place the board of directors specifies, provided that the board’s specification is not inconsistent with the bylaws. If the board of directors does not determine that the annual meeting will occur solely by means of remote communication and a place for the annual meeting is not stated in or otherwise fixed in accordance with the bylaws, the annual meeting must be held at the corporation’s principal office.
 
 (3) A failure to hold an annual meeting at the time stated in or fixed in accordance with a corporation’s bylaws does not affect the validity of any corporate action.
 
-(4) If the articles of incorporation or bylaws of a corporation registered under the Investment Company Act of 1940, as amended, so provide, the corporation may not be required to hold an annual meeting in any year in which an election of directors is not required under the Investment Company Act of 1940, as amended. [1987 c.52 §49; 1991 c.883 §3; 1997 c.249 §24; 2013 c.274 §2] 
+(4) If the articles of incorporation or bylaws of a corporation registered under the Investment Company Act of 1940, as amended, so provide, the corporation may not be required to hold an annual meeting in any year in which an election of directors is not required under the Investment Company Act of 1940, as amended. [1987 c.52 §49; 1991 c.883 §3; 1997 c.249 §24; 2013 c.274 §2]
 
 ## Provenance & change history
 

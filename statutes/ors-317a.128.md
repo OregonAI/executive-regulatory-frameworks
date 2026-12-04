@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,15 +56,23 @@ ORS 317A.128 — Sourcing of commercial activity; rules. Chapter 317A (Chapter 3
 
 ## Full text
 
-317A.128 Sourcing of commercial activity; rules.
+317A.128 Sourcing of commercial activity; rules. (1) For purposes of ORS 317A.100 to 317A.158, commercial activity shall be sourced to this state as follows:
 
-(1) For purposes of ORS 317A.100 to 317A.158, commercial activity shall be sourced to this state as follows: (a) In the case of the sale, rental, lease or license of real property, if and to the extent the property is located in this state. (b) In the case of the rental, lease or license of tangible personal property, if and to the extent the property is located in this state. (c) In the case of the sale of tangible personal property, if and to the extent the property is delivered to a purchaser in this state. (d) In the case of the sale of a service, if and to the extent the service is delivered to a location in this state. (e) In the case of the sale, rental, lease or license of intangible property, if and to the extent the property is used in this state. If the receipts are not based on the amount of use of the property, but rather on the right to use the property, and the payor has the right to use the property in this state, the receipts shall be sourced to this state to the extent the receipts are based on the right to use the property in this state. (f) In the case of a financial institution or an insurer, commercial activity not otherwise described in this section is sourced to this state if it is from business conducted in this state.
+(a) In the case of the sale, rental, lease or license of real property, if and to the extent the property is located in this state.
 
-(2) If the sourcing provisions of subsection
+(b) In the case of the rental, lease or license of tangible personal property, if and to the extent the property is located in this state.
 
-(1) of this section do not fairly represent the extent of a person’s commercial activity attributable to this state, the person may request, or the Department of Revenue may require or permit, an alternative method. A request under this subsection by a person must be made within the statute of limitations applicable to ORS 317A.100 to 317A.158.
+(c) In the case of the sale of tangible personal property, if and to the extent the property is delivered to a purchaser in this state.
 
-(3) The department may adopt rules to provide additional guidance to the application of this section, and to provide alternative methods of sourcing commercial activity that apply to financial institutions and to insurers, and to any other persons, or a subset of persons, that are engaged in similar business or trade activities. [2019 c.122 §66; 2019 c.579 §54] 
+(d) In the case of the sale of a service, if and to the extent the service is delivered to a location in this state.
+
+(e) In the case of the sale, rental, lease or license of intangible property, if and to the extent the property is used in this state. If the receipts are not based on the amount of use of the property, but rather on the right to use the property, and the payor has the right to use the property in this state, the receipts shall be sourced to this state to the extent the receipts are based on the right to use the property in this state.
+
+(f) In the case of a financial institution or an insurer, commercial activity not otherwise described in this section is sourced to this state if it is from business conducted in this state.
+
+(2) If the sourcing provisions of subsection (1) of this section do not fairly represent the extent of a person’s commercial activity attributable to this state, the person may request, or the Department of Revenue may require or permit, an alternative method. A request under this subsection by a person must be made within the statute of limitations applicable to ORS 317A.100 to 317A.158.
+
+(3) The department may adopt rules to provide additional guidance to the application of this section, and to provide alternative methods of sourcing commercial activity that apply to financial institutions and to insurers, and to any other persons, or a subset of persons, that are engaged in similar business or trade activities. [2019 c.122 §66; 2019 c.579 §54]
 
 ## Provenance & change history
 

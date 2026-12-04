@@ -23,7 +23,7 @@ enacted: 2020
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,21 @@ ORS 419B.624 — Tribal-state agreements. Chapter 419B (Chapter 419B), 2025 Edit
 
 ## Full text
 
-419B.624 Tribal-state agreements. (1)(a) The Department of Human Services shall make a good faith effort to enter into a tribal-state agreement with any Indian tribe within the borders of this state. (b) The department may also enter into a tribal-state agreement with any Indian tribe outside of this state having significant numbers of member children or membership-eligible children residing in this state.
+419B.624 Tribal-state agreements. (1)(a) The Department of Human Services shall make a good faith effort to enter into a tribal-state agreement with any Indian tribe within the borders of this state.
+
+(b) The department may also enter into a tribal-state agreement with any Indian tribe outside of this state having significant numbers of member children or membership-eligible children residing in this state.
 
 (2) The purposes of a tribal-state agreement are to promote the continued existence and integrity of the Indian tribe as a political entity and to protect the vital interests of Indian children in securing and maintaining political, cultural and social relationships with their tribe.
 
 (3) A tribal-state agreement may include agreements regarding default jurisdiction over cases in which the state courts and tribal courts have concurrent jurisdiction, the transfer of cases between state courts and tribal courts, the assessment, removal, placement, custody and adoption of Indian children and any other child welfare services provided to Indian children.
 
-(4) A tribal-state agreement must: (a) Provide for the cooperative delivery of child welfare services to Indian children in this state, including the utilization, to the extent available, of services provided by the tribe or an organization whose mission is to serve the American Indian or Alaska Native population to implement the terms of the tribal-state agreement; and (b) If services provided by the tribe or an organization whose mission is to serve the American Indian or Alaska Native population are unavailable, provide for the department’s use of community services and resources developed specifically for Indian families and that have the demonstrated experience and capacity to provide culturally relevant and effective services to Indian children. [2020 s.s.1 c.14 §10; 2021 c.398 §50] Note: See note under 419B.600. 
+(4) A tribal-state agreement must:
+
+(a) Provide for the cooperative delivery of child welfare services to Indian children in this state, including the utilization, to the extent available, of services provided by the tribe or an organization whose mission is to serve the American Indian or Alaska Native population to implement the terms of the tribal-state agreement; and
+
+(b) If services provided by the tribe or an organization whose mission is to serve the American Indian or Alaska Native population are unavailable, provide for the department’s use of community services and resources developed specifically for Indian families and that have the demonstrated experience and capacity to provide culturally relevant and effective services to Indian children. [2020 s.s.1 c.14 §10; 2021 c.398 §50]
+
+Note: See note under 419B.600.
 
 ## Provenance & change history
 

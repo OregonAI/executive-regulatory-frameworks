@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.320 — Courts having jurisdiction; transfer of proceedings. Chapter 34 (
 
 ## Full text
 
-34.320 Courts having jurisdiction; transfer of proceedings. The circuit court of the judicial district wherein the party is imprisoned or restrained, and, if vested with power to exercise judicial functions, the county court and county judge of the county wherein the party is imprisoned or restrained, shall have concurrent jurisdiction of proceedings by habeas corpus, and said courts and judges may issue, hear and decide all questions arising upon habeas corpus. If a plaintiff has filed a petition in a court with jurisdiction over the proceedings, and the plaintiff is thereafter transferred to a place that is outside of the jurisdiction of that court, the court shall transfer the proceedings to the circuit court for the judicial district in which the party is imprisoned or restrained. If the court in which the petition was filed determines that by reason of the plaintiff’s transfer the claims of the plaintiff do not require immediate judicial scrutiny, or are otherwise subject to dismissal, the court shall dismiss the petition. [Amended by 1999 c.114 §1] 
+34.320 Courts having jurisdiction; transfer of proceedings. The circuit court of the judicial district wherein the party is imprisoned or restrained, and, if vested with power to exercise judicial functions, the county court and county judge of the county wherein the party is imprisoned or restrained, shall have concurrent jurisdiction of proceedings by habeas corpus, and said courts and judges may issue, hear and decide all questions arising upon habeas corpus. If a plaintiff has filed a petition in a court with jurisdiction over the proceedings, and the plaintiff is thereafter transferred to a place that is outside of the jurisdiction of that court, the court shall transfer the proceedings to the circuit court for the judicial district in which the party is imprisoned or restrained. If the court in which the petition was filed determines that by reason of the plaintiff’s transfer the claims of the plaintiff do not require immediate judicial scrutiny, or are otherwise subject to dismissal, the court shall dismiss the petition. [Amended by 1999 c.114 §1]
 
 ## Provenance & change history
 

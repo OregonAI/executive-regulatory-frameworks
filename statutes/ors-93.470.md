@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 93.470 — Indorsement of certificate of proof. Chapter 93 (Conveyancing and
 
 ## Full text
 
-93.470 Indorsement of certificate of proof. Every officer who takes the proof of any conveyance shall indorse a certificate thereof, signed by the officer, on the conveyance. In the certificate the officer shall set forth those matters required by ORS 93.440 to 93.460 to be done, known or proved, together with the names of the witnesses examined before the officer, and their places of residence, and the substance of the evidence given by them. 
+93.470 Indorsement of certificate of proof. Every officer who takes the proof of any conveyance shall indorse a certificate thereof, signed by the officer, on the conveyance. In the certificate the officer shall set forth those matters required by ORS 93.440 to 93.460 to be done, known or proved, together with the names of the witnesses examined before the officer, and their places of residence, and the substance of the evidence given by them.
 
 ## Provenance & change history
 

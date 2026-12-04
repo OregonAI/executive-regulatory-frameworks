@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -59,7 +59,7 @@ ORS 181A.688 — Findings regarding racism. Chapter 181A (State Police; Public S
 
 (3) Membership or participation in hate groups, racial supremacist organizations or militant groups erodes public trust in law enforcement officers and community safety.
 
-(4) Participation in racist organizations and displays of symbols of racism or racial supremacy are at odds with the position of trust and authority law enforcement officers occupy in our community. [2021 c.299 §2] 
+(4) Participation in racist organizations and displays of symbols of racism or racial supremacy are at odds with the position of trust and authority law enforcement officers occupy in our community. [2021 c.299 §2]
 
 ## Provenance & change history
 

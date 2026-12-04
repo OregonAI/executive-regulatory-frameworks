@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 18.952 — Effect of sale on judgment debtor’s or mortgagor’s title; eff
 
 ## Full text
 
-18.952 Effect of sale on judgment debtor’s or mortgagor’s title; effect of redemption by judgment debtor or mortgagor.
+18.952 Effect of sale on judgment debtor’s or mortgagor’s title; effect of redemption by judgment debtor or mortgagor. (1) The title of a judgment debtor or mortgagor to real property that is subject to redemption under ORS 18.960 to 18.985 is not transferred by the sale of the property at an execution sale. If a judgment debtor or mortgagor, or a successor in interest to a judgment debtor or mortgagor, redeems property sold at an execution sale, the right to possession of the property is restored subject to all liens of record, whether arising before, on or after the sale, as though the sale had never occurred.
 
-(1) The title of a judgment debtor or mortgagor to real property that is subject to redemption under ORS 18.960 to 18.985 is not transferred by the sale of the property at an execution sale. If a judgment debtor or mortgagor, or a successor in interest to a judgment debtor or mortgagor, redeems property sold at an execution sale, the right to possession of the property is restored subject to all liens of record, whether arising before, on or after the sale, as though the sale had never occurred.
-
-(2) If a judgment debtor or mortgagor, or a successor in interest to a judgment debtor or mortgagor, redeems property sold at an execution sale, the property may not be redeemed by any other person. The sheriff shall provide the redemptioner with a certificate of redemption. A certificate of redemption may be recorded in the County Clerk Lien Record for the county in which the property is located. [2005 c.542 §36] 
+(2) If a judgment debtor or mortgagor, or a successor in interest to a judgment debtor or mortgagor, redeems property sold at an execution sale, the property may not be redeemed by any other person. The sheriff shall provide the redemptioner with a certificate of redemption. A certificate of redemption may be recorded in the County Clerk Lien Record for the county in which the property is located. [2005 c.542 §36]
 
 ## Provenance & change history
 

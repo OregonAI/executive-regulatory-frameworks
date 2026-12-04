@@ -23,7 +23,7 @@ enacted: 2010
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,13 @@ ORS 725A.990 — Penalties. Chapter 725A (Short-Term Loans and Student Loan Serv
 
 ## Full text
 
-725A.990 Penalties.
-
-(1) The Director of the Department of Consumer and Business Services may assess a civil penalty of not more than $2,500 against a person who violates a provision of ORS 725A.010 to 725A.092 and 725A.990 or a rule the director adopted or final order the director issued under ORS 725A.010 to 725A.092 and 725A.990. The director, in addition to imposing a penalty under this subsection for the violation, may revoke the licensee’s license.
+725A.990 Penalties. (1) The Director of the Department of Consumer and Business Services may assess a civil penalty of not more than $2,500 against a person who violates a provision of ORS 725A.010 to 725A.092 and 725A.990 or a rule the director adopted or final order the director issued under ORS 725A.010 to 725A.092 and 725A.990. The director, in addition to imposing a penalty under this subsection for the violation, may revoke the licensee’s license.
 
 (2) A civil penalty under this section must be imposed as provided in ORS 183.745.
 
-(3) Except as provided in subsection
+(3) Except as provided in subsection (4) of this section, moneys collected under this section must be paid to the State Treasurer and credited as provided in ORS 705.145.
 
-(4) of this section, moneys collected under this section must be paid to the State Treasurer and credited as provided in ORS 705.145.
-
-(4) In addition to any other penalty provided by law, the director may assess against a person who makes a payday loan or title loan in violation of ORS 725A.020 a civil penalty in an amount equal to the interest the person receives that exceeds nine percent per annum. The director shall pay all moneys collected under this subsection to the Department of State Lands for the benefit of the Common School Fund. [2010 c.23 §28] 
+(4) In addition to any other penalty provided by law, the director may assess against a person who makes a payday loan or title loan in violation of ORS 725A.020 a civil penalty in an amount equal to the interest the person receives that exceeds nine percent per annum. The director shall pay all moneys collected under this subsection to the Department of State Lands for the benefit of the Common School Fund. [2010 c.23 §28]
 
 ## Provenance & change history
 

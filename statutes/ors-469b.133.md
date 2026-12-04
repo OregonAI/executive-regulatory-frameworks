@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 469B.133 — Policy. Chapter 469B (Chapter 469B), 2025 Edition.
 
 ## Full text
 
-469B.133 Policy. In the interest of the public health, safety and welfare, it is the policy of the State of Oregon to encourage the conservation of electricity, petroleum and natural gas by providing tax relief for Oregon facilities that conserve energy resources or meet energy requirements through the use of renewable resources. [Formerly 469.190] 
+469B.133 Policy. In the interest of the public health, safety and welfare, it is the policy of the State of Oregon to encourage the conservation of electricity, petroleum and natural gas by providing tax relief for Oregon facilities that conserve energy resources or meet energy requirements through the use of renewable resources. [Formerly 469.190]
 
 ## Provenance & change history
 

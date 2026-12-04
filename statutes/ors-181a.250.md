@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 181A.250 — Specific information not to be collected or maintained. Chapter
 
 ## Full text
 
-181A.250 Specific information not to be collected or maintained. No law enforcement agency, as defined in ORS 181A.010, may collect or maintain information about the political, religious or social views, associations or activities of any individual, group, association, organization, corporation, business or partnership unless such information directly relates to an investigation of criminal activities, and there are reasonable grounds to suspect the subject of the information is or may be involved in criminal conduct. [Formerly 181.575] Note: 181A.250 was made a part of 181A.160 to 181A.250 by legislative action but was not added to 181A.010 to 181A.350. See Preface to Oregon Revised Statutes for further explanation. 
+181A.250 Specific information not to be collected or maintained. No law enforcement agency, as defined in ORS 181A.010, may collect or maintain information about the political, religious or social views, associations or activities of any individual, group, association, organization, corporation, business or partnership unless such information directly relates to an investigation of criminal activities, and there are reasonable grounds to suspect the subject of the information is or may be involved in criminal conduct. [Formerly 181.575]
+
+Note: 181A.250 was made a part of 181A.160 to 181A.250 by legislative action but was not added to 181A.010 to 181A.350. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

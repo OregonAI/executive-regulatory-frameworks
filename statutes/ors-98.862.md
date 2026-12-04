@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 98.862 — Exceptions to requirements of ORS 98.856. Chapter 98 (Lost, Uncla
 
 (3) The tower tows the motor vehicle under a prenegotiated payment agreement between the tower and a motor vehicle road service company or an insurance company.
 
-(4) The tower is hired or otherwise engaged by a business entity at the request of the owner or operator of the motor vehicle to tow the motor vehicle. [2007 c.538 §7] 
+(4) The tower is hired or otherwise engaged by a business entity at the request of the owner or operator of the motor vehicle to tow the motor vehicle. [2007 c.538 §7]
 
 ## Provenance & change history
 

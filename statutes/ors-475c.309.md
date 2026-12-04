@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,11 @@ ORS 475C.309 — Prohibition against producing, processing, possessing or storin
 
 ## Full text
 
-475C.309 Prohibition against producing, processing, possessing or storing homegrown marijuana or homemade cannabinoid products, extracts.
-
-(1) A person may not produce, process, possess or store homegrown marijuana, cannabinoid products or cannabinoid concentrates if the homegrown marijuana, cannabinoid products or cannabinoid concentrates can be seen by normal unaided vision from a public place.
+475C.309 Prohibition against producing, processing, possessing or storing homegrown marijuana or homemade cannabinoid products, extracts. (1) A person may not produce, process, possess or store homegrown marijuana, cannabinoid products or cannabinoid concentrates if the homegrown marijuana, cannabinoid products or cannabinoid concentrates can be seen by normal unaided vision from a public place.
 
 (2) A person may not possess or store a cannabinoid extract if the cannabinoid extract can be seen by normal unaided vision from a public place.
 
-(3) A violation of subsection
-
-(1) or
-
-(2) of this section is a Class B violation. [Formerly 475B.306] 
+(3) A violation of subsection (1) or (2) of this section is a Class B violation. [Formerly 475B.306]
 
 ## Provenance & change history
 

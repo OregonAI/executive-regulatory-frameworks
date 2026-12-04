@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 40.575 — Rule 1006. Summaries. Chapter 40 (Evidence Code), 2025 Edition.
 
 ## Full text
 
-40.575 Rule 1006. Summaries. The contents of voluminous writings, recordings or photographs which cannot conveniently be examined in court may be presented in the form of a chart, summary or calculation. The originals, or duplicates, shall be made available for examination or copying, or both, by other parties at a reasonable time and place. The court may order that they be produced in court. [1981 c.892 §76] 
+40.575 Rule 1006. Summaries. The contents of voluminous writings, recordings or photographs which cannot conveniently be examined in court may be presented in the form of a chart, summary or calculation. The originals, or duplicates, shall be made available for examination or copying, or both, by other parties at a reasonable time and place. The court may order that they be produced in court. [1981 c.892 §76]
 
 ## Provenance & change history
 

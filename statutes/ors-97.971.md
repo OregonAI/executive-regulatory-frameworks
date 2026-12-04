@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 97.971 — Delivery of document of gift or refusal not required; right to ex
 
 ## Full text
 
-97.971 Delivery of document of gift or refusal not required; right to examine.
+97.971 Delivery of document of gift or refusal not required; right to examine. (1) A document of gift need not be delivered during the donor’s lifetime to be effective.
 
-(1) A document of gift need not be delivered during the donor’s lifetime to be effective.
+(2) Upon or after an individual’s death, a person in possession of a document of gift or a refusal to make an anatomical gift with respect to the individual shall allow examination and copying of the document of gift or the refusal by a person authorized to make or object to the making of an anatomical gift with respect to the individual or by a person to whom the gift could pass under ORS 97.969. [2007 c.681 §12]
 
-(2) Upon or after an individual’s death, a person in possession of a document of gift or a refusal to make an anatomical gift with respect to the individual shall allow examination and copying of the document of gift or the refusal by a person authorized to make or object to the making of an anatomical gift with respect to the individual or by a person to whom the gift could pass under ORS 97.969. [2007 c.681 §12] Note: See note under 97.951. 
+Note: See note under 97.951.
 
 ## Provenance & change history
 

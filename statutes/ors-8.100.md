@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 8.100 — Authority of Judicial Department to require fingerprints; rules. C
 
 ## Full text
 
-8.100 Authority of Judicial Department to require fingerprints; rules.
+8.100 Authority of Judicial Department to require fingerprints; rules. (1) For the purpose of requesting a state or nationwide criminal records check under ORS 181A.195, the Judicial Department may require the fingerprints of a person who:
 
-(1) For the purpose of requesting a state or nationwide criminal records check under ORS 181A.195, the Judicial Department may require the fingerprints of a person who: (a) Is employed or applying for employment by the department; or (b) Provides services or seeks to provide services to the department as a contractor, vendor or volunteer.
+(a) Is employed or applying for employment by the department; or
 
-(2) After considering the rules adopted by the Oregon Department of Administrative Services under ORS 181A.215, the Chief Justice of the Supreme Court may, by order, adopt rules used to determine whether a person described in subsection
+(b) Provides services or seeks to provide services to the department as a contractor, vendor or volunteer.
 
-(1) of this section is fit to be employed by, or provide services to, the Judicial Department. The order may incorporate, in whole or in part, the rules adopted by the Oregon Department of Administrative Services under ORS 181A.215. [2005 c.730 §51; 2015 c.758 §3]
+(2) After considering the rules adopted by the Oregon Department of Administrative Services under ORS 181A.215, the Chief Justice of the Supreme Court may, by order, adopt rules used to determine whether a person described in subsection (1) of this section is fit to be employed by, or provide services to, the Judicial Department. The order may incorporate, in whole or in part, the rules adopted by the Oregon Department of Administrative Services under ORS 181A.215. [2005 c.730 §51; 2015 c.758 §3]
 
 ## Provenance & change history
 

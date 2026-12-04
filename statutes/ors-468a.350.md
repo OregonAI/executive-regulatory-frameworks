@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -72,7 +72,7 @@ ORS 468A.350 — Definitions for ORS 468A.350 to 468A.400. Chapter 468A (Chapter
 
 (3) “Motor vehicle” includes any self-propelled vehicle used for transporting persons or commodities on public roads and highways but does not include a vehicle of special interest as that term is defined in ORS 801.605, if the vehicle is maintained as a collector’s item and used for exhibitions, parades, club activities and similar uses but not used primarily for the transportation of persons or property, or a racing activity vehicle as defined in ORS 801.404.
 
-(4) “Motor vehicle pollution control system” means equipment designed for installation on a motor vehicle for the purpose of reducing the pollutants emitted from the vehicle, or a system or engine adjustment or modification which causes a reduction of pollutants emitted from the vehicle. [Formerly 468.360; 2007 c.693 §8] 
+(4) “Motor vehicle pollution control system” means equipment designed for installation on a motor vehicle for the purpose of reducing the pollutants emitted from the vehicle, or a system or engine adjustment or modification which causes a reduction of pollutants emitted from the vehicle. [Formerly 468.360; 2007 c.693 §8]
 
 ## Provenance & change history
 

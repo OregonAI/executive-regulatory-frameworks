@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,23 @@ ORS 286A.851 — Grant contracts for Article XI-G bonds. Chapter 286A (Chapter 2
 
 ## Full text
 
-286A.851 Grant contracts for Article XI-G bonds.
+286A.851 Grant contracts for Article XI-G bonds. (1) Prior to the sale of any Article XI-G bonds, except for refunding bonds, a public university or a community college and the Higher Education Coordinating Commission must enter into a grant contract.
 
-(1) Prior to the sale of any Article XI-G bonds, except for refunding bonds, a public university or a community college and the Higher Education Coordinating Commission must enter into a grant contract.
+(2) The grant contract must include:
 
-(2) The grant contract must include: (a) A certification that the requirement for a matching amount is satisfied; (b) Terms and conditions obligating the public university or community college to maintain any federal tax benefit related to the Article XI-G bonds and to execute and deliver any required tax certificates or agreements in connection with any federal tax benefit related to the Article XI-G bonds; and (c) Terms and conditions indemnifying the State of Oregon against regulatory or bondholder liability due to the action or inaction of the public university or community college related to the Article XI-G bonds.
+(a) A certification that the requirement for a matching amount is satisfied;
 
-(3) The grant contract may include: (a) Reporting and accounting requirements or other conditions necessary or advisable to ensure that moneys are expended for intended purposes; (b) Terms and conditions that are necessary or advisable to ensure compliance with applicable laws or regulations; and (c) Provisions for the payment of fees by a community college to cover costs of the commission relating to the execution of the commission’s responsibilities under the grant contract. [2015 c.828 §9; 2016 c.66 §11; 2017 c.9 §11] 
+(b) Terms and conditions obligating the public university or community college to maintain any federal tax benefit related to the Article XI-G bonds and to execute and deliver any required tax certificates or agreements in connection with any federal tax benefit related to the Article XI-G bonds; and
+
+(c) Terms and conditions indemnifying the State of Oregon against regulatory or bondholder liability due to the action or inaction of the public university or community college related to the Article XI-G bonds.
+
+(3) The grant contract may include:
+
+(a) Reporting and accounting requirements or other conditions necessary or advisable to ensure that moneys are expended for intended purposes;
+
+(b) Terms and conditions that are necessary or advisable to ensure compliance with applicable laws or regulations; and
+
+(c) Provisions for the payment of fees by a community college to cover costs of the commission relating to the execution of the commission’s responsibilities under the grant contract. [2015 c.828 §9; 2016 c.66 §11; 2017 c.9 §11]
 
 ## Provenance & change history
 

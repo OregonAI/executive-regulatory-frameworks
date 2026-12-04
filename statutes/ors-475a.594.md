@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,11 +50,23 @@ ORS 475A.594 — Laboratory licensure; qualifications; fees; rules. Chapter 475A
 
 ## Full text
 
-475A.594 Laboratory licensure; qualifications; fees; rules.
+475A.594 Laboratory licensure; qualifications; fees; rules. (1) A laboratory that conducts testing of psilocybin products as required by ORS 475A.590 must have a license to operate at the premises at which the psilocybin products are tested.
 
-(1) A laboratory that conducts testing of psilocybin products as required by ORS 475A.590 must have a license to operate at the premises at which the psilocybin products are tested.
+(2) For purposes of this section, the Oregon Health Authority shall adopt rules establishing:
 
-(2) For purposes of this section, the Oregon Health Authority shall adopt rules establishing: (a) Qualifications to be licensed under this section, including that an applicant for licensure under this section must be accredited by the authority as described in ORS 475A.606; (b) Processes for applying for and renewing a license under this section; (c) Fees for applying for, receiving and renewing a license under this section; and (d) Procedures for: (A) Tracking psilocybin products to be tested; (B) Documenting and reporting test results; and (C) Disposing of samples of psilocybin products that have been tested.
+(a) Qualifications to be licensed under this section, including that an applicant for licensure under this section must be accredited by the authority as described in ORS 475A.606;
+
+(b) Processes for applying for and renewing a license under this section;
+
+(c) Fees for applying for, receiving and renewing a license under this section; and
+
+(d) Procedures for:
+
+(A) Tracking psilocybin products to be tested;
+
+(B) Documenting and reporting test results; and
+
+(C) Disposing of samples of psilocybin products that have been tested.
 
 (3) A license issued under this section must be renewed annually.
 
@@ -64,7 +76,7 @@ ORS 475A.594 — Laboratory licensure; qualifications; fees; rules. Chapter 475A
 
 (6) Fees adopted under subsection (2)(c) of this section must be reasonably calculated to pay the expenses incurred by the authority under ORS 475A.210 to 475A.722.
 
-(7) Fee moneys collected under this section shall be deposited in the Psilocybin Control and Regulation Fund established under ORS 475A.492 and are continuously appropriated to the authority for the purpose of carrying out the duties, functions and powers of the authority under ORS 475A.210 to 475A.722. [2021 c.1 §97] 
+(7) Fee moneys collected under this section shall be deposited in the Psilocybin Control and Regulation Fund established under ORS 475A.492 and are continuously appropriated to the authority for the purpose of carrying out the duties, functions and powers of the authority under ORS 475A.210 to 475A.722. [2021 c.1 §97]
 
 ## Provenance & change history
 

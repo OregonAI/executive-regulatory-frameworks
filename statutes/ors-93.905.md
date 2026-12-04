@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,7 +60,7 @@ ORS 93.905 — Definitions for ORS 93.905 to 93.940. Chapter 93 (Conveyancing an
 
 (5) “Seller” means any person who transfers or conveys an interest in real property, or any successor in interest of the seller.
 
-(6) “Unpaid balance” means the sum of the unpaid principal balance, accrued unpaid interest and any sums actually paid by the seller on behalf of the purchaser for items required to be paid by the purchaser, including amounts paid for delinquent taxes, assessments or liens, or to obtain or reinstate required insurance. [1985 c.718 §1] 
+(6) “Unpaid balance” means the sum of the unpaid principal balance, accrued unpaid interest and any sums actually paid by the seller on behalf of the purchaser for items required to be paid by the purchaser, including amounts paid for delinquent taxes, assessments or liens, or to obtain or reinstate required insurance. [1985 c.718 §1]
 
 ## Provenance & change history
 

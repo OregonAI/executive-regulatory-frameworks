@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,9 @@ ORS 285C.620 — Confidentiality of project information. Chapter 285C (Chapter 2
 
 ## Full text
 
-285C.620 Confidentiality of project information. Notwithstanding ORS 192.311 to 192.478, the identity of an applicant for an eligible project determination under ORS 285C.606, the application form submitted to the county governing body and the Oregon Business Development Commission and the negotiations conducted between the applicant and the county shall be confidential, until the county governing body gives notice of its intent to take official action on the application. [Formerly 285B.392] (Strategic Investment Zones) 
+285C.620 Confidentiality of project information. Notwithstanding ORS 192.311 to 192.478, the identity of an applicant for an eligible project determination under ORS 285C.606, the application form submitted to the county governing body and the Oregon Business Development Commission and the negotiations conducted between the applicant and the county shall be confidential, until the county governing body gives notice of its intent to take official action on the application. [Formerly 285B.392]
+
+(Strategic Investment Zones)
 
 ## Provenance & change history
 

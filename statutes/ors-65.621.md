@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 65.621 — Dissolution by incorporators. Chapter 65 (Nonprofit Corporations)
 
 ## Full text
 
-65.621 Dissolution by incorporators.
-
-(1) A majority of the incorporators of a corporation that has no members and that does not yet have initial directors may, subject to any approval required by the corporation’s articles of incorporation or bylaws, dissolve the corporation by delivering articles of dissolution to the Secretary of State for filing.
+65.621 Dissolution by incorporators. (1) A majority of the incorporators of a corporation that has no members and that does not yet have initial directors may, subject to any approval required by the corporation’s articles of incorporation or bylaws, dissolve the corporation by delivering articles of dissolution to the Secretary of State for filing.
 
 (2) The corporation shall give the incorporators notice equivalent to that specified in ORS 65.344 (2), of any meeting at which dissolution will be considered. The notice must also state that the purpose, or one of the purposes, of the meeting is to consider dissolution of the corporation.
 
-(3) The incorporators in approving dissolution shall adopt a plan of dissolution indicating to whom the assets owned or held by the corporation will be distributed after all creditors have been paid. [1989 c.1010 §130; 2019 c.174 §88] 
+(3) The incorporators in approving dissolution shall adopt a plan of dissolution indicating to whom the assets owned or held by the corporation will be distributed after all creditors have been paid. [1989 c.1010 §130; 2019 c.174 §88]
 
 ## Provenance & change history
 

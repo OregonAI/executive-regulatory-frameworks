@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,23 @@ ORS 33.065 — Procedure for imposition of punitive sanctions. Chapter 33 (Speci
 
 ## Full text
 
-33.065 Procedure for imposition of punitive sanctions.
+33.065 Procedure for imposition of punitive sanctions. (1) Except as otherwise provided in ORS 161.685, proceedings to impose punitive sanctions for contempt shall be conducted as provided in this section.
 
-(1) Except as otherwise provided in ORS 161.685, proceedings to impose punitive sanctions for contempt shall be conducted as provided in this section.
+(2) The following persons may initiate the proceeding by an accusatory instrument charging a person with contempt of court and seeking a punitive sanction:
 
-(2) The following persons may initiate the proceeding by an accusatory instrument charging a person with contempt of court and seeking a punitive sanction: (a) A city attorney. (b) A district attorney. (c) The Attorney General.
+(a) A city attorney.
 
-(3) If a city attorney, district attorney or Attorney General who regularly appears before the court declines to prosecute a contempt, and the court determines that remedial sanctions would not provide an effective alternative remedy, the court may appoint an attorney who is authorized to practice law in this state, and who is not counsel for an interested party, to prosecute the contempt. The court shall allow reasonable compensation for the appointed attorney’s attendance, to be paid by: (a) The Oregon Department of Administrative Services, if the attorney is appointed by the Supreme Court, the Court of Appeals or the Oregon Tax Court; (b) The city where the court is located, if the attorney is appointed by a municipal court; and (c) The county where the prosecution is initiated, in all other cases.
+(b) A district attorney.
+
+(c) The Attorney General.
+
+(3) If a city attorney, district attorney or Attorney General who regularly appears before the court declines to prosecute a contempt, and the court determines that remedial sanctions would not provide an effective alternative remedy, the court may appoint an attorney who is authorized to practice law in this state, and who is not counsel for an interested party, to prosecute the contempt. The court shall allow reasonable compensation for the appointed attorney’s attendance, to be paid by:
+
+(a) The Oregon Department of Administrative Services, if the attorney is appointed by the Supreme Court, the Court of Appeals or the Oregon Tax Court;
+
+(b) The city where the court is located, if the attorney is appointed by a municipal court; and
+
+(c) The county where the prosecution is initiated, in all other cases.
 
 (4) The prosecutor may initiate proceedings on the prosecutor’s own initiative, on the request of a party to an action or proceeding or on the request of the court. After the prosecutor files an accusatory instrument, the court may issue any order or warrant necessary to compel the appearance of the defendant.
 
@@ -66,7 +76,7 @@ ORS 33.065 — Procedure for imposition of punitive sanctions. Chapter 33 (Speci
 
 (8) The court may impose a remedial sanction in addition to or in lieu of a punitive sanction.
 
-(9) In any proceeding for imposition of a punitive sanction, proof of contempt shall be beyond a reasonable doubt. [1991 c.724 §6; 2001 c.962 §78] 
+(9) In any proceeding for imposition of a punitive sanction, proof of contempt shall be beyond a reasonable doubt. [1991 c.724 §6; 2001 c.962 §78]
 
 ## Provenance & change history
 

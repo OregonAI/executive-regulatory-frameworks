@@ -23,7 +23,7 @@ enacted: 1953
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 98.810 — Unauthorized parking of vehicle on proscribed property prohibited
 
 (1) The owner of a parking facility, leave or park any vehicle on the parking facility if there is a sign displayed in plain view at the parking facility prohibiting or restricting public parking on the parking facility.
 
-(2) The owner of proscribed property, leave or park any vehicle on the proscribed property whether or not there is a sign prohibiting or restricting parking on the proscribed property. [1953 c.575 §1; 1979 c.100 §3; 1981 c.861 §24; 1983 c.436 §3; 2007 c.538 §10] 
+(2) The owner of proscribed property, leave or park any vehicle on the proscribed property whether or not there is a sign prohibiting or restricting parking on the proscribed property. [1953 c.575 §1; 1979 c.100 §3; 1981 c.861 §24; 1983 c.436 §3; 2007 c.538 §10]
 
 ## Provenance & change history
 

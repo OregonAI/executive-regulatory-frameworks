@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.114 — Mandatory training on duties relating to reporting child abuse and
 
 ## Full text
 
-9.114 Mandatory training on duties relating to reporting child abuse and abuse of elderly persons; rules. The Oregon State Bar shall adopt rules to establish minimum training requirements for all active attorney licensees of the bar relating to the duties of attorneys under ORS 124.060 and 419B.010. Rules adopted under this section are subject to review and approval by the Supreme Court. [1999 c.953 §2; 2013 c.352 §7; 2023 c.72 §4; 2025 c.32 §12] 
+9.114 Mandatory training on duties relating to reporting child abuse and abuse of elderly persons; rules. The Oregon State Bar shall adopt rules to establish minimum training requirements for all active attorney licensees of the bar relating to the duties of attorneys under ORS 124.060 and 419B.010. Rules adopted under this section are subject to review and approval by the Supreme Court. [1999 c.953 §2; 2013 c.352 §7; 2023 c.72 §4; 2025 c.32 §12]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.405 — Deposits; FDIC insurance required. Chapter 708A (Chapter 708A),
 
 ## Full text
 
-708A.405 Deposits; FDIC insurance required. Oregon commercial banks shall secure insurance for their deposits from the Federal Deposit Insurance Corporation or a similar organization organized under the laws of the United States. [1997 c.631 §162] 
+708A.405 Deposits; FDIC insurance required. Oregon commercial banks shall secure insurance for their deposits from the Federal Deposit Insurance Corporation or a similar organization organized under the laws of the United States. [1997 c.631 §162]
 
 ## Provenance & change history
 

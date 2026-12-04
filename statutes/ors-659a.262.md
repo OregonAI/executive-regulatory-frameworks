@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,9 +50,7 @@ ORS 659A.262 — Warrant on behalf of person entitled to access to housing; vaca
 
 ## Full text
 
-659A.262 Warrant on behalf of person entitled to access to housing; vacation of warrant; rules.
-
-(1) In the event that any person claiming to be an authorized or invited person is denied access to housing, the person may apply to any magistrate having jurisdiction to issue warrants, for an order authorizing the person to gain access to the housing.
+659A.262 Warrant on behalf of person entitled to access to housing; vacation of warrant; rules. (1) In the event that any person claiming to be an authorized or invited person is denied access to housing, the person may apply to any magistrate having jurisdiction to issue warrants, for an order authorizing the person to gain access to the housing.
 
 (2) The application pursuant to this section shall be sworn and shall include allegations of the facts and circumstances under which the person alleges that the person is entitled to access under ORS 659A.250 to 659A.262.
 
@@ -62,11 +60,7 @@ ORS 659A.262 — Warrant on behalf of person entitled to access to housing; vaca
 
 (5) On sufficient cause, the magistrate may enter further orders for the protection of residents of the housing, including the temporary sealing of the application, or portions thereof.
 
-(6) Any person subject to an order referred to in subsections
-
-(1) to
-
-(5) of this section may request that the order be vacated or modified by filing a written motion with the court which issued the order.
+(6) Any person subject to an order referred to in subsections (1) to (5) of this section may request that the order be vacated or modified by filing a written motion with the court which issued the order.
 
 (7) Upon receipt of a motion to modify or vacate the order, the court shall schedule a hearing.
 

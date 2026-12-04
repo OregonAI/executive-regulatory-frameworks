@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 459A.254 — Confidentiality. Chapter 459A (Chapter 459A), 2025 Edition.
 
 ## Full text
 
-459A.254 Confidentiality. Any proprietary information or any financial, manufacturing or sales information or data that the Department of Environmental Quality receives from a covered manufacturer or drug take-back organization under ORS 459A.200 to 459A.266 is confidential and not subject to public disclosure under ORS 192.311 to 192.478, except that the department may disclose summarized information or aggregated data if the information or data does not directly or indirectly identify the proprietary information or the financial, manufacturing or sales information or data of a specific covered manufacturer or drug take-back organization. [2019 c.659 §19] Note: See note under 459A.200. 
+459A.254 Confidentiality. Any proprietary information or any financial, manufacturing or sales information or data that the Department of Environmental Quality receives from a covered manufacturer or drug take-back organization under ORS 459A.200 to 459A.266 is confidential and not subject to public disclosure under ORS 192.311 to 192.478, except that the department may disclose summarized information or aggregated data if the information or data does not directly or indirectly identify the proprietary information or the financial, manufacturing or sales information or data of a specific covered manufacturer or drug take-back organization. [2019 c.659 §19]
+
+Note: See note under 459A.200.
 
 ## Provenance & change history
 

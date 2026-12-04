@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 431A.875 — Reports to health professional regulatory boards. Chapter 431A 
 
 ## Full text
 
-431A.875 Reports to health professional regulatory boards. If a practitioner or pharmacist authorized to obtain prescription information from the electronic system established under ORS 431A.855 discloses or uses information obtained from the electronic system in violation of ORS 431A.865, the Oregon Health Authority shall report the individual to the appropriate health professional regulatory board. [Formerly 431.970; 2017 c.683 §15] 
+431A.875 Reports to health professional regulatory boards. If a practitioner or pharmacist authorized to obtain prescription information from the electronic system established under ORS 431A.855 discloses or uses information obtained from the electronic system in violation of ORS 431A.865, the Oregon Health Authority shall report the individual to the appropriate health professional regulatory board. [Formerly 431.970; 2017 c.683 §15]
 
 ## Provenance & change history
 

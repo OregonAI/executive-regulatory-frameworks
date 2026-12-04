@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,11 @@ ORS 62.015 — Definitions. Chapter 62 (Cooperatives), 2025 Edition.
 
 62.015 Definitions. As used in this chapter, unless the context requires otherwise:
 
-(1) “Anniversary” means the day each year exactly one or more years after: (a) The date on which the Secretary of State files the articles of incorporation for a cooperative. (b) The date on which the Secretary of State files an application for authority to transact business for a foreign cooperative.
+(1) “Anniversary” means the day each year exactly one or more years after:
+
+(a) The date on which the Secretary of State files the articles of incorporation for a cooperative.
+
+(b) The date on which the Secretary of State files an application for authority to transact business for a foreign cooperative.
 
 (2) “Articles” means articles of incorporation, articles of conversion or articles of merger.
 
@@ -74,7 +78,11 @@ ORS 62.015 — Definitions. Chapter 62 (Cooperatives), 2025 Edition.
 
 (10) “Electronic signature” has the meaning given that term in ORS 84.004.
 
-(11) “Electronic transmission” means a method of communicating information that: (a) Does not directly involve a transfer of a physical object that embodies the communication; and (b) Enables the recipient to store, retrieve and reproduce the information.
+(11) “Electronic transmission” means a method of communicating information that:
+
+(a) Does not directly involve a transfer of a physical object that embodies the communication; and
+
+(b) Enables the recipient to store, retrieve and reproduce the information.
 
 (12) “Foreign cooperative” means a cooperative corporation that is organized under laws other than the laws of this state.
 
@@ -96,7 +104,7 @@ ORS 62.015 — Definitions. Chapter 62 (Cooperatives), 2025 Edition.
 
 (21) “Shareholder” means a holder of shares of capital stock of a cooperative other than membership stock.
 
-(22) “Signature” means a manual, facsimile, conformed or electronic signature. [1957 c.716 §2; 1963 c.492 §41; 1974 c.2 §4; 1987 c.94 §78; 1995 c.195 §1; 1999 c.362 §16; 2001 c.142 §1; 2001 c.315 §33; 2005 c.107 §2; 2009 c.14 §2; 2009 c.294 §5; 2015 c.113 §3] 
+(22) “Signature” means a manual, facsimile, conformed or electronic signature. [1957 c.716 §2; 1963 c.492 §41; 1974 c.2 §4; 1987 c.94 §78; 1995 c.195 §1; 1999 c.362 §16; 2001 c.142 §1; 2001 c.315 §33; 2005 c.107 §2; 2009 c.14 §2; 2009 c.294 §5; 2015 c.113 §3]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,15 @@ ORS 79A.2090 — UCC 9-209. Duties of secured party if account debtor has been n
 
 ## Full text
 
-79A.2090 UCC 9-209. Duties of secured party if account debtor has been notified of assignment.
+79A.2090 UCC 9-209. Duties of secured party if account debtor has been notified of assignment. (1) Except as otherwise provided in subsection (3) of this section, this section applies if:
 
-(1) Except as otherwise provided in subsection
+(a) There is no outstanding secured obligation; and
 
-(3) of this section, this section applies if: (a) There is no outstanding secured obligation; and (b) The secured party is not committed to make advances, incur obligations, or otherwise give value.
+(b) The secured party is not committed to make advances, incur obligations, or otherwise give value.
 
-(2) Within 10 days after receiving a signed demand by the debtor, a secured party shall send to an account debtor that has received notification under ORS 79A.4060
+(2) Within 10 days after receiving a signed demand by the debtor, a secured party shall send to an account debtor that has received notification under ORS 79A.4060 (1) or 80.1060 of an assignment to the secured party as assignee a signed record that releases the account debtor from any further obligation to the secured party.
 
-(1) or 80.1060 of an assignment to the secured party as assignee a signed record that releases the account debtor from any further obligation to the secured party.
-
-(3) This section does not apply to an assignment constituting the sale of an account, chattel paper or payment intangible. [Formerly 79.0209] 
+(3) This section does not apply to an assignment constituting the sale of an account, chattel paper or payment intangible. [Formerly 79.0209]
 
 ## Provenance & change history
 

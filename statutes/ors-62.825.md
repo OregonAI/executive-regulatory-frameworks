@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 62.825 — Powers of Secretary of State. Chapter 62 (Cooperatives), 2025 Edi
 
 ## Full text
 
-62.825 Powers of Secretary of State. The Secretary of State has the power and authority reasonably necessary to enable the Secretary of State to administer this chapter efficiently and to perform the duties imposed upon the Secretary of State by this chapter. [1957 c.716 §65] 
+62.825 Powers of Secretary of State. The Secretary of State has the power and authority reasonably necessary to enable the Secretary of State to administer this chapter efficiently and to perform the duties imposed upon the Secretary of State by this chapter. [1957 c.716 §65]
 
 ## Provenance & change history
 

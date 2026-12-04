@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -59,7 +59,7 @@ ORS 475A.598 — Authority to require fingerprints of applicants and other indiv
 
 (4) If the applicant is a corporation, each director and officer of the corporation; and
 
-(5) Any individual who holds a financial interest of 10 percent or more in the person applying for the license. [2021 c.1 §98] 
+(5) Any individual who holds a financial interest of 10 percent or more in the person applying for the license. [2021 c.1 §98]
 
 ## Provenance & change history
 

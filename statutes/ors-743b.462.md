@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 743B.462 — Direct payments to providers. Chapter 743B (Chapter 743B), 2025
 
 ## Full text
 
-743B.462 Direct payments to providers.
+743B.462 Direct payments to providers. (1) As used in this section:
 
-(1) As used in this section: (a) “Health benefit plan” has the meaning given that term in ORS 743B.005. (b) “Provider” means a person licensed, certified or otherwise authorized or permitted by laws of this state to administer medical or mental health services, including substance use disorder services, in the ordinary course of business or practice of a profession.
+(a) “Health benefit plan” has the meaning given that term in ORS 743B.005.
 
-(2) Except as provided in ORS 743.543 and 743.550, a provider that bills an insurer for covered services provided to an individual who is insured under a health benefit plan or a Medicare supplement insurance policy issued by the insurer shall be reimbursed by the insurer by a direct payment issued to the provider. [2015 c.588 §2] Note: 743B.462 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743B or any series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(b) “Provider” means a person licensed, certified or otherwise authorized or permitted by laws of this state to administer medical or mental health services, including substance use disorder services, in the ordinary course of business or practice of a profession.
+
+(2) Except as provided in ORS 743.543 and 743.550, a provider that bills an insurer for covered services provided to an individual who is insured under a health benefit plan or a Medicare supplement insurance policy issued by the insurer shall be reimbursed by the insurer by a direct payment issued to the provider. [2015 c.588 §2]
+
+Note: 743B.462 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743B or any series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

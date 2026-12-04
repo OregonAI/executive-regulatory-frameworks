@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,19 @@ ORS 657B.110 — Continuous jurisdiction of director; reconsideration of previou
 
 ## Full text
 
-657B.110 Continuous jurisdiction of director; reconsideration of previous decisions.
+657B.110 Continuous jurisdiction of director; reconsideration of previous decisions. (1) The Director of the Employment Department, upon motion of the director or upon application of a covered individual, may at any time reconsider any final decision under this chapter. Reconsideration may occur when there is evidence of:
 
-(1) The Director of the Employment Department, upon motion of the director or upon application of a covered individual, may at any time reconsider any final decision under this chapter. Reconsideration may occur when there is evidence of: (a) Errors of computation; (b) Clerical errors; (c) Misinformation provided to a party by the Employment Department; (d) Facts not previously known to the director; or (e) Errors caused by misapplication of law by the department.
+(a) Errors of computation;
 
-(2) Reconsideration of a final decision shall be made in accordance with such regulations as the director may prescribe, and may include the making of a new decision which, if made, shall award, deny, terminate, continue, increase or decrease benefits to the extent found necessary and appropriate for the correction of a previous error respecting such benefits. Any new decision made under this subsection shall be subject to review as provided in ORS 657B.410. [2019 c.700 §14] 
+(b) Clerical errors;
+
+(c) Misinformation provided to a party by the Employment Department;
+
+(d) Facts not previously known to the director; or
+
+(e) Errors caused by misapplication of law by the department.
+
+(2) Reconsideration of a final decision shall be made in accordance with such regulations as the director may prescribe, and may include the making of a new decision which, if made, shall award, deny, terminate, continue, increase or decrease benefits to the extent found necessary and appropriate for the correction of a previous error respecting such benefits. Any new decision made under this subsection shall be subject to review as provided in ORS 657B.410. [2019 c.700 §14]
 
 ## Provenance & change history
 

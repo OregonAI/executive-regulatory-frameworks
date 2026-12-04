@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 468B.495 — Interagency response plan for oil or hazardous material spills.
 
 ## Full text
 
-468B.495 Interagency response plan for oil or hazardous material spills.
+468B.495 Interagency response plan for oil or hazardous material spills. (1) The Department of Environmental Quality shall develop an integrated, interagency response plan for oil or hazardous material spills in the Columbia River, the Willamette River up to Willamette Falls and the coastal waters and estuaries of the state, and along high hazard train routes. In developing the response plan, the department shall work with all affected local, state and federal agencies, with railroads required to have approved contingency plans under ORS 468B.427 and with any volunteer group interested in participating in oil or hazardous material spill response.
 
-(1) The Department of Environmental Quality shall develop an integrated, interagency response plan for oil or hazardous material spills in the Columbia River, the Willamette River up to Willamette Falls and the coastal waters and estuaries of the state, and along high hazard train routes. In developing the response plan, the department shall work with all affected local, state and federal agencies, with railroads required to have approved contingency plans under ORS 468B.427 and with any volunteer group interested in participating in oil or hazardous material spill response.
-
-(2) The plan developed under subsection
-
-(1) of this section shall be consistent to the extent practicable with the plan for a statewide hazardous material emergency response system established by the State Fire Marshal under ORS 453.374. [Formerly 468.831; 2019 c.581 §16] 
+(2) The plan developed under subsection (1) of this section shall be consistent to the extent practicable with the plan for a statewide hazardous material emergency response system established by the State Fire Marshal under ORS 453.374. [Formerly 468.831; 2019 c.581 §16]
 
 ## Provenance & change history
 

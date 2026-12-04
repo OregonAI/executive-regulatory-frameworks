@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 1.009 — Judicial Department Operating Account. Chapter 1 (Courts and Judic
 
 ## Full text
 
-1.009 Judicial Department Operating Account.
-
-(1) The Judicial Department Operating Account is established in the State Treasury, separate and distinct from the General Fund. Interest earned by the account shall be credited to the account. All moneys in the account are continuously appropriated to the Judicial Department and may be used only to pay the operating expenses of the department.
+1.009 Judicial Department Operating Account. (1) The Judicial Department Operating Account is established in the State Treasury, separate and distinct from the General Fund. Interest earned by the account shall be credited to the account. All moneys in the account are continuously appropriated to the Judicial Department and may be used only to pay the operating expenses of the department.
 
 (2) All moneys received by the department pursuant to ORS 151.216 (1)(i) shall be deposited in the Judicial Department Operating Account.
 
-(3) The department may accept gifts, grants or contributions from any source, whether public or private, for deposit in the Judicial Department Operating Account. [2003 c.737 §83; 2021 c.202 §3; 2023 c.281 §15] 
+(3) The department may accept gifts, grants or contributions from any source, whether public or private, for deposit in the Judicial Department Operating Account. [2003 c.737 §83; 2021 c.202 §3; 2023 c.281 §15]
 
 ## Provenance & change history
 

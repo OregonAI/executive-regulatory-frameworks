@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 285B.341 — Limitation on state power. Chapter 285B (Chapter 285B), 2025 Ed
 
 ## Full text
 
-285B.341 Limitation on state power. Except as provided in ORS 285B.335 and 285B.338, the state does not have the power to operate any eligible project as a business or in any manner whatsoever, and except as provided in ORS 285B.335 and 285B.338, nothing in ORS 285B.320 to 285B.371 authorizes the state to expend any funds on any eligible project, other than the revenues of such projects, or the proceeds of revenue bonds issued hereunder, or other funds granted to the state for the purposes of an eligible project. For the purpose of exercising the powers and authority granted under ORS 285B.335 or 285B.338, the state and the Oregon Business Development Commission are not subject to the requirements of ORS 279.835 to 279.855 or ORS chapter 279A, 279B or 279C. [Formerly 285.345; 2001 c.680 §6; 2003 c.167 §12; 2003 c.794 §239; 2009 c.830 §89] 
+285B.341 Limitation on state power. Except as provided in ORS 285B.335 and 285B.338, the state does not have the power to operate any eligible project as a business or in any manner whatsoever, and except as provided in ORS 285B.335 and 285B.338, nothing in ORS 285B.320 to 285B.371 authorizes the state to expend any funds on any eligible project, other than the revenues of such projects, or the proceeds of revenue bonds issued hereunder, or other funds granted to the state for the purposes of an eligible project. For the purpose of exercising the powers and authority granted under ORS 285B.335 or 285B.338, the state and the Oregon Business Development Commission are not subject to the requirements of ORS 279.835 to 279.855 or ORS chapter 279A, 279B or 279C. [Formerly 285.345; 2001 c.680 §6; 2003 c.167 §12; 2003 c.794 §239; 2009 c.830 §89]
 
 ## Provenance & change history
 

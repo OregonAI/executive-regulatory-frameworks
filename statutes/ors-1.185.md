@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 1.185 — County to provide courtrooms, offices and jury rooms. Chapter 1 (C
 
 ## Full text
 
-1.185 County to provide courtrooms, offices and jury rooms.
+1.185 County to provide courtrooms, offices and jury rooms. (1) The county in which a circuit court is located or holds court shall:
 
-(1) The county in which a circuit court is located or holds court shall: (a) Provide suitable and sufficient courtrooms, offices and jury rooms for the court, the judges, other officers and employees of the court and juries in attendance upon the court, and provide maintenance and utilities for those courtrooms, offices and jury rooms. (b) Pay expenses of the court in the county other than those expenses required by law to be paid by the state.
+(a) Provide suitable and sufficient courtrooms, offices and jury rooms for the court, the judges, other officers and employees of the court and juries in attendance upon the court, and provide maintenance and utilities for those courtrooms, offices and jury rooms.
 
-(2) Except as provided in subsection
+(b) Pay expenses of the court in the county other than those expenses required by law to be paid by the state.
 
-(1) of this section, all supplies, materials, equipment and other property necessary for the operation of the circuit courts shall be provided by the state under ORS 1.187. [Formerly 1.165] 
+(2) Except as provided in subsection (1) of this section, all supplies, materials, equipment and other property necessary for the operation of the circuit courts shall be provided by the state under ORS 1.187. [Formerly 1.165]
 
 ## Provenance & change history
 

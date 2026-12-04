@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 21.700 — Interest on judgments for deferred fees and costs; satisfaction; 
 
 ## Full text
 
-21.700 Interest on judgments for deferred fees and costs; satisfaction; compromise prohibited.
-
-(1) Notwithstanding ORS 82.010, judgments resulting from the deferral of fees and court costs under the provisions of ORS 21.680 to 21.698 bear no interest.
+21.700 Interest on judgments for deferred fees and costs; satisfaction; compromise prohibited. (1) Notwithstanding ORS 82.010, judgments resulting from the deferral of fees and court costs under the provisions of ORS 21.680 to 21.698 bear no interest.
 
 (2) If a judge of a circuit or county court defers payment of any fees or court costs under the provisions of ORS 21.680 to 21.698, and the amount of those deferred fees or court costs is subsequently paid in full, the trial court administrator for the court shall note in the register or docket that the deferred fees and costs have been paid in full. Notation in the register or docket that deferred fees and costs have been paid in full constitutes a satisfaction of the judgment for those fees and costs.
 
@@ -58,7 +56,7 @@ ORS 21.700 — Interest on judgments for deferred fees and costs; satisfaction; 
 
 (4) Upon notation in the register or docket that deferred fees and costs have been paid in full, a certified copy of the notation may be filed with any circuit court or County Clerk Lien Record in which the judgment was filed under the provisions of ORS 21.680 to 21.698. Upon filing of the certified copy, the trial court administrator for the court, or the county clerk if the judgment was filed in the County Clerk Lien Record, shall cause the certified copy to be entered in the register or docket of the court or recorded in the County Clerk Lien Record.
 
-(5) Judgments resulting from the deferral of fees and court costs under the provisions of ORS 21.680 to 21.698 may not be compromised, settled or adjusted by a trial court administrator or the State Court Administrator. [Formerly 21.607] 
+(5) Judgments resulting from the deferral of fees and court costs under the provisions of ORS 21.680 to 21.698 may not be compromised, settled or adjusted by a trial court administrator or the State Court Administrator. [Formerly 21.607]
 
 ## Provenance & change history
 

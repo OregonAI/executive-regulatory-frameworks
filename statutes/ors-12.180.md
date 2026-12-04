@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 12.180 — Coexisting disabilities must all be removed. Chapter 12 (Limitati
 
 ## Full text
 
-12.180 Coexisting disabilities must all be removed. When two or more disabilities coexist at the time the right of action accrues, the limitation shall not attach until all are removed. 
+12.180 Coexisting disabilities must all be removed. When two or more disabilities coexist at the time the right of action accrues, the limitation shall not attach until all are removed.
 
 ## Provenance & change history
 

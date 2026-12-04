@@ -23,7 +23,7 @@ enacted: 2010
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 725A.058 — Dissemination of false, misleading or deceptive statement. Chap
 
 ## Full text
 
-725A.058 Dissemination of false, misleading or deceptive statement. A licensee or other person may not advertise, print, display, publish, distribute or broadcast or cause or permit to be advertised, printed, displayed, published, distributed or broadcast in any manner whatsoever a statement or representation that is false, misleading or deceptive with respect to a rate, term or condition for a payday loan or title loan. [2010 c.23 §18] 
+725A.058 Dissemination of false, misleading or deceptive statement. A licensee or other person may not advertise, print, display, publish, distribute or broadcast or cause or permit to be advertised, printed, displayed, published, distributed or broadcast in any manner whatsoever a statement or representation that is false, misleading or deceptive with respect to a rate, term or condition for a payday loan or title loan. [2010 c.23 §18]
 
 ## Provenance & change history
 

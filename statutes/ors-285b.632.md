@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,11 @@ ORS 285B.632 — Oregon Industrial Site Readiness Program Fund; sources; uses. C
 
 ## Full text
 
-285B.632 Oregon Industrial Site Readiness Program Fund; sources; uses. The Oregon Industrial Site Readiness Program Fund is established in the State Treasury, separate and distinct from the General Fund. The Oregon Industrial Site Readiness Program Fund consists of amounts deposited in the fund and other moneys transferred to the fund, including but not limited to moneys transferred by the Department of Revenue to the fund under ORS 285B.630. Amounts in the fund are continuously appropriated to the Oregon Business Development Department for the purposes of entering into tax reimbursement arrangements and making loans under ORS 285B.627 and paying the costs and expenses of the Oregon Business Development Department in connection with the implementation and administration of ORS 285B.625 to 285B.632. [2013 c.763 §5] Note: See note under 285B.625. OREGON INDUSTRIAL SITE READINESS ASSESSMENT PROGRAM 
+285B.632 Oregon Industrial Site Readiness Program Fund; sources; uses. The Oregon Industrial Site Readiness Program Fund is established in the State Treasury, separate and distinct from the General Fund. The Oregon Industrial Site Readiness Program Fund consists of amounts deposited in the fund and other moneys transferred to the fund, including but not limited to moneys transferred by the Department of Revenue to the fund under ORS 285B.630. Amounts in the fund are continuously appropriated to the Oregon Business Development Department for the purposes of entering into tax reimbursement arrangements and making loans under ORS 285B.627 and paying the costs and expenses of the Oregon Business Development Department in connection with the implementation and administration of ORS 285B.625 to 285B.632. [2013 c.763 §5]
+
+Note: See note under 285B.625.
+
+OREGON INDUSTRIAL SITE READINESS ASSESSMENT PROGRAM
 
 ## Provenance & change history
 

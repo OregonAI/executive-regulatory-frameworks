@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 55.150 — Court to which appeal is taken. Chapter 55 (Appeals), 2025 Editio
 
 ## Full text
 
-55.150 Court to which appeal is taken.
+55.150 Court to which appeal is taken. (1) If a justice court has become a court of record under ORS 51.025:
 
-(1) If a justice court has become a court of record under ORS 51.025: (a) An appeal in a proceeding involving a violation shall be taken to the Court of Appeals as provided in ORS 138.057. (b) An appeal in a proceeding involving a misdemeanor shall be taken to the Court of Appeals as provided in ORS 138.010 to 138.310 for appeals from a circuit court. (c) An appeal in a civil action shall be taken to the Court of Appeals as provided in ORS chapter 19 for appeals from a circuit court.
+(a) An appeal in a proceeding involving a violation shall be taken to the Court of Appeals as provided in ORS 138.057.
 
-(2) If a justice court has not become a court of record under ORS 51.025, an appeal from a proceeding involving a violation or misdemeanor or a civil action shall be taken to the circuit court of the county in which the justice court is located and in the manner provided in ORS 52.815, 52.820 and 55.160 to 55.335. [2025 c.268 §7] 
+(b) An appeal in a proceeding involving a misdemeanor shall be taken to the Court of Appeals as provided in ORS 138.010 to 138.310 for appeals from a circuit court.
+
+(c) An appeal in a civil action shall be taken to the Court of Appeals as provided in ORS chapter 19 for appeals from a circuit court.
+
+(2) If a justice court has not become a court of record under ORS 51.025, an appeal from a proceeding involving a violation or misdemeanor or a civil action shall be taken to the circuit court of the county in which the justice court is located and in the manner provided in ORS 52.815, 52.820 and 55.160 to 55.335. [2025 c.268 §7]
 
 ## Provenance & change history
 

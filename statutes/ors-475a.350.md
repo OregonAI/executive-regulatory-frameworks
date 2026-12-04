@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,25 @@ ORS 475A.350 — Client information form. Chapter 475A (Chapter 475A), 2025 Edit
 
 ## Full text
 
-475A.350 Client information form.
+475A.350 Client information form. (1) Before a client participates in an administration session:
 
-(1) Before a client participates in an administration session: (a) The client must complete and sign a client information form, in a form and manner prescribed by the Oregon Health Authority; and (b) A copy of the completed and signed client information form must be delivered to: (A) The psilocybin service center operator that operates the psilocybin service center at which the administration session is to be held; and (B) The psilocybin service facilitator that will supervise the administration session.
+(a) The client must complete and sign a client information form, in a form and manner prescribed by the Oregon Health Authority; and
 
-(2) The client information form: (a) Will solicit from the client such information as may be necessary: (A) To enable a psilocybin service center operator and a psilocybin service facilitator to determine whether the client should participate in an administration session, including information that may identify risk factors and contraindications; and (B) If so, to assist the psilocybin service center operator and the psilocybin service facilitator in meeting any public health and safety standards and industry best practices during the administration session; and (b) Will contain such health and safety warnings and other disclosures to the client as the authority may prescribe. [2021 c.1 §35] 
+(b) A copy of the completed and signed client information form must be delivered to:
+
+(A) The psilocybin service center operator that operates the psilocybin service center at which the administration session is to be held; and
+
+(B) The psilocybin service facilitator that will supervise the administration session.
+
+(2) The client information form:
+
+(a) Will solicit from the client such information as may be necessary:
+
+(A) To enable a psilocybin service center operator and a psilocybin service facilitator to determine whether the client should participate in an administration session, including information that may identify risk factors and contraindications; and
+
+(B) If so, to assist the psilocybin service center operator and the psilocybin service facilitator in meeting any public health and safety standards and industry best practices during the administration session; and
+
+(b) Will contain such health and safety warnings and other disclosures to the client as the authority may prescribe. [2021 c.1 §35]
 
 ## Provenance & change history
 

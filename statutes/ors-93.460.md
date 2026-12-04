@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 93.460 — Subpoena to compel witness to testify to execution of deed. Chapt
 
 ## Full text
 
-93.460 Subpoena to compel witness to testify to execution of deed. Upon the application of any grantee, or any person claiming under the grantee, verified by the oath of the applicant setting forth that the grantor is dead, out of the state, or refuses to acknowledge the deed, and that any witness to the conveyance residing in the county where the application is made refuses to appear and testify touching its execution and that the conveyance cannot be proven without the evidence of the witness, any officer authorized to take the acknowledgment or proof of conveyances may issue a subpoena requiring the witness to appear and testify before the officer touching the execution of the conveyance. [Amended by 1981 c.11 §2] 
+93.460 Subpoena to compel witness to testify to execution of deed. Upon the application of any grantee, or any person claiming under the grantee, verified by the oath of the applicant setting forth that the grantor is dead, out of the state, or refuses to acknowledge the deed, and that any witness to the conveyance residing in the county where the application is made refuses to appear and testify touching its execution and that the conveyance cannot be proven without the evidence of the witness, any officer authorized to take the acknowledgment or proof of conveyances may issue a subpoena requiring the witness to appear and testify before the officer touching the execution of the conveyance. [Amended by 1981 c.11 §2]
 
 ## Provenance & change history
 

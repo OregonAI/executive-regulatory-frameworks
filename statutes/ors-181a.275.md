@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,47 @@ ORS 181A.275 — Criminal Justice Information Standards Advisory Board; members;
 
 ## Full text
 
-181A.275 Criminal Justice Information Standards Advisory Board; members; expenses.
+181A.275 Criminal Justice Information Standards Advisory Board; members; expenses. (1) There is established a Criminal Justice Information Standards Advisory Board to advise the Department of State Police or the criminal justice agency that the State Chief Information Officer designates under ORS 181A.265 (1) about the department’s or the agency’s duties under ORS 181A.265. The board consists of the following members:
 
-(1) There is established a Criminal Justice Information Standards Advisory Board to advise the Department of State Police or the criminal justice agency that the State Chief Information Officer designates under ORS 181A.265
+(a) The State Court Administrator or the administrator’s designee;
 
-(1) about the department’s or the agency’s duties under ORS 181A.265. The board consists of the following members: (a) The State Court Administrator or the administrator’s designee; (b) The Director of the Department of Corrections or the director’s designee; (c) The Superintendent of State Police or the superintendent’s designee; (d) The executive director of the Oregon Criminal Justice Commission or the executive director’s designee; (e) The Director of Transportation or the director’s designee; (f) The chairperson of the State Board of Parole and Post-Prison Supervision or the chairperson’s designee; (g) The Director of the Department of Public Safety Standards and Training or the director’s designee; (h) A chief of police designated by the Oregon Association Chiefs of Police; (i) A sheriff designated by the Oregon State Sheriffs’ Association; (j) A jail manager designated by the Oregon Sheriff’s Jail Command Council; (k) A county juvenile department director designated by the Oregon Juvenile Department Directors’ Association; (L) A community corrections agency director designated by the Oregon Association of Community Corrections Directors; (m) A district attorney designated by the Oregon District Attorneys Association; (n) The State Chief Information Officer or the State Chief Information Officer’s designee; (o) The Director of the Oregon Youth Authority or the director’s designee; (p) The State Fish and Wildlife Director or the director’s designee; (q) The administrator of the Oregon Liquor and Cannabis Commission or the administrator’s designee; and (r) The Youth Development Director or the director’s designee.
+(b) The Director of the Department of Corrections or the director’s designee;
+
+(c) The Superintendent of State Police or the superintendent’s designee;
+
+(d) The executive director of the Oregon Criminal Justice Commission or the executive director’s designee;
+
+(e) The Director of Transportation or the director’s designee;
+
+(f) The chairperson of the State Board of Parole and Post-Prison Supervision or the chairperson’s designee;
+
+(g) The Director of the Department of Public Safety Standards and Training or the director’s designee;
+
+(h) A chief of police designated by the Oregon Association Chiefs of Police;
+
+(i) A sheriff designated by the Oregon State Sheriffs’ Association;
+
+(j) A jail manager designated by the Oregon Sheriff’s Jail Command Council;
+
+(k) A county juvenile department director designated by the Oregon Juvenile Department Directors’ Association;
+
+(L) A community corrections agency director designated by the Oregon Association of Community Corrections Directors;
+
+(m) A district attorney designated by the Oregon District Attorneys Association;
+
+(n) The State Chief Information Officer or the State Chief Information Officer’s designee;
+
+(o) The Director of the Oregon Youth Authority or the director’s designee;
+
+(p) The State Fish and Wildlife Director or the director’s designee;
+
+(q) The administrator of the Oregon Liquor and Cannabis Commission or the administrator’s designee; and
+
+(r) The Youth Development Director or the director’s designee.
 
 (2) The board shall meet at such times and places as the board deems necessary.
 
-(3) The members of the board are not entitled to compensation but are entitled to expenses as provided in ORS 292.495. [Formerly 181.725; 2021 c.351 §9] 
+(3) The members of the board are not entitled to compensation but are entitled to expenses as provided in ORS 292.495. [Formerly 181.725; 2021 c.351 §9]
 
 ## Provenance & change history
 

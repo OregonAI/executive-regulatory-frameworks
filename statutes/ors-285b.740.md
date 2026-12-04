@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -64,7 +64,7 @@ ORS 285B.740 — Legislative intent; delegation of loan program responsibilities
 
 (2) When entering into an agreement for the administration of the loan program by any nonprofit corporation or agency, the department may agree to waive any claims it may have against such corporation or agency for losses arising out of the normal course of business, as long as the corporation or agency does not act negligently or fraudulently in providing loans under ORS 285B.740 to 285B.758.
 
-(3) When entering into an agreement to have a nonprofit corporation or agency administer the loan program created by ORS 285B.740 to 285B.758, the department may pay loan origination and loan servicing fees to the corporation or agency. The amount of such fees may be determined in the agreement between the department and the administering corporation or agency. [1991 c.688 §12; 2007 c.804 §79; 2009 c.830 §130; 2014 c.3 §2; 2015 c.565 §17; 2023 c.497 §17] 
+(3) When entering into an agreement to have a nonprofit corporation or agency administer the loan program created by ORS 285B.740 to 285B.758, the department may pay loan origination and loan servicing fees to the corporation or agency. The amount of such fees may be determined in the agreement between the department and the administering corporation or agency. [1991 c.688 §12; 2007 c.804 §79; 2009 c.830 §130; 2014 c.3 §2; 2015 c.565 §17; 2023 c.497 §17]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 285A.240 — Legislative findings. Chapter 285A (Chapter 285A), 2025 Edition
 
 (2) These new cooperative arrangements are increasing the competitiveness of the participating countries and regions, thus increasing the economic benefits and the overall quality of life for the citizens of the individual countries and regions.
 
-(3) The Pacific Northwest states of Alaska, Idaho, Montana, Oregon and Washington and the Canadian provinces of Alberta and British Columbia are in a strategic position to act together, as a region, thus increasing the overall competitiveness of the individual states and provinces that will provide substantial economic benefits for all of their citizens. [Formerly 285.693] 
+(3) The Pacific Northwest states of Alaska, Idaho, Montana, Oregon and Washington and the Canadian provinces of Alberta and British Columbia are in a strategic position to act together, as a region, thus increasing the overall competitiveness of the individual states and provinces that will provide substantial economic benefits for all of their citizens. [Formerly 285.693]
 
 ## Provenance & change history
 

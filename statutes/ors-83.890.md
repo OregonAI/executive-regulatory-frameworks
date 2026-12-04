@@ -23,7 +23,7 @@ enacted: 1977
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 83.890 — Notice required in contract when seller intends to transfer contr
 
 ## Full text
 
-83.890 Notice required in contract when seller intends to transfer contract.
+83.890 Notice required in contract when seller intends to transfer contract. (1) If the seller intends to transfer the retail installment contract to a holder, who has agreed with the seller to collect payments directly from the retail buyer, the contract shall contain the following notice which shall be in at least 8-point type, or elite typewriter type, and be located on the same side of the page as the customer’s signature: ______________________________________________________________________________
 
-(1) If the seller intends to transfer the retail installment contract to a holder, who has agreed with the seller to collect payments directly from the retail buyer, the contract shall contain the following notice which shall be in at least 8-point type, or elite typewriter type, and be located on the same side of the page as the customer’s signature: ______________________________________________________________________________ NOTICE: The seller intends to sell this contract to (insert name and mailing address of holder) which, if it buys the contract, will become the owner of the contract and your creditor. After the sale of this contract, all questions concerning either terms of the contract or payments should be directed to the buyer of the contract at the address indicated above. ______________________________________________________________________________
+NOTICE: The seller intends to sell this contract to (insert name and mailing address of holder) which, if it buys the contract, will become the owner of the contract and your creditor. After the sale of this contract, all questions concerning either terms of the contract or payments should be directed to the buyer of the contract at the address indicated above. ______________________________________________________________________________
 
-(2) If the contract is transferred to a holder other than the one identified in the notice, or is retained by the seller, the seller shall cause notice in writing of the name and address of the actual holder to be delivered to the retail buyer within 10 days of the decision. [1977 c.274 §3] 
+(2) If the contract is transferred to a holder other than the one identified in the notice, or is retained by the seller, the seller shall cause notice in writing of the name and address of the actual holder to be delivered to the retail buyer within 10 days of the decision. [1977 c.274 §3]
 
 ## Provenance & change history
 

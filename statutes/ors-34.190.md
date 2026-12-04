@@ -23,7 +23,7 @@ enacted: 1979
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.190 — Other pleadings; construction and amendment of pleadings; motions
 
 ## Full text
 
-34.190 Other pleadings; construction and amendment of pleadings; motions; manner of trial. The pleadings in the proceeding by mandamus are those mentioned in ORS 34.170 and 34.180, and none other are allowed. They are to have the same effect and construction, and may be amended in the same manner, as pleadings in an action. Either party may move to strike out, or be allowed to plead over after motion; and the issues joined shall be tried, and the further proceedings thereon had in like manner and with like effect as in an action. [Amended by 1979 c.284 §72] 
+34.190 Other pleadings; construction and amendment of pleadings; motions; manner of trial. The pleadings in the proceeding by mandamus are those mentioned in ORS 34.170 and 34.180, and none other are allowed. They are to have the same effect and construction, and may be amended in the same manner, as pleadings in an action. Either party may move to strike out, or be allowed to plead over after motion; and the issues joined shall be tried, and the further proceedings thereon had in like manner and with like effect as in an action. [Amended by 1979 c.284 §72]
 
 ## Provenance & change history
 

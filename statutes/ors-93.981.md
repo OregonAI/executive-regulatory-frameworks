@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 93.981 — Effect of divorce or annulment on transfer on death deed. Chapter
 
 ## Full text
 
-93.981 Effect of divorce or annulment on transfer on death deed. Unless a transfer on death deed provided for under ORS 93.948 to 93.979 evidences a different intent of the transferor, the divorce or annulment of the marriage of the transferor after the recording of the transfer on death deed revokes all provisions in the transfer on death deed in favor of the former spouse of the transferor and the effect of the transfer on death deed is the same as though the former spouse did not survive the transferor. [2011 c.212 §19] Note: See note under 93.948. 
+93.981 Effect of divorce or annulment on transfer on death deed. Unless a transfer on death deed provided for under ORS 93.948 to 93.979 evidences a different intent of the transferor, the divorce or annulment of the marriage of the transferor after the recording of the transfer on death deed revokes all provisions in the transfer on death deed in favor of the former spouse of the transferor and the effect of the transfer on death deed is the same as though the former spouse did not survive the transferor. [2011 c.212 §19]
+
+Note: See note under 93.948.
 
 ## Provenance & change history
 

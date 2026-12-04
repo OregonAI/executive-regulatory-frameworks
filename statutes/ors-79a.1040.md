@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,21 @@ ORS 79A.1040 — UCC 9-104. Control of deposit account. Chapter 79A (Secured Tra
 
 ## Full text
 
-79A.1040 UCC 9-104. Control of deposit account.
+79A.1040 UCC 9-104. Control of deposit account. (1) A secured party has control of a deposit account if:
 
-(1) A secured party has control of a deposit account if: (a) The secured party is the bank with which the deposit account is maintained; (b) The debtor, secured party and bank have agreed in a signed record that the bank will comply with instructions originated by the secured party directing disposition of the funds in the deposit account without further consent by the debtor; (c) The secured party becomes the bank’s customer with respect to the deposit account; or (d) Another person, other than the debtor: (A) Has control of the deposit account and acknowledges that it has control on behalf of the secured party; or (B) Obtains control of the deposit account after having acknowledged that it will obtain control of the deposit account on behalf of the secured party.
+(a) The secured party is the bank with which the deposit account is maintained;
 
-(2) A secured party that has satisfied subsection
+(b) The debtor, secured party and bank have agreed in a signed record that the bank will comply with instructions originated by the secured party directing disposition of the funds in the deposit account without further consent by the debtor;
 
-(1) of this section has control, even if the debtor retains the right to direct the disposition of funds from the deposit account. [Formerly 79.0104] 
+(c) The secured party becomes the bank’s customer with respect to the deposit account; or
+
+(d) Another person, other than the debtor:
+
+(A) Has control of the deposit account and acknowledges that it has control on behalf of the secured party; or
+
+(B) Obtains control of the deposit account after having acknowledged that it will obtain control of the deposit account on behalf of the secured party.
+
+(2) A secured party that has satisfied subsection (1) of this section has control, even if the debtor retains the right to direct the disposition of funds from the deposit account. [Formerly 79.0104]
 
 ## Provenance & change history
 

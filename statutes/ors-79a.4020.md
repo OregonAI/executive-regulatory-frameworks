@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 79A.4020 — UCC 9-402. Secured party not obligated on contract of debtor or
 
 ## Full text
 
-79A.4020 UCC 9-402. Secured party not obligated on contract of debtor or in tort. The existence of a security interest, agricultural lien, or authority given to a debtor to dispose of or use collateral, without more, does not subject a secured party to liability in contract or tort for the debtor’s acts or omissions. [Formerly 79.0402] 
+79A.4020 UCC 9-402. Secured party not obligated on contract of debtor or in tort. The existence of a security interest, agricultural lien, or authority given to a debtor to dispose of or use collateral, without more, does not subject a secured party to liability in contract or tort for the debtor’s acts or omissions. [Formerly 79.0402]
 
 ## Provenance & change history
 

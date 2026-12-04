@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 657B.180 — Unlawful practices of employer. Chapter 657B (Family and Medica
 
 ## Full text
 
-657B.180 Unlawful practices of employer.
+657B.180 Unlawful practices of employer. (1) An employer may not willfully refuse or fail to pay a contribution to the Paid Family and Medical Leave Insurance Fund established under ORS 657B.430 or to furnish any report, audit or information duly required by the Director of the Employment Department under this chapter.
 
-(1) An employer may not willfully refuse or fail to pay a contribution to the Paid Family and Medical Leave Insurance Fund established under ORS 657B.430 or to furnish any report, audit or information duly required by the Director of the Employment Department under this chapter.
-
-(2) An employer may not make a deduction from the wages of an employee to pay any portion of the employer contributions due from the employer. [2019 c.700 §26] 
+(2) An employer may not make a deduction from the wages of an employee to pay any portion of the employer contributions due from the employer. [2019 c.700 §26]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,33 @@ ORS 73.0307 — Notice of breach of fiduciary duty. Chapter 73 (Negotiable Instr
 
 ## Full text
 
-73.0307 Notice of breach of fiduciary duty.
+73.0307 Notice of breach of fiduciary duty. (1) In this section:
 
-(1) In this section: (a) “Fiduciary” means an agent, trustee, partner, corporate officer, director or other representative owing a fiduciary duty with respect to an instrument. (b) “Represented person” means the principal, beneficiary, partnership, corporation or other person to whom the duty stated in paragraph (a) of this subsection is owed.
+(a) “Fiduciary” means an agent, trustee, partner, corporate officer, director or other representative owing a fiduciary duty with respect to an instrument.
 
-(2) If an instrument is taken from a fiduciary for payment or collection or for value, the taker has knowledge of the fiduciary status of the fiduciary, and the represented person makes a claim to the instrument or its proceeds on the basis that the transaction of the fiduciary is a breach of fiduciary duty, the following rules apply: (a) Notice of breach of fiduciary duty by the fiduciary is notice of the claim of the represented person. (b) In the case of an instrument payable to the represented person or the fiduciary as such, the taker has notice of the breach of fiduciary duty if the instrument is: (A) Taken in payment of or as security for a debt known by the taker to be the personal debt of the fiduciary; (B) Taken in a transaction known by the taker to be for the personal benefit of the fiduciary; or (C) Deposited to an account other than an account of the fiduciary, as such, or an account of the represented person. (c) If an instrument is issued by the represented person or the fiduciary as such, and made payable to the fiduciary personally, the taker does not have notice of the breach of fiduciary duty unless the taker knows of the breach of fiduciary duty. (d) If an instrument is issued by the represented person or the fiduciary as such, to the taker as payee, the taker has notice of the breach of fiduciary duty if the instrument is: (A) Taken in payment of or as security for a debt known by the taker to be the personal debt of the fiduciary; (B) Taken in a transaction known by the taker to be for the personal benefit of the fiduciary; or (C) Deposited to an account other than an account of the fiduciary, as such, or an account of the represented person. [1993 c.545 §36] 
+(b) “Represented person” means the principal, beneficiary, partnership, corporation or other person to whom the duty stated in paragraph (a) of this subsection is owed.
+
+(2) If an instrument is taken from a fiduciary for payment or collection or for value, the taker has knowledge of the fiduciary status of the fiduciary, and the represented person makes a claim to the instrument or its proceeds on the basis that the transaction of the fiduciary is a breach of fiduciary duty, the following rules apply:
+
+(a) Notice of breach of fiduciary duty by the fiduciary is notice of the claim of the represented person.
+
+(b) In the case of an instrument payable to the represented person or the fiduciary as such, the taker has notice of the breach of fiduciary duty if the instrument is:
+
+(A) Taken in payment of or as security for a debt known by the taker to be the personal debt of the fiduciary;
+
+(B) Taken in a transaction known by the taker to be for the personal benefit of the fiduciary; or
+
+(C) Deposited to an account other than an account of the fiduciary, as such, or an account of the represented person.
+
+(c) If an instrument is issued by the represented person or the fiduciary as such, and made payable to the fiduciary personally, the taker does not have notice of the breach of fiduciary duty unless the taker knows of the breach of fiduciary duty.
+
+(d) If an instrument is issued by the represented person or the fiduciary as such, to the taker as payee, the taker has notice of the breach of fiduciary duty if the instrument is:
+
+(A) Taken in payment of or as security for a debt known by the taker to be the personal debt of the fiduciary;
+
+(B) Taken in a transaction known by the taker to be for the personal benefit of the fiduciary; or
+
+(C) Deposited to an account other than an account of the fiduciary, as such, or an account of the represented person. [1993 c.545 §36]
 
 ## Provenance & change history
 

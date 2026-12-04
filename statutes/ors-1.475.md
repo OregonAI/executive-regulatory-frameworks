@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 1.475 — Procedure when process not obeyed. Chapter 1 (Courts and Judicial 
 
 ## Full text
 
-1.475 Procedure when process not obeyed.
-
-(1) Whenever a person summoned by the Commission on Judicial Fitness and Disability fails to appear to testify or fails to produce any books, papers, records or documents as required, or whenever any person so summoned refuses to answer any question pertinent to the subject under inquiry before the commission, or the masters appointed pursuant to ORS 1.420 or 1.425, the commission may apply to the circuit court for the county in which the failure occurred for an order to the person to attend and testify, or otherwise to comply with the demand or request of the commission or the masters.
+1.475 Procedure when process not obeyed. (1) Whenever a person summoned by the Commission on Judicial Fitness and Disability fails to appear to testify or fails to produce any books, papers, records or documents as required, or whenever any person so summoned refuses to answer any question pertinent to the subject under inquiry before the commission, or the masters appointed pursuant to ORS 1.420 or 1.425, the commission may apply to the circuit court for the county in which the failure occurred for an order to the person to attend and testify, or otherwise to comply with the demand or request of the commission or the masters.
 
 (2) The application to the court shall be by ex parte motion upon which the court shall make an order requiring the person against whom it is directed to comply with the demand or request of the commission within three days after service of the order, or within such further time as the court may grant, or to justify the failure within that time.
 
-(3) The order shall be served upon the person to whom it is directed in the manner required by this state for the service of process, which service is required to confer jurisdiction upon the court. Failure to obey an order issued by the court under this section is contempt of court. [1967 c.294 §13; 1987 c.520 §10] 
+(3) The order shall be served upon the person to whom it is directed in the manner required by this state for the service of process, which service is required to confer jurisdiction upon the court. Failure to obey an order issued by the court under this section is contempt of court. [1967 c.294 §13; 1987 c.520 §10]
 
 ## Provenance & change history
 

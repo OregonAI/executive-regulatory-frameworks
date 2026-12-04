@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 99.040 — Entry to reclaim not a trespass. Chapter 99 (Property Removed by 
 
 ## Full text
 
-99.040 Entry to reclaim not a trespass. It is not considered a trespass for any person to go upon the land of another for the purpose mentioned in ORS 99.010 to 99.030 if such person shall, if practicable, go upon such route as will do the least possible injury to the land. 
+99.040 Entry to reclaim not a trespass. It is not considered a trespass for any person to go upon the land of another for the purpose mentioned in ORS 99.010 to 99.030 if such person shall, if practicable, go upon such route as will do the least possible injury to the land.
 
 ## Provenance & change history
 

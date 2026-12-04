@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,15 @@ ORS 468A.797 — Standards for certified cost of qualifying replacement, repower
 
 ## Full text
 
-468A.797 Standards for certified cost of qualifying replacement, repower or retrofit; rules.
+468A.797 Standards for certified cost of qualifying replacement, repower or retrofit; rules. (1) The Environmental Quality Commission by rule shall establish standards related to the certified cost necessary to perform a qualifying replacement, repower or retrofit.
 
-(1) The Environmental Quality Commission by rule shall establish standards related to the certified cost necessary to perform a qualifying replacement, repower or retrofit.
+(2) For the purposes of subsection (1) of this section, certified cost:
 
-(2) For the purposes of subsection
+(a) May not exceed the incremental cost of labor and hardware that the Department of Environmental Quality finds necessary to perform a qualifying repower or retrofit;
 
-(1) of this section, certified cost: (a) May not exceed the incremental cost of labor and hardware that the Department of Environmental Quality finds necessary to perform a qualifying repower or retrofit; (b) Does not include the cost of any portion of a replacement, repower or retrofit undertaken to comply with any applicable local, state or federal pollution or emissions law or for ordinary maintenance, repair or replacement of a diesel engine; and (c) May not exceed the cost-effectiveness threshold. [2007 c.855 §7; 2007 c.855 §7a; 2017 c.742 §§3,4] 
+(b) Does not include the cost of any portion of a replacement, repower or retrofit undertaken to comply with any applicable local, state or federal pollution or emissions law or for ordinary maintenance, repair or replacement of a diesel engine; and
+
+(c) May not exceed the cost-effectiveness threshold. [2007 c.855 §7; 2007 c.855 §7a; 2017 c.742 §§3,4]
 
 ## Provenance & change history
 

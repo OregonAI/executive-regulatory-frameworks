@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,43 @@ ORS 431A.100 — Release of information from Oregon Trauma Registry. Chapter 431
 
 ## Full text
 
-431A.100 Release of information from Oregon Trauma Registry.
+431A.100 Release of information from Oregon Trauma Registry. (1) As used in this section, “individually identifiable information” means:
 
-(1) As used in this section, “individually identifiable information” means: (a) Individually identifiable health information as that term is defined in ORS 179.505; and (b) Information that could be used to identify a health care provider, nontransporting prehospital care provider, ambulance service medical transportation agency or health care facility.
+(a) Individually identifiable health information as that term is defined in ORS 179.505; and
 
-(2) Notwithstanding ORS 431A.090, individually identifiable information may be released from the Oregon Trauma Registry: (a) For use in executive session to conduct specific case reviews by: (A) The State Trauma Advisory Board or any area trauma advisory board; (B) The State Emergency Medical Service Committee; or (C) The Emergency Medical Services for Children Advisory Committee. (b) To the Oregon Health Authority for purposes related to the administration of public health programs, including: (A) The establishment of a registry of information related to brain injury trauma as described in ORS 431A.085 (6); and (B) The performance of epidemiological investigations of the causes of and risk factors associated with trauma injuries. (c) To an emergency medical services provider or a designated trauma center for purposes related to quality of service assurance and improvement, if the information is related to the treatment of an individual by the provider or center. (d) To the Department of Human Services for purposes related to enabling the department to plan for and provide services to individuals adversely affected by trauma injuries, if the department agrees to use the information only for the purposes described in this paragraph and to maintain the confidentiality of the information. (e) To a person conducting research if: (A) An institutional review board has approved the research in accordance with 45 C.F.R. part 46; and (B) The person agrees to maintain the confidentiality of the information. (f) To the designated official of an ambulance service or to a nontransporting prehospital care provider pursuant to ORS 682.056.
+(b) Information that could be used to identify a health care provider, nontransporting prehospital care provider, ambulance service medical transportation agency or health care facility.
 
-(3) The Oregon Health Authority may release only the minimum amount of individually identifiable information necessary to carry out the purposes for which the information is released under this section. [Formerly 431.635; 2017 c.229 §4] Note: 431A.100 is repealed January 1, 2027. See sections 43 and 44, chapter 32, Oregon Laws 2024. 
+(2) Notwithstanding ORS 431A.090, individually identifiable information may be released from the Oregon Trauma Registry:
+
+(a) For use in executive session to conduct specific case reviews by:
+
+(A) The State Trauma Advisory Board or any area trauma advisory board;
+
+(B) The State Emergency Medical Service Committee; or
+
+(C) The Emergency Medical Services for Children Advisory Committee.
+
+(b) To the Oregon Health Authority for purposes related to the administration of public health programs, including:
+
+(A) The establishment of a registry of information related to brain injury trauma as described in ORS 431A.085 (6); and
+
+(B) The performance of epidemiological investigations of the causes of and risk factors associated with trauma injuries.
+
+(c) To an emergency medical services provider or a designated trauma center for purposes related to quality of service assurance and improvement, if the information is related to the treatment of an individual by the provider or center.
+
+(d) To the Department of Human Services for purposes related to enabling the department to plan for and provide services to individuals adversely affected by trauma injuries, if the department agrees to use the information only for the purposes described in this paragraph and to maintain the confidentiality of the information.
+
+(e) To a person conducting research if:
+
+(A) An institutional review board has approved the research in accordance with 45 C.F.R. part 46; and
+
+(B) The person agrees to maintain the confidentiality of the information.
+
+(f) To the designated official of an ambulance service or to a nontransporting prehospital care provider pursuant to ORS 682.056.
+
+(3) The Oregon Health Authority may release only the minimum amount of individually identifiable information necessary to carry out the purposes for which the information is released under this section. [Formerly 431.635; 2017 c.229 §4]
+
+Note: 431A.100 is repealed January 1, 2027. See sections 43 and 44, chapter 32, Oregon Laws 2024.
 
 ## Provenance & change history
 

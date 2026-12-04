@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,21 @@ ORS 90.870 — Manner of giving notice; persons entitled to notice. Chapter 90 (
 
 ## Full text
 
-90.870 Manner of giving notice; persons entitled to notice.
+90.870 Manner of giving notice; persons entitled to notice. (1) A seller subject to ORS 90.865 must give notice by certified mail to the parties listed in subsection (2) of this section prior to the date the manufactured dwelling is delivered to the facility. The notice must be in writing and include:
 
-(1) A seller subject to ORS 90.865 must give notice by certified mail to the parties listed in subsection
+(a) A statement that a portion of the rent is being paid by the seller or out of the proceeds from financing; and
 
-(2) of this section prior to the date the manufactured dwelling is delivered to the facility. The notice must be in writing and include: (a) A statement that a portion of the rent is being paid by the seller or out of the proceeds from financing; and (b) The amount and duration of rent that is being paid by the seller or out of the proceeds from financing.
+(b) The amount and duration of rent that is being paid by the seller or out of the proceeds from financing.
 
-(2) A seller subject to ORS 90.865 must give notice under subsection
+(2) A seller subject to ORS 90.865 must give notice under subsection (1) of this section to:
 
-(1) of this section to: (a) The buyer; (b) The landlord; and (c) The secured party, if any, taking a purchase money security interest in the manufactured dwelling. [2001 c.112 §3] Note: See first note under 90.860. 
+(a) The buyer;
+
+(b) The landlord; and
+
+(c) The secured party, if any, taking a purchase money security interest in the manufactured dwelling. [2001 c.112 §3]
+
+Note: See first note under 90.860.
 
 ## Provenance & change history
 

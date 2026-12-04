@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 60.247 — Modification of quorum or voting requirements. Chapter 60 (Privat
 
 ## Full text
 
-60.247 Modification of quorum or voting requirements.
+60.247 Modification of quorum or voting requirements. (1) The articles of incorporation may provide for a lesser or greater quorum requirement for shareholders, or voting groups of shareholders, than is provided for by this chapter, but in no event shall a quorum for shareholders, or any voting group of shareholders, consist of less than one-third of the votes entitled to be cast on any matter by the shareholders, or voting group of shareholders. The articles of incorporation may provide for a greater voting requirement for shareholders, or voting groups of shareholders, than is provided for by this chapter.
 
-(1) The articles of incorporation may provide for a lesser or greater quorum requirement for shareholders, or voting groups of shareholders, than is provided for by this chapter, but in no event shall a quorum for shareholders, or any voting group of shareholders, consist of less than one-third of the votes entitled to be cast on any matter by the shareholders, or voting group of shareholders. The articles of incorporation may provide for a greater voting requirement for shareholders, or voting groups of shareholders, than is provided for by this chapter.
-
-(2) An amendment to the articles of incorporation that adds a greater quorum or voting requirement must meet the quorum requirement and be adopted by the vote and voting groups required to take action under the quorum and voting requirements then in effect. An amendment to the articles of incorporation that changes or deletes a greater quorum or voting requirement must meet the quorum requirement and be adopted by the vote and voting groups required to take action immediately prior to the change or deletion. [1987 c.52 §63; 1989 c.1040 §19] 
+(2) An amendment to the articles of incorporation that adds a greater quorum or voting requirement must meet the quorum requirement and be adopted by the vote and voting groups required to take action under the quorum and voting requirements then in effect. An amendment to the articles of incorporation that changes or deletes a greater quorum or voting requirement must meet the quorum requirement and be adopted by the vote and voting groups required to take action immediately prior to the change or deletion. [1987 c.52 §63; 1989 c.1040 §19]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,13 +52,15 @@ ORS 475C.616 — Authority to require preapproval of packaging. Chapter 475C (Ch
 
 ## Full text
 
-475C.616 Authority to require preapproval of packaging.
+475C.616 Authority to require preapproval of packaging. (1) As used in this section:
 
-(1) As used in this section: (a) “Licensee” has the meaning given that term in ORS 475C.009. (b) “Registrant” means a person registered under ORS 475C.770 to 475C.919.
+(a) “Licensee” has the meaning given that term in ORS 475C.009.
+
+(b) “Registrant” means a person registered under ORS 475C.770 to 475C.919.
 
 (2) The Oregon Liquor and Cannabis Commission may by rule require a licensee, and the Oregon Health Authority may by rule require a registrant, to submit packaging intended for a marijuana item for preapproval by the commission before the licensee or registrant may sell or transfer a marijuana item packaged in the packaging. The commission shall determine whether packaging submitted under this section complies with ORS 475C.612 and any rule adopted under ORS 475C.612.
 
-(3) The commission may impose a fee for submitting packaging for preapproval under this section that is reasonably calculated to not exceed the cost of administering this section. [Formerly 475B.620] 
+(3) The commission may impose a fee for submitting packaging for preapproval under this section that is reasonably calculated to not exceed the cost of administering this section. [Formerly 475B.620]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,7 @@ ORS 238A.180 — Normal retirement benefit. Chapter 238A (Chapter 238A), 2025 Ed
 
 ## Full text
 
-238A.180 Normal retirement benefit. Upon retiring on normal retirement date or thereafter, a member of the pension program who is vested shall be paid an annual pension for the life of the member, calculated as provided in ORS 238A.125. The annual pension provided for under this section shall be paid in equal monthly installments, payable as of the first day of each calendar month, beginning on the later of the member’s normal retirement date or the member’s effective date of retirement and ending on the first day of the month in which the member dies. [2003 c.733 §18] 
+238A.180 Normal retirement benefit. Upon retiring on normal retirement date or thereafter, a member of the pension program who is vested shall be paid an annual pension for the life of the member, calculated as provided in ORS 238A.125. The annual pension provided for under this section shall be paid in equal monthly installments, payable as of the first day of each calendar month, beginning on the later of the member’s normal retirement date or the member’s effective date of retirement and ending on the first day of the month in which the member dies. [2003 c.733 §18]
 
 ## Provenance & change history
 

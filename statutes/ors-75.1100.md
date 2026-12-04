@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 75.1100 — Warranties. Chapter 75 (Letters of Credit), 2025 Edition.
 
 ## Full text
 
-75.1100 Warranties.
+75.1100 Warranties. (1) If its presentation is honored, the beneficiary warrants:
 
-(1) If its presentation is honored, the beneficiary warrants: (a) To the issuer, any other person to whom presentation is made and to the applicant that there is no fraud or forgery of the kind described in ORS 75.1090 (1); and (b) To the applicant that the drawing does not violate any agreement between the applicant and beneficiary or any other agreement intended by them to be augmented by the letter of credit.
+(a) To the issuer, any other person to whom presentation is made and to the applicant that there is no fraud or forgery of the kind described in ORS 75.1090 (1); and
 
-(2) The warranties in subsection
+(b) To the applicant that the drawing does not violate any agreement between the applicant and beneficiary or any other agreement intended by them to be augmented by the letter of credit.
 
-(1) of this section are in addition to warranties arising under ORS chapters 73, 74, 77 and 78 because of the presentation or transfer of documents covered by ORS chapters 73, 74, 77 and 78. [1961 c.726 §75.1100; 1997 c.150 §13] 
+(2) The warranties in subsection (1) of this section are in addition to warranties arising under ORS chapters 73, 74, 77 and 78 because of the presentation or transfer of documents covered by ORS chapters 73, 74, 77 and 78. [1961 c.726 §75.1100; 1997 c.150 §13]
 
 ## Provenance & change history
 

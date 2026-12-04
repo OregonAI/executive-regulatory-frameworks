@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,15 +51,23 @@ ORS 285B.113 — Contracts with financial institutions to participate in program
 
 ## Full text
 
-285B.113 Contracts with financial institutions to participate in program; required contents; disclosure of information.
+285B.113 Contracts with financial institutions to participate in program; required contents; disclosure of information. (1) The Oregon Business Development Department may contract with any financial institution for the purpose of allowing the financial institution to participate in the capital access program established by ORS 285B.109 to 285B.119.
 
-(1) The Oregon Business Development Department may contract with any financial institution for the purpose of allowing the financial institution to participate in the capital access program established by ORS 285B.109 to 285B.119.
+(2) A contract between the department and a financial institution under this section shall provide:
 
-(2) A contract between the department and a financial institution under this section shall provide: (a) For the creation of a loss reserve account by the department for the benefit of the financial institution. (b) That the financial institution, qualified business and the department will deposit moneys to the credit of the institution’s loss reserve account when the financial institution makes a qualified loan to a qualified business. (c) That the department will pay moneys in the loss reserve account, not exceeding an amount equal to the total amount credited to the loss reserve account, to the financial institution to reimburse the institution for any financial loss incurred as a result of any qualified loan made under the capital access program established by ORS 285B.109 to 285B.119. (d) That the liability of the State of Oregon and the department to the financial institution under the contract is limited to the amount of money credited to the loss reserve account of the institution. (e) That the financial institution shall provide such information as the department may require, including financial information that is identifiable with, or identifiable from, the financial records of a particular customer who is the recipient of a qualified loan. (f) For such other terms as the department may require.
+(a) For the creation of a loss reserve account by the department for the benefit of the financial institution.
 
-(3) A financial institution is not subject to ORS 192.586
+(b) That the financial institution, qualified business and the department will deposit moneys to the credit of the institution’s loss reserve account when the financial institution makes a qualified loan to a qualified business.
 
-(1) when the financial institution provides information to the department as required by subsection (2)(e) of this section. [Formerly 285B.132] 
+(c) That the department will pay moneys in the loss reserve account, not exceeding an amount equal to the total amount credited to the loss reserve account, to the financial institution to reimburse the institution for any financial loss incurred as a result of any qualified loan made under the capital access program established by ORS 285B.109 to 285B.119.
+
+(d) That the liability of the State of Oregon and the department to the financial institution under the contract is limited to the amount of money credited to the loss reserve account of the institution.
+
+(e) That the financial institution shall provide such information as the department may require, including financial information that is identifiable with, or identifiable from, the financial records of a particular customer who is the recipient of a qualified loan.
+
+(f) For such other terms as the department may require.
+
+(3) A financial institution is not subject to ORS 192.586 (1) when the financial institution provides information to the department as required by subsection (2)(e) of this section. [Formerly 285B.132]
 
 ## Provenance & change history
 

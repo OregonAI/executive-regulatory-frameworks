@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,9 @@ ORS 743B.283 — Submission of methodology used to determine insurer’s allowab
 
 (2) For approval, a written explanation of the method used by the insurer to determine the allowable charge, that is in plain language and that must be provided upon request to enrollees directly, or, in the case of group coverage, to the employer or other policyholder for distribution to enrollees; and
 
-(3) Information prescribed by the director as necessary to assess the effect of the disclosure requirements in ORS 743B.281 and 743B.282 on the individual and group health insurance markets. [Formerly 743.878] Note: See note under 743B.275. 
+(3) Information prescribed by the director as necessary to assess the effect of the disclosure requirements in ORS 743B.281 and 743B.282 on the individual and group health insurance markets. [Formerly 743.878]
+
+Note: See note under 743B.275.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 60.581 — Failure to take action. Chapter 60 (Private Corporations), 2025 E
 
 ## Full text
 
-60.581 Failure to take action.
+60.581 Failure to take action. (1) If the corporation does not take the proposed action within 60 days after the date set for demanding payment and depositing share certificates, the corporation shall return the deposited certificates and release the transfer restrictions imposed on uncertificated shares.
 
-(1) If the corporation does not take the proposed action within 60 days after the date set for demanding payment and depositing share certificates, the corporation shall return the deposited certificates and release the transfer restrictions imposed on uncertificated shares.
-
-(2) If after returning deposited certificates and releasing transfer restrictions, the corporation takes the proposed action, it must send a new dissenters’ notice under ORS 60.567 and repeat the payment demand procedure. [1987 c.52 §133] 
+(2) If after returning deposited certificates and releasing transfer restrictions, the corporation takes the proposed action, it must send a new dissenters’ notice under ORS 60.567 and repeat the payment demand procedure. [1987 c.52 §133]
 
 ## Provenance & change history
 

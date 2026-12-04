@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 419B.025 — Immunity of person making report in good faith. Chapter 419B (C
 
 ## Full text
 
-419B.025 Immunity of person making report in good faith. Anyone participating in good faith in the making of a report of child abuse and who has reasonable grounds for the making thereof shall have immunity from any liability, civil or criminal, that might otherwise be incurred or imposed with respect to the making or content of such report. Any such participant shall have the same immunity with respect to participating in any judicial proceeding resulting from such report. [1993 c.546 §17] 
+419B.025 Immunity of person making report in good faith. Anyone participating in good faith in the making of a report of child abuse and who has reasonable grounds for the making thereof shall have immunity from any liability, civil or criminal, that might otherwise be incurred or imposed with respect to the making or content of such report. Any such participant shall have the same immunity with respect to participating in any judicial proceeding resulting from such report. [1993 c.546 §17]
 
 ## Provenance & change history
 

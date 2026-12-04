@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,11 +51,23 @@ ORS 468A.590 — Duties of State Department of Agriculture. Chapter 468A (Chapte
 
 468A.590 Duties of State Department of Agriculture. Pursuant to the memorandum of understanding established under ORS 468A.585, the State Department of Agriculture:
 
-(1) Shall: (a) Conduct the smoke management program established by rule by the Environmental Quality Commission as it pertains to open field burning, propane flaming and stack or pile burning. (b) Aid fire districts and permit agents in carrying out their responsibilities for administering field sanitization programs. (c) Subject to available funding, conduct a program for the research and development of alternatives to field burning.
+(1) Shall:
 
-(2) May: (a) Enter into contracts with public and private agencies to carry out the purposes set forth in subsection
+(a) Conduct the smoke management program established by rule by the Environmental Quality Commission as it pertains to open field burning, propane flaming and stack or pile burning.
 
-(1) of this section; (b) Obtain patents in the name of the State of Oregon and assign such rights therein as the State Department of Agriculture considers appropriate; (c) Employ personnel to carry out the duties assigned to it; and (d) Sell and dispose of all surplus property of the State Department of Agriculture related to smoke management, including but not limited to straw-based products produced or manufactured by the State Department of Agriculture. [1991 c.920 §9; 2001 c.70 §3] 
+(b) Aid fire districts and permit agents in carrying out their responsibilities for administering field sanitization programs.
+
+(c) Subject to available funding, conduct a program for the research and development of alternatives to field burning.
+
+(2) May:
+
+(a) Enter into contracts with public and private agencies to carry out the purposes set forth in subsection (1) of this section;
+
+(b) Obtain patents in the name of the State of Oregon and assign such rights therein as the State Department of Agriculture considers appropriate;
+
+(c) Employ personnel to carry out the duties assigned to it; and
+
+(d) Sell and dispose of all surplus property of the State Department of Agriculture related to smoke management, including but not limited to straw-based products produced or manufactured by the State Department of Agriculture. [1991 c.920 §9; 2001 c.70 §3]
 
 ## Provenance & change history
 

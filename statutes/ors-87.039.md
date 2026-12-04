@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 87.039 — Notice of filing claim of lien; effect of failure to give notice.
 
 ## Full text
 
-87.039 Notice of filing claim of lien; effect of failure to give notice.
+87.039 Notice of filing claim of lien; effect of failure to give notice. (1) A person filing a claim of lien pursuant to ORS 87.035 shall mail to the owner and to the mortgagee a notice in writing that the claim has been filed. A copy of the claim of lien shall be attached to the notice. The notice shall be mailed not later than 20 days after the date of filing. Notice mailed to the owner who received the notice of right to a lien as provided by ORS 87.021 shall be deemed in compliance with the requirement of this subsection, unless the person giving notice has actual knowledge of changed ownership. Notice mailed by any person to the mortgagee who received the notice required under ORS 87.025 shall be deemed in compliance with this subsection unless the person giving the notice has actual knowledge of a change of mortgagee.
 
-(1) A person filing a claim of lien pursuant to ORS 87.035 shall mail to the owner and to the mortgagee a notice in writing that the claim has been filed. A copy of the claim of lien shall be attached to the notice. The notice shall be mailed not later than 20 days after the date of filing. Notice mailed to the owner who received the notice of right to a lien as provided by ORS 87.021 shall be deemed in compliance with the requirement of this subsection, unless the person giving notice has actual knowledge of changed ownership. Notice mailed by any person to the mortgagee who received the notice required under ORS 87.025 shall be deemed in compliance with this subsection unless the person giving the notice has actual knowledge of a change of mortgagee.
-
-(2) No costs, disbursements or attorney fees otherwise allowable as provided by ORS 87.060 shall be allowed to any party failing to comply with subsection
-
-(1) of this section. [1975 c.466 §14; 1983 c.674 §4; 1985 c.513 §3; 1987 c.662 §7] 
+(2) No costs, disbursements or attorney fees otherwise allowable as provided by ORS 87.060 shall be allowed to any party failing to comply with subsection (1) of this section. [1975 c.466 §14; 1983 c.674 §4; 1985 c.513 §3; 1987 c.662 §7]
 
 ## Provenance & change history
 

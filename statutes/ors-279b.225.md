@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 279B.225 — Condition concerning salvaging, recycling, composting or mulchi
 
 ## Full text
 
-279B.225 Condition concerning salvaging, recycling, composting or mulching yard waste material. Every public contract for lawn and landscape maintenance shall contain a condition requiring the contractor to salvage, recycle, compost or mulch yard waste material at an approved site, if feasible and cost-effective. [2003 c.794 §76b] 
+279B.225 Condition concerning salvaging, recycling, composting or mulching yard waste material. Every public contract for lawn and landscape maintenance shall contain a condition requiring the contractor to salvage, recycle, compost or mulch yard waste material at an approved site, if feasible and cost-effective. [2003 c.794 §76b]
 
 ## Provenance & change history
 

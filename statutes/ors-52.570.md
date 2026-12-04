@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 52.570 — Right to jury trial. Chapter 52 (Civil Actions; Small Claims), 20
 
 ## Full text
 
-52.570 Right to jury trial. When a cause is at issue upon a question of fact, if either party then demands a jury trial and deposits with the justice such trial fee as is required to be paid in advance by ORS 52.420 and 52.430, the issue must be tried by a jury and not the justice; but otherwise it must be tried by the justice. 
+52.570 Right to jury trial. When a cause is at issue upon a question of fact, if either party then demands a jury trial and deposits with the justice such trial fee as is required to be paid in advance by ORS 52.420 and 52.430, the issue must be tried by a jury and not the justice; but otherwise it must be tried by the justice.
 
 ## Provenance & change history
 

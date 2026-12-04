@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 285B.584 — Powers of authority. Chapter 285B (Chapter 285B), 2025 Edition.
 
 (2) Enter into and perform such contracts and agreements with municipalities as the authority may consider proper and feasible for or concerning the planning, construction, installation, lease or other acquisition, and the financing of water projects; and
 
-(3) Enter into covenants for the benefit of bond owners regarding the use and expenditure of moneys in the Water Fund. [Formerly 285.958; 2007 c.783 §109; 2009 c.830 §126] 
+(3) Enter into covenants for the benefit of bond owners regarding the use and expenditure of moneys in the Water Fund. [Formerly 285.958; 2007 c.783 §109; 2009 c.830 §126]
 
 ## Provenance & change history
 

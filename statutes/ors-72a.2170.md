@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 72A.2170 — Identification. Chapter 72A (Leases), 2025 Edition.
 
 (2) When the goods are shipped, marked or otherwise designated by the lessor as goods to which the lease contract refers, if the lease contract is for a lease of goods that are not existing and identified; or
 
-(3) When the young are conceived, if the lease contract is for a lease of unborn young of animals. [1989 c.676 §26] 
+(3) When the young are conceived, if the lease contract is for a lease of unborn young of animals. [1989 c.676 §26]
 
 ## Provenance & change history
 

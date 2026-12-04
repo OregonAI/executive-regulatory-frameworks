@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 72.7070 — “Person in the position of a seller”. Chapter 72 (Sales), 20
 
 ## Full text
 
-72.7070 “Person in the position of a seller.”
+72.7070 “Person in the position of a seller.” (1) A “person in the position of a seller” includes as against a principal an agent who has paid or become responsible for the price of goods on behalf of the principal or anyone who otherwise holds a security interest or other right in goods similar to that of a seller.
 
-(1) A “person in the position of a seller” includes as against a principal an agent who has paid or become responsible for the price of goods on behalf of the principal or anyone who otherwise holds a security interest or other right in goods similar to that of a seller.
-
-(2) A person in the position of a seller may as provided in ORS 72.7050 withhold or stop delivery and resell as provided in ORS 72.7060 and recover incidental damages as provided in ORS 72.7100. [1961 c.726 §72.7070] 
+(2) A person in the position of a seller may as provided in ORS 72.7050 withhold or stop delivery and resell as provided in ORS 72.7060 and recover incidental damages as provided in ORS 72.7100. [1961 c.726 §72.7070]
 
 ## Provenance & change history
 

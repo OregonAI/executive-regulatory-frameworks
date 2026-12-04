@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,15 @@ ORS 87.872 — Lien for mold created or work performed with mold. Chapter 87 (St
 
 ## Full text
 
-87.872 Lien for mold created or work performed with mold.
+87.872 Lien for mold created or work performed with mold. (1) If a molder does not retain title to a mold that the molder fabricated, molded, cast or made for a customer or if a molder performs manufacturing, assembly or fabrication work using a mold furnished by a customer, the molder shall have a lien on a mold that is retained by the molder. The amount of the lien shall be equal to the balance due to the molder from the customer for any manufacturing, assembly or fabrication work, including the value of materials. The molder may retain possession of the mold until the amount is paid.
 
-(1) If a molder does not retain title to a mold that the molder fabricated, molded, cast or made for a customer or if a molder performs manufacturing, assembly or fabrication work using a mold furnished by a customer, the molder shall have a lien on a mold that is retained by the molder. The amount of the lien shall be equal to the balance due to the molder from the customer for any manufacturing, assembly or fabrication work, including the value of materials. The molder may retain possession of the mold until the amount is paid.
+(2) The molder shall serve notice of the lien to the customer by registered mail with return receipt requested to the last known address of the customer or by personal service. The notice of the lien shall:
 
-(2) The molder shall serve notice of the lien to the customer by registered mail with return receipt requested to the last known address of the customer or by personal service. The notice of the lien shall: (a) State that a lien is claimed for the amount described in subsection
+(a) State that a lien is claimed for the amount described in subsection (1) of this section for manufacturing, assembly or fabrication work performed for the customer; and
 
-(1) of this section for manufacturing, assembly or fabrication work performed for the customer; and (b) Demand payment of the amount within 60 days after service.
+(b) Demand payment of the amount within 60 days after service.
 
-(3) If the molder is not paid the amount due within 60 days after receipt of the notice of lien by the customer and the molder complies with ORS 87.876, the molder may sell the mold at a public sale. [2001 c.863 §3] 
+(3) If the molder is not paid the amount due within 60 days after receipt of the notice of lien by the customer and the molder complies with ORS 87.876, the molder may sell the mold at a public sale. [2001 c.863 §3]
 
 ## Provenance & change history
 

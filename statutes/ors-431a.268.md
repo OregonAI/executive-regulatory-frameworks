@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 431A.268 — Exemption from requirement to remove or substitute chemicals. C
 
 ## Full text
 
-431A.268 Exemption from requirement to remove or substitute chemicals. Manufacturers of children’s products with annual worldwide gross sales of less than $5 million, as reported on the most recent tax return filed by the manufacturer before the notice required under ORS 431A.258, are exempt from the requirements of ORS 431A.258, 431A.260, 431A.263 and 431A.265. [2015 c.786 §8] 
+431A.268 Exemption from requirement to remove or substitute chemicals. Manufacturers of children’s products with annual worldwide gross sales of less than $5 million, as reported on the most recent tax return filed by the manufacturer before the notice required under ORS 431A.258, are exempt from the requirements of ORS 431A.258, 431A.260, 431A.263 and 431A.265. [2015 c.786 §8]
 
 ## Provenance & change history
 

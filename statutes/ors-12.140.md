@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 12.140 — Actions not otherwise provided for. Chapter 12 (Limitations of Ac
 
 ## Full text
 
-12.140 Actions not otherwise provided for. An action for any cause not otherwise provided for shall be commenced within 10 years. 
+12.140 Actions not otherwise provided for. An action for any cause not otherwise provided for shall be commenced within 10 years.
 
 ## Provenance & change history
 

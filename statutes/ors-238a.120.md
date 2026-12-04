@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,9 @@ ORS 238A.120 — Withdrawal from pension program by vested inactive member. Chap
 
 (1) The person may reestablish membership in the pension program only for the purpose of service performed after the person is reemployed; and
 
-(2) Any service performed before the withdrawal may not be credited toward the period of service required by ORS 238A.100 or 238A.115 or toward the accrual of retirement credit under ORS 238A.140, 238A.150 or 238A.155. [2003 c.733 §8; 2005 c.152 §2; 2007 c.52 §2; 2019 c.355 §5; 2021 c.135 §4] (Computation of Benefit) 
+(2) Any service performed before the withdrawal may not be credited toward the period of service required by ORS 238A.100 or 238A.115 or toward the accrual of retirement credit under ORS 238A.140, 238A.150 or 238A.155. [2003 c.733 §8; 2005 c.152 §2; 2007 c.52 §2; 2019 c.355 §5; 2021 c.135 §4]
+
+(Computation of Benefit)
 
 ## Provenance & change history
 

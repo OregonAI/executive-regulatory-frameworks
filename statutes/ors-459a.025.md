@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,15 +51,33 @@ ORS 459A.025 — Adoption of rules regarding waste disposal and recycling. Chapt
 
 ## Full text
 
-459A.025 Adoption of rules regarding waste disposal and recycling.
+459A.025 Adoption of rules regarding waste disposal and recycling. (1) According to the requirements of ORS chapter 183, the Environmental Quality Commission shall adopt rules and guidelines necessary to carry out the provisions of ORS 459.005, 459.015, 459.035, 459.250, 459.992 (1) and (2), 459.995 and 459A.005 to 459A.665, including but not limited to:
 
-(1) According to the requirements of ORS chapter 183, the Environmental Quality Commission shall adopt rules and guidelines necessary to carry out the provisions of ORS 459.005, 459.015, 459.035, 459.250, 459.992
+(a) Acceptable alternative methods for providing the opportunity to recycle;
 
-(1) and (2), 459.995 and 459A.005 to 459A.665, including but not limited to: (a) Acceptable alternative methods for providing the opportunity to recycle; (b) Education, promotion and notice requirements, which requirements may be different for disposal sites and collection systems; (c) Identification of the wastesheds within the state; (d) Guidelines for local government units and other persons responsible for implementing the provisions of ORS 459.005, 459.015, 459.035, 459.250, 459.992
+(b) Education, promotion and notice requirements, which requirements may be different for disposal sites and collection systems;
 
-(1) and (2), 459.995 and 459A.005 to 459A.665; and (e) Standards for the joint submission of the recycling reports required under ORS 459A.050 (1).
+(c) Identification of the wastesheds within the state;
 
-(2) In adopting rules or guidelines under this section, the commission shall consider: (a) The policy stated in ORS 459.015. (b) Systems and techniques available for recycling, including but not limited to existing recycling programs. (c) Availability of markets for recyclable material. (d) Costs of collecting, storing, transporting and marketing recyclable material. (e) Avoided costs of disposal. (f) Density and characteristics of the population to be served. (g) Composition and quantity of solid waste generated and potential recyclable material found in each wasteshed. [Formerly 459.170; 1993 c.560 §77; 1995 c.79 §275; 1997 c.552 §12; 2015 c.662 §3; 2021 c.681 §53] 
+(d) Guidelines for local government units and other persons responsible for implementing the provisions of ORS 459.005, 459.015, 459.035, 459.250, 459.992 (1) and (2), 459.995 and 459A.005 to 459A.665; and
+
+(e) Standards for the joint submission of the recycling reports required under ORS 459A.050 (1).
+
+(2) In adopting rules or guidelines under this section, the commission shall consider:
+
+(a) The policy stated in ORS 459.015.
+
+(b) Systems and techniques available for recycling, including but not limited to existing recycling programs.
+
+(c) Availability of markets for recyclable material.
+
+(d) Costs of collecting, storing, transporting and marketing recyclable material.
+
+(e) Avoided costs of disposal.
+
+(f) Density and characteristics of the population to be served.
+
+(g) Composition and quantity of solid waste generated and potential recyclable material found in each wasteshed. [Formerly 459.170; 1993 c.560 §77; 1995 c.79 §275; 1997 c.552 §12; 2015 c.662 §3; 2021 c.681 §53]
 
 ## Provenance & change history
 

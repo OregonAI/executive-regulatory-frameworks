@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 74.1080 — Time of receipt of items. Chapter 74 (Bank Deposits and Collecti
 
 ## Full text
 
-74.1080 Time of receipt of items.
+74.1080 Time of receipt of items. (1) For the purpose of allowing time to process items, prove balances and make the necessary entries on its books to determine its position for a day, a bank may fix an afternoon hour of 2 p.m. or later as a cutoff hour for the handling of money and items and the making of entries on its books.
 
-(1) For the purpose of allowing time to process items, prove balances and make the necessary entries on its books to determine its position for a day, a bank may fix an afternoon hour of 2 p.m. or later as a cutoff hour for the handling of money and items and the making of entries on its books.
-
-(2) An item or deposit of money received on any day after a cutoff hour so fixed or after the close of the banking day may be treated as being received at the opening of the next banking day. [1961 c.726 §74.1080; 1993 c.545 §79] 
+(2) An item or deposit of money received on any day after a cutoff hour so fixed or after the close of the banking day may be treated as being received at the opening of the next banking day. [1961 c.726 §74.1080; 1993 c.545 §79]
 
 ## Provenance & change history
 

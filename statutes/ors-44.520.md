@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 44.520 — Limitation on compellable testimony from media persons; search of
 
 ## Full text
 
-44.520 Limitation on compellable testimony from media persons; search of media persons’ papers, effects or work premises prohibited; exception.
+44.520 Limitation on compellable testimony from media persons; search of media persons’ papers, effects or work premises prohibited; exception. (1) No person connected with, employed by or engaged in any medium of communication to the public shall be required by a legislative, executive or judicial officer or body, or any other authority having power to compel testimony or the production of evidence, to disclose, by subpoena or otherwise:
 
-(1) No person connected with, employed by or engaged in any medium of communication to the public shall be required by a legislative, executive or judicial officer or body, or any other authority having power to compel testimony or the production of evidence, to disclose, by subpoena or otherwise: (a) The source of any published or unpublished information obtained by the person in the course of gathering, receiving or processing information for any medium of communication to the public; or (b) Any unpublished information obtained or prepared by the person in the course of gathering, receiving or processing information for any medium of communication to the public.
+(a) The source of any published or unpublished information obtained by the person in the course of gathering, receiving or processing information for any medium of communication to the public; or
 
-(2) No papers, effects or work premises of a person connected with, employed by or engaged in any medium of communication to the public shall be subject to a search by a legislative, executive or judicial officer or body, or any other authority having power to compel the production of evidence, by search warrant or otherwise. The provisions of this subsection, however, shall not apply where probable cause exists to believe that the person has committed, is committing or is about to commit a crime. [1973 c.22 §3; 1979 c.820 §1] 
+(b) Any unpublished information obtained or prepared by the person in the course of gathering, receiving or processing information for any medium of communication to the public.
+
+(2) No papers, effects or work premises of a person connected with, employed by or engaged in any medium of communication to the public shall be subject to a search by a legislative, executive or judicial officer or body, or any other authority having power to compel the production of evidence, by search warrant or otherwise. The provisions of this subsection, however, shall not apply where probable cause exists to believe that the person has committed, is committing or is about to commit a crime. [1973 c.22 §3; 1979 c.820 §1]
 
 ## Provenance & change history
 

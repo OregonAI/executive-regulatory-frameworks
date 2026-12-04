@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,9 @@ ORS 459A.555 — Definitions for ORS 459A.552 to 459A.599. Chapter 459A (Chapter
 
 (4) “Person” means any individual, private or public corporation, partnership, cooperative association, estate, municipality, political or jurisdictional subdivision or governmental agency or instrumentality.
 
-(5) “Used oil” means a petroleum-based oil which through use, storage or handling has become unsuitable for its original purpose due to the presence of impurities or loss of original properties. [Formerly 468.850] Note: See note under 459A.552. 
+(5) “Used oil” means a petroleum-based oil which through use, storage or handling has become unsuitable for its original purpose due to the presence of impurities or loss of original properties. [Formerly 468.850]
+
+Note: See note under 459A.552.
 
 ## Provenance & change history
 

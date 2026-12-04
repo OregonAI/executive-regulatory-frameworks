@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,11 @@ ORS 459A.822 — Definitions for ORS 459A.820 to 459A.855. Chapter 459A (Chapter
 
 ## Full text
 
-459A.822 Definitions for ORS 459A.820 to 459A.855. As used in ORS 459A.820 to 459A.855: (1)(a) “Architectural paint” means interior and exterior architectural coatings sold in containers of five gallons or less. (b) “Architectural paint” does not mean industrial, original equipment or specialty coatings.
+459A.822 Definitions for ORS 459A.820 to 459A.855. As used in ORS 459A.820 to 459A.855:
+
+(1)(a) “Architectural paint” means interior and exterior architectural coatings sold in containers of five gallons or less.
+
+(b) “Architectural paint” does not mean industrial, original equipment or specialty coatings.
 
 (2) “Architectural paint stewardship assessment” means the amount added to the purchase price of architectural paint sold in this state to cover the cost of collecting, transporting and processing the post-consumer architectural paint managed through a statewide architectural paint stewardship program.
 
@@ -58,13 +62,27 @@ ORS 459A.822 — Definitions for ORS 459A.820 to 459A.855. Chapter 459A (Chapter
 
 (5) “Energy recovery” means recovery in which all or a part of the solid waste materials of architectural paint are processed to use the heat content or other forms of energy from the solid waste materials.
 
-(6) “Environmentally sound management practices” means policies and practices that are to be implemented by a stewardship organization, or by contractors working for a stewardship organization, to ensure compliance with all applicable laws related to the collection, storage, transportation, reuse, recycling and disposal of post-consumer architectural paint and that address: (a) Adequate record keeping; (b) The tracking and documentation of the fate of post-consumer architectural paint within this state and outside this state; and (c) Adequate environmental liability coverage for professional services and for the operations of contractors working for a stewardship organization. (7)(a) “Permanent collection site” means a collection site for post-consumer architectural paint at a fixed location with regular hours of operation. (b) “Permanent collection site” does not mean collection events.
+(6) “Environmentally sound management practices” means policies and practices that are to be implemented by a stewardship organization, or by contractors working for a stewardship organization, to ensure compliance with all applicable laws related to the collection, storage, transportation, reuse, recycling and disposal of post-consumer architectural paint and that address:
+
+(a) Adequate record keeping;
+
+(b) The tracking and documentation of the fate of post-consumer architectural paint within this state and outside this state; and
+
+(c) Adequate environmental liability coverage for professional services and for the operations of contractors working for a stewardship organization.
+
+(7)(a) “Permanent collection site” means a collection site for post-consumer architectural paint at a fixed location with regular hours of operation.
+
+(b) “Permanent collection site” does not mean collection events.
 
 (8) “Post-consumer architectural paint” means architectural paint not used and no longer wanted by its purchaser.
 
 (9) “Premium service” means the curbside collection of post-consumer architectural paint by local governments as defined in ORS 174.116, a collection service franchise holder under ORS 459A.085 or any person authorized by a local government to provide collection service as defined in ORS 459.005 (3), which is included in rates for the curbside collection paid by the customers.
 
-(10) “Producer” means a person that manufactures architectural paint that is sold or offered for sale in this state. (11)(a) “Recycling” means any process by which discarded products, components and by-products are transformed into new usable or marketable materials in a manner in which the products may lose their original composition. (b) “Recycling” does not include energy recovery or energy generation by means of combusting discarded products, components and by-products with or without other waste products from post-consumer architectural paint.
+(10) “Producer” means a person that manufactures architectural paint that is sold or offered for sale in this state.
+
+(11)(a) “Recycling” means any process by which discarded products, components and by-products are transformed into new usable or marketable materials in a manner in which the products may lose their original composition.
+
+(b) “Recycling” does not include energy recovery or energy generation by means of combusting discarded products, components and by-products with or without other waste products from post-consumer architectural paint.
 
 (12) “Recycling rate” means the percentage of the total amount of latex post-consumer architectural paint collected by a stewardship organization in a calendar year that is recycled during the same calendar year.
 
@@ -74,7 +92,9 @@ ORS 459A.822 — Definitions for ORS 459A.820 to 459A.855. Chapter 459A (Chapter
 
 (15) “Sell” or “sale” means any transfer of title for consideration, including remote sales conducted through sales outlets, catalogs or the Internet or through any other similar electronic means.
 
-(16) “Stewardship organization” means a corporation, nonprofit organization or other legal entity created by a producer or group of producers to implement an architectural paint stewardship program as described in ORS 459A.820 to 459A.855. [2009 c.777 §2; 2013 c.677 §1] Note: See note under 459A.820. 
+(16) “Stewardship organization” means a corporation, nonprofit organization or other legal entity created by a producer or group of producers to implement an architectural paint stewardship program as described in ORS 459A.820 to 459A.855. [2009 c.777 §2; 2013 c.677 §1]
+
+Note: See note under 459A.820.
 
 ## Provenance & change history
 

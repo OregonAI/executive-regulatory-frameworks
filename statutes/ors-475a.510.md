@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475A.510 — Authority to issue subpoenas. Chapter 475A (Chapter 475A), 2025
 
 ## Full text
 
-475A.510 Authority to issue subpoenas. For purposes of ORS 475A.210 to 475A.722, the provisions of ORS 183.440 apply to subpoenas issued by the Oregon Health Authority and to subpoenas issued by an authorized agent of the authority. [2021 c.1 §74] 
+475A.510 Authority to issue subpoenas. For purposes of ORS 475A.210 to 475A.722, the provisions of ORS 183.440 apply to subpoenas issued by the Oregon Health Authority and to subpoenas issued by an authorized agent of the authority. [2021 c.1 §74]
 
 ## Provenance & change history
 

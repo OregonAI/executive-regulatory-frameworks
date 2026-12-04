@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,15 +49,13 @@ ORS 36.283 — Confidentiality of mediation communications and agreement. Chapte
 
 ## Full text
 
-36.283 Confidentiality of mediation communications and agreement.
-
-(1) A mediation described in ORS 36.280
-
-(1) is subject to ORS 36.220.
+36.283 Confidentiality of mediation communications and agreement. (1) A mediation described in ORS 36.280 (1) is subject to ORS 36.220.
 
 (2) Except as provided under ORS 36.220 to 36.238, if the parties to a mediation described in ORS 36.280 have agreed in writing that all or part of the mediation communications or all or part of the terms of a mediation agreement are confidential, a cause of action exists against a party that discloses the confidential communications or terms for damages resulting from the disclosure.
 
-(3) ORS 36.280 does not require a party to a mediation proceeding to disclose confidential business information or to disclose other confidential information that may be adverse to the legal interests of the party. [2015 c.630 §2] Note: See second note under 36.280. 
+(3) ORS 36.280 does not require a party to a mediation proceeding to disclose confidential business information or to disclose other confidential information that may be adverse to the legal interests of the party. [2015 c.630 §2]
+
+Note: See second note under 36.280.
 
 ## Provenance & change history
 

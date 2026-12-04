@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,17 +49,19 @@ ORS 238A.220 — Employer contributions. Chapter 238A (Chapter 238A), 2025 Editi
 
 ## Full text
 
-238A.220 Employer contributions.
+238A.220 Employer contributions. (1) A participating public employer shall make employer contributions to the Public Employees Retirement Board at intervals designated by the board in the amounts determined by the board under ORS 238.225. All participating public employers shall be considered to be a single employer for the purposes of the employer contributions under ORS 238.225 that are required for funding the pension program established under ORS 238A.025.
 
-(1) A participating public employer shall make employer contributions to the Public Employees Retirement Board at intervals designated by the board in the amounts determined by the board under ORS 238.225. All participating public employers shall be considered to be a single employer for the purposes of the employer contributions under ORS 238.225 that are required for funding the pension program established under ORS 238A.025.
+(2) For the purpose of the actuarial computation required under ORS 238.225, the board shall separately establish the liability of participating public employers for police officers and firefighters under the pension program and shall require that public employers that employ police officers and firefighters who are members of the pension program make contributions for those employees based on the liability established under this subsection. [2003 c.733 §24; 2005 c.808 §17]
 
-(2) For the purpose of the actuarial computation required under ORS 238.225, the board shall separately establish the liability of participating public employers for police officers and firefighters under the pension program and shall require that public employers that employ police officers and firefighters who are members of the pension program make contributions for those employees based on the liability established under this subsection. [2003 c.733 §24; 2005 c.808 §17] Note: The amendments to 238A.220 by section 6, chapter 101, Oregon Laws 2024, become operative January 1, 2030. See section 18, chapter 101, Oregon Laws 2024. The text that is operative on and after January 1, 2030, is set forth for the user’s convenience. 238A.220.
+Note: The amendments to 238A.220 by section 6, chapter 101, Oregon Laws 2024, become operative January 1, 2030. See section 18, chapter 101, Oregon Laws 2024. The text that is operative on and after January 1, 2030, is set forth for the user’s convenience.
 
-(1) A participating public employer shall make employer contributions to the Public Employees Retirement Board at intervals designated by the board in the amounts determined by the board under ORS 238.225. All participating public employers shall be considered to be a single employer for the purposes of the employer contributions under ORS 238.225 that are required for funding the pension program established under ORS 238A.025.
+238A.220. (1) A participating public employer shall make employer contributions to the Public Employees Retirement Board at intervals designated by the board in the amounts determined by the board under ORS 238.225. All participating public employers shall be considered to be a single employer for the purposes of the employer contributions under ORS 238.225 that are required for funding the pension program established under ORS 238A.025.
 
 (2) For the purpose of the actuarial computation required under ORS 238.225, the board shall separately establish the liability of participating public employers for police officers and firefighters under the pension program and shall require that public employers that employ police officers and firefighters who are members of the pension program make contributions for those employees based on the liability established under this subsection.
 
-(3) For the purpose of the actuarial computation required under ORS 238.225, the board shall separately establish the liability of participating public employers for members in hazardous positions under the pension program and shall require that public employers that employ members in hazardous positions who are members of the pension program make contributions for those employees based on the liability established under this subsection. (Death Benefit) 
+(3) For the purpose of the actuarial computation required under ORS 238.225, the board shall separately establish the liability of participating public employers for members in hazardous positions under the pension program and shall require that public employers that employ members in hazardous positions who are members of the pension program make contributions for those employees based on the liability established under this subsection.
+
+(Death Benefit)
 
 ## Provenance & change history
 

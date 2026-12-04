@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -62,7 +62,9 @@ ORS 475A.450 — Confidentiality of client communications, information; exceptio
 
 (5) Responding to an inquiry by the Oregon Health Authority made during the course of an investigation into the conduct of the psilocybin service center operator, the psilocybin service facilitator or the employee under ORS 475A.210 to 475A.722; or
 
-(6) Reporting to the authority the data described in ORS 475A.372. [2021 c.1 §56; 2023 c.150 §4] Note: As originally enacted by the people, the leadline to ORS 475A.450 read “Confidentiality of information and communications by clients; exceptions.” The leadline was changed by editorial action. 
+(6) Reporting to the authority the data described in ORS 475A.372. [2021 c.1 §56; 2023 c.150 §4]
+
+Note: As originally enacted by the people, the leadline to ORS 475A.450 read “Confidentiality of information and communications by clients; exceptions.” The leadline was changed by editorial action.
 
 ## Provenance & change history
 

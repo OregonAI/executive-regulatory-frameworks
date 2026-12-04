@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 475C.886 — Exceptions to exemption from criminal liability. Chapter 475C (
 
 (2) Engages in the medical use of marijuana in a public place, as defined in ORS 161.015, in public view or in a correctional facility, as defined in ORS 162.135 (2), or a youth correction facility, as defined in ORS 162.135 (6); or
 
-(3) Delivers marijuana to any individual who the person knows is not in possession of a registry identification card or to any individual or entity that the person knows has not been designated to receive marijuana or assigned a possessory interest in marijuana by an individual in possession of a registry identification card. [Formerly 475B.910] 
+(3) Delivers marijuana to any individual who the person knows is not in possession of a registry identification card or to any individual or entity that the person knows has not been designated to receive marijuana or assigned a possessory interest in marijuana by an individual in possession of a registry identification card. [Formerly 475B.910]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 94.657 — Rules of order. Chapter 94 (Real Property Development), 2025 Edit
 
 ## Full text
 
-94.657 Rules of order.
-
-(1) Unless other rules of order are required by the declaration or bylaws or by a resolution of the association or its board of directors, meetings of the association and the board of directors shall be conducted according to the latest edition of Robert’s Rules of Order published by the Robert’s Rules Association.
+94.657 Rules of order. (1) Unless other rules of order are required by the declaration or bylaws or by a resolution of the association or its board of directors, meetings of the association and the board of directors shall be conducted according to the latest edition of Robert’s Rules of Order published by the Robert’s Rules Association.
 
 (2) A decision of the association or the board of directors may not be challenged because the appropriate rules of order were not used unless a person entitled to be heard was denied the right to be heard and raised an objection at the meeting in which the right to be heard was denied.
 
-(3) A decision of the association and the board of directors is deemed valid without regard to procedural errors related to the rules of order one year after the decision is made unless the error appears on the face of a written instrument memorializing the decision. [2001 c.756 §4; 2009 c.641 §10] 
+(3) A decision of the association and the board of directors is deemed valid without regard to procedural errors related to the rules of order one year after the decision is made unless the error appears on the face of a written instrument memorializing the decision. [2001 c.756 §4; 2009 c.641 §10]
 
 ## Provenance & change history
 

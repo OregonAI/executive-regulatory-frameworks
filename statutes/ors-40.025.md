@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,17 @@ ORS 40.025 — Rule 103. Rulings on evidence. Chapter 40 (Evidence Code), 2025 E
 
 ## Full text
 
-40.025 Rule 103. Rulings on evidence.
+40.025 Rule 103. Rulings on evidence. (1) Evidential error is not presumed to be prejudicial. Error may not be predicated upon a ruling which admits or excludes evidence unless a substantial right of the party is affected, and:
 
-(1) Evidential error is not presumed to be prejudicial. Error may not be predicated upon a ruling which admits or excludes evidence unless a substantial right of the party is affected, and: (a) In case the ruling is one admitting evidence, a timely objection or motion to strike appears of record, stating the specific ground of objection, if the specific ground was not apparent from the context; or (b) In case the ruling is one excluding evidence, the substance of the evidence was made known to the court by offer or was apparent from the context within which questions were asked.
+(a) In case the ruling is one admitting evidence, a timely objection or motion to strike appears of record, stating the specific ground of objection, if the specific ground was not apparent from the context; or
+
+(b) In case the ruling is one excluding evidence, the substance of the evidence was made known to the court by offer or was apparent from the context within which questions were asked.
 
 (2) The court may add any other or further statement which shows the character of the evidence, the form in which it was offered, the objection made and the ruling thereon. It may direct the making of an offer in question and answer form.
 
 (3) In jury cases, proceedings shall be conducted, to the extent practicable, so as to prevent inadmissible evidence from being suggested to the jury by any means, such as making statements or offers of proof or asking questions in the hearing of the jury.
 
-(4) Nothing in this rule precludes taking notice of plain errors affecting substantial rights although they were not brought to the attention of the court. [1981 c.892 §4] 
+(4) Nothing in this rule precludes taking notice of plain errors affecting substantial rights although they were not brought to the attention of the court. [1981 c.892 §4]
 
 ## Provenance & change history
 

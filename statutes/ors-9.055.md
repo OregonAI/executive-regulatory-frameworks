@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.055 — Chief executive officer. Chapter 9 (Oregon State Bar; Attorneys; L
 
 ## Full text
 
-9.055 Chief executive officer. The board of governors shall appoint a chief executive officer of the Oregon State Bar. The chief executive officer is the chief administrative employee of the bar. The chief executive officer may, but need not, be a licensee of the bar. The chief executive officer serves at the board’s discretion and shall perform such duties as the board prescribes. [2017 c.94 §2; 2025 c.32 §8] 
+9.055 Chief executive officer. The board of governors shall appoint a chief executive officer of the Oregon State Bar. The chief executive officer is the chief administrative employee of the bar. The chief executive officer may, but need not, be a licensee of the bar. The chief executive officer serves at the board’s discretion and shall perform such duties as the board prescribes. [2017 c.94 §2; 2025 c.32 §8]
 
 ## Provenance & change history
 

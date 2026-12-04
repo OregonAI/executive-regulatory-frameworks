@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,9 +49,7 @@ ORS 475A.295 — Psilocybin product manufacturers; endorsements; rules. Chapter 
 
 ## Full text
 
-475A.295 Psilocybin product manufacturers; endorsements; rules.
-
-(1) The Oregon Health Authority shall adopt rules that designate different types of manufacturing activities. A psilocybin product manufacturer may only engage in a type of manufacturing activity if the psilocybin product manufacturer has received an endorsement from the authority for that type of manufacturing activity.
+475A.295 Psilocybin product manufacturers; endorsements; rules. (1) The Oregon Health Authority shall adopt rules that designate different types of manufacturing activities. A psilocybin product manufacturer may only engage in a type of manufacturing activity if the psilocybin product manufacturer has received an endorsement from the authority for that type of manufacturing activity.
 
 (2) An applicant must request an endorsement upon submission of an initial application but may also request an endorsement at any time following licensure.
 
@@ -59,7 +57,9 @@ ORS 475A.295 — Psilocybin product manufacturers; endorsements; rules. Chapter 
 
 (4) A psilocybin product manufacturer licensee may hold multiple endorsements.
 
-(5) The authority may deny a psilocybin product manufacturer’s request for an endorsement or revoke an existing endorsement if the psilocybin product manufacturer cannot or does not meet the requirements for the endorsement that is requested. If the authority denies or revokes approval the psilocybin product manufacturer has a right to a hearing under the procedures of ORS chapter 183. [2021 c.1 §24] Note: As originally enacted by the people, the leadline to ORS 475A.295 read “Psilocybin product manufacturers; endorsements.” The leadline was changed by editorial action. 
+(5) The authority may deny a psilocybin product manufacturer’s request for an endorsement or revoke an existing endorsement if the psilocybin product manufacturer cannot or does not meet the requirements for the endorsement that is requested. If the authority denies or revokes approval the psilocybin product manufacturer has a right to a hearing under the procedures of ORS chapter 183. [2021 c.1 §24]
+
+Note: As originally enacted by the people, the leadline to ORS 475A.295 read “Psilocybin product manufacturers; endorsements.” The leadline was changed by editorial action.
 
 ## Provenance & change history
 

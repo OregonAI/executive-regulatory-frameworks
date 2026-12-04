@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,13 @@ ORS 646A.142 — Rental vehicle collision damage waiver notice. Chapter 646A (Ch
 
 ## Full text
 
-646A.142 Rental vehicle collision damage waiver notice.
+646A.142 Rental vehicle collision damage waiver notice. (1) Every auto rental company doing business in the State of Oregon that offers collision damage waivers shall post a sign approved by the Department of Consumer and Business Services which states “OUR CONTRACTS OFFER OPTIONAL COLLISION DAMAGE WAIVERS AT AN ADDITIONAL COST.”
 
-(1) Every auto rental company doing business in the State of Oregon that offers collision damage waivers shall post a sign approved by the Department of Consumer and Business Services which states “OUR CONTRACTS OFFER OPTIONAL COLLISION DAMAGE WAIVERS AT AN ADDITIONAL COST.” (2)(a) No rental company shall sell or offer to sell to a renter a collision damage waiver as part of a rental agreement unless the renter is provided the following written notice in at least 10-point type: ______________________________________________________________________________ NOTICE: Our contracts offer, for an additional charge, a collision damage waiver to cover your responsibility for damage to the vehicle. Before deciding whether or not to purchase the collision damage waiver, you may wish to determine whether your own vehicle insurance affords you coverage for damage to the rental vehicle and the amount of the deductible under your own insurance coverage. The purchase of this collision damage waiver is not mandatory and may be waived. ______________________________________________________________________________ (b) The notice required by this subsection shall either appear at the top of the rental agreement or shall be on a separate piece of paper attached to the top of the agreement. [Formerly 646.859]
+(2)(a) No rental company shall sell or offer to sell to a renter a collision damage waiver as part of a rental agreement unless the renter is provided the following written notice in at least 10-point type: ______________________________________________________________________________ NOTICE: Our contracts offer, for an additional charge, a collision damage waiver to cover your responsibility for damage to the vehicle. Before deciding whether or not to purchase the collision damage waiver, you may wish to determine whether your own vehicle insurance affords you coverage for damage to the rental vehicle and the amount of the deductible under your own insurance coverage. The purchase of this collision damage waiver is not mandatory and may be waived.
+
+______________________________________________________________________________
+
+(b) The notice required by this subsection shall either appear at the top of the rental agreement or shall be on a separate piece of paper attached to the top of the agreement. [Formerly 646.859]
 
 ## Provenance & change history
 

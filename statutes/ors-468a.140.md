@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,9 @@ ORS 468A.140 — Assumption, retention and transfer of control over classes of a
 
 ## Full text
 
-468A.140 Assumption, retention and transfer of control over classes of air contamination sources.
+468A.140 Assumption, retention and transfer of control over classes of air contamination sources. (1) The Environmental Quality Commission may assume and retain control over any class of air contamination source if it finds that such control is beyond the reasonable capabilities of the regional authorities because of the complexity or magnitude of the source.
 
-(1) The Environmental Quality Commission may assume and retain control over any class of air contamination source if it finds that such control is beyond the reasonable capabilities of the regional authorities because of the complexity or magnitude of the source.
-
-(2) If the commission does assume or retain control over any class of air contamination source under subsection
-
-(1) of this section, a regional authority may petition for the restoration or transfer of such control. If the commission finds that the reason for its assumption or retention is no longer valid, it may restore or transfer control over the class of air contaminants to the regional authority. [Formerly 449.910 and then 468.540] 
+(2) If the commission does assume or retain control over any class of air contamination source under subsection (1) of this section, a regional authority may petition for the restoration or transfer of such control. If the commission finds that the reason for its assumption or retention is no longer valid, it may restore or transfer control over the class of air contaminants to the regional authority. [Formerly 449.910 and then 468.540]
 
 ## Provenance & change history
 

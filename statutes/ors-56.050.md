@@ -23,7 +23,7 @@ enacted: 1953
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 56.050 — Copies of records as evidence. Chapter 56 (Duties of Secretary of
 
 ## Full text
 
-56.050 Copies of records as evidence. Copies of all records and papers of the Office of the Secretary of State, certified by the Secretary of State, shall be received in evidence in all cases equally and with like effect as the original. [Amended by 1953 c.549 §138; 1957 c.227 §1; 1963 c.580 §14; 1985 c.351 §1; 1985 c.728 §1; 1993 c.66 §5; 1999 c.652 §5] 
+56.050 Copies of records as evidence. Copies of all records and papers of the Office of the Secretary of State, certified by the Secretary of State, shall be received in evidence in all cases equally and with like effect as the original. [Amended by 1953 c.549 §138; 1957 c.227 §1; 1963 c.580 §14; 1985 c.351 §1; 1985 c.728 §1; 1993 c.66 §5; 1999 c.652 §5]
 
 ## Provenance & change history
 

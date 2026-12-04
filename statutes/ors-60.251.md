@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 60.251 — Voting for directors. Chapter 60 (Private Corporations), 2025 Edi
 
 ## Full text
 
-60.251 Voting for directors.
-
-(1) Unless otherwise provided in the articles of incorporation, directors are elected by a plurality of the votes cast by the shares entitled to vote in the election at a meeting at which a quorum is present.
+60.251 Voting for directors. (1) Unless otherwise provided in the articles of incorporation, directors are elected by a plurality of the votes cast by the shares entitled to vote in the election at a meeting at which a quorum is present.
 
 (2) Shareholders do not have a right to cumulate their votes for directors unless the articles of incorporation so provide.
 
-(3) A statement included in the articles of incorporation that “all shareholders are entitled to cumulate their votes for directors,” “a designated voting group of shareholders are entitled to cumulate their votes for director” or words of similar import means that the shareholders designated are entitled to multiply the number of votes they are entitled to cast by the number of directors for whom they are entitled to vote and cast the product for a single candidate or distribute the product among two or more candidates. [1987 c.52 §64; 1993 c.403 §3] (Voting Trusts and Agreements) 
+(3) A statement included in the articles of incorporation that “all shareholders are entitled to cumulate their votes for directors,” “a designated voting group of shareholders are entitled to cumulate their votes for director” or words of similar import means that the shareholders designated are entitled to multiply the number of votes they are entitled to cast by the number of directors for whom they are entitled to vote and cast the product for a single candidate or distribute the product among two or more candidates. [1987 c.52 §64; 1993 c.403 §3]
+
+(Voting Trusts and Agreements)
 
 ## Provenance & change history
 

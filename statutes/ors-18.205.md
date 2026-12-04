@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,17 @@ ORS 18.205 — Assignment of judgment. Chapter 18 (Judgments), 2025 Edition.
 
 ## Full text
 
-18.205 Assignment of judgment.
+18.205 Assignment of judgment. (1) A judgment creditor may assign all or part of the creditor’s rights under a judgment. An assignment of judgment document must be signed by the judgment creditor, by the judgment creditor’s agent or by an attorney who represents the judgment creditor. Signature by the judgment creditor’s agent is not subject to the requirement of ORS 9.320 that a party that is not a natural person appear by an attorney in all cases. The signature must be acknowledged by a notary public. The document may be:
 
-(1) A judgment creditor may assign all or part of the creditor’s rights under a judgment. An assignment of judgment document must be signed by the judgment creditor, by the judgment creditor’s agent or by an attorney who represents the judgment creditor. Signature by the judgment creditor’s agent is not subject to the requirement of ORS 9.320 that a party that is not a natural person appear by an attorney in all cases. The signature must be acknowledged by a notary public. The document may be: (a) Filed with the court administrator for the court in which the judgment was entered, and upon such filing shall be entered in the register and in the judgment lien record; or (b) Recorded in any County Clerk Lien Record in which the judgment was recorded under ORS 18.152.
+(a) Filed with the court administrator for the court in which the judgment was entered, and upon such filing shall be entered in the register and in the judgment lien record; or
+
+(b) Recorded in any County Clerk Lien Record in which the judgment was recorded under ORS 18.152.
 
 (2) Upon filing or recording under this section, an assignment of judgment document operates to assign the judgment creditor’s rights under the judgment to the extent reflected in the document.
 
-(3) If this or another state is assigned or subrogated to the support rights of a person under ORS 412.024, 418.032 or 419B.406 or similar statutes of another state, an assignment of judgment document bearing the signature of the Administrator of the Division of Child Support of the Department of Justice or the authorized representative of the administrator may be filed or recorded in the same manner as an assignment of judgment document under subsection
+(3) If this or another state is assigned or subrogated to the support rights of a person under ORS 412.024, 418.032 or 419B.406 or similar statutes of another state, an assignment of judgment document bearing the signature of the Administrator of the Division of Child Support of the Department of Justice or the authorized representative of the administrator may be filed or recorded in the same manner as an assignment of judgment document under subsection (1) of this section and shall have the same effect as an assignment of judgment document signed by the judgment creditor.
 
-(1) of this section and shall have the same effect as an assignment of judgment document signed by the judgment creditor.
-
-(4) This section does not apply to justice courts, municipal courts or county courts performing judicial functions. [2003 c.576 §24; 2007 c.339 §7; 2011 c.226 §1; 2015 c.7 §2; 2021 c.597 §39] 
+(4) This section does not apply to justice courts, municipal courts or county courts performing judicial functions. [2003 c.576 §24; 2007 c.339 §7; 2011 c.226 §1; 2015 c.7 §2; 2021 c.597 §39]
 
 ## Provenance & change history
 

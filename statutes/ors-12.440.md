@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 12.440 — Application of statutes and rules governing conflict of laws. Cha
 
 ## Full text
 
-12.440 Application of statutes and rules governing conflict of laws. If the statute of limitations of another state applies to the assertion of a claim in this state, the other state’s relevant statutes and other rules of law governing tolling and accrual apply in computing the limitation period, but its statutes and other rules of law governing conflict of laws do not apply. [1987 c.536 §3] Note: See note under 12.410. 
+12.440 Application of statutes and rules governing conflict of laws. If the statute of limitations of another state applies to the assertion of a claim in this state, the other state’s relevant statutes and other rules of law governing tolling and accrual apply in computing the limitation period, but its statutes and other rules of law governing conflict of laws do not apply. [1987 c.536 §3]
+
+Note: See note under 12.410.
 
 ## Provenance & change history
 

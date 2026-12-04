@@ -23,7 +23,7 @@ enacted: 2010
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 725A.086 — Limitation of personal liability. Chapter 725A (Short-Term Loan
 
 ## Full text
 
-725A.086 Limitation of personal liability. A person is not personally liable for an act the person does or fails to do in good faith and in compliance with a rule or order the Director of the Department of Consumer and Business Services adopted or issued under ORS 725A.010 to 725A.092 and 725A.990, even if the director amends or rescinds the rule or order or a judicial or other authority determines that the rule or order is invalid. [2010 c.23 §25] (Miscellaneous) 
+725A.086 Limitation of personal liability. A person is not personally liable for an act the person does or fails to do in good faith and in compliance with a rule or order the Director of the Department of Consumer and Business Services adopted or issued under ORS 725A.010 to 725A.092 and 725A.990, even if the director amends or rescinds the rule or order or a judicial or other authority determines that the rule or order is invalid. [2010 c.23 §25]
+
+(Miscellaneous)
 
 ## Provenance & change history
 

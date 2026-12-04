@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,23 +48,17 @@ ORS 659A.314 — Discrimination for service as appointed member of state board o
 
 ## Full text
 
-659A.314 Discrimination for service as appointed member of state board or commission; requiring employee to use accrued leave prohibited; remedy for violation.
-
-(1) As used in this section, “state board or commission” means a state board or commission referred to in ORS 292.495.
+659A.314 Discrimination for service as appointed member of state board or commission; requiring employee to use accrued leave prohibited; remedy for violation. (1) As used in this section, “state board or commission” means a state board or commission referred to in ORS 292.495.
 
 (2) It is an unlawful employment practice if an employer discharges, threatens to discharge, intimidates or coerces any employee by reason of the employee’s service or scheduled service as an appointed member of a state board or commission.
 
-(3) Subject to subsection
+(3) Subject to subsection (4) of this section, an employer may not require that an employee use vacation leave, sick leave or annual leave for time spent by the employee in service as an appointed member of a state board or commission, and the employer shall allow the employee to take leave without pay for time spent by the employee in service as an appointed member of the state board or commission.
 
-(4) of this section, an employer may not require that an employee use vacation leave, sick leave or annual leave for time spent by the employee in service as an appointed member of a state board or commission, and the employer shall allow the employee to take leave without pay for time spent by the employee in service as an appointed member of the state board or commission.
-
-(4) The protections provided under subsection
-
-(3) of this section apply to an employee who has provided the employer with at least 21 days’ advance notice of any time the employee needs to spend in service as an appointed member of a state board or commission.
+(4) The protections provided under subsection (3) of this section apply to an employee who has provided the employer with at least 21 days’ advance notice of any time the employee needs to spend in service as an appointed member of a state board or commission.
 
 (5) This section may not be construed to alter or affect an employer’s policies or agreements with employees concerning employees’ wages during times when an employee serves or is scheduled to serve as an appointed member of a state board or commission.
 
-(6) An employee who alleges a violation of this section may file a complaint with the Commissioner of the Bureau of Labor and Industries in the manner provided by ORS 659A.820. [2023 c.331 §2] 
+(6) An employee who alleges a violation of this section may file a complaint with the Commissioner of the Bureau of Labor and Industries in the manner provided by ORS 659A.820. [2023 c.331 §2]
 
 ## Provenance & change history
 

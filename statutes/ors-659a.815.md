@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,19 @@ ORS 659A.815 — Advisory agencies and intergroup-relations councils. Chapter 65
 
 ## Full text
 
-659A.815 Advisory agencies and intergroup-relations councils.
+659A.815 Advisory agencies and intergroup-relations councils. (1) The Commissioner of the Bureau of Labor and Industries shall create such advisory agencies and intergroup-relations councils as the commissioner believes necessary to aid in effectuating the purposes of this chapter. The commissioner may empower advisory agencies and councils:
 
-(1) The Commissioner of the Bureau of Labor and Industries shall create such advisory agencies and intergroup-relations councils as the commissioner believes necessary to aid in effectuating the purposes of this chapter. The commissioner may empower advisory agencies and councils: (a) To study the problems of discrimination in all or specific fields of human relationships or in specific instances of discrimination because of race, color, religion, sex, sexual orientation, gender identity, national origin, marital status, age, disability, familial status or source of income. (b) To foster, through community effort or otherwise, goodwill, cooperation and conciliation among the groups and elements of the population of the state. (c) To make recommendations to the commissioner for the development of policies and procedures in general and in specific instances, and for programs of formal and informal education.
+(a) To study the problems of discrimination in all or specific fields of human relationships or in specific instances of discrimination because of race, color, religion, sex, sexual orientation, gender identity, national origin, marital status, age, disability, familial status or source of income.
+
+(b) To foster, through community effort or otherwise, goodwill, cooperation and conciliation among the groups and elements of the population of the state.
+
+(c) To make recommendations to the commissioner for the development of policies and procedures in general and in specific instances, and for programs of formal and informal education.
 
 (2) The advisory agencies and councils shall be composed of representative citizens, serving without pay, but with reimbursement for actual and necessary expenses in accordance with laws and regulations governing state officers.
 
-(3) The commissioner may make provision for technical and clerical assistance to the advisory agencies and councils and for the expenses of the assistance. [Formerly 659.115; 2007 c.100 §11; 2021 c.367 §43] (Complaint, Investigation and Hearing Procedures) 
+(3) The commissioner may make provision for technical and clerical assistance to the advisory agencies and councils and for the expenses of the assistance. [Formerly 659.115; 2007 c.100 §11; 2021 c.367 §43]
+
+(Complaint, Investigation and Hearing Procedures)
 
 ## Provenance & change history
 

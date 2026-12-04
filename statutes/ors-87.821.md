@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 87.821 — Filing and indexing fee; rules. Chapter 87 (Statutory Liens), 202
 
 ## Full text
 
-87.821 Filing and indexing fee; rules.
+87.821 Filing and indexing fee; rules. (1) The fee for filing and indexing each notice of lien or certificate or notice affecting the lien is as prescribed by the Secretary of State by rule. The fee described in this subsection shall be nonrefundable.
 
-(1) The fee for filing and indexing each notice of lien or certificate or notice affecting the lien is as prescribed by the Secretary of State by rule. The fee described in this subsection shall be nonrefundable.
-
-(2) Notwithstanding ORS 205.320, the fees described in subsection
-
-(1) of this section may be collected at the time of filing or by deferred billing in a manner approved by the filing officer. [1967 c.445 §5; 1971 c.621 §19; 1975 c.607 §21; 1979 c.294 §1; 1979 c.833 §22; 1981 c.835 §12; 1981 c.852 §5; 1989 c.111 §11; 1999 c.464 §5] 
+(2) Notwithstanding ORS 205.320, the fees described in subsection (1) of this section may be collected at the time of filing or by deferred billing in a manner approved by the filing officer. [1967 c.445 §5; 1971 c.621 §19; 1975 c.607 §21; 1979 c.294 §1; 1979 c.833 §22; 1981 c.835 §12; 1981 c.852 §5; 1989 c.111 §11; 1999 c.464 §5]
 
 ## Provenance & change history
 

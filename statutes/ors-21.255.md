@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 21.255 — Court Forms Revolving Fund. Chapter 21 (State Court Fees), 2025 E
 
 ## Full text
 
-21.255 Court Forms Revolving Fund. There is established in the General Fund of the State Treasury the Court Forms Revolving Fund. Moneys in the revolving fund are continuously appropriated to the Judicial Department for the purpose of paying the costs of labor and materials incurred by the courts of this state in providing forms as provided in ORS 21.245. [Formerly 21.363] (Fees for Other Services) 
+21.255 Court Forms Revolving Fund. There is established in the General Fund of the State Treasury the Court Forms Revolving Fund. Moneys in the revolving fund are continuously appropriated to the Judicial Department for the purpose of paying the costs of labor and materials incurred by the courts of this state in providing forms as provided in ORS 21.245. [Formerly 21.363]
+
+(Fees for Other Services)
 
 ## Provenance & change history
 

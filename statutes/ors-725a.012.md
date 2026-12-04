@@ -23,7 +23,7 @@ enacted: 2010
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,25 @@ ORS 725A.012 — Application. Chapter 725A (Short-Term Loans and Student Loan Se
 
 ## Full text
 
-725A.012 Application.
+725A.012 Application. (1) ORS 725A.010 to 725A.092 and 725A.990 do not limit a person’s rights, powers or privileges under a law of this state or of the United States that regulates the person’s lending money or extending credit, provided that the person complies with the provisions of the law.
 
-(1) ORS 725A.010 to 725A.092 and 725A.990 do not limit a person’s rights, powers or privileges under a law of this state or of the United States that regulates the person’s lending money or extending credit, provided that the person complies with the provisions of the law.
+(2) Except as otherwise provided in subsection (3) of this section, ORS 725A.010 to 725A.092 and 725A.990 do not affect a loan made or payable in another jurisdiction and lawful where made or payable.
 
-(2) Except as otherwise provided in subsection
+(3)(a) A person is subject to ORS 725A.010 to 725A.092 and 725A.990 if in the person’s capacity as a lender the person makes a payday loan or title loan to a consumer who resides in or maintains a domicile in this state and the consumer:
 
-(3) of this section, ORS 725A.010 to 725A.092 and 725A.990 do not affect a loan made or payable in another jurisdiction and lawful where made or payable. (3)(a) A person is subject to ORS 725A.010 to 725A.092 and 725A.990 if in the person’s capacity as a lender the person makes a payday loan or title loan to a consumer who resides in or maintains a domicile in this state and the consumer: (A) Negotiates or agrees to the terms of the payday loan or title loan in person, by mail, by telephone or via the Internet while the consumer is physically present in this state; (B) Enters into or executes a contract with the person for a payday loan or title loan in person, by mail, by telephone or via the Internet while the consumer is physically present in this state; or (C) Makes a payment on the payday loan or title loan in this state. (b) For purposes of this subsection, a consumer makes a payment on a payday loan or title loan in this state if: (A) A person, for purposes of receiving or processing a payment on the payday loan or title loan, debits an account that the consumer holds in a branch of a financial institution that is located in this state; or (B) The consumer makes a payment on the payday loan or title loan with a negotiable instrument that is drawn on a financial institution that is, or a branch of which is, located in this state. [2010 c.23 §2] (Licensing) 
+(A) Negotiates or agrees to the terms of the payday loan or title loan in person, by mail, by telephone or via the Internet while the consumer is physically present in this state;
+
+(B) Enters into or executes a contract with the person for a payday loan or title loan in person, by mail, by telephone or via the Internet while the consumer is physically present in this state; or
+
+(C) Makes a payment on the payday loan or title loan in this state.
+
+(b) For purposes of this subsection, a consumer makes a payment on a payday loan or title loan in this state if:
+
+(A) A person, for purposes of receiving or processing a payment on the payday loan or title loan, debits an account that the consumer holds in a branch of a financial institution that is located in this state; or
+
+(B) The consumer makes a payment on the payday loan or title loan with a negotiable instrument that is drawn on a financial institution that is, or a branch of which is, located in this state. [2010 c.23 §2]
+
+(Licensing)
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2012
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,23 @@ ORS 743A.150 — Treatment of craniofacial anomaly. Chapter 743A (Chapter 743A),
 
 ## Full text
 
-743A.150 Treatment of craniofacial anomaly.
-
-(1) As used in this section, “craniofacial anomaly” means a physical disorder identifiable at birth that affects the bony structures of the face or head, including but not limited to cleft palate, cleft lip, craniosynostosis, craniofacial microsomia and Treacher Collins syndrome.
+743A.150 Treatment of craniofacial anomaly. (1) As used in this section, “craniofacial anomaly” means a physical disorder identifiable at birth that affects the bony structures of the face or head, including but not limited to cleft palate, cleft lip, craniosynostosis, craniofacial microsomia and Treacher Collins syndrome.
 
 (2) All health benefit plans, as defined in ORS 743B.005, providing coverage of hospital, surgical or dental services, shall provide coverage for dental and orthodontic services for the treatment of craniofacial anomalies if the services are medically necessary to restore function.
 
-(3) This section does not require coverage for the treatment of: (a) Developmental maxillofacial conditions that result in overbite, crossbite, malocclusion or similar developmental irregularities of the teeth; or (b) Temporomandibular joint disorder.
+(3) This section does not require coverage for the treatment of:
+
+(a) Developmental maxillofacial conditions that result in overbite, crossbite, malocclusion or similar developmental irregularities of the teeth; or
+
+(b) Temporomandibular joint disorder.
 
 (4) Coverage required by this section may be subject to copayments, deductibles and coinsurance imposed on similar services by the terms of the plan.
 
 (5) This section does not limit or supersede any coverage required by ORS 743A.028, 743A.032 or 743A.148.
 
-(6) This section is exempt from ORS 743A.001. [2012 c.21 §2] Note: 743A.150 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743A or any series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(6) This section is exempt from ORS 743A.001. [2012 c.21 §2]
+
+Note: 743A.150 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743A or any series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

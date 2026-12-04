@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,19 @@ ORS 36.540 — Termination of conciliation proceedings. Chapter 36 (Mediation an
 
 ## Full text
 
-36.540 Termination of conciliation proceedings.
+36.540 Termination of conciliation proceedings. (1) The conciliation proceedings may be terminated as to all parties by any of the following:
 
-(1) The conciliation proceedings may be terminated as to all parties by any of the following: (a) A written declaration of the conciliator or conciliators, after consultation with the parties, to the effect that further efforts at conciliation are no longer justified, on the date of the declaration. (b) A written declaration of the parties addressed to the conciliator or conciliators to the effect that the conciliation proceedings are terminated, on the date of the declaration. (c) The signing of a settlement agreement by all of the parties, on the date of the agreement.
+(a) A written declaration of the conciliator or conciliators, after consultation with the parties, to the effect that further efforts at conciliation are no longer justified, on the date of the declaration.
 
-(2) The conciliation proceedings may be terminated as to particular parties by either of the following: (a) A written declaration of a party to the other party or parties and the conciliator or conciliators, if appointed, to the effect that the conciliation proceedings shall be terminated as to that particular party, on the date of the declaration. (b) The signing of a settlement agreement by some of the parties, on the date of the agreement. [1991 c.405 §47; 1993 c.244 §15] 
+(b) A written declaration of the parties addressed to the conciliator or conciliators to the effect that the conciliation proceedings are terminated, on the date of the declaration.
+
+(c) The signing of a settlement agreement by all of the parties, on the date of the agreement.
+
+(2) The conciliation proceedings may be terminated as to particular parties by either of the following:
+
+(a) A written declaration of a party to the other party or parties and the conciliator or conciliators, if appointed, to the effect that the conciliation proceedings shall be terminated as to that particular party, on the date of the declaration.
+
+(b) The signing of a settlement agreement by some of the parties, on the date of the agreement. [1991 c.405 §47; 1993 c.244 §15]
 
 ## Provenance & change history
 

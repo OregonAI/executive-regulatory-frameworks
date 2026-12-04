@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 98.424 — Agreements with other states; exchange of information; rules; Att
 
 ## Full text
 
-98.424 Agreements with other states; exchange of information; rules; Attorney General action in name of other state.
-
-(1) The State Treasurer may enter into agreements with other states to exchange information needed to enable this or another state to audit or otherwise determine unclaimed property that this state or another state may be entitled to subject to a claim of custody under ORS 98.348. The State Treasurer may adopt rules requiring the other states to report information needed to enable compliance with agreements made pursuant to this section and prescribing the form for making a claim of custody under ORS 98.348.
+98.424 Agreements with other states; exchange of information; rules; Attorney General action in name of other state. (1) The State Treasurer may enter into agreements with other states to exchange information needed to enable this or another state to audit or otherwise determine unclaimed property that this state or another state may be entitled to subject to a claim of custody under ORS 98.348. The State Treasurer may adopt rules requiring the other states to report information needed to enable compliance with agreements made pursuant to this section and prescribing the form for making a claim of custody under ORS 98.348.
 
 (2) Before adopting, amending or repealing any rules under this section, to avoid conflicts between the State Treasurer’s procedures and the procedures of administrators in other jurisdictions that enact an unclaimed property act, consistent with the purposes, policies and provisions of ORS 98.302 to 98.436 and 98.992, the State Treasurer shall advise and consult with administrators in other jurisdictions that enact a substantially similar unclaimed property act and take into consideration the rules of administrators in other jurisdictions that enact an unclaimed property act.
 
@@ -60,7 +58,7 @@ ORS 98.424 — Agreements with other states; exchange of information; rules; Att
 
 (5) The State Treasurer, through the Attorney General of this state, may request the attorney general of another state or any other person to bring an action in the other state in the name of the State Treasurer against the holder of property in the other state that is subject to escheat or a claim of abandonment by this state. This state shall pay all expenses including attorney fees in any action under this subsection. Any expenses paid pursuant to this subsection may not be deducted from the amount that is subject to the claim by the owner under ORS 98.302 to 98.436 and 98.992.
 
-(6) The State Treasurer may not disclose to any other state any confidential information provided by the Department of Revenue from taxpayer returns. [1983 c.716 §39; 1985 c.403 §3; 1993 c.694 §21; 2019 c.678 §28] 
+(6) The State Treasurer may not disclose to any other state any confidential information provided by the Department of Revenue from taxpayer returns. [1983 c.716 §39; 1985 c.403 §3; 1993 c.694 §21; 2019 c.678 §28]
 
 ## Provenance & change history
 

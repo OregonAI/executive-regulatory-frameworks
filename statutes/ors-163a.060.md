@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,25 @@ ORS 163A.060 — Offender profiling. Chapter 163A (Chapter 163A), 2025 Edition.
 
 ## Full text
 
-163A.060 Offender profiling.
+163A.060 Offender profiling. (1) For those sex offenders classified as a level three sex offender under ORS 163A.100 (3), or designated as a predatory sex offender prior to January 1, 2014, the supervising agency or the agency making the classification or designation shall provide the Department of State Police, by electronic or other means, at the termination of supervision, with the following information for the purpose of offender profiling:
 
-(1) For those sex offenders classified as a level three sex offender under ORS 163A.100 (3), or designated as a predatory sex offender prior to January 1, 2014, the supervising agency or the agency making the classification or designation shall provide the Department of State Police, by electronic or other means, at the termination of supervision, with the following information for the purpose of offender profiling: (a) Presentence investigations; (b) Violation reports; (c) Parole and probation orders; (d) Conditions of parole and probation and other corrections records; (e) Sex offender risk assessments; and (f) Any other information that the supervising agency or the agency making the classification or designation determines is appropriate disclosure of which is not otherwise prohibited by law.
+(a) Presentence investigations;
 
-(2) The Oregon Youth Authority and county juvenile departments shall provide access to information in their files to the Oregon State Police for the purpose of offender profiling. (3)(a) Except as otherwise provided by law, the Oregon State Police may not disclose information received under subsection
+(b) Violation reports;
 
-(1) or
+(c) Parole and probation orders;
 
-(2) of this section. (b) The Department of State Police may release information on the methodology of offenses and behavior profiles derived from information received under subsection
+(d) Conditions of parole and probation and other corrections records;
 
-(1) or
+(e) Sex offender risk assessments; and
 
-(2) of this section to local law enforcement agencies. [Formerly 181.817] 
+(f) Any other information that the supervising agency or the agency making the classification or designation determines is appropriate disclosure of which is not otherwise prohibited by law.
+
+(2) The Oregon Youth Authority and county juvenile departments shall provide access to information in their files to the Oregon State Police for the purpose of offender profiling.
+
+(3)(a) Except as otherwise provided by law, the Oregon State Police may not disclose information received under subsection (1) or (2) of this section.
+
+(b) The Department of State Police may release information on the methodology of offenses and behavior profiles derived from information received under subsection (1) or (2) of this section to local law enforcement agencies. [Formerly 181.817]
 
 ## Provenance & change history
 

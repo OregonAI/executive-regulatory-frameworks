@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 95.305 — Relation to Electronic Signatures in Global and National Commerce
 
 ## Full text
 
-95.305 Relation to Electronic Signatures in Global and National Commerce Act. ORS 95.200 to 95.310 modifies, limits and supersedes the Electronic Signatures in Global and National Commerce Act, 15 U.S.C. 7001 et seq., but does not modify, limit or supersede 15 U.S.C. 7001(c) or authorize electronic delivery of any of the notices described in 15 U.S.C. 7003(b). [2023 c.83 §4] 
+95.305 Relation to Electronic Signatures in Global and National Commerce Act. ORS 95.200 to 95.310 modifies, limits and supersedes the Electronic Signatures in Global and National Commerce Act, 15 U.S.C. 7001 et seq., but does not modify, limit or supersede 15 U.S.C. 7001(c) or authorize electronic delivery of any of the notices described in 15 U.S.C. 7003(b). [2023 c.83 §4]
 
 ## Provenance & change history
 

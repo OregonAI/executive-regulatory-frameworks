@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 475C.525 — Severability of ORS 475C.005 to 475C.525. Chapter 475C (Cannabi
 
 ## Full text
 
-475C.525 Severability of ORS 475C.005 to 475C.525. If any section, subsection, paragraph, phrase or word of ORS 475C.005 to 475C.525 is held to be unconstitutional, void or illegal, either on its face or as applied, that holding does not affect the applicability, constitutionality or legality of any other section, subsection, paragraph, phrase or word of ORS 475C.005 to 475C.525. To that end, the sections, subsections, paragraphs, phrases and words of ORS 475C.005 to 475C.525 are intended to be severable. It is hereby declared to be the intent of the people of this state in adopting ORS 475C.005 to 475C.525 that ORS 475C.005 to 475C.525 would have been adopted had such unconstitutional, void or illegal sections, subsections, paragraphs, phrases or words, if any, not been included in ORS 475C.005 to 475C.525. [Formerly 475B.545] (Map of Licensed Industrial Hemp Operations, Marijuana Production Premises) 
+475C.525 Severability of ORS 475C.005 to 475C.525. If any section, subsection, paragraph, phrase or word of ORS 475C.005 to 475C.525 is held to be unconstitutional, void or illegal, either on its face or as applied, that holding does not affect the applicability, constitutionality or legality of any other section, subsection, paragraph, phrase or word of ORS 475C.005 to 475C.525. To that end, the sections, subsections, paragraphs, phrases and words of ORS 475C.005 to 475C.525 are intended to be severable. It is hereby declared to be the intent of the people of this state in adopting ORS 475C.005 to 475C.525 that ORS 475C.005 to 475C.525 would have been adopted had such unconstitutional, void or illegal sections, subsections, paragraphs, phrases or words, if any, not been included in ORS 475C.005 to 475C.525. [Formerly 475B.545]
+
+(Map of Licensed Industrial Hemp Operations, Marijuana Production Premises)
 
 ## Provenance & change history
 

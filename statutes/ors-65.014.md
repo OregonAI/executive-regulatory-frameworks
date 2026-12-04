@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,25 @@ ORS 65.014 — Correcting filed document. Chapter 65 (Nonprofit Corporations), 2
 
 ## Full text
 
-65.014 Correcting filed document.
+65.014 Correcting filed document. (1) A domestic corporation or foreign corporation may correct a document filed by the Secretary of State other than an annual report, if the document:
 
-(1) A domestic corporation or foreign corporation may correct a document filed by the Secretary of State other than an annual report, if the document: (a) Contains an incorrect statement; or (b) Was defectively executed, attested, sealed, verified or acknowledged.
+(a) Contains an incorrect statement; or
+
+(b) Was defectively executed, attested, sealed, verified or acknowledged.
 
 (2) Errors in annual reports may be corrected as provided in ORS 65.787.
 
-(3) A domestic corporation or foreign corporation seeking to correct a document shall deliver the articles of correction to the Secretary of State for filing. The articles of correction must include the following: (a) A description of the incorrect document, including the filing date or a copy of the document; (b) A description of the incorrect statement and the reason the statement is incorrect or a description of the manner in which the execution, attestation, seal, verification or acknowledgment is defective; and (c) A correction of the incorrect statement or defective execution, attestation, seal, verification or acknowledgment.
+(3) A domestic corporation or foreign corporation seeking to correct a document shall deliver the articles of correction to the Secretary of State for filing. The articles of correction must include the following:
+
+(a) A description of the incorrect document, including the filing date or a copy of the document;
+
+(b) A description of the incorrect statement and the reason the statement is incorrect or a description of the manner in which the execution, attestation, seal, verification or acknowledgment is defective; and
+
+(c) A correction of the incorrect statement or defective execution, attestation, seal, verification or acknowledgment.
 
 (4) Articles of correction are effective on the effective date of the document the articles correct except as to persons relying on the uncorrected document and adversely affected by the correction. As to those persons, articles of correction are effective when filed by the Secretary of State.
 
-(5) An incorrect document with a delayed effective date may also be corrected by withdrawal and new filing pursuant to the provisions of ORS 56.080. [1989 c.1010 §7; 2019 c.174 §9] 
+(5) An incorrect document with a delayed effective date may also be corrected by withdrawal and new filing pursuant to the provisions of ORS 56.080. [1989 c.1010 §7; 2019 c.174 §9]
 
 ## Provenance & change history
 

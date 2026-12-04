@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 24.265 — Scope of application of ORS 24.260 to 24.335. Chapter 24 (Enforce
 
 ## Full text
 
-24.265 Scope of application of ORS 24.260 to 24.335.
+24.265 Scope of application of ORS 24.260 to 24.335. (1) ORS 24.260 to 24.335 apply only to a foreign-money claim in an action or distribution proceeding.
 
-(1) ORS 24.260 to 24.335 apply only to a foreign-money claim in an action or distribution proceeding.
-
-(2) ORS 24.260 to 24.335 apply to foreign-money issues even if other law under the conflict of laws rules of this state applies to other issues in the action or distribution proceeding. [1991 c.202 §3] 
+(2) ORS 24.260 to 24.335 apply to foreign-money issues even if other law under the conflict of laws rules of this state applies to other issues in the action or distribution proceeding. [1991 c.202 §3]
 
 ## Provenance & change history
 

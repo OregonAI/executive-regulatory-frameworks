@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 419C.097 — Notice to parents, victim. Chapter 419C (Chapter 419C), 2025 Ed
 
 ## Full text
 
-419C.097 Notice to parents, victim.
+419C.097 Notice to parents, victim. (1) As soon as practicable after the youth is taken into custody under ORS 419C.080 and 419C.088, the person taking the youth into custody shall notify the youth’s parent, guardian or other person responsible for the youth. The notice shall inform the parent, guardian or other person of the action taken and the time and place of the hearing.
 
-(1) As soon as practicable after the youth is taken into custody under ORS 419C.080 and 419C.088, the person taking the youth into custody shall notify the youth’s parent, guardian or other person responsible for the youth. The notice shall inform the parent, guardian or other person of the action taken and the time and place of the hearing.
-
-(2) If the victim requests, the district attorney or juvenile department shall notify the victim of the time and place of the hearing. [1993 c.33 §163; 1993 c.320 §2; 1993 c.546 §63; 1997 c.727 §5; 2007 c.609 §11] 
+(2) If the victim requests, the district attorney or juvenile department shall notify the victim of the time and place of the hearing. [1993 c.33 §163; 1993 c.320 §2; 1993 c.546 §63; 1997 c.727 §5; 2007 c.609 §11]
 
 ## Provenance & change history
 

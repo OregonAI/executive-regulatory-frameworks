@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 67.815 — Short title. Chapter 67 (Partnerships; Limited Liability Partners
 
 ## Full text
 
-67.815 Short title. This chapter may be cited as the Oregon Revised Partnership Act. [1997 c.775 §81] PENALTY 
+67.815 Short title. This chapter may be cited as the Oregon Revised Partnership Act. [1997 c.775 §81]
+
+PENALTY
 
 ## Provenance & change history
 

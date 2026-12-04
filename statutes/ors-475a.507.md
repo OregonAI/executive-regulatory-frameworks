@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 475A.507 — Prohibition against giving psilocybin product as prize; penalty
 
 ## Full text
 
-475A.507 Prohibition against giving psilocybin product as prize; penalty.
+475A.507 Prohibition against giving psilocybin product as prize; penalty. (1) A psilocybin product may not be given as a prize, premium or consideration for a lottery, contest, game of chance, game of skill or competition of any kind.
 
-(1) A psilocybin product may not be given as a prize, premium or consideration for a lottery, contest, game of chance, game of skill or competition of any kind.
+(2) Violation of this section is a Class A violation. [2021 c.1 §73]
 
-(2) Violation of this section is a Class A violation. [2021 c.1 §73] (Civil Enforcement of ORS 475A.210 to 475A.722) 
+(Civil Enforcement of ORS 475A.210 to 475A.722)
 
 ## Provenance & change history
 

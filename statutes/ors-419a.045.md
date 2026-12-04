@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419A.045 — Policy and purpose. Chapter 419A (Chapter 419A), 2025 Edition.
 
 ## Full text
 
-419A.045 Policy and purpose. It is declared to be the legislative policy of the State of Oregon to recognize county juvenile courts and departments as a basic foundation for the provision of services to children, wards, youths, adjudicated youths and their families and, with the limited amount of funds available, to assist counties in financing certain juvenile court-related services on a continuing basis. The purpose of ORS 419A.045 to 419A.048 is to provide basic grants to juvenile departments to assist them in the administration of court services as defined in ORS 3.250. [Formerly 423.315; 2003 c.396 §7; 2021 c.489 §37] 
+419A.045 Policy and purpose. It is declared to be the legislative policy of the State of Oregon to recognize county juvenile courts and departments as a basic foundation for the provision of services to children, wards, youths, adjudicated youths and their families and, with the limited amount of funds available, to assist counties in financing certain juvenile court-related services on a continuing basis. The purpose of ORS 419A.045 to 419A.048 is to provide basic grants to juvenile departments to assist them in the administration of court services as defined in ORS 3.250. [Formerly 423.315; 2003 c.396 §7; 2021 c.489 §37]
 
 ## Provenance & change history
 

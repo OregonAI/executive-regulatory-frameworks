@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,11 +52,11 @@ ORS 285A.060 — Advisory and technical committees. Chapter 285A (Chapter 285A),
 
 ## Full text
 
-285A.060 Advisory and technical committees.
+285A.060 Advisory and technical committees. (1) To aid and advise the Oregon Business Development Commission in the performance of its duties, the commission may establish such advisory and technical committees as it considers necessary. Such committees may be continuing or temporary. The presiding officer of the commission shall determine the representation, membership, terms and organization of the committees and shall appoint their members. Members shall be appointed with due consideration given to the geographic representation described in ORS 285A.040 (1). The Director of the Oregon Business Development Department, or designee, shall be an ex officio member of each committee.
 
-(1) To aid and advise the Oregon Business Development Commission in the performance of its duties, the commission may establish such advisory and technical committees as it considers necessary. Such committees may be continuing or temporary. The presiding officer of the commission shall determine the representation, membership, terms and organization of the committees and shall appoint their members. Members shall be appointed with due consideration given to the geographic representation described in ORS 285A.040 (1). The Director of the Oregon Business Development Department, or designee, shall be an ex officio member of each committee.
+(2) Members of the committees appointed pursuant to this section shall receive no compensation, but may receive payment for their actual and necessary travel and other expenses while engaged in the performance of their official duties. [Formerly 285.030; 2009 c.830 §14]
 
-(2) Members of the committees appointed pursuant to this section shall receive no compensation, but may receive payment for their actual and necessary travel and other expenses while engaged in the performance of their official duties. [Formerly 285.030; 2009 c.830 §14] (Department) 
+(Department)
 
 ## Provenance & change history
 

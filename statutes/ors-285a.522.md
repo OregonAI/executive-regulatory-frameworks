@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 285A.522 — Annual report of plant closings and layoffs; contents. Chapter 
 
 ## Full text
 
-285A.522 Annual report of plant closings and layoffs; contents.
+285A.522 Annual report of plant closings and layoffs; contents. (1) The Higher Education Coordinating Commission shall prepare an annual report concerning plant closings and mass layoffs in this state. The report shall describe in detail each plant closing or mass layoff during the period covered by the report and the assistance and services provided to the affected employers, workers and communities. The report shall also contain the most recent information available relating to the current status of the employer, workers and community affected by each plant closing or mass layoff.
 
-(1) The Higher Education Coordinating Commission shall prepare an annual report concerning plant closings and mass layoffs in this state. The report shall describe in detail each plant closing or mass layoff during the period covered by the report and the assistance and services provided to the affected employers, workers and communities. The report shall also contain the most recent information available relating to the current status of the employer, workers and community affected by each plant closing or mass layoff.
-
-(2) The report prepared under this section shall be presented to the Governor, the President of the Senate, the Speaker of the House of Representatives and appropriate legislative committees. [Formerly 285.463; 2007 c.354 §12; 2015 c.366 §71; 2021 c.100 §11] 
+(2) The report prepared under this section shall be presented to the Governor, the President of the Senate, the Speaker of the House of Representatives and appropriate legislative committees. [Formerly 285.463; 2007 c.354 §12; 2015 c.366 §71; 2021 c.100 §11]
 
 ## Provenance & change history
 

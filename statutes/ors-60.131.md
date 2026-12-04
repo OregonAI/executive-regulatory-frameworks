@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,31 @@ ORS 60.131 — Authorized shares. Chapter 60 (Private Corporations), 2025 Editio
 
 ## Full text
 
-60.131 Authorized shares. (1)(a) Articles of incorporation must prescribe the classes of shares and the number of shares of each class that a corporation may issue. (b) A corporation may not issue a document that entitles an unidentified individual or entity that possesses the document to a share in the corporation. (c) If the corporation may issue more than one class of shares, the articles of incorporation must prescribe a distinguishing designation for each class, and before shares of a class are issued, the preferences, limitations and relative rights of the class must be described in the articles of incorporation. All shares of a class must have preferences, limitations and relative rights identical to the preferences, limitations and relative rights of other shares of the same class except to the extent otherwise permitted by ORS 60.134 and 60.157.
+60.131 Authorized shares. (1)(a) Articles of incorporation must prescribe the classes of shares and the number of shares of each class that a corporation may issue.
+
+(b) A corporation may not issue a document that entitles an unidentified individual or entity that possesses the document to a share in the corporation.
+
+(c) If the corporation may issue more than one class of shares, the articles of incorporation must prescribe a distinguishing designation for each class, and before shares of a class are issued, the preferences, limitations and relative rights of the class must be described in the articles of incorporation. All shares of a class must have preferences, limitations and relative rights identical to the preferences, limitations and relative rights of other shares of the same class except to the extent otherwise permitted by ORS 60.134 and 60.157.
 
 (2) If the articles of incorporation authorize only one class of shares, that class has unlimited voting rights and rights to receive the net assets of the corporation upon dissolution. If the articles of incorporation authorize more than one class of shares, then one or more classes of shares must together have unlimited voting rights, and one or more classes of shares which may be the same class or classes as those with voting rights, must together be entitled to receive the net assets of the corporation upon dissolution.
 
-(3) The articles of incorporation may authorize one or more classes of shares that: (a) Have special, conditional or limited voting rights, or no voting rights, except to the extent prohibited by this chapter; (b) Are redeemable or convertible as specified in the articles of incorporation: (A) At the option of the corporation, the shareholder or another person or upon the occurrence of a designated event; (B) For cash, indebtedness, securities or other property; or (C) In a designated amount or in an amount determined in accordance with a designated formula or by reference to extrinsic data or events; (c) Entitle the holders to distributions calculated in any manner, including dividends that may be cumulative, noncumulative or partially cumulative; or (d) Have preference over any other class of shares with respect to distributions, including dividends and distributions upon the dissolution of the corporation.
+(3) The articles of incorporation may authorize one or more classes of shares that:
 
-(4) The description of the designations, preferences, limitations and relative rights of share classes in subsection
+(a) Have special, conditional or limited voting rights, or no voting rights, except to the extent prohibited by this chapter;
 
-(3) of this section is not exhaustive. [1987 c.52 §33; 1989 c.4 §9; 1989 c.1040 §9; 2017 c.705 §13] 
+(b) Are redeemable or convertible as specified in the articles of incorporation:
+
+(A) At the option of the corporation, the shareholder or another person or upon the occurrence of a designated event;
+
+(B) For cash, indebtedness, securities or other property; or
+
+(C) In a designated amount or in an amount determined in accordance with a designated formula or by reference to extrinsic data or events;
+
+(c) Entitle the holders to distributions calculated in any manner, including dividends that may be cumulative, noncumulative or partially cumulative; or
+
+(d) Have preference over any other class of shares with respect to distributions, including dividends and distributions upon the dissolution of the corporation.
+
+(4) The description of the designations, preferences, limitations and relative rights of share classes in subsection (3) of this section is not exhaustive. [1987 c.52 §33; 1989 c.4 §9; 1989 c.1040 §9; 2017 c.705 §13]
 
 ## Provenance & change history
 

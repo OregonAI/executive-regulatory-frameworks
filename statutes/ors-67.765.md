@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,15 @@ ORS 67.765 — Reinstatement of authority. Chapter 67 (Partnerships; Limited Lia
 
 ## Full text
 
-67.765 Reinstatement of authority.
+67.765 Reinstatement of authority. (1) A foreign limited liability partnership which has had its authority revoked under ORS 67.755 may apply to the Secretary of State for reinstatement within five years from the date of revocation. The application shall:
 
-(1) A foreign limited liability partnership which has had its authority revoked under ORS 67.755 may apply to the Secretary of State for reinstatement within five years from the date of revocation. The application shall: (a) State the name of the foreign limited liability partnership and the effective date its authority was revoked; and (b) State that the ground or grounds for revocation of authority either did not exist or have been eliminated.
+(a) State the name of the foreign limited liability partnership and the effective date its authority was revoked; and
 
-(2) If the Secretary of State determines that the application contains the information required by subsection
+(b) State that the ground or grounds for revocation of authority either did not exist or have been eliminated.
 
-(1) of this section, that the information is correct and that the foreign limited liability partnership’s name satisfies the requirements of ORS 67.730, the Secretary of State shall reinstate the authority.
+(2) If the Secretary of State determines that the application contains the information required by subsection (1) of this section, that the information is correct and that the foreign limited liability partnership’s name satisfies the requirements of ORS 67.730, the Secretary of State shall reinstate the authority.
 
-(3) When the reinstatement is effective, it relates back to and takes effect as of the effective date of the revocation of authority and the foreign limited liability partnership resumes carrying on its business as if the revocation of authority had never occurred. [1997 c.775 §78] 
+(3) When the reinstatement is effective, it relates back to and takes effect as of the effective date of the revocation of authority and the foreign limited liability partnership resumes carrying on its business as if the revocation of authority had never occurred. [1997 c.775 §78]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,23 @@ ORS 468A.187 — Natural and Working Lands Fund. Chapter 468A (Chapter 468A), 20
 
 ## Full text
 
-468A.187 Natural and Working Lands Fund. (1)(a) The Natural and Working Lands Fund is established in the State Treasury, separate and distinct from the General Fund. Interest earned by the Natural and Working Lands Fund shall be credited to the fund. (b) The Natural and Working Lands Fund consists of moneys appropriated to the fund by the Legislative Assembly and moneys deposited in the fund from any other public or private source. (c) Moneys in the Natural and Working Lands Fund are continuously appropriated to the Oregon Watershed Enhancement Board for the purpose of transferring moneys to the funds described in subsection
+468A.187 Natural and Working Lands Fund. (1)(a) The Natural and Working Lands Fund is established in the State Treasury, separate and distinct from the General Fund. Interest earned by the Natural and Working Lands Fund shall be credited to the fund.
 
-(2) of this section as directed by the Oregon Climate Action Commission under ORS 468A.189.
+(b) The Natural and Working Lands Fund consists of moneys appropriated to the fund by the Legislative Assembly and moneys deposited in the fund from any other public or private source.
 
-(2) The board shall annually transfer moneys in the Natural and Working Lands Fund to the following funds in accordance with ORS 468A.189: (a) The Agriculture Natural Climate Solutions Fund established under ORS 561.157. (b) The Forestry Natural Climate Solutions Fund established under ORS 526.127. (c) The Watershed Natural Climate Solutions Fund established under ORS 541.936. (d) The Fish and Wildlife Natural Climate Solutions Fund established under ORS 496.268. [2023 c.442 §55; 2024 c.11 §1] Note: See note under 468A.183. 
+(c) Moneys in the Natural and Working Lands Fund are continuously appropriated to the Oregon Watershed Enhancement Board for the purpose of transferring moneys to the funds described in subsection (2) of this section as directed by the Oregon Climate Action Commission under ORS 468A.189.
+
+(2) The board shall annually transfer moneys in the Natural and Working Lands Fund to the following funds in accordance with ORS 468A.189:
+
+(a) The Agriculture Natural Climate Solutions Fund established under ORS 561.157.
+
+(b) The Forestry Natural Climate Solutions Fund established under ORS 526.127.
+
+(c) The Watershed Natural Climate Solutions Fund established under ORS 541.936.
+
+(d) The Fish and Wildlife Natural Climate Solutions Fund established under ORS 496.268. [2023 c.442 §55; 2024 c.11 §1]
+
+Note: See note under 468A.183.
 
 ## Provenance & change history
 

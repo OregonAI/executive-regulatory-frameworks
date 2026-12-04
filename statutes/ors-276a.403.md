@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 276A.403 — Coordination of telecommunications systems. Chapter 276A (Infor
 
 ## Full text
 
-276A.403 Coordination of telecommunications systems.
+276A.403 Coordination of telecommunications systems. (1) The State Chief Information Officer shall coordinate, in a manner that is consistent with plans, standards, policies, goals, directives and rules that the State Chief Information Officer sets, specifies or adopts, the consolidation and operation of all telecommunications systems, including emergency telecommunications systems, that the state and state agencies use. Notwithstanding any other provision of law, an agent or agency of the state may not construct, purchase or otherwise gain access to a telecommunications system without the prior approval of the State Chief Information Officer.
 
-(1) The State Chief Information Officer shall coordinate, in a manner that is consistent with plans, standards, policies, goals, directives and rules that the State Chief Information Officer sets, specifies or adopts, the consolidation and operation of all telecommunications systems, including emergency telecommunications systems, that the state and state agencies use. Notwithstanding any other provision of law, an agent or agency of the state may not construct, purchase or otherwise gain access to a telecommunications system without the prior approval of the State Chief Information Officer.
-
-(2) The provisions of this section do not require emergency service providers, as defined by the State Chief Information Officer, to consolidate telecommunications systems that emergency service providers use into nonemergency networks. [Formerly 283.505] 
+(2) The provisions of this section do not require emergency service providers, as defined by the State Chief Information Officer, to consolidate telecommunications systems that emergency service providers use into nonemergency networks. [Formerly 283.505]
 
 ## Provenance & change history
 

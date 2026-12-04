@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -55,23 +55,13 @@ ORS 657B.130 — Elective coverage for certain individuals; notice of election; 
 
 ## Full text
 
-657B.130 Elective coverage for certain individuals; notice of election; termination of coverage; rules for collection of contributions and benefit overpayments.
-
-(1) Except as provided in subsections
-
-(2) and
-
-(3) of this section, a self-employed individual may elect to be covered under this chapter for a period of not less than three years. The self-employed individual must file a notice of election in writing with the Director of the Employment Department and contribute to the Paid Family and Medical Leave Insurance Fund established under ORS 657B.430 in the manner prescribed by the director by rule. The election becomes effective on the date the notice is filed. The self-employed individual must agree to supply any information concerning taxable income that the director deems necessary.
+657B.130 Elective coverage for certain individuals; notice of election; termination of coverage; rules for collection of contributions and benefit overpayments. (1) Except as provided in subsections (2) and (3) of this section, a self-employed individual may elect to be covered under this chapter for a period of not less than three years. The self-employed individual must file a notice of election in writing with the Director of the Employment Department and contribute to the Paid Family and Medical Leave Insurance Fund established under ORS 657B.430 in the manner prescribed by the director by rule. The election becomes effective on the date the notice is filed. The self-employed individual must agree to supply any information concerning taxable income that the director deems necessary.
 
 (2) Subject to ORS 657B.150, a self-employed individual who has elected coverage may terminate coverage by filing written notice with the director at such times as the director prescribes by rule, including at the time of a change in the self-employed individual’s employment status. The termination may not take effect sooner than 30 days after the notice is filed.
 
 (3) A self-employed individual who has elected coverage may terminate coverage on the date of filing of a voluntary or involuntary bankruptcy petition. The self-employed individual’s elective coverage terminates on the date on which the self-employed individual provides to the director documentation to support the self-employed individual’s filing of the bankruptcy petition and files written notice with the director. At any time thereafter, the self-employed individual may re-elect coverage under this section.
 
-(4) A tribal government may elect to be covered under this chapter, or to terminate coverage, in the same manner as provided in subsections
-
-(1) to
-
-(3) of this section.
+(4) A tribal government may elect to be covered under this chapter, or to terminate coverage, in the same manner as provided in subsections (1) to (3) of this section.
 
 (5) The director shall prescribe by rule the method for collecting contributions and erroneous payments of benefits from self-employed individuals, tribal governments and tribal government employees. [2019 c.700 §41]
 

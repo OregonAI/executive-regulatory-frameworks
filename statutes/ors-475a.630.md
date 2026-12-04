@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 475A.630 — Authority to require preapproval of labels; fees. Chapter 475A 
 
 ## Full text
 
-475A.630 Authority to require preapproval of labels; fees.
+475A.630 Authority to require preapproval of labels; fees. (1) The Oregon Health Authority may by rule require a licensee to submit a label intended for use on a psilocybin product for preapproval by the authority before the licensee may sell or transfer a psilocybin product bearing the label. The authority shall determine whether a label submitted under this section complies with ORS 475A.626 and any rule adopted under ORS 475A.626.
 
-(1) The Oregon Health Authority may by rule require a licensee to submit a label intended for use on a psilocybin product for preapproval by the authority before the licensee may sell or transfer a psilocybin product bearing the label. The authority shall determine whether a label submitted under this section complies with ORS 475A.626 and any rule adopted under ORS 475A.626.
+(2) The authority may impose a fee for submitting a label for preapproval under this section that is reasonably calculated to not exceed the cost of administering this section. [2021 c.1 §106]
 
-(2) The authority may impose a fee for submitting a label for preapproval under this section that is reasonably calculated to not exceed the cost of administering this section. [2021 c.1 §106] Note: As originally enacted by the people, the leadline to ORS 475A.630 read “Authority to require preapproval of labels.” The leadline was changed by editorial action. 
+Note: As originally enacted by the people, the leadline to ORS 475A.630 read “Authority to require preapproval of labels.” The leadline was changed by editorial action.
 
 ## Provenance & change history
 

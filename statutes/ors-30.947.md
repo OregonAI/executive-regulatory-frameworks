@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.947 — Effect of siting of destination resorts or other nonfarm or nonfo
 
 ## Full text
 
-30.947 Effect of siting of destination resorts or other nonfarm or nonforest uses. The fact that a comprehensive plan and implementing ordinances allow the siting of destination resorts or other nonfarm or nonforest uses as provided in ORS 30.947, 197.435 to 197.467, 215.213, 215.283 and 215.284, does not in any way affect the provisions of ORS 30.930 to 30.947. [1987 c.886 §13; 1995 c.703 §6] 
+30.947 Effect of siting of destination resorts or other nonfarm or nonforest uses. The fact that a comprehensive plan and implementing ordinances allow the siting of destination resorts or other nonfarm or nonforest uses as provided in ORS 30.947, 197.435 to 197.467, 215.213, 215.283 and 215.284, does not in any way affect the provisions of ORS 30.930 to 30.947. [1987 c.886 §13; 1995 c.703 §6]
 
 ## Provenance & change history
 

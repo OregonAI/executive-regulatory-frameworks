@@ -23,7 +23,7 @@ enacted: 1979
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 30.870 — Definitions for ORS 30.870 and 30.875. Chapter 30 (Actions and Su
 
 (3) “Merchandise” means all things movable and capable of manual delivery.
 
-(4) “Owner” means any person who owns or operates a mercantile establishment or farm, or the agents or employees of that person. [1979 c.592 §1; 1981 c.716 §5] 
+(4) “Owner” means any person who owns or operates a mercantile establishment or farm, or the agents or employees of that person. [1979 c.592 §1; 1981 c.716 §5]
 
 ## Provenance & change history
 

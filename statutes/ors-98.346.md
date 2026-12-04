@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 98.346 — Reciprocity for property presumed abandoned or escheated under th
 
 (1) It may be claimed as abandoned or escheated under the laws of the other state; and
 
-(2) The laws of the other state make reciprocal provision that similar specific property is not presumed abandoned or escheatable by the other state when held for or owed or distributable to an owner whose last-known address is within this state by a holder who is subject to the jurisdiction of this state. [1957 c.670 §12; 1983 c.716 §8] 
+(2) The laws of the other state make reciprocal provision that similar specific property is not presumed abandoned or escheatable by the other state when held for or owed or distributable to an owner whose last-known address is within this state by a holder who is subject to the jurisdiction of this state. [1957 c.670 §12; 1983 c.716 §8]
 
 ## Provenance & change history
 

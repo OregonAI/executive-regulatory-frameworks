@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 30.135 — Liability of certain persons that lend, rent, donate use of, make
 
 ## Full text
 
-30.135 Liability of certain persons that lend, rent, donate use of, make available for test drive or otherwise provide motor vehicle.
-
-(1) Subject to the provisions of this section, a person that lends, rents, donates use of, makes available for test drive or otherwise provides a motor vehicle, as defined in ORS 801.360, to another person is not liable for any injury, death or damage that arises out of the use of that motor vehicle by the other person, unless the person providing the motor vehicle is negligent in maintaining the motor vehicle or in providing the motor vehicle and the injury, death or damage results from that negligence.
+30.135 Liability of certain persons that lend, rent, donate use of, make available for test drive or otherwise provide motor vehicle. (1) Subject to the provisions of this section, a person that lends, rents, donates use of, makes available for test drive or otherwise provides a motor vehicle, as defined in ORS 801.360, to another person is not liable for any injury, death or damage that arises out of the use of that motor vehicle by the other person, unless the person providing the motor vehicle is negligent in maintaining the motor vehicle or in providing the motor vehicle and the injury, death or damage results from that negligence.
 
 (2) The limitation on liability provided by this section applies only if the person providing the motor vehicle is engaged in the business of selling, renting, leasing or repairing motor vehicles and the motor vehicle is provided to another person in the course of that business.
 

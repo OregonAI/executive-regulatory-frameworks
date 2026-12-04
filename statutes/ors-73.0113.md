@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 73.0113 — Date of instrument. Chapter 73 (Negotiable Instruments), 2025 Ed
 
 ## Full text
 
-73.0113 Date of instrument.
+73.0113 Date of instrument. (1) An instrument may be antedated or postdated. The date stated determines the time of payment if the instrument is payable at a fixed period after the date. Except as provided in ORS 74.4010 (3), an instrument payable on demand is not payable before the date of the instrument.
 
-(1) An instrument may be antedated or postdated. The date stated determines the time of payment if the instrument is payable at a fixed period after the date. Except as provided in ORS 74.4010 (3), an instrument payable on demand is not payable before the date of the instrument.
-
-(2) If an instrument is undated, its date is the date of its issue or, in the case of an unissued instrument, the date it first comes into possession of a holder. [1993 c.545 §16] 
+(2) If an instrument is undated, its date is the date of its issue or, in the case of an unissued instrument, the date it first comes into possession of a holder. [1993 c.545 §16]
 
 ## Provenance & change history
 

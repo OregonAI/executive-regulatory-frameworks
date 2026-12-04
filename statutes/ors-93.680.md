@@ -23,7 +23,7 @@ enacted: 1979
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 93.680 — Patents, judgments and official grants; recordability; evidence. 
 
 ## Full text
 
-93.680 Patents, judgments and official grants; recordability; evidence.
+93.680 Patents, judgments and official grants; recordability; evidence. (1) The following are entitled to be recorded in the record of deeds of the county in which the lands lie, in like manner and with like effect as conveyances of land duly acknowledged, proved or certified:
 
-(1) The following are entitled to be recorded in the record of deeds of the county in which the lands lie, in like manner and with like effect as conveyances of land duly acknowledged, proved or certified: (a) The patents from the United States or of this state for lands within this state. (b) Judgments of courts in this state requiring the execution of a conveyance of real estate within this state. (c) Approved lists of lands granted to this state, or to corporations in this state. (d) Conveyances executed by any officer of this state by authority of law, of lands within this state.
+(a) The patents from the United States or of this state for lands within this state.
 
-(2) The record of any such patent, judgment, approved lists or deeds recorded, or a transcript thereof certified by the county clerk in whose office it is recorded, may be read in evidence in any court in this state, with like effect as the original. [Amended by 1979 c.284 §93] 
+(b) Judgments of courts in this state requiring the execution of a conveyance of real estate within this state.
+
+(c) Approved lists of lands granted to this state, or to corporations in this state.
+
+(d) Conveyances executed by any officer of this state by authority of law, of lands within this state.
+
+(2) The record of any such patent, judgment, approved lists or deeds recorded, or a transcript thereof certified by the county clerk in whose office it is recorded, may be read in evidence in any court in this state, with like effect as the original. [Amended by 1979 c.284 §93]
 
 ## Provenance & change history
 

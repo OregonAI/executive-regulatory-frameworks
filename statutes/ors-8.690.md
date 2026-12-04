@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 8.690 — Advising and representing county officers and employees. Chapter 8
 
 ## Full text
 
-8.690 Advising and representing county officers and employees. Upon request of a county officer, the district attorney and deputies of the district attorney shall advise the county court and other county officers on all legal questions that may arise. When any action is instituted against any county officer or county employee for damages for an alleged wrongful act or omission in the performance of official duty, the district attorney shall defend such action. The district attorney shall also prosecute and defend all actions, suits, and proceedings to which the county may be a party. For such services the district attorney shall receive no compensation other than salary. [Amended by 1957 c.151 §1; 1965 c.419 §1] 
+8.690 Advising and representing county officers and employees. Upon request of a county officer, the district attorney and deputies of the district attorney shall advise the county court and other county officers on all legal questions that may arise. When any action is instituted against any county officer or county employee for damages for an alleged wrongful act or omission in the performance of official duty, the district attorney shall defend such action. The district attorney shall also prosecute and defend all actions, suits, and proceedings to which the county may be a party. For such services the district attorney shall receive no compensation other than salary. [Amended by 1957 c.151 §1; 1965 c.419 §1]
 
 ## Provenance & change history
 

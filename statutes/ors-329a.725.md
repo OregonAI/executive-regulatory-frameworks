@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,25 @@ ORS 329A.725 — Child Care Infrastructure Fund. Chapter 329A (Chapter 329A), 20
 
 ## Full text
 
-329A.725 Child Care Infrastructure Fund. (1)(a) The Child Care Infrastructure Fund is established in the State Treasury, separate and distinct from the General Fund. Interest earned by the Child Care Infrastructure Fund shall be credited to the fund. (b) Moneys in the fund are continuously appropriated to the Oregon Business Development Department for the purposes set forth in ORS 329A.727. (c) The Oregon Business Development Department shall administer the fund in consultation with the Department of Early Learning and Care.
+329A.725 Child Care Infrastructure Fund. (1)(a) The Child Care Infrastructure Fund is established in the State Treasury, separate and distinct from the General Fund. Interest earned by the Child Care Infrastructure Fund shall be credited to the fund.
 
-(2) The fund shall consist of moneys credited to the fund, including: (a) Moneys appropriated to the fund by the Legislative Assembly; (b) Moneys transferred to the fund by the Oregon Business Development Department; (c) Earnings on moneys in the fund; (d) Moneys received from the federal or state government; and (e) Moneys from any other source, including, but not limited to, grants and gifts. [2023 c.523 §3] Note: See note under 329A.720. 
+(b) Moneys in the fund are continuously appropriated to the Oregon Business Development Department for the purposes set forth in ORS 329A.727.
+
+(c) The Oregon Business Development Department shall administer the fund in consultation with the Department of Early Learning and Care.
+
+(2) The fund shall consist of moneys credited to the fund, including:
+
+(a) Moneys appropriated to the fund by the Legislative Assembly;
+
+(b) Moneys transferred to the fund by the Oregon Business Development Department;
+
+(c) Earnings on moneys in the fund;
+
+(d) Moneys received from the federal or state government; and
+
+(e) Moneys from any other source, including, but not limited to, grants and gifts. [2023 c.523 §3]
+
+Note: See note under 329A.720.
 
 ## Provenance & change history
 

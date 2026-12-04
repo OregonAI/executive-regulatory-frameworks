@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 18.735 — Payment of wages subject to garnishment. Chapter 18 (Judgments), 
 
 (2) Unless the writ of garnishment is satisfied or released, the garnishee must make subsequent payments under the writ whenever the garnishee makes any payment of wages to the debtor during the period specified in ORS 18.625. Each time there is any change in the debtor’s pay period or any change in the amount paid to the debtor during the debtor’s pay period, the garnishee must complete a new wage exemption calculation form and mail a copy of the completed form along with the payment.
 
-(3) Unless the writ of garnishment is satisfied or released sooner, the garnishee must make a final payment under the writ when the garnishee next makes a payment of wages to the debtor after the writ expires under the provisions of ORS 18.625. The payment must be for all wages that were owing to the debtor on the date that the writ expires. The garnishee must complete a new wage exemption calculation form and mail a copy of the completed form along with the final payment. [2001 c.249 §40] 
+(3) Unless the writ of garnishment is satisfied or released sooner, the garnishee must make a final payment under the writ when the garnishee next makes a payment of wages to the debtor after the writ expires under the provisions of ORS 18.625. The payment must be for all wages that were owing to the debtor on the date that the writ expires. The garnishee must complete a new wage exemption calculation form and mail a copy of the completed form along with the final payment. [2001 c.249 §40]
 
 ## Provenance & change history
 

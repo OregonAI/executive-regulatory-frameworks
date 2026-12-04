@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 12.272 — Action based on pesticide application. Chapter 12 (Limitations of
 
 ## Full text
 
-12.272 Action based on pesticide application.
+12.272 Action based on pesticide application. (1) Notwithstanding any other provision of this chapter, no action against a landowner, person for whom the pesticide was applied or pesticide operator arising out of the use or application of any pesticide shall be commenced unless the person commencing the action, within the time specified by ORS 634.172, files the report required by ORS 634.172 and mails or personally delivers true copies of that report to:
 
-(1) Notwithstanding any other provision of this chapter, no action against a landowner, person for whom the pesticide was applied or pesticide operator arising out of the use or application of any pesticide shall be commenced unless the person commencing the action, within the time specified by ORS 634.172, files the report required by ORS 634.172 and mails or personally delivers true copies of that report to: (a) The landowner or pesticide operator who is allegedly responsible for the loss; and (b) The person for whom the pesticide was applied if that person is not the person commencing the action.
+(a) The landowner or pesticide operator who is allegedly responsible for the loss; and
 
-(2) For the purposes of this section: (a) “Landowner” includes any person, firm, corporation, the state, any county within the state, or municipality, shown by records of the county to be the owner of land or having such land under contract for purchase. (b) “Pesticide operator” has the meaning given in ORS 634.006. [1991 c.351 §3; 1995 c.96 §1] 
+(b) The person for whom the pesticide was applied if that person is not the person commencing the action.
+
+(2) For the purposes of this section:
+
+(a) “Landowner” includes any person, firm, corporation, the state, any county within the state, or municipality, shown by records of the county to be the owner of land or having such land under contract for purchase.
+
+(b) “Pesticide operator” has the meaning given in ORS 634.006. [1991 c.351 §3; 1995 c.96 §1]
 
 ## Provenance & change history
 

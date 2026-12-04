@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 54.150 — Order for jury selected from jury list; manner of summoning and f
 
 ## Full text
 
-54.150 Order for jury selected from jury list; manner of summoning and forming jury; challenges. The names of the six jurors so selected must be inserted in the order to summon a jury, and thereafter the proceedings in the summoning and formation of the jury must be conducted in the manner provided in ORS 54.020 to 54.040; but neither party is entitled to a peremptory challenge as to any of the six jurors. 
+54.150 Order for jury selected from jury list; manner of summoning and forming jury; challenges. The names of the six jurors so selected must be inserted in the order to summon a jury, and thereafter the proceedings in the summoning and formation of the jury must be conducted in the manner provided in ORS 54.020 to 54.040; but neither party is entitled to a peremptory challenge as to any of the six jurors.
 
 ## Provenance & change history
 

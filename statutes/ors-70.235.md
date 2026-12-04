@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 70.235 — Allocation of profits and losses. Chapter 70 (Limited Partnership
 
 ## Full text
 
-70.235 Allocation of profits and losses. The profits and losses of a limited partnership shall be allocated among the partners, and among classes of partners, in the manner provided in writing in the partnership agreement. If the partnership agreement does not so provide in writing, profits and losses shall be allocated on the basis of the value of the contributions made by each partner, as stated in the partnership records required to be kept pursuant to ORS 70.050, to the extent they have been received by the partnership and have not been returned. [1985 c.677 §30; 1987 c.543 §20] 
+70.235 Allocation of profits and losses. The profits and losses of a limited partnership shall be allocated among the partners, and among classes of partners, in the manner provided in writing in the partnership agreement. If the partnership agreement does not so provide in writing, profits and losses shall be allocated on the basis of the value of the contributions made by each partner, as stated in the partnership records required to be kept pursuant to ORS 70.050, to the extent they have been received by the partnership and have not been returned. [1985 c.677 §30; 1987 c.543 §20]
 
 ## Provenance & change history
 

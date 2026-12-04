@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 30.475 — Legislative policy. Chapter 30 (Actions and Suits in Particular C
 
 (4) That the policy of this state is to encourage volunteers to provide such transportation services; and
 
-(5) That, therefore, persons who qualify under ORS 30.480 must be protected from the threat of unlimited personal liability arising from the provision of volunteer transportation services, and that ORS 30.475 to 30.485 shall be liberally construed in favor of such persons in order to promote fully the foregoing policies. [1983 c.468 §1; 1989 c.224 §5; 2007 c.70 §9] 
+(5) That, therefore, persons who qualify under ORS 30.480 must be protected from the threat of unlimited personal liability arising from the provision of volunteer transportation services, and that ORS 30.475 to 30.485 shall be liberally construed in favor of such persons in order to promote fully the foregoing policies. [1983 c.468 §1; 1989 c.224 §5; 2007 c.70 §9]
 
 ## Provenance & change history
 

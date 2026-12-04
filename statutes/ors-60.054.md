@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 60.054 — Liability for preincorporation transactions. Chapter 60 (Private 
 
 ## Full text
 
-60.054 Liability for preincorporation transactions. All persons purporting to act as or on behalf of a corporation, knowing there was no incorporation, are jointly and severally liable for all liabilities created while so acting. [1987 c.52 §18] 
+60.054 Liability for preincorporation transactions. All persons purporting to act as or on behalf of a corporation, knowing there was no incorporation, are jointly and severally liable for all liabilities created while so acting. [1987 c.52 §18]
 
 ## Provenance & change history
 

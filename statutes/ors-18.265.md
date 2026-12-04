@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,21 @@ ORS 18.265 — Debtor examination. Chapter 18 (Judgments), 2025 Edition.
 
 ## Full text
 
-18.265 Debtor examination.
+18.265 Debtor examination. (1) At any time after a judgment is entered, a judgment creditor may upon motion obtain an order requiring the judgment debtor to appear before the court or a referee appointed by the court at the time and place specified in the order, and requiring the judgment debtor to answer under oath questions concerning any property or interest in property that the judgment debtor may have or claim. The motion must be supported by one of the following:
 
-(1) At any time after a judgment is entered, a judgment creditor may upon motion obtain an order requiring the judgment debtor to appear before the court or a referee appointed by the court at the time and place specified in the order, and requiring the judgment debtor to answer under oath questions concerning any property or interest in property that the judgment debtor may have or claim. The motion must be supported by one of the following: (a) Proof of service of a notice of demand to pay the judgment within 10 days. The notice of demand must be served in the same manner as a summons or by any form of mail addressed to the judgment debtor and requesting a receipt. Service by mail under this paragraph is effective on the date of mailing. (b) A return of a writ of execution showing that the judgment has not been satisfied. (c) A garnishee response to a writ of garnishment that does not fully satisfy the judgment.
+(a) Proof of service of a notice of demand to pay the judgment within 10 days. The notice of demand must be served in the same manner as a summons or by any form of mail addressed to the judgment debtor and requesting a receipt. Service by mail under this paragraph is effective on the date of mailing.
 
-(2) Only the following courts may issue an order under this section: (a) The court in which the original judgment was entered. (b) Any circuit court for the county in which the judgment debtor resides and in which the judgment has been recorded under ORS 18.152. (c) Any circuit court for the county in which the principal place of employment of the judgment debtor is located and in which the judgment has been recorded under ORS 18.152.
+(b) A return of a writ of execution showing that the judgment has not been satisfied.
+
+(c) A garnishee response to a writ of garnishment that does not fully satisfy the judgment.
+
+(2) Only the following courts may issue an order under this section:
+
+(a) The court in which the original judgment was entered.
+
+(b) Any circuit court for the county in which the judgment debtor resides and in which the judgment has been recorded under ORS 18.152.
+
+(c) Any circuit court for the county in which the principal place of employment of the judgment debtor is located and in which the judgment has been recorded under ORS 18.152.
 
 (3) If a motion under this section is filed in the court specified by subsection (2)(b) or (c) of this section, a certified copy of the judgment or a certified copy of the recording made in the County Clerk Lien Record of the county must be filed with the motion unless a transcript of the judgment has been filed with the court under ORS 18.255.
 
@@ -62,7 +72,7 @@ ORS 18.265 — Debtor examination. Chapter 18 (Judgments), 2025 Edition.
 
 (6) Upon motion and good cause shown, the court may order that proceedings under this section be conducted at a time or place other than the time or place specified in the original order.
 
-(7) The court may at any time enter an order restraining the judgment debtor from selling, transferring or in any manner disposing of any property of the judgment debtor that is subject to execution pending an examination under this section. [2003 c.576 §31] 
+(7) The court may at any time enter an order restraining the judgment debtor from selling, transferring or in any manner disposing of any property of the judgment debtor that is subject to execution pending an examination under this section. [2003 c.576 §31]
 
 ## Provenance & change history
 

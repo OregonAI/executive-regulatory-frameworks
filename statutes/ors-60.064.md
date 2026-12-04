@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,19 @@ ORS 60.064 — Emergency bylaws. Chapter 60 (Private Corporations), 2025 Edition
 
 ## Full text
 
-60.064 Emergency bylaws.
+60.064 Emergency bylaws. (1) Unless the articles of incorporation provide otherwise, the board of directors of a corporation may adopt bylaws to be effective only in an emergency defined in subsection (4) of this section. The emergency bylaws, which are subject to amendment or repeal by the shareholders, may contain all provisions necessary for managing the corporation during the emergency, including:
 
-(1) Unless the articles of incorporation provide otherwise, the board of directors of a corporation may adopt bylaws to be effective only in an emergency defined in subsection
+(a) Procedures for calling a meeting of the board of directors;
 
-(4) of this section. The emergency bylaws, which are subject to amendment or repeal by the shareholders, may contain all provisions necessary for managing the corporation during the emergency, including: (a) Procedures for calling a meeting of the board of directors; (b) Quorum requirements for the meeting; and (c) Designation of additional or substitute directors.
+(b) Quorum requirements for the meeting; and
+
+(c) Designation of additional or substitute directors.
 
 (2) All provisions of the regular bylaws consistent with the emergency bylaws remain effective during the emergency. The emergency bylaws are not effective after the emergency ends.
 
 (3) Corporate action taken in good faith in accordance with the emergency bylaws binds the corporation and may not be used to impose liability on a corporate director, officer, employee or agent.
 
-(4) An emergency exists for purposes of this section if a quorum of the corporation’s directors cannot readily be assembled because of some catastrophic event. [1987 c.52 §21] 
+(4) An emergency exists for purposes of this section if a quorum of the corporation’s directors cannot readily be assembled because of some catastrophic event. [1987 c.52 §21]
 
 ## Provenance & change history
 

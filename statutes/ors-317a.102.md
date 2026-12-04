@@ -23,7 +23,7 @@ enacted: 2020
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,11 +49,23 @@ ORS 317A.102 — Determination of commercial activity of taxpayer engaged in far
 
 ## Full text
 
-317A.102 Determination of commercial activity of taxpayer engaged in farming operation.
+317A.102 Determination of commercial activity of taxpayer engaged in farming operation. (1) As used in this section:
 
-(1) As used in this section: (a)(A) “Agricultural commodity” includes all agricultural, horticultural, viticultural and vegetable products produced in this state, including bees and honey. (B) “Agricultural commodity” does not include timber or timber products. (b) “Broker” means any person, other than a dealer, commission merchant or cash buyer, that negotiates the purchase or sale of any agricultural commodity but does not handle the agricultural commodity. (c) “Farming operation” means an entity doing business in a sector described under codes 111, 112 or 115 of the North American Industry Classification System. (d) “Processor” means an entity doing business as a food processor, as defined in ORS 307.455, or as the operator of a custom processing establishment, as defined in ORS 603.010, or otherwise engaged in the business of preparing an agricultural commodity for first sale.
+(a)(A) “Agricultural commodity” includes all agricultural, horticultural, viticultural and vegetable products produced in this state, including bees and honey.
 
-(2) A taxpayer that is engaged in a farming operation that sells agricultural commodities to a broker, processor or wholesaler may demonstrate the percentage of the taxpayer’s goods sold in this state compared to outside this state, for purposes of determining commercial activity, by: (a) Obtaining, from the broker, processor or wholesaler receiving an agricultural commodity from the taxpayer, a certificate that states the percentage; or (b) Using an industry average percentage, for sales of the agricultural commodity made the previous tax year, that is based on the most recent information from the United States Department of Agriculture National Agricultural Statistics Service and other sources of sales information. [2020 s.s.1 c.2 §6; 2023 c.397 §2] 
+(B) “Agricultural commodity” does not include timber or timber products.
+
+(b) “Broker” means any person, other than a dealer, commission merchant or cash buyer, that negotiates the purchase or sale of any agricultural commodity but does not handle the agricultural commodity.
+
+(c) “Farming operation” means an entity doing business in a sector described under codes 111, 112 or 115 of the North American Industry Classification System.
+
+(d) “Processor” means an entity doing business as a food processor, as defined in ORS 307.455, or as the operator of a custom processing establishment, as defined in ORS 603.010, or otherwise engaged in the business of preparing an agricultural commodity for first sale.
+
+(2) A taxpayer that is engaged in a farming operation that sells agricultural commodities to a broker, processor or wholesaler may demonstrate the percentage of the taxpayer’s goods sold in this state compared to outside this state, for purposes of determining commercial activity, by:
+
+(a) Obtaining, from the broker, processor or wholesaler receiving an agricultural commodity from the taxpayer, a certificate that states the percentage; or
+
+(b) Using an industry average percentage, for sales of the agricultural commodity made the previous tax year, that is based on the most recent information from the United States Department of Agriculture National Agricultural Statistics Service and other sources of sales information. [2020 s.s.1 c.2 §6; 2023 c.397 §2]
 
 ## Provenance & change history
 

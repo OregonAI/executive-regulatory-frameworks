@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 431A.866 — Prescribing practices. Chapter 431A (Chapter 431A), 2025 Editio
 
 ## Full text
 
-431A.866 Prescribing practices. The Oregon Health Authority shall coordinate with health professional regulatory boards to make resources available to practitioners regarding the best methods to change prescribing practices with respect to opioids and opiates and to incorporate alternative pain management options into prescribing practices. [2017 c.683 §21] 
+431A.866 Prescribing practices. The Oregon Health Authority shall coordinate with health professional regulatory boards to make resources available to practitioners regarding the best methods to change prescribing practices with respect to opioids and opiates and to incorporate alternative pain management options into prescribing practices. [2017 c.683 §21]
 
 ## Provenance & change history
 

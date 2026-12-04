@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 20.097 — Attorney fees and costs where defendant prevails in certain proce
 
 ## Full text
 
-20.097 Attorney fees and costs where defendant prevails in certain proceedings to enforce contract.
-
-(1) In any action or suit on a contract by an assignee of any right under that contract, the maker of that contract and the plaintiff in the action or suit on that contract shall be severally liable for any attorney fees and costs that may be awarded to the defendant in the action.
+20.097 Attorney fees and costs where defendant prevails in certain proceedings to enforce contract. (1) In any action or suit on a contract by an assignee of any right under that contract, the maker of that contract and the plaintiff in the action or suit on that contract shall be severally liable for any attorney fees and costs that may be awarded to the defendant in the action.
 
 (2) As used in this section, “maker” means the original party to the contract which is the subject of the action or suit who is the predecessor in interest of the plaintiff under the contract.
 
-(3) A maker shall be liable under this section only if the defense successfully asserted by the defendant existed at the time of the assignment of the contract. [1975 c.623 §2; 1989 c.1065 §1; 2001 c.542 §4] 
+(3) A maker shall be liable under this section only if the defense successfully asserted by the defendant existed at the time of the assignment of the contract. [1975 c.623 §2; 1989 c.1065 §1; 2001 c.542 §4]
 
 ## Provenance & change history
 

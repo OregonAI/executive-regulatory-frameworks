@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 286A.745 — Article XI-O Bond Administration Fund; purposes. Chapter 286A (
 
 ## Full text
 
-286A.745 Article XI-O Bond Administration Fund; purposes.
+286A.745 Article XI-O Bond Administration Fund; purposes. (1) The Article XI-O Bond Administration Fund is established in the State Treasury, separate and distinct from the General Fund. Interest earned on the bond administration fund must be credited to the bond administration fund. Amounts credited to the bond administration fund are continuously appropriated to the Oregon Department of Administrative Services for payment of bond-related costs. The department shall credit to the bond administration fund:
 
-(1) The Article XI-O Bond Administration Fund is established in the State Treasury, separate and distinct from the General Fund. Interest earned on the bond administration fund must be credited to the bond administration fund. Amounts credited to the bond administration fund are continuously appropriated to the Oregon Department of Administrative Services for payment of bond-related costs. The department shall credit to the bond administration fund: (a) Proceeds of Article XI-O bonds that were issued to pay bond-related costs that are not credited to the bond fund; (b) Amounts appropriated or otherwise provided by the Legislative Assembly for deposit in the bond administration fund; and (c) Amounts received in payment of a bill for bond-related costs that are not credited to the bond fund.
+(a) Proceeds of Article XI-O bonds that were issued to pay bond-related costs that are not credited to the bond fund;
 
-(2) The department may create separate accounts in the bond administration fund. [Formerly 286.745] 
+(b) Amounts appropriated or otherwise provided by the Legislative Assembly for deposit in the bond administration fund; and
+
+(c) Amounts received in payment of a bill for bond-related costs that are not credited to the bond fund.
+
+(2) The department may create separate accounts in the bond administration fund. [Formerly 286.745]
 
 ## Provenance & change history
 

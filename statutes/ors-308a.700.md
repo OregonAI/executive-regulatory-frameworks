@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 308A.700 — Definitions for ORS 308A.700 to 308A.733. Chapter 308A (Chapter
 
 (1) “Disqualification” includes the removal of forestland designation under ORS 321.359, 321.712, 321.716 or 321.842.
 
-(2) “Urban growth boundary” means an urban growth boundary contained in a city or county comprehensive plan that has been acknowledged by the Land Conservation and Development Commission pursuant to ORS 197.251 or an urban growth boundary that has been adopted by a metropolitan service district under ORS 268.390 (3). [1999 c.314 §33; 2003 c.454 §§19,21; 2003 c.621 §84] 
+(2) “Urban growth boundary” means an urban growth boundary contained in a city or county comprehensive plan that has been acknowledged by the Land Conservation and Development Commission pursuant to ORS 197.251 or an urban growth boundary that has been adopted by a metropolitan service district under ORS 268.390 (3). [1999 c.314 §33; 2003 c.454 §§19,21; 2003 c.621 §84]
 
 ## Provenance & change history
 

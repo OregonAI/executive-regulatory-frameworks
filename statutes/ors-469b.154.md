@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 469B.154 — Transferability of rental housing unit tax credit; rules. Chapt
 
 ## Full text
 
-469B.154 Transferability of rental housing unit tax credit; rules.
+469B.154 Transferability of rental housing unit tax credit; rules. (1) The owner of a rental housing unit may transfer a tax credit for energy conservation measures installed in rental housing units under ORS 469B.151 in exchange for a cash payment equal to the present value of the tax credit. To be eligible for a transfer, the energy conservation measures must have been recommended in an energy audit as provided in ORS 469.633 or 469.651.
 
-(1) The owner of a rental housing unit may transfer a tax credit for energy conservation measures installed in rental housing units under ORS 469B.151 in exchange for a cash payment equal to the present value of the tax credit. To be eligible for a transfer, the energy conservation measures must have been recommended in an energy audit as provided in ORS 469.633 or 469.651.
-
-(2) The State Department of Energy may establish by rule uniform discount rates to be used in calculating the present value of a tax credit under this section. [Formerly 469.208; 2017 c.727 §15] 
+(2) The State Department of Energy may establish by rule uniform discount rates to be used in calculating the present value of a tax credit under this section. [Formerly 469.208; 2017 c.727 §15]
 
 ## Provenance & change history
 

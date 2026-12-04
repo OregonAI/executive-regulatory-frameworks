@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 97.550 — Plots are indivisible. Chapter 97 (Rights and Duties Relating to 
 
 ## Full text
 
-97.550 Plots are indivisible. All plots, the use of which has been conveyed by deed or certificate of ownership as a separate plot, are indivisible except with the consent of the cemetery authority, or as provided by law. 
+97.550 Plots are indivisible. All plots, the use of which has been conveyed by deed or certificate of ownership as a separate plot, are indivisible except with the consent of the cemetery authority, or as provided by law.
 
 ## Provenance & change history
 

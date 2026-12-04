@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,9 @@ ORS 657B.230 — Application for reapproval of plan. Chapter 657B (Family and Me
 
 ## Full text
 
-657B.230 Application for reapproval of plan.
+657B.230 Application for reapproval of plan. (1) Except as provided in ORS 657B.240, an employer shall resubmit an application to the Director of the Employment Department for reapproval of a plan that was approved under ORS 657B.210. An employer shall apply for reapproval once a year for a three-year period following the date on which the director first approved the plan.
 
-(1) Except as provided in ORS 657B.240, an employer shall resubmit an application to the Director of the Employment Department for reapproval of a plan that was approved under ORS 657B.210. An employer shall apply for reapproval once a year for a three-year period following the date on which the director first approved the plan.
-
-(2) Unless an employer has made changes to a plan that were not considered by the director in a previously approved or reapproved application, an employer need not submit an application for reapproval of the plan after expiration of the three-year period described in subsection
-
-(1) of this section. [2019 c.700 §45] 
+(2) Unless an employer has made changes to a plan that were not considered by the director in a previously approved or reapproved application, an employer need not submit an application for reapproval of the plan after expiration of the three-year period described in subsection (1) of this section. [2019 c.700 §45]
 
 ## Provenance & change history
 

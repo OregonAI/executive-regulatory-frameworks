@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 79A.5210 — UCC 9-521. Uniform form of written financing statement and amen
 
 ## Full text
 
-79A.5210 UCC 9-521. Uniform form of written financing statement and amendment. A filing office that accepts written records may not refuse to accept a written initial financing statement, addendum or amendment in the form and format set forth in the final official text of the 2010 revisions to Article 9 of the Uniform Commercial Code promulgated by The American Law Institute and the Uniform Law Commission, except for a reason set forth in ORS 79A.5160 (2). [Formerly 79.0521] 
+79A.5210 UCC 9-521. Uniform form of written financing statement and amendment. A filing office that accepts written records may not refuse to accept a written initial financing statement, addendum or amendment in the form and format set forth in the final official text of the 2010 revisions to Article 9 of the Uniform Commercial Code promulgated by The American Law Institute and the Uniform Law Commission, except for a reason set forth in ORS 79A.5160 (2). [Formerly 79.0521]
 
 ## Provenance & change history
 

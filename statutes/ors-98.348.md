@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,21 @@ ORS 98.348 — Recovery of abandoned property by another state; form of claim; i
 
 ## Full text
 
-98.348 Recovery of abandoned property by another state; form of claim; indemnification of this state.
+98.348 Recovery of abandoned property by another state; form of claim; indemnification of this state. (1) At any time after property has been paid or delivered to the State Treasurer under ORS 98.352, another state may recover the property if one or more of the following is true:
 
-(1) At any time after property has been paid or delivered to the State Treasurer under ORS 98.352, another state may recover the property if one or more of the following is true: (a) The property was subjected to custody by this state because the records of the holder did not reflect the last-known address of the apparent owner when the property was presumed abandoned under ORS 98.302 to 98.436 and 98.992; and the other state establishes that the last-known address of the apparent owner or other person entitled to the property was in that state and under the laws of that state the property escheated to or was subject to a claim of abandonment by that state. (b) The last-known address of the apparent owner or other person entitled to the property, as reflected by the records of the holder, is in the other state and under the laws of that state the property has escheated to or become subject to a claim of abandonment by that state. (c) The records of the holder were erroneous in that they did not accurately reflect the owner of the property and the last-known address of the owner is in the other state and under the laws of that state the property escheated to or was subject to a claim of abandonment by that state. (d) The property was subjected to custody by this state and under the laws of the state of domicile of the holder the property has escheated to or become subject to a claim of abandonment by that state. (e) The property is the sum payable on a traveler’s check, money order or other similar instrument that was subjected to custody by this state under ORS 98.309, and the instrument was purchased in the other state and under the laws of that state the property escheated to or became subject to a claim of abandonment by that state.
+(a) The property was subjected to custody by this state because the records of the holder did not reflect the last-known address of the apparent owner when the property was presumed abandoned under ORS 98.302 to 98.436 and 98.992; and the other state establishes that the last-known address of the apparent owner or other person entitled to the property was in that state and under the laws of that state the property escheated to or was subject to a claim of abandonment by that state.
+
+(b) The last-known address of the apparent owner or other person entitled to the property, as reflected by the records of the holder, is in the other state and under the laws of that state the property has escheated to or become subject to a claim of abandonment by that state.
+
+(c) The records of the holder were erroneous in that they did not accurately reflect the owner of the property and the last-known address of the owner is in the other state and under the laws of that state the property escheated to or was subject to a claim of abandonment by that state.
+
+(d) The property was subjected to custody by this state and under the laws of the state of domicile of the holder the property has escheated to or become subject to a claim of abandonment by that state.
+
+(e) The property is the sum payable on a traveler’s check, money order or other similar instrument that was subjected to custody by this state under ORS 98.309, and the instrument was purchased in the other state and under the laws of that state the property escheated to or became subject to a claim of abandonment by that state.
 
 (2) The claim of another state to recover escheated or unclaimed property must be presented in a form prescribed by the State Treasurer. The State Treasurer shall decide the claim within 90 days after it is presented.
 
-(3) The State Treasurer shall require a state, before recovering property under this section, to agree to indemnify this state and its officers and employees against any liability on a claim for the property. [1983 c.716 §36; 1993 c.694 §5; 2019 c.678 §9] 
+(3) The State Treasurer shall require a state, before recovering property under this section, to agree to indemnify this state and its officers and employees against any liability on a claim for the property. [1983 c.716 §36; 1993 c.694 §5; 2019 c.678 §9]
 
 ## Provenance & change history
 

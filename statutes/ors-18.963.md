@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,25 @@ ORS 18.963 — Who may redeem. Chapter 18 (Judgments), 2025 Edition.
 
 ## Full text
 
-18.963 Who may redeem.
+18.963 Who may redeem. (1) Subject to subsection (3) of this section, property that is described in ORS 18.962 and that is sold at an execution sale may be redeemed by:
 
-(1) Subject to subsection
+(a) The judgment debtor;
 
-(3) of this section, property that is described in ORS 18.962 and that is sold at an execution sale may be redeemed by: (a) The judgment debtor; (b) A mortgagor whose interest in the property was sold at the execution sale; (c) Any person with a lien against the property that has a priority that is inferior to the claim of the judgment creditor; or (d) The successor in interest of any person described in paragraph (a), (b) or (c) of this subsection.
+(b) A mortgagor whose interest in the property was sold at the execution sale;
 
-(2) Subject to subsection
+(c) Any person with a lien against the property that has a priority that is inferior to the claim of the judgment creditor; or
 
-(3) of this section, for the purposes of ORS 18.960 to 18.985: (a) All references to a judgment debtor include a mortgagor whose interest in the property that was sold at the execution sale and any successor in interest to such a mortgagor; (b) All references to a judgment debtor include a successor in interest to a judgment debtor; and (c) A person described in subsection (1)(c) of this section, and any successor in interest of that person, is a lien claimant.
+(d) The successor in interest of any person described in paragraph (a), (b) or (c) of this subsection.
 
-(3) Any person described in subsection
+(2) Subject to subsection (3) of this section, for the purposes of ORS 18.960 to 18.985:
 
-(1) of this section who conveys all of the person’s interest in property sold on execution to a successor in interest may not redeem the property. [2005 c.542 §39] 
+(a) All references to a judgment debtor include a mortgagor whose interest in the property that was sold at the execution sale and any successor in interest to such a mortgagor;
+
+(b) All references to a judgment debtor include a successor in interest to a judgment debtor; and
+
+(c) A person described in subsection (1)(c) of this section, and any successor in interest of that person, is a lien claimant.
+
+(3) Any person described in subsection (1) of this section who conveys all of the person’s interest in property sold on execution to a successor in interest may not redeem the property. [2005 c.542 §39]
 
 ## Provenance & change history
 

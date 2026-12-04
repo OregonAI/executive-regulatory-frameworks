@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 1.755 — Gifts, grants and donations; Council on Court Procedures Account. 
 
 ## Full text
 
-1.755 Gifts, grants and donations; Council on Court Procedures Account.
+1.755 Gifts, grants and donations; Council on Court Procedures Account. (1) The Council on Court Procedures is authorized to accept gifts, grants and donations from any source for expenditure to carry out the duties, functions and powers of the council.
 
-(1) The Council on Court Procedures is authorized to accept gifts, grants and donations from any source for expenditure to carry out the duties, functions and powers of the council.
-
-(2) The Council on Court Procedures Account is established separate and distinct from the General Fund. All moneys received by the council, other than appropriations from the General Fund, shall be deposited into the account and are continuously appropriated to the council to carry out the duties, functions and powers of the council. [1995 c.61 §3; reenacted by 1997 c.196 §3; 2001 c.716 §20] 
+(2) The Council on Court Procedures Account is established separate and distinct from the General Fund. All moneys received by the council, other than appropriations from the General Fund, shall be deposited into the account and are continuously appropriated to the council to carry out the duties, functions and powers of the council. [1995 c.61 §3; reenacted by 1997 c.196 §3; 2001 c.716 §20]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,17 +58,21 @@ ORS 419C.453 — Detention; when authorized. Chapter 419C (Chapter 419C), 2025 E
 
 ## Full text
 
-419C.453 Detention; when authorized.
+419C.453 Detention; when authorized. (1) Pursuant to a hearing, the juvenile court may order an adjudicated youth placed in a detention facility for a specific period of time not to exceed eight days, in addition to time already spent in the facility, unless a program plan that is in conformance with standards established by the Youth Development Council has been filed with and approved by the council, in which case the adjudicated youth may be held in detention for a maximum of 30 days in addition to time already spent in the facility, when:
 
-(1) Pursuant to a hearing, the juvenile court may order an adjudicated youth placed in a detention facility for a specific period of time not to exceed eight days, in addition to time already spent in the facility, unless a program plan that is in conformance with standards established by the Youth Development Council has been filed with and approved by the council, in which case the adjudicated youth may be held in detention for a maximum of 30 days in addition to time already spent in the facility, when: (a) The adjudicated youth has been found to be within the jurisdiction of the juvenile court by reason of having committed an act that would be a crime if committed by an adult; or (b) The adjudicated youth has been placed on formal probation for an act that would be a crime if committed by an adult, and has been found to have violated a condition of that probation.
+(a) The adjudicated youth has been found to be within the jurisdiction of the juvenile court by reason of having committed an act that would be a crime if committed by an adult; or
 
-(2) Pursuant to a hearing, the juvenile court may order an adjudicated youth who is at least 18 years of age placed in a jail or other place where adults are detained. The placement must be for a specific period of time and may not exceed eight days in addition to time already spent in a juvenile detention facility or jail. The court may order placement under this subsection when: (a) The adjudicated youth has been found to be within the jurisdiction of the juvenile court by reason of having committed an act that would be a crime if committed by an adult; or (b) The adjudicated youth has been placed on formal probation for an act that would be a crime if committed by an adult, and has been found to have violated a condition of that probation.
+(b) The adjudicated youth has been placed on formal probation for an act that would be a crime if committed by an adult, and has been found to have violated a condition of that probation.
 
-(3) In order to detain an adjudicated youth under subsection
+(2) Pursuant to a hearing, the juvenile court may order an adjudicated youth who is at least 18 years of age placed in a jail or other place where adults are detained. The placement must be for a specific period of time and may not exceed eight days in addition to time already spent in a juvenile detention facility or jail. The court may order placement under this subsection when:
 
-(2) of this section, the court shall make case-specific findings that placement in a jail or other place where adults are detained meets the specific needs of the adjudicated youth.
+(a) The adjudicated youth has been found to be within the jurisdiction of the juvenile court by reason of having committed an act that would be a crime if committed by an adult; or
 
-(4) As used in this section, “adult” does not include a person who is 18 years of age or older and is alleged to be, or has been found to be, within the jurisdiction of the juvenile court under ORS 419C.005. [1993 c.33 §231; 2001 c.904 §5; 2001 c.905 §6; 2003 c.396 §111; 2003 c.442 §3; 2005 c.503 §17; 2012 c.37 §61; 2021 c.489 §73] 
+(b) The adjudicated youth has been placed on formal probation for an act that would be a crime if committed by an adult, and has been found to have violated a condition of that probation.
+
+(3) In order to detain an adjudicated youth under subsection (2) of this section, the court shall make case-specific findings that placement in a jail or other place where adults are detained meets the specific needs of the adjudicated youth.
+
+(4) As used in this section, “adult” does not include a person who is 18 years of age or older and is alleged to be, or has been found to be, within the jurisdiction of the juvenile court under ORS 419C.005. [1993 c.33 §231; 2001 c.904 §5; 2001 c.905 §6; 2003 c.396 §111; 2003 c.442 §3; 2005 c.503 §17; 2012 c.37 §61; 2021 c.489 §73]
 
 ## Provenance & change history
 

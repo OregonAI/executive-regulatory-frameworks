@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,19 @@ ORS 646A.406 — Presumption of reasonable attempt to conform; extension of time
 
 ## Full text
 
-646A.406 Presumption of reasonable attempt to conform; extension of time for repairs; notice to manufacturer.
+646A.406 Presumption of reasonable attempt to conform; extension of time for repairs; notice to manufacturer. (1) It is presumed that a reasonable number of attempts have been undertaken to conform a motor vehicle to the applicable manufacturer’s express warranties if, during the two-year period following the date of original delivery of the motor vehicle to a consumer or during the period ending on the date on which the mileage on the motor vehicle reaches 24,000 miles, whichever period ends first:
 
-(1) It is presumed that a reasonable number of attempts have been undertaken to conform a motor vehicle to the applicable manufacturer’s express warranties if, during the two-year period following the date of original delivery of the motor vehicle to a consumer or during the period ending on the date on which the mileage on the motor vehicle reaches 24,000 miles, whichever period ends first: (a) The manufacturer or an agent or authorized dealer of the manufacturer has subjected the nonconformity to repair or correction three or more times and has had an opportunity to cure the defect alleged, but the nonconformity continues to exist; (b) The motor vehicle is out of service by reason of repair or correction for a cumulative total of 30 or more calendar days or 60 or more calendar days if the vehicle is a motor home; or (c) The manufacturer or an agent or authorized dealer of the manufacturer has subjected a nonconformity that is likely to cause death or serious bodily injury to repair or correction at least one time and has made a final attempt to repair or correct the nonconformity, but the nonconformity continues to exist.
+(a) The manufacturer or an agent or authorized dealer of the manufacturer has subjected the nonconformity to repair or correction three or more times and has had an opportunity to cure the defect alleged, but the nonconformity continues to exist;
 
-(2) A repair or correction for purposes of subsection
+(b) The motor vehicle is out of service by reason of repair or correction for a cumulative total of 30 or more calendar days or 60 or more calendar days if the vehicle is a motor home; or
 
-(1) of this section includes a repair that must take place after the expiration of the earlier of either period.
+(c) The manufacturer or an agent or authorized dealer of the manufacturer has subjected a nonconformity that is likely to cause death or serious bodily injury to repair or correction at least one time and has made a final attempt to repair or correct the nonconformity, but the nonconformity continues to exist.
+
+(2) A repair or correction for purposes of subsection (1) of this section includes a repair that must take place after the expiration of the earlier of either period.
 
 (3) The period ending on the date on which the mileage on the motor vehicle reaches 24,000 miles, the two-year period and the 30-day period shall be extended by any period of time during which repair services are not available to the consumer because of a war, invasion, strike, fire, flood or other natural disaster.
 
-(4) The presumption described in subsection
-
-(1) of this section does not apply against a manufacturer unless the manufacturer has received prior direct written notification from or on behalf of the consumer and has had an opportunity to cure the defect alleged. [Formerly 646.345; 2009 c.448 §4] 
+(4) The presumption described in subsection (1) of this section does not apply against a manufacturer unless the manufacturer has received prior direct written notification from or on behalf of the consumer and has had an opportunity to cure the defect alleged. [Formerly 646.345; 2009 c.448 §4]
 
 ## Provenance & change history
 

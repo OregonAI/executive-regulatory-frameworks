@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,25 @@ ORS 65.027 — Certificate of existence or authorization. Chapter 65 (Nonprofit 
 
 ## Full text
 
-65.027 Certificate of existence or authorization.
+65.027 Certificate of existence or authorization. (1) Anyone may apply to the Secretary of State to furnish a certificate of existence for a domestic corporation or a certificate of authorization for a foreign corporation.
 
-(1) Anyone may apply to the Secretary of State to furnish a certificate of existence for a domestic corporation or a certificate of authorization for a foreign corporation.
+(2) A certificate of existence or authorization, when issued, means that:
 
-(2) A certificate of existence or authorization, when issued, means that: (a) The domestic corporation’s corporate name or the foreign corporation’s corporate name is of active record in this state; (b) The domestic corporation is duly incorporated under the law of this state or the foreign corporation is authorized to transact business in this state; (c) All fees payable to the Secretary of State under this chapter have been paid, if nonpayment affects the existence or authorization of the domestic corporation or foreign corporation; (d) An annual report if required by ORS 65.787 has been filed by the Secretary of State within the preceding 14 months; and (e) Articles of dissolution or an application for withdrawal have not been filed by the Secretary of State.
+(a) The domestic corporation’s corporate name or the foreign corporation’s corporate name is of active record in this state;
+
+(b) The domestic corporation is duly incorporated under the law of this state or the foreign corporation is authorized to transact business in this state;
+
+(c) All fees payable to the Secretary of State under this chapter have been paid, if nonpayment affects the existence or authorization of the domestic corporation or foreign corporation;
+
+(d) An annual report if required by ORS 65.787 has been filed by the Secretary of State within the preceding 14 months; and
+
+(e) Articles of dissolution or an application for withdrawal have not been filed by the Secretary of State.
 
 (3) A person may apply to the Secretary of State to issue a certificate covering any fact of record.
 
-(4) Subject to any qualification stated in the certificate, a certificate of existence or authorization issued by the Secretary of State may be relied upon as conclusive evidence that the domestic corporation or foreign corporation is in existence or is authorized to transact business in this state. [1989 c.1010 §11; 2019 c.174 §13] (Secretary of State) 
+(4) Subject to any qualification stated in the certificate, a certificate of existence or authorization issued by the Secretary of State may be relied upon as conclusive evidence that the domestic corporation or foreign corporation is in existence or is authorized to transact business in this state. [1989 c.1010 §11; 2019 c.174 §13]
+
+(Secretary of State)
 
 ## Provenance & change history
 

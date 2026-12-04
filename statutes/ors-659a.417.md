@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,11 @@ ORS 659A.417 — Violation of ORS 659A.413. Chapter 659A (Chapter 659A), 2025 Ed
 
 ## Full text
 
-659A.417 Violation of ORS 659A.413. Violation of ORS 659A.413 is a Class D violation. [2009 c.415 §4] Note: See note under 659A.411. (Closed Captioning on Television Receivers) 
+659A.417 Violation of ORS 659A.413. Violation of ORS 659A.413 is a Class D violation. [2009 c.415 §4]
+
+Note: See note under 659A.411.
+
+(Closed Captioning on Television Receivers)
 
 ## Provenance & change history
 

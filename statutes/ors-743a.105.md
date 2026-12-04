@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,11 +49,11 @@ ORS 743A.105 — HPV vaccine. Chapter 743A (Chapter 743A), 2025 Edition.
 
 ## Full text
 
-743A.105 HPV vaccine.
+743A.105 HPV vaccine. (1) All health benefit plans, as defined in ORS 743B.005, shall include coverage of the human papillomavirus vaccine for beneficiaries under the health benefit plan who are at least 11 years of age but no older than 26 years of age.
 
-(1) All health benefit plans, as defined in ORS 743B.005, shall include coverage of the human papillomavirus vaccine for beneficiaries under the health benefit plan who are at least 11 years of age but no older than 26 years of age.
+(2) ORS 743A.001 does not apply to this section. [2009 c.630 §2; 2017 c.152 §6]
 
-(2) ORS 743A.001 does not apply to this section. [2009 c.630 §2; 2017 c.152 §6] Note: 743A.105 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743A or any series therein. See Preface to Oregon Revised Statutes for further explanation. 
+Note: 743A.105 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743A or any series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

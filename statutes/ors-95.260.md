@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,21 @@ ORS 95.260 — Remedies of creditor. Chapter 95 (Uniform Voidable Transactions A
 
 ## Full text
 
-95.260 Remedies of creditor.
+95.260 Remedies of creditor. (1) In any action for relief against a transfer or obligation under ORS 95.200 to 95.310, a creditor, subject to the limitations provided in ORS 95.270, may obtain:
 
-(1) In any action for relief against a transfer or obligation under ORS 95.200 to 95.310, a creditor, subject to the limitations provided in ORS 95.270, may obtain: (a) Avoidance of the transfer or obligation to the extent necessary to satisfy the creditor’s claim. (b) An attachment or other provisional remedy against the asset transferred or other property of the transferee in accordance with the procedure prescribed by any applicable provision of any other statute or the Oregon Rules of Civil Procedure. (c) Subject to applicable principles of equity and in accordance with applicable rules of civil procedure: (A) An injunction against further disposition by the debtor or a transferee, or both, of the asset transferred or of other property; (B) Appointment of a receiver to take charge of the asset transferred or of other property of the transferee; or (C) Any other relief the circumstances may require.
+(a) Avoidance of the transfer or obligation to the extent necessary to satisfy the creditor’s claim.
 
-(2) If a creditor has obtained a judgment on a claim against the debtor and if the court so orders, the creditor may levy execution on the asset transferred or its proceeds. [1985 c.664 §7] 
+(b) An attachment or other provisional remedy against the asset transferred or other property of the transferee in accordance with the procedure prescribed by any applicable provision of any other statute or the Oregon Rules of Civil Procedure.
+
+(c) Subject to applicable principles of equity and in accordance with applicable rules of civil procedure:
+
+(A) An injunction against further disposition by the debtor or a transferee, or both, of the asset transferred or of other property;
+
+(B) Appointment of a receiver to take charge of the asset transferred or of other property of the transferee; or
+
+(C) Any other relief the circumstances may require.
+
+(2) If a creditor has obtained a judgment on a claim against the debtor and if the court so orders, the creditor may levy execution on the asset transferred or its proceeds. [1985 c.664 §7]
 
 ## Provenance & change history
 

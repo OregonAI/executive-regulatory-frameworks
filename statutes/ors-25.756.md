@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 25.756 — Identifying persons holding licenses, certificates, permits and r
 
 (2) All entities that issue licenses, certificates, permits or registrations that a person is required by state law to possess to engage in an occupation, profession or recreational hunting or fishing or to use a particular occupational or professional title; and
 
-(3) The Department of Transportation. [1993 c.365 §4; 1995 c.620 §2; 1995 c.750 §8; 1997 c.704 §38; 1999 c.80 §12; 2021 c.351 §2] 
+(3) The Department of Transportation. [1993 c.365 §4; 1995 c.620 §2; 1995 c.750 §8; 1997 c.704 §38; 1999 c.80 §12; 2021 c.351 §2]
 
 ## Provenance & change history
 

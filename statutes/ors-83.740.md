@@ -23,7 +23,7 @@ enacted: 1971
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 83.740 — Duties of seller upon cancellation of sale or revocation of offer
 
 ## Full text
 
-83.740 Duties of seller upon cancellation of sale or revocation of offer to purchase.
-
-(1) The seller must tender to the buyer any payments made by the buyer and any note or other evidence of indebtedness within 10 days after a home solicitation sale has been canceled or an offer to purchase has been revoked.
+83.740 Duties of seller upon cancellation of sale or revocation of offer to purchase. (1) The seller must tender to the buyer any payments made by the buyer and any note or other evidence of indebtedness within 10 days after a home solicitation sale has been canceled or an offer to purchase has been revoked.
 
 (2) If the down payment includes goods traded in, the goods must be tendered in substantially as good condition as when received by the seller. If the seller fails to tender the goods as provided by this section, the buyer may elect to recover an amount equal to the trade-in allowance stated in the agreement.
 
-(3) The buyer may retain possession of goods delivered to the buyer by the seller, and has a lien on the goods in the possession or control of the buyer for any recovery to which the buyer is entitled, until the seller has complied with the obligations imposed by this section. [1971 c.744 §21(4); 1977 c.170 §3] 
+(3) The buyer may retain possession of goods delivered to the buyer by the seller, and has a lien on the goods in the possession or control of the buyer for any recovery to which the buyer is entitled, until the seller has complied with the obligations imposed by this section. [1971 c.744 §21(4); 1977 c.170 §3]
 
 ## Provenance & change history
 

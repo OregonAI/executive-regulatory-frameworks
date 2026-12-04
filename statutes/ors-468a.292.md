@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 468A.292 — Oregon Climate Corps Fund. Chapter 468A (Chapter 468A), 2025 Ed
 
 ## Full text
 
-468A.292 Oregon Climate Corps Fund. The Oregon Climate Corps Fund is established in the State Treasury, separate and distinct from the General Fund. Interest earned by the Oregon Climate Corps Fund shall be credited to the fund. Moneys in the fund are continuously appropriated to the University of Oregon for the purposes specified in ORS 468A.290. [2009 c.480 §2] Note: See note under 468A.290. 
+468A.292 Oregon Climate Corps Fund. The Oregon Climate Corps Fund is established in the State Treasury, separate and distinct from the General Fund. Interest earned by the Oregon Climate Corps Fund shall be credited to the fund. Moneys in the fund are continuously appropriated to the University of Oregon for the purposes specified in ORS 468A.290. [2009 c.480 §2]
+
+Note: See note under 468A.290.
 
 ## Provenance & change history
 

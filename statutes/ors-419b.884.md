@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,25 @@ ORS 419B.884 — Depositions; procedure. Chapter 419B (Chapter 419B), 2025 Editi
 
 ## Full text
 
-419B.884 Depositions; procedure.
+419B.884 Depositions; procedure. (1) After the commencement of a proceeding under ORS 419B.100 or 419B.500, a party may move the court for an order allowing a deposition to be taken to perpetuate the testimony of a witness who is:
 
-(1) After the commencement of a proceeding under ORS 419B.100 or 419B.500, a party may move the court for an order allowing a deposition to be taken to perpetuate the testimony of a witness who is: (a) Outside the jurisdiction of, or otherwise not subject to the process of, the court; or (b) Unable to attend because of age, sickness, infirmity, imprisonment or undue hardship.
+(a) Outside the jurisdiction of, or otherwise not subject to the process of, the court; or
 
-(2) The affidavit in support of the motion to take a deposition to perpetuate testimony, in addition to setting forth the reasons described in subsection (1)(a) and (b) of this section, shall also set forth: (a) The reasons why the testimony of the witness sought to be deposed cannot be taken by telephone at the time of the hearing; (b) Where the deposition is to be taken; (c) The manner of recording the deposition; and (d) A brief statement of the substance of the testimony that the witness is expected to give.
+(b) Unable to attend because of age, sickness, infirmity, imprisonment or undue hardship.
+
+(2) The affidavit in support of the motion to take a deposition to perpetuate testimony, in addition to setting forth the reasons described in subsection (1)(a) and (b) of this section, shall also set forth:
+
+(a) The reasons why the testimony of the witness sought to be deposed cannot be taken by telephone at the time of the hearing;
+
+(b) Where the deposition is to be taken;
+
+(c) The manner of recording the deposition; and
+
+(d) A brief statement of the substance of the testimony that the witness is expected to give.
 
 (3) If the court finds that taking a deposition will best promote the just, speedy and inexpensive resolution of one or more issues in the proceeding or that taking a deposition is necessary to meet the requirements of due process, the court shall grant the motion.
 
-(4) If the motion is granted, the court may, in its discretion, set conditions regarding the time, place and method of taking the deposition. [Formerly 419B.315] 
+(4) If the motion is granted, the court may, in its discretion, set conditions regarding the time, place and method of taking the deposition. [Formerly 419B.315]
 
 ## Provenance & change history
 

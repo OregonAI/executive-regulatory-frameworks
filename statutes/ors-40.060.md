@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 40.060 — Rule 201(a). Scope. Chapter 40 (Evidence Code), 2025 Edition.
 
 ## Full text
 
-40.060 Rule 201(a). Scope. ORS 40.060 to 40.085 govern judicial notice of adjudicative facts. ORS 40.090 governs judicial notice of law. [1981 c.892 §7] 
+40.060 Rule 201(a). Scope. ORS 40.060 to 40.085 govern judicial notice of adjudicative facts. ORS 40.090 governs judicial notice of law. [1981 c.892 §7]
 
 ## Provenance & change history
 

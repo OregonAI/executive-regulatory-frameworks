@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,9 @@ ORS 419A.265 — Eligibility for order of expunction for certain adjudications i
 
 (2) The applicant has not been adjudicated or convicted for any other act or offense, excluding motor vehicle violations; and
 
-(3) The applicant has complied with and performed all conditions of the adjudication. [2015 c.844 §2; 2017 c.21 §104; 2021 c.585 §8; 2023 c.182 §5] Note: 419A.265 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 419A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(3) The applicant has complied with and performed all conditions of the adjudication. [2015 c.844 §2; 2017 c.21 §104; 2021 c.585 §8; 2023 c.182 §5]
+
+Note: 419A.265 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 419A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.100 — Substitution of personal representative as party defendant. Chapt
 
 ## Full text
 
-30.100 Substitution of personal representative as party defendant. In the event of the death of a wrongdoer, as designated in ORS 30.080, while an action is pending, the court, upon motion of the plaintiff, shall cause to be substituted as defendant the personal representative of the wrongdoer, and the action shall continue against such personal representative. 
+30.100 Substitution of personal representative as party defendant. In the event of the death of a wrongdoer, as designated in ORS 30.080, while an action is pending, the court, upon motion of the plaintiff, shall cause to be substituted as defendant the personal representative of the wrongdoer, and the action shall continue against such personal representative.
 
 ## Provenance & change history
 

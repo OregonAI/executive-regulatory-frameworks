@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 37.020 — Receivership described. Chapter 37 (Receivership), 2025 Edition.
 
 ## Full text
 
-37.020 Receivership described. Receivership is the process by which a court appoints a person to take charge of property during the pendency of an action or upon a judgment or order entered therein and to manage or dispose of the property as the court may direct. [2017 c.358 §2] 
+37.020 Receivership described. Receivership is the process by which a court appoints a person to take charge of property during the pendency of an action or upon a judgment or order entered therein and to manage or dispose of the property as the court may direct. [2017 c.358 §2]
 
 ## Provenance & change history
 

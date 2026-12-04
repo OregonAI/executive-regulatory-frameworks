@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419C.346 — Juvenile court’s retention of authority over parent. Chapter 
 
 ## Full text
 
-419C.346 Juvenile court’s retention of authority over parent. If the juvenile court waives a youth to another court under ORS 419C.349 (1)(b) or 419C.370 for disposition as an adult, the juvenile court nevertheless may retain jurisdiction over the youth’s parents or guardians under ORS 419C.570. However, if the court enters an order of waiver under ORS 419C.349 (1)(a) or 419C.364, jurisdiction over the parents or guardians under ORS 419C.570 shall terminate. [1993 c.33 §212; 1993 c.546 §77; 2019 c.634 §16] 
+419C.346 Juvenile court’s retention of authority over parent. If the juvenile court waives a youth to another court under ORS 419C.349 (1)(b) or 419C.370 for disposition as an adult, the juvenile court nevertheless may retain jurisdiction over the youth’s parents or guardians under ORS 419C.570. However, if the court enters an order of waiver under ORS 419C.349 (1)(a) or 419C.364, jurisdiction over the parents or guardians under ORS 419C.570 shall terminate. [1993 c.33 §212; 1993 c.546 §77; 2019 c.634 §16]
 
 ## Provenance & change history
 

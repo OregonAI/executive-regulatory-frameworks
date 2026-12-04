@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,11 @@ ORS 18.190 — Spousal support awards in judgments entered before January 1, 200
 
 ## Full text
 
-18.190 Spousal support awards in judgments entered before January 1, 2004.
+18.190 Spousal support awards in judgments entered before January 1, 2004. (1) The judgment lien for the spousal support award portion of a judgment that is entered before January 1, 2004, including any installment arrearage liens that arise under the judgment, expires 10 years after the entry of the judgment that first establishes the support obligation unless a certificate of extension is filed under ORS 18.182, or the judgment was renewed in the manner provided by the statutes in effect immediately before January 1, 2004, within 10 years after the judgment was entered.
 
-(1) The judgment lien for the spousal support award portion of a judgment that is entered before January 1, 2004, including any installment arrearage liens that arise under the judgment, expires 10 years after the entry of the judgment that first establishes the support obligation unless a certificate of extension is filed under ORS 18.182, or the judgment was renewed in the manner provided by the statutes in effect immediately before January 1, 2004, within 10 years after the judgment was entered.
+(2) ORS 18.180 (6) does not operate to revive the judgment lien of any judgment that expired before January 1, 2004, under the statutes in effect immediately before January 1, 2004.
 
-(2) ORS 18.180
-
-(6) does not operate to revive the judgment lien of any judgment that expired before January 1, 2004, under the statutes in effect immediately before January 1, 2004.
-
-(3) This section and ORS 18.180
-
-(6) do not limit the time during which judgment remedies are available for any judgment entered before January 1, 2004, and those judgments may continue to be enforced for the time provided by the law in effect immediately before January 1, 2004, subject to any requirement for renewal of those judgments. [2003 c.576 §21] 
+(3) This section and ORS 18.180 (6) do not limit the time during which judgment remedies are available for any judgment entered before January 1, 2004, and those judgments may continue to be enforced for the time provided by the law in effect immediately before January 1, 2004, subject to any requirement for renewal of those judgments. [2003 c.576 §21]
 
 ## Provenance & change history
 

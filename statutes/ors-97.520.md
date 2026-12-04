@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 97.520 — Sale or offer to sell cemetery plot upon promise of resale at fin
 
 ## Full text
 
-97.520 Sale or offer to sell cemetery plot upon promise of resale at financial profit. A person, firm or corporation may not sell or offer to sell a cemetery plot upon the promise, representation or inducement of resale at a financial profit, except with the consent and approval of the Director of the Department of Consumer and Business Services. Each violation of this section constitutes a separate offense. [Amended by 1989 c.171 §13; 2007 c.661 §4] 
+97.520 Sale or offer to sell cemetery plot upon promise of resale at financial profit. A person, firm or corporation may not sell or offer to sell a cemetery plot upon the promise, representation or inducement of resale at a financial profit, except with the consent and approval of the Director of the Department of Consumer and Business Services. Each violation of this section constitutes a separate offense. [Amended by 1989 c.171 §13; 2007 c.661 §4]
 
 ## Provenance & change history
 

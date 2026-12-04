@@ -23,7 +23,7 @@ enacted: 1969
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 7.230 — Probate and juvenile court records to be kept separate. Chapter 7 
 
 ## Full text
 
-7.230 Probate and juvenile court records to be kept separate. Insofar as may be practicable and convenient the records and proceedings pertaining to probate and juvenile matters shall be kept separate from the other records and proceedings of the circuit courts. [Amended by 1969 c.591 §267] 
+7.230 Probate and juvenile court records to be kept separate. Insofar as may be practicable and convenient the records and proceedings pertaining to probate and juvenile matters shall be kept separate from the other records and proceedings of the circuit courts. [Amended by 1969 c.591 §267]
 
 ## Provenance & change history
 

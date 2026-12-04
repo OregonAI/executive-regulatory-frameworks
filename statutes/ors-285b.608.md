@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 285B.608 — Application for certification; requirements. Chapter 285B (Chap
 
 ## Full text
 
-285B.608 Application for certification; requirements.
-
-(1) An employer may apply to the Oregon Business Development Department for certification under ORS 285B.605.
+285B.608 Application for certification; requirements. (1) An employer may apply to the Oregon Business Development Department for certification under ORS 285B.605.
 
 (2) The application shall be made in writing in a form prescribed by the department.
 
-(3) The application must include a verified statement by the employer that the employer would not plan on hiring 50 or more new full-time employees in this state but for the availability of the loans provided by the Oregon Business Retention and Expansion Program established under ORS 285B.615. [2011 c.549 §4] Note: See note under 285B.600. 
+(3) The application must include a verified statement by the employer that the employer would not plan on hiring 50 or more new full-time employees in this state but for the availability of the loans provided by the Oregon Business Retention and Expansion Program established under ORS 285B.615. [2011 c.549 §4]
+
+Note: See note under 285B.600.
 
 ## Provenance & change history
 

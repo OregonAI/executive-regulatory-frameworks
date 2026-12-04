@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 181A.460 — Training in missing persons cases. Chapter 181A (State Police; 
 
 ## Full text
 
-181A.460 Training in missing persons cases. Subject to the availability of funds, the Board on Public Safety Standards and Training shall ensure that all police officers and certified reserve officers are trained to investigate and report cases of missing children and adults. When federal training programs are made available to the state at no cost to the state, the board shall offer the training to police officers and certified reserve officers. [Formerly 181.643] 
+181A.460 Training in missing persons cases. Subject to the availability of funds, the Board on Public Safety Standards and Training shall ensure that all police officers and certified reserve officers are trained to investigate and report cases of missing children and adults. When federal training programs are made available to the state at no cost to the state, the board shall offer the training to police officers and certified reserve officers. [Formerly 181.643]
 
 ## Provenance & change history
 

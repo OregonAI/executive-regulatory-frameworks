@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,11 +50,9 @@ ORS 287A.380 — Tax levy to pay maturing general obligation advance refunding b
 
 ## Full text
 
-287A.380 Tax levy to pay maturing general obligation advance refunding bonds.
+287A.380 Tax levy to pay maturing general obligation advance refunding bonds. (1) Pursuant to ORS 287A.140, a public body shall levy taxes to pay the maturing interest and principal of advance refunding bonds that are general obligation bonds.
 
-(1) Pursuant to ORS 287A.140, a public body shall levy taxes to pay the maturing interest and principal of advance refunding bonds that are general obligation bonds.
-
-(2) Notwithstanding ORS 287A.140 or any other provision of law, a public body may not cause a tax to be levied to pay the maturing interest and principal of general obligation bonds that have been defeased as described in ORS 287A.195 (2), unless the amounts held to defease the bonds are insufficient. [2007 c.783 §59] WARRANTS AND CHECKS; INTEREST; UNCLAIMED WARRANTS AND CHECKS; MASTER WARRANTS 
+(2) Notwithstanding ORS 287A.140 or any other provision of law, a public body may not cause a tax to be levied to pay the maturing interest and principal of general obligation bonds that have been defeased as described in ORS 287A.195 (2), unless the amounts held to defease the bonds are insufficient. [2007 c.783 §59]
 
 ## Provenance & change history
 

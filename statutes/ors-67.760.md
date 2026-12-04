@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 67.760 — Appeal from revocation. Chapter 67 (Partnerships; Limited Liabili
 
 ## Full text
 
-67.760 Appeal from revocation. In addition to any other legal remedy which may be available, a foreign limited liability partnership shall have the right to appeal the Secretary of State’s revocation of its authority to transact business in this state pursuant to the provisions of ORS chapter 183. [1997 c.775 §77] 
+67.760 Appeal from revocation. In addition to any other legal remedy which may be available, a foreign limited liability partnership shall have the right to appeal the Secretary of State’s revocation of its authority to transact business in this state pursuant to the provisions of ORS chapter 183. [1997 c.775 §77]
 
 ## Provenance & change history
 

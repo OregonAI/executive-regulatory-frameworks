@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 543A.805 — Reference to licensee or license. Chapter 543A (Chapter 543A), 
 
 ## Full text
 
-543A.805 Reference to licensee or license. Notwithstanding any other provision of law, any reference to a licensee or to a hydroelectric license for a hydroelectric project shall be considered a reference to a time-limited water right certificate for the use of water for hydroelectric purposes for the purpose of applying the provisions of this chapter and ORS 468.065, 468B.040, 468B.045, 468B.046, 536.015, 536.050, 543.012 and 543.710 pertaining to reauthorizing the use of water for hydroelectric purposes. [1997 c.449 §43] 
+543A.805 Reference to licensee or license. Notwithstanding any other provision of law, any reference to a licensee or to a hydroelectric license for a hydroelectric project shall be considered a reference to a time-limited water right certificate for the use of water for hydroelectric purposes for the purpose of applying the provisions of this chapter and ORS 468.065, 468B.040, 468B.045, 468B.046, 536.015, 536.050, 543.012 and 543.710 pertaining to reauthorizing the use of water for hydroelectric purposes. [1997 c.449 §43]
 
 ## Provenance & change history
 

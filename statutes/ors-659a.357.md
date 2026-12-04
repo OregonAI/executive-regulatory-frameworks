@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,9 @@ ORS 659A.357 — Restricting salary history inquiries. Chapter 659A (Chapter 659
 
 ## Full text
 
-659A.357 Restricting salary history inquiries. It is an unlawful practice under ORS chapter 659A for an employer or prospective employer to seek the salary history of an applicant or employee from the applicant or employee or a current or former employer of the applicant or employee. This section is not intended to prevent an employer from requesting from a prospective employee written authorization to confirm prior compensation after the employer makes an offer of employment to the prospective employee that includes an amount of compensation. [2017 c.197 §4] Note: 659A.357 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 659A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+659A.357 Restricting salary history inquiries. It is an unlawful practice under ORS chapter 659A for an employer or prospective employer to seek the salary history of an applicant or employee from the applicant or employee or a current or former employer of the applicant or employee. This section is not intended to prevent an employer from requesting from a prospective employee written authorization to confirm prior compensation after the employer makes an offer of employment to the prospective employee that includes an amount of compensation. [2017 c.197 §4]
+
+Note: 659A.357 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 659A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

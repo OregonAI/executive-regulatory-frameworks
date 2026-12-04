@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475C.568 — Authority of Oregon Liquor and Cannabis Commission to disciplin
 
 ## Full text
 
-475C.568 Authority of Oregon Liquor and Cannabis Commission to discipline licensees of commission. Subject to the applicable provisions of ORS chapter 183, if an applicant or licensee violates a provision of ORS 475C.540 to 475C.586 or a rule adopted under a provision of ORS 475C.540 to 475C.586, the Oregon Liquor and Cannabis Commission may refuse to issue or renew, or may suspend or revoke, a license issued under ORS 475C.065, 475C.085, 475C.093 or 475C.097. [Formerly 475B.575] 
+475C.568 Authority of Oregon Liquor and Cannabis Commission to discipline licensees of commission. Subject to the applicable provisions of ORS chapter 183, if an applicant or licensee violates a provision of ORS 475C.540 to 475C.586 or a rule adopted under a provision of ORS 475C.540 to 475C.586, the Oregon Liquor and Cannabis Commission may refuse to issue or renew, or may suspend or revoke, a license issued under ORS 475C.065, 475C.085, 475C.093 or 475C.097. [Formerly 475B.575]
 
 ## Provenance & change history
 

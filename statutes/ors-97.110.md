@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 97.110 — Human remains not to be attached. Chapter 97 (Rights and Duties R
 
 ## Full text
 
-97.110 Human remains not to be attached. No person shall attach, detain or claim to detain any human remains for any debt or demand or upon any pretended lien or charge. 
+97.110 Human remains not to be attached. No person shall attach, detain or claim to detain any human remains for any debt or demand or upon any pretended lien or charge.
 
 ## Provenance & change history
 

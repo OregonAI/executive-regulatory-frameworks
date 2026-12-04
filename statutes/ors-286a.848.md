@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,25 @@ ORS 286A.848 — Authority of State Treasurer to issue Article XI-G bonds. Chapt
 
 ## Full text
 
-286A.848 Authority of State Treasurer to issue Article XI-G bonds.
+286A.848 Authority of State Treasurer to issue Article XI-G bonds. (1) In accordance with the applicable provisions of this chapter, the State Treasurer, with the concurrence of the Higher Education Coordinating Commission, may issue Article XI-G bonds for the benefit of a public university or a community college if:
 
-(1) In accordance with the applicable provisions of this chapter, the State Treasurer, with the concurrence of the Higher Education Coordinating Commission, may issue Article XI-G bonds for the benefit of a public university or a community college if: (a) The Director of the Oregon Department of Administrative Services requests that bonds be issued for the purposes specified in Article XI-G of the Oregon Constitution, plus an amount determined by the State Treasurer to pay estimated bond-related costs; (b) The issuance does not exceed the budget authorization for bond issuance established under ORS 286A.035; and (c) A grant contract is executed under ORS 286A.851 prior to sale of the bonds.
+(a) The Director of the Oregon Department of Administrative Services requests that bonds be issued for the purposes specified in Article XI-G of the Oregon Constitution, plus an amount determined by the State Treasurer to pay estimated bond-related costs;
+
+(b) The issuance does not exceed the budget authorization for bond issuance established under ORS 286A.035; and
+
+(c) A grant contract is executed under ORS 286A.851 prior to sale of the bonds.
 
 (2) The State Treasurer may issue Article XI-G bonds for the purpose of refunding Article XI-G bonds without a request from the director when the State Treasurer determines it is in the best interests of the State of Oregon to refund Article XI-G bonds.
 
 (3) The State Treasurer shall deposit the net proceeds of Article XI-G bonds in one or more project funds established in the State Treasury or with a third party under contract with the Oregon Department of Administrative Services and approved by the State Treasurer. Net proceeds of Article XI-G bonds must be expended for the purposes described in the commission’s budget authorization.
 
-(4) If at any time the department and the commission jointly determine that the net proceeds of Article XI-G bonds deposited in a project fund pursuant to subsection
+(4) If at any time the department and the commission jointly determine that the net proceeds of Article XI-G bonds deposited in a project fund pursuant to subsection (3) of this section exceed the cost of the project described in the commission’s budget authorization, the department may allocate and transfer the excess amount as determined by the department to other project funds, the Article XI-G Bond Fund established under ORS 286A.854 or the Article XI-G Bond Administration Fund established under ORS 286A.857.
 
-(3) of this section exceed the cost of the project described in the commission’s budget authorization, the department may allocate and transfer the excess amount as determined by the department to other project funds, the Article XI-G Bond Fund established under ORS 286A.854 or the Article XI-G Bond Administration Fund established under ORS 286A.857.
+(5) Article XI-G bonds are direct general obligations of the State of Oregon and must contain a direct promise on behalf of the State of Oregon to pay the principal of, the interest on and the premium, if any, on the Article XI-G bonds. The State of Oregon shall pledge its full faith and credit and taxing power to the payment of the principal of, the interest on and the premium, if any, on Article XI-G bonds, and the ad valorem taxing power of the State of Oregon may be pledged to pay Article XI-G bonds. [2015 c.828 §8; 2017 c.9 §10]
 
-(5) Article XI-G bonds are direct general obligations of the State of Oregon and must contain a direct promise on behalf of the State of Oregon to pay the principal of, the interest on and the premium, if any, on the Article XI-G bonds. The State of Oregon shall pledge its full faith and credit and taxing power to the payment of the principal of, the interest on and the premium, if any, on Article XI-G bonds, and the ad valorem taxing power of the State of Oregon may be pledged to pay Article XI-G bonds. [2015 c.828 §8; 2017 c.9 §10] Note: Section 9 (2), chapter 630, Oregon Laws 2025, provides: Sec. 9.
+Note: Section 9 (2), chapter 630, Oregon Laws 2025, provides:
 
-(2) For biennia beginning on or after July 1, 2025, the aggregate amount authorized for issuance of general obligation bonds under Article XI-G of the Oregon Constitution for projects at a single community college may not exceed $12 million. [2025 c.630 §9(2)] 
+Sec. 9. (2) For biennia beginning on or after July 1, 2025, the aggregate amount authorized for issuance of general obligation bonds under Article XI-G of the Oregon Constitution for projects at a single community college may not exceed $12 million. [2025 c.630 §9(2)]
 
 ## Provenance & change history
 

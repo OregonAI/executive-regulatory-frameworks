@@ -23,7 +23,7 @@ enacted: 1969
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,11 @@ ORS 12.190 — Effect of death on limitations. Chapter 12 (Limitations of Action
 
 ## Full text
 
-12.190 Effect of death on limitations.
+12.190 Effect of death on limitations. (1) If a person entitled to bring an action dies before the expiration of the time limited for its commencement, an action may be commenced by the personal representative of the person after the expiration of that time, and within one year after the death of the person.
 
-(1) If a person entitled to bring an action dies before the expiration of the time limited for its commencement, an action may be commenced by the personal representative of the person after the expiration of that time, and within one year after the death of the person. (2)(a) If a person against whom an action may be brought dies before the expiration of the time limited for its commencement, an action may be commenced against the personal representative of the person after the expiration of that time, and within one year after the death of the person. (b) Notwithstanding paragraph (a) of this subsection, if an action is commenced against a defendant who dies before the expiration of the time limited for commencement of the action or within 60 days after the action is commenced, a party may amend the complaint within 90 days after the action is commenced to substitute the personal representative of the defendant’s estate for the deceased defendant. An amendment under this paragraph relates back to the date the complaint was filed. [Amended by 1969 c.591 §268; 2021 c.282 §24] 
+(2)(a) If a person against whom an action may be brought dies before the expiration of the time limited for its commencement, an action may be commenced against the personal representative of the person after the expiration of that time, and within one year after the death of the person.
+
+(b) Notwithstanding paragraph (a) of this subsection, if an action is commenced against a defendant who dies before the expiration of the time limited for commencement of the action or within 60 days after the action is commenced, a party may amend the complaint within 90 days after the action is commenced to substitute the personal representative of the defendant’s estate for the deceased defendant. An amendment under this paragraph relates back to the date the complaint was filed. [Amended by 1969 c.591 §268; 2021 c.282 §24]
 
 ## Provenance & change history
 

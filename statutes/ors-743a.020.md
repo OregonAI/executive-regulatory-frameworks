@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,15 @@ ORS 743A.020 — Services provided by acupuncturist. Chapter 743A (Chapter 743A)
 
 ## Full text
 
-743A.020 Services provided by acupuncturist.
+743A.020 Services provided by acupuncturist. (1) An individual or group health insurance policy that provides coverage for acupuncture services performed by a physician shall provide coverage for acupuncture services performed by an acupuncturist licensed under ORS 677.757 to 677.770.
 
-(1) An individual or group health insurance policy that provides coverage for acupuncture services performed by a physician shall provide coverage for acupuncture services performed by an acupuncturist licensed under ORS 677.757 to 677.770.
+(2) The coverage required by subsection (1) of this section may be made subject to provisions of the policy that apply to other benefits under the policy, including, but not limited to, provisions related to deductibles and coinsurance and shall be computed in the same manner whether performed by a physician or an acupuncturist.
 
-(2) The coverage required by subsection
+(3) Subsection (1) of this section does not require group practice health maintenance organizations that are federally qualified pursuant to Title XIII subchapter XI of the Public Health Service Act (42 U.S.C. 300e et seq.) to employ acupuncturists licensed under ORS 677.757 to 677.770.
 
-(1) of this section may be made subject to provisions of the policy that apply to other benefits under the policy, including, but not limited to, provisions related to deductibles and coinsurance and shall be computed in the same manner whether performed by a physician or an acupuncturist.
+(4) This section also applies to health care service contractors, as defined in ORS 750.005, and trusts carrying out multiple employer welfare arrangements, as defined in ORS 750.301. [2007 c.313 §2]
 
-(3) Subsection
-
-(1) of this section does not require group practice health maintenance organizations that are federally qualified pursuant to Title XIII subchapter XI of the Public Health Service Act (42 U.S.C. 300e et seq.) to employ acupuncturists licensed under ORS 677.757 to 677.770.
-
-(4) This section also applies to health care service contractors, as defined in ORS 750.005, and trusts carrying out multiple employer welfare arrangements, as defined in ORS 750.301. [2007 c.313 §2] Note: 743A.020 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743A or any series therein. See Preface to Oregon Revised Statutes for further explanation. 
+Note: 743A.020 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743A or any series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

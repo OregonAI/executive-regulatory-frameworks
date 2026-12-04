@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 30.030 — Distribution of damages. Chapter 30 (Actions and Suits in Particu
 
 ## Full text
 
-30.030 Distribution of damages.
-
-(1) Upon settlement of a claim, or recovery of judgment in an action, for damages for wrongful death, by the personal representative of a decedent under ORS 30.020, the amount of damages so accepted or recovered shall be distributed in the manner prescribed in this section.
+30.030 Distribution of damages. (1) Upon settlement of a claim, or recovery of judgment in an action, for damages for wrongful death, by the personal representative of a decedent under ORS 30.020, the amount of damages so accepted or recovered shall be distributed in the manner prescribed in this section.
 
 (2) The personal representative shall make payment or reimbursement for costs, expenses and fees incurred in prosecution or enforcement of the claim, action or judgment, including fees paid to the personal representative of the decedent attributable to the wrongful death claim under ORS 116.173 (1)(e).
 
@@ -58,7 +56,7 @@ ORS 30.030 — Distribution of damages. Chapter 30 (Actions and Suits in Particu
 
 (4) If under ORS 30.040 or 30.050 or by agreement of the beneficiaries a portion of the damages so accepted or recovered is apportioned to a beneficiary as recovery for loss described in ORS 30.020 (2)(d), the personal representative shall distribute that portion to the beneficiary.
 
-(5) The remainder of damages accepted or recovered shall be distributed to the beneficiaries in the proportions prescribed under the laws of intestate succession of the state of decedent’s domicile, or as agreed by the beneficiaries, but no such damages shall be subject to payment of taxes or claims against the decedent’s estate. [Amended by 1973 c.718 §3; 2009 c.51 §1; 2019 c.166 §11] 
+(5) The remainder of damages accepted or recovered shall be distributed to the beneficiaries in the proportions prescribed under the laws of intestate succession of the state of decedent’s domicile, or as agreed by the beneficiaries, but no such damages shall be subject to payment of taxes or claims against the decedent’s estate. [Amended by 1973 c.718 §3; 2009 c.51 §1; 2019 c.166 §11]
 
 ## Provenance & change history
 

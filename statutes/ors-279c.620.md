@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 279C.620 — Rights of person providing medical care to employees of contrac
 
 ## Full text
 
-279C.620 Rights of person providing medical care to employees of contractor. A person providing medical, surgical or hospital care services or other needed care and attention, incident to sickness or injury, to the employees of a contractor or subcontractor on a public contract is deemed to have performed labor on the public contract for the purposes of ORS 279C.600 to 279C.625. [2003 c.794 §158] 
+279C.620 Rights of person providing medical care to employees of contractor. A person providing medical, surgical or hospital care services or other needed care and attention, incident to sickness or injury, to the employees of a contractor or subcontractor on a public contract is deemed to have performed labor on the public contract for the purposes of ORS 279C.600 to 279C.625. [2003 c.794 §158]
 
 ## Provenance & change history
 

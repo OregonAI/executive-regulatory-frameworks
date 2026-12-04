@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 60.151 — Liability of shareholders. Chapter 60 (Private Corporations), 202
 
 ## Full text
 
-60.151 Liability of shareholders.
+60.151 Liability of shareholders. (1) A purchaser from a corporation of its own shares is not liable to the corporation or its creditors with respect to the shares except to pay the consideration for which the shares were authorized to be issued or specified in the subscription agreement.
 
-(1) A purchaser from a corporation of its own shares is not liable to the corporation or its creditors with respect to the shares except to pay the consideration for which the shares were authorized to be issued or specified in the subscription agreement.
-
-(2) A shareholder of a corporation is not personally liable for the acts or debts of the corporation merely by reason of being a shareholder. [1987 c.52 §39] 
+(2) A shareholder of a corporation is not personally liable for the acts or debts of the corporation merely by reason of being a shareholder. [1987 c.52 §39]
 
 ## Provenance & change history
 

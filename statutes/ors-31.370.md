@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 31.370 — Presumption of absence of negligence if defendant conducts crimin
 
 ## Full text
 
-31.370 Presumption of absence of negligence if defendant conducts criminal records check through Department of State Police.
-
-(1) In a claim for negligence based on the defendant’s failure to conduct an adequate criminal records check of a person, there is a rebuttable presumption that the defendant was not negligent if the defendant conducted the criminal records check through the Department of State Police.
+31.370 Presumption of absence of negligence if defendant conducts criminal records check through Department of State Police. (1) In a claim for negligence based on the defendant’s failure to conduct an adequate criminal records check of a person, there is a rebuttable presumption that the defendant was not negligent if the defendant conducted the criminal records check through the Department of State Police.
 
 (2) A criminal records check conducted through the Law Enforcement Data System meets the requirements of this section. [2019 c.424 §2]
 

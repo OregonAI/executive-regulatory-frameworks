@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 63.209 — Expulsion of member. Chapter 63 (Limited Liability Companies), 20
 
 ## Full text
 
-63.209 Expulsion of member.
+63.209 Expulsion of member. (1) A member may be expelled from a limited liability company:
 
-(1) A member may be expelled from a limited liability company: (a) In accordance with a written provision in the articles of organization or any operating agreement; or (b) Except as otherwise provided in writing in the articles of organization or any operating agreement, by a court, upon application of any member, if the court determines that: (A) The member has been guilty of wrongful conduct that adversely and materially affects the business or affairs of the limited liability company; or (B) The member has willfully or persistently committed a material breach of the articles of organization or any operating agreement or otherwise breached a duty owed to the limited liability company or the other members to the extent that it is not reasonably practicable to carry on the business or affairs of the limited liability company with that member.
+(a) In accordance with a written provision in the articles of organization or any operating agreement; or
 
-(2) The power of a limited liability company to expel a member pursuant to this section does not limit or adversely affect any right or power of the limited liability company to recover any damages or to pursue any other remedies provided for in the articles of organization or any operating agreement or permitted under applicable law or at equity. The limited liability company, in addition to any of its other remedies, may offset any such damages against any amounts otherwise distributable or payable to the expelled member. [1993 c.173 §42; 1995 c.93 §10] 
+(b) Except as otherwise provided in writing in the articles of organization or any operating agreement, by a court, upon application of any member, if the court determines that:
+
+(A) The member has been guilty of wrongful conduct that adversely and materially affects the business or affairs of the limited liability company; or
+
+(B) The member has willfully or persistently committed a material breach of the articles of organization or any operating agreement or otherwise breached a duty owed to the limited liability company or the other members to the extent that it is not reasonably practicable to carry on the business or affairs of the limited liability company with that member.
+
+(2) The power of a limited liability company to expel a member pursuant to this section does not limit or adversely affect any right or power of the limited liability company to recover any damages or to pursue any other remedies provided for in the articles of organization or any operating agreement or permitted under applicable law or at equity. The limited liability company, in addition to any of its other remedies, may offset any such damages against any amounts otherwise distributable or payable to the expelled member. [1993 c.173 §42; 1995 c.93 §10]
 
 ## Provenance & change history
 

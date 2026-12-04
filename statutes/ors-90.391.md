@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 90.391 — Information to veterans required in notice. Chapter 90 (Residenti
 
 ## Full text
 
-90.391 Information to veterans required in notice. Except as provided in ORS 408.515 (3), a notice of termination of tenancy under any provision of this chapter must include the information required by ORS 408.515. [2019 c.405 §3] Note: 90.391 was added to and made a part of ORS chapter 90 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+90.391 Information to veterans required in notice. Except as provided in ORS 408.515 (3), a notice of termination of tenancy under any provision of this chapter must include the information required by ORS 408.515. [2019 c.405 §3]
+
+Note: 90.391 was added to and made a part of ORS chapter 90 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

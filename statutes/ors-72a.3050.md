@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,17 @@ ORS 72A.3050 — Sale or sublease of goods by lessee. Chapter 72A (Leases), 2025
 
 ## Full text
 
-72A.3050 Sale or sublease of goods by lessee.
+72A.3050 Sale or sublease of goods by lessee. (1) Subject to the provisions of ORS 72A.3030, a buyer or sublessee from the lessee of goods under an existing lease contract obtains, to the extent of the interest transferred, the leasehold interest in the goods that the lessee had or had power to transfer, and except as provided in subsection (2) of this section and ORS 72A.5110 (4), takes subject to the existing lease contract. A lessee with a voidable leasehold interest has power to transfer a good leasehold interest to a good faith buyer for value or a good faith sublessee for value, but only to the extent set forth in the preceding sentence. When goods have been delivered under a transaction of lease the lessee has that power even though:
 
-(1) Subject to the provisions of ORS 72A.3030, a buyer or sublessee from the lessee of goods under an existing lease contract obtains, to the extent of the interest transferred, the leasehold interest in the goods that the lessee had or had power to transfer, and except as provided in subsection
+(a) The lessor was deceived as to the identity of the lessee;
 
-(2) of this section and ORS 72A.5110 (4), takes subject to the existing lease contract. A lessee with a voidable leasehold interest has power to transfer a good leasehold interest to a good faith buyer for value or a good faith sublessee for value, but only to the extent set forth in the preceding sentence. When goods have been delivered under a transaction of lease the lessee has that power even though: (a) The lessor was deceived as to the identity of the lessee; (b) The delivery was in exchange for a check which is later dishonored; or (c) The delivery was procured through fraud punishable as larcenous under the criminal law.
+(b) The delivery was in exchange for a check which is later dishonored; or
+
+(c) The delivery was procured through fraud punishable as larcenous under the criminal law.
 
 (2) A buyer in the ordinary course of business or a sublessee in the ordinary course of business from a lessee who is a merchant dealing in goods of that kind to whom the goods were entrusted by the lessor obtains, to the extent of the interest transferred, all of the lessor’s and lessee’s rights to the goods, and takes free of the existing lease contract.
 
-(3) A buyer or sublessee from the lessee of goods that are subject to an existing lease contract and are covered by a certificate of title issued under a statute of this state or of another jurisdiction takes no greater rights than those provided both by this section and by the certificate of title statute. [1989 c.676 §35] 
+(3) A buyer or sublessee from the lessee of goods that are subject to an existing lease contract and are covered by a certificate of title issued under a statute of this state or of another jurisdiction takes no greater rights than those provided both by this section and by the certificate of title statute. [1989 c.676 §35]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 63.031 — Powers. Chapter 63 (Limited Liability Companies), 2025 Edition.
 
 ## Full text
 
-63.031 Powers. The Secretary of State has the power reasonably necessary to perform the duties required of the Secretary of State by this chapter. [1993 c.173 §12] 
+63.031 Powers. The Secretary of State has the power reasonably necessary to perform the duties required of the Secretary of State by this chapter. [1993 c.173 §12]
 
 ## Provenance & change history
 

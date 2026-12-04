@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 93.450 — Proof where witnesses are dead or absent. Chapter 93 (Conveyancin
 
 ## Full text
 
-93.450 Proof where witnesses are dead or absent. When any grantor is dead, out of this state, or refuses to acknowledge the deed, and all the subscribing witnesses to the deed are also dead or reside out of this state, it may be proved before the circuit court, or any judge thereof, by proving the handwriting of the grantor and of any subscribing witness thereto. 
+93.450 Proof where witnesses are dead or absent. When any grantor is dead, out of this state, or refuses to acknowledge the deed, and all the subscribing witnesses to the deed are also dead or reside out of this state, it may be proved before the circuit court, or any judge thereof, by proving the handwriting of the grantor and of any subscribing witness thereto.
 
 ## Provenance & change history
 

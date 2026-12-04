@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,19 +49,23 @@ ORS 475A.634 — Packaging requirements; rules. Chapter 475A (Chapter 475A), 202
 
 ## Full text
 
-475A.634 Packaging requirements; rules.
+475A.634 Packaging requirements; rules. (1) As is necessary to protect the public health and safety, and in consultation with the State Department of Agriculture and the Oregon Liquor and Cannabis Commission, the Oregon Health Authority shall adopt rules establishing standards for the packaging of psilocybin products, including but not limited to ensuring that psilocybin products are not marketed in a manner that:
 
-(1) As is necessary to protect the public health and safety, and in consultation with the State Department of Agriculture and the Oregon Liquor and Cannabis Commission, the Oregon Health Authority shall adopt rules establishing standards for the packaging of psilocybin products, including but not limited to ensuring that psilocybin products are not marketed in a manner that: (a) Is untruthful or misleading; or (b) Otherwise creates a significant risk of harm to public health and safety.
+(a) Is untruthful or misleading; or
 
-(2) In adopting rules under ORS 475A.210 to 475A.722, the authority shall require all psilocybin products sold or transferred by a psilocybin service center that holds a license issued under ORS 475A.305 to be packaged in accordance with subsection
+(b) Otherwise creates a significant risk of harm to public health and safety.
 
-(1) of this section and rules adopted under subsection
+(2) In adopting rules under ORS 475A.210 to 475A.722, the authority shall require all psilocybin products sold or transferred by a psilocybin service center that holds a license issued under ORS 475A.305 to be packaged in accordance with subsection (1) of this section and rules adopted under subsection (1) of this section.
 
-(1) of this section.
+(3) In adopting rules under subsection (1) of this section, the authority:
 
-(3) In adopting rules under subsection
+(a) May establish different packaging standards for different varieties and types of psilocybin products;
 
-(1) of this section, the authority: (a) May establish different packaging standards for different varieties and types of psilocybin products; (b) May consider the effect on the environment of requiring certain packaging; (c) Shall consider the cost of a potential requirement and how that cost will affect the cost to the ultimate client; and (d) May not adopt rules that are more restrictive than is reasonably necessary to protect the public health and safety. [2021 c.1 §107] 
+(b) May consider the effect on the environment of requiring certain packaging;
+
+(c) Shall consider the cost of a potential requirement and how that cost will affect the cost to the ultimate client; and
+
+(d) May not adopt rules that are more restrictive than is reasonably necessary to protect the public health and safety. [2021 c.1 §107]
 
 ## Provenance & change history
 

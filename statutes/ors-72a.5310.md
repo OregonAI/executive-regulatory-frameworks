@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 72A.5310 — Standing to sue third parties for injury to goods. Chapter 72A 
 
 ## Full text
 
-72A.5310 Standing to sue third parties for injury to goods.
+72A.5310 Standing to sue third parties for injury to goods. (1) If a third party so deals with goods that have been identified to a lease contract as to cause actionable injury to a party to the lease contract, the lessor has a right of action against the third party and the lessee also has a right of action against the third party if the lessee:
 
-(1) If a third party so deals with goods that have been identified to a lease contract as to cause actionable injury to a party to the lease contract, the lessor has a right of action against the third party and the lessee also has a right of action against the third party if the lessee: (a) Has a security interest in the goods; (b) Has an insurable interest in the goods; or (c) Bears the risk of loss under the lease contract or has since the injury assumed that risk as against the lessor and the goods have been converted or destroyed.
+(a) Has a security interest in the goods;
+
+(b) Has an insurable interest in the goods; or
+
+(c) Bears the risk of loss under the lease contract or has since the injury assumed that risk as against the lessor and the goods have been converted or destroyed.
 
 (2) If at the time of the injury the party plaintiff did not bear the risk of loss as against the other party to the lease contract and there is no arrangement between them for disposition of the recovery, the plaintiff’s suit or settlement, subject to the plaintiff’s own interest, is as a fiduciary for the other party to the lease contract.
 
-(3) Either party with the consent of the other may sue for the benefit of whom it may concern. [1989 c.676 §78] 
+(3) Either party with the consent of the other may sue for the benefit of whom it may concern. [1989 c.676 §78]
 
 ## Provenance & change history
 

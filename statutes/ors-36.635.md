@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 36.635 — Initiation of arbitration. Chapter 36 (Mediation and Arbitration)
 
 ## Full text
 
-36.635 Initiation of arbitration.
+36.635 Initiation of arbitration. (1) A person initiates an arbitration proceeding by giving notice in a record to the other parties to the agreement to arbitrate in the agreed manner between the parties or, in the absence of agreement, by certified mail, return receipt requested and obtained, or by service as authorized for summons under ORCP 7 D. The notice must describe the nature of the controversy and the remedy sought.
 
-(1) A person initiates an arbitration proceeding by giving notice in a record to the other parties to the agreement to arbitrate in the agreed manner between the parties or, in the absence of agreement, by certified mail, return receipt requested and obtained, or by service as authorized for summons under ORCP 7 D. The notice must describe the nature of the controversy and the remedy sought.
+(2) Unless a person objects for lack or insufficiency of notice under ORS 36.665 (3) not later than the beginning of the arbitration hearing, the person by appearing at the hearing waives any objection to lack or insufficiency of notice. [2003 c.598 §9]
 
-(2) Unless a person objects for lack or insufficiency of notice under ORS 36.665
-
-(3) not later than the beginning of the arbitration hearing, the person by appearing at the hearing waives any objection to lack or insufficiency of notice. [2003 c.598 §9] Note: See note under 36.600. 
+Note: See note under 36.600.
 
 ## Provenance & change history
 

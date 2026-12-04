@@ -23,7 +23,7 @@ enacted: 1959
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 88.710 — “Lien” defined. Chapter 88 (Foreclosure of Mortgages and Othe
 
 ## Full text
 
-88.710 “Lien” defined. As used in ORS 88.710 to 88.740, “lien” means any charge upon property for the payment or discharge of a debt, tax or duty due the State of Oregon or any agency of the state, including judgment liens, recorded warrants or any notice or claim of amount due given by the state, or an agency thereof, pursuant to law and carried forward on the County Clerk Lien Record or the register of the circuit court of the county wherein property is located to which a lien of the state attaches. [1959 c.499 §1; 1963 c.578 §2; 1991 c.111 §8; 2003 c.576 §190; 2005 c.625 §67] 
+88.710 “Lien” defined. As used in ORS 88.710 to 88.740, “lien” means any charge upon property for the payment or discharge of a debt, tax or duty due the State of Oregon or any agency of the state, including judgment liens, recorded warrants or any notice or claim of amount due given by the state, or an agency thereof, pursuant to law and carried forward on the County Clerk Lien Record or the register of the circuit court of the county wherein property is located to which a lien of the state attaches. [1959 c.499 §1; 1963 c.578 §2; 1991 c.111 §8; 2003 c.576 §190; 2005 c.625 §67]
 
 ## Provenance & change history
 

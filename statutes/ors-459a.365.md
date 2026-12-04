@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,13 @@ ORS 459A.365 — City and county regulation of collection of solid waste. Chapte
 
 ## Full text
 
-459A.365 City and county regulation of collection of solid waste. ORS 459A.305 to 459A.355 do not supersede any authority under ORS chapter 459 or 459A for cities and counties to regulate the collection of solid waste. [2007 c.302 §14a] Note: See note under 459A.300. SPECIFIC RECYCLING REQUIREMENTS (State Agencies) 
+459A.365 City and county regulation of collection of solid waste. ORS 459A.305 to 459A.355 do not supersede any authority under ORS chapter 459 or 459A for cities and counties to regulate the collection of solid waste. [2007 c.302 §14a]
+
+Note: See note under 459A.300.
+
+SPECIFIC RECYCLING REQUIREMENTS
+
+(State Agencies)
 
 ## Provenance & change history
 

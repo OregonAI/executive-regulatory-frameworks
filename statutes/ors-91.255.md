@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 91.255 — Transfer of claim; prohibition; limitations. Chapter 91 (Tenancy)
 
 ## Full text
 
-91.255 Transfer of claim; prohibition; limitations.
-
-(1) As used in this section, “municipal utility” means any city, county or district that provides or delivers electricity, natural gas, domestic water, sewer service or garbage or refuse service. A “municipal utility” does not include a people’s utility district.
+91.255 Transfer of claim; prohibition; limitations. (1) As used in this section, “municipal utility” means any city, county or district that provides or delivers electricity, natural gas, domestic water, sewer service or garbage or refuse service. A “municipal utility” does not include a people’s utility district.
 
 (2) A utility company shall not transfer a claim against a tenant to the owner of the real property without the written consent of the owner.
 
@@ -64,19 +62,17 @@ ORS 91.255 — Transfer of claim; prohibition; limitations. Chapter 91 (Tenancy)
 
 (7) A municipal utility shall provide information to the owner or owner’s agent regarding the status of a tenant’s account upon request, within a reasonable amount of time. If a request is made verbally, the municipal utility shall provide the information verbally. If a municipal utility discloses information under this subsection, the municipal utility shall not be held responsible for the disclosure of information to a person who is not an owner or owner’s agent.
 
-(8) Subsections
+(8) Subsections (5) and (6) of this section apply only if a municipal utility intends to file a lien for unpaid utility services or intends to deny service to a subsequent tenant based on a claim for unpaid services to a previous tenant.
 
-(5) and
-
-(6) of this section apply only if a municipal utility intends to file a lien for unpaid utility services or intends to deny service to a subsequent tenant based on a claim for unpaid services to a previous tenant.
-
-(9) Subsection
-
-(7) of this section applies only if a municipal utility intends to file a lien for unpaid utility services or intends to deny service to a subsequent tenant based on a claim for unpaid services to a previous tenant.
+(9) Subsection (7) of this section applies only if a municipal utility intends to file a lien for unpaid utility services or intends to deny service to a subsequent tenant based on a claim for unpaid services to a previous tenant.
 
 (10) Nothing in this section creates, expands or abridges any authority of a municipal utility to transfer a claim, based upon any contract, ordinance or lien.
 
-(11) Nothing in this section shall abridge any procedural due process protections such as notice and hearing that a tenant or subsequent tenant is entitled to under a contract, utility policy, rule, statute or the state and federal Constitutions, prior to the denial or shutoff of service. [1987 c.611 §1; 1993 c.786 §1] Note: 91.255 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 91 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. ELECTRIC VEHICLE CHARGING STATIONS 
+(11) Nothing in this section shall abridge any procedural due process protections such as notice and hearing that a tenant or subsequent tenant is entitled to under a contract, utility policy, rule, statute or the state and federal Constitutions, prior to the denial or shutoff of service. [1987 c.611 §1; 1993 c.786 §1]
+
+Note: 91.255 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 91 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
+
+ELECTRIC VEHICLE CHARGING STATIONS
 
 ## Provenance & change history
 

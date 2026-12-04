@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 36.534 — Draft conciliation settlement. Chapter 36 (Mediation and Arbitrat
 
 ## Full text
 
-36.534 Draft conciliation settlement.
+36.534 Draft conciliation settlement. (1) At any time during the proceedings, the conciliator or conciliators may prepare a draft conciliation settlement which may include the assessment and apportionment of costs between the parties and send copies to the parties, specifying the time within which the parties must signify their approval.
 
-(1) At any time during the proceedings, the conciliator or conciliators may prepare a draft conciliation settlement which may include the assessment and apportionment of costs between the parties and send copies to the parties, specifying the time within which the parties must signify their approval.
-
-(2) No party may be required to accept any settlement proposed by the conciliator or conciliators. [1991 c.405 §44] 
+(2) No party may be required to accept any settlement proposed by the conciliator or conciliators. [1991 c.405 §44]
 
 ## Provenance & change history
 

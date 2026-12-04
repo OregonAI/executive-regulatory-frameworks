@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -71,7 +71,9 @@ ORS 468B.160 — Ground water management and use policy. Chapter 468B (Chapter 4
 
 (5) Ground water contamination levels shall be used to trigger specific governmental actions designed to prevent those levels from being exceeded or to restore ground water quality to at least those levels.
 
-(6) All ground water of the state shall be protected for both existing and future beneficial uses so that the state may continue to provide for whatever beneficial uses the natural water quality allows. [Formerly 468.693] Note: See note under 468B.150. 
+(6) All ground water of the state shall be protected for both existing and future beneficial uses so that the state may continue to provide for whatever beneficial uses the natural water quality allows. [Formerly 468.693]
+
+Note: See note under 468B.150.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,9 @@ ORS 459A.570 — Used oil information center; public education. Chapter 459A (Ch
 
 (1) Establish, maintain and publicize a used oil information center that will explain local, state and federal laws and regulations governing used oil and will inform holders of quantities of used oil on how and where used oil may be properly disposed of; and
 
-(2) Encourage the establishment of voluntary used oil collection and recycling programs and provide technical assistance to persons organizing such programs. [Formerly 468.859] Note: See note under 459A.552. 
+(2) Encourage the establishment of voluntary used oil collection and recycling programs and provide technical assistance to persons organizing such programs. [Formerly 468.859]
+
+Note: See note under 459A.552.
 
 ## Provenance & change history
 

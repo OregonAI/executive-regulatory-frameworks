@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 96.030 — Repairs by complainant. Chapter 96 (Line and Partition Fences), 2
 
 ## Full text
 
-96.030 Repairs by complainant. If a partition fence is not repaired or rebuilt according to the directive mentioned in ORS 96.020, the complainant may repair or rebuild it and recover the value thereof from the delinquent party before any court of competent jurisdiction. The court may award reasonable attorney fees to the prevailing party in an action under this section. [Amended by 1981 c.897 §31; 1995 c.618 §54] 
+96.030 Repairs by complainant. If a partition fence is not repaired or rebuilt according to the directive mentioned in ORS 96.020, the complainant may repair or rebuild it and recover the value thereof from the delinquent party before any court of competent jurisdiction. The court may award reasonable attorney fees to the prevailing party in an action under this section. [Amended by 1981 c.897 §31; 1995 c.618 §54]
 
 ## Provenance & change history
 

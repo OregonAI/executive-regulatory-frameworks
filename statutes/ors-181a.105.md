@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 181A.105 — Distribution of police throughout state. Chapter 181A (State Po
 
 ## Full text
 
-181A.105 Distribution of police throughout state. The Superintendent of State Police shall distribute the state police throughout the various sections of the state where they will be most efficient in carrying out the purposes of the Department of State Police to preserve the peace, to enforce the law and to prevent and detect crime. [Formerly 181.110] 
+181A.105 Distribution of police throughout state. The Superintendent of State Police shall distribute the state police throughout the various sections of the state where they will be most efficient in carrying out the purposes of the Department of State Police to preserve the peace, to enforce the law and to prevent and detect crime. [Formerly 181.110]
 
 ## Provenance & change history
 

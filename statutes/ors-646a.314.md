@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,19 @@ ORS 646A.314 — New or relocated dealership; notice; area of responsibility. Ch
 
 ## Full text
 
-646A.314 New or relocated dealership; notice; area of responsibility.
-
-(1) If a supplier enters into an agreement to establish a new retailer or dealership or to relocate a retailer or dealership, and the agreement assigns an area of responsibility, the supplier must give written notice of the agreement by certified mail to any retailer or dealership within an assigned area of responsibility that is within or contiguous to the area of the new or relocated retailer or dealership.
+646A.314 New or relocated dealership; notice; area of responsibility. (1) If a supplier enters into an agreement to establish a new retailer or dealership or to relocate a retailer or dealership, and the agreement assigns an area of responsibility, the supplier must give written notice of the agreement by certified mail to any retailer or dealership within an assigned area of responsibility that is within or contiguous to the area of the new or relocated retailer or dealership.
 
 (2) If a supplier enters into an agreement to establish a new retailer or dealership or to relocate a retailer or dealership, and the agreement does not assign an area of responsibility, the supplier must give written notice of the agreement by certified mail to any retailer or dealership within a 75-mile radius of the new or relocated retailer or dealership.
 
-(3) A notice required by this section shall contain: (a) The new location of the retailer or dealership; (b) The date that the retailer or dealership will commence business at the new location; and (c)(A) If the agreement assigns an area of responsibility, the name and address of retailers and dealerships with assigned areas of responsibility that are within or contiguous to the area of the new or relocated retailer or dealership; or (B) If the agreement does not assign an area of responsibility, the name and address of retailers and dealerships within a 75-mile radius of the new or relocated retailer or dealership. [Formerly 646.452] 
+(3) A notice required by this section shall contain:
+
+(a) The new location of the retailer or dealership;
+
+(b) The date that the retailer or dealership will commence business at the new location; and
+
+(c)(A) If the agreement assigns an area of responsibility, the name and address of retailers and dealerships with assigned areas of responsibility that are within or contiguous to the area of the new or relocated retailer or dealership; or
+
+(B) If the agreement does not assign an area of responsibility, the name and address of retailers and dealerships within a 75-mile radius of the new or relocated retailer or dealership. [Formerly 646.452]
 
 ## Provenance & change history
 

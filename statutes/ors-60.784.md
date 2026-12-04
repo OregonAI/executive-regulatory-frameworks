@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 60.784 — Reports to shareholders of indemnification. Chapter 60 (Private C
 
 ## Full text
 
-60.784 Reports to shareholders of indemnification. If a corporation indemnifies or advances expenses to a director under ORS 60.391, 60.394, 60.397 or 60.401 in connection with a proceeding by or in the right of the corporation, the corporation shall report the indemnification or advance in writing to the shareholders with or before the notice of the next shareholders’ meeting. [1987 c.52 §173] 
+60.784 Reports to shareholders of indemnification. If a corporation indemnifies or advances expenses to a director under ORS 60.391, 60.394, 60.397 or 60.401 in connection with a proceeding by or in the right of the corporation, the corporation shall report the indemnification or advance in writing to the shareholders with or before the notice of the next shareholders’ meeting. [1987 c.52 §173]
 
 ## Provenance & change history
 

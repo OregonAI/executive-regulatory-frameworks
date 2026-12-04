@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 45.132 — Definition for ORS 45.135, 45.138 and 45.142. Chapter 45 (Testimo
 
 ## Full text
 
-45.132 Definition for ORS 45.135, 45.138 and 45.142. As used in ORS 45.135, 45.138 and 45.142, “deposition” means the taking of testimony for discovery, the taking of testimony for perpetuation of the testimony and the taking of testimony in arbitration proceedings. [1999 c.942 §5] 
+45.132 Definition for ORS 45.135, 45.138 and 45.142. As used in ORS 45.135, 45.138 and 45.142, “deposition” means the taking of testimony for discovery, the taking of testimony for perpetuation of the testimony and the taking of testimony in arbitration proceedings. [1999 c.942 §5]
 
 ## Provenance & change history
 

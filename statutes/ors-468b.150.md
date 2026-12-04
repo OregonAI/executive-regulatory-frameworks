@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -65,7 +65,9 @@ ORS 468B.150 — Definitions for ORS 468B.150 to 468B.190. Chapter 468B (Chapter
 
 (5) “Fertilizer” has the meaning given that term in ORS 633.311.
 
-(6) “Pesticide” has the meaning given that term in ORS 634.006. [Formerly 468.691; 1995 c.690 §7; 2001 c.914 §24; 2009 c.595 §952; 2025 c.605 §1] Note: 468B.150 to 468B.188 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 468B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(6) “Pesticide” has the meaning given that term in ORS 634.006. [Formerly 468.691; 1995 c.690 §7; 2001 c.914 §24; 2009 c.595 §952; 2025 c.605 §1]
+
+Note: 468B.150 to 468B.188 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 468B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

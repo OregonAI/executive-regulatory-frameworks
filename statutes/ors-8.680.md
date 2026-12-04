@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 8.680 — Prosecuting and collecting penalties and forfeitures; prosecuting 
 
 ## Full text
 
-8.680 Prosecuting and collecting penalties and forfeitures; prosecuting and defending for state. The district attorney shall prosecute for all penalties and forfeitures to the state that may be incurred in the county of the district attorney, and for which no other mode of prosecution and collection is expressly provided by statute, and in like case, prosecute or defend all actions, suits and proceedings in the county to which the state is a party. 
+8.680 Prosecuting and collecting penalties and forfeitures; prosecuting and defending for state. The district attorney shall prosecute for all penalties and forfeitures to the state that may be incurred in the county of the district attorney, and for which no other mode of prosecution and collection is expressly provided by statute, and in like case, prosecute or defend all actions, suits and proceedings in the county to which the state is a party.
 
 ## Provenance & change history
 

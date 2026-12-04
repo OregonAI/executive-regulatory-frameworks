@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 73.0202 — Negotiation subject to rescission. Chapter 73 (Negotiable Instru
 
 ## Full text
 
-73.0202 Negotiation subject to rescission.
+73.0202 Negotiation subject to rescission. (1) Negotiation is effective even if obtained:
 
-(1) Negotiation is effective even if obtained: (a) From an infant, a corporation exceeding its powers or a person without capacity; (b) By fraud, duress or mistake; or (c) In breach of duty or as part of an illegal transaction.
+(a) From an infant, a corporation exceeding its powers or a person without capacity;
 
-(2) To the extent permitted by other law, negotiation may be rescinded or may be subject to other remedies, but those remedies may not be asserted against a subsequent holder in due course or a person paying the instrument in good faith and without knowledge of facts that are a basis for rescission or other remedy. [1993 c.545 §24] 
+(b) By fraud, duress or mistake; or
+
+(c) In breach of duty or as part of an illegal transaction.
+
+(2) To the extent permitted by other law, negotiation may be rescinded or may be subject to other remedies, but those remedies may not be asserted against a subsequent holder in due course or a person paying the instrument in good faith and without knowledge of facts that are a basis for rescission or other remedy. [1993 c.545 §24]
 
 ## Provenance & change history
 

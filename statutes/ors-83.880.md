@@ -23,7 +23,7 @@ enacted: 1977
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -62,7 +62,7 @@ ORS 83.880 — Sale of motor vehicles, goods or services as time sale rather tha
 
 (6) The transfer is with or without recourse to the seller; or
 
-(7) The seller purchases services or borrows money from the holder. [1977 c.274 §2; 1981 c.910 §6; 1987 c.674 §2] 
+(7) The seller purchases services or borrows money from the holder. [1977 c.274 §2; 1981 c.910 §6; 1987 c.674 §2]
 
 ## Provenance & change history
 

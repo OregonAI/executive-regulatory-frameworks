@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 163A.050 — Notice of reporting obligation to be given by court; procedure 
 
 ## Full text
 
-163A.050 Notice of reporting obligation to be given by court; procedure at intake.
+163A.050 Notice of reporting obligation to be given by court; procedure at intake. (1) When the court imposes sentence upon a person convicted of a sex crime or finds a person guilty except for insanity of a sex crime, the court shall notify the person of the obligation to report as a sex offender under ORS 163A.010 and 163A.015.
 
-(1) When the court imposes sentence upon a person convicted of a sex crime or finds a person guilty except for insanity of a sex crime, the court shall notify the person of the obligation to report as a sex offender under ORS 163A.010 and 163A.015.
-
-(2) At the initial intake for incarceration or release on any type of supervised release, the sex offender shall complete a form that documents the offender’s obligation to report under ORS 163A.010 or 163A.015 and the effect described in ORS 163A.115 of failing to submit to a sex offender risk assessment. The Department of State Police shall develop and provide the form. No later than three working days after the sex offender completes the form, the person responsible for the intake process shall send the form to the Department of State Police. [Formerly 181.815; 2017 c.233 §1] 
+(2) At the initial intake for incarceration or release on any type of supervised release, the sex offender shall complete a form that documents the offender’s obligation to report under ORS 163A.010 or 163A.015 and the effect described in ORS 163A.115 of failing to submit to a sex offender risk assessment. The Department of State Police shall develop and provide the form. No later than three working days after the sex offender completes the form, the person responsible for the intake process shall send the form to the Department of State Police. [Formerly 181.815; 2017 c.233 §1]
 
 ## Provenance & change history
 

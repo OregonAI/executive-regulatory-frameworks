@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 60.664 — Procedure for judicial dissolution. Chapter 60 (Private Corporati
 
 ## Full text
 
-60.664 Procedure for judicial dissolution.
-
-(1) Venue for a proceeding by the Attorney General to dissolve a corporation lies in Marion County. Venue for a proceeding brought by any other party named in ORS 60.661 or 60.952 lies in the county where a corporation’s principal office is located or, if the principal office is not in this state, where its registered office is or was last located.
+60.664 Procedure for judicial dissolution. (1) Venue for a proceeding by the Attorney General to dissolve a corporation lies in Marion County. Venue for a proceeding brought by any other party named in ORS 60.661 or 60.952 lies in the county where a corporation’s principal office is located or, if the principal office is not in this state, where its registered office is or was last located.
 
 (2) It is not necessary to make shareholders parties to a proceeding to dissolve a corporation unless relief is sought against them individually.
 
-(3) A court in a proceeding brought to dissolve a corporation may issue injunctions, appoint a receiver or custodian pendente lite with all powers and duties the court directs, take other action required to preserve the corporate assets wherever located and carry on the business of the corporation until a full hearing can be held. [1987 c.52 §151; 2001 c.315 §61] 
+(3) A court in a proceeding brought to dissolve a corporation may issue injunctions, appoint a receiver or custodian pendente lite with all powers and duties the court directs, take other action required to preserve the corporate assets wherever located and carry on the business of the corporation until a full hearing can be held. [1987 c.52 §151; 2001 c.315 §61]
 
 ## Provenance & change history
 

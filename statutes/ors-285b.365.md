@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 285B.365 — Limitations of bonds; recitals. Chapter 285B (Chapter 285B), 20
 
 ## Full text
 
-285B.365 Limitations of bonds; recitals.
+285B.365 Limitations of bonds; recitals. (1) Revenue bonds issued under ORS 285B.320 to 285B.371:
 
-(1) Revenue bonds issued under ORS 285B.320 to 285B.371: (a) Shall not be payable from nor charged upon any funds other than the revenue pledged to the payment thereof, nor shall the state be subject to any liability thereon. No holder or holders of such bonds shall ever have the right to compel any exercise of the taxing power of the state to pay any such bonds or the interest thereon, nor to enforce payment thereof against any property of the state except those projects or portions thereof, mortgaged or otherwise encumbered under the provisions and for the purposes of ORS 285B.320 to 285B.371. (b) Shall not constitute a charge, lien or encumbrance, legal or equitable, upon any property of the state, except those eligible projects, or portions thereof, mortgaged or otherwise encumbered, under the provisions and for the purposes of ORS 285B.320 to 285B.371.
+(a) Shall not be payable from nor charged upon any funds other than the revenue pledged to the payment thereof, nor shall the state be subject to any liability thereon. No holder or holders of such bonds shall ever have the right to compel any exercise of the taxing power of the state to pay any such bonds or the interest thereon, nor to enforce payment thereof against any property of the state except those projects or portions thereof, mortgaged or otherwise encumbered under the provisions and for the purposes of ORS 285B.320 to 285B.371.
 
-(2) Each bond issued under ORS 285B.320 to 285B.371 shall recite in substance that the bond, including interest thereon, is payable solely from the revenue pledged to the payment thereof. No such bond shall constitute a debt of the state or a lending of the credit of the state within the meaning of any constitutional or statutory limitation. However, nothing in ORS 285B.320 to 285B.371 is intended to impair the rights of holders of bonds to enforce covenants made for the security thereof as provided in ORS 285B.368. [Formerly 285.385; 2003 c.167 §14] 
+(b) Shall not constitute a charge, lien or encumbrance, legal or equitable, upon any property of the state, except those eligible projects, or portions thereof, mortgaged or otherwise encumbered, under the provisions and for the purposes of ORS 285B.320 to 285B.371.
+
+(2) Each bond issued under ORS 285B.320 to 285B.371 shall recite in substance that the bond, including interest thereon, is payable solely from the revenue pledged to the payment thereof. No such bond shall constitute a debt of the state or a lending of the credit of the state within the meaning of any constitutional or statutory limitation. However, nothing in ORS 285B.320 to 285B.371 is intended to impair the rights of holders of bonds to enforce covenants made for the security thereof as provided in ORS 285B.368. [Formerly 285.385; 2003 c.167 §14]
 
 ## Provenance & change history
 

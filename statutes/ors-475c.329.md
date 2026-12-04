@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,11 +50,17 @@ ORS 475C.329 — Prohibition regarding person who is visibly intoxicated; prohib
 
 ## Full text
 
-475C.329 Prohibition regarding person who is visibly intoxicated; prohibition against allowing consumption of marijuana by person under 21 years of age on private property; penalty.
+475C.329 Prohibition regarding person who is visibly intoxicated; prohibition against allowing consumption of marijuana by person under 21 years of age on private property; penalty. (1) A person may not sell, give or otherwise make available a marijuana item to a person who is visibly intoxicated.
 
-(1) A person may not sell, give or otherwise make available a marijuana item to a person who is visibly intoxicated. (2)(a) A person who exercises control over private real property may not knowingly allow a person under 21 years of age to consume a marijuana item on the property, or allow another person under 21 years of age to remain on the property if the person under 21 years of age consumes a marijuana item on the property. (b) This subsection: (A) Applies only to a person who is present and in control of the location at the time the consumption occurs; and (B) Does not apply to the owner of rental property, or the agent of an owner of rental property, unless the consumption occurs in the individual housing unit in which the owner or agent resides.
+(2)(a) A person who exercises control over private real property may not knowingly allow a person under 21 years of age to consume a marijuana item on the property, or allow another person under 21 years of age to remain on the property if the person under 21 years of age consumes a marijuana item on the property.
 
-(3) Violation of this section is a Class A misdemeanor. [Formerly 475B.329] 
+(b) This subsection:
+
+(A) Applies only to a person who is present and in control of the location at the time the consumption occurs; and
+
+(B) Does not apply to the owner of rental property, or the agent of an owner of rental property, unless the consumption occurs in the individual housing unit in which the owner or agent resides.
+
+(3) Violation of this section is a Class A misdemeanor. [Formerly 475B.329]
 
 ## Provenance & change history
 

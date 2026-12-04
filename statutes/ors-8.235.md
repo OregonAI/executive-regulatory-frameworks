@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 8.235 — Trial court administrators as state employees. Chapter 8 (Court Of
 
 ## Full text
 
-8.235 Trial court administrators as state employees. Trial court administrators appointed under ORS 8.195 and other nonjudicial officers and employees of the circuit courts who are appointed under a personnel plan established by the Chief Justice of the Supreme Court are state officers or employees in the exempt service and not subject to ORS chapter 240. However, such personnel shall retain the right to be dismissed only for just cause after hearing and appeal. [1981 s.s. c.3 §13; 1997 c.801 §118] 
+8.235 Trial court administrators as state employees. Trial court administrators appointed under ORS 8.195 and other nonjudicial officers and employees of the circuit courts who are appointed under a personnel plan established by the Chief Justice of the Supreme Court are state officers or employees in the exempt service and not subject to ORS chapter 240. However, such personnel shall retain the right to be dismissed only for just cause after hearing and appeal. [1981 s.s. c.3 §13; 1997 c.801 §118]
 
 ## Provenance & change history
 

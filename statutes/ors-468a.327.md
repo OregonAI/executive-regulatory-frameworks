@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,37 +48,25 @@ ORS 468A.327 — Requirement for adoption, amendment or repeal of rules; oral he
 
 ## Full text
 
-468A.327 Requirement for adoption, amendment or repeal of rules; oral hearing.
+468A.327 Requirement for adoption, amendment or repeal of rules; oral hearing. (1) Prior to the adoption, amendment or repeal of any rule pursuant to ORS chapter 183 that applies to any facility required to pay fees under ORS 468A.315, the Environmental Quality Commission shall include with the notice of intended action required under ORS 183.335 (1) a statement of whether the intended action imposes requirements in addition to the applicable federal requirements and, if so, shall include a written explanation of:
 
-(1) Prior to the adoption, amendment or repeal of any rule pursuant to ORS chapter 183 that applies to any facility required to pay fees under ORS 468A.315, the Environmental Quality Commission shall include with the notice of intended action required under ORS 183.335
+(a) The commission’s scientific, economic, technological, administrative or other reasons for exceeding applicable federal requirements; and
 
-(1) a statement of whether the intended action imposes requirements in addition to the applicable federal requirements and, if so, shall include a written explanation of: (a) The commission’s scientific, economic, technological, administrative or other reasons for exceeding applicable federal requirements; and (b) Any alternatives the commission considered and the reasons that the alternatives were not pursued.
+(b) Any alternatives the commission considered and the reasons that the alternatives were not pursued.
 
-(2) The statement provided by the commission under subsection
+(2) The statement provided by the commission under subsection (1) of this section shall be based upon information available to the commission at the time the commission prepares the written explanation.
 
-(1) of this section shall be based upon information available to the commission at the time the commission prepares the written explanation.
+(3) Notwithstanding ORS 183.335 (3), an opportunity for an oral hearing before the commission regarding the statement specified in subsections (1) and (2) of this section shall be granted only if:
 
-(3) Notwithstanding ORS 183.335 (3), an opportunity for an oral hearing before the commission regarding the statement specified in subsections
+(a) The request for a hearing is received, within 14 days after the commission issues the notice of intended action required under ORS 183.335 (1), from 10 persons or from an association having no fewer than 10 members; and
 
-(1) and
+(b) The request describes how the persons or association that made the request will be directly harmed by the adoption, amendment or repeal of a rule under subsection (1) of this section.
 
-(2) of this section shall be granted only if: (a) The request for a hearing is received, within 14 days after the commission issues the notice of intended action required under ORS 183.335 (1), from 10 persons or from an association having no fewer than 10 members; and (b) The request describes how the persons or association that made the request will be directly harmed by the adoption, amendment or repeal of a rule under subsection
+(4) If an oral hearing is granted under subsection (3) of this section, the commission shall give notice of the hearing at least 14 days before the hearing to the persons or association requesting the hearing, to any persons who have requested notice pursuant to ORS 183.335 (8) and to the persons specified in ORS 183.335 (15).
 
-(1) of this section.
+(5) Subsection (3) of this section does not apply if the commission includes with the notice of intended action required under ORS 183.335 (1) a notice that an oral hearing will be held before the commission.
 
-(4) If an oral hearing is granted under subsection
-
-(3) of this section, the commission shall give notice of the hearing at least 14 days before the hearing to the persons or association requesting the hearing, to any persons who have requested notice pursuant to ORS 183.335
-
-(8) and to the persons specified in ORS 183.335 (15).
-
-(5) Subsection
-
-(3) of this section does not apply if the commission includes with the notice of intended action required under ORS 183.335
-
-(1) a notice that an oral hearing will be held before the commission.
-
-(6) The provisions of this section do not apply to temporary rules adopted by the commission under ORS 183.335 (5). [2007 c.480 §3] 
+(6) The provisions of this section do not apply to temporary rules adopted by the commission under ORS 183.335 (5). [2007 c.480 §3]
 
 ## Provenance & change history
 

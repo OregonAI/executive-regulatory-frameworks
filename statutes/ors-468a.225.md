@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,15 @@ ORS 468A.225 — Meetings; quorum; personnel; agency reports. Chapter 468A (Chap
 
 ## Full text
 
-468A.225 Meetings; quorum; personnel; agency reports.
-
-(1) A majority of the voting members of the Oregon Climate Action Commission constitutes a quorum for the transaction of business.
+468A.225 Meetings; quorum; personnel; agency reports. (1) A majority of the voting members of the Oregon Climate Action Commission constitutes a quorum for the transaction of business.
 
 (2) The commission shall meet at times and places specified by a majority of the members of the commission.
 
 (3) The State Department of Energy shall provide clerical, technical and management personnel to serve the commission.
 
-(4) In order to assist the commission in its duties, state agencies shall regularly report to the commission on the respective state agencies’ efforts to make progress toward the greenhouse gas emissions reduction goals established by ORS 468A.205 and to prepare for the effects of global warming. [2007 c.907 §7; 2023 c.442 §42] Note: See note under 468A.200. 
+(4) In order to assist the commission in its duties, state agencies shall regularly report to the commission on the respective state agencies’ efforts to make progress toward the greenhouse gas emissions reduction goals established by ORS 468A.205 and to prepare for the effects of global warming. [2007 c.907 §7; 2023 c.442 §42]
+
+Note: See note under 468A.200.
 
 ## Provenance & change history
 

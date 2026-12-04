@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 28.205 — Procedure to invoke ORS 28.200 to 28.255. Chapter 28 (Declaratory
 
 ## Full text
 
-28.205 Procedure to invoke ORS 28.200 to 28.255. ORS 28.200 to 28.255 may be invoked by an order of any of the courts referred to in ORS 28.200 upon the court’s own motion or upon the motion of any party to the cause. [1983 c.103 §2] Note: See note under 28.200. 
+28.205 Procedure to invoke ORS 28.200 to 28.255. ORS 28.200 to 28.255 may be invoked by an order of any of the courts referred to in ORS 28.200 upon the court’s own motion or upon the motion of any party to the cause. [1983 c.103 §2]
+
+Note: See note under 28.200.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 181A.045 — Oath of superintendent and deputy superintendent. Chapter 181A 
 
 ## Full text
 
-181A.045 Oath of superintendent and deputy superintendent. Before assuming their duties, the Superintendent of State Police and the Deputy Superintendent of State Police shall take and subscribe an oath of office as prescribed by ORS 181A.065. [Formerly 181.210] 
+181A.045 Oath of superintendent and deputy superintendent. Before assuming their duties, the Superintendent of State Police and the Deputy Superintendent of State Police shall take and subscribe an oath of office as prescribed by ORS 181A.065. [Formerly 181.210]
 
 ## Provenance & change history
 

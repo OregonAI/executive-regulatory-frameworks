@@ -23,7 +23,7 @@ enacted: 2022
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,25 @@ ORS 285B.763 — Economic Equity Investment Fund. Chapter 285B (Chapter 285B), 2
 
 ## Full text
 
-285B.763 Economic Equity Investment Fund.
-
-(1) There is established in the State Treasury, separate and distinct from the General Fund, the Economic Equity Investment Fund. Interest earned by the Economic Equity Investment Fund shall be credited to the fund.
+285B.763 Economic Equity Investment Fund. (1) There is established in the State Treasury, separate and distinct from the General Fund, the Economic Equity Investment Fund. Interest earned by the Economic Equity Investment Fund shall be credited to the fund.
 
 (2) All moneys in the fund are continuously appropriated to the Oregon Business Development Department for the purposes of developing and implementing the Economic Equity Investment Program under ORS 285B.760 to 285B.763.
 
-(3) Moneys in the fund shall consist of: (a) Moneys appropriated to the fund by the Legislative Assembly; (b) Moneys otherwise transferred to the fund by the Legislative Assembly or the Oregon Business Development Department; (c) Interest earned upon moneys in the fund; and (d) Other moneys or property transferred to the fund from any public or private source.
+(3) Moneys in the fund shall consist of:
 
-(4) The department may accept for deposit in the fund any grant, donation, gift or bequest of moneys or property from any public or private source. [2022 c.103 §4] Note: See note under 285B.760. DISADVANTAGED AND EMERGING SMALL BUSINESS LOAN PROGRAM 
+(a) Moneys appropriated to the fund by the Legislative Assembly;
+
+(b) Moneys otherwise transferred to the fund by the Legislative Assembly or the Oregon Business Development Department;
+
+(c) Interest earned upon moneys in the fund; and
+
+(d) Other moneys or property transferred to the fund from any public or private source.
+
+(4) The department may accept for deposit in the fund any grant, donation, gift or bequest of moneys or property from any public or private source. [2022 c.103 §4]
+
+Note: See note under 285B.760.
+
+DISADVANTAGED AND EMERGING SMALL BUSINESS LOAN PROGRAM
 
 ## Provenance & change history
 

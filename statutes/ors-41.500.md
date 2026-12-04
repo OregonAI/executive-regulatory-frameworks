@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 41.500 — “Secondary evidence” defined for ORS 41.500 to 41.580. Chapte
 
 ## Full text
 
-41.500 “Secondary evidence” defined for ORS 41.500 to 41.580. As used in ORS 41.500 to 41.580, “secondary evidence” means a copy, or oral evidence, of an original writing or object. [1981 c.892 §81] 
+41.500 “Secondary evidence” defined for ORS 41.500 to 41.580. As used in ORS 41.500 to 41.580, “secondary evidence” means a copy, or oral evidence, of an original writing or object. [1981 c.892 §81]
 
 ## Provenance & change history
 

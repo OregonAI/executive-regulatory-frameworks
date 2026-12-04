@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 62.800 — Short title; purpose; resolution of conflicts. Chapter 62 (Cooper
 
 ## Full text
 
-62.800 Short title; purpose; resolution of conflicts.
-
-(1) ORS 62.800 to 62.815 may be cited as the Manufactured Dwelling Park Nonprofit Cooperative Corporation Act.
+62.800 Short title; purpose; resolution of conflicts. (1) ORS 62.800 to 62.815 may be cited as the Manufactured Dwelling Park Nonprofit Cooperative Corporation Act.
 
 (2) The purpose of ORS 62.800 to 62.815 is to recognize the cooperative form of ownership by a nonprofit entity of an interest in real property consisting of a manufactured dwelling park.
 
-(3) In the event of any conflict between ORS 62.800 to 62.815 and other provisions of this chapter, ORS 62.800 to 62.815 control. [2007 c.607 §2] 
+(3) In the event of any conflict between ORS 62.800 to 62.815 and other provisions of this chapter, ORS 62.800 to 62.815 control. [2007 c.607 §2]
 
 ## Provenance & change history
 

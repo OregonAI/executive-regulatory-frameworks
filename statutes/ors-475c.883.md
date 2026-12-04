@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,7 +60,7 @@ ORS 475C.883 — Exemptions from criminal liability. Chapter 475C (Chapter 475C)
 
 (5) The person owns, is responsible for, or is employed by, a marijuana processing site.
 
-(6) The person owns, is responsible for, or is employed by, a medical marijuana dispensary. [Formerly 475B.907] 
+(6) The person owns, is responsible for, or is employed by, a medical marijuana dispensary. [Formerly 475B.907]
 
 ## Provenance & change history
 

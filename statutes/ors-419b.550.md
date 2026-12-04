@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -59,9 +59,7 @@ ORS 419B.550 — Definitions for ORS 419B.550 to 419B.558. Chapter 419B (Chapter
 
 (4) “Parent” means legal guardian or custodian, natural parent or adoptive parent if the minor has been legally adopted.
 
-(5) Notwithstanding subsection
-
-(1) of this section, if a minor is subject to the jurisdiction of the juvenile court pursuant to ORS 419B.100 or 419C.005, the domicile of that minor shall be that of the court which has jurisdiction. [1993 c.546 §133] 
+(5) Notwithstanding subsection (1) of this section, if a minor is subject to the jurisdiction of the juvenile court pursuant to ORS 419B.100 or 419C.005, the domicile of that minor shall be that of the court which has jurisdiction. [1993 c.546 §133]
 
 ## Provenance & change history
 

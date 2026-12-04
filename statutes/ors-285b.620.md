@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 285B.620 — Oregon Business Retention and Expansion Program Fund; sources; 
 
 ## Full text
 
-285B.620 Oregon Business Retention and Expansion Program Fund; sources; uses. The Oregon Business Retention and Expansion Program Fund is established in the State Treasury, separate and distinct from the General Fund. The Oregon Business Retention and Expansion Program Fund consists of amounts deposited in the fund as required by section 9, chapter 549, Oregon Laws 2011, and other moneys transferred to the fund. Amounts in the fund are continuously appropriated to the Oregon Business Development Department for the purposes of making the loans provided by the agreements entered into under ORS 285B.615 and paying the costs and expenses of the Oregon Business Development Department in connection with the implementation and administration of ORS 285B.600 to 285B.620. [2011 c.549 §8] Note: See note under 285B.600. 
+285B.620 Oregon Business Retention and Expansion Program Fund; sources; uses. The Oregon Business Retention and Expansion Program Fund is established in the State Treasury, separate and distinct from the General Fund. The Oregon Business Retention and Expansion Program Fund consists of amounts deposited in the fund as required by section 9, chapter 549, Oregon Laws 2011, and other moneys transferred to the fund. Amounts in the fund are continuously appropriated to the Oregon Business Development Department for the purposes of making the loans provided by the agreements entered into under ORS 285B.615 and paying the costs and expenses of the Oregon Business Development Department in connection with the implementation and administration of ORS 285B.600 to 285B.620. [2011 c.549 §8]
+
+Note: See note under 285B.600.
 
 ## Provenance & change history
 

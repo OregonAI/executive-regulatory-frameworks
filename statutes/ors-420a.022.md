@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,11 +54,11 @@ ORS 420A.022 — Certification of employees to provide mental health services; r
 
 ## Full text
 
-420A.022 Certification of employees to provide mental health services; rules.
+420A.022 Certification of employees to provide mental health services; rules. (1) The Oregon Youth Authority may certify employees of the authority to provide mental health services to adjudicated youths and other persons placed in the physical custody of the authority in accordance with standards established by the authority by rule.
 
-(1) The Oregon Youth Authority may certify employees of the authority to provide mental health services to adjudicated youths and other persons placed in the physical custody of the authority in accordance with standards established by the authority by rule.
+(2) As used in this section, “adjudicated youth” has the meaning given that term in ORS 419A.004. [2011 c.333 §2; 2021 c.489 §139]
 
-(2) As used in this section, “adjudicated youth” has the meaning given that term in ORS 419A.004. [2011 c.333 §2; 2021 c.489 §139] Note: 420A.022 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 420A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+Note: 420A.022 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 420A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

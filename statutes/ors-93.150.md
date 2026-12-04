@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 93.150 — Conveyance by tenant of greater estate than that possessed. Chapt
 
 ## Full text
 
-93.150 Conveyance by tenant of greater estate than that possessed. A conveyance made by a tenant for life or years, purporting to grant a greater estate than the tenant possesses or could lawfully convey, does not work a forfeiture of the estate of the tenant, but passes to the grantee all the estate which the tenant could lawfully convey. 
+93.150 Conveyance by tenant of greater estate than that possessed. A conveyance made by a tenant for life or years, purporting to grant a greater estate than the tenant possesses or could lawfully convey, does not work a forfeiture of the estate of the tenant, but passes to the grantee all the estate which the tenant could lawfully convey.
 
 ## Provenance & change history
 

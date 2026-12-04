@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 459A.027 — Legislative findings. Chapter 459A (Chapter 459A), 2025 Edition
 
 (1) Public and private recycling programs that collect source separated recyclable materials from residences and from commercial and institutional establishments on a schedule that is convenient to the generator, are effective and efficient methods of recovering recyclable material in the ongoing effort to achieve the solid waste recovery goals of the State of Oregon; and
 
-(2) An effective way to support the efforts of local government units responsible for implementing solid waste programs directed at achieving solid waste recovery goals is by using existing state resources to support local recycling programs through grants. [1997 c.552 §7] 
+(2) An effective way to support the efforts of local government units responsible for implementing solid waste programs directed at achieving solid waste recovery goals is by using existing state resources to support local recycling programs through grants. [1997 c.552 §7]
 
 ## Provenance & change history
 

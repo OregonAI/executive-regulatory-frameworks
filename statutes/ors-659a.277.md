@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 659A.277 — Denying leave to employee prohibited. Chapter 659A (Chapter 659
 
 ## Full text
 
-659A.277 Denying leave to employee prohibited. It is an unlawful employment practice for a covered employer to deny leave to an eligible employee or to discharge, threaten to discharge, demote, suspend or in any manner discriminate or retaliate against an employee with regard to promotion, compensation or other terms, conditions or privileges of employment because the employee takes leave as provided in ORS 659A.272. [2007 c.180 §5] 
+659A.277 Denying leave to employee prohibited. It is an unlawful employment practice for a covered employer to deny leave to an eligible employee or to discharge, threaten to discharge, demote, suspend or in any manner discriminate or retaliate against an employee with regard to promotion, compensation or other terms, conditions or privileges of employment because the employee takes leave as provided in ORS 659A.272. [2007 c.180 §5]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 543A.090 — Mid-study status report; public meeting; period for comment on 
 
 ## Full text
 
-543A.090 Mid-study status report; public meeting; period for comment on status report.
+543A.090 Mid-study status report; public meeting; period for comment on status report. (1) Upon completion of the first year of studies, the applicant shall prepare a mid-study status report and present the mid-study status report to all interested persons at a public meeting. Following the public meeting, the Hydroelectric Application Review Team, other state agencies and local governments, federally recognized Indian tribes, federal agencies and members of the public shall have 30 days to comment on the status report and suggest changes to the studies.
 
-(1) Upon completion of the first year of studies, the applicant shall prepare a mid-study status report and present the mid-study status report to all interested persons at a public meeting. Following the public meeting, the Hydroelectric Application Review Team, other state agencies and local governments, federally recognized Indian tribes, federal agencies and members of the public shall have 30 days to comment on the status report and suggest changes to the studies.
-
-(2) The applicant shall consider any comments received in response to the mid-study status report and make any necessary changes prior to completing the second year of studies. [1997 c.449 §18; 2001 c.369 §2] 
+(2) The applicant shall consider any comments received in response to the mid-study status report and make any necessary changes prior to completing the second year of studies. [1997 c.449 §18; 2001 c.369 §2]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,11 +49,11 @@ ORS 181A.185 — Report of release or escape from state institution of certain i
 
 ## Full text
 
-181A.185 Report of release or escape from state institution of certain inmates. (1)(a) The superintendent of any institution of this state shall notify the Department of State Police prior to the release or immediately after the escape from the institution of any person committed to the institution for a crime for which a report is required or under civil commitment as a sexually dangerous person. (b) The notice required under this subsection must state the name of the person to be released or who has escaped, the county in which the person was convicted or from which the person was committed and, if known, the address or locality at which the person will reside.
+181A.185 Report of release or escape from state institution of certain inmates. (1)(a) The superintendent of any institution of this state shall notify the Department of State Police prior to the release or immediately after the escape from the institution of any person committed to the institution for a crime for which a report is required or under civil commitment as a sexually dangerous person.
 
-(2) Promptly upon receipt of the notice required under subsection
+(b) The notice required under this subsection must state the name of the person to be released or who has escaped, the county in which the person was convicted or from which the person was committed and, if known, the address or locality at which the person will reside.
 
-(1) of this section, the department shall notify all law enforcement agencies in the county in which the person was convicted or from which the person was committed and in the county, if known, in which the person will reside. [Formerly 181.530] 
+(2) Promptly upon receipt of the notice required under subsection (1) of this section, the department shall notify all law enforcement agencies in the county in which the person was convicted or from which the person was committed and in the county, if known, in which the person will reside. [Formerly 181.530]
 
 ## Provenance & change history
 

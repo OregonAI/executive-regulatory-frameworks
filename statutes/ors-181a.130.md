@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 181A.130 — Records and reports of activities and time spent in performance
 
 (1) Keep records of the activities engaged in and the time spent in the performance of their duties; and
 
-(2) Report the activities and time to the Superintendent of State Police at such times as the superintendent directs. [Formerly 181.410] 
+(2) Report the activities and time to the Superintendent of State Police at such times as the superintendent directs. [Formerly 181.410]
 
 ## Provenance & change history
 

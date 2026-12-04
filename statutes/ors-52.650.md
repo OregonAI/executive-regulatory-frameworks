@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 52.650 — Right of appeal precludes setoff; procedure to set off judgment o
 
 ## Full text
 
-52.650 Right of appeal precludes setoff; procedure to set off judgment of another court. A judgment proposed as a setoff under ORS 52.640 must be final and no longer subject to appeal. If the judgment was given in another court than the one where the application is made, the party proposing the setoff must produce the transcript of the judgment, certified by the proper justice, which certificate shall also state how much of the judgment remains unsatisfied and that the transcript is given for the purpose of being a setoff against the judgment to which it is proposed as a setoff. [Amended by 2003 c.14 §23] 
+52.650 Right of appeal precludes setoff; procedure to set off judgment of another court. A judgment proposed as a setoff under ORS 52.640 must be final and no longer subject to appeal. If the judgment was given in another court than the one where the application is made, the party proposing the setoff must produce the transcript of the judgment, certified by the proper justice, which certificate shall also state how much of the judgment remains unsatisfied and that the transcript is given for the purpose of being a setoff against the judgment to which it is proposed as a setoff. [Amended by 2003 c.14 §23]
 
 ## Provenance & change history
 

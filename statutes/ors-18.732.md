@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 18.732 — Money owed to debtor that is due within 45 days. Chapter 18 (Judg
 
 ## Full text
 
-18.732 Money owed to debtor that is due within 45 days.
+18.732 Money owed to debtor that is due within 45 days. (1) If the property garnished by a writ of garnishment is money that is owed to the debtor and that is not due to be paid at the time the writ is delivered but that will become due within 45 days after the delivery date, the garnishee is not required to deliver the money until payment is due. Within five days after the payment is due, unless the garnishment has been satisfied or released, the garnishee must mail or deliver to the garnishor the amount of the payment then due or a portion of the payment sufficient to satisfy the garnishment, whichever is less.
 
-(1) If the property garnished by a writ of garnishment is money that is owed to the debtor and that is not due to be paid at the time the writ is delivered but that will become due within 45 days after the delivery date, the garnishee is not required to deliver the money until payment is due. Within five days after the payment is due, unless the garnishment has been satisfied or released, the garnishee must mail or deliver to the garnishor the amount of the payment then due or a portion of the payment sufficient to satisfy the garnishment, whichever is less.
+(2) If the garnishee receives notice of a challenge to the garnishment at any time before the garnishee mails or delivers the amount due, the garnishee shall comply with ORS 18.708. [2001 c.249 §39]
 
-(2) If the garnishee receives notice of a challenge to the garnishment at any time before the garnishee mails or delivers the amount due, the garnishee shall comply with ORS 18.708. [2001 c.249 §39] (Payment of Nonexempt Wages) 
+(Payment of Nonexempt Wages)
 
 ## Provenance & change history
 

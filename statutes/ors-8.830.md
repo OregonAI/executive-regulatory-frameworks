@@ -23,7 +23,7 @@ enacted: 1955
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 8.830 — Additional compensation from county for district attorney and depu
 
 ## Full text
 
-8.830 Additional compensation from county for district attorney and deputies paid by state. Whenever, in the judgment of any county court or board of county commissioners, the salaries paid by the state to the district attorney, or to any deputy district attorney, are not commensurate with the character of the service performed, the county court or board of county commissioners may pay out of the funds of the county such additional amounts as will properly compensate said officers for the service performed. [Amended by 1955 c.220 §1] 
+8.830 Additional compensation from county for district attorney and deputies paid by state. Whenever, in the judgment of any county court or board of county commissioners, the salaries paid by the state to the district attorney, or to any deputy district attorney, are not commensurate with the character of the service performed, the county court or board of county commissioners may pay out of the funds of the county such additional amounts as will properly compensate said officers for the service performed. [Amended by 1955 c.220 §1]
 
 ## Provenance & change history
 

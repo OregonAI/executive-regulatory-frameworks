@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,25 @@ ORS 92.103 — Notice to district of tentative plan. Chapter 92 (Subdivisions an
 
 ## Full text
 
-92.103 Notice to district of tentative plan.
+92.103 Notice to district of tentative plan. (1) Prior to approving a tentative plan for a proposed plat of a proposed subdivision or partition that is subject to review under ORS 92.044, and that is located in whole or in part within the boundaries, an easement or a right of way of an irrigation district, drainage district, water control district or water improvement district, a city or a county shall submit notice of the tentative plan to the district.
 
-(1) Prior to approving a tentative plan for a proposed plat of a proposed subdivision or partition that is subject to review under ORS 92.044, and that is located in whole or in part within the boundaries, an easement or a right of way of an irrigation district, drainage district, water control district or water improvement district, a city or a county shall submit notice of the tentative plan to the district.
+(2) Within 15 days of receiving notice under subsection (1) of this section, the district may submit to the city or the county a statement containing any information or recommended conditions for approval of the tentative plan for the proposed plat relating to:
 
-(2) Within 15 days of receiving notice under subsection
+(a) The structural integrity of irrigation facilities;
 
-(1) of this section, the district may submit to the city or the county a statement containing any information or recommended conditions for approval of the tentative plan for the proposed plat relating to: (a) The structural integrity of irrigation facilities; (b) District water supply; (c) Public safety; (d) Potential liabilities of the district; or (e) Other potential exposures to the district.
+(b) District water supply;
 
-(3) The district shall base the information and recommended conditions of approval included in the statement described in subsection
+(c) Public safety;
 
-(2) of this section on rules and regulations adopted by the district.
+(d) Potential liabilities of the district; or
 
-(4) The city or the county may include the conditions for approval described in subsection
+(e) Other potential exposures to the district.
 
-(2) of this section in the final decision approving the tentative plan of the proposed plat. [2017 c.357 §2] Note: 92.103 was added to and made a part of ORS chapter 92 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(3) The district shall base the information and recommended conditions of approval included in the statement described in subsection (2) of this section on rules and regulations adopted by the district.
+
+(4) The city or the county may include the conditions for approval described in subsection (2) of this section in the final decision approving the tentative plan of the proposed plat. [2017 c.357 §2]
+
+Note: 92.103 was added to and made a part of ORS chapter 92 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

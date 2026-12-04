@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 285B.578 — Nature of revenue bonds. Chapter 285B (Chapter 285B), 2025 Edit
 
 ## Full text
 
-285B.578 Nature of revenue bonds.
+285B.578 Nature of revenue bonds. (1) Revenue bonds issued under ORS 285B.575:
 
-(1) Revenue bonds issued under ORS 285B.575: (a) Shall not be payable from nor charged upon any fund other than the revenue pledged to the payment of the revenue bonds, except as provided in this section, nor shall the state be subject to any liability on the bonds. No holder of revenue bonds shall ever have the right to compel any exercise of the taxing power of the state to pay any such bonds or the interest on the bonds, nor to enforce payment of the bonds against any property of the state except those moneys pledged in the Water Fund, under the provisions of ORS 285B.560 to 285B.599. (b) Shall not constitute a charge, lien or encumbrance, legal or equitable, upon any property of the state, except those moneys paid to the Water Fund.
+(a) Shall not be payable from nor charged upon any fund other than the revenue pledged to the payment of the revenue bonds, except as provided in this section, nor shall the state be subject to any liability on the bonds. No holder of revenue bonds shall ever have the right to compel any exercise of the taxing power of the state to pay any such bonds or the interest on the bonds, nor to enforce payment of the bonds against any property of the state except those moneys pledged in the Water Fund, under the provisions of ORS 285B.560 to 285B.599.
 
-(2) A revenue bond issued under ORS 285B.575 shall not constitute a debt of the state or a lending of the credit of the state within the meaning of any constitutional or statutory limitation. [Formerly 285.954; 2001 c.883 §38] 
+(b) Shall not constitute a charge, lien or encumbrance, legal or equitable, upon any property of the state, except those moneys paid to the Water Fund.
+
+(2) A revenue bond issued under ORS 285B.575 shall not constitute a debt of the state or a lending of the credit of the state within the meaning of any constitutional or statutory limitation. [Formerly 285.954; 2001 c.883 §38]
 
 ## Provenance & change history
 

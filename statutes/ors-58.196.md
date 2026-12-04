@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 58.196 — Limits on merger. Chapter 58 (Professional Corporations), 2025 Ed
 
 ## Full text
 
-58.196 Limits on merger.
-
-(1) A domestic professional corporation may merge with one or more domestic professional corporations if the professional corporations are organized to render the same professional service or services.
+58.196 Limits on merger. (1) A domestic professional corporation may merge with one or more domestic professional corporations if the professional corporations are organized to render the same professional service or services.
 
 (2) Foreign professional corporations and domestic professional corporations that are organized to render the same professional service or services may merge unless the mergers are prohibited by the regulatory boards having jurisdiction of the professional corporations in their respective states of incorporation.
 
 (3) A domestic professional corporation may merge with one or more domestic professional corporations which are organized to render different professional service or services only if the mergers are expressly authorized by the applicable regulatory boards.
 
-(4) Foreign professional corporations and domestic professional corporations which are organized to render different professional service or services may merge only if the mergers are expressly authorized by the regulatory boards having jurisdiction of the corporations in their respective states of incorporation. [1993 c.235 §33] 
+(4) Foreign professional corporations and domestic professional corporations which are organized to render different professional service or services may merge only if the mergers are expressly authorized by the regulatory boards having jurisdiction of the corporations in their respective states of incorporation. [1993 c.235 §33]
 
 ## Provenance & change history
 

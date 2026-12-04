@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 59.710 — Definitions for ORS 59.710 to 59.830. Chapter 59 (Securities Regu
 
 (3) “Bucket shop” means any building, or any room, apartment, booth, office or store therein, or any other place where any contract prohibited by ORS 59.710 to 59.830 is made or offered to be made more than once and in the course of continuing or repeated transactions.
 
-(4) “Bonds” includes the bonds or other evidences of debt of a corporation, company or association. 
+(4) “Bonds” includes the bonds or other evidences of debt of a corporation, company or association.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 279B.220 — Conditions concerning payment, contributions, liens, withholdin
 
 (3) Not permit any lien or claim to be filed or prosecuted against the state or a county, school district, municipality, municipal corporation or subdivision thereof, on account of any labor or material furnished.
 
-(4) Pay to the Department of Revenue all sums withheld from employees under ORS 316.167. [2003 c.794 §76a] 
+(4) Pay to the Department of Revenue all sums withheld from employees under ORS 316.167. [2003 c.794 §76a]
 
 ## Provenance & change history
 

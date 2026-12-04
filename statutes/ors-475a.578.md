@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475A.578 — Enforceability of contracts. Chapter 475A (Chapter 475A), 2025 
 
 ## Full text
 
-475A.578 Enforceability of contracts. A contract is not unenforceable on the basis that manufacturing, distributing, dispensing, possessing or using psilocybin products is prohibited by federal law. [2021 c.1 §93] 
+475A.578 Enforceability of contracts. A contract is not unenforceable on the basis that manufacturing, distributing, dispensing, possessing or using psilocybin products is prohibited by federal law. [2021 c.1 §93]
 
 ## Provenance & change history
 

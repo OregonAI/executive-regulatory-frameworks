@@ -23,7 +23,7 @@ enacted: 1953
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 98.644 — ORS 98.640 and 98.642 inapplicable to certain trees, logs, poles 
 
 ## Full text
 
-98.644 ORS 98.640 and 98.642 inapplicable to certain trees, logs, poles or piling. The provisions of ORS 98.640 and 98.642 shall not apply to trees, timber, logs, poles or piling which have been placed or deposited or allowed to remain upon the right of way of a state highway or real property adjacent thereto under the provisions of a permit granted by the Department of Transportation, nor to poles erected upon the right of way of a state highway for the purpose of carrying telegraph, telephone or electric lines or wires. [1953 c.312 §3] 
+98.644 ORS 98.640 and 98.642 inapplicable to certain trees, logs, poles or piling. The provisions of ORS 98.640 and 98.642 shall not apply to trees, timber, logs, poles or piling which have been placed or deposited or allowed to remain upon the right of way of a state highway or real property adjacent thereto under the provisions of a permit granted by the Department of Transportation, nor to poles erected upon the right of way of a state highway for the purpose of carrying telegraph, telephone or electric lines or wires. [1953 c.312 §3]
 
 ## Provenance & change history
 

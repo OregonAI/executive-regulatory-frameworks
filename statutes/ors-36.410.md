@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 36.410 — Stipulation for arbitration; conditions; relief. Chapter 36 (Medi
 
 ## Full text
 
-36.410 Stipulation for arbitration; conditions; relief.
+36.410 Stipulation for arbitration; conditions; relief. (1) In a civil action in a circuit court where all parties have appeared and agreed to arbitration by stipulation, the court shall refer the action to arbitration under ORS 36.400 to 36.425 if:
 
-(1) In a civil action in a circuit court where all parties have appeared and agreed to arbitration by stipulation, the court shall refer the action to arbitration under ORS 36.400 to 36.425 if: (a) The relief claimed is more than or other than recovery of money or damages. (b) The only relief claimed is recovery of money or damages and a party asserts a claim for money or general and special damages in an amount exceeding $50,000, exclusive of attorney fees, costs and disbursements and interest on judgment.
+(a) The relief claimed is more than or other than recovery of money or damages.
 
-(2) If a civil action is referred to arbitration under this section, the arbitrator may grant any relief that could have been granted if the action were determined by a judge of the court. [Formerly 33.370; 1995 c.618 §12; 1995 c.658 §32; 2005 c.274 §3] 
+(b) The only relief claimed is recovery of money or damages and a party asserts a claim for money or general and special damages in an amount exceeding $50,000, exclusive of attorney fees, costs and disbursements and interest on judgment.
+
+(2) If a civil action is referred to arbitration under this section, the arbitrator may grant any relief that could have been granted if the action were determined by a judge of the court. [Formerly 33.370; 1995 c.618 §12; 1995 c.658 §32; 2005 c.274 §3]
 
 ## Provenance & change history
 

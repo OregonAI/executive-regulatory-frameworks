@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 30.580 — Action to annul corporate existence on leave of court. Chapter 30
 
 (4) Whenever it has done or omitted any act, which amounts to a surrender of its corporate rights, privileges and franchises; or,
 
-(5) Whenever it exercises a franchise or privilege not conferred upon it by law. 
+(5) Whenever it exercises a franchise or privilege not conferred upon it by law.
 
 ## Provenance & change history
 

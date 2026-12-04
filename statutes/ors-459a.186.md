@@ -23,7 +23,7 @@ enacted: 2022
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,21 @@ ORS 459A.186 — Application of antitrust laws. Chapter 459A (Chapter 459A), 202
 
 ## Full text
 
-459A.186 Application of antitrust laws.
+459A.186 Application of antitrust laws. (1) The Legislative Assembly declares that the collaboration of producers and stewardship organizations to develop and implement mattress stewardship programs is in the best interests of the public. Therefore, the Legislative Assembly declares its intent that the establishment, administration, collection or disbursement of the mattress stewardship assessment shall be exempt from state antitrust laws. The Legislative Assembly further declares its intent to provide immunity for the establishment, administration, collection or disbursement of the mattress stewardship assessment from federal antitrust laws.
 
-(1) The Legislative Assembly declares that the collaboration of producers and stewardship organizations to develop and implement mattress stewardship programs is in the best interests of the public. Therefore, the Legislative Assembly declares its intent that the establishment, administration, collection or disbursement of the mattress stewardship assessment shall be exempt from state antitrust laws. The Legislative Assembly further declares its intent to provide immunity for the establishment, administration, collection or disbursement of the mattress stewardship assessment from federal antitrust laws. (2)(a) This section does not authorize any person to engage in activities or to conspire to engage in activities that constitute per se violations of state or federal antitrust laws that are not authorized under ORS 459A.150 to 459A.189. (b) This section does not apply to any activities related to: (A) Pricing agreements for mattresses unrelated to the mattress stewardship assessment; (B) Agreements regarding the output or production of mattresses; or (C) Restrictions on the geographic area in which, or the consumers to whom, mattresses will be sold.
+(2)(a) This section does not authorize any person to engage in activities or to conspire to engage in activities that constitute per se violations of state or federal antitrust laws that are not authorized under ORS 459A.150 to 459A.189.
 
-(3) The Department of Environmental Quality shall actively supervise the conduct of a stewardship organization in establishing, administering, collecting and disbursing the mattress stewardship assessment. [2022 c.102 §13] Note: See note under 459A.150. 
+(b) This section does not apply to any activities related to:
+
+(A) Pricing agreements for mattresses unrelated to the mattress stewardship assessment;
+
+(B) Agreements regarding the output or production of mattresses; or
+
+(C) Restrictions on the geographic area in which, or the consumers to whom, mattresses will be sold.
+
+(3) The Department of Environmental Quality shall actively supervise the conduct of a stewardship organization in establishing, administering, collecting and disbursing the mattress stewardship assessment. [2022 c.102 §13]
+
+Note: See note under 459A.150.
 
 ## Provenance & change history
 

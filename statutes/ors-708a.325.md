@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 708A.325 — Installment consumer paper. Chapter 708A (Chapter 708A), 2025 E
 
 ## Full text
 
-708A.325 Installment consumer paper.
+708A.325 Installment consumer paper. (1) In addition to obligations permitted under ORS 708A.295, an Oregon commercial bank may acquire obligations of a person, not to exceed 25 percent of the Oregon commercial bank’s capital, as an indorser or guarantor of negotiable or nonnegotiable installment consumer paper that carries a full or partial recourse indorsement or unconditional guarantee by the person transferring the obligation and conforms to rules prescribed by the Director of the Department of Consumer and Business Services.
 
-(1) In addition to obligations permitted under ORS 708A.295, an Oregon commercial bank may acquire obligations of a person, not to exceed 25 percent of the Oregon commercial bank’s capital, as an indorser or guarantor of negotiable or nonnegotiable installment consumer paper that carries a full or partial recourse indorsement or unconditional guarantee by the person transferring the obligation and conforms to rules prescribed by the Director of the Department of Consumer and Business Services.
-
-(2) The 25 percent limitation of subsection
-
-(1) of this section does not apply to the extent the Oregon commercial bank relies primarily on the obligors on the consumer paper for the payment of the consumer paper, the Oregon commercial bank has reasonably adequate knowledge of the financial condition of the obligors on the consumer paper and an officer of the Oregon commercial bank certifies in writing that the creditworthiness of the obligors on the consumer paper has been evaluated. The certificate shall be retained as part of the records of the Oregon commercial bank. [1997 c.631 §150] 
+(2) The 25 percent limitation of subsection (1) of this section does not apply to the extent the Oregon commercial bank relies primarily on the obligors on the consumer paper for the payment of the consumer paper, the Oregon commercial bank has reasonably adequate knowledge of the financial condition of the obligors on the consumer paper and an officer of the Oregon commercial bank certifies in writing that the creditworthiness of the obligors on the consumer paper has been evaluated. The certificate shall be retained as part of the records of the Oregon commercial bank. [1997 c.631 §150]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 87.693 — ORS 87.687 as exclusive law for creating lien; exception. Chapter
 
 ## Full text
 
-87.693 ORS 87.687 as exclusive law for creating lien; exception.
+87.693 ORS 87.687 as exclusive law for creating lien; exception. (1) Except as provided in subsection (2) of this section, ORS 87.687 is the sole and exclusive statute creating a lien applicable to personal property in self-service storage facilities.
 
-(1) Except as provided in subsection
-
-(2) of this section, ORS 87.687 is the sole and exclusive statute creating a lien applicable to personal property in self-service storage facilities.
-
-(2) If a motor vehicle is stored or parked at a self-service storage facility, upon default, the owner may proceed as an owner of a parking facility under ORS 98.810 to 98.818. [1997 c.374 §6] 
+(2) If a motor vehicle is stored or parked at a self-service storage facility, upon default, the owner may proceed as an owner of a parking facility under ORS 98.810 to 98.818. [1997 c.374 §6]
 
 ## Provenance & change history
 

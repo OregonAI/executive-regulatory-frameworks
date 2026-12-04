@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,11 @@ ORS 659A.362 — Enforcement. Chapter 659A (Chapter 659A), 2025 Edition.
 
 ## Full text
 
-659A.362 Enforcement. ORS 659A.360 is subject to enforcement by the Commissioner of the Bureau of Labor and Industries as provided in ORS 659A.820 to 659A.865. [2015 c.559 §2] Note: See note under 659A.360. WORKPLACE FAIRNESS 
+659A.362 Enforcement. ORS 659A.360 is subject to enforcement by the Commissioner of the Bureau of Labor and Industries as provided in ORS 659A.820 to 659A.865. [2015 c.559 §2]
+
+Note: See note under 659A.360.
+
+WORKPLACE FAIRNESS
 
 ## Provenance & change history
 

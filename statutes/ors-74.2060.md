@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 74.2060 — Transfer between banks. Chapter 74 (Bank Deposits and Collection
 
 ## Full text
 
-74.2060 Transfer between banks. Any agreed method that identifies the transferor bank is sufficient for the item’s further transfer to another bank. [1961 c.726 §74.2060; 1993 c.545 §89] 
+74.2060 Transfer between banks. Any agreed method that identifies the transferor bank is sufficient for the item’s further transfer to another bank. [1961 c.726 §74.2060; 1993 c.545 §89]
 
 ## Provenance & change history
 

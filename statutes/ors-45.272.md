@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,13 +52,17 @@ ORS 45.272 — Definitions for ORS 45.272 to 45.297. Chapter 45 (Testimony Gener
 
 45.272 Definitions for ORS 45.272 to 45.297. As used in ORS 45.272 to 45.297:
 
-(1) “Adjudicatory proceeding” means: (a) Any contested case hearing conducted under ORS chapter 183; or (b) Any hearing conducted by an agency in which the individual legal rights, duties or privileges of specific parties are determined if that determination is subject to judicial review by a circuit court or by the Court of Appeals.
+(1) “Adjudicatory proceeding” means:
+
+(a) Any contested case hearing conducted under ORS chapter 183; or
+
+(b) Any hearing conducted by an agency in which the individual legal rights, duties or privileges of specific parties are determined if that determination is subject to judicial review by a circuit court or by the Court of Appeals.
 
 (2) “Agency” has that meaning given in ORS 183.310.
 
 (3) “Critical stage of the proceeding” has the meaning given that term in ORS 147.500.
 
-(4) “Victim” has the meaning given that term in ORS 147.500. [1999 c.1041 §3; 2015 c.155 §1] 
+(4) “Victim” has the meaning given that term in ORS 147.500. [1999 c.1041 §3; 2015 c.155 §1]
 
 ## Provenance & change history
 

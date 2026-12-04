@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,13 +56,23 @@ ORS 86.752 — Foreclosure by advertisement and sale. Chapter 86 (Mortgages; Tru
 
 (3) The trustee or beneficiary has filed for recording in the county clerk’s office in each county in which the trust property, or some part of the trust property, is situated, a notice of default containing the information required by ORS 86.771 and containing the trustee’s or beneficiary’s election to sell the property to satisfy the obligation;
 
-(4) The beneficiary has filed for recording in the official records of the county or counties in which the property that is subject to the residential trust deed is located: (a) A certificate of compliance that a service provider issued to the beneficiary under ORS 86.736 that is valid and unexpired at the time the notice of default is recorded; (b) A copy of the affidavit with which the beneficiary claimed, under ORS 86.726 (1)(b), an exemption that has not expired; or (c) A signed affidavit from the Director of Veterans’ Affairs that states that the Department of Veterans’ Affairs, in the department’s capacity as a beneficiary of loans made under ORS 407.125, is exempt from the requirement under ORS 86.726 to request or participate in a resolution conference with a grantor;
+(4) The beneficiary has filed for recording in the official records of the county or counties in which the property that is subject to the residential trust deed is located:
+
+(a) A certificate of compliance that a service provider issued to the beneficiary under ORS 86.736 that is valid and unexpired at the time the notice of default is recorded;
+
+(b) A copy of the affidavit with which the beneficiary claimed, under ORS 86.726 (1)(b), an exemption that has not expired; or
+
+(c) A signed affidavit from the Director of Veterans’ Affairs that states that the Department of Veterans’ Affairs, in the department’s capacity as a beneficiary of loans made under ORS 407.125, is exempt from the requirement under ORS 86.726 to request or participate in a resolution conference with a grantor;
 
 (5) The beneficiary has complied with the provisions of ORS 86.748;
 
 (6) The grantor has not complied with the terms of any foreclosure avoidance measure upon which the beneficiary and the grantor have agreed; and
 
-(7) An action has not been commenced to recover the debt or any part of the debt then remaining secured by the trust deed, or, if an action has been commenced, the action has been dismissed, except that: (a) Subject to ORS 86.010 and the procedural requirements of ORCP 79 and 80 and the Oregon Receivership Code, as applicable, an action may be commenced to appoint a receiver or to obtain a temporary restraining order during foreclosure of a trust deed by advertisement and sale, except that a receiver may not be appointed with respect to a single-family residence that the grantor, the grantor’s spouse or the grantor’s minor or dependent child occupies as a principal residence. (b) An action may be commenced to foreclose, judicially or nonjudicially, the same trust deed as to any other property covered by the trust deed, or any other trust deeds, mortgages, security agreements or other consensual or nonconsensual security interests or liens that secure repayment of the debt. [Formerly 86.735; 2017 c.236 §1; 2017 c.358 §48] 
+(7) An action has not been commenced to recover the debt or any part of the debt then remaining secured by the trust deed, or, if an action has been commenced, the action has been dismissed, except that:
+
+(a) Subject to ORS 86.010 and the procedural requirements of ORCP 79 and 80 and the Oregon Receivership Code, as applicable, an action may be commenced to appoint a receiver or to obtain a temporary restraining order during foreclosure of a trust deed by advertisement and sale, except that a receiver may not be appointed with respect to a single-family residence that the grantor, the grantor’s spouse or the grantor’s minor or dependent child occupies as a principal residence.
+
+(b) An action may be commenced to foreclose, judicially or nonjudicially, the same trust deed as to any other property covered by the trust deed, or any other trust deeds, mortgages, security agreements or other consensual or nonconsensual security interests or liens that secure repayment of the debt. [Formerly 86.735; 2017 c.236 §1; 2017 c.358 §48]
 
 ## Provenance & change history
 

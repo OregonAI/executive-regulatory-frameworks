@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,9 +49,7 @@ ORS 285B.260 — Local Economic Opportunity Fund; uses; rules. Chapter 285B (Cha
 
 ## Full text
 
-285B.260 Local Economic Opportunity Fund; uses; rules.
-
-(1) There is created a Local Economic Opportunity Fund, separate and distinct from the General Fund, to consist of all moneys credited thereto, including moneys from the Administrative Services Economic Development Fund, and all interest earned on the Local Economic Opportunity Fund. The fund is continuously appropriated to the Oregon Business Development Department to be used for grants to implement ORS 280.518 and 285B.230 to 285B.266.
+285B.260 Local Economic Opportunity Fund; uses; rules. (1) There is created a Local Economic Opportunity Fund, separate and distinct from the General Fund, to consist of all moneys credited thereto, including moneys from the Administrative Services Economic Development Fund, and all interest earned on the Local Economic Opportunity Fund. The fund is continuously appropriated to the Oregon Business Development Department to be used for grants to implement ORS 280.518 and 285B.230 to 285B.266.
 
 (2) The department may use moneys in the Local Economic Opportunity Fund to pay for the administrative expenses of operating the local investment program under ORS 285B.230 to 285B.266.
 
@@ -59,7 +57,7 @@ ORS 285B.260 — Local Economic Opportunity Fund; uses; rules. Chapter 285B (Cha
 
 (4) After consulting with representatives of communities or geographic areas, the department, by rule, shall adopt standards, objectives and criteria for the use and distribution of moneys in the Local Economic Opportunity Fund.
 
-(5) The Local Economic Opportunity Fund is created to provide a flexible funding source for financing those locally determined programs and projects that may not be eligible for financing through other state and federal funding sources. [Formerly 285.650; 1999 c.509 §56; 2003 c.773 §25; 2007 c.354 §15; 2007 c.804 §67; 2009 c.830 §79] 
+(5) The Local Economic Opportunity Fund is created to provide a flexible funding source for financing those locally determined programs and projects that may not be eligible for financing through other state and federal funding sources. [Formerly 285.650; 1999 c.509 §56; 2003 c.773 §25; 2007 c.354 §15; 2007 c.804 §67; 2009 c.830 §79]
 
 ## Provenance & change history
 

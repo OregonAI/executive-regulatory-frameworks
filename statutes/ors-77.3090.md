@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 77.3090 — Duty of care; contractual limitation of carrier’s liability. C
 
 ## Full text
 
-77.3090 Duty of care; contractual limitation of carrier’s liability.
-
-(1) A carrier that issues a bill of lading, whether negotiable or nonnegotiable, shall exercise the degree of care in relation to the goods which a reasonably careful person would exercise under similar circumstances. This subsection does not affect any statute, regulation or rule of law that imposes liability upon a common carrier for damages not caused by its negligence.
+77.3090 Duty of care; contractual limitation of carrier’s liability. (1) A carrier that issues a bill of lading, whether negotiable or nonnegotiable, shall exercise the degree of care in relation to the goods which a reasonably careful person would exercise under similar circumstances. This subsection does not affect any statute, regulation or rule of law that imposes liability upon a common carrier for damages not caused by its negligence.
 
 (2) Damages may be limited by a term in the bill of lading or in a transportation agreement that the carrier’s liability may not exceed a value stated in the bill or transportation agreement if the carrier’s rates are dependent upon value and the consignor is afforded an opportunity to declare a higher value and the consignor is advised of the opportunity. However, such a limitation is not effective with respect to the carrier’s liability for conversion to its own use.
 

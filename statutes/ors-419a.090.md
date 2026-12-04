@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -57,7 +57,7 @@ ORS 419A.090 — Local citizen review boards. Chapter 419A (Chapter 419A), 2025 
 
 ## Full text
 
-419A.090 Local citizen review boards. Subject to the availability of funds, the Judicial Department shall establish local citizen review boards. There shall be at least one local citizen review board in each county with a population of 5,000 or more, except that for two or more contiguous counties, each with a population of fewer than 100,000, there may be joint local citizen review boards. [1993 c.33 §18] 
+419A.090 Local citizen review boards. Subject to the availability of funds, the Judicial Department shall establish local citizen review boards. There shall be at least one local citizen review board in each county with a population of 5,000 or more, except that for two or more contiguous counties, each with a population of fewer than 100,000, there may be joint local citizen review boards. [1993 c.33 §18]
 
 ## Provenance & change history
 

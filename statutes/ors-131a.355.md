@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 131A.355 — Intergovernmental agreements. Chapter 131A (Civil Forfeiture), 
 
 ## Full text
 
-131A.355 Intergovernmental agreements. A forfeiting agency shall distribute forfeiture proceeds equitably. Distribution of forfeiture proceeds may be made pursuant to intergovernmental agreement under ORS chapter 190. An intergovernmental agreement providing for the distribution of forfeiture proceeds may not provide for a distribution that violates section 10, Article XV of the Oregon Constitution. [2009 c.78 §42] 
+131A.355 Intergovernmental agreements. A forfeiting agency shall distribute forfeiture proceeds equitably. Distribution of forfeiture proceeds may be made pursuant to intergovernmental agreement under ORS chapter 190. An intergovernmental agreement providing for the distribution of forfeiture proceeds may not provide for a distribution that violates section 10, Article XV of the Oregon Constitution. [2009 c.78 §42]
 
 ## Provenance & change history
 

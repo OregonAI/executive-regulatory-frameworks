@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,7 +53,7 @@ ORS 475A.280 — Restriction on financial interests in multiple licensees. Chapt
 
 (1) More than one psilocybin product manufacturer; or
 
-(2) More than five psilocybin service center operators. [2021 c.1 §21] 
+(2) More than five psilocybin service center operators. [2021 c.1 §21]
 
 ## Provenance & change history
 

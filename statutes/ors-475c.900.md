@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475C.900 — Immunity for state agencies, officers, employees and agents in 
 
 ## Full text
 
-475C.900 Immunity for state agencies, officers, employees and agents in performance of duties. The Oregon Health Authority, the State Department of Agriculture and the Oregon Liquor and Cannabis Commission, and the officers, employees and agents of the authority, department and commission, are immune from any cause of action for the performance of, or the failure to perform, duties required by ORS 475C.770 to 475C.919. [Formerly 475B.934] 
+475C.900 Immunity for state agencies, officers, employees and agents in performance of duties. The Oregon Health Authority, the State Department of Agriculture and the Oregon Liquor and Cannabis Commission, and the officers, employees and agents of the authority, department and commission, are immune from any cause of action for the performance of, or the failure to perform, duties required by ORS 475C.770 to 475C.919. [Formerly 475B.934]
 
 ## Provenance & change history
 

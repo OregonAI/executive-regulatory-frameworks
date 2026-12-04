@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -83,17 +83,15 @@ ORS 468B.025 — Prohibited activities. Chapter 468B (Chapter 468B), 2025 Editio
 
 ## Full text
 
-468B.025 Prohibited activities.
+468B.025 Prohibited activities. (1) Except as provided in ORS 468B.050 or 468B.053, no person shall:
 
-(1) Except as provided in ORS 468B.050 or 468B.053, no person shall: (a) Cause pollution of any waters of the state or place or cause to be placed any wastes in a location where such wastes are likely to escape or be carried into the waters of the state by any means. (b) Discharge any wastes into the waters of the state if the discharge reduces the quality of such waters below the water quality standards established by rule for such waters by the Environmental Quality Commission.
+(a) Cause pollution of any waters of the state or place or cause to be placed any wastes in a location where such wastes are likely to escape or be carried into the waters of the state by any means.
+
+(b) Discharge any wastes into the waters of the state if the discharge reduces the quality of such waters below the water quality standards established by rule for such waters by the Environmental Quality Commission.
 
 (2) No person shall violate the conditions of any waste discharge permit issued under ORS 468B.050.
 
-(3) Violation of subsection
-
-(1) or
-
-(2) of this section is a public nuisance. [Formerly 449.079 and then 468.720; 1997 c.286 §5] 
+(3) Violation of subsection (1) or (2) of this section is a public nuisance. [Formerly 449.079 and then 468.720; 1997 c.286 §5]
 
 ## Provenance & change history
 

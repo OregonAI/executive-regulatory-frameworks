@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 3.030 — Election of circuit judges. Chapter 3 (Circuit Courts Generally), 
 
 ## Full text
 
-3.030 Election of circuit judges. Each circuit judge shall hold office for the term for which the circuit judge was elected; and at the general election or, if applicable, at the election specified in ORS 249.088 next prior to the expiration of the term of office there shall be elected a circuit judge to succeed the circuit judge. [Amended by 1991 c.719 §1] 
+3.030 Election of circuit judges. Each circuit judge shall hold office for the term for which the circuit judge was elected; and at the general election or, if applicable, at the election specified in ORS 249.088 next prior to the expiration of the term of office there shall be elected a circuit judge to succeed the circuit judge. [Amended by 1991 c.719 §1]
 
 ## Provenance & change history
 

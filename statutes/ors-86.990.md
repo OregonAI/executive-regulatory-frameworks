@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 86.990 — Penalties. Chapter 86 (Mortgages; Trust Deeds), 2025 Edition.
 
 ## Full text
 
-86.990 Penalties. Violation of ORS 86.040 is a Class B misdemeanor. [Amended by 1961 c.726 §410; 2011 c.597 §154] 
+86.990 Penalties. Violation of ORS 86.040 is a Class B misdemeanor. [Amended by 1961 c.726 §410; 2011 c.597 §154]
 
 ## Provenance & change history
 

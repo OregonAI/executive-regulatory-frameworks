@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,19 @@ ORS 79A.6180 — UCC 9-618. Rights and duties of certain secondary obligors. Cha
 
 ## Full text
 
-79A.6180 UCC 9-618. Rights and duties of certain secondary obligors.
+79A.6180 UCC 9-618. Rights and duties of certain secondary obligors. (1) A secondary obligor acquires the rights and becomes obligated to perform the duties of the secured party after the secondary obligor:
 
-(1) A secondary obligor acquires the rights and becomes obligated to perform the duties of the secured party after the secondary obligor: (a) Receives an assignment of a secured obligation from the secured party; (b) Receives a transfer of collateral from the secured party and agrees to accept the rights and assume the duties of the secured party; or (c) Is subrogated to the rights of a secured party with respect to collateral.
+(a) Receives an assignment of a secured obligation from the secured party;
 
-(2) An assignment, transfer or subrogation described in subsection
+(b) Receives a transfer of collateral from the secured party and agrees to accept the rights and assume the duties of the secured party; or
 
-(1) of this section: (a) Is not a disposition of collateral under ORS 79A.6100; and (b) Relieves the secured party of further duties under this chapter. [Formerly 79.0618] 
+(c) Is subrogated to the rights of a secured party with respect to collateral.
+
+(2) An assignment, transfer or subrogation described in subsection (1) of this section:
+
+(a) Is not a disposition of collateral under ORS 79A.6100; and
+
+(b) Relieves the secured party of further duties under this chapter. [Formerly 79.0618]
 
 ## Provenance & change history
 

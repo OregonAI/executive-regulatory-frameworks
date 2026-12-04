@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -62,9 +62,7 @@ ORS 468A.055 — Notice prior to construction of new sources; order authorizing 
 
 ## Full text
 
-468A.055 Notice prior to construction of new sources; order authorizing or prohibiting construction; effect of no order; appeal.
-
-(1) The Environmental Quality Commission may require notice prior to the construction of new air contamination sources specified by class or classes in its rules or standards relating to air pollution.
+468A.055 Notice prior to construction of new sources; order authorizing or prohibiting construction; effect of no order; appeal. (1) The Environmental Quality Commission may require notice prior to the construction of new air contamination sources specified by class or classes in its rules or standards relating to air pollution.
 
 (2) Within 30 days of receipt of such notice, the commission may require, as a condition precedent to approval of the construction, the submission of plans and specifications. After examination thereof, the commission may request corrections and revisions to the plans and specifications. The commission may also require any other information concerning air contaminant emissions as is necessary to determine whether the proposed construction is in accordance with the provisions of ORS 448.305, 454.010 to 454.040, 454.205 to 454.255, 454.505 to 454.535, 454.605 to 454.755 and ORS chapters 468, 468A and 468B and applicable rules or standards adopted pursuant thereto.
 
@@ -74,15 +72,9 @@ ORS 468A.055 — Notice prior to construction of new sources; order authorizing 
 
 (5) Any person against whom the order is directed may, within 20 days from the date of mailing of the order, demand a hearing. The demand shall be in writing, shall state the grounds for hearing and shall be mailed to the Director of the Department of Environmental Quality. The hearing shall be conducted pursuant to the applicable provisions of ORS chapter 183.
 
-(6) The commission may delegate its duties under subsections
+(6) The commission may delegate its duties under subsections (2) to (4) of this section to the Director of the Department of Environmental Quality. If the commission delegates its duties under this section, any person against whom an order of the director is directed may demand a hearing before the commission as provided in subsection (5) of this section.
 
-(2) to
-
-(4) of this section to the Director of the Department of Environmental Quality. If the commission delegates its duties under this section, any person against whom an order of the director is directed may demand a hearing before the commission as provided in subsection
-
-(5) of this section.
-
-(7) For the purposes of this section, “construction” includes installation and establishment of new air contamination sources. Addition to or enlargement or replacement of an air contamination source, or any major alteration or modification therein that significantly affects the emission of air contaminants shall be considered as construction of a new air contamination source. [Formerly 468.325; 1993 c.790 §4] 
+(7) For the purposes of this section, “construction” includes installation and establishment of new air contamination sources. Addition to or enlargement or replacement of an air contamination source, or any major alteration or modification therein that significantly affects the emission of air contaminants shall be considered as construction of a new air contamination source. [Formerly 468.325; 1993 c.790 §4]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419B.920 — New hearings. Chapter 419B (Chapter 419B), 2025 Edition.
 
 ## Full text
 
-419B.920 New hearings. If it appears to the court that a person required to be summoned under ORS 419B.812 to 419B.839 was not served as required by ORS 419B.812 to 419B.839 or was served on such short notice that the person did not have a reasonable opportunity to appear at the time fixed, upon motion of the person, the court shall reopen the case for full consideration. A motion for a new hearing must be made not later than 10 days after entry of the order for which a new hearing is sought. [2001 c.622 §32] 
+419B.920 New hearings. If it appears to the court that a person required to be summoned under ORS 419B.812 to 419B.839 was not served as required by ORS 419B.812 to 419B.839 or was served on such short notice that the person did not have a reasonable opportunity to appear at the time fixed, upon motion of the person, the court shall reopen the case for full consideration. A motion for a new hearing must be made not later than 10 days after entry of the order for which a new hearing is sought. [2001 c.622 §32]
 
 ## Provenance & change history
 

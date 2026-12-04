@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 65.031 — Powers. Chapter 65 (Nonprofit Corporations), 2025 Edition.
 
 ## Full text
 
-65.031 Powers. The Secretary of State has the power reasonably necessary to perform the duties required of the Secretary of State by this chapter. [1989 c.1010 §13; 2019 c.174 §14] (Notice) 
+65.031 Powers. The Secretary of State has the power reasonably necessary to perform the duties required of the Secretary of State by this chapter. [1989 c.1010 §13; 2019 c.174 §14]
+
+(Notice)
 
 ## Provenance & change history
 

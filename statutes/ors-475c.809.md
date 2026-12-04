@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,17 +52,15 @@ ORS 475C.809 — Possession limits for usable marijuana. Chapter 475C (Chapter 4
 
 ## Full text
 
-475C.809 Possession limits for usable marijuana.
+475C.809 Possession limits for usable marijuana. (1) Except as provided in subsection (2) of this section, a registry identification cardholder and the designated primary caregiver of the registry identification cardholder may jointly possess no more than 24 ounces of usable marijuana.
 
-(1) Except as provided in subsection
+(2) Subject to subsection (3) of this section, a person designated to produce marijuana by a registry identification cardholder may possess the amount of usable marijuana that the person harvests from the person’s mature marijuana plants, provided that the person may not possess usable marijuana in excess of the amount of usable marijuana in the person’s possession as reported to the Oregon Health Authority under ORS 475C.795.
 
-(2) of this section, a registry identification cardholder and the designated primary caregiver of the registry identification cardholder may jointly possess no more than 24 ounces of usable marijuana.
+(3) A person designated to produce marijuana by a registry identification cardholder may not possess usable marijuana in excess of:
 
-(2) Subject to subsection
+(a) For a marijuana grow site located outdoors, 12 pounds of usable marijuana per mature marijuana plant; or
 
-(3) of this section, a person designated to produce marijuana by a registry identification cardholder may possess the amount of usable marijuana that the person harvests from the person’s mature marijuana plants, provided that the person may not possess usable marijuana in excess of the amount of usable marijuana in the person’s possession as reported to the Oregon Health Authority under ORS 475C.795.
-
-(3) A person designated to produce marijuana by a registry identification cardholder may not possess usable marijuana in excess of: (a) For a marijuana grow site located outdoors, 12 pounds of usable marijuana per mature marijuana plant; or (b) For a marijuana grow site located indoors, six pounds of usable marijuana per mature marijuana plant. [Formerly 475B.834] 
+(b) For a marijuana grow site located indoors, six pounds of usable marijuana per mature marijuana plant. [Formerly 475B.834]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 83.530 — Filling blanks. Chapter 83 (Retail Installment Contracts), 2025 E
 
 ## Full text
 
-83.530 Filling blanks.
+83.530 Filling blanks. (1) Except as provided in subsection (2) of this section, a retail installment contract shall not be signed by any party to the contract when the contract contains blank spaces to be filled in after the contract is executed.
 
-(1) Except as provided in subsection
+(2) A retail installment contract may be signed by any party to the contract when the contract contains blank spaces to be filled in after the contract is executed under the following conditions:
 
-(2) of this section, a retail installment contract shall not be signed by any party to the contract when the contract contains blank spaces to be filled in after the contract is executed.
+(a) If delivery of the motor vehicle is not made at the time of execution, the identifying numbers or marks of the motor vehicle or similar information and the due date of the first installment may be inserted in the contract on or about the date of delivery.
 
-(2) A retail installment contract may be signed by any party to the contract when the contract contains blank spaces to be filled in after the contract is executed under the following conditions: (a) If delivery of the motor vehicle is not made at the time of execution, the identifying numbers or marks of the motor vehicle or similar information and the due date of the first installment may be inserted in the contract on or about the date of delivery. (b) If the name of the financing agency is not known at the time the contract is executed, the name of the financing agency may be inserted in the contract on or about the date the name of the financing agency is known. [1957 c.625 §8; 1995 c.519 §4] 
+(b) If the name of the financing agency is not known at the time the contract is executed, the name of the financing agency may be inserted in the contract on or about the date the name of the financing agency is known. [1957 c.625 §8; 1995 c.519 §4]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 285B.209 — Fees and terms for loan and credit guarantees. Chapter 285B (Ch
 
 ## Full text
 
-285B.209 Fees and terms for loan and credit guarantees.
+285B.209 Fees and terms for loan and credit guarantees. (1) When making loan or credit guarantees under the program established under ORS 285B.200 to 285B.218, the Oregon Business Development Department shall establish fees and other terms for loan or credit guarantees that are calculated to reasonably assure that businesses with access to other forms of private capital will find it economical not to participate in the program.
 
-(1) When making loan or credit guarantees under the program established under ORS 285B.200 to 285B.218, the Oregon Business Development Department shall establish fees and other terms for loan or credit guarantees that are calculated to reasonably assure that businesses with access to other forms of private capital will find it economical not to participate in the program.
+(2) The department, with due regard for the possibility of losses and administrative costs, shall set fees and other terms at levels sufficient to reasonably assure that the program is self-financing. [Formerly 285.476; 2007 c.804 §59; 2009 c.830 §73]
 
-(2) The department, with due regard for the possibility of losses and administrative costs, shall set fees and other terms at levels sufficient to reasonably assure that the program is self-financing. [Formerly 285.476; 2007 c.804 §59; 2009 c.830 §73] Note: See note under 285B.200. 
+Note: See note under 285B.200.
 
 ## Provenance & change history
 

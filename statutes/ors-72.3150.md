@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 72.3150 — Implied warranty: fitness for particular purpose. Chapter 72 (Sa
 
 ## Full text
 
-72.3150 Implied warranty: fitness for particular purpose. Where the seller at the time of contracting has reason to know any particular purpose for which the goods are required and that the buyer is relying on the seller’s skill or judgment to select or furnish suitable goods, there is unless excluded or modified under ORS 72.3160 an implied warranty that the goods shall be fit for such purpose. [1961 c.726 §72.3150] 
+72.3150 Implied warranty: fitness for particular purpose. Where the seller at the time of contracting has reason to know any particular purpose for which the goods are required and that the buyer is relying on the seller’s skill or judgment to select or furnish suitable goods, there is unless excluded or modified under ORS 72.3160 an implied warranty that the goods shall be fit for such purpose. [1961 c.726 §72.3150]
 
 ## Provenance & change history
 

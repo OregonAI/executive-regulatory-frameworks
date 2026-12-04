@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 72.5100 — Effect of breach on risk of loss. Chapter 72 (Sales), 2025 Editi
 
 ## Full text
 
-72.5100 Effect of breach on risk of loss.
-
-(1) Where a tender or delivery of goods so fails to conform to the contract as to give a right of rejection the risk of their loss remains on the seller until cure or acceptance.
+72.5100 Effect of breach on risk of loss. (1) Where a tender or delivery of goods so fails to conform to the contract as to give a right of rejection the risk of their loss remains on the seller until cure or acceptance.
 
 (2) Where the buyer rightfully revokes acceptance the buyer may to the extent of any deficiency in the effective insurance coverage of the buyer treat the risk of loss as having rested on the seller from the beginning.
 
-(3) Where the buyer as to conforming goods already identified to the contract for sale repudiates or is otherwise in breach before risk of their loss has passed to the buyer, the seller may to the extent of any deficiency in the effective insurance coverage of the seller treat the risk of loss as resting on the buyer for a commercially reasonable time. [1961 c.726 §72.5100] 
+(3) Where the buyer as to conforming goods already identified to the contract for sale repudiates or is otherwise in breach before risk of their loss has passed to the buyer, the seller may to the extent of any deficiency in the effective insurance coverage of the seller treat the risk of loss as resting on the buyer for a commercially reasonable time. [1961 c.726 §72.5100]
 
 ## Provenance & change history
 

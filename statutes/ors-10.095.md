@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -64,7 +64,7 @@ ORS 10.095 — Duty of jury; instructions. Chapter 10 (Juries), 2025 Edition.
 
 (7) That evidence is to be estimated, not only by its own intrinsic weight, but also according to the evidence which it is in the power of one side to produce and of the other to contradict; and, therefore,
 
-(8) That if weaker and less satisfactory evidence is offered when it appears that stronger and more satisfactory was within the power of the party, the evidence offered should be viewed with distrust. [Formerly 17.250; 2013 c.25 §1] 
+(8) That if weaker and less satisfactory evidence is offered when it appears that stronger and more satisfactory was within the power of the party, the evidence offered should be viewed with distrust. [Formerly 17.250; 2013 c.25 §1]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 543A.020 — Policy. Chapter 543A (Chapter 543A), 2025 Edition.
 
 (4) To protect the health and safety of the residents of the state.
 
-(5) To require the Water Resources Department and other affected state agencies to conduct a coordinated review of projects seeking reauthorization in order to develop a unified state position in any local, state or federal proceedings related to the reauthorization of hydroelectric projects. [1997 c.449 §4] 
+(5) To require the Water Resources Department and other affected state agencies to conduct a coordinated review of projects seeking reauthorization in order to develop a unified state position in any local, state or federal proceedings related to the reauthorization of hydroelectric projects. [1997 c.449 §4]
 
 ## Provenance & change history
 

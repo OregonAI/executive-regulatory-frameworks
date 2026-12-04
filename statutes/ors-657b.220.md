@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,9 +50,11 @@ ORS 657B.220 — Director review of benefits provided under equivalent plan; ter
 
 ## Full text
 
-657B.220 Director review of benefits provided under equivalent plan; termination of noncompliant plan. (1)(a) At such times as may be established by the Director of the Employment Department by rule, the director shall review the family and medical leave insurance benefits provided under a plan that has been approved under ORS 657B.210. (b) Based on the review, the director shall determine whether the approved plan provides benefits that are equal to or greater than the benefits that would be available to eligible employees under the family and medical leave insurance program established under ORS 657B.340.
+657B.220 Director review of benefits provided under equivalent plan; termination of noncompliant plan. (1)(a) At such times as may be established by the Director of the Employment Department by rule, the director shall review the family and medical leave insurance benefits provided under a plan that has been approved under ORS 657B.210.
 
-(2) If the director determines that the approved plan does not provide benefits in compliance with requirements under ORS 657B.210 (2), the director shall terminate the plan and the employer shall be required to make employer contributions and deduct employee contributions in accordance with ORS 657B.150. [2019 c.700 §44] 
+(b) Based on the review, the director shall determine whether the approved plan provides benefits that are equal to or greater than the benefits that would be available to eligible employees under the family and medical leave insurance program established under ORS 657B.340.
+
+(2) If the director determines that the approved plan does not provide benefits in compliance with requirements under ORS 657B.210 (2), the director shall terminate the plan and the employer shall be required to make employer contributions and deduct employee contributions in accordance with ORS 657B.150. [2019 c.700 §44]
 
 ## Provenance & change history
 

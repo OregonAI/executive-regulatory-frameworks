@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,11 +54,17 @@ ORS 163A.200 — Provision of records by Psychiatric Security Review Board and O
 
 ## Full text
 
-163A.200 Provision of records by Psychiatric Security Review Board and Oregon Health Authority.
+163A.200 Provision of records by Psychiatric Security Review Board and Oregon Health Authority. (1) Notwithstanding ORS 179.505, the Psychiatric Security Review Board and the Oregon Health Authority shall provide to the State Board of Parole and Post-Prison Supervision any records that would assist the State Board of Parole and Post-Prison Supervision in:
 
-(1) Notwithstanding ORS 179.505, the Psychiatric Security Review Board and the Oregon Health Authority shall provide to the State Board of Parole and Post-Prison Supervision any records that would assist the State Board of Parole and Post-Prison Supervision in: (a) Performing an initial classification of a person into one of the three levels described in ORS 163A.100, as required by ORS 163A.105; (b) Deciding whether to reclassify a person as a level one or a level two sex offender or relieve the person from the obligation to report as a sex offender, as described in ORS 163A.125; or (c) Conducting a risk assessment of a person who is an existing registrant to classify the person into one of the three levels described in ORS 163A.100, as required by section 7, chapter 708, Oregon Laws 2013.
+(a) Performing an initial classification of a person into one of the three levels described in ORS 163A.100, as required by ORS 163A.105;
 
-(2) The State Board of Parole and Post-Prison Supervision may not release any records obtained pursuant to this section to any other agency or person unless authorized by law to do so. [2015 c.820 §19] Note: 163A.200 to 163A.210 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 163A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(b) Deciding whether to reclassify a person as a level one or a level two sex offender or relieve the person from the obligation to report as a sex offender, as described in ORS 163A.125; or
+
+(c) Conducting a risk assessment of a person who is an existing registrant to classify the person into one of the three levels described in ORS 163A.100, as required by section 7, chapter 708, Oregon Laws 2013.
+
+(2) The State Board of Parole and Post-Prison Supervision may not release any records obtained pursuant to this section to any other agency or person unless authorized by law to do so. [2015 c.820 §19]
+
+Note: 163A.200 to 163A.210 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 163A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

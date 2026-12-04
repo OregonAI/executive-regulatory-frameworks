@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 468A.170 — Payment of costs of services to authority by state. Chapter 468
 
 ## Full text
 
-468A.170 Payment of costs of services to authority by state. Any consultation and services provided to regional authorities or local air quality control programs by the Environmental Quality Commission may be paid for either from funds appropriated to the commission or under agreements between the parties on a reimbursable basis. [Formerly 449.915 and then 468.570] 
+468A.170 Payment of costs of services to authority by state. Any consultation and services provided to regional authorities or local air quality control programs by the Environmental Quality Commission may be paid for either from funds appropriated to the commission or under agreements between the parties on a reimbursable basis. [Formerly 449.915 and then 468.570]
 
 ## Provenance & change history
 

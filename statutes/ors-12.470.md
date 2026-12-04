@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 12.470 — Severability. Chapter 12 (Limitations of Actions and Suits), 2025
 
 ## Full text
 
-12.470 Severability. If any provision of ORS 12.410 to 12.480 or the application thereof to any person or circumstance is held invalid, the invalidity does not affect other provisions or applications of ORS 12.410 to 12.480 which can be given effect without the invalid provision or application, and to this end the provisions of ORS 12.410 to 12.480 are severable. [1987 c.536 §8] Note: See note under 12.410. 
+12.470 Severability. If any provision of ORS 12.410 to 12.480 or the application thereof to any person or circumstance is held invalid, the invalidity does not affect other provisions or applications of ORS 12.410 to 12.480 which can be given effect without the invalid provision or application, and to this end the provisions of ORS 12.410 to 12.480 are severable. [1987 c.536 §8]
+
+Note: See note under 12.410.
 
 ## Provenance & change history
 

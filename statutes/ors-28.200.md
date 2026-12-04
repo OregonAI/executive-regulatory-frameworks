@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 28.200 — Supreme Court authorized to answer questions of law certified by 
 
 ## Full text
 
-28.200 Supreme Court authorized to answer questions of law certified by other courts. The Supreme Court may answer questions of law certified to it by the Supreme Court of the United States, a Court of Appeals of the United States, a United States District Court, a panel of the Bankruptcy Appellate Panel Service or the highest appellate court or the intermediate appellate court of any other state, when requested by the certifying court if there are involved in any proceedings before it questions of law of this state which may be determinative of the cause then pending in the certifying court and as to which it appears to the certifying court there is no controlling precedent in the decisions of the Supreme Court and the intermediate appellate courts of this state. [1983 c.103 §1; 1995 c.197 §1] Note: 28.200 to 28.255 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 28 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+28.200 Supreme Court authorized to answer questions of law certified by other courts. The Supreme Court may answer questions of law certified to it by the Supreme Court of the United States, a Court of Appeals of the United States, a United States District Court, a panel of the Bankruptcy Appellate Panel Service or the highest appellate court or the intermediate appellate court of any other state, when requested by the certifying court if there are involved in any proceedings before it questions of law of this state which may be determinative of the cause then pending in the certifying court and as to which it appears to the certifying court there is no controlling precedent in the decisions of the Supreme Court and the intermediate appellate courts of this state. [1983 c.103 §1; 1995 c.197 §1]
+
+Note: 28.200 to 28.255 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 28 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

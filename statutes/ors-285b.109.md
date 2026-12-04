@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -66,7 +66,13 @@ ORS 285B.109 — Definitions for ORS 285B.109 to 285B.119. Chapter 285B (Chapter
 
 (6) “Qualified business” means any person, conducting business for profit or not for profit, that is authorized to conduct business in the State of Oregon.
 
-(7) “Qualified loan” means a loan or portion of a loan made by a financial institution to a qualified business for any business activity that has its primary economic effect in Oregon. The term does not include: (a) A loan for the purchase of owner-occupied residential housing or for the construction, improvement or purchase of residential housing owned or to be owned by the borrower. (b) A loan for purchase of real property that is not used for the business operations of the borrower. (c) A loan for the refinancing of an existing loan when and to the extent that the outstanding balance is not increased. [Formerly 285B.126] 
+(7) “Qualified loan” means a loan or portion of a loan made by a financial institution to a qualified business for any business activity that has its primary economic effect in Oregon. The term does not include:
+
+(a) A loan for the purchase of owner-occupied residential housing or for the construction, improvement or purchase of residential housing owned or to be owned by the borrower.
+
+(b) A loan for purchase of real property that is not used for the business operations of the borrower.
+
+(c) A loan for the refinancing of an existing loan when and to the extent that the outstanding balance is not increased. [Formerly 285B.126]
 
 ## Provenance & change history
 

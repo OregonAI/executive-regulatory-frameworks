@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -69,7 +69,7 @@ ORS 743B.003 — Purposes. Chapter 743B (Chapter 743B), 2025 Edition.
 
 (7) To improve the efficiency and fairness of the health insurance marketplace; and
 
-(8) To ensure that health insurance coverage in Oregon satisfies the requirements of the Health Insurance Portability and Accountability Act of 1996 (P.L. 104-191) and the Patient Protection and Affordable Care Act (P.L. 111-148) as amended by the Health Care and Education Reconciliation Act (P.L. 111-152), and that enforcement authority for those requirements is retained by the Director of the Department of Consumer and Business Services. [Formerly 743.731; 2021 c.281 §1] 
+(8) To ensure that health insurance coverage in Oregon satisfies the requirements of the Health Insurance Portability and Accountability Act of 1996 (P.L. 104-191) and the Patient Protection and Affordable Care Act (P.L. 111-148) as amended by the Health Care and Education Reconciliation Act (P.L. 111-152), and that enforcement authority for those requirements is retained by the Director of the Department of Consumer and Business Services. [Formerly 743.731; 2021 c.281 §1]
 
 ## Provenance & change history
 

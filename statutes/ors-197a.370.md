@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,13 +54,27 @@ ORS 197A.370 — Metro report of performance measures. Chapter 197A (Chapter 197
 
 ## Full text
 
-197A.370 Metro report of performance measures.
+197A.370 Metro report of performance measures. (1) Metro shall compile and report to the Department of Land Conservation and Development on performance measures as described in this section at least once every two years. The information shall be reported in a manner prescribed by the department.
 
-(1) Metro shall compile and report to the Department of Land Conservation and Development on performance measures as described in this section at least once every two years. The information shall be reported in a manner prescribed by the department.
+(2) Performance measures subject to subsection (1) of this section shall be adopted by Metro and shall include but are not limited to measures that analyze the following:
 
-(2) Performance measures subject to subsection
+(a) The rate of conversion of vacant land to improved land;
 
-(1) of this section shall be adopted by Metro and shall include but are not limited to measures that analyze the following: (a) The rate of conversion of vacant land to improved land; (b) The density and price ranges of residential development, including both single-unit and multiunit housing; (c) The level of job creation within individual cities and the urban areas of a county inside Metro; (d) The number of residential units added to small sites assumed to be developed in Metro’s inventory of available lands but which can be further developed, and the conversion of existing spaces into more compact units with or without the demolition of existing buildings; (e) The amount of environmentally sensitive land that is protected and the amount of environmentally sensitive land that is developed; (f) The sales price of vacant land; (g) Residential vacancy rates; (h) Public access to open spaces; and (i) Transportation measures including mobility, accessibility and air quality indicators. [Formerly 197.301; 2025 c.2 §10; 2025 c.38 §22] 
+(b) The density and price ranges of residential development, including both single-unit and multiunit housing;
+
+(c) The level of job creation within individual cities and the urban areas of a county inside Metro;
+
+(d) The number of residential units added to small sites assumed to be developed in Metro’s inventory of available lands but which can be further developed, and the conversion of existing spaces into more compact units with or without the demolition of existing buildings;
+
+(e) The amount of environmentally sensitive land that is protected and the amount of environmentally sensitive land that is developed;
+
+(f) The sales price of vacant land;
+
+(g) Residential vacancy rates;
+
+(h) Public access to open spaces; and
+
+(i) Transportation measures including mobility, accessibility and air quality indicators. [Formerly 197.301; 2025 c.2 §10; 2025 c.38 §22]
 
 ## Provenance & change history
 

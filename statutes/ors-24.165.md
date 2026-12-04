@@ -23,7 +23,7 @@ enacted: 1979
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 24.165 — Construction of ORS 24.105 to 24.125, 24.135 and 24.155 to 24.175
 
 ## Full text
 
-24.165 Construction of ORS 24.105 to 24.125, 24.135 and 24.155 to 24.175. ORS 24.105 to 24.125, 24.135 and 24.155 to 24.175 shall be interpreted and construed in order to effectuate its general purpose to make uniform the law of those states which enact it. [1979 c.577 §6] 
+24.165 Construction of ORS 24.105 to 24.125, 24.135 and 24.155 to 24.175. ORS 24.105 to 24.125, 24.135 and 24.155 to 24.175 shall be interpreted and construed in order to effectuate its general purpose to make uniform the law of those states which enact it. [1979 c.577 §6]
 
 ## Provenance & change history
 

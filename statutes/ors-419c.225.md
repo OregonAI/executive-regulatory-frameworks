@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 419C.225 — Authorized diversion programs. Chapter 419C (Chapter 419C), 202
 
 ## Full text
 
-419C.225 Authorized diversion programs.
-
-(1) Following a review of a police report and other relevant information, a county juvenile department may refer a youth to an authorized diversion program if the youth is eligible to enter into a formal accountability agreement under ORS 419C.230.
+419C.225 Authorized diversion programs. (1) Following a review of a police report and other relevant information, a county juvenile department may refer a youth to an authorized diversion program if the youth is eligible to enter into a formal accountability agreement under ORS 419C.230.
 
 (2) An authorized diversion program may include a youth court, mediation program, crime prevention or chemical substance abuse education program or other program established for the purpose of providing consequences and reformation and preventing future delinquent acts.
 
-(3) An authorized diversion program for a youth who is alleged to have committed an act that is a violation of ORS 813.010 must include an agreement that the youth will not use intoxicants while the youth is participating in the diversion program. [2001 c.485 §5; 2009 c.586 §1] 
+(3) An authorized diversion program for a youth who is alleged to have committed an act that is a violation of ORS 813.010 must include an agreement that the youth will not use intoxicants while the youth is participating in the diversion program. [2001 c.485 §5; 2009 c.586 §1]
 
 ## Provenance & change history
 

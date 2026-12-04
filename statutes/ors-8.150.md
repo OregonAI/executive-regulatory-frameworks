@@ -23,7 +23,7 @@ enacted: 1971
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 8.150 — Appointment and compensation of employees. Chapter 8 (Court Office
 
 ## Full text
 
-8.150 Appointment and compensation of employees. The State Court Administrator, with the approval of the Chief Justice of the Supreme Court, may appoint and shall fix the compensation of employees to perform or assist in the performance of duties, powers and functions of the administrator. [Amended by 1971 c.193 §5; 1981 s.s. c.1 §17] 
+8.150 Appointment and compensation of employees. The State Court Administrator, with the approval of the Chief Justice of the Supreme Court, may appoint and shall fix the compensation of employees to perform or assist in the performance of duties, powers and functions of the administrator. [Amended by 1971 c.193 §5; 1981 s.s. c.1 §17]
 
 ## Provenance & change history
 

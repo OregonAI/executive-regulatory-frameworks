@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -71,27 +71,41 @@ ORS 475A.590 — Testing standards and processes; rules. Chapter 475A (Chapter 4
 
 ## Full text
 
-475A.590 Testing standards and processes; rules.
+475A.590 Testing standards and processes; rules. (1) As is necessary to protect the public health and safety, and in consultation with the Oregon Liquor and Cannabis Commission and the State Department of Agriculture, the Oregon Health Authority shall adopt rules:
 
-(1) As is necessary to protect the public health and safety, and in consultation with the Oregon Liquor and Cannabis Commission and the State Department of Agriculture, the Oregon Health Authority shall adopt rules: (a) Establishing standards for testing psilocybin products. (b) Identifying appropriate tests for psilocybin products, depending on the type of psilocybin product and the manner in which the psilocybin product was manufactured, that are necessary to protect the public health and safety, which may include, but not be limited to, tests for: (A) Microbiological contaminants; (B) Pesticides; (C) Other contaminants; (D) Solvents or residual solvents; and (E) Psilocybin concentration. (c) Establishing procedures for determining batch sizes and for sampling psilocybin products. (d) Establishing different minimum standards for different varieties of psilocybin products.
+(a) Establishing standards for testing psilocybin products.
 
-(2) In addition to the testing requirements established under subsection
+(b) Identifying appropriate tests for psilocybin products, depending on the type of psilocybin product and the manner in which the psilocybin product was manufactured, that are necessary to protect the public health and safety, which may include, but not be limited to, tests for:
 
-(1) of this section, the authority may require psilocybin products to be tested in accordance with any applicable law of this state, or any applicable rule adopted under a law of this state, related to the production and processing of food products or commodities.
+(A) Microbiological contaminants;
+
+(B) Pesticides;
+
+(C) Other contaminants;
+
+(D) Solvents or residual solvents; and
+
+(E) Psilocybin concentration.
+
+(c) Establishing procedures for determining batch sizes and for sampling psilocybin products.
+
+(d) Establishing different minimum standards for different varieties of psilocybin products.
+
+(2) In addition to the testing requirements established under subsection (1) of this section, the authority may require psilocybin products to be tested in accordance with any applicable law of this state, or any applicable rule adopted under a law of this state, related to the production and processing of food products or commodities.
 
 (3) In adopting rules under ORS 475A.210 to 475A.722, the authority may require a psilocybin product manufacturer that holds a license under ORS 475A.290 to test psilocybin products before selling or transferring the psilocybin products.
 
-(4) The authority may conduct random testing of psilocybin products for the purpose of determining whether a licensee subject to testing under subsection
-
-(3) of this section is in compliance with this section.
+(4) The authority may conduct random testing of psilocybin products for the purpose of determining whether a licensee subject to testing under subsection (3) of this section is in compliance with this section.
 
 (5) In adopting rules to implement this section, the authority may not require a psilocybin product to undergo the same test more than once unless the psilocybin product is processed into a different type of psilocybin product or the condition of the psilocybin product has fundamentally changed.
 
 (6) The testing of psilocybin products as required by this section must be conducted by a laboratory licensed by the authority under ORS 475A.594 and accredited by the authority under ORS 475A.606.
 
-(7) In adopting rules under subsection
+(7) In adopting rules under subsection (1) of this section, the authority:
 
-(1) of this section, the authority: (a) Shall consider the cost of a potential testing procedure and how that cost will affect the cost to the ultimate client; and (b) May not adopt rules that are more restrictive than is reasonably necessary to protect the public health and safety. [2021 c.1 §96] 
+(a) Shall consider the cost of a potential testing procedure and how that cost will affect the cost to the ultimate client; and
+
+(b) May not adopt rules that are more restrictive than is reasonably necessary to protect the public health and safety. [2021 c.1 §96]
 
 ## Provenance & change history
 

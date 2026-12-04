@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 419C.470 — Opportunities to fulfill obligations imposed by court. Chapter 
 
 ## Full text
 
-419C.470 Opportunities to fulfill obligations imposed by court. The Oregon Youth Authority and county juvenile departments, respectively, and to the extent practicable, shall create opportunities for adjudicated youths placed in the legal custody of the youth authority or under the supervision of a county juvenile department to pay restitution as ordered by the court and to perform any community service ordered by the court, as well as to fulfill any other obligation imposed by the court. [1993 c.33 §236; 1995 c.422 §84; 2011 c.597 §137; 2021 c.489 §79] 
+419C.470 Opportunities to fulfill obligations imposed by court. The Oregon Youth Authority and county juvenile departments, respectively, and to the extent practicable, shall create opportunities for adjudicated youths placed in the legal custody of the youth authority or under the supervision of a county juvenile department to pay restitution as ordered by the court and to perform any community service ordered by the court, as well as to fulfill any other obligation imposed by the court. [1993 c.33 §236; 1995 c.422 §84; 2011 c.597 §137; 2021 c.489 §79]
 
 ## Provenance & change history
 

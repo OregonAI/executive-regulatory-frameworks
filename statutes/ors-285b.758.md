@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -57,11 +57,21 @@ ORS 285B.758 — Oregon Entrepreneurial Development Loan Fund; uses. Chapter 285
 
 ## Full text
 
-285B.758 Oregon Entrepreneurial Development Loan Fund; uses.
+285B.758 Oregon Entrepreneurial Development Loan Fund; uses. (1) There is established in the State Treasury, separate and distinct from the General Fund, the Oregon Entrepreneurial Development Loan Fund. All moneys in the fund are continuously appropriated to the Oregon Business Development Department for the following purposes:
 
-(1) There is established in the State Treasury, separate and distinct from the General Fund, the Oregon Entrepreneurial Development Loan Fund. All moneys in the fund are continuously appropriated to the Oregon Business Development Department for the following purposes: (a) Administrative costs of the department incurred in processing loan applications, investigating the eligibility of loan applicants and servicing outstanding loans; (b) Paying for loan origination and loan servicing by contractors under ORS 285B.740 to 285B.758; and (c) Payment of loans to applicants under ORS 285B.740 to 285B.758.
+(a) Administrative costs of the department incurred in processing loan applications, investigating the eligibility of loan applicants and servicing outstanding loans;
 
-(2) The Oregon Entrepreneurial Development Loan Fund shall consist of: (a) Moneys appropriated to the fund by the Legislative Assembly; (b) Interest earned on moneys in the fund; and (c) Moneys received as repayment of principal and interest on loans made from the fund under ORS 285B.740 to 285B.758. [1991 c.688 §13; 2009 c.830 §134]
+(b) Paying for loan origination and loan servicing by contractors under ORS 285B.740 to 285B.758; and
+
+(c) Payment of loans to applicants under ORS 285B.740 to 285B.758.
+
+(2) The Oregon Entrepreneurial Development Loan Fund shall consist of:
+
+(a) Moneys appropriated to the fund by the Legislative Assembly;
+
+(b) Interest earned on moneys in the fund; and
+
+(c) Moneys received as repayment of principal and interest on loans made from the fund under ORS 285B.740 to 285B.758. [1991 c.688 §13; 2009 c.830 §134]
 
 ## Provenance & change history
 

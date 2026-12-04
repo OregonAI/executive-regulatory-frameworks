@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 62.472 — Court-ordered indemnification. Chapter 62 (Cooperatives), 2025 Ed
 
 (1) The director is entitled to mandatory indemnification under ORS 62.466, in which case the court shall also order the cooperative to pay the director’s reasonable expenses incurred to obtain court-ordered indemnification; or
 
-(2) The director is fairly and reasonably entitled to indemnification in view of all the relevant circumstances, whether or not the director met the standard of conduct set forth in ORS 62.464 or was adjudged liable as described in ORS 62.464 (4), whether the liability is based on a judgment, settlement or proposed settlement or otherwise. [1995 c.195 §19] 
+(2) The director is fairly and reasonably entitled to indemnification in view of all the relevant circumstances, whether or not the director met the standard of conduct set forth in ORS 62.464 or was adjudged liable as described in ORS 62.464 (4), whether the liability is based on a judgment, settlement or proposed settlement or otherwise. [1995 c.195 §19]
 
 ## Provenance & change history
 

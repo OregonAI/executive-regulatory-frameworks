@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 469B.103 — Criteria; federal standards; rules. Chapter 469B (Chapter 469B)
 
 ## Full text
 
-469B.103 Criteria; federal standards; rules.
-
-(1) For the purposes of carrying out ORS 469B.100 to 469B.118, the State Department of Energy may adopt rules prescribing minimum performance criteria for alternative energy devices for dwellings. The department may, in prescribing criteria, rely on applicable federal, state and local requirements for energy efficiency, including the state building code, state and federal appliance standards and any specialty codes and any code adopted by the Building Codes Division of the Department of Consumer and Business Services.
+469B.103 Criteria; federal standards; rules. (1) For the purposes of carrying out ORS 469B.100 to 469B.118, the State Department of Energy may adopt rules prescribing minimum performance criteria for alternative energy devices for dwellings. The department may, in prescribing criteria, rely on applicable federal, state and local requirements for energy efficiency, including the state building code, state and federal appliance standards and any specialty codes and any code adopted by the Building Codes Division of the Department of Consumer and Business Services.
 
 (2) The department shall take into consideration evolving market conditions in prescribing minimum performance criteria for alternative energy devices and in determining credit amounts, consistent with ORS 316.116.
 
@@ -58,7 +56,7 @@ ORS 469B.103 — Criteria; federal standards; rules. Chapter 469B (Chapter 469B)
 
 (4) The Director of the State Department of Energy shall adopt rules governing the determination of eligibility, verification and certification of an alternative fuel device for purposes of the tax credits granted under ORS 316.116, including but not limited to rules that further define an alternative fuel device and that govern the computation of costs eligible for credit.
 
-(5) The department shall by rule establish policies and procedures for the administration and enforcement of the provisions of ORS 316.116 and 469B.100 to 469B.118. [Formerly 469.165; 2015 c.701 §29] 
+(5) The department shall by rule establish policies and procedures for the administration and enforcement of the provisions of ORS 316.116 and 469B.100 to 469B.118. [Formerly 469.165; 2015 c.701 §29]
 
 ## Provenance & change history
 

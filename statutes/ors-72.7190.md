@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,15 @@ ORS 72.7190 — Contractual modification or limitation of remedy. Chapter 72 (Sa
 
 ## Full text
 
-72.7190 Contractual modification or limitation of remedy.
+72.7190 Contractual modification or limitation of remedy. (1) Subject to the provisions of subsections (2) and (3) of this section and of ORS 72.7180 on liquidation and limitation of damages:
 
-(1) Subject to the provisions of subsections
+(a) The agreement may provide for remedies in addition to or in substitution for those provided in this chapter and may limit or alter the measure of damages recoverable under this chapter, as by limiting the buyer’s remedies to return of the goods and repayment of the price or to repair and replacement of nonconforming goods or parts; and
 
-(2) and
-
-(3) of this section and of ORS 72.7180 on liquidation and limitation of damages: (a) The agreement may provide for remedies in addition to or in substitution for those provided in this chapter and may limit or alter the measure of damages recoverable under this chapter, as by limiting the buyer’s remedies to return of the goods and repayment of the price or to repair and replacement of nonconforming goods or parts; and (b) Resort to a remedy as provided is optional unless the remedy is expressly agreed to be exclusive, in which case it is the sole remedy.
+(b) Resort to a remedy as provided is optional unless the remedy is expressly agreed to be exclusive, in which case it is the sole remedy.
 
 (2) Where circumstances cause an exclusive or limited remedy to fail of its essential purpose, remedy may be had as provided in the Uniform Commercial Code.
 
-(3) Consequential damages may be limited or excluded unless the limitation or exclusion is unconscionable. Limitation of consequential damages for injury to the person in the case of consumer goods is prima facie unconscionable but limitation of damages where the loss is commercial is not. [1961 c.726 §72.7190] 
+(3) Consequential damages may be limited or excluded unless the limitation or exclusion is unconscionable. Limitation of consequential damages for injury to the person in the case of consumer goods is prima facie unconscionable but limitation of damages where the loss is commercial is not. [1961 c.726 §72.7190]
 
 ## Provenance & change history
 

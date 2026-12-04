@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,11 @@ ORS 743B.200 — Requirements for insurers offering managed health insurance; qu
 
 (2) File an annual summary with the Department of Consumer and Business Services that describes quality assessment activities, including any activities related to credentialing of providers, and reports any progress on the insurer’s quality improvement goals.
 
-(3) File annually with the department the following information: (a) Results of all publicly available federal Centers for Medicare and Medicaid Services reports and accreditation surveys by national accreditation organizations. (b) The insurer’s health promotion and disease prevention activities, if any, including a summary of screening and preventive health care activities covered by the insurer. [Formerly 743.814; 2017 c.101 §56; 2017 c.384 §12] 
+(3) File annually with the department the following information:
+
+(a) Results of all publicly available federal Centers for Medicare and Medicaid Services reports and accreditation surveys by national accreditation organizations.
+
+(b) The insurer’s health promotion and disease prevention activities, if any, including a summary of screening and preventive health care activities covered by the insurer. [Formerly 743.814; 2017 c.101 §56; 2017 c.384 §12]
 
 ## Provenance & change history
 

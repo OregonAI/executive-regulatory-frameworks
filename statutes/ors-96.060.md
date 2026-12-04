@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 96.060 — Removal of fence built on another’s land. Chapter 96 (Line and 
 
 ## Full text
 
-96.060 Removal of fence built on another’s land.
+96.060 Removal of fence built on another’s land. (1) When any person has built or builds, by mistake and in good faith, a fence on the land of another, such person or the successor in interest of the person may, within one year from the time of discovering the mistake, go upon the land of the other person and remove the fence, doing no unnecessary damage thereby.
 
-(1) When any person has built or builds, by mistake and in good faith, a fence on the land of another, such person or the successor in interest of the person may, within one year from the time of discovering the mistake, go upon the land of the other person and remove the fence, doing no unnecessary damage thereby.
-
-(2) The occupant or owner of land whereon a fence has been built by mistake shall not throw down or in any manner disturb such fence during the period which the person who built it is authorized by subsection
-
-(1) of this section to remove it. 
+(2) The occupant or owner of land whereon a fence has been built by mistake shall not throw down or in any manner disturb such fence during the period which the person who built it is authorized by subsection (1) of this section to remove it.
 
 ## Provenance & change history
 

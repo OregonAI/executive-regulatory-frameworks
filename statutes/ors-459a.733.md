@@ -23,7 +23,7 @@ enacted: 2022
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,29 +48,21 @@ ORS 459A.733 — Fees for certain distributors; distributor cooperative fee. Cha
 
 ## Full text
 
-459A.733 Fees for certain distributors; distributor cooperative fee.
+459A.733 Fees for certain distributors; distributor cooperative fee. (1) A distributor described in subsection (2) of this section that does not participate in a distributor cooperative shall pay to the Oregon Liquor and Cannabis Commission the fee described in subsection (2) of this section for each calendar year, or part thereof, that the distributor sells beverages in beverage containers in this state. A distributor shall pay the fee no later than January 1 of the year following the year for which the fee applies.
 
-(1) A distributor described in subsection
+(2) The fee required under subsection (1) of this section is:
 
-(2) of this section that does not participate in a distributor cooperative shall pay to the Oregon Liquor and Cannabis Commission the fee described in subsection
+(a) $25,000, for a distributor that sells at least 15,000 but not more than 500,000 beverages in beverage containers in this state during the calendar year.
 
-(2) of this section for each calendar year, or part thereof, that the distributor sells beverages in beverage containers in this state. A distributor shall pay the fee no later than January 1 of the year following the year for which the fee applies.
+(b) $5,000, for a distributor that sells fewer than 15,000 beverages in beverage containers in this state during the calendar year.
 
-(2) The fee required under subsection
-
-(1) of this section is: (a) $25,000, for a distributor that sells at least 15,000 but not more than 500,000 beverages in beverage containers in this state during the calendar year. (b) $5,000, for a distributor that sells fewer than 15,000 beverages in beverage containers in this state during the calendar year.
-
-(3) Notwithstanding subsections
-
-(1) and
-
-(2) of this section, a distributor is not required to pay the fee described in subsection
-
-(2) of this section if, before December 31 of the year for which the fee applies, the distributor becomes a participant in a distributor cooperative.
+(3) Notwithstanding subsections (1) and (2) of this section, a distributor is not required to pay the fee described in subsection (2) of this section if, before December 31 of the year for which the fee applies, the distributor becomes a participant in a distributor cooperative.
 
 (4) A distributor cooperative shall pay to the commission a fee in an amount equal to $3,000 multiplied by the number of full-service redemption centers operated in this state by any person other than the distributor cooperative.
 
-(5) Fees collected by the commission under this section shall be deposited in the Bottle Bill Fund established under ORS 459A.754. [2022 c.80 §3] Note: See note under 459A.732. 
+(5) Fees collected by the commission under this section shall be deposited in the Bottle Bill Fund established under ORS 459A.754. [2022 c.80 §3]
+
+Note: See note under 459A.732.
 
 ## Provenance & change history
 

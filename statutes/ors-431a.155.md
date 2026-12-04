@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 431A.155 — Oregon Health Authority to adopt rules for awarding grants. Cha
 
 (1) Educating children on the health hazards and consequences of tobacco use; and
 
-(2) Promoting enrollment in smoking cessation programs and programs that prevent smoking-related diseases including cancer and other diseases of the heart, lungs and mouth. [Formerly 431.834] 
+(2) Promoting enrollment in smoking cessation programs and programs that prevent smoking-related diseases including cancer and other diseases of the heart, lungs and mouth. [Formerly 431.834]
 
 ## Provenance & change history
 

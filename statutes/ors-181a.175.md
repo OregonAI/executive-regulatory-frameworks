@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 181A.175 — Transmittal of disposition report. Chapter 181A (State Police; 
 
 ## Full text
 
-181A.175 Transmittal of disposition report. When a court receives a disposition report from a law enforcement agency pursuant to ORS 181A.160, the court shall transmit disposition information to the Department of State Police in a manner and format determined by the State Court Administrator after consultation with the department. [Formerly 181.521] 
+181A.175 Transmittal of disposition report. When a court receives a disposition report from a law enforcement agency pursuant to ORS 181A.160, the court shall transmit disposition information to the Department of State Police in a manner and format determined by the State Court Administrator after consultation with the department. [Formerly 181.521]
 
 ## Provenance & change history
 

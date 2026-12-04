@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 279A.290 — Miscellaneous receipts accounts. Chapter 279A (Public Contracti
 
 ## Full text
 
-279A.290 Miscellaneous receipts accounts.
-
-(1) The State Treasurer may establish a miscellaneous receipts account for any state agency and shall credit to the account any amounts paid into the State Treasury under ORS 190.240 (1), 279A.280, 279A.285, 283.110 or 357.885 for the state agency for which the account was established. The moneys credited to the miscellaneous receipts account of a state agency established under this section are appropriated continuously for the payment of the expenses of the state agency, subject to the allotment system provided by ORS 291.234 to 291.260.
+279A.290 Miscellaneous receipts accounts. (1) The State Treasurer may establish a miscellaneous receipts account for any state agency and shall credit to the account any amounts paid into the State Treasury under ORS 190.240 (1), 279A.280, 279A.285, 283.110 or 357.885 for the state agency for which the account was established. The moneys credited to the miscellaneous receipts account of a state agency established under this section are appropriated continuously for the payment of the expenses of the state agency, subject to the allotment system provided by ORS 291.234 to 291.260.
 
 (2) Laws enacted by the Legislative Assembly limiting expenditures do not limit expenditures from miscellaneous receipts accounts established under this section except when the law limiting expenditures of a state agency specifically establishes a limit for expenditures from the miscellaneous receipts account of the agency. [2003 c.794 §44; 2003 c.794 §44a]
 

@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,13 +53,11 @@ ORS 279C.115 — Direct contracts for services of consultants. Chapter 279C (Pub
 
 ## Full text
 
-279C.115 Direct contracts for services of consultants.
-
-(1) As used in this section, “consultant” means an architect, engineer, photogrammetrist, transportation planner or land surveyor.
+279C.115 Direct contracts for services of consultants. (1) As used in this section, “consultant” means an architect, engineer, photogrammetrist, transportation planner or land surveyor.
 
 (2) A contracting agency may enter into a contract for architectural, engineering, photogrammetric mapping, transportation planning or land surveying services or related services directly with a consultant if the project described in the contract consists of work that has been substantially described, planned or otherwise previously studied or rendered in an earlier contract with the consultant that was awarded under rules adopted under ORS 279A.065 and the new contract is a continuation of the project.
 
-(3) A contracting agency may adopt criteria for determining when this section applies to a contract for architectural, engineering, photogrammetric mapping, transportation planning or land surveying services or related services. [2003 c.794 §94; 2011 c.458 §5] 
+(3) A contracting agency may adopt criteria for determining when this section applies to a contract for architectural, engineering, photogrammetric mapping, transportation planning or land surveying services or related services. [2003 c.794 §94; 2011 c.458 §5]
 
 ## Provenance & change history
 

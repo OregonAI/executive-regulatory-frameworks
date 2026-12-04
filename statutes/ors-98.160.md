@@ -23,7 +23,7 @@ enacted: 1963
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 98.160 — Inventory and order to sell. Chapter 98 (Lost, Unclaimed or Aband
 
 ## Full text
 
-98.160 Inventory and order to sell. Upon the delivery to the justice of the peace of the affidavit as provided in ORS 98.150, the justice shall cause the property to be examined in the presence of the justice, and a true inventory thereof to be made. The justice shall annex to such inventory an order under the hand of the justice that the property therein described be sold at public auction by any constable of the constable district where the property is located, or if there is no constable, then by the county sheriff. [Amended by 1963 c.228 §1] 
+98.160 Inventory and order to sell. Upon the delivery to the justice of the peace of the affidavit as provided in ORS 98.150, the justice shall cause the property to be examined in the presence of the justice, and a true inventory thereof to be made. The justice shall annex to such inventory an order under the hand of the justice that the property therein described be sold at public auction by any constable of the constable district where the property is located, or if there is no constable, then by the county sheriff. [Amended by 1963 c.228 §1]
 
 ## Provenance & change history
 

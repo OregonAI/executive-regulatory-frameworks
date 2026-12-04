@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 53.235 — Judgment on plea of guilty, no contest or on conviction. Chapter 
 
 ## Full text
 
-53.235 Judgment on plea of guilty, no contest or on conviction. When the defendant pleads guilty, no contest, or is convicted, either by the justice or the jury, the justice shall give judgment thereon for such punishment as may be prescribed by law for the crime. [Formerly 156.210] 
+53.235 Judgment on plea of guilty, no contest or on conviction. When the defendant pleads guilty, no contest, or is convicted, either by the justice or the jury, the justice shall give judgment thereon for such punishment as may be prescribed by law for the crime. [Formerly 156.210]
 
 ## Provenance & change history
 

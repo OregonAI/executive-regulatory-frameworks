@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 52.760 — Contents of claim. Chapter 52 (Civil Actions; Small Claims), 2025
 
 ## Full text
 
-52.760 Contents of claim. The claim shall contain the name and address of the plaintiff and of the defendant, followed by a plain and simple statement of the claim, including the amount and date the claim allegedly accrued. The claim shall include an affidavit signed by the plaintiff or a declaration under penalty of perjury as described in ORCP 1 E, attesting to or declaring the accuracy of the statements in the claim and stating that the plaintiff made a bona fide effort to collect the claim from the defendant before filing the claim with the justice court. [Formerly 55.030] 
+52.760 Contents of claim. The claim shall contain the name and address of the plaintiff and of the defendant, followed by a plain and simple statement of the claim, including the amount and date the claim allegedly accrued. The claim shall include an affidavit signed by the plaintiff or a declaration under penalty of perjury as described in ORCP 1 E, attesting to or declaring the accuracy of the statements in the claim and stating that the plaintiff made a bona fide effort to collect the claim from the defendant before filing the claim with the justice court. [Formerly 55.030]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 459A.850 — Orders; actions. Chapter 459A (Chapter 459A), 2025 Edition.
 
 ## Full text
 
-459A.850 Orders; actions.
+459A.850 Orders; actions. (1) In accordance with the applicable provisions of ORS chapter 183 relating to contested case proceedings, the Department of Environmental Quality may issue an order requiring compliance with the provisions of ORS 459A.820 to 459A.855.
 
-(1) In accordance with the applicable provisions of ORS chapter 183 relating to contested case proceedings, the Department of Environmental Quality may issue an order requiring compliance with the provisions of ORS 459A.820 to 459A.855.
+(2) The department may bring an action against any producer or stewardship organization in violation of the provisions of ORS 459A.820 to 459A.855. [2009 c.777 §8]
 
-(2) The department may bring an action against any producer or stewardship organization in violation of the provisions of ORS 459A.820 to 459A.855. [2009 c.777 §8] Note: See note under 459A.820. 
+Note: See note under 459A.820.
 
 ## Provenance & change history
 

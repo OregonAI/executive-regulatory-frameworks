@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.660 — Notice to district attorney. Chapter 34 (Writs), 2025 Edition.
 
 ## Full text
 
-34.660 Notice to district attorney. When it appears from the return that the party is imprisoned or restrained on a criminal accusation, the court or judge shall make no order for the discharge of the party until notice of the return is given to the district attorney of the county where the party is imprisoned or restrained. 
+34.660 Notice to district attorney. When it appears from the return that the party is imprisoned or restrained on a criminal accusation, the court or judge shall make no order for the discharge of the party until notice of the return is given to the district attorney of the county where the party is imprisoned or restrained.
 
 ## Provenance & change history
 

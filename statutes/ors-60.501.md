@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,21 @@ ORS 60.501 — Merger or share exchange with foreign corporation. Chapter 60 (Pr
 
 ## Full text
 
-60.501 Merger or share exchange with foreign corporation.
+60.501 Merger or share exchange with foreign corporation. (1) One or more foreign corporations may merge or enter into a share exchange with one or more domestic corporations if:
 
-(1) One or more foreign corporations may merge or enter into a share exchange with one or more domestic corporations if: (a) In a merger, the merger is permitted by the law of the state or country under whose law each foreign corporation is incorporated and each foreign corporation complied with that law in effecting the merger; (b) In a share exchange, the corporation whose shares will be acquired is a domestic corporation, whether or not a share exchange is permitted by the law of the state or country under whose law the acquiring corporation is incorporated; (c) The foreign corporation complies with ORS 60.494 if it is the surviving corporation of the merger or acquiring corporation of the share exchange; and (d) Each domestic corporation complies with the applicable provisions of ORS 60.481 to 60.491 and, if it is the surviving corporation of the merger or acquiring corporation of the share exchange, with ORS 60.481 to 60.494.
+(a) In a merger, the merger is permitted by the law of the state or country under whose law each foreign corporation is incorporated and each foreign corporation complied with that law in effecting the merger;
 
-(2) Upon the merger or share exchange taking effect, the surviving foreign corporation of a merger and the acquiring foreign corporation of a share exchange is deemed: (a) To appoint the Secretary of State as its agent for service of process in a proceeding to enforce any obligation or the rights of dissenting shareholders of each domestic corporation party to the merger or share exchange; and (b) To agree that it will promptly pay to the dissenting shareholders of each domestic corporation party to the merger or share exchange the amount, if any, to which they are entitled under this chapter.
+(b) In a share exchange, the corporation whose shares will be acquired is a domestic corporation, whether or not a share exchange is permitted by the law of the state or country under whose law the acquiring corporation is incorporated;
+
+(c) The foreign corporation complies with ORS 60.494 if it is the surviving corporation of the merger or acquiring corporation of the share exchange; and
+
+(d) Each domestic corporation complies with the applicable provisions of ORS 60.481 to 60.491 and, if it is the surviving corporation of the merger or acquiring corporation of the share exchange, with ORS 60.481 to 60.494.
+
+(2) Upon the merger or share exchange taking effect, the surviving foreign corporation of a merger and the acquiring foreign corporation of a share exchange is deemed:
+
+(a) To appoint the Secretary of State as its agent for service of process in a proceeding to enforce any obligation or the rights of dissenting shareholders of each domestic corporation party to the merger or share exchange; and
+
+(b) To agree that it will promptly pay to the dissenting shareholders of each domestic corporation party to the merger or share exchange the amount, if any, to which they are entitled under this chapter.
 
 (3) This section does not limit the power of a foreign corporation to acquire all or part of the shares of one or more classes or series of a domestic corporation through a voluntary exchange or otherwise. [1987 c.52 §121]
 

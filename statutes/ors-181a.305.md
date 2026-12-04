@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 181A.305 — Duties of administrator of clearinghouse. Chapter 181A (State P
 
 (3) Seek public and private grants and gifts for purposes of the clearinghouse and the duties required by this section.
 
-(4) Maintain a 24-hour hotline to receive and provide information on missing children and adults. [Formerly 181.506] 
+(4) Maintain a 24-hour hotline to receive and provide information on missing children and adults. [Formerly 181.506]
 
 ## Provenance & change history
 

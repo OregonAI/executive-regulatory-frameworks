@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,11 @@ ORS 67.305 — Partner’s power to bind partnership after dissolution. Chapter 
 
 (1) Is appropriate for winding up the partnership business; or
 
-(2) Would have bound the partnership under ORS 67.090 before dissolution, if: (a) The other party to the transaction did not have notice of the dissolution; and (b) The dissolution had not been advertised in a newspaper of general circulation in the place, or in each place if more than one, at which the partnership business is regularly carried on. [1997 c.775 §37] 
+(2) Would have bound the partnership under ORS 67.090 before dissolution, if:
+
+(a) The other party to the transaction did not have notice of the dissolution; and
+
+(b) The dissolution had not been advertised in a newspaper of general circulation in the place, or in each place if more than one, at which the partnership business is regularly carried on. [1997 c.775 §37]
 
 ## Provenance & change history
 

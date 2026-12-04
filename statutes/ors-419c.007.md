@@ -23,7 +23,7 @@ enacted: 2008
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419C.007 — Suspension or revocation of driving privileges. Chapter 419C (C
 
 ## Full text
 
-419C.007 Suspension or revocation of driving privileges. If a juvenile court finds a youth to be within the jurisdiction of the court under ORS 419C.005 because the youth committed an act that, if committed by an adult, would constitute an offense that is a ground for suspension or revocation of driving privileges upon conviction of the offense, the order of the court finding the youth to be within the jurisdiction of the court constitutes a ground for suspension or revocation of the youth’s driving privileges. [2008 c.49 §2] 
+419C.007 Suspension or revocation of driving privileges. If a juvenile court finds a youth to be within the jurisdiction of the court under ORS 419C.005 because the youth committed an act that, if committed by an adult, would constitute an offense that is a ground for suspension or revocation of driving privileges upon conviction of the offense, the order of the court finding the youth to be within the jurisdiction of the court constitutes a ground for suspension or revocation of the youth’s driving privileges. [2008 c.49 §2]
 
 ## Provenance & change history
 

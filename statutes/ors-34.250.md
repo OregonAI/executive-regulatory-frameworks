@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 34.250 — Certain mandamus proceedings under Supreme Court’s original jur
 
 ## Full text
 
-34.250 Certain mandamus proceedings under Supreme Court’s original jurisdiction.
-
-(1) The provisions of this section apply only to the exercise of the Supreme Court’s original jurisdiction in mandamus proceedings that challenge the actions of judges in particular cases in the circuit courts, the Oregon Tax Court or the Court of Appeals. The provisions of this section do not apply to the exercise of the Supreme Court’s original jurisdiction in mandamus proceedings that challenge the administrative action of a judge or court, or that challenge other action of a judge or court that is of an institutional nature. To the extent that any provision of ORS 34.105 to 34.240 is inconsistent with the provisions of this section, the provisions of this section govern in mandamus proceedings subject to this section.
+34.250 Certain mandamus proceedings under Supreme Court’s original jurisdiction. (1) The provisions of this section apply only to the exercise of the Supreme Court’s original jurisdiction in mandamus proceedings that challenge the actions of judges in particular cases in the circuit courts, the Oregon Tax Court or the Court of Appeals. The provisions of this section do not apply to the exercise of the Supreme Court’s original jurisdiction in mandamus proceedings that challenge the administrative action of a judge or court, or that challenge other action of a judge or court that is of an institutional nature. To the extent that any provision of ORS 34.105 to 34.240 is inconsistent with the provisions of this section, the provisions of this section govern in mandamus proceedings subject to this section.
 
 (2) The case title of a petition in a mandamus proceeding that is subject to this section must be the same as the case title of the proceeding in the lower court, except that the relator must be designated as “relator” in addition to the relator’s designation in the lower court, and any party who is adverse to the relator must be designated as “adverse party” in addition to that party’s designation in the lower court. The petition must not name as a party to the mandamus proceeding the lower court or the judge whose action is challenged.
 
@@ -66,7 +64,11 @@ ORS 34.250 — Certain mandamus proceedings under Supreme Court’s original jur
 
 (8) If the Supreme Court has determined that the relator is entitled to a peremptory writ of mandamus, the court shall direct the State Court Administrator to issue a peremptory writ of mandamus. The peremptory writ of mandamus may be combined with the appellate judgment. If a combined peremptory writ of mandamus and an appellate judgment issue, the relator need not file proof of service of the writ with the court, and the judge or court to which the writ is issued need not file a return showing compliance with the writ.
 
-(9) The State Court Administrator shall issue an appellate judgment showing the Supreme Court’s disposition of the matter, as provided in the rules of the Supreme Court, if: (a) The court has issued an alternative or peremptory writ of mandamus, the mandamus proceeding is concluded and all issues in the proceeding have been decided; or (b) The court has not issued a writ of mandamus, but the court has awarded costs and disbursements or attorney fees in the proceeding. [1997 c.388 §2; 2025 c.256 §2]
+(9) The State Court Administrator shall issue an appellate judgment showing the Supreme Court’s disposition of the matter, as provided in the rules of the Supreme Court, if:
+
+(a) The court has issued an alternative or peremptory writ of mandamus, the mandamus proceeding is concluded and all issues in the proceeding have been decided; or
+
+(b) The court has not issued a writ of mandamus, but the court has awarded costs and disbursements or attorney fees in the proceeding. [1997 c.388 §2; 2025 c.256 §2]
 
 ## Provenance & change history
 

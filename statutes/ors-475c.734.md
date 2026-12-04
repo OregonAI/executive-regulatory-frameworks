@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 475C.734 — Suspense account; payment of expenses; crediting balance to Ore
 
 ## Full text
 
-475C.734 Suspense account; payment of expenses; crediting balance to Oregon Marijuana Account.
-
-(1) All moneys received by the Department of Revenue under ORS 475C.670 to 475C.734 shall be deposited in the State Treasury and credited to a suspense account established under ORS 293.445. The department may pay expenses for the administration and enforcement of ORS 475C.670 to 475C.734 out of moneys received from the tax imposed under ORS 475C.674. Amounts necessary to pay administrative and enforcement expenses are continuously appropriated to the department from the suspense account.
+475C.734 Suspense account; payment of expenses; crediting balance to Oregon Marijuana Account. (1) All moneys received by the Department of Revenue under ORS 475C.670 to 475C.734 shall be deposited in the State Treasury and credited to a suspense account established under ORS 293.445. The department may pay expenses for the administration and enforcement of ORS 475C.670 to 475C.734 out of moneys received from the tax imposed under ORS 475C.674. Amounts necessary to pay administrative and enforcement expenses are continuously appropriated to the department from the suspense account.
 
 (2) After the payment of administrative and enforcement expenses and refunds or credits arising from erroneous overpayments, the department shall credit the balance of the moneys received by the department under this section to the Oregon Marijuana Account established under ORS 475C.726. [Formerly 475B.760]
 

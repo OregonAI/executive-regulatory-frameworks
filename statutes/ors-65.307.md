@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 65.307 — Number of directors. Chapter 65 (Nonprofit Corporations), 2025 Ed
 
 ## Full text
 
-65.307 Number of directors.
+65.307 Number of directors. (1) A board of directors must consist of one or more individuals for a mutual benefit or religious corporation and three or more individuals for a public benefit corporation, with the number specified or fixed in accordance with the articles of incorporation or bylaws.
 
-(1) A board of directors must consist of one or more individuals for a mutual benefit or religious corporation and three or more individuals for a public benefit corporation, with the number specified or fixed in accordance with the articles of incorporation or bylaws.
-
-(2) The articles of incorporation or bylaws may establish a variable range for the size of the board of directors by fixing a minimum and maximum number of directors. If a variable range is established, the number of directors may be fixed or changed periodically, within the minimum and maximum, by the members or the board of directors. If the articles of incorporation establish a fixed or a variable range for the size of the board of directors and the corporation has members entitled to vote for directors, then only the members may change the range for the size of the board or change from a fixed or a variable-range size board. [1989 c.1010 §72] 
+(2) The articles of incorporation or bylaws may establish a variable range for the size of the board of directors by fixing a minimum and maximum number of directors. If a variable range is established, the number of directors may be fixed or changed periodically, within the minimum and maximum, by the members or the board of directors. If the articles of incorporation establish a fixed or a variable range for the size of the board of directors and the corporation has members entitled to vote for directors, then only the members may change the range for the size of the board or change from a fixed or a variable-range size board. [1989 c.1010 §72]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 60.307 — Number and election of directors. Chapter 60 (Private Corporation
 
 ## Full text
 
-60.307 Number and election of directors.
-
-(1) A board of directors must consist of one or more individuals, with the number specified in or fixed in accordance with the articles of incorporation or bylaws. Notwithstanding ORS 60.001 (22), the estate of an incompetent individual or a deceased individual may not be a director.
+60.307 Number and election of directors. (1) A board of directors must consist of one or more individuals, with the number specified in or fixed in accordance with the articles of incorporation or bylaws. Notwithstanding ORS 60.001 (22), the estate of an incompetent individual or a deceased individual may not be a director.
 
 (2) The number of directors may be increased or decreased from time to time by amendment to, or in the manner provided in, the articles of incorporation or the bylaws.
 
-(3) Directors are elected at the first annual shareholders’ meeting and at each annual meeting thereafter unless the directors’ terms are staggered under ORS 60.317. [1987 c.52 §70; 2003 c.80 §10; 2013 c.158 §22; 2013 c.274 §6; 2017 c.55 §11] 
+(3) Directors are elected at the first annual shareholders’ meeting and at each annual meeting thereafter unless the directors’ terms are staggered under ORS 60.317. [1987 c.52 §70; 2003 c.80 §10; 2013 c.158 §22; 2013 c.274 §6; 2017 c.55 §11]
 
 ## Provenance & change history
 

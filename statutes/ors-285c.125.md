@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -64,7 +64,7 @@ ORS 285C.125 — Duties of Department of Revenue; rules. Chapter 285C (Chapter 2
 
 (6) Upon request of the county assessor, provide training or advice on how the written report required under ORS 285C.130 is to be completed.
 
-(7) Upon request, assist the Oregon Business Development Department in resolving discrepancies in exempt-property data in the written report submitted to the Department of Revenue by county assessors under ORS 285C.130 as it relates to the property tax account of state-appraised industrial property. Discrepancies may include but are not limited to changes from prior reports in the existence of an exemption in any property tax year or a substantial change in the amount of exempt value. Assistance shall be limited to technical expertise and existing information and shall not require reappraisal of the property tax account by the Department of Revenue. [Formerly 285B.692; 2005 c.94 §8; 2025 c.565 §3] 
+(7) Upon request, assist the Oregon Business Development Department in resolving discrepancies in exempt-property data in the written report submitted to the Department of Revenue by county assessors under ORS 285C.130 as it relates to the property tax account of state-appraised industrial property. Discrepancies may include but are not limited to changes from prior reports in the existence of an exemption in any property tax year or a substantial change in the amount of exempt value. Assistance shall be limited to technical expertise and existing information and shall not require reappraisal of the property tax account by the Department of Revenue. [Formerly 285B.692; 2005 c.94 §8; 2025 c.565 §3]
 
 ## Provenance & change history
 

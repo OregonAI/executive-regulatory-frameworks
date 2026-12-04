@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 181A.810 — Expenditure limitation on grant moneys. Chapter 181A (State Pol
 
 ## Full text
 
-181A.810 Expenditure limitation on grant moneys. A law enforcement agency, as defined in ORS 181A.775, may not use moneys it receives under ORS 181A.805 to supplant moneys from another source that the law enforcement agency has been previously authorized to expend. [Formerly 181.798] 
+181A.810 Expenditure limitation on grant moneys. A law enforcement agency, as defined in ORS 181A.775, may not use moneys it receives under ORS 181A.805 to supplant moneys from another source that the law enforcement agency has been previously authorized to expend. [Formerly 181.798]
 
 ## Provenance & change history
 

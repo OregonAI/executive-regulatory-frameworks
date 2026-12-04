@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 97.570 — Spouse has vested right of interment. Chapter 97 (Rights and Duti
 
 ## Full text
 
-97.570 Spouse has vested right of interment.
+97.570 Spouse has vested right of interment. (1) The spouse of an owner of any plot containing more than one interment space has a vested right of interment of the remains of the spouse in the plot, and any person thereafter becoming the spouse of the owner has a vested right of interment of the remains of the person in the plot if more than one interment space is unoccupied at the time the person becomes the spouse of the owner.
 
-(1) The spouse of an owner of any plot containing more than one interment space has a vested right of interment of the remains of the spouse in the plot, and any person thereafter becoming the spouse of the owner has a vested right of interment of the remains of the person in the plot if more than one interment space is unoccupied at the time the person becomes the spouse of the owner.
-
-(2) The purchase by a married person of more than one interment space shall create in the spouse a right of interment therein. 
+(2) The purchase by a married person of more than one interment space shall create in the spouse a right of interment therein.
 
 ## Provenance & change history
 

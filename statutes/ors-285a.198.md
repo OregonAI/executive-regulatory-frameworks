@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,11 +58,25 @@ ORS 285A.198 — Oregon Brownfield Properties Revitalization Fund. Chapter 285A 
 
 ## Full text
 
-285A.198 Oregon Brownfield Properties Revitalization Fund.
+285A.198 Oregon Brownfield Properties Revitalization Fund. (1) The Oregon Brownfield Properties Revitalization Fund is established in the State Treasury, separate and distinct from the General Fund. Interest earned by the Oregon Brownfield Properties Revitalization Fund shall be credited to the fund. All moneys in the Oregon Brownfield Properties Revitalization Fund are continuously appropriated to the Oregon Business Development Department for the purposes of ORS 285A.193 to 285A.198.
 
-(1) The Oregon Brownfield Properties Revitalization Fund is established in the State Treasury, separate and distinct from the General Fund. Interest earned by the Oregon Brownfield Properties Revitalization Fund shall be credited to the fund. All moneys in the Oregon Brownfield Properties Revitalization Fund are continuously appropriated to the Oregon Business Development Department for the purposes of ORS 285A.193 to 285A.198.
+(2) The Oregon Brownfield Properties Revitalization Fund shall consist of all moneys credited to the fund, including but not limited to:
 
-(2) The Oregon Brownfield Properties Revitalization Fund shall consist of all moneys credited to the fund, including but not limited to: (a) Moneys appropriated or transferred to the fund by the Legislative Assembly or the Oregon Business Development Commission; (b) Forgivable loans repaid under ORS 285A.196 and interest due on the moneys; (c) Amounts donated to the fund; (d) Moneys transferred to the fund from the federal government, state agencies or local governments; (e) Lottery bond proceeds allocated by the Legislative Assembly for deposit in the fund; (f) Earnings received on moneys in the fund; and (g) Other amounts transferred to the fund from any source. [2021 c.529 §7] (Financial Affairs) 
+(a) Moneys appropriated or transferred to the fund by the Legislative Assembly or the Oregon Business Development Commission;
+
+(b) Forgivable loans repaid under ORS 285A.196 and interest due on the moneys;
+
+(c) Amounts donated to the fund;
+
+(d) Moneys transferred to the fund from the federal government, state agencies or local governments;
+
+(e) Lottery bond proceeds allocated by the Legislative Assembly for deposit in the fund;
+
+(f) Earnings received on moneys in the fund; and
+
+(g) Other amounts transferred to the fund from any source. [2021 c.529 §7]
+
+(Financial Affairs)
 
 ## Provenance & change history
 

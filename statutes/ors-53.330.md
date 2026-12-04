@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 53.330 — Function of district attorney in justice court. Chapter 53 (Crimi
 
 ## Full text
 
-53.330 Function of district attorney in justice court. The district attorney may prosecute an action and if requested by the court shall prosecute an action in a justice court and attend an examination before a magistrate, either in person or by someone appointed by the district attorney for that purpose, and in any case the district attorney shall control the proceedings on behalf of the state. [Formerly 156.520] 
+53.330 Function of district attorney in justice court. The district attorney may prosecute an action and if requested by the court shall prosecute an action in a justice court and attend an examination before a magistrate, either in person or by someone appointed by the district attorney for that purpose, and in any case the district attorney shall control the proceedings on behalf of the state. [Formerly 156.520]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 475A.300 — Psilocybin product quantities; rules. Chapter 475A (Chapter 475
 
 ## Full text
 
-475A.300 Psilocybin product quantities; rules. The Oregon Health Authority shall adopt rules restricting the quantities of psilocybin products at premises for which a license has been issued under ORS 475A.290. In adopting rules under this section, the authority shall take into consideration the demand for psilocybin services in this state, the number of psilocybin product manufacturers applying for a license under ORS 475A.290, the number of psilocybin product manufacturers that hold a license issued under ORS 475A.290 and whether the availability of psilocybin products in this state is commensurate with the demand for psilocybin services. [2021 c.1 §25] 
+475A.300 Psilocybin product quantities; rules. The Oregon Health Authority shall adopt rules restricting the quantities of psilocybin products at premises for which a license has been issued under ORS 475A.290. In adopting rules under this section, the authority shall take into consideration the demand for psilocybin services in this state, the number of psilocybin product manufacturers applying for a license under ORS 475A.290, the number of psilocybin product manufacturers that hold a license issued under ORS 475A.290 and whether the availability of psilocybin products in this state is commensurate with the demand for psilocybin services. [2021 c.1 §25]
 
 ## Provenance & change history
 

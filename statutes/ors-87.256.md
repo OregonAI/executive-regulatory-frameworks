@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 87.256 — Limitation on extent of liens. Chapter 87 (Statutory Liens), 2025
 
 ## Full text
 
-87.256 Limitation on extent of liens. Persons claiming liens created by ORS 87.216 to 87.232 are only entitled to liens for labor, services or materials performed or furnished during the six months immediately preceding the filing of the notice of claim under ORS 87.242. [1975 c.648 §24] 
+87.256 Limitation on extent of liens. Persons claiming liens created by ORS 87.216 to 87.232 are only entitled to liens for labor, services or materials performed or furnished during the six months immediately preceding the filing of the notice of claim under ORS 87.242. [1975 c.648 §24]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,19 @@ ORS 475C.853 — Oregon Health Authority telephone hotline. Chapter 475C (Chapte
 
 ## Full text
 
-475C.853 Oregon Health Authority telephone hotline.
+475C.853 Oregon Health Authority telephone hotline. (1) The Oregon Health Authority shall maintain a telephone hotline for the following persons to inquire if an address is the location of a marijuana grow site, marijuana processing site or medical marijuana dispensary or is the proposed location of a marijuana grow site, marijuana processing site or medical marijuana dispensary:
 
-(1) The Oregon Health Authority shall maintain a telephone hotline for the following persons to inquire if an address is the location of a marijuana grow site, marijuana processing site or medical marijuana dispensary or is the proposed location of a marijuana grow site, marijuana processing site or medical marijuana dispensary: (a) A person designated by a city or a county; (b) A person designated by the Water Resources Department; (c) A person designated by the watermaster of any water district; and (d) A person designated by the State Department of Agriculture.
+(a) A person designated by a city or a county;
 
-(2) The authority may disclose the address of a marijuana grow site for purposes of this section notwithstanding ORS 475C.859. [Formerly 475B.876] (Databases and Confidentiality of Information) 
+(b) A person designated by the Water Resources Department;
+
+(c) A person designated by the watermaster of any water district; and
+
+(d) A person designated by the State Department of Agriculture.
+
+(2) The authority may disclose the address of a marijuana grow site for purposes of this section notwithstanding ORS 475C.859. [Formerly 475B.876]
+
+(Databases and Confidentiality of Information)
 
 ## Provenance & change history
 

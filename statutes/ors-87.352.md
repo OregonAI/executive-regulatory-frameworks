@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 87.352 — Mining labor and material lien. Chapter 87 (Statutory Liens), 202
 
 ## Full text
 
-87.352 Mining labor and material lien.
+87.352 Mining labor and material lien. (1) A person has a lien upon a mine or an improvement to secure payment for labor performed or materials furnished if that person:
 
-(1) A person has a lien upon a mine or an improvement to secure payment for labor performed or materials furnished if that person: (a) Performs labor upon or furnishes provisions or materials for the development, working or operation of a mine, improvement or excavation; (b) Performs labor or furnishes materials in transporting materials or provisions for the use, working or development of a mine; or (c) Performs labor in transporting materials or the mine’s product from a mine or improvement.
+(a) Performs labor upon or furnishes provisions or materials for the development, working or operation of a mine, improvement or excavation;
 
-(2) For purposes of this section, when two or more mines are owned or claimed by the same person and worked through a common excavation, or over one tram, or at one mill or other reduction works, then all the mines so worked, and all excavations and improvements used or owned in connection therewith shall be deemed one mine. [1975 c.648 §41] 
+(b) Performs labor or furnishes materials in transporting materials or provisions for the use, working or development of a mine; or
+
+(c) Performs labor in transporting materials or the mine’s product from a mine or improvement.
+
+(2) For purposes of this section, when two or more mines are owned or claimed by the same person and worked through a common excavation, or over one tram, or at one mill or other reduction works, then all the mines so worked, and all excavations and improvements used or owned in connection therewith shall be deemed one mine. [1975 c.648 §41]
 
 ## Provenance & change history
 

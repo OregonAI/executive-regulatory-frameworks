@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 97.445 — Vacating county interest in cemetery real property. Chapter 97 (R
 
 ## Full text
 
-97.445 Vacating county interest in cemetery real property. Consistent with the provisions of ORS 368.326 to 368.366, a county may vacate any real property interests the county may own in a cemetery. Consistent with ORS 368.366 (2), the county may vacate its real property interests in favor of a private nonprofit organization provided the organization states its intent to provide for the continuing maintenance and care of the cemetery and associated facilities. [1997 c.747 §2] 
+97.445 Vacating county interest in cemetery real property. Consistent with the provisions of ORS 368.326 to 368.366, a county may vacate any real property interests the county may own in a cemetery. Consistent with ORS 368.366 (2), the county may vacate its real property interests in favor of a private nonprofit organization provided the organization states its intent to provide for the continuing maintenance and care of the cemetery and associated facilities. [1997 c.747 §2]
 
 ## Provenance & change history
 

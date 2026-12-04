@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 79A.3290 — UCC 9-329. Priority of security interests in letter-of-credit r
 
 (1) A security interest held by a secured party having control of the letter-of-credit right under ORS 79A.1070 has priority to the extent of its control over a conflicting security interest held by a secured party that does not have control.
 
-(2) Security interests perfected by control under ORS 79A.3140 rank according to priority in time of obtaining control. [Formerly 79.0329] 
+(2) Security interests perfected by control under ORS 79A.3140 rank according to priority in time of obtaining control. [Formerly 79.0329]
 
 ## Provenance & change history
 

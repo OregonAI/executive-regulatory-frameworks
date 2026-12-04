@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 659A.194 — Denying leave to employee prohibited. Chapter 659A (Chapter 659
 
 ## Full text
 
-659A.194 Denying leave to employee prohibited. A covered employer who denies leave to an eligible employee or who discharges, threatens to discharge, intimidates or coerces because the employee takes leave to attend a criminal proceeding commits an unlawful employment practice. [2003 c.603 §4; 2011 c.210 §3] 
+659A.194 Denying leave to employee prohibited. A covered employer who denies leave to an eligible employee or who discharges, threatens to discharge, intimidates or coerces because the employee takes leave to attend a criminal proceeding commits an unlawful employment practice. [2003 c.603 §4; 2011 c.210 §3]
 
 ## Provenance & change history
 

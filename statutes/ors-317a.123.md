@@ -23,7 +23,7 @@ enacted: 2022
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,17 @@ ORS 317A.123 — Receipts from sale of prescription drugs excluded. Chapter 317A
 
 ## Full text
 
-317A.123 Receipts from sale of prescription drugs excluded.
+317A.123 Receipts from sale of prescription drugs excluded. (1) As used in this section:
 
-(1) As used in this section: (a) “Eligible pharmacy” means a pharmacy that has nine or fewer locations under common ownership in this state. “Eligible pharmacy” does not include a pharmacy that caters primarily to veterinary customers. (b) “Pharmacy” has the meaning given that term in ORS 689.005.
+(a) “Eligible pharmacy” means a pharmacy that has nine or fewer locations under common ownership in this state. “Eligible pharmacy” does not include a pharmacy that caters primarily to veterinary customers.
 
-(2) Notwithstanding ORS 317A.100, amounts received by an eligible pharmacy in receipt for the sale of prescription drugs are excluded from the definition of commercial activity and are exempt from the tax imposed under ORS 317A.116. [2022 c.82 §10] Note: Section 16 (4), chapter 82, Oregon Laws 2022, provides: Sec. 16.
+(b) “Pharmacy” has the meaning given that term in ORS 689.005.
 
-(4) Section 10, chapter 82, Oregon Laws 2022 [317A.123], applies to tax years beginning on or after January 1, 2022, and before January 1, 2026. [2022 c.82 §16(4); 2024 c.52 §5(4)] 
+(2) Notwithstanding ORS 317A.100, amounts received by an eligible pharmacy in receipt for the sale of prescription drugs are excluded from the definition of commercial activity and are exempt from the tax imposed under ORS 317A.116. [2022 c.82 §10]
+
+Note: Section 16 (4), chapter 82, Oregon Laws 2022, provides:
+
+Sec. 16. (4) Section 10, chapter 82, Oregon Laws 2022 [317A.123], applies to tax years beginning on or after January 1, 2022, and before January 1, 2026. [2022 c.82 §16(4); 2024 c.52 §5(4)]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 9.162 — Definitions for ORS 9.160 to 9.166. Chapter 9 (Oregon State Bar; A
 
 (2) “Restitution” means full, partial or nominal payment of pecuniary damages to a victim.
 
-(3) “Victim” means any person who the court determines has suffered pecuniary damages as a result of any other person’s violation of ORS 9.160. [1987 c.860 §2; 2009 c.218 §3] 
+(3) “Victim” means any person who the court determines has suffered pecuniary damages as a result of any other person’s violation of ORS 9.160. [1987 c.860 §2; 2009 c.218 §3]
 
 ## Provenance & change history
 

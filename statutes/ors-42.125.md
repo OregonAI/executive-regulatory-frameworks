@@ -23,7 +23,7 @@ enacted: 1982
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 42.125 — Seal of state officer or state agency authorized. Chapter 42 (Exe
 
 ## Full text
 
-42.125 Seal of state officer or state agency authorized.
+42.125 Seal of state officer or state agency authorized. (1) For the purposes of ORS 40.510 (1)(a) and (d), each state officer and state agency may have a seal which, unless specifically provided otherwise by law, shall consist of an impression, imprint or likeness of the state seal accompanied by the name of the state officer or state agency.
 
-(1) For the purposes of ORS 40.510 (1)(a) and (d), each state officer and state agency may have a seal which, unless specifically provided otherwise by law, shall consist of an impression, imprint or likeness of the state seal accompanied by the name of the state officer or state agency.
+(2) As used in this section:
 
-(2) As used in this section: (a) “Seal” has the meaning given that term in ORS 42.110. (b) “State agency” means every state officer, board, commission, department, institution, branch or agency of the state government, except the Legislative Assembly and the courts and their officers and committees. (c) “State officer” includes any appointed state official who is authorized by the Oregon Department of Administrative Services to have a seal and any elected state official, except members of the Legislative Assembly. [1982 s.s.1 c.14 §1; 2003 c.449 §23; 2005 c.22 §32; 2023 c.281 §§19,80] 
+(a) “Seal” has the meaning given that term in ORS 42.110.
+
+(b) “State agency” means every state officer, board, commission, department, institution, branch or agency of the state government, except the Legislative Assembly and the courts and their officers and committees.
+
+(c) “State officer” includes any appointed state official who is authorized by the Oregon Department of Administrative Services to have a seal and any elected state official, except members of the Legislative Assembly. [1982 s.s.1 c.14 §1; 2003 c.449 §23; 2005 c.22 §32; 2023 c.281 §§19,80]
 
 ## Provenance & change history
 

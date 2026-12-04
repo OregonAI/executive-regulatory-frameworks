@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,31 +49,29 @@ ORS 308A.107 — Value for farm use; maximum assessed value and assessed value o
 
 ## Full text
 
-308A.107 Value for farm use; maximum assessed value and assessed value of farmland.
+308A.107 Value for farm use; maximum assessed value and assessed value of farmland. (1) The value for farm use, maximum assessed value and assessed value shall be determined under this section for both:
 
-(1) The value for farm use, maximum assessed value and assessed value shall be determined under this section for both: (a) Exclusive farm use zone farmland that qualifies for special assessment under ORS 308A.062; and (b) Nonexclusive farm use zone farmland that qualifies for special assessment under ORS 308A.068.
+(a) Exclusive farm use zone farmland that qualifies for special assessment under ORS 308A.062; and
 
-(2) The value for farm use for each property subject to special assessment under this section shall equal the applicable value derived from the tables created pursuant to ORS 308A.092 for the tax year multiplied by the acreage of the property within the applicable class and area. (3)(a) The maximum assessed value for property subject to special assessment under this section shall be determined as provided in this subsection. (b) The county assessor shall develop tables for each tax year that provide, for each class and area, a maximum assessed value per acre that is equal to 103 percent of the assessed value per acre for the preceding tax year or 100 percent of the maximum assessed value per acre for the preceding tax year, whichever is greater.
+(b) Nonexclusive farm use zone farmland that qualifies for special assessment under ORS 308A.068.
 
-(4) Property subject to special assessment under this section shall have an assessed value for the tax year equal to the acreage of the property that is within the same class and area multiplied by the lesser of the value per acre applicable to the property under subsection
+(2) The value for farm use for each property subject to special assessment under this section shall equal the applicable value derived from the tables created pursuant to ORS 308A.092 for the tax year multiplied by the acreage of the property within the applicable class and area.
 
-(2) of this section or under subsection
+(3)(a) The maximum assessed value for property subject to special assessment under this section shall be determined as provided in this subsection.
 
-(3) of this section.
+(b) The county assessor shall develop tables for each tax year that provide, for each class and area, a maximum assessed value per acre that is equal to 103 percent of the assessed value per acre for the preceding tax year or 100 percent of the maximum assessed value per acre for the preceding tax year, whichever is greater.
 
-(5) If property subject to special assessment under this section consists of different classes, the assessed value of the property shall be the sum of the assessed values computed for each applicable class under subsection
+(4) Property subject to special assessment under this section shall have an assessed value for the tax year equal to the acreage of the property that is within the same class and area multiplied by the lesser of the value per acre applicable to the property under subsection (2) of this section or under subsection (3) of this section.
 
-(4) of this section.
+(5) If property subject to special assessment under this section consists of different classes, the assessed value of the property shall be the sum of the assessed values computed for each applicable class under subsection (4) of this section.
 
-(6) Property that newly qualifies for farm use special assessment shall, for the first tax year for which the special assessment applies, have: (a) A value for farm use as determined under subsection
+(6) Property that newly qualifies for farm use special assessment shall, for the first tax year for which the special assessment applies, have:
 
-(2) of this section; (b) A maximum assessed value as determined under the tables developed under subsection
+(a) A value for farm use as determined under subsection (2) of this section;
 
-(3) of this section; and (c) An assessed value as determined under subsections
+(b) A maximum assessed value as determined under the tables developed under subsection (3) of this section; and
 
-(4) and
-
-(5) of this section. [1999 c.314 §20; 2001 c.912 §5; 2005 c.94 §57] 
+(c) An assessed value as determined under subsections (4) and (5) of this section. [1999 c.314 §20; 2001 c.912 §5; 2005 c.94 §57]
 
 ## Provenance & change history
 

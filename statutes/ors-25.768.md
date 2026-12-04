@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 25.768 — Judicial review of order. Chapter 25 (Child Support Services), 20
 
 ## Full text
 
-25.768 Judicial review of order. The order of the administrative law judge is final and is subject to judicial review as provided in ORS 183.482. Any suspension under ORS 25.750 to 25.783 is not stayed pending judicial review. [1993 c.365 §8; 2003 c.75 §76] 
+25.768 Judicial review of order. The order of the administrative law judge is final and is subject to judicial review as provided in ORS 183.482. Any suspension under ORS 25.750 to 25.783 is not stayed pending judicial review. [1993 c.365 §8; 2003 c.75 §76]
 
 ## Provenance & change history
 

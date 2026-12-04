@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 36.740 — Relationship to electronic signatures in Global and National Comm
 
 ## Full text
 
-36.740 Relationship to electronic signatures in Global and National Commerce Act. The provisions of ORS 36.600 to 36.740 governing the legal effect, validity and enforceability of electronic records or electronic signatures, and of contracts performed with the use of such records or signatures, conform to the requirements of Section 102 of the Electronic Signatures in Global and National Commerce Act, 15 U.S.C. 7001 and 7002, as in effect on January 1, 2004. [2003 c.598 §30] Note: See note under 36.600. 
+36.740 Relationship to electronic signatures in Global and National Commerce Act. The provisions of ORS 36.600 to 36.740 governing the legal effect, validity and enforceability of electronic records or electronic signatures, and of contracts performed with the use of such records or signatures, conform to the requirements of Section 102 of the Electronic Signatures in Global and National Commerce Act, 15 U.S.C. 7001 and 7002, as in effect on January 1, 2004. [2003 c.598 §30]
+
+Note: See note under 36.600.
 
 ## Provenance & change history
 

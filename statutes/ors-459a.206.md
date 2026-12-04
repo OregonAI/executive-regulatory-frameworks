@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 459A.206 — Organization of program operator. Chapter 459A (Chapter 459A), 
 
 ## Full text
 
-459A.206 Organization of program operator. A program operator of a drug take-back program must be organized as an entity that is exempt from income taxes under section 501(c)(3) of the Internal Revenue Code, as amended and in effect on September 29, 2019. [2019 c.659 §3] Note: See note under 459A.200. 
+459A.206 Organization of program operator. A program operator of a drug take-back program must be organized as an entity that is exempt from income taxes under section 501(c)(3) of the Internal Revenue Code, as amended and in effect on September 29, 2019. [2019 c.659 §3]
+
+Note: See note under 459A.200.
 
 ## Provenance & change history
 

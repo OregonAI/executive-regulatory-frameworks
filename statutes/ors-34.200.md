@@ -23,7 +23,7 @@ enacted: 1965
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.200 — Allowance and trial in Supreme Court. Chapter 34 (Writs), 2025 Ed
 
 ## Full text
 
-34.200 Allowance and trial in Supreme Court. In the Supreme Court the writ may be allowed by the court or any judge thereof, but shall only be tried and determined by the court. All issues therein shall be tried by the court. [Amended by 1965 c.6 §11; 2005 c.22 §27; 2015 c.212 §14] 
+34.200 Allowance and trial in Supreme Court. In the Supreme Court the writ may be allowed by the court or any judge thereof, but shall only be tried and determined by the court. All issues therein shall be tried by the court. [Amended by 1965 c.6 §11; 2005 c.22 §27; 2015 c.212 §14]
 
 ## Provenance & change history
 

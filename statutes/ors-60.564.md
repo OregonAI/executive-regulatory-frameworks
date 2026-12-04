@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 60.564 — Notice of intent to demand payment. Chapter 60 (Private Corporati
 
 ## Full text
 
-60.564 Notice of intent to demand payment.
+60.564 Notice of intent to demand payment. (1) If proposed corporate action creating dissenters’ rights under ORS 60.554 is submitted to a vote at a shareholders’ meeting, a shareholder who wishes to assert dissenters’ rights shall deliver to the corporation before the vote is taken written notice of the shareholder’s intent to demand payment for the shareholder’s shares if the proposed action is effectuated and shall not vote such shares in favor of the proposed action.
 
-(1) If proposed corporate action creating dissenters’ rights under ORS 60.554 is submitted to a vote at a shareholders’ meeting, a shareholder who wishes to assert dissenters’ rights shall deliver to the corporation before the vote is taken written notice of the shareholder’s intent to demand payment for the shareholder’s shares if the proposed action is effectuated and shall not vote such shares in favor of the proposed action.
-
-(2) A shareholder who does not satisfy the requirements of subsection
-
-(1) of this section is not entitled to payment for the shareholder’s shares under this chapter. [1987 c.52 §128] 
+(2) A shareholder who does not satisfy the requirements of subsection (1) of this section is not entitled to payment for the shareholder’s shares under this chapter. [1987 c.52 §128]
 
 ## Provenance & change history
 

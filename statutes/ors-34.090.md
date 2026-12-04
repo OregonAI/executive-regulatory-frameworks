@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.090 — Order for further return. Chapter 34 (Writs), 2025 Edition.
 
 ## Full text
 
-34.090 Order for further return. If the return to the writ is incomplete, the court may order a further return to be made. 
+34.090 Order for further return. If the return to the writ is incomplete, the court may order a further return to be made.
 
 ## Provenance & change history
 

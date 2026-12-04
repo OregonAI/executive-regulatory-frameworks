@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.305 — Obligations of other financial institutions. Chapter 708A (Chap
 
 ## Full text
 
-708A.305 Obligations of other financial institutions. In addition to obligations permitted under ORS 708A.295, an Oregon commercial bank may acquire obligations of other financial institutions without regard to amount in the form of time or demand deposits that it places with such other financial institutions. [1997 c.631 §146] 
+708A.305 Obligations of other financial institutions. In addition to obligations permitted under ORS 708A.295, an Oregon commercial bank may acquire obligations of other financial institutions without regard to amount in the form of time or demand deposits that it places with such other financial institutions. [1997 c.631 §146]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2018
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 475C.533 — Oregon Criminal Justice Commission reports. Chapter 475C (Chapt
 
 ## Full text
 
-475C.533 Oregon Criminal Justice Commission reports.
+475C.533 Oregon Criminal Justice Commission reports. (1) Not later than January 1 of each year, the Oregon Criminal Justice Commission shall submit a report in the manner provided in ORS 192.245 on the status and effectiveness of the Illegal Marijuana Market Enforcement Grant Program established under ORS 475C.531 to the interim committees of the Legislative Assembly related to the judiciary.
 
-(1) Not later than January 1 of each year, the Oregon Criminal Justice Commission shall submit a report in the manner provided in ORS 192.245 on the status and effectiveness of the Illegal Marijuana Market Enforcement Grant Program established under ORS 475C.531 to the interim committees of the Legislative Assembly related to the judiciary.
-
-(2) Not later than January 1 of each year, the commission shall submit a report in the manner provided in ORS 192.245 on recommendations for changes to the funding of the Illegal Marijuana Market Enforcement Grant Program to the interim committees of the Legislative Assembly related to the judiciary. In making the recommendations described in this subsection, the commission shall consider the best available information and projections regarding unlawful marijuana cultivation and distribution operations in this state and any human trafficking related to those operations. [2018 c.103 §14; 2022 c.117 §9] 
+(2) Not later than January 1 of each year, the commission shall submit a report in the manner provided in ORS 192.245 on recommendations for changes to the funding of the Illegal Marijuana Market Enforcement Grant Program to the interim committees of the Legislative Assembly related to the judiciary. In making the recommendations described in this subsection, the commission shall consider the best available information and projections regarding unlawful marijuana cultivation and distribution operations in this state and any human trafficking related to those operations. [2018 c.103 §14; 2022 c.117 §9]
 
 ## Provenance & change history
 

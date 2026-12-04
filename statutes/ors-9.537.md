@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 9.537 — Civil immunity of witnesses, bar officials and employees. Chapter 
 
 ## Full text
 
-9.537 Civil immunity of witnesses, bar officials and employees.
+9.537 Civil immunity of witnesses, bar officials and employees. (1) Any person who has made a complaint to the bar concerning the conduct of a licensee, or who has given information or testimony in or relative to a proposed or pending admission, reinstatement or disciplinary proceeding is absolutely immune from civil liability for any such acts.
 
-(1) Any person who has made a complaint to the bar concerning the conduct of a licensee, or who has given information or testimony in or relative to a proposed or pending admission, reinstatement or disciplinary proceeding is absolutely immune from civil liability for any such acts.
-
-(2) The Oregon State Bar and its officers, the members of the state professional responsibility board, the board of bar examiners, the board of governors and the disciplinary board, bar counsel, investigators, disciplinary monitors, mentors and employees of the bar are absolutely immune from civil liability in the performance of their duties relative to proposed or pending admission, professional licensing requirements, reinstatement or disciplinary proceedings. [1983 c.618 §7; 2017 c.524 §3; 2023 c.72 §11; 2025 c.32 §34] 
+(2) The Oregon State Bar and its officers, the members of the state professional responsibility board, the board of bar examiners, the board of governors and the disciplinary board, bar counsel, investigators, disciplinary monitors, mentors and employees of the bar are absolutely immune from civil liability in the performance of their duties relative to proposed or pending admission, professional licensing requirements, reinstatement or disciplinary proceedings. [1983 c.618 §7; 2017 c.524 §3; 2023 c.72 §11; 2025 c.32 §34]
 
 ## Provenance & change history
 

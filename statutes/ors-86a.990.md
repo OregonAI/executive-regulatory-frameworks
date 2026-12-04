@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 86A.990 — Criminal penalties for violations of ORS 86A.095 to 86A.198. Cha
 
 ## Full text
 
-86A.990 Criminal penalties for violations of ORS 86A.095 to 86A.198.
+86A.990 Criminal penalties for violations of ORS 86A.095 to 86A.198. (1) A person that knowingly violates a provision of ORS 86A.095 to 86A.198 or a rule adopted by the Director of the Department of Consumer and Business Services under ORS 86A.095 to 86A.198, except ORS 86A.145 (2), commits a Class C felony.
 
-(1) A person that knowingly violates a provision of ORS 86A.095 to 86A.198 or a rule adopted by the Director of the Department of Consumer and Business Services under ORS 86A.095 to 86A.198, except ORS 86A.145 (2), commits a Class C felony.
-
-(2) Violation of ORS 86A.145
-
-(2) is a Class A misdemeanor. [Formerly 59.992] 
+(2) Violation of ORS 86A.145 (2) is a Class A misdemeanor. [Formerly 59.992]
 
 ## Provenance & change history
 

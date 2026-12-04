@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 60.711 — Amendment to application for authority. Chapter 60 (Private Corpo
 
 ## Full text
 
-60.711 Amendment to application for authority.
+60.711 Amendment to application for authority. (1) A foreign corporation authorized to transact business in this state shall deliver an amendment to the application for authority to transact business in this state to the office for filing if it changes:
 
-(1) A foreign corporation authorized to transact business in this state shall deliver an amendment to the application for authority to transact business in this state to the office for filing if it changes: (a) Its corporate name as shown on the records of the office; or (b) The period of its duration.
+(a) Its corporate name as shown on the records of the office; or
 
-(2) The amendment to the application for authority to transact business in this state shall set forth its corporate name shown on the records of the office and the new corporate name or the new period of duration. The corporate name as changed must satisfy the requirements of ORS 60.717. [1987 c.52 §158] 
+(b) The period of its duration.
+
+(2) The amendment to the application for authority to transact business in this state shall set forth its corporate name shown on the records of the office and the new corporate name or the new period of duration. The corporate name as changed must satisfy the requirements of ORS 60.717. [1987 c.52 §158]
 
 ## Provenance & change history
 

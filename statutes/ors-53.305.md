@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,17 @@ ORS 53.305 — Form of commitment. Chapter 53 (Criminal Actions), 2025 Edition.
 
 ## Full text
 
-53.305 Form of commitment. The commitment shall be signed by the justice with the name of office of the justice and may be substantially as follows: ______________________________________________________________________________ JUSTICE COURT FOR THE DISTRICT OF ______ State of Oregon, County of ______ IN THE NAME OF THE STATE OF OREGON To the sheriff of the county aforesaid: An order having this day been made by me that A. B. be committed for trial in a criminal action against A. B. for the crime of (designating it generally), you hereby are commanded to receive A. B. into your custody and detain A. B. accordingly or until A. B. is otherwise legally discharged. Dated at ______, this ___ day of ______, 2__. C. D., Justice of the Peace ______________________________________________________________________________ [Formerly 156.450] 
+53.305 Form of commitment. The commitment shall be signed by the justice with the name of office of the justice and may be substantially as follows: ______________________________________________________________________________ JUSTICE COURT FOR THE DISTRICT OF ______
+
+State of Oregon, County of ______ IN THE NAME OF THE STATE OF OREGON
+
+To the sheriff of the county aforesaid:
+
+An order having this day been made by me that A. B. be committed for trial in a criminal action against A. B. for the crime of (designating it generally), you hereby are commanded to receive A. B. into your custody and detain A. B. accordingly or until A. B. is otherwise legally discharged.
+
+Dated at ______, this ___ day of ______, 2__.
+
+C. D., Justice of the Peace ______________________________________________________________________________ [Formerly 156.450]
 
 ## Provenance & change history
 

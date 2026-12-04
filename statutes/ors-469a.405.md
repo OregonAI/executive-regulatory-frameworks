@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 469A.405 — Policy. Chapter 469A (Chapter 469A), 2025 Edition.
 
 (3) That, under existing federal and state law, the state engages in meaningful consultation with federally recognized Indian tribes. This includes consultation on the siting, permitting and construction of new energy facilities as defined in ORS 469.300, and new projects subject to the policy specified in 18 C.F.R. 2.1c, prior to such actions that are likely to adversely impact designated sites of archeological significance as defined in ORS 358.905, or properties of traditional, cultural and religious importance under the National Historical Preservation Act and the 36 C.F.R. 800 implementing regulation; and
 
-(4) That implementation of ORS 469A.400 to 469A.475 be done in a manner that minimizes burdens for environmental justice communities. [2021 c.508 §2] 
+(4) That implementation of ORS 469A.400 to 469A.475 be done in a manner that minimizes burdens for environmental justice communities. [2021 c.508 §2]
 
 ## Provenance & change history
 

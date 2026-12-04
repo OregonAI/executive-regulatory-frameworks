@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 468A.755 — Exemptions. Chapter 468A (Chapter 468A), 2025 Edition.
 
 ## Full text
 
-468A.755 Exemptions.
+468A.755 Exemptions. (1) Except as provided in subsection (2) of this section, ORS 468A.700 to 468A.750 do not apply to an asbestos abatement project in a private residence if:
 
-(1) Except as provided in subsection
+(a) The residence is occupied by the owner; and
 
-(2) of this section, ORS 468A.700 to 468A.750 do not apply to an asbestos abatement project in a private residence if: (a) The residence is occupied by the owner; and (b) The owner occupant is performing the asbestos abatement work.
+(b) The owner occupant is performing the asbestos abatement work.
 
-(2) Any person exempt from ORS 468A.700 to 468A.750 under subsection
-
-(1) of this section shall handle and dispose of asbestos-containing material in compliance with standards established by the Environmental Quality Commission under ORS 468A.745. [Formerly 468.897] 
+(2) Any person exempt from ORS 468A.700 to 468A.750 under subsection (1) of this section shall handle and dispose of asbestos-containing material in compliance with standards established by the Environmental Quality Commission under ORS 468A.745. [Formerly 468.897]
 
 ## Provenance & change history
 

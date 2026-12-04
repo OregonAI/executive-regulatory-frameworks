@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 659A.810 — Willful interference with administration of law and violation o
 
 ## Full text
 
-659A.810 Willful interference with administration of law and violation of orders of commissioner prohibited.
+659A.810 Willful interference with administration of law and violation of orders of commissioner prohibited. (1) No person shall willfully resist, prevent, impede or interfere with the Commissioner of the Bureau of Labor and Industries or any authorized agents of the commissioner in the performance of duty under this chapter or willfully violate an order of the commissioner.
 
-(1) No person shall willfully resist, prevent, impede or interfere with the Commissioner of the Bureau of Labor and Industries or any authorized agents of the commissioner in the performance of duty under this chapter or willfully violate an order of the commissioner.
-
-(2) An appeal or other procedure for the review of any such order is not deemed to be such willful conduct. [Formerly 659.110] 
+(2) An appeal or other procedure for the review of any such order is not deemed to be such willful conduct. [Formerly 659.110]
 
 ## Provenance & change history
 

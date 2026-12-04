@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 181A.610 — Reimbursement for training to local law enforcement units; rule
 
 ## Full text
 
-181A.610 Reimbursement for training to local law enforcement units; rules.
-
-(1) The Department of Public Safety Standards and Training, in consultation with the Board on Public Safety Standards and Training, shall provide a reimbursement program to local law enforcement units which send police officers or corrections officers to the training academy operated or authorized by the department. Such reimbursement shall be to defray the cost of salaries and other expenses incurred during the training of the officers.
+181A.610 Reimbursement for training to local law enforcement units; rules. (1) The Department of Public Safety Standards and Training, in consultation with the Board on Public Safety Standards and Training, shall provide a reimbursement program to local law enforcement units which send police officers or corrections officers to the training academy operated or authorized by the department. Such reimbursement shall be to defray the cost of salaries and other expenses incurred during the training of the officers.
 
 (2) Such reimbursement program shall be supported entirely out of funds maintained in the Police Standards and Training Account after administrative and operational expenses of the board and department can be met from existing revenues.
 
@@ -58,9 +56,7 @@ ORS 181A.610 — Reimbursement for training to local law enforcement units; rule
 
 (4) Pursuant to ORS chapter 183, the department, in consultation with the board, shall adopt rules necessary to carry out the provisions of this section.
 
-(5) Notwithstanding the provisions of subsection
-
-(1) of this section, a common carrier railroad law enforcement unit shall not be entitled to receive reimbursement of any kind from the department. [Formerly 181.655] 
+(5) Notwithstanding the provisions of subsection (1) of this section, a common carrier railroad law enforcement unit shall not be entitled to receive reimbursement of any kind from the department. [Formerly 181.655]
 
 ## Provenance & change history
 

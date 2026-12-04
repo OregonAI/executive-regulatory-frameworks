@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419B.830 — Return of summons. Chapter 419B (Chapter 419B), 2025 Edition.
 
 ## Full text
 
-419B.830 Return of summons. The summons must be promptly returned to the clerk with whom the petition is filed with proof of service or mailing or with proof that the person to be served cannot be found. The summons may be returned by first class mail. [2001 c.622 §10] 
+419B.830 Return of summons. The summons must be promptly returned to the clerk with whom the petition is filed with proof of service or mailing or with proof that the person to be served cannot be found. The summons may be returned by first class mail. [2001 c.622 §10]
 
 ## Provenance & change history
 

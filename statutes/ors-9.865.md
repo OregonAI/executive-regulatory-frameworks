@@ -23,7 +23,7 @@ enacted: 2022
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 9.865 — Universal Representation Fund. Chapter 9 (Oregon State Bar; Attorn
 
 ## Full text
 
-9.865 Universal Representation Fund.
-
-(1) The Universal Representation Fund is established in the State Treasury, separate and distinct from the General Fund.
+9.865 Universal Representation Fund. (1) The Universal Representation Fund is established in the State Treasury, separate and distinct from the General Fund.
 
 (2) Interest earned by the Universal Representation Fund shall be credited to the fund.
 
-(3) Moneys in the fund are continuously appropriated to the Oregon Department of Administrative Services for the purpose of disbursement to the fiscal agent described in ORS 9.860
-
-(1) for providing a statewide integrated, universal navigation and representation system for immigration matters. [2022 c.88 §1]
+(3) Moneys in the fund are continuously appropriated to the Oregon Department of Administrative Services for the purpose of disbursement to the fiscal agent described in ORS 9.860 (1) for providing a statewide integrated, universal navigation and representation system for immigration matters. [2022 c.88 §1]
 
 ## Provenance & change history
 

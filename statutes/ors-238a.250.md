@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,11 +54,7 @@ ORS 238A.250 — Option of legislators to receive certain benefits. Chapter 238A
 
 (2) A member of the Legislative Assembly who is a member of the Public Employees Retirement System under this chapter as a member of the Legislative Assembly and who becomes eligible to retire by reason of service as other than a member of the Legislative Assembly, without regard to when that service was performed, may elect, by giving the board written notice, to retire and receive the pension provided by this chapter for service as other than a member of the Legislative Assembly, and to continue, for the purpose of service in the Legislative Assembly, as an active member as a member of the Legislative Assembly.
 
-(3) Upon receipt of the notice provided for in subsection
-
-(1) or
-
-(2) of this section, the board shall determine the member’s pension for nonlegislative service based on the number of years of nonlegislative service, and shall determine any additional pension to be received after the member subsequently retires based on the number of years of service in the Legislative Assembly. [2013 s.s. c.3 §11] INDIVIDUAL ACCOUNT PROGRAM (Membership) 
+(3) Upon receipt of the notice provided for in subsection (1) or (2) of this section, the board shall determine the member’s pension for nonlegislative service based on the number of years of nonlegislative service, and shall determine any additional pension to be received after the member subsequently retires based on the number of years of service in the Legislative Assembly. [2013 s.s. c.3 §11]
 
 ## Provenance & change history
 

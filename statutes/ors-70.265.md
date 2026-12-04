@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 70.265 — Rights of partner regarding distribution; remedies. Chapter 70 (L
 
 ## Full text
 
-70.265 Rights of partner regarding distribution; remedies.
+70.265 Rights of partner regarding distribution; remedies. (1) Except as provided in writing in the partnership agreement, a partner has no right to demand and receive any distribution from a limited partnership in any form other than cash, regardless of the nature of the partner’s contribution. Except as provided in writing in the partnership agreement, a partner may not be compelled to accept a distribution of any asset in kind from a limited partnership to the extent that the percentage of the asset distributed to the partner exceeds a percentage of that asset that is equal to the percentage in which the partner shares in distributions from the limited partnership.
 
-(1) Except as provided in writing in the partnership agreement, a partner has no right to demand and receive any distribution from a limited partnership in any form other than cash, regardless of the nature of the partner’s contribution. Except as provided in writing in the partnership agreement, a partner may not be compelled to accept a distribution of any asset in kind from a limited partnership to the extent that the percentage of the asset distributed to the partner exceeds a percentage of that asset that is equal to the percentage in which the partner shares in distributions from the limited partnership.
-
-(2) When a partner becomes entitled to receive a distribution, the partner has the status of and is entitled to all remedies available to a creditor of the limited partnership with respect to the distribution. [1985 c.677 §§36,37; 1987 c.543 §24] 
+(2) When a partner becomes entitled to receive a distribution, the partner has the status of and is entitled to all remedies available to a creditor of the limited partnership with respect to the distribution. [1985 c.677 §§36,37; 1987 c.543 §24]
 
 ## Provenance & change history
 

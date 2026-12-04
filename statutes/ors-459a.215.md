@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,13 +54,17 @@ ORS 459A.215 — Authorized collectors; rules. Chapter 459A (Chapter 459A), 2025
 
 ## Full text
 
-459A.215 Authorized collectors; rules.
+459A.215 Authorized collectors; rules. (1) Before submitting to the Department of Environmental Quality a plan under ORS 459A.209 (1), a program operator must:
 
-(1) Before submitting to the Department of Environmental Quality a plan under ORS 459A.209 (1), a program operator must: (a) Solicit potential authorized collectors for the purpose of collecting covered drugs under the drug take-back program; and (b) Enter into agreements with all willing authorized collectors for the purpose of collecting covered drugs under the drug take-back program.
+(a) Solicit potential authorized collectors for the purpose of collecting covered drugs under the drug take-back program; and
+
+(b) Enter into agreements with all willing authorized collectors for the purpose of collecting covered drugs under the drug take-back program.
 
 (2) An agreement entered into under this section must require an authorized collector to comply with all state laws and rules and federal laws and regulations governing the keeping of covered drugs, as identified by the State Board of Pharmacy by rule.
 
-(3) In approving plans and updated plans under ORS 459A.209, and in preapproving changes under ORS 459A.212, the department shall, insofar as is practicable, ensure that each resident of this state has adequate access to a drop-off site. [2019 c.659 §6] Note: See note under 459A.200. 
+(3) In approving plans and updated plans under ORS 459A.209, and in preapproving changes under ORS 459A.212, the department shall, insofar as is practicable, ensure that each resident of this state has adequate access to a drop-off site. [2019 c.659 §6]
+
+Note: See note under 459A.200.
 
 ## Provenance & change history
 

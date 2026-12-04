@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,9 @@ ORS 469A.185 — Consumer-owned utilities. Chapter 469A (Chapter 469A), 2025 Edi
 
 ## Full text
 
-469A.185 Consumer-owned utilities. The governing body of a consumer-owned utility shall establish an alternative compliance rate for the utility. To the extent possible, the alternative compliance rate shall be determined by the governing body of the consumer-owned utility in a manner similar to that used by the Public Utility Commission in establishing alternative compliance rates under ORS 469A.180. Amounts collected as alternative compliance payments by a consumer-owned utility may be used for the purposes specified in ORS 469A.180
+469A.185 Consumer-owned utilities. The governing body of a consumer-owned utility shall establish an alternative compliance rate for the utility. To the extent possible, the alternative compliance rate shall be determined by the governing body of the consumer-owned utility in a manner similar to that used by the Public Utility Commission in establishing alternative compliance rates under ORS 469A.180. Amounts collected as alternative compliance payments by a consumer-owned utility may be used for the purposes specified in ORS 469A.180 (5) and for the purpose of paying expenses associated with research, development and demonstration projects related to the generation of qualifying electricity by the utility. [2007 c.301 §21]
 
-(5) and for the purpose of paying expenses associated with research, development and demonstration projects related to the generation of qualifying electricity by the utility. [2007 c.301 §21] (Penalty) 
+(Penalty)
 
 ## Provenance & change history
 

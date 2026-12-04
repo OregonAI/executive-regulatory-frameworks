@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,25 @@ ORS 468A.130 — Advisory committee; duties; members; term; chairperson; meeting
 
 ## Full text
 
-468A.130 Advisory committee; duties; members; term; chairperson; meetings.
+468A.130 Advisory committee; duties; members; term; chairperson; meetings. (1) The board of directors of the regional authority shall appoint an advisory committee which shall advise the board in matters pertaining to the region and particularly on methods and procedures for the protection of public health and welfare and of property from the adverse effects of air pollution.
 
-(1) The board of directors of the regional authority shall appoint an advisory committee which shall advise the board in matters pertaining to the region and particularly on methods and procedures for the protection of public health and welfare and of property from the adverse effects of air pollution.
+(2) The advisory committee shall consist of at least seven members appointed for a term of three years with at least one representative from each of the following interests within the region:
 
-(2) The advisory committee shall consist of at least seven members appointed for a term of three years with at least one representative from each of the following interests within the region: (a) Public health agencies; (b) Agriculture; (c) Industry; (d) Community planning; (e) Fire suppression agencies; and (f) The general public.
+(a) Public health agencies;
+
+(b) Agriculture;
+
+(c) Industry;
+
+(d) Community planning;
+
+(e) Fire suppression agencies; and
+
+(f) The general public.
 
 (3) The advisory committee shall select a chairperson and vice chairperson and such other officers as it considers necessary. Members shall serve without compensation, but may be allowed actual and necessary expenses incurred in the discharge of their duties. The committee shall meet as frequently as it or the board of directors considers necessary.
 
-(4) Notwithstanding the provisions of subsection
-
-(2) of this section, the board of directors of the regional authority shall adopt by rule a method for establishing the initial terms of office of advisory committee members so that the terms of office do not all expire on the same date. [Formerly 468.530] 
+(4) Notwithstanding the provisions of subsection (2) of this section, the board of directors of the regional authority shall adopt by rule a method for establishing the initial terms of office of advisory committee members so that the terms of office do not all expire on the same date. [Formerly 468.530]
 
 ## Provenance & change history
 

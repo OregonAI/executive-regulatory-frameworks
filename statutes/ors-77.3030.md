@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 77.3030 — Diversion; reconsignment; change of instructions. Chapter 77 (Wa
 
 ## Full text
 
-77.3030 Diversion; reconsignment; change of instructions.
+77.3030 Diversion; reconsignment; change of instructions. (1) Unless the bill of lading otherwise provides, a carrier may deliver the goods to a person or destination other than that stated in the bill or may otherwise dispose of the goods, without liability for misdelivery, on instructions from:
 
-(1) Unless the bill of lading otherwise provides, a carrier may deliver the goods to a person or destination other than that stated in the bill or may otherwise dispose of the goods, without liability for misdelivery, on instructions from: (a) The holder of a negotiable bill; (b) The consignor on a nonnegotiable bill, even if the consignee has given contrary instructions; (c) The consignee on a nonnegotiable bill in the absence of contrary instructions from the consignor, if the goods have arrived at the billed destination or if the consignee is in possession of the tangible bill or in control of the electronic bill; or (d) The consignee on a nonnegotiable bill, if the consignee is entitled as against the consignor to dispose of the goods.
+(a) The holder of a negotiable bill;
 
-(2) Unless instructions described in subsection
+(b) The consignor on a nonnegotiable bill, even if the consignee has given contrary instructions;
 
-(1) of this section are included in a negotiable bill of lading, a person to which the bill is duly negotiated may hold the bailee according to the original terms. [1961 c.726 §77.3030; 2009 c.181 §67] 
+(c) The consignee on a nonnegotiable bill in the absence of contrary instructions from the consignor, if the goods have arrived at the billed destination or if the consignee is in possession of the tangible bill or in control of the electronic bill; or
+
+(d) The consignee on a nonnegotiable bill, if the consignee is entitled as against the consignor to dispose of the goods.
+
+(2) Unless instructions described in subsection (1) of this section are included in a negotiable bill of lading, a person to which the bill is duly negotiated may hold the bailee according to the original terms. [1961 c.726 §77.3030; 2009 c.181 §67]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 431A.775 — Definitions. Chapter 431A (Chapter 431A), 2025 Edition.
 
 (1) “Person” includes an individual, partnership, association, corporation, private institution or governmental entity.
 
-(2) “Recombinant DNA research” means research on molecules that consist of segments of deoxyribonucleic acid from different organisms which are joined together in cell-free systems and which have the capacity to infect and replicate in some host cell, either autonomously or as an integrated part of the host genome. [Formerly 431.805] 
+(2) “Recombinant DNA research” means research on molecules that consist of segments of deoxyribonucleic acid from different organisms which are joined together in cell-free systems and which have the capacity to infect and replicate in some host cell, either autonomously or as an integrated part of the host genome. [Formerly 431.805]
 
 ## Provenance & change history
 

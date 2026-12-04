@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 18.962 — Property that may be redeemed. Chapter 18 (Judgments), 2025 Editi
 
 ## Full text
 
-18.962 Property that may be redeemed.
-
-(1) All real property sold at an execution sale may be redeemed except for a leasehold interest with an unexpired term of less than two years.
+18.962 Property that may be redeemed. (1) All real property sold at an execution sale may be redeemed except for a leasehold interest with an unexpired term of less than two years.
 
 (2) A manufactured dwelling, as defined by ORS 446.003, may be redeemed only if the manufactured dwelling is sold together with the real property on which the manufactured dwelling is located.
 
 (3) The right of a seller to receive payments under a land sale contract that is sold with the real property may be redeemed.
 
-(4) Except as provided in ORS 18.987 (3), a purchaser’s interest in a land sale contract may be redeemed. [2005 c.542 §38] 
+(4) Except as provided in ORS 18.987 (3), a purchaser’s interest in a land sale contract may be redeemed. [2005 c.542 §38]
 
 ## Provenance & change history
 

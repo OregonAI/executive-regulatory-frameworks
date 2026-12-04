@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,41 @@ ORS 431A.125 — Oregon Health Authority powers; rules. Chapter 431A (Chapter 43
 
 ## Full text
 
-431A.125 Oregon Health Authority powers; rules.
+431A.125 Oregon Health Authority powers; rules. (1) Subject to available funding, including gifts, grants or donations, the Oregon Health Authority shall establish and administer a statewide injury and violence prevention program. In administering the program, the authority may:
 
-(1) Subject to available funding, including gifts, grants or donations, the Oregon Health Authority shall establish and administer a statewide injury and violence prevention program. In administering the program, the authority may: (a) Collect and analyze data on injury and violence, including but not limited to data from death certificates, emergency department records, hospitalization records, medical examiner and coroner records and police reports and surveys; (b) Develop and revise, as necessary, a comprehensive state plan for injury and violence prevention; (c) Provide technical support and training to communities, local health departments, state and local agencies, organizations and individuals; (d) Prepare an annual report on injury and violence in Oregon; (e) Conduct special studies of, collect data on and monitor and evaluate activities related to the risk factors, protective factors, causes and prevention of morbidity and mortality resulting from injury that occurs as a result of unintentional or undetermined causes, nonfatal self-harming behavior, suicide, assault or homicide; (f) Work with researchers to enhance knowledge about reducing injury and violence in Oregon; (g) Develop collaborative relationships with other state agencies and private and community organizations for the purpose of establishing programs that promote injury and violence prevention; (h) Provide information to assist in the development of institutional and public policies that will reduce injury and violence; (i) Collaborate with local public health authorities, persons providing emergency medical services, hospitals, law enforcement agencies, research institutions and other organizations to conduct studies of, collect data on and monitor and evaluate activities related to the causes and prevention of injury and violence; (j) Publish compilations of data and reports about injury and violence, provided that the data and reports do not identify individual cases or sources of information; and (k) Adopt rules as necessary to carry out this section.
+(a) Collect and analyze data on injury and violence, including but not limited to data from death certificates, emergency department records, hospitalization records, medical examiner and coroner records and police reports and surveys;
 
-(2) Notwithstanding subsection
+(b) Develop and revise, as necessary, a comprehensive state plan for injury and violence prevention;
 
-(1) of this section, the authority may not require a hospital, as defined in ORS 442.015, to report data to the authority under this section unless the authority is otherwise authorized to require the hospital to report the data to the authority under other state or federal law. (3)(a) Except as provided in paragraph (c) of this subsection, all data collected pursuant to this section is: (A) Confidential and not subject to public disclosure law under ORS 192.311 to 192.478; and (B) Privileged. (b) Except as required by the administration or enforcement of the public health laws of this state or rules adopted under the public health laws of this state, a public health official, employee or agent may not be examined in an administrative or judicial proceeding as to the existence or content of data collected pursuant this section. (c) The authority shall adopt rules under which confidential data collected pursuant to this section may be requested by a third party for the purpose of conducting research and studies for the public good. Research and studies conducted using confidential data collected pursuant to this section must be reviewed and approved by a committee established for the protection of human research subjects pursuant to 45 C.F.R. 46.
+(c) Provide technical support and training to communities, local health departments, state and local agencies, organizations and individuals;
+
+(d) Prepare an annual report on injury and violence in Oregon;
+
+(e) Conduct special studies of, collect data on and monitor and evaluate activities related to the risk factors, protective factors, causes and prevention of morbidity and mortality resulting from injury that occurs as a result of unintentional or undetermined causes, nonfatal self-harming behavior, suicide, assault or homicide;
+
+(f) Work with researchers to enhance knowledge about reducing injury and violence in Oregon;
+
+(g) Develop collaborative relationships with other state agencies and private and community organizations for the purpose of establishing programs that promote injury and violence prevention;
+
+(h) Provide information to assist in the development of institutional and public policies that will reduce injury and violence;
+
+(i) Collaborate with local public health authorities, persons providing emergency medical services, hospitals, law enforcement agencies, research institutions and other organizations to conduct studies of, collect data on and monitor and evaluate activities related to the causes and prevention of injury and violence;
+
+(j) Publish compilations of data and reports about injury and violence, provided that the data and reports do not identify individual cases or sources of information; and
+
+(k) Adopt rules as necessary to carry out this section.
+
+(2) Notwithstanding subsection (1) of this section, the authority may not require a hospital, as defined in ORS 442.015, to report data to the authority under this section unless the authority is otherwise authorized to require the hospital to report the data to the authority under other state or federal law.
+
+(3)(a) Except as provided in paragraph (c) of this subsection, all data collected pursuant to this section is:
+
+(A) Confidential and not subject to public disclosure law under ORS 192.311 to 192.478; and
+
+(B) Privileged.
+
+(b) Except as required by the administration or enforcement of the public health laws of this state or rules adopted under the public health laws of this state, a public health official, employee or agent may not be examined in an administrative or judicial proceeding as to the existence or content of data collected pursuant this section.
+
+(c) The authority shall adopt rules under which confidential data collected pursuant to this section may be requested by a third party for the purpose of conducting research and studies for the public good. Research and studies conducted using confidential data collected pursuant to this section must be reviewed and approved by a committee established for the protection of human research subjects pursuant to 45 C.F.R. 46.
 
 (4) A person who furnishes information to the authority for a purpose described in this section is not civilly or criminally liable for any loss, damage or injury arising out of the furnishing of that information to the authority.
 

@@ -23,7 +23,7 @@ enacted: 1977
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.910 — Product disputably presumed not unreasonably dangerous. Chapter 3
 
 ## Full text
 
-30.910 Product disputably presumed not unreasonably dangerous. It is a disputable presumption in a products liability civil action that a product as manufactured and sold or leased is not unreasonably dangerous for its intended use. [1977 c.843 §2] 
+30.910 Product disputably presumed not unreasonably dangerous. It is a disputable presumption in a products liability civil action that a product as manufactured and sold or leased is not unreasonably dangerous for its intended use. [1977 c.843 §2]
 
 ## Provenance & change history
 

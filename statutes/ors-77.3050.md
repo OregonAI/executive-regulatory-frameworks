@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 77.3050 — Destination bills. Chapter 77 (Warehouse Receipts, Bills of Ladi
 
 ## Full text
 
-77.3050 Destination bills.
+77.3050 Destination bills. (1) Instead of issuing a bill of lading to the consignor at the place of shipment a carrier at the request of the consignor may procure the bill to be issued at destination or at any other place designated in the request.
 
-(1) Instead of issuing a bill of lading to the consignor at the place of shipment a carrier at the request of the consignor may procure the bill to be issued at destination or at any other place designated in the request.
-
-(2) Upon request of any person entitled as against a carrier to control the goods while in transit and on surrender of possession or control of any outstanding bill of lading or other receipt covering the goods, the issuer, subject to ORS 77.1050, may procure a substitute bill to be issued at any place designated in the request. [1961 c.726 §77.3050; 2009 c.181 §69] 
+(2) Upon request of any person entitled as against a carrier to control the goods while in transit and on surrender of possession or control of any outstanding bill of lading or other receipt covering the goods, the issuer, subject to ORS 77.1050, may procure a substitute bill to be issued at any place designated in the request. [1961 c.726 §77.3050; 2009 c.181 §69]
 
 ## Provenance & change history
 

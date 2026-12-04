@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.520 — Sickness of person. Chapter 34 (Writs), 2025 Edition.
 
 ## Full text
 
-34.520 Sickness of person. Whenever, from the sickness or infirmity of the party, the party cannot, without danger, be produced, the officer or person in whose custody the party is may state that fact in the return to the writ, and if satisfied of the truth of the allegation, and the return is otherwise sufficient, the court or judge shall proceed to decide on the return, and to dispose of the matter, the same as if the party had been produced. 
+34.520 Sickness of person. Whenever, from the sickness or infirmity of the party, the party cannot, without danger, be produced, the officer or person in whose custody the party is may state that fact in the return to the writ, and if satisfied of the truth of the allegation, and the return is otherwise sufficient, the court or judge shall proceed to decide on the return, and to dispose of the matter, the same as if the party had been produced.
 
 ## Provenance & change history
 

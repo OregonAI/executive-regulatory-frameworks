@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -76,11 +76,9 @@ ORS 468A.360 — Motor vehicle emission and noise standards; copy to Department 
 
 ## Full text
 
-468A.360 Motor vehicle emission and noise standards; copy to Department of Transportation.
+468A.360 Motor vehicle emission and noise standards; copy to Department of Transportation. (1) After public hearing and in accordance with the applicable provisions of ORS chapter 183, the Environmental Quality Commission may adopt motor vehicle emission standards. For the purposes of this section, the commission may include, as a part of such standards, any standards for the control of noise emissions adopted pursuant to ORS 467.030.
 
-(1) After public hearing and in accordance with the applicable provisions of ORS chapter 183, the Environmental Quality Commission may adopt motor vehicle emission standards. For the purposes of this section, the commission may include, as a part of such standards, any standards for the control of noise emissions adopted pursuant to ORS 467.030.
-
-(2) The commission shall furnish a copy of standards adopted pursuant to this section to the Department of Transportation and shall publish notice of the standards in a manner reasonably calculated to notify affected members of the public. [Formerly 468.370] 
+(2) The commission shall furnish a copy of standards adopted pursuant to this section to the Department of Transportation and shall publish notice of the standards in a manner reasonably calculated to notify affected members of the public. [Formerly 468.370]
 
 ## Provenance & change history
 

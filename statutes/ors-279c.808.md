@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 279C.808 — Rules. Chapter 279C (Public Contracting - Public Improvements),
 
 ## Full text
 
-279C.808 Rules. In accordance with applicable provisions of ORS chapter 183, the Commissioner of the Bureau of Labor and Industries shall adopt rules necessary to administer ORS 279C.800 to 279C.870. [2007 c.764 §45] 
+279C.808 Rules. In accordance with applicable provisions of ORS chapter 183, the Commissioner of the Bureau of Labor and Industries shall adopt rules necessary to administer ORS 279C.800 to 279C.870. [2007 c.764 §45]
 
 ## Provenance & change history
 

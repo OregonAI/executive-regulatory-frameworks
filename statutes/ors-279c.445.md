@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -55,7 +55,7 @@ ORS 279C.445 — Appeal of disqualification. Chapter 279C (Public Contracting - 
 
 (1) A state contracting agency shall notify the Director of the Oregon Department of Administrative Services.
 
-(2) All contracting agencies other than state contracting agencies shall notify the appropriate local contract review board. [2003 c.794 §124] 
+(2) All contracting agencies other than state contracting agencies shall notify the appropriate local contract review board. [2003 c.794 §124]
 
 ## Provenance & change history
 

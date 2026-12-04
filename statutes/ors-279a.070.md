@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -133,7 +133,7 @@ ORS 279A.070 — Rules. Chapter 279A (Public Contracting - General Provisions), 
 
 ## Full text
 
-279A.070 Rules. In addition to rules adopted under ORS 279A.065 (6), a contracting agency may, in exercising authority granted under ORS 279A.050, adopt rules necessary to carry out the provisions of the Public Contracting Code, including but not limited to rules for procuring, managing, disposing of and controlling goods, services, personal services and public improvements under the Public Contracting Code. Each contracting agency authorized to enter into personal services contracts shall create procedures to screen and select persons to perform personal services. [2003 c.794 §11; 2003 c.794 §11a; 2013 c.522 §5] 
+279A.070 Rules. In addition to rules adopted under ORS 279A.065 (6), a contracting agency may, in exercising authority granted under ORS 279A.050, adopt rules necessary to carry out the provisions of the Public Contracting Code, including but not limited to rules for procuring, managing, disposing of and controlling goods, services, personal services and public improvements under the Public Contracting Code. Each contracting agency authorized to enter into personal services contracts shall create procedures to screen and select persons to perform personal services. [2003 c.794 §11; 2003 c.794 §11a; 2013 c.522 §5]
 
 ## Provenance & change history
 

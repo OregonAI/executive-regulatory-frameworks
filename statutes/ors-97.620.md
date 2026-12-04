@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 97.620 — Death of co-owner; authorization to use plot under directions of 
 
 ## Full text
 
-97.620 Death of co-owner; authorization to use plot under directions of surviving owners. An affidavit by any person having knowledge of the fact, setting forth the fact of the death of one owner and establishing the identity of the surviving owners named in the deed to any plot, when filed with the cemetery authority operating the cemetery in which the plot is located, is authorization to the cemetery authority to permit the use of the unoccupied portion of the plot in accordance with the directions of the surviving owners or their successors in interest. 
+97.620 Death of co-owner; authorization to use plot under directions of surviving owners. An affidavit by any person having knowledge of the fact, setting forth the fact of the death of one owner and establishing the identity of the surviving owners named in the deed to any plot, when filed with the cemetery authority operating the cemetery in which the plot is located, is authorization to the cemetery authority to permit the use of the unoccupied portion of the plot in accordance with the directions of the surviving owners or their successors in interest.
 
 ## Provenance & change history
 

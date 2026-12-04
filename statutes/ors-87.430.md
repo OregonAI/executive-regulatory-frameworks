@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 87.430 — Possessory lien of attorney or other licensee of bar. Chapter 87 
 
 ## Full text
 
-87.430 Possessory lien of attorney or other licensee of bar. An attorney or other licensee of the Oregon State Bar licensed to practice law has a lien for compensation whether specially agreed upon or implied, upon all papers, personal property and money of the client in the possession of the attorney or licensee for services rendered to the client. The attorney or licensee may retain the papers, personal property and money until the lien created by this section, and the claim based thereon, is satisfied, and the attorney or licensee may apply the money retained to the satisfaction of the lien and claim. [1975 c.648 §56 (enacted in lieu of 87.495); 2023 c.72 §37; 2025 c.32 §79] 
+87.430 Possessory lien of attorney or other licensee of bar. An attorney or other licensee of the Oregon State Bar licensed to practice law has a lien for compensation whether specially agreed upon or implied, upon all papers, personal property and money of the client in the possession of the attorney or licensee for services rendered to the client. The attorney or licensee may retain the papers, personal property and money until the lien created by this section, and the claim based thereon, is satisfied, and the attorney or licensee may apply the money retained to the satisfaction of the lien and claim. [1975 c.648 §56 (enacted in lieu of 87.495); 2023 c.72 §37; 2025 c.32 §79]
 
 ## Provenance & change history
 

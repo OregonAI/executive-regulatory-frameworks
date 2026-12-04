@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 40.125 — Rule 309. Presumptions in criminal proceedings. Chapter 40 (Evide
 
 ## Full text
 
-40.125 Rule 309. Presumptions in criminal proceedings.
+40.125 Rule 309. Presumptions in criminal proceedings. (1) The judge is not authorized to direct the jury to find a presumed fact against the accused.
 
-(1) The judge is not authorized to direct the jury to find a presumed fact against the accused.
+(2) When the presumed fact establishes guilt or is an element of the offense or negates a defense, the judge may submit the question of guilt or the existence of the presumed fact to the jury only if:
 
-(2) When the presumed fact establishes guilt or is an element of the offense or negates a defense, the judge may submit the question of guilt or the existence of the presumed fact to the jury only if: (a) A reasonable juror on the evidence as a whole could find that the facts giving rise to the presumed fact have been established beyond a reasonable doubt; and (b) The presumed fact follows more likely than not from the facts giving rise to the presumed fact. [1981 c.892 §18] 
+(a) A reasonable juror on the evidence as a whole could find that the facts giving rise to the presumed fact have been established beyond a reasonable doubt; and
+
+(b) The presumed fact follows more likely than not from the facts giving rise to the presumed fact. [1981 c.892 §18]
 
 ## Provenance & change history
 

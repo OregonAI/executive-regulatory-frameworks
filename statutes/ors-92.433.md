@@ -23,7 +23,7 @@ enacted: 1977
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 92.433 — Escrow documents required of successor to vendor’s interest. Ch
 
 ## Full text
 
-92.433 Escrow documents required of successor to vendor’s interest.
+92.433 Escrow documents required of successor to vendor’s interest. (1) A purchaser of a vendor’s interest or a holder of an encumbrance secured by a vendor’s interest in a land sale contract for which an escrow has been established pursuant to ORS 92.425 shall deposit in the escrow any instruments necessary to assure that the contract vendee can obtain the legal title bargained for upon compliance with the terms and conditions of the contract.
 
-(1) A purchaser of a vendor’s interest or a holder of an encumbrance secured by a vendor’s interest in a land sale contract for which an escrow has been established pursuant to ORS 92.425 shall deposit in the escrow any instruments necessary to assure that the contract vendee can obtain the legal title bargained for upon compliance with the terms and conditions of the contract.
-
-(2) A subdivider, series partitioner or developer who has sold lots, parcels or interests in a subdivision or series partition under a land sale contract shall not dispose of or subsequently encumber the vendor’s interest therein unless the terms of the instrument of disposition or the encumbrance provide the means by which the purchaser or holder of the encumbrance will comply with subsection
-
-(1) of this section. [1977 c.809 §13; 1983 c.570 §22] 
+(2) A subdivider, series partitioner or developer who has sold lots, parcels or interests in a subdivision or series partition under a land sale contract shall not dispose of or subsequently encumber the vendor’s interest therein unless the terms of the instrument of disposition or the encumbrance provide the means by which the purchaser or holder of the encumbrance will comply with subsection (1) of this section. [1977 c.809 §13; 1983 c.570 §22]
 
 ## Provenance & change history
 

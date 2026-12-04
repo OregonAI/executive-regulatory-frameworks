@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 475A.275 — Lawful manufacture, delivery and possession of psilocybin produ
 
 ## Full text
 
-475A.275 Lawful manufacture, delivery and possession of psilocybin products. Licensees and licensee representatives may manufacture, deliver and possess psilocybin products subject to the provisions of ORS 475A.210 to 475A.722 and rules adopted under ORS 475A.210 to 475A.722. The manufacture, delivery or possession of psilocybin products by a licensee or a licensee representative in compliance with ORS 475A.210 to 475A.722 and rules adopted under ORS 475A.210 to 475A.722 does not constitute a criminal or civil offense under the laws of this state. [2021 c.1 §20] Note: As originally enacted by the people, the leadline to ORS 475A.275 read “Lawful manufacture, delivery, and possession of psilocybin products.” The leadline was changed by editorial action. 
+475A.275 Lawful manufacture, delivery and possession of psilocybin products. Licensees and licensee representatives may manufacture, deliver and possess psilocybin products subject to the provisions of ORS 475A.210 to 475A.722 and rules adopted under ORS 475A.210 to 475A.722. The manufacture, delivery or possession of psilocybin products by a licensee or a licensee representative in compliance with ORS 475A.210 to 475A.722 and rules adopted under ORS 475A.210 to 475A.722 does not constitute a criminal or civil offense under the laws of this state. [2021 c.1 §20]
+
+Note: As originally enacted by the people, the leadline to ORS 475A.275 read “Lawful manufacture, delivery, and possession of psilocybin products.” The leadline was changed by editorial action.
 
 ## Provenance & change history
 

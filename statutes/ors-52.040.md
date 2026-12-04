@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 52.040 — Contempt in justice court. Chapter 52 (Civil Actions; Small Claim
 
 ## Full text
 
-52.040 Contempt in justice court. ORS 33.015 to 33.155, defining acts that constitute contempt and the proceedings for imposing sanctions for contempt, apply to justice courts. [Amended by 1991 c.724 §20; 1999 c.605 §4; 2005 c.22 §34] 
+52.040 Contempt in justice court. ORS 33.015 to 33.155, defining acts that constitute contempt and the proceedings for imposing sanctions for contempt, apply to justice courts. [Amended by 1991 c.724 §20; 1999 c.605 §4; 2005 c.22 §34]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 419B.135 — Transfer of case; transportation of child or ward. Chapter 419B
 
 ## Full text
 
-419B.135 Transfer of case; transportation of child or ward. If the child or ward who is the subject of the proceeding is, at the time of a transfer or temporary transfer provided for in ORS 419B.127, 419B.130 and 419B.132, in shelter care or for other reason needs transportation to the other county, the county in which the child or ward resides shall make such order or provision for the transportation and safekeeping of the child or ward as is appropriate in the circumstances, including an order directing any peace officer of the county in which the child or ward resides to transfer the child or ward in the manner directed. [1993 c.33 §60; 2003 c.396 §39] (Protective Custody) 
+419B.135 Transfer of case; transportation of child or ward. If the child or ward who is the subject of the proceeding is, at the time of a transfer or temporary transfer provided for in ORS 419B.127, 419B.130 and 419B.132, in shelter care or for other reason needs transportation to the other county, the county in which the child or ward resides shall make such order or provision for the transportation and safekeeping of the child or ward as is appropriate in the circumstances, including an order directing any peace officer of the county in which the child or ward resides to transfer the child or ward in the manner directed. [1993 c.33 §60; 2003 c.396 §39]
+
+(Protective Custody)
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,9 @@ ORS 468B.038 — Federal Water Pollution Control Act; consultation with applican
 
 (1) Minimize negative economic impacts that will be incurred by the applicant as a result of the variance; and
 
-(2) Ensure that if conditions are included in the variance, the conditions are directly related to the purpose of the variance and that any negative economic impacts incurred by the applicant will be minimized. [2011 c.405 §2] Note: See note under 468B.037. 
+(2) Ensure that if conditions are included in the variance, the conditions are directly related to the purpose of the variance and that any negative economic impacts incurred by the applicant will be minimized. [2011 c.405 §2]
+
+Note: See note under 468B.037.
 
 ## Provenance & change history
 

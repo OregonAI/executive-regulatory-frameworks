@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 743A.175 — Traumatic brain injury. Chapter 743A (Chapter 743A), 2025 Editi
 
 ## Full text
 
-743A.175 Traumatic brain injury.
+743A.175 Traumatic brain injury. (1) A health benefit plan, as defined in ORS 743B.005, shall provide coverage of medically necessary therapy and services for the treatment of traumatic brain injury.
 
-(1) A health benefit plan, as defined in ORS 743B.005, shall provide coverage of medically necessary therapy and services for the treatment of traumatic brain injury.
-
-(2) This section is exempt from ORS 743A.001. [2009 c.423 §2] 
+(2) This section is exempt from ORS 743A.001. [2009 c.423 §2]
 
 ## Provenance & change history
 

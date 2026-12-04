@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,19 @@ ORS 60.577 — Payment. Chapter 60 (Private Corporations), 2025 Edition.
 
 ## Full text
 
-60.577 Payment.
+60.577 Payment. (1) Except as provided in ORS 60.584, as soon as the proposed corporate action is taken, or upon receipt of a payment demand, the corporation shall pay each dissenter who complied with ORS 60.571, the amount the corporation estimates to be the fair value of the shareholder’s shares, plus accrued interest.
 
-(1) Except as provided in ORS 60.584, as soon as the proposed corporate action is taken, or upon receipt of a payment demand, the corporation shall pay each dissenter who complied with ORS 60.571, the amount the corporation estimates to be the fair value of the shareholder’s shares, plus accrued interest.
+(2) The payment must be accompanied by:
 
-(2) The payment must be accompanied by: (a) The corporation’s balance sheet as of the end of a fiscal year ending not more than 16 months before the date of payment, an income statement for that year and the latest available interim financial statements, if any; (b) A statement of the corporation’s estimate of the fair value of the shares; (c) An explanation of how the interest was calculated; (d) A statement of the dissenter’s right to demand payment under ORS 60.587; and (e) A copy of ORS 60.551 to 60.594. [1987 c.52 §132; 1987 c.579 §4] 
+(a) The corporation’s balance sheet as of the end of a fiscal year ending not more than 16 months before the date of payment, an income statement for that year and the latest available interim financial statements, if any;
+
+(b) A statement of the corporation’s estimate of the fair value of the shares;
+
+(c) An explanation of how the interest was calculated;
+
+(d) A statement of the dissenter’s right to demand payment under ORS 60.587; and
+
+(e) A copy of ORS 60.551 to 60.594. [1987 c.52 §132; 1987 c.579 §4]
 
 ## Provenance & change history
 

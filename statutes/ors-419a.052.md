@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,13 +51,41 @@ ORS 419A.052 — Specifications of facilities. Chapter 419A (Chapter 419A), 2025
 
 ## Full text
 
-419A.052 Specifications of facilities.
+419A.052 Specifications of facilities. (1) Suitable detention facilities must be of Class I construction and comply with the State of Oregon Structural Specialty Code and Fire and Life Safety Code. In addition, the facilities must provide:
 
-(1) Suitable detention facilities must be of Class I construction and comply with the State of Oregon Structural Specialty Code and Fire and Life Safety Code. In addition, the facilities must provide: (a) Sanitary drinking water in living units and dayrooms; (b) Toilets and washbasins accessible to detainees in all housing and activity areas; (c) At least one shower for every 10 detainees; (d) A heating system and all equipment required to ensure healthful and comfortable living and working conditions, and that maintains a temperature no lower than 64 degrees; (e) Lighting at 20 foot-candles density; and (f) Verbal or mechanical communications from sleeping rooms to staff.
+(a) Sanitary drinking water in living units and dayrooms;
 
-(2) New or major renovated facilities must conform to the requirements of subsection
+(b) Toilets and washbasins accessible to detainees in all housing and activity areas;
 
-(1) of this section and must also provide: (a) That any single sleeping rooms located therein are at least 70 square feet and that any dormitories located therein are at least 50 square feet per detainee and house no more than five detainees each; (b) At least one toilet and washbasin for every five detainees; (c) Corridors of at least six feet in width; (d) Thirty square feet of dayroom space per detainee; (e) Heating units capable of maintaining 68 to 85 degrees temperature; (f) Tamper-proof lighting with capability of 20 foot-candles; (g) Air circulation of 10 cubic feet of fresh air per minute, per detainee; (h) Sleeping rooms’ water valves accessible for staff control; (i) Rooms provided for classes, library, arts and crafts; and (j) Indoor and outdoor recreation and exercise areas. [1993 c.33 §9; 1999 c.59 §117; 2003 c.396 §10] 
+(c) At least one shower for every 10 detainees;
+
+(d) A heating system and all equipment required to ensure healthful and comfortable living and working conditions, and that maintains a temperature no lower than 64 degrees;
+
+(e) Lighting at 20 foot-candles density; and
+
+(f) Verbal or mechanical communications from sleeping rooms to staff.
+
+(2) New or major renovated facilities must conform to the requirements of subsection (1) of this section and must also provide:
+
+(a) That any single sleeping rooms located therein are at least 70 square feet and that any dormitories located therein are at least 50 square feet per detainee and house no more than five detainees each;
+
+(b) At least one toilet and washbasin for every five detainees;
+
+(c) Corridors of at least six feet in width;
+
+(d) Thirty square feet of dayroom space per detainee;
+
+(e) Heating units capable of maintaining 68 to 85 degrees temperature;
+
+(f) Tamper-proof lighting with capability of 20 foot-candles;
+
+(g) Air circulation of 10 cubic feet of fresh air per minute, per detainee;
+
+(h) Sleeping rooms’ water valves accessible for staff control;
+
+(i) Rooms provided for classes, library, arts and crafts; and
+
+(j) Indoor and outdoor recreation and exercise areas. [1993 c.33 §9; 1999 c.59 §117; 2003 c.396 §10]
 
 ## Provenance & change history
 

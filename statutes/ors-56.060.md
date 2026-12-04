@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 56.060 — Records of Secretary of State. Chapter 56 (Duties of Secretary of
 
 ## Full text
 
-56.060 Records of Secretary of State. The Secretary of State shall keep, as records of office, books showing all acts, matters and things done by the Secretary of State in performing the business registry functions and duties of the Office of Secretary of State. [Amended by 1983 c.740 §6; 1985 c.728 §§2,2a; 1987 c.158 §9; 1987 c.414 §58] 
+56.060 Records of Secretary of State. The Secretary of State shall keep, as records of office, books showing all acts, matters and things done by the Secretary of State in performing the business registry functions and duties of the Office of Secretary of State. [Amended by 1983 c.740 §6; 1985 c.728 §§2,2a; 1987 c.158 §9; 1987 c.414 §58]
 
 ## Provenance & change history
 

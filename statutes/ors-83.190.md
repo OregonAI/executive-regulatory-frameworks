@@ -23,7 +23,7 @@ enacted: 1963
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 83.190 — Civil penalties. Chapter 83 (Retail Installment Contracts), 2025 
 
 ## Full text
 
-83.190 Civil penalties. Any person who violates any order or injunction issued pursuant to ORS 83.010 to 83.190 shall forfeit and pay a civil penalty of not more than $1,000. For the purpose of this section the circuit court issuing any injunction shall retain jurisdiction, and the cause shall be continued, and in such cases the Attorney General acting in the name of the state may petition for the recovery of civil penalties. [1963 c.489 §21] MOTOR VEHICLES; MOBILE HOMES 
+83.190 Civil penalties. Any person who violates any order or injunction issued pursuant to ORS 83.010 to 83.190 shall forfeit and pay a civil penalty of not more than $1,000. For the purpose of this section the circuit court issuing any injunction shall retain jurisdiction, and the cause shall be continued, and in such cases the Attorney General acting in the name of the state may petition for the recovery of civil penalties. [1963 c.489 §21]
+
+MOTOR VEHICLES; MOBILE HOMES
 
 ## Provenance & change history
 

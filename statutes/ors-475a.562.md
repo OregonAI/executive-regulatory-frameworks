@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475A.562 — Authority to purchase, possess, seize or dispose of psilocybin 
 
 ## Full text
 
-475A.562 Authority to purchase, possess, seize or dispose of psilocybin products. Subject to any applicable provision of ORS chapter 131A or 183, any state officer, board, commission, corporation, institution, department or other state body, and any local officer, board, commission, institution, department or other local government body, that is authorized by the statutory laws of this state to perform a duty, function or power with respect to a psilocybin product, may purchase, possess, seize or dispose of the psilocybin product as the state officer, board, commission, corporation, institution, department or other state body, or the local officer, board, commission, institution, department or other local government body, considers necessary to ensure compliance with and enforce the applicable statutory law or any rule adopted under the applicable statutory law. [2021 c.1 §89] 
+475A.562 Authority to purchase, possess, seize or dispose of psilocybin products. Subject to any applicable provision of ORS chapter 131A or 183, any state officer, board, commission, corporation, institution, department or other state body, and any local officer, board, commission, institution, department or other local government body, that is authorized by the statutory laws of this state to perform a duty, function or power with respect to a psilocybin product, may purchase, possess, seize or dispose of the psilocybin product as the state officer, board, commission, corporation, institution, department or other state body, or the local officer, board, commission, institution, department or other local government body, considers necessary to ensure compliance with and enforce the applicable statutory law or any rule adopted under the applicable statutory law. [2021 c.1 §89]
 
 ## Provenance & change history
 

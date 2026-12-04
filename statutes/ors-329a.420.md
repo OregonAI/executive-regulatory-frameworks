@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 329A.420 — Cooperative agreements to inspect premises. Chapter 329A (Chapt
 
 ## Full text
 
-329A.420 Cooperative agreements to inspect premises. The Department of Early Learning and Care may enter into cooperative arrangements with the Oregon Health Authority, the State Fire Marshal and other public agencies for the provision of services in the inspection of child care facilities in the administration of ORS 181A.200, 329A.030 and 329A.250 to 329A.450. The arrangements shall designate which services shall be reimbursed and the rate and manner of reimbursement. [Formerly 657A.420; 2023 c.554 §33] (Collective Bargaining) 
+329A.420 Cooperative agreements to inspect premises. The Department of Early Learning and Care may enter into cooperative arrangements with the Oregon Health Authority, the State Fire Marshal and other public agencies for the provision of services in the inspection of child care facilities in the administration of ORS 181A.200, 329A.030 and 329A.250 to 329A.450. The arrangements shall designate which services shall be reimbursed and the rate and manner of reimbursement. [Formerly 657A.420; 2023 c.554 §33]
+
+(Collective Bargaining)
 
 ## Provenance & change history
 

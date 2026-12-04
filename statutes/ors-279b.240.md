@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,9 @@ ORS 279B.240 — Exclusion of recycled oils prohibited. Chapter 279B (Public Con
 
 ## Full text
 
-279B.240 Exclusion of recycled oils prohibited. Every contracting agency shall revise its procedures and specifications for the procurement of lubricating oil and industrial oil to eliminate any exclusion of recycled oils and any requirement that oils be manufactured from virgin materials. [2003 c.794 §78] (Specifications in State Contracts) 
+279B.240 Exclusion of recycled oils prohibited. Every contracting agency shall revise its procedures and specifications for the procurement of lubricating oil and industrial oil to eliminate any exclusion of recycled oils and any requirement that oils be manufactured from virgin materials. [2003 c.794 §78]
+
+(Specifications in State Contracts)
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2008
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,33 @@ ORS 646A.525 — Definitions for ORS 646A.525 to 646A.535. Chapter 646A (Chapter
 
 ## Full text
 
-646A.525 Definitions for ORS 646A.525 to 646A.535. As used in ORS 646A.525 to 646A.535: (1)(a) “Children’s product” means a consumer product that is designed or intended: (A) For the care of or use by a child under 12 years of age; or (B) To come into contact with a child under 12 years of age at the time the product is used. (b) “Children’s product” does not include: (A) A medication, drug, food or other product that is intended to be ingested; or (B) A crib, as defined in ORS 646A.504.
+646A.525 Definitions for ORS 646A.525 to 646A.535. As used in ORS 646A.525 to 646A.535:
 
-(2) “Retailer” means a person that, in the ordinary course of the person’s business, sells or offers for sale, leases, sublets or otherwise distributes a children’s product to consumers in this state. (3)(a) “Warning” means a communication about a health or safety hazard that a children’s product poses to consumers that is: (A) Directed to a retailer; and (B) Intended to inform the retailer about the health or safety hazard, instruct the retailer to remove the children’s product from inventory or provide the retailer with a method to eliminate the health or safety hazard. (b) “Warning” does not include a communication: (A) Directed to consumers; and (B) Affixed to the children’s product or packaging related to the children’s product or provided by the retailer to the consumer as part of a transaction related to the children’s product. [2008 c.31 §1] 
+(1)(a) “Children’s product” means a consumer product that is designed or intended:
+
+(A) For the care of or use by a child under 12 years of age; or
+
+(B) To come into contact with a child under 12 years of age at the time the product is used.
+
+(b) “Children’s product” does not include:
+
+(A) A medication, drug, food or other product that is intended to be ingested; or
+
+(B) A crib, as defined in ORS 646A.504.
+
+(2) “Retailer” means a person that, in the ordinary course of the person’s business, sells or offers for sale, leases, sublets or otherwise distributes a children’s product to consumers in this state.
+
+(3)(a) “Warning” means a communication about a health or safety hazard that a children’s product poses to consumers that is:
+
+(A) Directed to a retailer; and
+
+(B) Intended to inform the retailer about the health or safety hazard, instruct the retailer to remove the children’s product from inventory or provide the retailer with a method to eliminate the health or safety hazard.
+
+(b) “Warning” does not include a communication:
+
+(A) Directed to consumers; and
+
+(B) Affixed to the children’s product or packaging related to the children’s product or provided by the retailer to the consumer as part of a transaction related to the children’s product. [2008 c.31 §1]
 
 ## Provenance & change history
 

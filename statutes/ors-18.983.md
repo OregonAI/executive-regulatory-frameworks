@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 18.983 — Court may restrain waste. Chapter 18 (Judgments), 2025 Edition.
 
 ## Full text
 
-18.983 Court may restrain waste. Upon motion of a claimant, or a certificate holder who is not in possession of the property, the court may restrain waste of the real property sold at an execution sale. A person in possession of the real property does not commit waste of the property by continuing to use the property in the same manner in which the property was used before the execution sale, by engaging in the ordinary course of husbandry on the property or by making necessary repairs to buildings. [2005 c.542 §47] (Sheriff’s Deed) 
+18.983 Court may restrain waste. Upon motion of a claimant, or a certificate holder who is not in possession of the property, the court may restrain waste of the real property sold at an execution sale. A person in possession of the real property does not commit waste of the property by continuing to use the property in the same manner in which the property was used before the execution sale, by engaging in the ordinary course of husbandry on the property or by making necessary repairs to buildings. [2005 c.542 §47]
+
+(Sheriff’s Deed)
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,15 @@ ORS 59.370 — Limitation on liability for good faith act or omission; reports r
 
 ## Full text
 
-59.370 Limitation on liability for good faith act or omission; reports regarding salespersons or investment adviser representatives; limitation on liability related to reports; rules.
-
-(1) Provisions of the Oregon Securities Law imposing civil or criminal liability do not apply to an act done or omitted in good faith in conformity with a rule or order of the Director of the Department of Consumer and Business Services, notwithstanding that the rule or order may later be amended or rescinded or be determined by judicial or other authority to be invalid for any reason.
+59.370 Limitation on liability for good faith act or omission; reports regarding salespersons or investment adviser representatives; limitation on liability related to reports; rules. (1) Provisions of the Oregon Securities Law imposing civil or criminal liability do not apply to an act done or omitted in good faith in conformity with a rule or order of the Director of the Department of Consumer and Business Services, notwithstanding that the rule or order may later be amended or rescinded or be determined by judicial or other authority to be invalid for any reason.
 
 (2) A broker-dealer, federal covered investment adviser or state investment adviser shall report information to the director regarding salespersons or investment adviser representatives licensed to the broker-dealer, federal covered investment adviser or state investment adviser. The director, by rule, shall establish the reporting requirements under this subsection. In adopting rules under this subsection, the director shall consider and to the greatest extent practicable adopt the applicable public reporting requirements of the National Association of Securities Dealers, Inc., and the federal Securities and Exchange Commission.
 
-(3) A broker-dealer, federal covered investment adviser or state investment adviser is not liable in any civil action by or on behalf of a salesperson or an investment adviser representative, including counterclaims, third-party claims or cross-claims, that is related to an alleged untrue statement made in connection with a report made under subsection
+(3) A broker-dealer, federal covered investment adviser or state investment adviser is not liable in any civil action by or on behalf of a salesperson or an investment adviser representative, including counterclaims, third-party claims or cross-claims, that is related to an alleged untrue statement made in connection with a report made under subsection (2) of this section, unless the salesperson or investment adviser representative shows by clear and convincing evidence that:
 
-(2) of this section, unless the salesperson or investment adviser representative shows by clear and convincing evidence that: (a) The broker-dealer, federal covered investment adviser or state investment adviser knew at the time the report was made that the report contained a statement regarding the salesperson or investment adviser representative that was false in any material respect; or (b) The broker-dealer, federal covered investment adviser or state investment adviser acted in reckless disregard as to the statement’s truth or falsity. [1987 c.603 §21; 2001 c.434 §1] 
+(a) The broker-dealer, federal covered investment adviser or state investment adviser knew at the time the report was made that the report contained a statement regarding the salesperson or investment adviser representative that was false in any material respect; or
+
+(b) The broker-dealer, federal covered investment adviser or state investment adviser acted in reckless disregard as to the statement’s truth or falsity. [1987 c.603 §21; 2001 c.434 §1]
 
 ## Provenance & change history
 

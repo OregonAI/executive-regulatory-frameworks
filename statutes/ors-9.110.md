@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.110 — Board of governors to formulate rules. Chapter 9 (Oregon State Bar
 
 ## Full text
 
-9.110 Board of governors to formulate rules. The board of governors may formulate and declare rules for carrying out the functions of the state bar. [Amended by 1975 c.641 §4; 1981 c.193 §5; 1995 c.302 §5] 
+9.110 Board of governors to formulate rules. The board of governors may formulate and declare rules for carrying out the functions of the state bar. [Amended by 1975 c.641 §4; 1981 c.193 §5; 1995 c.302 §5]
 
 ## Provenance & change history
 

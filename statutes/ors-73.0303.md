@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,19 @@ ORS 73.0303 — Value and consideration. Chapter 73 (Negotiable Instruments), 20
 
 ## Full text
 
-73.0303 Value and consideration.
+73.0303 Value and consideration. (1) An instrument is issued or transferred for value if:
 
-(1) An instrument is issued or transferred for value if: (a) The instrument is issued or transferred for a promise of performance, to the extent the promise has been performed; (b) The transferee acquires a security interest or other lien in the instrument other than a lien obtained by judicial proceeding; (c) The instrument is issued or transferred as payment of, or as security for, an antecedent claim against any person, whether or not the claim is due; (d) The instrument is issued or transferred in exchange for a negotiable instrument; or (e) The instrument is issued or transferred in exchange for the incurring of an irrevocable obligation to a third party by the person taking the instrument.
+(a) The instrument is issued or transferred for a promise of performance, to the extent the promise has been performed;
 
-(2) “Consideration” means any consideration sufficient to support a simple contract. The drawer or maker of an instrument has a defense if the instrument is issued without consideration. If an instrument is issued for a promise of performance, the issuer has a defense to the extent performance of the promise is due and the promise has not been performed. If an instrument is issued for value as stated in subsection
+(b) The transferee acquires a security interest or other lien in the instrument other than a lien obtained by judicial proceeding;
 
-(1) of this section, the instrument is also issued for consideration. [1993 c.545 §32] 
+(c) The instrument is issued or transferred as payment of, or as security for, an antecedent claim against any person, whether or not the claim is due;
+
+(d) The instrument is issued or transferred in exchange for a negotiable instrument; or
+
+(e) The instrument is issued or transferred in exchange for the incurring of an irrevocable obligation to a third party by the person taking the instrument.
+
+(2) “Consideration” means any consideration sufficient to support a simple contract. The drawer or maker of an instrument has a defense if the instrument is issued without consideration. If an instrument is issued for a promise of performance, the issuer has a defense to the extent performance of the promise is due and the promise has not been performed. If an instrument is issued for value as stated in subsection (1) of this section, the instrument is also issued for consideration. [1993 c.545 §32]
 
 ## Provenance & change history
 

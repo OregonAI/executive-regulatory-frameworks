@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 58.101 — Term of office for directors; classes. Chapter 58 (Professional C
 
 ## Full text
 
-58.101 Term of office for directors; classes.
+58.101 Term of office for directors; classes. (1) Notwithstanding ORS 60.314, the articles of incorporation or bylaws of a professional corporation may specify any length for the term of office of director.
 
-(1) Notwithstanding ORS 60.314, the articles of incorporation or bylaws of a professional corporation may specify any length for the term of office of director.
-
-(2) If the articles of incorporation or bylaws specify a length for the term of office of director other than that provided in ORS 60.314, the bylaws may divide the directors into classes and may assign to each class a different initial term of office so that the terms of office of the classes expire at staggered intervals. Each class shall be as nearly equal in number as possible. At the annual meeting at the time of which the term of office of the directors in a class expires, the number of directors equal to the number of the class whose term expires at the time of the meeting shall be elected to hold office for the term specified in the articles of incorporation or bylaws. [1983 c.172 §2; 1987 c.94 §16] 
+(2) If the articles of incorporation or bylaws specify a length for the term of office of director other than that provided in ORS 60.314, the bylaws may divide the directors into classes and may assign to each class a different initial term of office so that the terms of office of the classes expire at staggered intervals. Each class shall be as nearly equal in number as possible. At the annual meeting at the time of which the term of office of the directors in a class expires, the number of directors equal to the number of the class whose term expires at the time of the meeting shall be elected to hold office for the term specified in the articles of incorporation or bylaws. [1983 c.172 §2; 1987 c.94 §16]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,9 +50,21 @@ ORS 646A.504 — Definitions for ORS 646A.500 to 646A.514. Chapter 646A (Chapter
 
 646A.504 Definitions for ORS 646A.500 to 646A.514. As used in ORS 646A.500 to 646A.514:
 
-(1) “Commercial user” means any person, firm, corporation, association or nonprofit corporation, or any agent or employee of a person, firm, corporation, association or nonprofit corporation, including child care facilities or family child care homes certified or registered by the Department of Early Learning and Care under ORS 329A.250 to 329A.450, that: (a) Deals in cribs of the kind governed by ORS 646A.500 to 646A.514; (b) By virtue of the person’s occupation, purports to have knowledge or skill peculiar to the cribs governed by ORS 646A.500 to 646A.514; (c) Is in the business of remanufacturing, retrofitting, selling, leasing, subletting or otherwise placing cribs in the stream of commerce; or (d) Uses a crib in caring for infants in return for compensation.
+(1) “Commercial user” means any person, firm, corporation, association or nonprofit corporation, or any agent or employee of a person, firm, corporation, association or nonprofit corporation, including child care facilities or family child care homes certified or registered by the Department of Early Learning and Care under ORS 329A.250 to 329A.450, that:
 
-(2) “Crib” means: (a) Any full-size crib as that term is defined in 16 C.F.R. 1508.3; or (b) Any nonfull-size crib as that term is defined in 16 C.F.R. 1509.2(b).
+(a) Deals in cribs of the kind governed by ORS 646A.500 to 646A.514;
+
+(b) By virtue of the person’s occupation, purports to have knowledge or skill peculiar to the cribs governed by ORS 646A.500 to 646A.514;
+
+(c) Is in the business of remanufacturing, retrofitting, selling, leasing, subletting or otherwise placing cribs in the stream of commerce; or
+
+(d) Uses a crib in caring for infants in return for compensation.
+
+(2) “Crib” means:
+
+(a) Any full-size crib as that term is defined in 16 C.F.R. 1508.3; or
+
+(b) Any nonfull-size crib as that term is defined in 16 C.F.R. 1509.2(b).
 
 (3) “Crib bumper pad” means a pad, other than a mesh liner, that rests directly above the mattress in a crib, or that runs along the surface area or any of the interior sides of the crib.
 
@@ -60,7 +72,7 @@ ORS 646A.504 — Definitions for ORS 646A.500 to 646A.514. Chapter 646A (Chapter
 
 (5) “Infant” means an individual who is less than three years of age.
 
-(6) “Place of public accommodation” has the meaning given that term in ORS 659A.400. [Formerly 646.502; 2013 c.624 §85; 2021 c.188 §1; 2023 c.554 §56] 
+(6) “Place of public accommodation” has the meaning given that term in ORS 659A.400. [Formerly 646.502; 2013 c.624 §85; 2021 c.188 §1; 2023 c.554 §56]
 
 ## Provenance & change history
 

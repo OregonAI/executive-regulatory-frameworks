@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,9 @@ ORS 87.533 — Assets and income that are exempt from lien. Chapter 87 (Statutor
 
 (3) The eligibility of a person for medical assistance or entitlement to Medicaid assistance payments.
 
-(4) The priority given to the recovery of cost of care payments under ORS 115.125 (1)(L), 179.620 or 179.740. [1995 c.749 §8; 2001 c.316 §3; 2009 c.595 §57; 2011 c.720 §53; 2013 c.190 §3] Note: See note under 87.501. 
+(4) The priority given to the recovery of cost of care payments under ORS 115.125 (1)(L), 179.620 or 179.740. [1995 c.749 §8; 2001 c.316 §3; 2009 c.595 §57; 2011 c.720 §53; 2013 c.190 §3]
+
+Note: See note under 87.501.
 
 ## Provenance & change history
 

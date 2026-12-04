@@ -23,7 +23,7 @@ enacted: 2018
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,33 @@ ORS 181A.328 — Committee on tracking of sexual assault forensic evidence; stat
 
 ## Full text
 
-181A.328 Committee on tracking of sexual assault forensic evidence; statewide electronic sexual assault forensic evidence kit tracking system.
+181A.328 Committee on tracking of sexual assault forensic evidence; statewide electronic sexual assault forensic evidence kit tracking system. (1) The Department of State Police shall establish a multidisciplinary committee on the tracking of sexual assault forensic evidence kits. The committee shall:
 
-(1) The Department of State Police shall establish a multidisciplinary committee on the tracking of sexual assault forensic evidence kits. The committee shall: (a) Develop recommendations for establishing a statewide electronic sexual assault forensic evidence kit tracking system. (b) Identify and pursue state and federal funding to establish the tracking system, including grants. (c) Be composed of members that include law enforcement professionals, crime lab personnel, prosecutors, victim advocates, victim attorneys, survivors and Sexual Assault Nurse Examiners or Sexual Assault Forensic Examiners. (d) Monitor the tracking system’s implementation for at least two years and recommend necessary modifications.
+(a) Develop recommendations for establishing a statewide electronic sexual assault forensic evidence kit tracking system.
 
-(2) The department shall implement the recommendations of the multidisciplinary committee and create and maintain the statewide electronic sexual assault forensic evidence kit tracking system. The department may contract with public or private entities, including but not limited to private software and technology providers, for the creation, operation and maintenance of the tracking system. The tracking system must: (a) Record the status of sexual assault forensic evidence kits from the collection site throughout the criminal justice process, including but not limited to the initial collection at medical facilities, inventory and storage by law enforcement agencies or crime labs, analysis at crime laboratories and storage or destruction after completion or analysis. (b) Allow all agencies or facilities that receive, maintain, store or preserve sexual assault forensic evidence kits to update the status and location of the kits. (c) Allow a victim of sexual assault, or a parent or guardian of a victim if the victim is a minor, to anonymously access the system and to receive updates regarding the location of the victim’s sexual assault forensic evidence kit and the status of analysis, including but not limited to the initiation and completion of testing. (d) Use electronic technology that allows continuous access to the tracking system by victims, medical facilities, law enforcement agencies, prosecutors, private laboratories and crime laboratories. (3)(a) The department may phase in the requirement of initial participation in the tracking system according to region, volume of sexual assault forensic evidence kits or other appropriate classifications. (b) Notwithstanding paragraph (a) of this subsection, all law enforcement agencies, medical facilities, crime laboratories and other facilities that receive, maintain, store or preserve sexual assault forensic evidence kits are required to fully participate in the tracking system within one year of the tracking system’s initial date of operation.
+(b) Identify and pursue state and federal funding to establish the tracking system, including grants.
 
-(4) Records and information within the tracking system described in this section are exempt from disclosure under ORS 192.311 to 192.478. [2018 c.55 §2] Note: See note under 181A.322. 
+(c) Be composed of members that include law enforcement professionals, crime lab personnel, prosecutors, victim advocates, victim attorneys, survivors and Sexual Assault Nurse Examiners or Sexual Assault Forensic Examiners.
+
+(d) Monitor the tracking system’s implementation for at least two years and recommend necessary modifications.
+
+(2) The department shall implement the recommendations of the multidisciplinary committee and create and maintain the statewide electronic sexual assault forensic evidence kit tracking system. The department may contract with public or private entities, including but not limited to private software and technology providers, for the creation, operation and maintenance of the tracking system. The tracking system must:
+
+(a) Record the status of sexual assault forensic evidence kits from the collection site throughout the criminal justice process, including but not limited to the initial collection at medical facilities, inventory and storage by law enforcement agencies or crime labs, analysis at crime laboratories and storage or destruction after completion or analysis.
+
+(b) Allow all agencies or facilities that receive, maintain, store or preserve sexual assault forensic evidence kits to update the status and location of the kits.
+
+(c) Allow a victim of sexual assault, or a parent or guardian of a victim if the victim is a minor, to anonymously access the system and to receive updates regarding the location of the victim’s sexual assault forensic evidence kit and the status of analysis, including but not limited to the initiation and completion of testing.
+
+(d) Use electronic technology that allows continuous access to the tracking system by victims, medical facilities, law enforcement agencies, prosecutors, private laboratories and crime laboratories.
+
+(3)(a) The department may phase in the requirement of initial participation in the tracking system according to region, volume of sexual assault forensic evidence kits or other appropriate classifications.
+
+(b) Notwithstanding paragraph (a) of this subsection, all law enforcement agencies, medical facilities, crime laboratories and other facilities that receive, maintain, store or preserve sexual assault forensic evidence kits are required to fully participate in the tracking system within one year of the tracking system’s initial date of operation.
+
+(4) Records and information within the tracking system described in this section are exempt from disclosure under ORS 192.311 to 192.478. [2018 c.55 §2]
+
+Note: See note under 181A.322.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 59.740 — Conducting bucket shop or repeatedly making forbidden contracts. 
 
 ## Full text
 
-59.740 Conducting bucket shop or repeatedly making forbidden contracts. No person shall as owner, keeper, proprietor or person in charge of, or as officer, director, stockholder, agent, servant, correspondent or representative of any person, keep, conduct or operate any bucket shop, or knowingly permit or induce any person, whether acting in the person’s own right or as officer, agent, servant, correspondent or representative of another, to make, offer to make therein, or assist in making or in offering to make therein, any of the contract specified in ORS 59.730, more than once and in the course of continuing or repeated transactions. 
+59.740 Conducting bucket shop or repeatedly making forbidden contracts. No person shall as owner, keeper, proprietor or person in charge of, or as officer, director, stockholder, agent, servant, correspondent or representative of any person, keep, conduct or operate any bucket shop, or knowingly permit or induce any person, whether acting in the person’s own right or as officer, agent, servant, correspondent or representative of another, to make, offer to make therein, or assist in making or in offering to make therein, any of the contract specified in ORS 59.730, more than once and in the course of continuing or repeated transactions.
 
 ## Provenance & change history
 

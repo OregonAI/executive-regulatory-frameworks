@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,15 @@ ORS 657B.336 — Waiver of recovery of overpaid benefits. Chapter 657B (Family a
 
 ## Full text
 
-657B.336 Waiver of recovery of overpaid benefits.
-
-(1) The Director of the Employment Department shall waive recovery of overpaid benefits under ORS 657B.335 if the director finds that the benefits are recoverable due to a change in state law, the application of which has caused the disqualification of benefits previously paid.
+657B.336 Waiver of recovery of overpaid benefits. (1) The Director of the Employment Department shall waive recovery of overpaid benefits under ORS 657B.335 if the director finds that the benefits are recoverable due to a change in state law, the application of which has caused the disqualification of benefits previously paid.
 
 (2) The director may not waive recovery under this section of overpaid benefits that are subject to the penalty imposed under ORS 657B.332 (3).
 
 (3) The director may waive establishment and recovery of overpaid benefits when no decision has been issued under ORS 657B.332 or 657B.335 and the amount of the overpayment is equal to or less than one-half of the maximum weekly benefit amount in effect at the time the overpayment is discovered.
 
-(4) Any waiver granted under this section extinguishes all liability of the debtor for the waived amounts. [2023 c.120 §3] Note: See note under 657B.332. 
+(4) Any waiver granted under this section extinguishes all liability of the debtor for the waived amounts. [2023 c.120 §3]
+
+Note: See note under 657B.332.
 
 ## Provenance & change history
 

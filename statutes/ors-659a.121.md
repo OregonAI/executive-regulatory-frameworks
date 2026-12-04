@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 659A.121 — Undue hardship. Chapter 659A (Chapter 659A), 2025 Edition.
 
 ## Full text
 
-659A.121 Undue hardship.
+659A.121 Undue hardship. (1) For the purposes of ORS 659A.112, an accommodation imposes an undue hardship on the operation of the business of the employer if the accommodation requires significant difficulty or expense.
 
-(1) For the purposes of ORS 659A.112, an accommodation imposes an undue hardship on the operation of the business of the employer if the accommodation requires significant difficulty or expense.
+(2) For the purpose of determining whether an accommodation requires significant difficulty or expense, the following factors shall be considered:
 
-(2) For the purpose of determining whether an accommodation requires significant difficulty or expense, the following factors shall be considered: (a) The nature and the cost of the accommodation needed. (b) The overall financial resources of the facility or facilities involved in the provision of the accommodation, the number of persons employed at the facility and the effect on expenses and resources or other impacts on the operation of the facility caused by the accommodation. (c) The overall financial resources of the employer, the overall size of the business of the employer with respect to the number of its employees and the number, type and location of the employer’s facilities. (d) The type of operations conducted by the employer, including the composition, structure and functions of the workforce of the employer and the geographic separateness and administrative or fiscal relationship of the facility or facilities in question to the employer. [Formerly 659.440] 
+(a) The nature and the cost of the accommodation needed.
+
+(b) The overall financial resources of the facility or facilities involved in the provision of the accommodation, the number of persons employed at the facility and the effect on expenses and resources or other impacts on the operation of the facility caused by the accommodation.
+
+(c) The overall financial resources of the employer, the overall size of the business of the employer with respect to the number of its employees and the number, type and location of the employer’s facilities.
+
+(d) The type of operations conducted by the employer, including the composition, structure and functions of the workforce of the employer and the geographic separateness and administrative or fiscal relationship of the facility or facilities in question to the employer. [Formerly 659.440]
 
 ## Provenance & change history
 

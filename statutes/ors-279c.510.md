@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 279C.510 — Demolition contracts to require material salvage; lawn and land
 
 ## Full text
 
-279C.510 Demolition contracts to require material salvage; lawn and landscape maintenance contracts to require composting or mulching.
+279C.510 Demolition contracts to require material salvage; lawn and landscape maintenance contracts to require composting or mulching. (1) Every public improvement contract for demolition shall contain a condition requiring the contractor to salvage or recycle construction and demolition debris, if feasible and cost-effective.
 
-(1) Every public improvement contract for demolition shall contain a condition requiring the contractor to salvage or recycle construction and demolition debris, if feasible and cost-effective.
-
-(2) Every public improvement contract for lawn and landscape maintenance shall contain a condition requiring the contractor to compost or mulch yard waste material at an approved site, if feasible and cost-effective. [2003 c.794 §139] 
+(2) Every public improvement contract for lawn and landscape maintenance shall contain a condition requiring the contractor to compost or mulch yard waste material at an approved site, if feasible and cost-effective. [2003 c.794 §139]
 
 ## Provenance & change history
 

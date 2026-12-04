@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,9 @@ ORS 28.210 — Certification order. Chapter 28 (Declaratory Judgments; Certifica
 
 (1) The questions of law to be answered; and
 
-(2) A statement of all facts relevant to the questions certified and showing fully the nature of the controversy in which the questions arose. [1983 c.103 §3] Note: See note under 28.200. 
+(2) A statement of all facts relevant to the questions certified and showing fully the nature of the controversy in which the questions arose. [1983 c.103 §3]
+
+Note: See note under 28.200.
 
 ## Provenance & change history
 

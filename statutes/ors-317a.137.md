@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,13 +54,11 @@ ORS 317A.137 — Returns; payment; rules. Chapter 317A (Chapter 317A), 2025 Edit
 
 ## Full text
 
-317A.137 Returns; payment; rules.
-
-(1) For purposes of the corporate activity tax imposed under ORS 317A.116, every person doing business in this state with commercial activity for the tax year in excess of $1 million shall file an annual return not later than the 15th day of the fourth month following the end of the tax year. If the 15th day of the fourth month falls on a Saturday, Sunday or legal holiday, including any legal holiday in the District of Columbia, the return is due on the next business day following the Saturday, Sunday or legal holiday. The return must be filed with the Department of Revenue in a form prescribed by the department.
+317A.137 Returns; payment; rules. (1) For purposes of the corporate activity tax imposed under ORS 317A.116, every person doing business in this state with commercial activity for the tax year in excess of $1 million shall file an annual return not later than the 15th day of the fourth month following the end of the tax year. If the 15th day of the fourth month falls on a Saturday, Sunday or legal holiday, including any legal holiday in the District of Columbia, the return is due on the next business day following the Saturday, Sunday or legal holiday. The return must be filed with the Department of Revenue in a form prescribed by the department.
 
 (2) The corporate activity tax imposed under ORS 317A.116 is due and estimated tax payments for the previous quarter are payable to the department on or before the last day of the 4th, 7th and 10th months of the tax year and of the first month immediately following the end of the tax year.
 
-(3) The department may by rule extend the time for making any return. If the time for filing a return is extended, interest on any unpaid tax at the rate established under ORS 305.220 from the time the return was originally required to be filed to the time of payment, shall be added and paid. [2019 c.122 §70; 2019 c.579 §56; 2021 c.572 §10; 2022 c.82 §6; 2023 c.397 §4] 
+(3) The department may by rule extend the time for making any return. If the time for filing a return is extended, interest on any unpaid tax at the rate established under ORS 305.220 from the time the return was originally required to be filed to the time of payment, shall be added and paid. [2019 c.122 §70; 2019 c.579 §56; 2021 c.572 §10; 2022 c.82 §6; 2023 c.397 §4]
 
 ## Provenance & change history
 

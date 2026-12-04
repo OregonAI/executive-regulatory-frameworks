@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 65.217 — Waiver of notice. Chapter 65 (Nonprofit Corporations), 2025 Editi
 
 ## Full text
 
-65.217 Waiver of notice.
+65.217 Waiver of notice. (1) A member may at any time waive any notice required by this chapter, the articles of incorporation or bylaws. The waiver must be in writing, be signed by the member entitled to the notice and be delivered to the corporation for inclusion in the minutes or filing with the corporate records.
 
-(1) A member may at any time waive any notice required by this chapter, the articles of incorporation or bylaws. The waiver must be in writing, be signed by the member entitled to the notice and be delivered to the corporation for inclusion in the minutes or filing with the corporate records.
+(2) A member’s attendance at a meeting waives objection to:
 
-(2) A member’s attendance at a meeting waives objection to: (a) Lack of notice or defective notice of the meeting, unless the member at the beginning of the meeting objects to holding the meeting or transacting business at the meeting; and (b) Consideration of a particular matter at the meeting that is not within the purpose or purposes described in the meeting notice, unless the member objects to considering the matter when the matter is presented. [1989 c.1010 §57; 2019 c.174 §42] 
+(a) Lack of notice or defective notice of the meeting, unless the member at the beginning of the meeting objects to holding the meeting or transacting business at the meeting; and
+
+(b) Consideration of a particular matter at the meeting that is not within the purpose or purposes described in the meeting notice, unless the member objects to considering the matter when the matter is presented. [1989 c.1010 §57; 2019 c.174 §42]
 
 ## Provenance & change history
 

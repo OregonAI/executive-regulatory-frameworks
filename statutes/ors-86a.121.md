@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,11 +49,15 @@ ORS 86A.121 — Cancellation of license or application; application to surrender
 
 ## Full text
 
-86A.121 Cancellation of license or application; application to surrender license.
+86A.121 Cancellation of license or application; application to surrender license. (1) The Director of the Department of Consumer and Business Services may cancel an application or license if the director finds that the applicant or licensee:
 
-(1) The Director of the Department of Consumer and Business Services may cancel an application or license if the director finds that the applicant or licensee: (a) Has ceased to do business as a mortgage banker or mortgage broker; (b) Has failed to maintain a corporate surety bond or irrevocable letter of credit required under ORS 86A.106 or 86A.227; or (c) Cannot be located after a reasonable search.
+(a) Has ceased to do business as a mortgage banker or mortgage broker;
 
-(2) A mortgage banker or mortgage broker may surrender a license by filing an application to surrender the license. Unless the director determines that the license should be suspended or revoked, the director shall allow the surrender subject to any conditions, limitations and restrictions the director may impose. [Formerly 59.875] 
+(b) Has failed to maintain a corporate surety bond or irrevocable letter of credit required under ORS 86A.106 or 86A.227; or
+
+(c) Cannot be located after a reasonable search.
+
+(2) A mortgage banker or mortgage broker may surrender a license by filing an application to surrender the license. Unless the director determines that the license should be suspended or revoked, the director shall allow the surrender subject to any conditions, limitations and restrictions the director may impose. [Formerly 59.875]
 
 ## Provenance & change history
 

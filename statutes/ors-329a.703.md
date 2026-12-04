@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,21 @@ ORS 329A.703 — Program established; purposes. Chapter 329A (Chapter 329A), 202
 
 ## Full text
 
-329A.703 Program established; purposes.
+329A.703 Program established; purposes. (1) The Department of Early Learning and Care shall establish a program to:
 
-(1) The Department of Early Learning and Care shall establish a program to: (a) Allocate tax credit certificates to taxpayers that make qualified contributions to the department; and (b) Distribute to child care providers moneys from qualified contributions and other contributions.
+(a) Allocate tax credit certificates to taxpayers that make qualified contributions to the department; and
 
-(2) The purposes of the program are to: (a) Encourage taxpayers to make contributions to the department by providing a financial return on qualified contributions and by soliciting other contributions. (b) Achieve specific and measurable goals for targeted communities and populations. (c) Strengthen the viability and improve the professional development of child care providers. [Formerly 657A.703; 2015 c.701 §22; 2017 c.186 §1; 2023 c.554 §38] Note: See note under 329A.700. 
+(b) Distribute to child care providers moneys from qualified contributions and other contributions.
+
+(2) The purposes of the program are to:
+
+(a) Encourage taxpayers to make contributions to the department by providing a financial return on qualified contributions and by soliciting other contributions.
+
+(b) Achieve specific and measurable goals for targeted communities and populations.
+
+(c) Strengthen the viability and improve the professional development of child care providers. [Formerly 657A.703; 2015 c.701 §22; 2017 c.186 §1; 2023 c.554 §38]
+
+Note: See note under 329A.700.
 
 ## Provenance & change history
 

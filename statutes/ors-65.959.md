@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,13 @@ ORS 65.959 — Application to corporations relating to condominiums, planned com
 
 (1) A provision of this chapter that may be avoided by a corporation by a provision in the corporation’s articles of incorporation, bylaws or otherwise also may be avoided by a provision in the declaration, bylaws or other recorded governing document of a planned community or a condominium.
 
-(2) In the event of a conflict between the provisions of this chapter and: (a) The declaration and bylaws of a condominium and the provisions of ORS chapter 100, the declaration and bylaws and the provisions of ORS chapter 100 control. (b) The declaration, bylaws and other recorded governing documents of a planned community and the provisions of ORS 94.550 to 94.783, the declaration, bylaws and other governing documents and the provisions of ORS 94.550 to 94.783 control. (c) The recorded timeshare instrument of a timeshare plan and the provisions of ORS 94.803 and 94.807 to 94.945, the recorded timeshare instrument and the provisions of ORS 94.803 and 94.807 to 94.945 control. [2003 c.569 §46] 
+(2) In the event of a conflict between the provisions of this chapter and:
+
+(a) The declaration and bylaws of a condominium and the provisions of ORS chapter 100, the declaration and bylaws and the provisions of ORS chapter 100 control.
+
+(b) The declaration, bylaws and other recorded governing documents of a planned community and the provisions of ORS 94.550 to 94.783, the declaration, bylaws and other governing documents and the provisions of ORS 94.550 to 94.783 control.
+
+(c) The recorded timeshare instrument of a timeshare plan and the provisions of ORS 94.803 and 94.807 to 94.945, the recorded timeshare instrument and the provisions of ORS 94.803 and 94.807 to 94.945 control. [2003 c.569 §46]
 
 ## Provenance & change history
 

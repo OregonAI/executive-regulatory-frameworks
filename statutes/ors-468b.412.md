@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,21 @@ ORS 468B.412 — Report regarding fees and oil spill prevention activities. Chap
 
 ## Full text
 
-468B.412 Report regarding fees and oil spill prevention activities.
+468B.412 Report regarding fees and oil spill prevention activities. (1) By September 30 of each year, the Department of Environmental Quality shall publish a report for the previous fiscal year, commencing on July 1 and ending on June 30, that addresses:
 
-(1) By September 30 of each year, the Department of Environmental Quality shall publish a report for the previous fiscal year, commencing on July 1 and ending on June 30, that addresses: (a) The fees assessed under ORS 468B.405 on covered vessels and offshore and onshore facilities; (b) The activities of the department under ORS 468B.410 (4); (c) The penalties recovered by the department under ORS 468B.450 (1); and (d) The activities of the department under ORS 468B.455 (2). (2)(a) The report published by the department under this section must be in a format that allows for the monitoring of fee collection and related activities by the department and for ensuring that adequate but not excessive fees are collected to meet the department’s budgetary needs. (b) The department shall make the report available to those who paid fees under ORS 468B.405 and to the general public. [2007 c.157 §2; 2015 c.663 §3] Note: 468B.412 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 468B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(a) The fees assessed under ORS 468B.405 on covered vessels and offshore and onshore facilities;
+
+(b) The activities of the department under ORS 468B.410 (4);
+
+(c) The penalties recovered by the department under ORS 468B.450 (1); and
+
+(d) The activities of the department under ORS 468B.455 (2).
+
+(2)(a) The report published by the department under this section must be in a format that allows for the monitoring of fee collection and related activities by the department and for ensuring that adequate but not excessive fees are collected to meet the department’s budgetary needs.
+
+(b) The department shall make the report available to those who paid fees under ORS 468B.405 and to the general public. [2007 c.157 §2; 2015 c.663 §3]
+
+Note: 468B.412 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 468B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

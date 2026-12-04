@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,13 +50,17 @@ ORS 743B.020 — Eligible employees and small employers; rules. Chapter 743B (Ch
 
 ## Full text
 
-743B.020 Eligible employees and small employers; rules.
+743B.020 Eligible employees and small employers; rules. (1) The Department of Consumer and Business Services shall adopt by rule a method for determining whether:
 
-(1) The Department of Consumer and Business Services shall adopt by rule a method for determining whether: (a) An employee is an eligible employee as defined in ORS 743B.005; and (b) An employer is a small employer as defined in ORS 743B.005.
+(a) An employee is an eligible employee as defined in ORS 743B.005; and
 
-(2) The method adopted by the department under subsection
+(b) An employer is a small employer as defined in ORS 743B.005.
 
-(1) of this section must be consistent with corresponding federal requirements for the Small Business Health Options Program as defined in ORS 741.300. [2015 c.515 §3a] Note: 743B.020 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743B or any series therein. See Preface to Oregon Revised Statutes for further explanation. MARKETING REQUIREMENTS 
+(2) The method adopted by the department under subsection (1) of this section must be consistent with corresponding federal requirements for the Small Business Health Options Program as defined in ORS 741.300. [2015 c.515 §3a]
+
+Note: 743B.020 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743B or any series therein. See Preface to Oregon Revised Statutes for further explanation.
+
+MARKETING REQUIREMENTS
 
 ## Provenance & change history
 

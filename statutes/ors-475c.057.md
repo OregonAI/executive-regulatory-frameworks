@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475C.057 — Lawful production, delivery and possession of marijuana items. 
 
 ## Full text
 
-475C.057 Lawful production, delivery and possession of marijuana items. Licensees and licensee representatives may produce, deliver and possess marijuana items subject to the provisions of ORS 475C.005 to 475C.525 and rules adopted under ORS 475C.005 to 475C.525. The production, delivery or possession of marijuana items by a licensee or a licensee representative in compliance with ORS 475C.005 to 475C.525 and rules adopted under ORS 475C.005 to 475C.525 does not constitute a criminal or civil offense under the laws of this state. [Formerly 475B.065] 
+475C.057 Lawful production, delivery and possession of marijuana items. Licensees and licensee representatives may produce, deliver and possess marijuana items subject to the provisions of ORS 475C.005 to 475C.525 and rules adopted under ORS 475C.005 to 475C.525. The production, delivery or possession of marijuana items by a licensee or a licensee representative in compliance with ORS 475C.005 to 475C.525 and rules adopted under ORS 475C.005 to 475C.525 does not constitute a criminal or civil offense under the laws of this state. [Formerly 475B.065]
 
 ## Provenance & change history
 

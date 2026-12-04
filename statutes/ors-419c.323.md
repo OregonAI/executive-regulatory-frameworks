@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 419C.323 — Proceeding when summoned party not before court. Chapter 419C (
 
 ## Full text
 
-419C.323 Proceeding when summoned party not before court.
+419C.323 Proceeding when summoned party not before court. (1) If the youth is before the court, the court has jurisdiction to proceed with the case notwithstanding the failure to serve summons upon any person required to be served by ORS 419C.306.
 
-(1) If the youth is before the court, the court has jurisdiction to proceed with the case notwithstanding the failure to serve summons upon any person required to be served by ORS 419C.306.
+(2) Notwithstanding subsection (1) of this section, if it appears to the court that a parent or guardian required to be served by ORS 419C.306 was not served as provided in ORS 419C.309, 419C.312 and 419C.315, or was served on such short notice that the parent or guardian did not have a reasonable opportunity to appear at the time fixed, the court shall, upon petition by the parent or guardian, reopen the case for full consideration. [1993 c.33 §210; 2021 c.597 §74]
 
-(2) Notwithstanding subsection
-
-(1) of this section, if it appears to the court that a parent or guardian required to be served by ORS 419C.306 was not served as provided in ORS 419C.309, 419C.312 and 419C.315, or was served on such short notice that the parent or guardian did not have a reasonable opportunity to appear at the time fixed, the court shall, upon petition by the parent or guardian, reopen the case for full consideration. [1993 c.33 §210; 2021 c.597 §74] WAIVER 
+WAIVER
 
 ## Provenance & change history
 

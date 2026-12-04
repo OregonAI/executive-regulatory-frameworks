@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,19 @@ ORS 93.965 — URPTDA 11. Revocation by instrument; revocation by act. Chapter 9
 
 ## Full text
 
-93.965 URPTDA 11. Revocation by instrument; revocation by act.
+93.965 URPTDA 11. Revocation by instrument; revocation by act. (1) An instrument is effective to revoke a recorded transfer on death deed, or any part of it, only if the instrument:
 
-(1) An instrument is effective to revoke a recorded transfer on death deed, or any part of it, only if the instrument: (a) Is acknowledged by the transferor after the transferor acknowledges the deed to be revoked; (b) Is recorded before the transferor’s death in the deed records of the county in which the property is located; and (c) Is one of the following: (A) A transfer on death deed that revokes the deed, or part of the deed, expressly or by inconsistency; (B) An instrument of revocation that expressly revokes the deed, or part of the deed; or (C) An inter vivos deed that transfers an interest in property that is the subject of a transfer on death deed to the extent of the interest in property transferred by the inter vivos deed.
+(a) Is acknowledged by the transferor after the transferor acknowledges the deed to be revoked;
+
+(b) Is recorded before the transferor’s death in the deed records of the county in which the property is located; and
+
+(c) Is one of the following:
+
+(A) A transfer on death deed that revokes the deed, or part of the deed, expressly or by inconsistency;
+
+(B) An instrument of revocation that expressly revokes the deed, or part of the deed; or
+
+(C) An inter vivos deed that transfers an interest in property that is the subject of a transfer on death deed to the extent of the interest in property transferred by the inter vivos deed.
 
 (2) If authority is expressly granted by the transfer on death deed, a designated agent of the transferor may revoke the transfer on death deed as provided in this section.
 
@@ -58,7 +68,9 @@ ORS 93.965 — URPTDA 11. Revocation by instrument; revocation by act. Chapter 9
 
 (4) After a transfer on death deed is recorded, the deed may not be revoked by a revocatory act on the deed.
 
-(5) This section does not limit the effect of an inter vivos transfer of the property. [2011 c.212 §11] Note: See note under 93.948. 
+(5) This section does not limit the effect of an inter vivos transfer of the property. [2011 c.212 §11]
+
+Note: See note under 93.948.
 
 ## Provenance & change history
 

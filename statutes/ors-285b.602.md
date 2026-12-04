@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,9 @@ ORS 285B.602 — Rules. Chapter 285B (Chapter 285B), 2025 Edition.
 
 (2) Implement the duties of the department under ORS 285B.600 to 285B.620; and
 
-(3) Carry out the purposes of ORS 285B.600 to 285B.620. [2011 c.549 §2] Note: See note under 285B.600. 
+(3) Carry out the purposes of ORS 285B.600 to 285B.620. [2011 c.549 §2]
+
+Note: See note under 285B.600.
 
 ## Provenance & change history
 

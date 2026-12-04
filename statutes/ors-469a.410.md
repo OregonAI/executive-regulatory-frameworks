@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 469A.410 — Clean energy targets; reduction of greenhouse gas emissions. Ch
 
 ## Full text
 
-469A.410 Clean energy targets; reduction of greenhouse gas emissions.
+469A.410 Clean energy targets; reduction of greenhouse gas emissions. (1) A retail electricity provider shall reduce greenhouse gas emissions, measured for an electric company as greenhouse gas emissions reported under ORS 468A.280, and measured for an electricity service supplier as greenhouse gas emissions per megawatt-hour as reported under ORS 468A.280, to the extent compliance is consistent with ORS 469A.400 to 469A.475, by the following targets:
 
-(1) A retail electricity provider shall reduce greenhouse gas emissions, measured for an electric company as greenhouse gas emissions reported under ORS 468A.280, and measured for an electricity service supplier as greenhouse gas emissions per megawatt-hour as reported under ORS 468A.280, to the extent compliance is consistent with ORS 469A.400 to 469A.475, by the following targets: (a) By 2030, 80 percent below baseline emissions level. (b) By 2035, 90 percent below baseline emissions level. (c) By 2040, and for every subsequent year, 100 percent below baseline emissions level.
+(a) By 2030, 80 percent below baseline emissions level.
 
-(2) Nothing in ORS 469A.400 to 469A.475 may be construed as establishing a standard that requires a retail electricity provider to track electricity to end use retail customers. [2021 c.508 §3] 
+(b) By 2035, 90 percent below baseline emissions level.
+
+(c) By 2040, and for every subsequent year, 100 percent below baseline emissions level.
+
+(2) Nothing in ORS 469A.400 to 469A.475 may be construed as establishing a standard that requires a retail electricity provider to track electricity to end use retail customers. [2021 c.508 §3]
 
 ## Provenance & change history
 

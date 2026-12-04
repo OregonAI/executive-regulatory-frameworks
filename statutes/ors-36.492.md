@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 36.492 — Place of arbitration. Chapter 36 (Mediation and Arbitration), 202
 
 ## Full text
 
-36.492 Place of arbitration.
+36.492 Place of arbitration. (1) The parties are free to agree on the place of arbitration. If the parties do not agree, the place of arbitration shall be determined by the arbitral tribunal or, if any members of the arbitral tribunal are not yet appointed and are to be appointed by the circuit court as pursuant to ORS 36.474 (4), by the Chief Justice, taking into account the circumstances of the case, including the convenience of the parties.
 
-(1) The parties are free to agree on the place of arbitration. If the parties do not agree, the place of arbitration shall be determined by the arbitral tribunal or, if any members of the arbitral tribunal are not yet appointed and are to be appointed by the circuit court as pursuant to ORS 36.474 (4), by the Chief Justice, taking into account the circumstances of the case, including the convenience of the parties.
-
-(2) Notwithstanding the provisions of subsection
-
-(1) of this section, unless otherwise agreed by the parties, the arbitral tribunal may meet at any place it considers appropriate for consultation among its members, for hearing witnesses, experts or the parties, or for the inspection of documents, goods or other property. [1991 c.405 §23] 
+(2) Notwithstanding the provisions of subsection (1) of this section, unless otherwise agreed by the parties, the arbitral tribunal may meet at any place it considers appropriate for consultation among its members, for hearing witnesses, experts or the parties, or for the inspection of documents, goods or other property. [1991 c.405 §23]
 
 ## Provenance & change history
 

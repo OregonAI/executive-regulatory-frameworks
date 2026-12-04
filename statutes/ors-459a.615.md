@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 459A.615 — Programs to use compost and sewage sludge. Chapter 459A (Chapte
 
 ## Full text
 
-459A.615 Programs to use compost and sewage sludge. The State Forestry Department, the State Parks and Recreation Department, the Department of Transportation and the Oregon Department of Administrative Services shall initiate programs that use compost or sewage sludge in place of, or to supplement, soil amendments, ground cover materials, mulching materials or other similar products for which compost can be used as an effective substitute. [1991 c.385 §23; 1993 c.560 §93] 
+459A.615 Programs to use compost and sewage sludge. The State Forestry Department, the State Parks and Recreation Department, the Department of Transportation and the Oregon Department of Administrative Services shall initiate programs that use compost or sewage sludge in place of, or to supplement, soil amendments, ground cover materials, mulching materials or other similar products for which compost can be used as an effective substitute. [1991 c.385 §23; 1993 c.560 §93]
 
 ## Provenance & change history
 

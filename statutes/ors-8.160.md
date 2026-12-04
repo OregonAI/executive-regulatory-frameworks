@@ -23,7 +23,7 @@ enacted: 1953
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 8.160 — Administrator and staff not to engage in private practice of law. 
 
 ## Full text
 
-8.160 Administrator and staff not to engage in private practice of law. The State Court Administrator and employees of the administrator shall not engage in the private practice of law. [Amended by 1953 c.382 §4; 1971 c.193 §6; 1981 s.s. c.1 §18] 
+8.160 Administrator and staff not to engage in private practice of law. The State Court Administrator and employees of the administrator shall not engage in the private practice of law. [Amended by 1953 c.382 §4; 1971 c.193 §6; 1981 s.s. c.1 §18]
 
 ## Provenance & change history
 

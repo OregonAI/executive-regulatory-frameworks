@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 646A.025 — Action by Attorney General to impose civil penalty or obtain in
 
 ## Full text
 
-646A.025 Action by Attorney General to impose civil penalty or obtain injunction.
+646A.025 Action by Attorney General to impose civil penalty or obtain injunction. (1) The Attorney General may bring a civil action in the name of the state in any court of appropriate jurisdiction to:
 
-(1) The Attorney General may bring a civil action in the name of the state in any court of appropriate jurisdiction to: (a) Impose a civil penalty under ORS 646A.028 for violations of ORS 646A.009; or (b) Obtain an injunction to restrain violations of ORS 646A.009.
+(a) Impose a civil penalty under ORS 646A.028 for violations of ORS 646A.009; or
 
-(2) Civil penalties recovered under this section shall be deposited in the Department of Justice Protection and Education Revolving Account created under ORS 180.095. [2023 c.536 §6] 
+(b) Obtain an injunction to restrain violations of ORS 646A.009.
+
+(2) Civil penalties recovered under this section shall be deposited in the Department of Justice Protection and Education Revolving Account created under ORS 180.095. [2023 c.536 §6]
 
 ## Provenance & change history
 

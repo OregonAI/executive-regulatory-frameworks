@@ -23,7 +23,7 @@ enacted: 1971
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 46.415 — Circuit judges to sit in department; procedure. Chapter 46 (Small
 
 ## Full text
 
-46.415 Circuit judges to sit in department; procedure.
-
-(1) The judges of a circuit court shall sit as judges of the small claims department.
+46.415 Circuit judges to sit in department; procedure. (1) The judges of a circuit court shall sit as judges of the small claims department.
 
 (2) No formal pleadings other than the claim shall be necessary.
 
@@ -62,7 +60,11 @@ ORS 46.415 — Circuit judges to sit in department; procedure. Chapter 46 (Small
 
 (6) Assigned claims may be prosecuted by an assignee in small claims department to the same extent they may be prosecuted in any other state court.
 
-(7) When spouses are both parties to a case, one spouse may appear on behalf of both spouses in mediation or litigation in the small claims department: (a) With the written consent of the other spouse; or (b) If the appearing spouse declares under penalty of perjury that the other spouse consents. [1971 c.760 §3; 1973 c.484 §6; 1981 s.s. c.1 §22; 1987 c.811 §1; 1993 c.282 §2; 1995 c.658 §44; 1997 c.808 §§6,7; 2015 c.7 §3; 2017 c.268 §1] 
+(7) When spouses are both parties to a case, one spouse may appear on behalf of both spouses in mediation or litigation in the small claims department:
+
+(a) With the written consent of the other spouse; or
+
+(b) If the appearing spouse declares under penalty of perjury that the other spouse consents. [1971 c.760 §3; 1973 c.484 §6; 1981 s.s. c.1 §22; 1987 c.811 §1; 1993 c.282 §2; 1995 c.658 §44; 1997 c.808 §§6,7; 2015 c.7 §3; 2017 c.268 §1]
 
 ## Provenance & change history
 

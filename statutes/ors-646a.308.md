@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 646A.308 — Civil action for supplier’s failure to pay; venue. Chapter 64
 
 ## Full text
 
-646A.308 Civil action for supplier’s failure to pay; venue.
+646A.308 Civil action for supplier’s failure to pay; venue. (1) If, upon the cancellation of a retailer agreement by the retailer or the supplier, the supplier fails to make payment as required by ORS 646A.304 or 646A.306, the supplier shall be liable in a civil action to be brought by the retailer or by the retailer’s spouse, heir or heirs for the payments required under ORS 646A.304 or 646A.306.
 
-(1) If, upon the cancellation of a retailer agreement by the retailer or the supplier, the supplier fails to make payment as required by ORS 646A.304 or 646A.306, the supplier shall be liable in a civil action to be brought by the retailer or by the retailer’s spouse, heir or heirs for the payments required under ORS 646A.304 or 646A.306.
-
-(2) A person who brings an action under this section must commence the action in the county in which the principal place of business of the retailer is located. [Formerly 646.445] 
+(2) A person who brings an action under this section must commence the action in the county in which the principal place of business of the retailer is located. [Formerly 646.445]
 
 ## Provenance & change history
 

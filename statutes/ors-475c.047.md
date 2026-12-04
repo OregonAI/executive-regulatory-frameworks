@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475C.047 — Term of renewed license; rules. Chapter 475C (Chapter 475C), 20
 
 ## Full text
 
-475C.047 Term of renewed license; rules. The Oregon Liquor and Cannabis Commission may adopt rules to establish a term for a license issued under ORS 475C.065, 475C.085, 475C.093, 475C.097 or 475C.548 that is up to five years if the commission finds that adoption of such a rule is consistent with public safety and the objectives of the licensing requirements. The rules adopted under this section may apply only to the renewal of a license. [2025 c.285 §3] 
+475C.047 Term of renewed license; rules. The Oregon Liquor and Cannabis Commission may adopt rules to establish a term for a license issued under ORS 475C.065, 475C.085, 475C.093, 475C.097 or 475C.548 that is up to five years if the commission finds that adoption of such a rule is consistent with public safety and the objectives of the licensing requirements. The rules adopted under this section may apply only to the renewal of a license. [2025 c.285 §3]
 
 ## Provenance & change history
 

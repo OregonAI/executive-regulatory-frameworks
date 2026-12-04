@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 36.234 — Parties to mediation. Chapter 36 (Mediation and Arbitration), 202
 
 ## Full text
 
-36.234 Parties to mediation. For the purposes of ORS 36.220 to 36.238, a person, state agency or other public body is a party to a mediation if the person or public body participates in a mediation and has a direct interest in the controversy that is the subject of the mediation. A person or public body is not a party to a mediation solely because the person or public body is conducting the mediation, is making the mediation available or is serving as an information resource at the mediation. [1997 c.670 §7] 
+36.234 Parties to mediation. For the purposes of ORS 36.220 to 36.238, a person, state agency or other public body is a party to a mediation if the person or public body participates in a mediation and has a direct interest in the controversy that is the subject of the mediation. A person or public body is not a party to a mediation solely because the person or public body is conducting the mediation, is making the mediation available or is serving as an information resource at the mediation. [1997 c.670 §7]
 
 ## Provenance & change history
 

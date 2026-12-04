@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,11 @@ ORS 646A.152 — Definitions for ORS 646A.150 to 646A.172. Chapter 646A (Chapter
 
 646A.152 Definitions for ORS 646A.150 to 646A.172. As used in ORS 646A.150 to 646A.172:
 
-(1) “Maintenance agreement” means a contract of limited duration that provides for scheduled maintenance only. (2)(a) “Obligor” means a person that is contractually obligated to the service contract holder to provide service under a service contract. (b) “Obligor” does not include a person that has a home services contractor license, as described in ORS 701.501, and offers or provides services under a home service agreement, as defined in ORS 731.164.
+(1) “Maintenance agreement” means a contract of limited duration that provides for scheduled maintenance only.
+
+(2)(a) “Obligor” means a person that is contractually obligated to the service contract holder to provide service under a service contract.
+
+(b) “Obligor” does not include a person that has a home services contractor license, as described in ORS 701.501, and offers or provides services under a home service agreement, as defined in ORS 731.164.
 
 (3) “Person” means an individual, partnership, corporation, incorporated or unincorporated association, joint stock company, reciprocal, syndicate or any similar entity or combination of entities acting in concert.
 
@@ -60,7 +64,7 @@ ORS 646A.152 — Definitions for ORS 646A.150 to 646A.172. Chapter 646A (Chapter
 
 (6) “Service contract seller” means a person that markets, sells or offers to sell a service contract.
 
-(7) “Warranty” means a warranty that a person that manufactures, imports or sells property or services makes without charge, that is not negotiated or separated from the sale of the product and is incidental to the sale of the product, and that guarantees indemnity for defective parts, mechanical or electrical breakdown, labor or other remedial measures, such as repair or replacement of the property or repetition of services. [Formerly 646.265; 2013 c.527 §1] 
+(7) “Warranty” means a warranty that a person that manufactures, imports or sells property or services makes without charge, that is not negotiated or separated from the sale of the product and is incidental to the sale of the product, and that guarantees indemnity for defective parts, mechanical or electrical breakdown, labor or other remedial measures, such as repair or replacement of the property or repetition of services. [Formerly 646.265; 2013 c.527 §1]
 
 ## Provenance & change history
 

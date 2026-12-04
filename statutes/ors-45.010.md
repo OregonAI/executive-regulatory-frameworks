@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,7 +60,7 @@ ORS 45.010 — Modes of testimony. Chapter 45 (Testimony Generally), 2025 Editio
 
 (5) Examination before a grand jury by means of simultaneous television transmission under ORS 132.320.
 
-(6) Declaration under penalty of perjury, as described in ORCP 1 E, or unsworn declaration under ORS 194.800 to 194.835, if the declarant is physically outside the boundaries of the United States. [Amended by 1993 c.425 §2; 1995 c.126 §3; 2003 c.194 §2; 2013 c.218 §11; 2017 c.240 §2] 
+(6) Declaration under penalty of perjury, as described in ORCP 1 E, or unsworn declaration under ORS 194.800 to 194.835, if the declarant is physically outside the boundaries of the United States. [Amended by 1993 c.425 §2; 1995 c.126 §3; 2003 c.194 §2; 2013 c.218 §11; 2017 c.240 §2]
 
 ## Provenance & change history
 

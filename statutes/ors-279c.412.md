@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,11 @@ ORS 279C.412 — Competitive quotes for intermediate procurements. Chapter 279C 
 
 ## Full text
 
-279C.412 Competitive quotes for intermediate procurements.
-
-(1) A public improvement contract estimated by the contracting agency not to exceed $100,000 may be awarded in accordance with intermediate procurement procedures for competitive quotes established by rules adopted under ORS 279A.065. A contract awarded under this section may be amended to exceed $100,000 only in accordance with rules adopted under ORS 279A.065.
+279C.412 Competitive quotes for intermediate procurements. (1) A public improvement contract estimated by the contracting agency not to exceed $100,000 may be awarded in accordance with intermediate procurement procedures for competitive quotes established by rules adopted under ORS 279A.065. A contract awarded under this section may be amended to exceed $100,000 only in accordance with rules adopted under ORS 279A.065.
 
 (2) A procurement may not be artificially divided or fragmented so as to constitute an intermediate procurement under this section or to circumvent competitive bidding requirements under this chapter.
 
-(3) Intermediate procurements under this section need not be made through competitive bidding. However, nothing in this section may be construed as prohibiting a contracting agency from conducting a procurement that does not exceed $100,000 under competitive bidding procedures. [2003 c.794 §132; 2007 c.764 §32] 
+(3) Intermediate procurements under this section need not be made through competitive bidding. However, nothing in this section may be construed as prohibiting a contracting agency from conducting a procurement that does not exceed $100,000 under competitive bidding procedures. [2003 c.794 §132; 2007 c.764 §32]
 
 ## Provenance & change history
 

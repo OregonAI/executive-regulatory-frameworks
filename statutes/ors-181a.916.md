@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 181A.916 — Hiring unlicensed private security entity; liability for unpaid
 
 (1) Be personally and jointly and severally liable to any employee as far as the employee has not been paid wages in full for the services performed or work done for that person.
 
-(2) Be personally liable for all penalty wages that have occurred under ORS 652.150 for the wages due under this section. [2021 c.618 §11] 
+(2) Be personally liable for all penalty wages that have occurred under ORS 652.150 for the wages due under this section. [2021 c.618 §11]
 
 ## Provenance & change history
 

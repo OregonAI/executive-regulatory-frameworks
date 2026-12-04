@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,19 @@ ORS 475C.897 — Local time, place and manner regulations. Chapter 475C (Chapter
 
 ## Full text
 
-475C.897 Local time, place and manner regulations.
+475C.897 Local time, place and manner regulations. (1) For purposes of this section, “reasonable regulations” includes:
 
-(1) For purposes of this section, “reasonable regulations” includes: (a) Reasonable limitations on the hours during which the marijuana grow site of a person designated to produce marijuana by a registry identification cardholder, a marijuana processing site or a medical marijuana dispensary may operate; (b) Reasonable conditions on the manner in which the marijuana grow site of a person designated to produce marijuana by a registry identification cardholder, a marijuana processing site or a medical marijuana dispensary may transfer usable marijuana, medical cannabinoid products, cannabinoid concentrates, cannabinoid extracts, immature marijuana plants and seeds; (c) Reasonable requirements related to the public’s access to the marijuana grow site of a person designated to produce marijuana by a registry identification cardholder, a marijuana processing site or a medical marijuana dispensary; and (d) Reasonable limitations on where the marijuana grow site of a person designated to produce marijuana by a registry identification cardholder, a marijuana processing site or a medical marijuana dispensary may be located.
+(a) Reasonable limitations on the hours during which the marijuana grow site of a person designated to produce marijuana by a registry identification cardholder, a marijuana processing site or a medical marijuana dispensary may operate;
 
-(2) Notwithstanding ORS 30.935, 215.253
+(b) Reasonable conditions on the manner in which the marijuana grow site of a person designated to produce marijuana by a registry identification cardholder, a marijuana processing site or a medical marijuana dispensary may transfer usable marijuana, medical cannabinoid products, cannabinoid concentrates, cannabinoid extracts, immature marijuana plants and seeds;
 
-(1) or 633.738, the governing body of a city or county may adopt ordinances that impose reasonable regulations on the operation of marijuana grow sites of persons designated to produce marijuana by registry identification cardholders, marijuana processing sites and medical marijuana dispensaries that are located in the area subject to the jurisdiction of the city or county. [Formerly 475B.928] (Miscellaneous) 
+(c) Reasonable requirements related to the public’s access to the marijuana grow site of a person designated to produce marijuana by a registry identification cardholder, a marijuana processing site or a medical marijuana dispensary; and
+
+(d) Reasonable limitations on where the marijuana grow site of a person designated to produce marijuana by a registry identification cardholder, a marijuana processing site or a medical marijuana dispensary may be located.
+
+(2) Notwithstanding ORS 30.935, 215.253 (1) or 633.738, the governing body of a city or county may adopt ordinances that impose reasonable regulations on the operation of marijuana grow sites of persons designated to produce marijuana by registry identification cardholders, marijuana processing sites and medical marijuana dispensaries that are located in the area subject to the jurisdiction of the city or county. [Formerly 475B.928]
+
+(Miscellaneous)
 
 ## Provenance & change history
 

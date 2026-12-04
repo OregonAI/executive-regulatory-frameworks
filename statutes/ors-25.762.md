@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 25.762 — Agreement between obligor and administrator; effect of failure to
 
 ## Full text
 
-25.762 Agreement between obligor and administrator; effect of failure to contest suspension or to enter into agreement.
+25.762 Agreement between obligor and administrator; effect of failure to contest suspension or to enter into agreement. (1) If the administrator is contacted within 30 days of the date of the notice specified in ORS 25.759, the administrator and the obligor may enter into an agreement as provided for by rule of the Department of Justice. If no contest is filed or if no agreement is entered into within the time prescribed by ORS 25.750 to 25.783, or if the obligor fails to comply with the terms of an agreement previously entered into, the administrator shall advise the issuing entity to suspend the license, certificate, permit or registration forthwith.
 
-(1) If the administrator is contacted within 30 days of the date of the notice specified in ORS 25.759, the administrator and the obligor may enter into an agreement as provided for by rule of the Department of Justice. If no contest is filed or if no agreement is entered into within the time prescribed by ORS 25.750 to 25.783, or if the obligor fails to comply with the terms of an agreement previously entered into, the administrator shall advise the issuing entity to suspend the license, certificate, permit or registration forthwith.
-
-(2) After receipt of notice to suspend from the administrator, no further administrative review or contested case proceeding within or by the issuing entity is required. [1993 c.365 §6; 1995 c.620 §4; 1999 c.80 §14; 2001 c.323 §3; 2003 c.73 §45] 
+(2) After receipt of notice to suspend from the administrator, no further administrative review or contested case proceeding within or by the issuing entity is required. [1993 c.365 §6; 1995 c.620 §4; 1999 c.80 §14; 2001 c.323 §3; 2003 c.73 §45]
 
 ## Provenance & change history
 

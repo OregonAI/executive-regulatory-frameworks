@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 743A.064 — Prescription drugs dispensed at rural health clinics. Chapter 7
 
 ## Full text
 
-743A.064 Prescription drugs dispensed at rural health clinics.
+743A.064 Prescription drugs dispensed at rural health clinics. (1) All health insurance policies that provide a prescription drug benefit, except those policies in which coverage is limited to expenses from accidents or specific diseases that are unrelated to the coverage required by this subsection, must include coverage for prescription drugs dispensed by a licensed practitioner at a rural health clinic for an urgent medical condition if there is not a pharmacy within 15 miles of the clinic or if the prescription is dispensed for a patient outside of the normal business hours of any pharmacy within 15 miles of the clinic.
 
-(1) All health insurance policies that provide a prescription drug benefit, except those policies in which coverage is limited to expenses from accidents or specific diseases that are unrelated to the coverage required by this subsection, must include coverage for prescription drugs dispensed by a licensed practitioner at a rural health clinic for an urgent medical condition if there is not a pharmacy within 15 miles of the clinic or if the prescription is dispensed for a patient outside of the normal business hours of any pharmacy within 15 miles of the clinic.
+(2) The coverage required by subsection (1) of this section is subject to the terms and conditions of the prescription drug benefit provided under the policy.
 
-(2) The coverage required by subsection
+(3) As used in this section, “urgent medical condition” means a medical condition that arises suddenly, is not life-threatening and requires prompt treatment to avoid the development of more serious medical problems. [Formerly 743.793]
 
-(1) of this section is subject to the terms and conditions of the prescription drug benefit provided under the policy.
-
-(3) As used in this section, “urgent medical condition” means a medical condition that arises suddenly, is not life-threatening and requires prompt treatment to avoid the development of more serious medical problems. [Formerly 743.793] Note: See 743A.001. 
+Note: See 743A.001.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 70.325 — When dissolution occurs. Chapter 70 (Limited Partnerships), 2025 
 
 (4) An event of withdrawal of a general partner unless at the time there is at least one other general partner and the written provisions of the partnership agreement permit the business of the limited partnership to be carried on by the remaining general partner and that partner does so. However, a limited partnership is not dissolved under this subsection and is not required to be wound up by reason of any event of withdrawal if, not later than the 90th day after the withdrawal, all partners agree in writing to continue the business of the limited partnership and to the appointment of one or more additional general partners if necessary or desired.
 
-(5) Entry of a judgment or judicial order of involuntary dissolution under ORS 70.330. [1985 c.677 §45; 1987 c.543 §27] 
+(5) Entry of a judgment or judicial order of involuntary dissolution under ORS 70.330. [1985 c.677 §45; 1987 c.543 §27]
 
 ## Provenance & change history
 

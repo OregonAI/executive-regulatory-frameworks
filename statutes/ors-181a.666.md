@@ -23,7 +23,7 @@ enacted: 2020
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 181A.666 — Findings. Chapter 181A (State Police; Public Safety Standards a
 
 (1) It is in the public interest to have trust and transparency in the hiring of law enforcement officers.
 
-(2) It is in the public interest to ensure that information relating to allegations of misconduct are not shielded in the employment process, while ensuring due process and a fair chance for police officers accused of misconduct in order to promote the hiring of individuals who represent the highest values of policing. [2020 s.s.1 c.7 §2] 
+(2) It is in the public interest to ensure that information relating to allegations of misconduct are not shielded in the employment process, while ensuring due process and a fair chance for police officers accused of misconduct in order to promote the hiring of individuals who represent the highest values of policing. [2020 s.s.1 c.7 §2]
 
 ## Provenance & change history
 

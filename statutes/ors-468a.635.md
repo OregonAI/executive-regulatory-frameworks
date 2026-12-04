@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,11 +50,27 @@ ORS 468A.635 — Restrictions on sale, installation and repairing of items conta
 
 ## Full text
 
-468A.635 Restrictions on sale, installation and repairing of items containing chlorofluorocarbons and halon; rules.
+468A.635 Restrictions on sale, installation and repairing of items containing chlorofluorocarbons and halon; rules. (1) After July 1, 1990, no person shall sell at wholesale, and after January 1, 1991, no person shall sell any of the following:
 
-(1) After July 1, 1990, no person shall sell at wholesale, and after January 1, 1991, no person shall sell any of the following: (a) Chlorofluorocarbon coolant for motor vehicles in containers with a total weight of less than 15 pounds. (b) Handheld halon fire extinguishers for residential use. (c) Party streamers and noisemakers that contain chlorofluorocarbons. (d) Electronic equipment cleaners, photographic equipment cleaners and disposable containers of chilling agents that contain chlorofluorocarbons and that are used for noncommercial or nonmedical purposes. (e) Food containers or other food packaging that is made of polystyrene foam that contains chlorofluorocarbons. (2)(a) One year after the Environmental Quality Commission determines that equipment for the recovery and recycling of chlorofluorocarbons used in automobile air conditioners is affordable and available, no person shall engage in the business of installing, servicing, repairing, disposing of or otherwise treating automobile air conditioners without recovering and recycling chlorofluorocarbons with approved recovery and recycling equipment. (b) Until one year after the operative date of paragraph (a) of this subsection, the provisions of paragraph (a) of this subsection shall not apply to: (A) Any automobile repair shop that has fewer than four employees; or (B) Any automobile repair shop that has fewer than three covered bays.
+(a) Chlorofluorocarbon coolant for motor vehicles in containers with a total weight of less than 15 pounds.
 
-(3) The Environmental Quality Commission shall establish by rule standards for approved equipment for use in recovering and recycling chlorofluorocarbons in automobile air conditioners. [Formerly 468.616] 
+(b) Handheld halon fire extinguishers for residential use.
+
+(c) Party streamers and noisemakers that contain chlorofluorocarbons.
+
+(d) Electronic equipment cleaners, photographic equipment cleaners and disposable containers of chilling agents that contain chlorofluorocarbons and that are used for noncommercial or nonmedical purposes.
+
+(e) Food containers or other food packaging that is made of polystyrene foam that contains chlorofluorocarbons.
+
+(2)(a) One year after the Environmental Quality Commission determines that equipment for the recovery and recycling of chlorofluorocarbons used in automobile air conditioners is affordable and available, no person shall engage in the business of installing, servicing, repairing, disposing of or otherwise treating automobile air conditioners without recovering and recycling chlorofluorocarbons with approved recovery and recycling equipment.
+
+(b) Until one year after the operative date of paragraph (a) of this subsection, the provisions of paragraph (a) of this subsection shall not apply to:
+
+(A) Any automobile repair shop that has fewer than four employees; or
+
+(B) Any automobile repair shop that has fewer than three covered bays.
+
+(3) The Environmental Quality Commission shall establish by rule standards for approved equipment for use in recovering and recycling chlorofluorocarbons in automobile air conditioners. [Formerly 468.616]
 
 ## Provenance & change history
 

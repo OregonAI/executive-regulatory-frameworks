@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,19 +56,51 @@ ORS 67.220 — Events causing partner’s dissociation. Chapter 67 (Partnerships
 
 (3) The partner’s expulsion pursuant to the partnership agreement;
 
-(4) The partner’s expulsion by the unanimous vote of the other partners if: (a) It is unlawful to carry on the partnership business with that partner; (b) There has been a transfer of all or substantially all of that partner’s transferable interest in the partnership, other than a transfer for security purposes that has not been foreclosed or a court order charging the partner’s interest that has not been foreclosed; (c) Within 90 days after the partnership notifies a corporation that is a partner that it will be expelled because it has filed articles of dissolution or the equivalent, has been administratively dissolved or has had its right to conduct business suspended by the jurisdiction of its incorporation, there is no revocation of the articles of dissolution or the administrative dissolution or no reinstatement of its right to conduct business; (d) Within 90 days after the partnership notifies a limited liability company that is a partner that it will be expelled because it has filed articles of dissolution or the equivalent, has been administratively dissolved or has had its right to conduct business suspended by the jurisdiction of its organization, there is no revocation of the articles of dissolution or the administrative dissolution or no reinstatement of its right to conduct business; (e) Within 90 days after the partnership notifies a limited partnership that is a partner that it will be expelled because it has filed a certificate of cancellation or the equivalent, has been administratively inactivated or has had its right to conduct business suspended by the jurisdiction of its organization, there is no revocation of the certificate of cancellation or the administrative inactivation or no reinstatement of its right to conduct business; or (f) A partnership that is a partner has been dissolved and its business is being wound up;
+(4) The partner’s expulsion by the unanimous vote of the other partners if:
 
-(5) On application by the partnership or another partner, the partner’s expulsion by judicial determination because: (a) The partner engaged in wrongful conduct that adversely and materially affected the partnership business; (b) The partner willfully or persistently committed a material breach of the partnership agreement or of a duty owed to the partnership or the other partners under ORS 67.155; or (c) The partner engaged in conduct relating to the partnership business which makes it not reasonably practicable to carry on the business in partnership with the partner;
+(a) It is unlawful to carry on the partnership business with that partner;
 
-(6) The partner is: (a) Becoming a debtor in bankruptcy; (b) Executing an assignment for the benefit of creditors; (c) Seeking, consenting to or acquiescing in the appointment of a trustee, receiver or liquidator of that partner or of all or substantially all of that partner’s property; or (d) Failing, within 90 days after the appointment, to have vacated or stayed the appointment of a trustee, receiver or liquidator of the partner or of all or substantially all of the partner’s property obtained without the partner’s consent or acquiescence, or failing within 90 days after the expiration of a stay to have the appointment vacated;
+(b) There has been a transfer of all or substantially all of that partner’s transferable interest in the partnership, other than a transfer for security purposes that has not been foreclosed or a court order charging the partner’s interest that has not been foreclosed;
 
-(7) In the case of a partner who is an individual: (a) The partner’s death; (b) The appointment of a guardian or general conservator for the partner; or (c) A judicial determination that the partner has otherwise become incapable of performing the partner’s duties under the partnership agreement;
+(c) Within 90 days after the partnership notifies a corporation that is a partner that it will be expelled because it has filed articles of dissolution or the equivalent, has been administratively dissolved or has had its right to conduct business suspended by the jurisdiction of its incorporation, there is no revocation of the articles of dissolution or the administrative dissolution or no reinstatement of its right to conduct business;
+
+(d) Within 90 days after the partnership notifies a limited liability company that is a partner that it will be expelled because it has filed articles of dissolution or the equivalent, has been administratively dissolved or has had its right to conduct business suspended by the jurisdiction of its organization, there is no revocation of the articles of dissolution or the administrative dissolution or no reinstatement of its right to conduct business;
+
+(e) Within 90 days after the partnership notifies a limited partnership that is a partner that it will be expelled because it has filed a certificate of cancellation or the equivalent, has been administratively inactivated or has had its right to conduct business suspended by the jurisdiction of its organization, there is no revocation of the certificate of cancellation or the administrative inactivation or no reinstatement of its right to conduct business; or
+
+(f) A partnership that is a partner has been dissolved and its business is being wound up;
+
+(5) On application by the partnership or another partner, the partner’s expulsion by judicial determination because:
+
+(a) The partner engaged in wrongful conduct that adversely and materially affected the partnership business;
+
+(b) The partner willfully or persistently committed a material breach of the partnership agreement or of a duty owed to the partnership or the other partners under ORS 67.155; or
+
+(c) The partner engaged in conduct relating to the partnership business which makes it not reasonably practicable to carry on the business in partnership with the partner;
+
+(6) The partner is:
+
+(a) Becoming a debtor in bankruptcy;
+
+(b) Executing an assignment for the benefit of creditors;
+
+(c) Seeking, consenting to or acquiescing in the appointment of a trustee, receiver or liquidator of that partner or of all or substantially all of that partner’s property; or
+
+(d) Failing, within 90 days after the appointment, to have vacated or stayed the appointment of a trustee, receiver or liquidator of the partner or of all or substantially all of the partner’s property obtained without the partner’s consent or acquiescence, or failing within 90 days after the expiration of a stay to have the appointment vacated;
+
+(7) In the case of a partner who is an individual:
+
+(a) The partner’s death;
+
+(b) The appointment of a guardian or general conservator for the partner; or
+
+(c) A judicial determination that the partner has otherwise become incapable of performing the partner’s duties under the partnership agreement;
 
 (8) In the case of a partner that is a trust or is acting as a partner by virtue of being a trustee of a trust, distribution of the trust’s entire transferable interest in the partnership, but not merely by reason of the substitution of a successor trustee;
 
 (9) In the case of a partner that is an estate or is acting as a partner by virtue of being a personal representative of an estate, distribution of the estate’s entire transferable interest in the partnership, but not merely by reason of the substitution of a successor personal representative; or
 
-(10) Termination of the existence of a partner who is not an individual, partnership, limited partnership, limited liability company, corporation, trust or estate. [1997 c.775 §27] 
+(10) Termination of the existence of a partner who is not an individual, partnership, limited partnership, limited liability company, corporation, trust or estate. [1997 c.775 §27]
 
 ## Provenance & change history
 

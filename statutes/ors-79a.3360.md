@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,31 +48,21 @@ ORS 79A.3360 — UCC 9-336. Commingled goods. Chapter 79A (Secured Transactions)
 
 ## Full text
 
-79A.3360 UCC 9-336. Commingled goods.
-
-(1) As used in this section, “commingled goods” means goods that are physically united with other goods in such a manner that their identity is lost in a product or mass.
+79A.3360 UCC 9-336. Commingled goods. (1) As used in this section, “commingled goods” means goods that are physically united with other goods in such a manner that their identity is lost in a product or mass.
 
 (2) A security interest does not exist in commingled goods as such. However, a security interest may attach to a product or mass that results when goods become commingled goods.
 
 (3) If collateral becomes commingled goods, a security interest attaches to the product or mass.
 
-(4) If a security interest in collateral is perfected before the collateral becomes commingled goods, the security interest that attaches to the product or mass under subsection
+(4) If a security interest in collateral is perfected before the collateral becomes commingled goods, the security interest that attaches to the product or mass under subsection (3) of this section is perfected.
 
-(3) of this section is perfected.
+(5) Except as otherwise provided in subsection (6) of this section, the other provisions of ORS 79A.3010 to 79A.3420 determine the priority of a security interest that attaches to the product or mass under subsection (3) of this section.
 
-(5) Except as otherwise provided in subsection
+(6) If more than one security interest attaches to the product or mass under subsection (3) of this section, the following rules determine priority:
 
-(6) of this section, the other provisions of ORS 79A.3010 to 79A.3420 determine the priority of a security interest that attaches to the product or mass under subsection
+(a) A security interest that is perfected under subsection (4) of this section has priority over a security interest that is unperfected at the time the collateral becomes commingled goods.
 
-(3) of this section.
-
-(6) If more than one security interest attaches to the product or mass under subsection
-
-(3) of this section, the following rules determine priority: (a) A security interest that is perfected under subsection
-
-(4) of this section has priority over a security interest that is unperfected at the time the collateral becomes commingled goods. (b) If more than one security interest is perfected under subsection
-
-(4) of this section, the security interests rank equally in proportion to the value of the collateral at the time it became commingled goods. [Formerly 79.0336] 
+(b) If more than one security interest is perfected under subsection (4) of this section, the security interests rank equally in proportion to the value of the collateral at the time it became commingled goods. [Formerly 79.0336]
 
 ## Provenance & change history
 

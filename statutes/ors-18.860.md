@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,23 @@ ORS 18.860 — Function of writ. Chapter 18 (Judgments), 2025 Edition.
 
 ## Full text
 
-18.860 Function of writ.
+18.860 Function of writ. (1) A writ of execution may direct a sheriff to:
 
-(1) A writ of execution may direct a sheriff to: (a) Levy on and sell real property of the judgment debtor and deliver the proceeds to the court for application against amounts owing on a money award. (b) Levy on and sell personal property of the judgment debtor in the possession of the judgment debtor, and deliver the proceeds to the court for application against amounts owing on a money award. (c) Levy on and deliver possession of specific real or personal property pursuant to the terms of the judgment. (d) Levy on and sell specific real or personal property pursuant to the terms of the judgment. (e) Levy on currency that is in the possession of the judgment debtor and deliver the currency to the court for application against amounts owing on a money award.
+(a) Levy on and sell real property of the judgment debtor and deliver the proceeds to the court for application against amounts owing on a money award.
+
+(b) Levy on and sell personal property of the judgment debtor in the possession of the judgment debtor, and deliver the proceeds to the court for application against amounts owing on a money award.
+
+(c) Levy on and deliver possession of specific real or personal property pursuant to the terms of the judgment.
+
+(d) Levy on and sell specific real or personal property pursuant to the terms of the judgment.
+
+(e) Levy on currency that is in the possession of the judgment debtor and deliver the currency to the court for application against amounts owing on a money award.
 
 (2) A single writ of execution may be issued for two or more of the purposes specified in this section.
 
 (3) A single writ of execution may be issued for two or more judgments as long as the judgments are against the same judgment debtor or debtors and are entered in the same case.
 
-(4) An identification document, such as a driver license, passport, certified copy of a record of live birth or Social Security card, is not subject to execution and a writ of execution may not direct a sheriff to levy on an identification document except for the purpose of delivering the document pursuant to the terms of a judgment under subsection (1)(c) of this section. [2005 c.542 §1; 2007 c.166 §2; 2011 c.195 §2; 2013 c.366 §50] 
+(4) An identification document, such as a driver license, passport, certified copy of a record of live birth or Social Security card, is not subject to execution and a writ of execution may not direct a sheriff to levy on an identification document except for the purpose of delivering the document pursuant to the terms of a judgment under subsection (1)(c) of this section. [2005 c.542 §1; 2007 c.166 §2; 2011 c.195 §2; 2013 c.366 §50]
 
 ## Provenance & change history
 

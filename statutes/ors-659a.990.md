@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 659A.990 — Penalties. Chapter 659A (Chapter 659A), 2025 Edition.
 
 ## Full text
 
-659A.990 Penalties. Violation of ORS 659A.810 is a Class A misdemeanor. [2001 c.621 §66; 2011 c.597 §274] 
+659A.990 Penalties. Violation of ORS 659A.810 is a Class A misdemeanor. [2001 c.621 §66; 2011 c.597 §274]
 
 ## Provenance & change history
 

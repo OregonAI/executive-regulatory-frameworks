@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 97.590 — Transfer of plot or right of interment. Chapter 97 (Rights and Du
 
 ## Full text
 
-97.590 Transfer of plot or right of interment. No transfer of any plot, heretofore or hereafter made, or any right of interment is complete or effective until recorded on the books of the cemetery authority. 
+97.590 Transfer of plot or right of interment. No transfer of any plot, heretofore or hereafter made, or any right of interment is complete or effective until recorded on the books of the cemetery authority.
 
 ## Provenance & change history
 

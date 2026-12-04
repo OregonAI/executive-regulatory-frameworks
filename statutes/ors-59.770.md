@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 59.770 — Manipulating market by pretended sales. Chapter 59 (Securities Re
 
 ## Full text
 
-59.770 Manipulating market by pretended sales. No person shall inflate, depress or cause fluctuations in, or attempt to inflate, depress or cause fluctuations in, or combine or conspire with any other person to inflate, depress or cause fluctuations in, the market prices of stocks or bonds, or of an issue or any part of an issue of such stocks or bonds, by means of pretended purchases and sales, or by any other fictitious transactions or devices, for or on account of any person, whereby either in whole or in part a simultaneous change of ownership of or interest in such stocks or bonds or of such issue or part of an issue thereof, is not effected. A pretended purchase or sale of any stocks or bonds whereby, in whole or in part, no simultaneous change of ownership or interest therein is effected, is prima facie evidence of the violation of this section by the person taking part in the pretended purchase or sale. 
+59.770 Manipulating market by pretended sales. No person shall inflate, depress or cause fluctuations in, or attempt to inflate, depress or cause fluctuations in, or combine or conspire with any other person to inflate, depress or cause fluctuations in, the market prices of stocks or bonds, or of an issue or any part of an issue of such stocks or bonds, by means of pretended purchases and sales, or by any other fictitious transactions or devices, for or on account of any person, whereby either in whole or in part a simultaneous change of ownership of or interest in such stocks or bonds or of such issue or part of an issue thereof, is not effected. A pretended purchase or sale of any stocks or bonds whereby, in whole or in part, no simultaneous change of ownership or interest therein is effected, is prima facie evidence of the violation of this section by the person taking part in the pretended purchase or sale.
 
 ## Provenance & change history
 

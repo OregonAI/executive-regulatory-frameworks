@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,7 +53,19 @@ ORS 459A.100 — Definitions for ORS 459A.100 to 459A.120. Chapter 459A (Chapter
 
 (1) “Domestic solid waste” includes but is not limited to residential, commercial and institutional wastes generated within this state.
 
-(2) “Domestic solid waste” does not include: (a) Sewage sludge or septic tank and cesspool pumpings; (b) Building demolition or construction wastes and land clearing debris, if delivered to a disposal site that is limited to those purposes; (c) Source separated recyclable material, or material recovered at the disposal site; (d) Waste going to an industrial waste facility; (e) Waste received at an ash monofill from an energy recovery facility; or (f) Other material excluded by the Environmental Quality Commission in order to support the policies of ORS 459.015. [Formerly 459.292; 1993 c.560 §85] 
+(2) “Domestic solid waste” does not include:
+
+(a) Sewage sludge or septic tank and cesspool pumpings;
+
+(b) Building demolition or construction wastes and land clearing debris, if delivered to a disposal site that is limited to those purposes;
+
+(c) Source separated recyclable material, or material recovered at the disposal site;
+
+(d) Waste going to an industrial waste facility;
+
+(e) Waste received at an ash monofill from an energy recovery facility; or
+
+(f) Other material excluded by the Environmental Quality Commission in order to support the policies of ORS 459.015. [Formerly 459.292; 1993 c.560 §85]
 
 ## Provenance & change history
 

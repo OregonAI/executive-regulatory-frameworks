@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 65.741 — Procedure for and effect of administrative revocation. Chapter 65
 
 ## Full text
 
-65.741 Procedure for and effect of administrative revocation.
-
-(1) If the Secretary of State determines that one or more grounds exist under ORS 65.737 for revocation of authority of a foreign corporation to transact business in this state, the Secretary of State shall give the foreign corporation written notice of that determination.
+65.741 Procedure for and effect of administrative revocation. (1) If the Secretary of State determines that one or more grounds exist under ORS 65.737 for revocation of authority of a foreign corporation to transact business in this state, the Secretary of State shall give the foreign corporation written notice of that determination.
 
 (2) If the foreign corporation does not correct each ground for revocation or demonstrate to the reasonable satisfaction of the Secretary of State, within 45 days after notice is given, that each ground for revocation determined by the Secretary of State does not exist, the Secretary of State shall administratively revoke the foreign corporation’s authority, and in the case of a foreign corporation that would have been a public benefit corporation had it been incorporated in this state, shall notify the Attorney General in writing.
 
@@ -58,7 +56,7 @@ ORS 65.741 — Procedure for and effect of administrative revocation. Chapter 65
 
 (4) The Secretary of State’s revocation of a foreign corporation’s authority to transact business in this state appoints the Secretary of State the foreign corporation’s agent for service of process in any proceeding based on a cause of action which arose during the time the foreign corporation was authorized to transact business in this state.
 
-(5) Revocation of a foreign corporation’s authority to transact business in this state terminates the authority of the registered agent of the corporation. [1989 c.1010 §159; 1991 c.231 §12; 1993 c.190 §9] 
+(5) Revocation of a foreign corporation’s authority to transact business in this state terminates the authority of the registered agent of the corporation. [1989 c.1010 §159; 1991 c.231 §12; 1993 c.190 §9]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 33.155 — Applicability. Chapter 33 (Special Proceedings and Procedures), 2
 
 ## Full text
 
-33.155 Applicability. ORS 33.015 to 33.145 apply to every court and judicial officer of this state, including municipal, county and justice courts. Rules adopted by the Supreme Court apply to those courts, but the application of such rules to municipal, county and justice courts does not confer any supervisory or administrative authority on the Supreme Court or the State Court Administrator with respect to those courts. [1991 c.724 §14] 
+33.155 Applicability. ORS 33.015 to 33.145 apply to every court and judicial officer of this state, including municipal, county and justice courts. Rules adopted by the Supreme Court apply to those courts, but the application of such rules to municipal, county and justice courts does not confer any supervisory or administrative authority on the Supreme Court or the State Court Administrator with respect to those courts. [1991 c.724 §14]
 
 ## Provenance & change history
 

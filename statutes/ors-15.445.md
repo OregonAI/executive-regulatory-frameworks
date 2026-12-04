@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,11 @@ ORS 15.445 — General and residual approach. Chapter 15 (Choice of Laws), 2025 
 
 (2) Identifying the policies embodied in the laws of these states on the disputed issues; and
 
-(3) Evaluating the relative strength and pertinence of these policies with due regard to: (a) The policies of encouraging responsible conduct, deterring injurious conduct and providing adequate remedies for the conduct; and (b) The needs and policies of the interstate and international systems, including the policy of minimizing adverse effects on strongly held policies of other states. [Formerly 31.878] 
+(3) Evaluating the relative strength and pertinence of these policies with due regard to:
+
+(a) The policies of encouraging responsible conduct, deterring injurious conduct and providing adequate remedies for the conduct; and
+
+(b) The needs and policies of the interstate and international systems, including the policy of minimizing adverse effects on strongly held policies of other states. [Formerly 31.878]
 
 ## Provenance & change history
 

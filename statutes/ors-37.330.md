@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,27 @@ ORS 37.330 — Initial notice to creditors and other interested persons. Chapter
 
 ## Full text
 
-37.330 Initial notice to creditors and other interested persons.
+37.330 Initial notice to creditors and other interested persons. (1) A receiver shall, within 30 days after the receiver’s appointment, provide notice of the receivership to all known creditors of the owner and any other known interested persons that includes:
 
-(1) A receiver shall, within 30 days after the receiver’s appointment, provide notice of the receivership to all known creditors of the owner and any other known interested persons that includes: (a) The date of appointment of the receiver; (b) The name of the court and the case number of the receivership; (c) The deadline for the submission of claims by creditors, if known; (d) The name and address of the owner; (e) The name and address of the receiver and receiver’s attorney, if any; (f) A procedure for notifying the receiver if the recipient is represented by an attorney; (g) A procedure for being placed on the special notice list; and (h) A statement that the person may not receive notice of all further proceedings in the receivership unless the person requests to be placed on the special notice list.
+(a) The date of appointment of the receiver;
+
+(b) The name of the court and the case number of the receivership;
+
+(c) The deadline for the submission of claims by creditors, if known;
+
+(d) The name and address of the owner;
+
+(e) The name and address of the receiver and receiver’s attorney, if any;
+
+(f) A procedure for notifying the receiver if the recipient is represented by an attorney;
+
+(g) A procedure for being placed on the special notice list; and
+
+(h) A statement that the person may not receive notice of all further proceedings in the receivership unless the person requests to be placed on the special notice list.
 
 (2) The notice required under this section must be given by first class mail or by such other methods as the court may approve or require.
 
-(3) In addition to the methods described in subsection
-
-(2) of this section, the notice required under this section must be published at least once per week for two consecutive weeks in a newspaper of general circulation in all counties in which estate property is known to be located. [2017 c.358 §33] 
+(3) In addition to the methods described in subsection (2) of this section, the notice required under this section must be published at least once per week for two consecutive weeks in a newspaper of general circulation in all counties in which estate property is known to be located. [2017 c.358 §33]
 
 ## Provenance & change history
 

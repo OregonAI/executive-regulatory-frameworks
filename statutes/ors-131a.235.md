@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 131A.235 — Responsive pleading. Chapter 131A (Civil Forfeiture), 2025 Edit
 
 ## Full text
 
-131A.235 Responsive pleading. Except as provided by ORS 131A.240, a person claiming an interest in property that is the subject of a forfeiture action must file a responsive pleading as provided in the Oregon Rules of Civil Procedure. If the person has not previously filed a claim under ORS 131A.165, a claim as described in ORS 131A.165
-
-(3) must be attached to the responsive pleading. [2009 c.78 §28] 
+131A.235 Responsive pleading. Except as provided by ORS 131A.240, a person claiming an interest in property that is the subject of a forfeiture action must file a responsive pleading as provided in the Oregon Rules of Civil Procedure. If the person has not previously filed a claim under ORS 131A.165, a claim as described in ORS 131A.165 (3) must be attached to the responsive pleading. [2009 c.78 §28]
 
 ## Provenance & change history
 

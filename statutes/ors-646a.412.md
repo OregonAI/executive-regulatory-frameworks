@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,11 @@ ORS 646A.412 — Action in court; damages if manufacturer does not act in good f
 
 ## Full text
 
-646A.412 Action in court; damages if manufacturer does not act in good faith; attorney fees; expert witness fees; costs.
+646A.412 Action in court; damages if manufacturer does not act in good faith; attorney fees; expert witness fees; costs. (1) If a consumer brings an action in court under ORS 646A.400 to 646A.418 against a manufacturer and the consumer is granted one of the remedies specified in ORS 646A.404 (1) by the court, the consumer shall also be awarded up to three times the amount of any damages, not to exceed $50,000 over and above the amount due the consumer under ORS 646A.404 (1), if the court finds that the manufacturer did not act in good faith.
 
-(1) If a consumer brings an action in court under ORS 646A.400 to 646A.418 against a manufacturer and the consumer is granted one of the remedies specified in ORS 646A.404
+(2) Except as provided in subsection (3) of this section, the court may award reasonable attorney fees, fees for expert witnesses and costs to a consumer who prevails in an appeal or action under ORS 646A.400 to 646A.418. If a court finds that a consumer brought an action under ORS 646A.400 to 646A.418 in bad faith or solely for the purposes of harassment, the court may award a prevailing manufacturer reasonable attorney fees.
 
-(1) by the court, the consumer shall also be awarded up to three times the amount of any damages, not to exceed $50,000 over and above the amount due the consumer under ORS 646A.404 (1), if the court finds that the manufacturer did not act in good faith.
-
-(2) Except as provided in subsection
-
-(3) of this section, the court may award reasonable attorney fees, fees for expert witnesses and costs to a consumer who prevails in an appeal or action under ORS 646A.400 to 646A.418. If a court finds that a consumer brought an action under ORS 646A.400 to 646A.418 in bad faith or solely for the purposes of harassment, the court may award a prevailing manufacturer reasonable attorney fees.
-
-(3) The court may award reasonable attorney fees, fees for expert witnesses and costs to the prevailing party in an appeal or action under ORS 646A.400 to 646A.418 that involves a motor home. [Formerly 646.359; 2009 c.448 §6] 
+(3) The court may award reasonable attorney fees, fees for expert witnesses and costs to the prevailing party in an appeal or action under ORS 646A.400 to 646A.418 that involves a motor home. [Formerly 646.359; 2009 c.448 §6]
 
 ## Provenance & change history
 

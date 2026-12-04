@@ -23,7 +23,7 @@ enacted: 2022
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 469B.463 — Heat Pump Deployment Advisory Council. Chapter 469B (Chapter 46
 
 ## Full text
 
-469B.463 Heat Pump Deployment Advisory Council.
-
-(1) The Heat Pump Deployment Advisory Council is established.
+469B.463 Heat Pump Deployment Advisory Council. (1) The Heat Pump Deployment Advisory Council is established.
 
 (2) The council consists of representatives from eligible entities administering grant funds under the Heat Pump Deployment Program established under ORS 469B.460.
 
-(3) The council shall study and identify: (a) Best practices for administering grant funds and providing financial assistance; (b) Barriers to administering grant funds and providing financial assistance; and (c) Opportunities for providing technical assistance.
+(3) The council shall study and identify:
+
+(a) Best practices for administering grant funds and providing financial assistance;
+
+(b) Barriers to administering grant funds and providing financial assistance; and
+
+(c) Opportunities for providing technical assistance.
 
 (4) A majority of the members of the council constitutes a quorum for the transaction of business.
 
@@ -68,7 +72,7 @@ ORS 469B.463 — Heat Pump Deployment Advisory Council. Chapter 469B (Chapter 46
 
 (9) Members of the council are entitled to compensation and expenses as provided in ORS 292.495 from moneys in the Heat Pump Deployment Fund established under ORS 469B.466.
 
-(10) The State Department of Energy shall provide staff support to the council. [2022 c.86 §15] 
+(10) The State Department of Energy shall provide staff support to the council. [2022 c.86 §15]
 
 ## Provenance & change history
 

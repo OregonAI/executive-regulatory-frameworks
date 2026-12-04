@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 73.0102 — Application of chapter. Chapter 73 (Negotiable Instruments), 202
 
 ## Full text
 
-73.0102 Application of chapter.
-
-(1) This chapter applies to negotiable instruments. This chapter does not apply to money, to payment orders governed by ORS chapter 74, or to securities governed by ORS chapter 78.
+73.0102 Application of chapter. (1) This chapter applies to negotiable instruments. This chapter does not apply to money, to payment orders governed by ORS chapter 74, or to securities governed by ORS chapter 78.
 
 (2) If there is conflict between this chapter and ORS chapter 74 or 79A, ORS chapter 74 or 79A shall govern.
 
-(3) Regulations of the Board of Governors of the Federal Reserve System and operating circulars of the Federal Reserve Banks supersede any inconsistent provision of this chapter to the extent of the inconsistency. [1993 c.545 §5; 1995 c.79 §24] 
+(3) Regulations of the Board of Governors of the Federal Reserve System and operating circulars of the Federal Reserve Banks supersede any inconsistent provision of this chapter to the extent of the inconsistency. [1993 c.545 §5; 1995 c.79 §24]
 
 ## Provenance & change history
 

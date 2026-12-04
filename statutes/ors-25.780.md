@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 25.780 — Other licenses, certificates, permits and registrations subject t
 
 (1) The Oregon Liquor and Cannabis Commission and any entity that issues licenses, certificates, permits or registrations that a person is required by state law to possess to engage in an occupation, profession or recreational hunting or fishing or to use a particular occupational or professional title shall suspend without further hearing the licenses, certificates, permits or registrations of a person upon certification by the administrator that the person is subject to an order suspending the license, certificate, permit or registration. The certification must include the information specified in ORS 25.750 (1).
 
-(2) The Department of Transportation shall suspend without further hearing the driver license or driver permit of a person upon certification by the administrator that the person is subject to an order suspending the license or permit. The certification must include the information specified in ORS 25.750 (1). [1993 c.365 §13; 1995 c.620 §9; 1995 c.750 §5; 1999 c.80 §17; 2001 c.323 §8; 2021 c.351 §3] 
+(2) The Department of Transportation shall suspend without further hearing the driver license or driver permit of a person upon certification by the administrator that the person is subject to an order suspending the license or permit. The certification must include the information specified in ORS 25.750 (1). [1993 c.365 §13; 1995 c.620 §9; 1995 c.750 §5; 1999 c.80 §17; 2001 c.323 §8; 2021 c.351 §3]
 
 ## Provenance & change history
 

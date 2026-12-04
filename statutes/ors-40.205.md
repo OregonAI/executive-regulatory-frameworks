@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 40.205 — Rule 411. Liability insurance. Chapter 40 (Evidence Code), 2025 E
 
 ## Full text
 
-40.205 Rule 411. Liability insurance.
+40.205 Rule 411. Liability insurance. (1) Except where lack of liability insurance is an element of an offense, evidence that a person was or was not insured against liability is not admissible upon the issue whether the person acted negligently or otherwise wrongfully.
 
-(1) Except where lack of liability insurance is an element of an offense, evidence that a person was or was not insured against liability is not admissible upon the issue whether the person acted negligently or otherwise wrongfully.
-
-(2) Subsection
-
-(1) of this section does not require the exclusion of evidence of insurance against liability when offered for another purpose, such as proving agency, ownership or control, or bias, prejudice or motive of a witness. [1981 c.892 §30] 
+(2) Subsection (1) of this section does not require the exclusion of evidence of insurance against liability when offered for another purpose, such as proving agency, ownership or control, or bias, prejudice or motive of a witness. [1981 c.892 §30]
 
 ## Provenance & change history
 

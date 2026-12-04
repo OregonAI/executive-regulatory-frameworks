@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,19 @@ ORS 65.205 — Participation in meeting by remote communication. Chapter 65 (Non
 
 ## Full text
 
-65.205 Participation in meeting by remote communication. (1)(a) Members that are not physically present for a membership meeting may participate in, be deemed present in person at and vote at the membership meeting if the board of directors authorizes participation by remote communication. Participation by remote communication is subject to guidelines and procedures that the board adopts. (b) Before a board of directors may authorize members to participate in a membership meeting by remote communication, the corporation shall implement measures to: (A) Verify that a person that is participating in the membership meeting by remote communication is a member; and (B) Ensure that a member may participate by remote communication in an effective manner. (c) The corporation shall maintain a record of the vote or other action of a member that participates in a membership meeting by remote communication.
+65.205 Participation in meeting by remote communication. (1)(a) Members that are not physically present for a membership meeting may participate in, be deemed present in person at and vote at the membership meeting if the board of directors authorizes participation by remote communication. Participation by remote communication is subject to guidelines and procedures that the board adopts.
 
-(2) A notice of a membership meeting at which the board authorizes participation by remote communication shall state that the board authorizes participation by remote communication and shall describe how a member may notify the corporation that the member intends to participate in the membership meeting by remote communication. [2013 c.274 §16] Note: 65.205 was added to and made a part of ORS chapter 65 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(b) Before a board of directors may authorize members to participate in a membership meeting by remote communication, the corporation shall implement measures to:
+
+(A) Verify that a person that is participating in the membership meeting by remote communication is a member; and
+
+(B) Ensure that a member may participate by remote communication in an effective manner.
+
+(c) The corporation shall maintain a record of the vote or other action of a member that participates in a membership meeting by remote communication.
+
+(2) A notice of a membership meeting at which the board authorizes participation by remote communication shall state that the board authorizes participation by remote communication and shall describe how a member may notify the corporation that the member intends to participate in the membership meeting by remote communication. [2013 c.274 §16]
+
+Note: 65.205 was added to and made a part of ORS chapter 65 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

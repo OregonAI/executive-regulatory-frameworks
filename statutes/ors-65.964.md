@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 65.964 — Saving provisions. Chapter 65 (Nonprofit Corporations), 2025 Edit
 
 ## Full text
 
-65.964 Saving provisions.
+65.964 Saving provisions. (1) Except as provided in subsections (2), (3) and (4) of this section, the repeal of a statute by chapter 1010, Oregon Laws 1989, does not affect:
 
-(1) Except as provided in subsections (2),
+(a) The operation of the statute or any action taken under it before its repeal;
 
-(3) and
+(b) Any ratification, right, remedy, privilege, obligation or liability acquired, accrued or incurred under the statute before its repeal;
 
-(4) of this section, the repeal of a statute by chapter 1010, Oregon Laws 1989, does not affect: (a) The operation of the statute or any action taken under it before its repeal; (b) Any ratification, right, remedy, privilege, obligation or liability acquired, accrued or incurred under the statute before its repeal; (c) Any violation of the statute, or any penalty, forfeiture or punishment incurred because of the violation, before its repeal; or (d) Any proceeding, reorganization or dissolution commenced under the statute before its repeal. The proceeding, reorganization or dissolution may be completed in accordance with the statute as if it had not been repealed.
+(c) Any violation of the statute, or any penalty, forfeiture or punishment incurred because of the violation, before its repeal; or
+
+(d) Any proceeding, reorganization or dissolution commenced under the statute before its repeal. The proceeding, reorganization or dissolution may be completed in accordance with the statute as if it had not been repealed.
 
 (2) The provisions of ORS 65.387 to 65.414 shall apply to all indemnification made by a corporation after October 3, 1989, and all other actions regarding indemnification taken by or on behalf of a corporation or by a court after October 3, 1989, including all indemnification made and other actions taken after October 3, 1989, with respect to claims that arose or matters that occurred prior to October 3, 1989, or pursuant to any provisions of any articles of incorporation, bylaws, resolutions or agreements in effect prior to October 3, 1989.
 
@@ -62,7 +64,7 @@ ORS 65.964 — Saving provisions. Chapter 65 (Nonprofit Corporations), 2025 Edit
 
 (4) This chapter shall apply to any amendment to a corporation’s articles of incorporation filed after October 3, 1989, even if member approval of such amendment occurred prior to October 3, 1989.
 
-(5) Except as specifically provided in this chapter, nothing in this chapter shall affect any powers the Attorney General may have under other statutes or common law. [1989 c.1010 §174] 
+(5) Except as specifically provided in this chapter, nothing in this chapter shall affect any powers the Attorney General may have under other statutes or common law. [1989 c.1010 §174]
 
 ## Provenance & change history
 

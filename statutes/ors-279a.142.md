@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 279A.142 — Limitation of competition. Chapter 279A (Public Contracting - G
 
 ## Full text
 
-279A.142 Limitation of competition. A contracting agency may, by appropriate ordinance, resolution, rule or other appropriate legislative action, limit competition for a public contract to emerging small businesses certified under ORS 200.055 if the contract price is estimated at $250,000 or less and is funded by the Emerging Small Business Account established under ORS 200.180. [2007 c.344 §2; 2015 c.565 §14; 2021 c.630 §46] 
+279A.142 Limitation of competition. A contracting agency may, by appropriate ordinance, resolution, rule or other appropriate legislative action, limit competition for a public contract to emerging small businesses certified under ORS 200.055 if the contract price is estimated at $250,000 or less and is funded by the Emerging Small Business Account established under ORS 200.180. [2007 c.344 §2; 2015 c.565 §14; 2021 c.630 §46]
 
 ## Provenance & change history
 

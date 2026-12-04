@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 657B.470 — Preemption of local laws relating to paid family and medical le
 
 ## Full text
 
-657B.470 Preemption of local laws relating to paid family and medical leave. Except as provided in ORS 657B.210, ORS chapter 657B supersedes and preempts any rule, regulation, code or ordinance of any unit of a local government, as defined in ORS 174.116, relating to paid family and medical leave. [2019 c.700 §61] Note: 657B.470 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 657B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+657B.470 Preemption of local laws relating to paid family and medical leave. Except as provided in ORS 657B.210, ORS chapter 657B supersedes and preempts any rule, regulation, code or ordinance of any unit of a local government, as defined in ORS 174.116, relating to paid family and medical leave. [2019 c.700 §61]
+
+Note: 657B.470 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 657B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

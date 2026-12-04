@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419C.441 — Mental health evaluation, care and treatment. Chapter 419C (Cha
 
 ## Full text
 
-419C.441 Mental health evaluation, care and treatment. A court having jurisdiction pursuant to ORS 419C.005 over an adjudicated youth who commits an act that would be a violation of ORS 167.315, 167.320, 167.322 or 167.333 if done by an adult may, in addition to any other exercise of jurisdiction over the adjudicated youth, order that the adjudicated youth undergo psychiatric, psychological or mental health evaluation. If warranted by the mental condition of the adjudicated youth, the court may order that the adjudicated youth undergo appropriate care or treatment. [2001 c.926 §4; 2003 c.396 §107; 2021 c.489 §69] 
+419C.441 Mental health evaluation, care and treatment. A court having jurisdiction pursuant to ORS 419C.005 over an adjudicated youth who commits an act that would be a violation of ORS 167.315, 167.320, 167.322 or 167.333 if done by an adult may, in addition to any other exercise of jurisdiction over the adjudicated youth, order that the adjudicated youth undergo psychiatric, psychological or mental health evaluation. If warranted by the mental condition of the adjudicated youth, the court may order that the adjudicated youth undergo appropriate care or treatment. [2001 c.926 §4; 2003 c.396 §107; 2021 c.489 §69]
 
 ## Provenance & change history
 

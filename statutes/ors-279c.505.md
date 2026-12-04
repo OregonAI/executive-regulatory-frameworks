@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,13 +50,17 @@ ORS 279C.505 — Conditions concerning payment, contributions, liens, withholdin
 
 ## Full text
 
-279C.505 Conditions concerning payment, contributions, liens, withholding, drug testing.
+279C.505 Conditions concerning payment, contributions, liens, withholding, drug testing. (1) Every public improvement contract shall contain a condition that the contractor shall:
 
-(1) Every public improvement contract shall contain a condition that the contractor shall: (a) Make payment promptly, as due, to all persons supplying to the contractor labor or material for the performance of the work provided for in the contract. (b) Pay all contributions or amounts due the Industrial Accident Fund from the contractor or subcontractor incurred in the performance of the contract. (c) Not permit any lien or claim to be filed or prosecuted against the state or a county, school district, municipality, municipal corporation or subdivision thereof, on account of any labor or material furnished. (d) Pay to the Department of Revenue all sums withheld from employees under ORS 316.167.
+(a) Make payment promptly, as due, to all persons supplying to the contractor labor or material for the performance of the work provided for in the contract.
 
-(2) In addition to the conditions specified in subsection
+(b) Pay all contributions or amounts due the Industrial Accident Fund from the contractor or subcontractor incurred in the performance of the contract.
 
-(1) of this section, every public improvement contract shall contain a condition that the contractor shall demonstrate that an employee drug testing program is in place. [2003 c.794 §138; 2005 c.103 §27] 
+(c) Not permit any lien or claim to be filed or prosecuted against the state or a county, school district, municipality, municipal corporation or subdivision thereof, on account of any labor or material furnished.
+
+(d) Pay to the Department of Revenue all sums withheld from employees under ORS 316.167.
+
+(2) In addition to the conditions specified in subsection (1) of this section, every public improvement contract shall contain a condition that the contractor shall demonstrate that an employee drug testing program is in place. [2003 c.794 §138; 2005 c.103 §27]
 
 ## Provenance & change history
 

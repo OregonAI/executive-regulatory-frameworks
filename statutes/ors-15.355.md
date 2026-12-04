@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 15.355 — Limitations on choice of law by parties. Chapter 15 (Choice of La
 
 ## Full text
 
-15.355 Limitations on choice of law by parties.
+15.355 Limitations on choice of law by parties. (1) The law chosen by the parties pursuant to ORS 15.350 does not apply to the extent that its application would:
 
-(1) The law chosen by the parties pursuant to ORS 15.350 does not apply to the extent that its application would: (a) Require a party to perform an act prohibited by the law of the state where the act is to be performed under the contract; (b) Prohibit a party from performing an act required by the law of the state where it is to be performed under the contract; or (c) Contravene an established fundamental policy embodied in the law that would otherwise govern the issue in dispute under ORS 15.360.
+(a) Require a party to perform an act prohibited by the law of the state where the act is to be performed under the contract;
 
-(2) For purposes of subsection (1)(c) of this section, an established policy is fundamental only if the policy reflects objectives or gives effect to essential public or societal institutions beyond the allocation of rights and obligations of parties to a contract at issue. [Formerly 81.125] 
+(b) Prohibit a party from performing an act required by the law of the state where it is to be performed under the contract; or
+
+(c) Contravene an established fundamental policy embodied in the law that would otherwise govern the issue in dispute under ORS 15.360.
+
+(2) For purposes of subsection (1)(c) of this section, an established policy is fundamental only if the policy reflects objectives or gives effect to essential public or societal institutions beyond the allocation of rights and obligations of parties to a contract at issue. [Formerly 81.125]
 
 ## Provenance & change history
 

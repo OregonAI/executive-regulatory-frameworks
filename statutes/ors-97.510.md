@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 97.510 — Sale and conveyance of plots by cemetery authority. Chapter 97 (R
 
 ## Full text
 
-97.510 Sale and conveyance of plots by cemetery authority.
+97.510 Sale and conveyance of plots by cemetery authority. (1) After filing the map or plat and recording the declaration of dedication, a cemetery authority may sell and convey plots subject to such rules and regulations as may be then in effect and subject to such other and further limitations, conditions and restrictions made a part of the declaration of dedication by reference or included in the instrument of conveyance of the plot.
 
-(1) After filing the map or plat and recording the declaration of dedication, a cemetery authority may sell and convey plots subject to such rules and regulations as may be then in effect and subject to such other and further limitations, conditions and restrictions made a part of the declaration of dedication by reference or included in the instrument of conveyance of the plot.
-
-(2) Scattering of cremated or reduced remains in a scattering garden is not a sale or conveyance. [Amended by 2007 c.661 §3; 2021 c.296 §11] 
+(2) Scattering of cremated or reduced remains in a scattering garden is not a sale or conveyance. [Amended by 2007 c.661 §3; 2021 c.296 §11]
 
 ## Provenance & change history
 

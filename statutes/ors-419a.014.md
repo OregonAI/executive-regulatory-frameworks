@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 419A.014 — Reports by juvenile department. Chapter 419A (Chapter 419A), 20
 
 (1) Out-of-state runaways, as defined in ORS 419C.156; or
 
-(2) Runaway youths and adjudicated youths. [1993 c.33 §6; 2001 c.904 §2; 2001 c.905 §3; 2003 c.396 §3; 2019 c.382 §3; 2021 c.489 §32] 
+(2) Runaway youths and adjudicated youths. [1993 c.33 §6; 2001 c.904 §2; 2001 c.905 §3; 2003 c.396 §3; 2019 c.382 §3; 2021 c.489 §32]
 
 ## Provenance & change history
 

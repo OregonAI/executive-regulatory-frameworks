@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,41 @@ ORS 98.389 — Unclaimed Property and Estates Fund; transfers from fund. Chapter
 
 ## Full text
 
-98.389 Unclaimed Property and Estates Fund; transfers from fund.
+98.389 Unclaimed Property and Estates Fund; transfers from fund. (1) There is established the Unclaimed Property and Estates Fund, separate and distinct from the General Fund.
 
-(1) There is established the Unclaimed Property and Estates Fund, separate and distinct from the General Fund.
+(2) The Unclaimed Property and Estates Fund consists of:
 
-(2) The Unclaimed Property and Estates Fund consists of: (a) Unclaimed property, including the proceeds of unclaimed property, under ORS 98.302 to 98.436; (b) Penalties related to unclaimed property assessed under ORS 98.992; (c) Estates escheated to the state under ORS 112.055 and subject to claims under ORS 116.253; (d) Moneys in accounts that escheat to the state under ORS 708A.430
+(a) Unclaimed property, including the proceeds of unclaimed property, under ORS 98.302 to 98.436;
 
-(5) or 723.466 (5); (e) Moneys transferred to the fund by the Department of State Lands from the Unclaimed Property School Fund under ORS 273.108; (f) Other moneys appropriated or transferred to the Unclaimed Property and Estates Fund by the Legislative Assembly or by operation of law; and (g) Interest earned by the fund.
+(b) Penalties related to unclaimed property assessed under ORS 98.992;
 
-(3) Moneys in the fund are continuously appropriated to the State Treasurer for: (a) The costs of administering unclaimed property under ORS 98.302 to 98.436; (b) The costs of administering estates under ORS 113.235; (c) The payment of valid claims to abandoned property made under ORS 98.392; (d) The payment of valid claims for escheated property under ORS 116.253; and (e) The costs of administering the fund.
+(c) Estates escheated to the state under ORS 112.055 and subject to claims under ORS 116.253;
 
-(4) Before July 1 of each year, the State Treasurer shall transfer from the Unclaimed Property and Estates Fund: (a) To the Common School Fund, all moneys and properties of escheated estates for which any claim has elapsed under ORS 116.253; and (b) To the Unclaimed Property School Fund, all remaining moneys and properties in the Unclaimed Property and Estates Fund, except for the amount that the State Treasurer anticipates requiring to meet the expenses and liabilities of the Unclaimed Property and Estates Fund until the end of the following fiscal year, including transfers under paragraph (a) of this subsection. [2021 c.424 §6] 
+(d) Moneys in accounts that escheat to the state under ORS 708A.430 (5) or 723.466 (5);
+
+(e) Moneys transferred to the fund by the Department of State Lands from the Unclaimed Property School Fund under ORS 273.108;
+
+(f) Other moneys appropriated or transferred to the Unclaimed Property and Estates Fund by the Legislative Assembly or by operation of law; and
+
+(g) Interest earned by the fund.
+
+(3) Moneys in the fund are continuously appropriated to the State Treasurer for:
+
+(a) The costs of administering unclaimed property under ORS 98.302 to 98.436;
+
+(b) The costs of administering estates under ORS 113.235;
+
+(c) The payment of valid claims to abandoned property made under ORS 98.392;
+
+(d) The payment of valid claims for escheated property under ORS 116.253; and
+
+(e) The costs of administering the fund.
+
+(4) Before July 1 of each year, the State Treasurer shall transfer from the Unclaimed Property and Estates Fund:
+
+(a) To the Common School Fund, all moneys and properties of escheated estates for which any claim has elapsed under ORS 116.253; and
+
+(b) To the Unclaimed Property School Fund, all remaining moneys and properties in the Unclaimed Property and Estates Fund, except for the amount that the State Treasurer anticipates requiring to meet the expenses and liabilities of the Unclaimed Property and Estates Fund until the end of the following fiscal year, including transfers under paragraph (a) of this subsection. [2021 c.424 §6]
 
 ## Provenance & change history
 

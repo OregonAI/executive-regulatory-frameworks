@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 98.316 — Deposits and refunds held by utilities. Chapter 98 (Lost, Unclaim
 
 (1) A deposit made by a subscriber with a utility to secure payment, or a sum paid in advance for utility services, less any lawful deductions.
 
-(2) A sum received for utility services which a utility has been ordered to refund, together with any interest thereon and less any lawful deductions. [1957 c.670 §6; 1983 c.716 §2] 
+(2) A sum received for utility services which a utility has been ordered to refund, together with any interest thereon and less any lawful deductions. [1957 c.670 §6; 1983 c.716 §2]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 285A.101 — Administrator; powers; rules; staff. Chapter 285A (Chapter 285A
 
 ## Full text
 
-285A.101 Administrator; powers; rules; staff.
-
-(1) The Director of the Oregon Business Development Department, upon consultation with and the approval of the Oregon Infrastructure Finance Authority Board, shall appoint an administrator of the Oregon Infrastructure Finance Authority who shall serve at the pleasure of the director.
+285A.101 Administrator; powers; rules; staff. (1) The Director of the Oregon Business Development Department, upon consultation with and the approval of the Oregon Infrastructure Finance Authority Board, shall appoint an administrator of the Oregon Infrastructure Finance Authority who shall serve at the pleasure of the director.
 
 (2) The administrator shall receive such salary as may be provided by law or as fixed by the director.
 
@@ -58,7 +56,7 @@ ORS 285A.101 — Administrator; powers; rules; staff. Chapter 285A (Chapter 285A
 
 (4) The administrator may suggest rules to the director for the government of the authority, the conduct of its employees, the assignment and performance of its business and the custody, use and preservation of its records, papers and property.
 
-(5) The administrator shall hire the staff necessary to allow the authority to carry out its duties. In accordance with the State Personnel Relations Law, the administrator and any manager hired by the administrator shall be in the unclassified service. [2009 c.830 §4] 
+(5) The administrator shall hire the staff necessary to allow the authority to carry out its duties. In accordance with the State Personnel Relations Law, the administrator and any manager hired by the administrator shall be in the unclassified service. [2009 c.830 §4]
 
 ## Provenance & change history
 

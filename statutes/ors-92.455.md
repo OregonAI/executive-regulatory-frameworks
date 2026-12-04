@@ -23,7 +23,7 @@ enacted: 1974
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 92.455 — Inspection of records. Chapter 92 (Subdivisions and Partitions), 
 
 ## Full text
 
-92.455 Inspection of records. Records of the sale or lease of real property within a subdivision or series partition shall be subject to inspection by the Real Estate Commissioner. [1974 c.1 §14; 1975 c.643 §10; 1983 c.570 §23] (Prohibited Acts) 
+92.455 Inspection of records. Records of the sale or lease of real property within a subdivision or series partition shall be subject to inspection by the Real Estate Commissioner. [1974 c.1 §14; 1975 c.643 §10; 1983 c.570 §23]
+
+(Prohibited Acts)
 
 ## Provenance & change history
 

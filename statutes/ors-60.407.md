@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 60.407 — Indemnification of officers, employees and agents. Chapter 60 (Pr
 
 (1) An officer of the corporation is entitled to mandatory indemnification under ORS 60.394, and is entitled to apply for court-ordered indemnification under ORS 60.401, in each case to the same extent as a director under ORS 60.394 and 60.401.
 
-(2) The corporation may indemnify and advance expenses under ORS 60.387 to 60.411 to an officer, employee or agent of the corporation to the same extent as to a director. [1987 c.52 §100] 
+(2) The corporation may indemnify and advance expenses under ORS 60.387 to 60.411 to an officer, employee or agent of the corporation to the same extent as to a director. [1987 c.52 §100]
 
 ## Provenance & change history
 

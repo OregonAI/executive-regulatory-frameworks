@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 79A.1060 — UCC 9-106. Control of investment property. Chapter 79A (Secured
 
 ## Full text
 
-79A.1060 UCC 9-106. Control of investment property.
+79A.1060 UCC 9-106. Control of investment property. (1) A person has control of a certificated security, uncertificated security or security entitlement as provided in ORS 78.1060.
 
-(1) A person has control of a certificated security, uncertificated security or security entitlement as provided in ORS 78.1060.
+(2) A secured party has control of a commodity contract if:
 
-(2) A secured party has control of a commodity contract if: (a) The secured party is the commodity intermediary with which the commodity contract is carried; or (b) The commodity customer, secured party and commodity intermediary have agreed that the commodity intermediary will apply any value distributed on account of the commodity contract as directed by the secured party without further consent by the commodity customer.
+(a) The secured party is the commodity intermediary with which the commodity contract is carried; or
 
-(3) A secured party having control of all security entitlements or commodity contracts carried in a securities account or commodity account has control over the securities account or commodity account. [Formerly 79.0106] 
+(b) The commodity customer, secured party and commodity intermediary have agreed that the commodity intermediary will apply any value distributed on account of the commodity contract as directed by the secured party without further consent by the commodity customer.
+
+(3) A secured party having control of all security entitlements or commodity contracts carried in a securities account or commodity account has control over the securities account or commodity account. [Formerly 79.0106]
 
 ## Provenance & change history
 

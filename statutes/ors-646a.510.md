@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 646A.510 — Exemptions. Chapter 646A (Chapter 646A), 2025 Edition.
 
 ## Full text
 
-646A.510 Exemptions.
-
-(1) An antique or vintage crib that is clearly not intended for use by an infant is exempt from the provisions of ORS 646A.500 to 646A.514 if the antique or vintage crib is accompanied at the time of remanufacturing, retrofitting, selling, leasing, subletting or otherwise placing in the stream of commerce by a notice furnished by the commercial user that states that the antique or vintage crib is not intended for use by an infant and that the antique or vintage crib is dangerous for use by an infant.
+646A.510 Exemptions. (1) An antique or vintage crib that is clearly not intended for use by an infant is exempt from the provisions of ORS 646A.500 to 646A.514 if the antique or vintage crib is accompanied at the time of remanufacturing, retrofitting, selling, leasing, subletting or otherwise placing in the stream of commerce by a notice furnished by the commercial user that states that the antique or vintage crib is not intended for use by an infant and that the antique or vintage crib is dangerous for use by an infant.
 
 (2) A commercial user is exempt from liability resulting from use of an antique or vintage crib in a manner that is contrary to the notice required by this section.
 
-(3) As used in this section, “antique or vintage crib” means a crib that is: (a) 50 years or older measured from the current year; (b) Maintained as a collector’s item; and (c) Not intended for use by an infant. [Formerly 646.505] 
+(3) As used in this section, “antique or vintage crib” means a crib that is:
+
+(a) 50 years or older measured from the current year;
+
+(b) Maintained as a collector’s item; and
+
+(c) Not intended for use by an infant. [Formerly 646.505]
 
 ## Provenance & change history
 

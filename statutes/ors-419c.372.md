@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 419C.372 — Handling of motor vehicle, boating or game cases not requiring 
 
 (1) Cases involving boating laws or game laws as provided in ORS 419C.374.
 
-(2) Cases involving the use or operation of a motor vehicle as provided under ORS 809.412. [1993 c.33 §221; 1993 c.546 §95] 
+(2) Cases involving the use or operation of a motor vehicle as provided under ORS 809.412. [1993 c.33 §221; 1993 c.546 §95]
 
 ## Provenance & change history
 

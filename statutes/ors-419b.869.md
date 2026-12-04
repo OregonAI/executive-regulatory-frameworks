@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 419B.869 — Responding to pleadings; time limit. Chapter 419B (Chapter 419B
 
 ## Full text
 
-419B.869 Responding to pleadings; time limit.
+419B.869 Responding to pleadings; time limit. (1) No later than 30 days after a petition alleging jurisdiction under ORS 419B.100 is filed, each party about whom allegations have been made shall admit or deny the allegations. Unless the court specifies how admissions or denials are to be made pursuant to ORS 419B.800, admissions and denials may be made orally in court or in writing.
 
-(1) No later than 30 days after a petition alleging jurisdiction under ORS 419B.100 is filed, each party about whom allegations have been made shall admit or deny the allegations. Unless the court specifies how admissions or denials are to be made pursuant to ORS 419B.800, admissions and denials may be made orally in court or in writing.
-
-(2) Allegations in a petition that are not admitted or denied are denied. [2001 c.622 §21] 
+(2) Allegations in a petition that are not admitted or denied are denied. [2001 c.622 §21]
 
 ## Provenance & change history
 

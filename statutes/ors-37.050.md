@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,19 @@ ORS 37.050 — Property not subject to receivership; exception. Chapter 37 (Rece
 
 ## Full text
 
-37.050 Property not subject to receivership; exception.
+37.050 Property not subject to receivership; exception. (1) A court may not appoint a receiver with respect to the following:
 
-(1) A court may not appoint a receiver with respect to the following: (a) Personal property of an individual that is used primarily for personal, family or household purposes. (b) Property of an individual exempt from execution under the laws of this state. (c) Any power or interest that a person may exercise solely for the benefit of another person. (d) Property held in trust for another person.
+(a) Personal property of an individual that is used primarily for personal, family or household purposes.
 
-(2) Notwithstanding subsection
+(b) Property of an individual exempt from execution under the laws of this state.
 
-(1) of this section, a court may appoint a receiver with respect to property described in subsection (1)(a) of this section in a domestic relations suit.
+(c) Any power or interest that a person may exercise solely for the benefit of another person.
 
-(3) A court may appoint a receiver with respect to any nonexempt interest in property that is partially exempt from execution, including fee title to real property subject to a homestead exemption. [2017 c.358 §5] 
+(d) Property held in trust for another person.
+
+(2) Notwithstanding subsection (1) of this section, a court may appoint a receiver with respect to property described in subsection (1)(a) of this section in a domestic relations suit.
+
+(3) A court may appoint a receiver with respect to any nonexempt interest in property that is partially exempt from execution, including fee title to real property subject to a homestead exemption. [2017 c.358 §5]
 
 ## Provenance & change history
 

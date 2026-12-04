@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 44.562 — Party and law enforcement personnel may agree to modify time of a
 
 ## Full text
 
-44.562 Party and law enforcement personnel may agree to modify time of appearance. A police officer or an employee of the Department of State Police who has been subpoenaed under ORS 44.552 and 44.560 for the purpose of giving the officer’s or employee’s expert opinion, in lieu of attendance at the time specified in the subpoena, may agree with the party at whose request the subpoena was issued to appear at another time or pursuant to such notice as may be agreed upon. [1991 c.550 §7; 2011 c.547 §27] Note: See note under 44.550. 
+44.562 Party and law enforcement personnel may agree to modify time of appearance. A police officer or an employee of the Department of State Police who has been subpoenaed under ORS 44.552 and 44.560 for the purpose of giving the officer’s or employee’s expert opinion, in lieu of attendance at the time specified in the subpoena, may agree with the party at whose request the subpoena was issued to appear at another time or pursuant to such notice as may be agreed upon. [1991 c.550 §7; 2011 c.547 §27]
+
+Note: See note under 44.550.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,9 @@ ORS 72.7080 — Seller’s damages for nonacceptance or repudiation. Chapter 72 
 
 ## Full text
 
-72.7080 Seller’s damages for nonacceptance or repudiation.
+72.7080 Seller’s damages for nonacceptance or repudiation. (1) Subject to subsection (2) of this section and to the provisions of ORS 72.7230 with respect to proof of market price, the measure of damages for nonacceptance or repudiation by the buyer is the difference between the market price at the time and place for tender and the unpaid contract price together with any incidental damages provided in ORS 72.7100, but less expenses saved in consequence of the buyer’s breach.
 
-(1) Subject to subsection
-
-(2) of this section and to the provisions of ORS 72.7230 with respect to proof of market price, the measure of damages for nonacceptance or repudiation by the buyer is the difference between the market price at the time and place for tender and the unpaid contract price together with any incidental damages provided in ORS 72.7100, but less expenses saved in consequence of the buyer’s breach.
-
-(2) If the measure of damages provided in subsection
-
-(1) of this section is inadequate to put the seller in as good a position as performance would have done then the measure of damages is the profit (including reasonable overhead) which the seller would have made from full performance by the buyer, together with any incidental damages provided in ORS 72.7100, due allowance for costs reasonably incurred and due credit for payments or proceeds of resale. [1961 c.726 §72.7080] 
+(2) If the measure of damages provided in subsection (1) of this section is inadequate to put the seller in as good a position as performance would have done then the measure of damages is the profit (including reasonable overhead) which the seller would have made from full performance by the buyer, together with any incidental damages provided in ORS 72.7100, due allowance for costs reasonably incurred and due credit for payments or proceeds of resale. [1961 c.726 §72.7080]
 
 ## Provenance & change history
 

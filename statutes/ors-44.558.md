@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,9 @@ ORS 44.558 — Payment for additional attendance beyond first day required in ad
 
 ## Full text
 
-44.558 Payment for additional attendance beyond first day required in advance. A police officer or an employee of the Department of State Police may not be ordered to return by the court or tribunal for subsequent proceedings beyond the day stated in the subpoena requiring the officer or employee to give the officer’s or employee’s expert opinion referred to in ORS 44.552
+44.558 Payment for additional attendance beyond first day required in advance. A police officer or an employee of the Department of State Police may not be ordered to return by the court or tribunal for subsequent proceedings beyond the day stated in the subpoena requiring the officer or employee to give the officer’s or employee’s expert opinion referred to in ORS 44.552 (2) or the day upon which the officer or employee appeared under ORS 44.562 (2), unless the party at whose request the subpoena was issued, or the party at whose request the officer or employee is ordered to return, shall first tender to the officer or employee the same sum required to be tendered with a subpoena in the first instance. [1991 c.550 §5; 2011 c.547 §25]
 
-(2) or the day upon which the officer or employee appeared under ORS 44.562 (2), unless the party at whose request the subpoena was issued, or the party at whose request the officer or employee is ordered to return, shall first tender to the officer or employee the same sum required to be tendered with a subpoena in the first instance. [1991 c.550 §5; 2011 c.547 §25] Note: See note under 44.550. 
+Note: See note under 44.550.
 
 ## Provenance & change history
 

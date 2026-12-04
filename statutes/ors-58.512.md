@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 58.512 — Powers of professional corporation organized to practice medicine
 
 ## Full text
 
-58.512 Powers of professional corporation organized to practice medicine. A professional corporation organized for the purpose of practicing medicine has the powers enumerated in ORS 60.077 and 60.081, except as provided otherwise by the Oregon Medical Board. [Formerly 58.379] 
+58.512 Powers of professional corporation organized to practice medicine. A professional corporation organized for the purpose of practicing medicine has the powers enumerated in ORS 60.077 and 60.081, except as provided otherwise by the Oregon Medical Board. [Formerly 58.379]
 
 ## Provenance & change history
 

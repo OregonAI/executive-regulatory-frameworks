@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,15 @@ ORS 55.300 — Who may appeal. Chapter 55 (Appeals), 2025 Edition.
 
 ## Full text
 
-55.300 Who may appeal.
+55.300 Who may appeal. (1) Any party to a judgment in a civil action in a justice court, other than a judgment by confession or for want of an answer, may appeal from the judgment when:
 
-(1) Any party to a judgment in a civil action in a justice court, other than a judgment by confession or for want of an answer, may appeal from the judgment when: (a) The sum in controversy is $100 or more, or the action is for the recovery of personal property of the value of $100 or more, exclusive of disbursements in either case; or (b) When the action is for the recovery of the possession of real property under ORS 105.110. (2)(a) A defendant may appeal from the justice court’s order denying the defendant’s motion to set aside a default order or judgment. (b) A plaintiff may appeal from the justice court’s order granting a defendant’s motion to set aside a default order or judgment. [2025 c.268 §24] 
+(a) The sum in controversy is $100 or more, or the action is for the recovery of personal property of the value of $100 or more, exclusive of disbursements in either case; or
+
+(b) When the action is for the recovery of the possession of real property under ORS 105.110.
+
+(2)(a) A defendant may appeal from the justice court’s order denying the defendant’s motion to set aside a default order or judgment.
+
+(b) A plaintiff may appeal from the justice court’s order granting a defendant’s motion to set aside a default order or judgment. [2025 c.268 §24]
 
 ## Provenance & change history
 

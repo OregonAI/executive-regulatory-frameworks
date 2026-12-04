@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 285A.702 — Funds for joint projects or match money; form of application. C
 
 ## Full text
 
-285A.702 Funds for joint projects or match money; form of application.
+285A.702 Funds for joint projects or match money; form of application. (1) The Oregon Infrastructure Finance Authority may authorize funds from the Oregon Port Revolving Fund to be used in appropriate joint governmental participation projects or as match money with any port, state or federally funded project authorized within a port district, subject to the stipulations of ORS 285A.666 to 285A.732.
 
-(1) The Oregon Infrastructure Finance Authority may authorize funds from the Oregon Port Revolving Fund to be used in appropriate joint governmental participation projects or as match money with any port, state or federally funded project authorized within a port district, subject to the stipulations of ORS 285A.666 to 285A.732.
-
-(2) Any application for a loan under this section shall be in such form as the authority prescribes and shall furnish such proof of federal, state or local approval as appropriate for funding of the project. [Formerly 285.910; 2001 c.883 §18; 2003 c.773 §14; 2009 c.830 §46] 
+(2) Any application for a loan under this section shall be in such form as the authority prescribes and shall furnish such proof of federal, state or local approval as appropriate for funding of the project. [Formerly 285.910; 2001 c.883 §18; 2003 c.773 §14; 2009 c.830 §46]
 
 ## Provenance & change history
 

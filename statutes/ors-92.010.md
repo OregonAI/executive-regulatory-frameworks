@@ -23,7 +23,7 @@ enacted: 1955
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,19 @@ ORS 92.010 — Definitions for ORS 92.010 to 92.192. Chapter 92 (Subdivisions an
 
 (1) “Declarant” means the person who files a declaration under ORS 92.075.
 
-(2) “Declaration” means the instrument described in ORS 92.075 by which the subdivision or partition plat was created. (3)(a) “Lawfully established unit of land” means: (A) A lot or parcel created pursuant to ORS 92.010 to 92.192; or (B) Another unit of land created: (i) In compliance with all applicable planning, zoning and subdivision or partition ordinances and regulations; or (ii) By deed or land sales contract, if there were no applicable planning, zoning or subdivision or partition ordinances or regulations. (b) “Lawfully established unit of land” does not mean a unit of land created solely to establish a separate tax account.
+(2) “Declaration” means the instrument described in ORS 92.075 by which the subdivision or partition plat was created.
+
+(3)(a) “Lawfully established unit of land” means:
+
+(A) A lot or parcel created pursuant to ORS 92.010 to 92.192; or
+
+(B) Another unit of land created:
+
+(i) In compliance with all applicable planning, zoning and subdivision or partition ordinances and regulations; or
+
+(ii) By deed or land sales contract, if there were no applicable planning, zoning or subdivision or partition ordinances or regulations.
+
+(b) “Lawfully established unit of land” does not mean a unit of land created solely to establish a separate tax account.
 
 (4) “Lot” means a single unit of land that is created by a subdivision of land.
 
@@ -64,7 +76,17 @@ ORS 92.010 — Definitions for ORS 92.010 to 92.192. Chapter 92 (Subdivisions an
 
 (8) “Partition plat” includes a final map and other writing containing all the descriptions, locations, specifications, provisions and information concerning a partition.
 
-(9) “Partitioning land” means dividing land to create not more than three parcels of land within a calendar year, but does not include: (a) Dividing land as a result of a lien foreclosure, foreclosure of a recorded contract for the sale of real property or the creation of cemetery lots; (b) Adjusting a property line as property line adjustment is defined in this section; (c) Dividing land as a result of the recording of a subdivision or condominium plat; (d) Selling or granting by a person to a public agency or public body of property for state highway, county road, city street or other right of way purposes if the road or right of way complies with the applicable comprehensive plan and ORS 215.213 (2)(p) to (r) and 215.283 (2)(q) to (s). However, any property sold or granted for state highway, county road, city street or other right of way purposes shall continue to be considered a single unit of land until the property is further subdivided or partitioned; or (e) Selling or granting by a public agency or public body of excess property resulting from the acquisition of land by the state, a political subdivision or special district for highways, county roads, city streets or other right of way purposes when the sale or grant is part of a property line adjustment incorporating the excess right of way into adjacent property. The property line adjustment shall be approved or disapproved by the applicable local government. If the property line adjustment is approved, it shall be recorded in the deed records of the county where the property is located.
+(9) “Partitioning land” means dividing land to create not more than three parcels of land within a calendar year, but does not include:
+
+(a) Dividing land as a result of a lien foreclosure, foreclosure of a recorded contract for the sale of real property or the creation of cemetery lots;
+
+(b) Adjusting a property line as property line adjustment is defined in this section;
+
+(c) Dividing land as a result of the recording of a subdivision or condominium plat;
+
+(d) Selling or granting by a person to a public agency or public body of property for state highway, county road, city street or other right of way purposes if the road or right of way complies with the applicable comprehensive plan and ORS 215.213 (2)(p) to (r) and 215.283 (2)(q) to (s). However, any property sold or granted for state highway, county road, city street or other right of way purposes shall continue to be considered a single unit of land until the property is further subdivided or partitioned; or
+
+(e) Selling or granting by a public agency or public body of excess property resulting from the acquisition of land by the state, a political subdivision or special district for highways, county roads, city streets or other right of way purposes when the sale or grant is part of a property line adjustment incorporating the excess right of way into adjacent property. The property line adjustment shall be approved or disapproved by the applicable local government. If the property line adjustment is approved, it shall be recorded in the deed records of the county where the property is located.
 
 (10) “Plat” includes a final subdivision plat, replat or partition plat.
 
@@ -84,7 +106,7 @@ ORS 92.010 — Definitions for ORS 92.010 to 92.192. Chapter 92 (Subdivisions an
 
 (18) “Subdivision plat” includes a final map and other writing containing all the descriptions, locations, specifications, dedications, provisions and information concerning a subdivision.
 
-(19) “Utility easement” means an easement noted on a subdivision plat or partition plat for the purpose of installing or maintaining public or private utility infrastructure for the provision of water, power, heat or telecommunications to the public. [Amended by 1955 c.756 §1; 1973 c.696 §3; 1977 c.809 §4; 1979 c.46 §1; 1985 c.369 §5; 1985 c.717 §1; 1989 c.772 §1; 1991 c.763 §1; 1993 c.702 §1; 1993 c.704 §4; 1995 c.382 §3; 1997 c.268 §1; 2001 c.544 §3; 2005 c.399 §1; 2007 c.652 §1; 2007 c.866 §4; 2008 c.12 §3] 
+(19) “Utility easement” means an easement noted on a subdivision plat or partition plat for the purpose of installing or maintaining public or private utility infrastructure for the provision of water, power, heat or telecommunications to the public. [Amended by 1955 c.756 §1; 1973 c.696 §3; 1977 c.809 §4; 1979 c.46 §1; 1985 c.369 §5; 1985 c.717 §1; 1989 c.772 §1; 1991 c.763 §1; 1993 c.702 §1; 1993 c.704 §4; 1995 c.382 §3; 1997 c.268 §1; 2001 c.544 §3; 2005 c.399 §1; 2007 c.652 §1; 2007 c.866 §4; 2008 c.12 §3]
 
 ## Provenance & change history
 

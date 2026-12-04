@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 28.060 — Discretion of court to refuse judgment. Chapter 28 (Declaratory J
 
 ## Full text
 
-28.060 Discretion of court to refuse judgment. The court may refuse to render or enter a declaratory judgment where such judgment, if rendered or entered, would not terminate the uncertainty or controversy giving rise to the proceeding. [Amended by 2003 c.576 §304] 
+28.060 Discretion of court to refuse judgment. The court may refuse to render or enter a declaratory judgment where such judgment, if rendered or entered, would not terminate the uncertainty or controversy giving rise to the proceeding. [Amended by 2003 c.576 §304]
 
 ## Provenance & change history
 

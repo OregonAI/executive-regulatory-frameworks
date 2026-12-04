@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 468B.164 — Encouragement of federal actions. Chapter 468B (Chapter 468B), 
 
 ## Full text
 
-468B.164 Encouragement of federal actions. In carrying out its coordination activities under ORS 468B.162, the Department of Environmental Quality shall encourage federal agency actions that are consistent with the water policies of the State of Oregon. [Formerly 536.112] Note: See note under 468B.150. 
+468B.164 Encouragement of federal actions. In carrying out its coordination activities under ORS 468B.162, the Department of Environmental Quality shall encourage federal agency actions that are consistent with the water policies of the State of Oregon. [Formerly 536.112]
+
+Note: See note under 468B.150.
 
 ## Provenance & change history
 

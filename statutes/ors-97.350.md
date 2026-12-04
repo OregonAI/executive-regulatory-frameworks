@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 97.350 — Dedication to cemetery purposes not invalid. Chapter 97 (Rights a
 
 ## Full text
 
-97.350 Dedication to cemetery purposes not invalid. Dedication to cemetery purposes pursuant to ORS 97.010 to 97.040, 97.110 to 97.450, 97.510 to 97.730, 97.810 to 97.920 and 97.990 is not invalid as violating any laws against perpetuities or the suspension of the power of alienation of title to or use of property, and is deemed to be in respect for the dead, and is a provision for the interment of human remains and is a duty to, and for the benefit of, the general public. 
+97.350 Dedication to cemetery purposes not invalid. Dedication to cemetery purposes pursuant to ORS 97.010 to 97.040, 97.110 to 97.450, 97.510 to 97.730, 97.810 to 97.920 and 97.990 is not invalid as violating any laws against perpetuities or the suspension of the power of alienation of title to or use of property, and is deemed to be in respect for the dead, and is a provision for the interment of human remains and is a duty to, and for the benefit of, the general public.
 
 ## Provenance & change history
 

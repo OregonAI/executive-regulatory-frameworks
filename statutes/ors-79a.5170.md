@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 79A.5170 — UCC 9-517. Effect of indexing errors. Chapter 79A (Secured Tran
 
 ## Full text
 
-79A.5170 UCC 9-517. Effect of indexing errors. The failure of the filing office to index a record correctly does not affect the effectiveness of the filed record. [Formerly 79.0517] 
+79A.5170 UCC 9-517. Effect of indexing errors. The failure of the filing office to index a record correctly does not affect the effectiveness of the filed record. [Formerly 79.0517]
 
 ## Provenance & change history
 

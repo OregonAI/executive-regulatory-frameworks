@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -62,7 +62,9 @@ ORS 285B.465 — Allowable costs of projects. Chapter 285B (Chapter 285B), 2025 
 
 (6) Costs of acquiring off-site property for purposes directly related to the project, such as wetland mitigation; and
 
-(7) Other costs that the Oregon Infrastructure Finance Authority determines to be necessary or useful. [2005 c.835 §10; 2009 c.830 §105] (Revenue Bond Financing) 
+(7) Other costs that the Oregon Infrastructure Finance Authority determines to be necessary or useful. [2005 c.835 §10; 2009 c.830 §105]
+
+(Revenue Bond Financing)
 
 ## Provenance & change history
 

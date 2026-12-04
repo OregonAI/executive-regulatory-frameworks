@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,17 @@ ORS 459A.224 — Disposal of covered drugs. Chapter 459A (Chapter 459A), 2025 Ed
 
 (2) At a municipal solid waste incinerator that is permitted to accept pharmaceutical waste; or
 
-(3) At a hospital, medical and infectious waste incinerator: (a) That is subject to and meets the requirements of: (A) 40 C.F.R. part 62, subpart HHH, as in effect on May 16, 2023; or (B) 40 C.F.R. part 60, subpart Ec, as in effect on May 16, 2023; or (b) That is covered by a state or tribal plan for existing hospital, medical and infectious waste incinerators approved by the federal Environmental Protection Agency. [2019 c.659 §9; 2023 c.91 §1] Note: See note under 459A.200. 
+(3) At a hospital, medical and infectious waste incinerator:
+
+(a) That is subject to and meets the requirements of:
+
+(A) 40 C.F.R. part 62, subpart HHH, as in effect on May 16, 2023; or
+
+(B) 40 C.F.R. part 60, subpart Ec, as in effect on May 16, 2023; or
+
+(b) That is covered by a state or tribal plan for existing hospital, medical and infectious waste incinerators approved by the federal Environmental Protection Agency. [2019 c.659 §9; 2023 c.91 §1]
+
+Note: See note under 459A.200.
 
 ## Provenance & change history
 

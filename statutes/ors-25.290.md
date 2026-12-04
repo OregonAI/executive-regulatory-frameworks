@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,11 +60,9 @@ ORS 25.290 — Determining disposable income of obligor; offsets; rules. Chapter
 
 ## Full text
 
-25.290 Determining disposable income of obligor; offsets; rules.
+25.290 Determining disposable income of obligor; offsets; rules. (1) In determining the disposable income of an obligor, the obligor may claim offsets against gross receipts for ordinary and necessary business expenses and taxes directly related to the income withheld. The obligor has the burden of proof and must furnish documentation to support any offsets claimed.
 
-(1) In determining the disposable income of an obligor, the obligor may claim offsets against gross receipts for ordinary and necessary business expenses and taxes directly related to the income withheld. The obligor has the burden of proof and must furnish documentation to support any offsets claimed.
-
-(2) The Department of Justice may adopt rules governing the determination of the income subject to withholding that remains after application of offsets. Withholding actions in a case that is not receiving child support services under ORS 25.080 may be appealed to the circuit court. [1995 c.608 §1b; 2003 c.73 §27; 2025 c.99 §24] 
+(2) The Department of Justice may adopt rules governing the determination of the income subject to withholding that remains after application of offsets. Withholding actions in a case that is not receiving child support services under ORS 25.080 may be appealed to the circuit court. [1995 c.608 §1b; 2003 c.73 §27; 2025 c.99 §24]
 
 ## Provenance & change history
 

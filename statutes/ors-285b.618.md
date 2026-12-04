@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,9 @@ ORS 285B.618 — Department estimate of program tax revenues; methodology. Chapt
 
 (1) Specify the methodology for estimating incremental Oregon Business Retention and Expansion Program tax revenues; and
 
-(2) Estimate incremental Oregon Business Retention and Expansion Program tax revenues. [2011 c.549 §7] Note: See note under 285B.600. 
+(2) Estimate incremental Oregon Business Retention and Expansion Program tax revenues. [2011 c.549 §7]
+
+Note: See note under 285B.600.
 
 ## Provenance & change history
 

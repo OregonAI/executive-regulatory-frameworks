@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 12.250 — Actions by state, county or public corporations. Chapter 12 (Limi
 
 ## Full text
 
-12.250 Actions by state, county or public corporations. Unless otherwise made applicable thereto, the limitations prescribed in this chapter shall not apply to actions brought in the name of the state, or any county, or other public corporation therein, or for its benefit. 
+12.250 Actions by state, county or public corporations. Unless otherwise made applicable thereto, the limitations prescribed in this chapter shall not apply to actions brought in the name of the state, or any county, or other public corporation therein, or for its benefit.
 
 ## Provenance & change history
 

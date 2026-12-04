@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 94.585 — Authority to amend declaration and initial bylaws to comply with 
 
 ## Full text
 
-94.585 Authority to amend declaration and initial bylaws to comply with federal or state laws. A declarant may amend the declaration or initial bylaws in order to comply with requirements of the Federal Housing Administration, the United States Department of Veterans Affairs, Rural Development or the Farm Service Agency of the United States Department of Agriculture, the Federal National Mortgage Association, the Government National Mortgage Association, the Federal Home Loan Mortgage Corporation, any department, bureau, board, commission or agency of the United States or the State of Oregon or any corporation wholly owned, directly or indirectly, by the United States or the State of Oregon that insures, guarantees or provides financing for a planned community or lots in a planned community. However, if the need to amend the declaration or the initial bylaws occurs after the turnover to the homeowners association has occurred, the amendment must be approved by the association in accordance with the approval provisions of the declaration or bylaws. [1981 c.782 §19; 1991 c.67 §18; 1999 c.677 §6; 2007 c.71 §26] 
+94.585 Authority to amend declaration and initial bylaws to comply with federal or state laws. A declarant may amend the declaration or initial bylaws in order to comply with requirements of the Federal Housing Administration, the United States Department of Veterans Affairs, Rural Development or the Farm Service Agency of the United States Department of Agriculture, the Federal National Mortgage Association, the Government National Mortgage Association, the Federal Home Loan Mortgage Corporation, any department, bureau, board, commission or agency of the United States or the State of Oregon or any corporation wholly owned, directly or indirectly, by the United States or the State of Oregon that insures, guarantees or provides financing for a planned community or lots in a planned community. However, if the need to amend the declaration or the initial bylaws occurs after the turnover to the homeowners association has occurred, the amendment must be approved by the association in accordance with the approval provisions of the declaration or bylaws. [1981 c.782 §19; 1991 c.67 §18; 1999 c.677 §6; 2007 c.71 §26]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.100 — Power of court on review; appeal. Chapter 34 (Writs), 2025 Editio
 
 ## Full text
 
-34.100 Power of court on review; appeal. Upon the review, the court shall have power to affirm, modify, reverse or annul the decision or determination reviewed, and if necessary, to award restitution to the plaintiff, or to direct the inferior court, officer, or tribunal to proceed in the matter reviewed according to its decision. From the judgment of the circuit court on review, an appeal may be taken in like manner and with like effect as from a judgment of a circuit court in an action. [Amended by 1973 c.197 §2; 1981 c.178 §2] 
+34.100 Power of court on review; appeal. Upon the review, the court shall have power to affirm, modify, reverse or annul the decision or determination reviewed, and if necessary, to award restitution to the plaintiff, or to direct the inferior court, officer, or tribunal to proceed in the matter reviewed according to its decision. From the judgment of the circuit court on review, an appeal may be taken in like manner and with like effect as from a judgment of a circuit court in an action. [Amended by 1973 c.197 §2; 1981 c.178 §2]
 
 ## Provenance & change history
 

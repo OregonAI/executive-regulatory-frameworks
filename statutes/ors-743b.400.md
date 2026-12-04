@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 743B.400 — Decisions regarding health care facility length of stay, level 
 
 ## Full text
 
-743B.400 Decisions regarding health care facility length of stay, level of care and follow-up care.
+743B.400 Decisions regarding health care facility length of stay, level of care and follow-up care. (1) All clinical decisions regarding length of stay in a health care facility as defined in ORS 442.015, transfer between levels of care and follow-up care shall be the decision of the treating provider in consultation with the patient, as appropriate.
 
-(1) All clinical decisions regarding length of stay in a health care facility as defined in ORS 442.015, transfer between levels of care and follow-up care shall be the decision of the treating provider in consultation with the patient, as appropriate.
-
-(2) An insurer may not terminate or restrict the practice privileges of any provider solely on the basis of one or more decisions made pursuant to subsection
-
-(1) of this section. [Formerly 743.829] 
+(2) An insurer may not terminate or restrict the practice privileges of any provider solely on the basis of one or more decisions made pursuant to subsection (1) of this section. [Formerly 743.829]
 
 ## Provenance & change history
 

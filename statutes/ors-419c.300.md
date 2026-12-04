@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419C.300 — Time limits on issuance of summons. Chapter 419C (Chapter 419C)
 
 ## Full text
 
-419C.300 Time limits on issuance of summons. Promptly after the petition is filed, there shall be an investigation of the circumstances concerning the youth. No later than 60 days after the petition is filed, summons may be issued. [1993 c.33 §202] 
+419C.300 Time limits on issuance of summons. Promptly after the petition is filed, there shall be an investigation of the circumstances concerning the youth. No later than 60 days after the petition is filed, summons may be issued. [1993 c.33 §202]
 
 ## Provenance & change history
 

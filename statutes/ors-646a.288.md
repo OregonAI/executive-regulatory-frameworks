@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 646A.288 — Presumptions in cause of action brought under ORS 646A.284 or 6
 
 (1) A simulated invoice that has been paid by five or more persons could be mistaken for an invoice by a reasonable recipient.
 
-(2) A person knows that a simulated invoice uttered simultaneously with a copy of a publication or portion of a publication previously ordered by the recipient from a person other than the person uttering the simulated invoice could be mistaken for an invoice by a reasonable recipient. [Formerly 646.300] 
+(2) A person knows that a simulated invoice uttered simultaneously with a copy of a publication or portion of a publication previously ordered by the recipient from a person other than the person uttering the simulated invoice could be mistaken for an invoice by a reasonable recipient. [Formerly 646.300]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -59,19 +59,15 @@ ORS 25.785 — Issuing entities to require Social Security number or other ident
 
 ## Full text
 
-25.785 Issuing entities to require Social Security number or other identification.
+25.785 Issuing entities to require Social Security number or other identification. (1) Any state agency, board or commission that is authorized to issue an occupational, professional, recreational or driver license, certificate, permit or registration subject to suspension under ORS 25.750 to 25.783 shall require that an individual’s Social Security number be recorded on an application for, or form for renewal of, a license, certificate, permit or registration and to the maximum extent feasible shall include the Social Security number in automated databases containing information about the individual. If the individual does not have a Social Security number, the state agency, board or commission may accept the individual’s federal individual taxpayer identification number or identification issued by the federal government.
 
-(1) Any state agency, board or commission that is authorized to issue an occupational, professional, recreational or driver license, certificate, permit or registration subject to suspension under ORS 25.750 to 25.783 shall require that an individual’s Social Security number be recorded on an application for, or form for renewal of, a license, certificate, permit or registration and to the maximum extent feasible shall include the Social Security number in automated databases containing information about the individual. If the individual does not have a Social Security number, the state agency, board or commission may accept the individual’s federal individual taxpayer identification number or identification issued by the federal government.
+(2) If an individual does not have a Social Security number, a federal individual taxpayer identification number or identification issued by the federal government, a state agency, board or commission described in subsection (1) of this section may accept a written statement from the individual to fulfill the requirement in subsection (1) of this section.
 
-(2) If an individual does not have a Social Security number, a federal individual taxpayer identification number or identification issued by the federal government, a state agency, board or commission described in subsection
+(3) An individual may not submit to a state agency, board or commission a written statement described in subsection (2) of this section knowing the statement to be false. [1997 c.746 §117; 1999 c.80 §93; 2003 c.610 §1; 2005 c.22 §17; 2025 c.99 §3]
 
-(1) of this section may accept a written statement from the individual to fulfill the requirement in subsection
+Note: 25.785 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 25 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
-(1) of this section.
-
-(3) An individual may not submit to a state agency, board or commission a written statement described in subsection
-
-(2) of this section knowing the statement to be false. [1997 c.746 §117; 1999 c.80 §93; 2003 c.610 §1; 2005 c.22 §17; 2025 c.99 §3] Note: 25.785 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 25 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. EMPLOYER REPORTING PROGRAM 
+EMPLOYER REPORTING PROGRAM
 
 ## Provenance & change history
 

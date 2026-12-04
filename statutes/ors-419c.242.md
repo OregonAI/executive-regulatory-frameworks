@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 419C.242 — Revocation and modification of agreement. Chapter 419C (Chapter
 
 ## Full text
 
-419C.242 Revocation and modification of agreement.
+419C.242 Revocation and modification of agreement. (1) If a formal accountability agreement is revoked pursuant to ORS 419C.239, the juvenile department shall either extend the agreement pursuant to subsection (2) of this section or file a petition with the juvenile court, and an adjudicatory hearing may be held.
 
-(1) If a formal accountability agreement is revoked pursuant to ORS 419C.239, the juvenile department shall either extend the agreement pursuant to subsection
-
-(2) of this section or file a petition with the juvenile court, and an adjudicatory hearing may be held.
-
-(2) If the juvenile department has reasonable cause to believe that the youth has failed to carry out the terms of the formal accountability agreement or has committed a subsequent offense, in lieu of revoking the agreement, the department may modify the terms of the agreement and extend the period of the agreement for an additional six months from the date on which the modification was made with the consent of the youth and the youth’s counsel, if any. The period of a formal accountability agreement may be extended only once under this subsection. [1993 c.33 §193; 1995 c.422 §125] 
+(2) If the juvenile department has reasonable cause to believe that the youth has failed to carry out the terms of the formal accountability agreement or has committed a subsequent offense, in lieu of revoking the agreement, the department may modify the terms of the agreement and extend the period of the agreement for an additional six months from the date on which the modification was made with the consent of the youth and the youth’s counsel, if any. The period of a formal accountability agreement may be extended only once under this subsection. [1993 c.33 §193; 1995 c.422 §125]
 
 ## Provenance & change history
 

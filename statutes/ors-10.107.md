@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 10.107 — Implementation of “one day, one trial” jury service. Chapter 
 
 ## Full text
 
-10.107 Implementation of “one day, one trial” jury service. The Chief Justice of the Supreme Court shall take all reasonable actions necessary to expedite implementation of juror service procedures for circuit courts that will allow a person called for jury service to serve for one day, or for one trial if selected to serve on a trial. [1999 c.1085 §10] 
+10.107 Implementation of “one day, one trial” jury service. The Chief Justice of the Supreme Court shall take all reasonable actions necessary to expedite implementation of juror service procedures for circuit courts that will allow a person called for jury service to serve for one day, or for one trial if selected to serve on a trial. [1999 c.1085 §10]
 
 ## Provenance & change history
 

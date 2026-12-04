@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 308A.125 — Historic cemeteries within exclusive farm use zones; partition;
 
 ## Full text
 
-308A.125 Historic cemeteries within exclusive farm use zones; partition; effect of disqualification. Any land that has received special assessment as exclusive farm use zone farmland, has been used as a cemetery at any time between 1810 to 1950, contains fewer than 50 marked graves, is less than one acre in size and was issued a patent, whether recorded or unrecorded, before 1900 may be partitioned from a parcel that shall continue to qualify for special assessment. The parcel that continues in special assessment and the partitioned cemetery shall not be subject to the provisions of ORS 308A.703 as a result of partitioning under this section. [Formerly 308.400] 
+308A.125 Historic cemeteries within exclusive farm use zones; partition; effect of disqualification. Any land that has received special assessment as exclusive farm use zone farmland, has been used as a cemetery at any time between 1810 to 1950, contains fewer than 50 marked graves, is less than one acre in size and was issued a patent, whether recorded or unrecorded, before 1900 may be partitioned from a parcel that shall continue to qualify for special assessment. The parcel that continues in special assessment and the partitioned cemetery shall not be subject to the provisions of ORS 308A.703 as a result of partitioning under this section. [Formerly 308.400]
 
 ## Provenance & change history
 

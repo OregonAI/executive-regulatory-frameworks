@@ -23,7 +23,7 @@ enacted: 2020
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,11 @@ ORS 419B.665 — Rules. Chapter 419B (Juvenile Code: Dependency), 2025 Edition.
 
 ## Full text
 
-419B.665 Rules. The Department of Human Services and the Judicial Department may adopt rules to implement ORS 419B.600 to 419B.654. [2020 s.s.1 c.14 §65] Note: See note under 419B.600. JUVENILE COURT DEPENDENCY PROCEDURE 
+419B.665 Rules. The Department of Human Services and the Judicial Department may adopt rules to implement ORS 419B.600 to 419B.654. [2020 s.s.1 c.14 §65]
+
+Note: See note under 419B.600.
+
+JUVENILE COURT DEPENDENCY PROCEDURE
 
 ## Provenance & change history
 

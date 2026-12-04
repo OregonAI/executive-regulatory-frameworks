@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 40.330 — Rule 605. Competency of judge as witness. Chapter 40 (Evidence Co
 
 ## Full text
 
-40.330 Rule 605. Competency of judge as witness. The judge presiding at the trial may not testify in that trial as a witness. No objection need be made in order to preserve the point. [1981 c.892 §48] 
+40.330 Rule 605. Competency of judge as witness. The judge presiding at the trial may not testify in that trial as a witness. No objection need be made in order to preserve the point. [1981 c.892 §48]
 
 ## Provenance & change history
 

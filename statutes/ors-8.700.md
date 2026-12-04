@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 8.700 — Register to be kept. Chapter 8 (Court Officers and District Attorn
 
 ## Full text
 
-8.700 Register to be kept. The district attorney must keep a register of official business, in which the district attorney shall make a note of every action, suit or proceeding commenced or defended by the district attorney in official capacity, and the proceedings therein. The register shall, at the expiration of the term of office of the district attorney, be delivered by the district attorney to the successor in office. 
+8.700 Register to be kept. The district attorney must keep a register of official business, in which the district attorney shall make a note of every action, suit or proceeding commenced or defended by the district attorney in official capacity, and the proceedings therein. The register shall, at the expiration of the term of office of the district attorney, be delivered by the district attorney to the successor in office.
 
 ## Provenance & change history
 

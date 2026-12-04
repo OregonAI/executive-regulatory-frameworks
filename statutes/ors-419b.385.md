@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419B.385 — Parent or guardian as party. Chapter 419B (Chapter 419B), 2025 
 
 ## Full text
 
-419B.385 Parent or guardian as party. A parent or legal guardian of a ward, if such parent or guardian was served with summons under ORS 419B.812 to 419B.839 prior to the adjudication, is subject to the jurisdiction of the court for purposes of this section. The court may order the parent or guardian to assist the court in any reasonable manner in providing appropriate education or counseling for the ward. [1993 c.33 §118; 2001 c.622 §49; 2003 c.396 §68] 
+419B.385 Parent or guardian as party. A parent or legal guardian of a ward, if such parent or guardian was served with summons under ORS 419B.812 to 419B.839 prior to the adjudication, is subject to the jurisdiction of the court for purposes of this section. The court may order the parent or guardian to assist the court in any reasonable manner in providing appropriate education or counseling for the ward. [1993 c.33 §118; 2001 c.622 §49; 2003 c.396 §68]
 
 ## Provenance & change history
 

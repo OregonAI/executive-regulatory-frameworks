@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,9 +49,7 @@ ORS 238A.155 — Retirement credit for periods of disability. Chapter 238A (Chap
 
 ## Full text
 
-238A.155 Retirement credit for periods of disability.
-
-(1) Notwithstanding any other provision of ORS 238A.100 to 238A.250, an active member of the pension program who becomes disabled shall accrue retirement credit and hours of service credit for vesting purposes for the period during which the member is disabled.
+238A.155 Retirement credit for periods of disability. (1) Notwithstanding any other provision of ORS 238A.100 to 238A.250, an active member of the pension program who becomes disabled shall accrue retirement credit and hours of service credit for vesting purposes for the period during which the member is disabled.
 
 (2) Retirement credit accrues under this section only for as long as the member remains disabled or until the member reaches the normal retirement age under ORS 238A.160.
 
@@ -59,7 +57,13 @@ ORS 238A.155 — Retirement credit for periods of disability. Chapter 238A (Chap
 
 (4) Retirement credit for the period of disability under this section shall be classified the same as the member’s last qualifying position prior to the disability.
 
-(5) A pension program member is considered to be disabled for the purpose of this section if: (a)(A) Except as provided in subparagraph (B) of this paragraph, the member is found, after being examined by one or more physicians selected by the Public Employees Retirement Board, to be mentally or physically incapacitated for an extended duration and unable to perform any work for which qualified, by reason of injury or disease that was not intentionally self-inflicted; or (B) If the member was employed as a police officer or firefighter at the time the member became disabled, the member is found, after being examined by one or more physicians selected by the board, to be mentally or physically incapacitated for an extended duration and unable to perform the work the member performed at the time the member became disabled, by reason of injury or disease that was not intentionally self-inflicted; or (b) The member receives workers’ compensation benefits by reason of injury or disease that was sustained while in actual performance of duty with a participating public employer and that was not intentionally self-inflicted and returns to employment with a participating public employer after the period of disability. [2003 c.733 §14; 2017 c.653 §1; 2019 c.57 §12; 2023 c.404 §13; 2025 c.168 §9] 
+(5) A pension program member is considered to be disabled for the purpose of this section if:
+
+(a)(A) Except as provided in subparagraph (B) of this paragraph, the member is found, after being examined by one or more physicians selected by the Public Employees Retirement Board, to be mentally or physically incapacitated for an extended duration and unable to perform any work for which qualified, by reason of injury or disease that was not intentionally self-inflicted; or
+
+(B) If the member was employed as a police officer or firefighter at the time the member became disabled, the member is found, after being examined by one or more physicians selected by the board, to be mentally or physically incapacitated for an extended duration and unable to perform the work the member performed at the time the member became disabled, by reason of injury or disease that was not intentionally self-inflicted; or
+
+(b) The member receives workers’ compensation benefits by reason of injury or disease that was sustained while in actual performance of duty with a participating public employer and that was not intentionally self-inflicted and returns to employment with a participating public employer after the period of disability. [2003 c.733 §14; 2017 c.653 §1; 2019 c.57 §12; 2023 c.404 §13; 2025 c.168 §9]
 
 ## Provenance & change history
 

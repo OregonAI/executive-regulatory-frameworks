@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 86.040 — Improvements on mortgaged lands. Chapter 86 (Mortgages; Trust Dee
 
 ## Full text
 
-86.040 Improvements on mortgaged lands. No person shall sell, dispose of, remove or damage any building or other improvements upon mortgaged lands. All such improvements are deemed a part of the mortgaged property and are subject to the mortgage lien. When any improvements are removed from the mortgaged premises in violation of this section, the mortgagee may follow and regain possession of such improvements wherever found or may recover the reasonable value thereof from the person removing them. 
+86.040 Improvements on mortgaged lands. No person shall sell, dispose of, remove or damage any building or other improvements upon mortgaged lands. All such improvements are deemed a part of the mortgaged property and are subject to the mortgage lien. When any improvements are removed from the mortgaged premises in violation of this section, the mortgagee may follow and regain possession of such improvements wherever found or may recover the reasonable value thereof from the person removing them.
 
 ## Provenance & change history
 

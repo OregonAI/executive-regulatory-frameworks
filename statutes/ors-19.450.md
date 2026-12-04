@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,11 @@ ORS 19.450 — Appellate judgment; when effective; effect of entry in trial cour
 
 ## Full text
 
-19.450 Appellate judgment; when effective; effect of entry in trial court register; effect on judgment lien.
+19.450 Appellate judgment; when effective; effect of entry in trial court register; effect on judgment lien. (1) As used in this section:
 
-(1) As used in this section: (a) “Appellate judgment” means the decision of the Court of Appeals or Supreme Court, or such portion of the decision as may be specified by the rule of the Supreme Court or the Court of Appeals, together with an award of attorney fees or allowance of costs and disbursements, if any. (b) “Decision” means a memorandum opinion, an opinion indicating the author or an order denying or dismissing an appeal issued by the Court of Appeals or the Supreme Court. The decision shall state the court’s disposition of the judgment being appealed, and may provide for final disposition of the cause. The decision shall designate the prevailing party or parties, state whether a party or parties will be allowed costs and disbursements, and if so, by whom the costs and disbursements will be paid.
+(a) “Appellate judgment” means the decision of the Court of Appeals or Supreme Court, or such portion of the decision as may be specified by the rule of the Supreme Court or the Court of Appeals, together with an award of attorney fees or allowance of costs and disbursements, if any.
+
+(b) “Decision” means a memorandum opinion, an opinion indicating the author or an order denying or dismissing an appeal issued by the Court of Appeals or the Supreme Court. The decision shall state the court’s disposition of the judgment being appealed, and may provide for final disposition of the cause. The decision shall designate the prevailing party or parties, state whether a party or parties will be allowed costs and disbursements, and if so, by whom the costs and disbursements will be paid.
 
 (2) As to appeals from circuit and tax courts, the appellate judgment is effective when a copy of the appellate judgment is entered in the court’s register and sent by the State Court Administrator to the court from which the appeal was taken. When the State Court Administrator sends a copy of the appellate judgment to the court from which the appeal was taken, the administrator also shall send a copy to the parties to the appeal.
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -66,7 +66,19 @@ ORS 181A.725 — Oregon Community Crime Prevention Information Center; duties. C
 
 (8) Coordinate the efforts of law enforcement agencies and local crime prevention councils and programs to prevent the victimization of children by criminal acts and to prevent the occurrence of criminal behavior by children and young persons through educational programs; and
 
-(9) Operate as a resource for local governments and upon the request of any local agency shall: (a) Provide technical assistance and crime prevention programs in the form of on-site visits, resource development and distribution, consultation, community resource identification, utilization, training and promotion of crime prevention programs or activities; (b) Review master copies of materials and resources, with the concurrence of any Oregon crime prevention association, for the purpose of increasing program efficiency, effectiveness and consistency; (c) Provide assistance in increasing the knowledge of community, business and governmental leaders concerning the theory and operation of crime prevention and how their involvement will assist in efforts to prevent crime; (d) Provide resource materials to and assistance in developing the skills of law enforcement personnel, which materials and skills are necessary to create successful crime prevention strategies that meet the needs of specific regions and communities throughout the state; (e) Act as a liaison between local, state and national agencies concerning crime prevention issues; and (f) Coordinate efforts with any statewide crime prevention association and receive from the association advice and direction for the operation of the center and related activities. [Formerly 181.755] 
+(9) Operate as a resource for local governments and upon the request of any local agency shall:
+
+(a) Provide technical assistance and crime prevention programs in the form of on-site visits, resource development and distribution, consultation, community resource identification, utilization, training and promotion of crime prevention programs or activities;
+
+(b) Review master copies of materials and resources, with the concurrence of any Oregon crime prevention association, for the purpose of increasing program efficiency, effectiveness and consistency;
+
+(c) Provide assistance in increasing the knowledge of community, business and governmental leaders concerning the theory and operation of crime prevention and how their involvement will assist in efforts to prevent crime;
+
+(d) Provide resource materials to and assistance in developing the skills of law enforcement personnel, which materials and skills are necessary to create successful crime prevention strategies that meet the needs of specific regions and communities throughout the state;
+
+(e) Act as a liaison between local, state and national agencies concerning crime prevention issues; and
+
+(f) Coordinate efforts with any statewide crime prevention association and receive from the association advice and direction for the operation of the center and related activities. [Formerly 181.755]
 
 ## Provenance & change history
 

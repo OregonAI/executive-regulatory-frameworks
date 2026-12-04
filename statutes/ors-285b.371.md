@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,7 +60,7 @@ ORS 285B.371 — State interest in eligible projects not necessary for loans; se
 
 ## Full text
 
-285B.371 State interest in eligible projects not necessary for loans; security. The state, acting through the Oregon Business Development Commission, may loan the proceeds of the bonds authorized by ORS 285B.320 to 285B.371 for eligible projects without the necessity of the state having any ownership or leasehold interest in the eligible projects. Loans made pursuant to this section shall be secured, if at all, to the extent deemed necessary or desirable by the commission. [Formerly 285.393; 1999 c.509 §40; 2007 c.783 §102; 2009 c.830 §92] 
+285B.371 State interest in eligible projects not necessary for loans; security. The state, acting through the Oregon Business Development Commission, may loan the proceeds of the bonds authorized by ORS 285B.320 to 285B.371 for eligible projects without the necessity of the state having any ownership or leasehold interest in the eligible projects. Loans made pursuant to this section shall be secured, if at all, to the extent deemed necessary or desirable by the commission. [Formerly 285.393; 1999 c.509 §40; 2007 c.783 §102; 2009 c.830 §92]
 
 ## Provenance & change history
 

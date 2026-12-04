@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,27 @@ ORS 30.866 — Action for issuance or violation of stalking protective order; at
 
 ## Full text
 
-30.866 Action for issuance or violation of stalking protective order; attorney fees.
+30.866 Action for issuance or violation of stalking protective order; attorney fees. (1) A petitioner may bring a civil action in a circuit court for a court’s stalking protective order or for damages, or both, against a respondent if:
 
-(1) A petitioner may bring a civil action in a circuit court for a court’s stalking protective order or for damages, or both, against a respondent if: (a) The respondent intentionally, knowingly or recklessly engages in repeated and unwanted contact with the petitioner or a member of the petitioner’s immediate family or household thereby alarming or coercing the petitioner; (b) It is objectively reasonable for a person in the petitioner’s situation to have been alarmed or coerced by the contact; and (c) The repeated and unwanted contact causes the petitioner reasonable apprehension regarding the personal safety of the petitioner or a member of the petitioner’s immediate family or household.
+(a) The respondent intentionally, knowingly or recklessly engages in repeated and unwanted contact with the petitioner or a member of the petitioner’s immediate family or household thereby alarming or coercing the petitioner;
 
-(2) At the time the petition is filed, the court, upon a finding of probable cause based on the allegations in the petition, shall enter a temporary court’s stalking protective order that may include, but is not limited to, all contact listed in ORS 163.730. The petition and the temporary order shall be served upon the respondent with an order requiring the respondent to personally appear before the court to show cause why the temporary order should not be continued for an indefinite period. (3)(a) At the hearing, whether or not the respondent appears, the court may continue the hearing for up to 30 days or may proceed to enter a court’s stalking protective order and take other action as provided in ORS 163.738. (b) If respondent fails to appear after being served as required by subsection
+(b) It is objectively reasonable for a person in the petitioner’s situation to have been alarmed or coerced by the contact; and
 
-(2) of this section, the court may issue a warrant of arrest as provided in ORS 133.110 in order to ensure the appearance of the respondent in court.
+(c) The repeated and unwanted contact causes the petitioner reasonable apprehension regarding the personal safety of the petitioner or a member of the petitioner’s immediate family or household.
 
-(4) The petitioner may recover: (a) Both special and general damages, including damages for emotional distress; (b) Punitive damages; and (c) Reasonable attorney fees and costs.
+(2) At the time the petition is filed, the court, upon a finding of probable cause based on the allegations in the petition, shall enter a temporary court’s stalking protective order that may include, but is not limited to, all contact listed in ORS 163.730. The petition and the temporary order shall be served upon the respondent with an order requiring the respondent to personally appear before the court to show cause why the temporary order should not be continued for an indefinite period.
+
+(3)(a) At the hearing, whether or not the respondent appears, the court may continue the hearing for up to 30 days or may proceed to enter a court’s stalking protective order and take other action as provided in ORS 163.738.
+
+(b) If respondent fails to appear after being served as required by subsection (2) of this section, the court may issue a warrant of arrest as provided in ORS 133.110 in order to ensure the appearance of the respondent in court.
+
+(4) The petitioner may recover:
+
+(a) Both special and general damages, including damages for emotional distress;
+
+(b) Punitive damages; and
+
+(c) Reasonable attorney fees and costs.
 
 (5) The court may enter an order under this section against a minor respondent without appointment of a guardian ad litem.
 
@@ -72,7 +84,9 @@ ORS 30.866 — Action for issuance or violation of stalking protective order; at
 
 (11) ORS 163.741 applies to protective orders issued under this section.
 
-(12) Except for purposes of impeachment, a statement made by the respondent at a hearing under this section may not be used as evidence in a prosecution for stalking as defined in ORS 163.732 or for violating a court’s stalking protective order as defined in ORS 163.750. [1993 c.626 §9; 1995 c.353 §6; 1999 c.1052 §4; 2003 c.292 §3; 2015 c.89 §1; 2021 c.274 §1] Note: Definitions for 30.866 are found in 163.730. 
+(12) Except for purposes of impeachment, a statement made by the respondent at a hearing under this section may not be used as evidence in a prosecution for stalking as defined in ORS 163.732 or for violating a court’s stalking protective order as defined in ORS 163.750. [1993 c.626 §9; 1995 c.353 §6; 1999 c.1052 §4; 2003 c.292 §3; 2015 c.89 §1; 2021 c.274 §1]
+
+Note: Definitions for 30.866 are found in 163.730.
 
 ## Provenance & change history
 

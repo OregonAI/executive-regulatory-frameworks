@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 87.581 — Liability of person or insurer to hospital, physician, physician 
 
 ## Full text
 
-87.581 Liability of person or insurer to hospital, physician, physician associate or nurse practitioner; conditions; deadline for filing claim.
+87.581 Liability of person or insurer to hospital, physician, physician associate or nurse practitioner; conditions; deadline for filing claim. (1) A person or insurer shall be liable to a hospital and physician, physician associate or nurse practitioner for the reasonable value of hospitalization services and medical treatment rendered out of the moneys due under any payment, award, judgment, settlement or compromise, after paying the attorney fees, costs and expenses incurred in connection therewith, or the proportion of that amount as determined under ORS 87.555 (3), if the person or insurer:
 
-(1) A person or insurer shall be liable to a hospital and physician, physician associate or nurse practitioner for the reasonable value of hospitalization services and medical treatment rendered out of the moneys due under any payment, award, judgment, settlement or compromise, after paying the attorney fees, costs and expenses incurred in connection therewith, or the proportion of that amount as determined under ORS 87.555 (3), if the person or insurer: (a) Has received a notice of lien that complies with ORS 87.565; (b) Has not paid the hospital and physician, physician associate or nurse practitioner the reasonable value of hospitalization services and medical treatment that the hospital and physician, physician associate or nurse practitioner rendered; and (c) Pays moneys to the injured person, the heirs or personal representative of the injured person, the attorney for the injured person or for the heirs or personal representative of the injured person, or a person not claiming a valid lien under ORS 87.555, as compensation for the injury suffered or as payment for the costs of hospitalization services or medical treatment incurred by the injured person.
+(a) Has received a notice of lien that complies with ORS 87.565;
 
-(2) An action arising under subsection
+(b) Has not paid the hospital and physician, physician associate or nurse practitioner the reasonable value of hospitalization services and medical treatment that the hospital and physician, physician associate or nurse practitioner rendered; and
 
-(1) of this section shall be commenced within 180 days after the date of payment under subsection (1)(c) of this section. [1999 c.146 §7 (enacted in lieu of 87.580); 2014 c.45 §9; 2024 c.73 §26] 
+(c) Pays moneys to the injured person, the heirs or personal representative of the injured person, the attorney for the injured person or for the heirs or personal representative of the injured person, or a person not claiming a valid lien under ORS 87.555, as compensation for the injury suffered or as payment for the costs of hospitalization services or medical treatment incurred by the injured person.
+
+(2) An action arising under subsection (1) of this section shall be commenced within 180 days after the date of payment under subsection (1)(c) of this section. [1999 c.146 §7 (enacted in lieu of 87.580); 2014 c.45 §9; 2024 c.73 §26]
 
 ## Provenance & change history
 

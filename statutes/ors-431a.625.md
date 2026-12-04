@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 431A.625 — Oregon Health Authority to establish services and programs. Cha
 
 ## Full text
 
-431A.625 Oregon Health Authority to establish services and programs.
+431A.625 Oregon Health Authority to establish services and programs. (1) The Oregon Health Authority shall establish an acquired immune deficiency syndrome program:
 
-(1) The Oregon Health Authority shall establish an acquired immune deficiency syndrome program: (a) To provide education and prevention services to its clients; and (b) To provide education and prevention services to the public.
+(a) To provide education and prevention services to its clients; and
 
-(2) Programs authorized by this section may be operated by the authority directly or under contract with public and private agencies. [Formerly 431.830] ALZHEIMER’S DISEASE 
+(b) To provide education and prevention services to the public.
+
+(2) Programs authorized by this section may be operated by the authority directly or under contract with public and private agencies. [Formerly 431.830]
+
+ALZHEIMER’S DISEASE
 
 ## Provenance & change history
 

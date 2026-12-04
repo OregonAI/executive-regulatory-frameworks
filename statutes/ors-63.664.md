@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 63.664 — Procedure for judicial dissolution. Chapter 63 (Limited Liability
 
 ## Full text
 
-63.664 Procedure for judicial dissolution.
-
-(1) Venue for a proceeding by the Attorney General to dissolve a limited liability company lies in Marion County. Venue for a proceeding brought by any other party named in ORS 63.661 lies in the county where a limited liability company’s principal office is located or, if the principal office is not in this state, where its registered office is or was last located.
+63.664 Procedure for judicial dissolution. (1) Venue for a proceeding by the Attorney General to dissolve a limited liability company lies in Marion County. Venue for a proceeding brought by any other party named in ORS 63.661 lies in the county where a limited liability company’s principal office is located or, if the principal office is not in this state, where its registered office is or was last located.
 
 (2) It is not necessary to make members parties to a proceeding to dissolve a limited liability company unless relief is sought against them individually.
 
-(3) A court in a proceeding brought to judicially dissolve a limited liability company may issue injunctions, appoint a receiver or a custodian with all powers and duties the court directs, and take other action required to preserve or liquidate the limited liability company’s assets wherever located or carry on the business of the limited liability company. [1993 c.173 §67] 
+(3) A court in a proceeding brought to judicially dissolve a limited liability company may issue injunctions, appoint a receiver or a custodian with all powers and duties the court directs, and take other action required to preserve or liquidate the limited liability company’s assets wherever located or carry on the business of the limited liability company. [1993 c.173 §67]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,15 @@ ORS 94.673 — When compliance with specified provisions of ORS 94.640 and 94.67
 
 ## Full text
 
-94.673 When compliance with specified provisions of ORS 94.640 and 94.670 required.
+94.673 When compliance with specified provisions of ORS 94.640 and 94.670 required. (1) The homeowners association of a subdivision that received preliminary plat approval before July 1, 1982, shall comply with the provisions of ORS 94.640 (1), (3), (4) and (8), 94.644 and 94.670 if:
 
-(1) The homeowners association of a subdivision that received preliminary plat approval before July 1, 1982, shall comply with the provisions of ORS 94.640 (1), (3),
+(a) An owner submits a written request to the homeowners association to comply with the provisions;
 
-(4) and (8), 94.644 and 94.670 if: (a) An owner submits a written request to the homeowners association to comply with the provisions; (b) The subdivision otherwise conforms to the description of a planned community under ORS 94.550; and (c) The subdivision is not otherwise exempted under ORS 94.570.
+(b) The subdivision otherwise conforms to the description of a planned community under ORS 94.550; and
 
-(2) A homeowners association board of directors is not subject to ORS 94.780 unless the association fails to comply with subsection
+(c) The subdivision is not otherwise exempted under ORS 94.570.
 
-(1) of this section after receiving a written request from an owner. [1983 c.206 §6; 2001 c.756 §59; 2011 c.532 §18; 2021 c.40 §14] 
+(2) A homeowners association board of directors is not subject to ORS 94.780 unless the association fails to comply with subsection (1) of this section after receiving a written request from an owner. [1983 c.206 §6; 2001 c.756 §59; 2011 c.532 §18; 2021 c.40 §14]
 
 ## Provenance & change history
 

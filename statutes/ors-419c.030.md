@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 419C.030 — Screening for sex trafficking victims; resource referral. Chapt
 
 ## Full text
 
-419C.030 Screening for sex trafficking victims; resource referral.
+419C.030 Screening for sex trafficking victims; resource referral. (1) As soon as practicable after a youth or adjudicated youth is taken into custody under this chapter or, if the youth or adjudicated youth is not taken into custody, at the point of intake, a county juvenile department shall ensure that the youth or adjudicated youth is screened to determine whether the youth or adjudicated youth is a victim of sex trafficking. If the screening indicates that the youth or adjudicated youth is or has been a victim of sex trafficking, the screener shall immediately report the suspected sex trafficking as required under ORS 419B.010 and the county juvenile department shall ensure that the youth or adjudicated youth is referred to appropriate resources, including access to a special advocate.
 
-(1) As soon as practicable after a youth or adjudicated youth is taken into custody under this chapter or, if the youth or adjudicated youth is not taken into custody, at the point of intake, a county juvenile department shall ensure that the youth or adjudicated youth is screened to determine whether the youth or adjudicated youth is a victim of sex trafficking. If the screening indicates that the youth or adjudicated youth is or has been a victim of sex trafficking, the screener shall immediately report the suspected sex trafficking as required under ORS 419B.010 and the county juvenile department shall ensure that the youth or adjudicated youth is referred to appropriate resources, including access to a special advocate.
+(2) The Department of Justice:
 
-(2) The Department of Justice: (a) In consultation with the advisory committee appointed by the department under ORS 147.480, the Department of Human Services and the Oregon Youth Authority, shall maintain and make available to each county juvenile department a regularly updated list of referral resources. (b) In consultation with the advisory committee appointed by the Department of Justice under ORS 147.480, shall develop and provide training on the use of a standardized screening tool required to be used by a county juvenile department in carrying out the county juvenile department’s duties under this section.
+(a) In consultation with the advisory committee appointed by the department under ORS 147.480, the Department of Human Services and the Oregon Youth Authority, shall maintain and make available to each county juvenile department a regularly updated list of referral resources.
+
+(b) In consultation with the advisory committee appointed by the Department of Justice under ORS 147.480, shall develop and provide training on the use of a standardized screening tool required to be used by a county juvenile department in carrying out the county juvenile department’s duties under this section.
 
 (3) Each county juvenile department shall ensure that all staff of the county juvenile department who work directly with youths or adjudicated youths complete the screening tool training developed by the Department of Justice under this section. [2023 c.187 §2]
 

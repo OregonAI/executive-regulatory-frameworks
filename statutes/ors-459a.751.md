@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,19 @@ ORS 459A.751 — Review of convenience zones. Chapter 459A (Chapter 459A), 2025 
 
 ## Full text
 
-459A.751 Review of convenience zones.
+459A.751 Review of convenience zones. (1) No less than once every three years, the Oregon Liquor and Cannabis Commission shall review each convenience zone specified under ORS 459A.738 and each low-impact convenience zone. The review must include consultation with:
 
-(1) No less than once every three years, the Oregon Liquor and Cannabis Commission shall review each convenience zone specified under ORS 459A.738 and each low-impact convenience zone. The review must include consultation with: (a) The distributor cooperative; (b) Participating dealers within the convenience zone; and (c) If the boundary of the convenience zone is less than three and one-half miles from the redemption center, dealers that would be within the convenience zone if the boundary of the convenience zone were extended to three and one-half miles.
+(a) The distributor cooperative;
 
-(2) In conducting the review, the commission shall consider whether: (a) Any convenience zones specified under ORS 459A.738 should be classified as a low-impact convenience zone; and (b) Any convenience zone specified under ORS 459A.738 should have its boundary expanded. [2025 c.266 §5] 
+(b) Participating dealers within the convenience zone; and
+
+(c) If the boundary of the convenience zone is less than three and one-half miles from the redemption center, dealers that would be within the convenience zone if the boundary of the convenience zone were extended to three and one-half miles.
+
+(2) In conducting the review, the commission shall consider whether:
+
+(a) Any convenience zones specified under ORS 459A.738 should be classified as a low-impact convenience zone; and
+
+(b) Any convenience zone specified under ORS 459A.738 should have its boundary expanded. [2025 c.266 §5]
 
 ## Provenance & change history
 

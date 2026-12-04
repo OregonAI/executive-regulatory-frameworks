@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -55,9 +55,7 @@ ORS 329A.390 — Inspection; right to enter premises and to inspect records; inv
 
 ## Full text
 
-329A.390 Inspection; right to enter premises and to inspect records; investigation; rules.
-
-(1) Whenever an authorized representative of the Department of Early Learning and Care is advised or has reason to believe that child care that is subject to regulation by the department is being provided without a certification, registration or record, the authorized representative may visit and conduct an investigation of the facility at any reasonable time to determine whether the facility is subject to the requirements of ORS 181A.200, 329A.030 and 329A.250 to 329A.450.
+329A.390 Inspection; right to enter premises and to inspect records; investigation; rules. (1) Whenever an authorized representative of the Department of Early Learning and Care is advised or has reason to believe that child care that is subject to regulation by the department is being provided without a certification, registration or record, the authorized representative may visit and conduct an investigation of the facility at any reasonable time to determine whether the facility is subject to the requirements of ORS 181A.200, 329A.030 and 329A.250 to 329A.450.
 
 (2) At any reasonable time, an authorized representative of the department may conduct an investigation of any certified or registered child care facility or program recorded under ORS 329A.255 to determine whether the child care facility or program is in conformity with ORS 181A.200, 329A.030 and 329A.250 to 329A.450 and the rules promulgated pursuant to ORS 181A.195, 181A.200, 181A.215, 329A.030 and 329A.250 to 329A.450.
 
@@ -69,13 +67,41 @@ ORS 329A.390 — Inspection; right to enter premises and to inspect records; inv
 
 (6) A director or operator of a child care facility, a subsidized care facility, a preschool recorded program or a school-age recorded program shall permit an authorized representative of the department to inspect records of the facility or program and shall furnish promptly reports and information required by the department.
 
-(7) In conducting an investigation under this section, the department may: (a) Take evidence; (b) Take the depositions of witnesses, including the person under investigation, in the manner prescribed by law for depositions in civil actions; (c) Compel the appearance of witnesses, including the person under investigation, in the manner prescribed by law for appearances in civil actions; (d) Require answers to interrogatories; (e) Compel the production of books, papers, accounts, documents or testimony that pertains to the matter under investigation; (f) Issue subpoenas; and (g) Inspect the premises of the facility under investigation.
+(7) In conducting an investigation under this section, the department may:
+
+(a) Take evidence;
+
+(b) Take the depositions of witnesses, including the person under investigation, in the manner prescribed by law for depositions in civil actions;
+
+(c) Compel the appearance of witnesses, including the person under investigation, in the manner prescribed by law for appearances in civil actions;
+
+(d) Require answers to interrogatories;
+
+(e) Compel the production of books, papers, accounts, documents or testimony that pertains to the matter under investigation;
+
+(f) Issue subpoenas; and
+
+(g) Inspect the premises of the facility under investigation.
 
 (8) The department may share information regarding investigations or inspections conducted under this section with other public entities when the department determines that sharing the information would support the health or safety of children in child care.
 
-(9) The department shall make a reasonable attempt to identify any child care facility or person or place providing child care about which the department receives a complaint, including but not limited to a serious complaint, if the complaint includes, but is not limited to, any of the following information: (a) The name of a child in the care of the child care facility or person or place providing child care, or the child’s parent; (b) The name of a child care provider, a child care facility owner, operator or employee, or a person or place providing child care; (c) The name of the child care facility or person or place providing child care; (d) The phone number of the child care facility or person or place providing child care; or (e) The physical address of the child care facility or person or place providing child care.
+(9) The department shall make a reasonable attempt to identify any child care facility or person or place providing child care about which the department receives a complaint, including but not limited to a serious complaint, if the complaint includes, but is not limited to, any of the following information:
 
-(10) As used in this section: (a) “Serious complaint” has the meaning given that term by the Early Learning Council by rule. (b) “Serious complaint” includes notifications or reports of alleged child abuse received by the department. [Formerly 657A.390; 2015 c.758 §12; 2017 c.617 §3; 2019 c.187 §7; 2019 c.266 §1; 2022 c.90 §4; 2023 c.554 §30; 2023 c.594 §6] 
+(a) The name of a child in the care of the child care facility or person or place providing child care, or the child’s parent;
+
+(b) The name of a child care provider, a child care facility owner, operator or employee, or a person or place providing child care;
+
+(c) The name of the child care facility or person or place providing child care;
+
+(d) The phone number of the child care facility or person or place providing child care; or
+
+(e) The physical address of the child care facility or person or place providing child care.
+
+(10) As used in this section:
+
+(a) “Serious complaint” has the meaning given that term by the Early Learning Council by rule.
+
+(b) “Serious complaint” includes notifications or reports of alleged child abuse received by the department. [Formerly 657A.390; 2015 c.758 §12; 2017 c.617 §3; 2019 c.187 §7; 2019 c.266 §1; 2022 c.90 §4; 2023 c.554 §30; 2023 c.594 §6]
 
 ## Provenance & change history
 

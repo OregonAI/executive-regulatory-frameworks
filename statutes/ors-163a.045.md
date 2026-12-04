@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 163A.045 — Purpose of sex offender reporting obligation; rules. Chapter 16
 
 ## Full text
 
-163A.045 Purpose of sex offender reporting obligation; rules.
+163A.045 Purpose of sex offender reporting obligation; rules. (1) The purpose of ORS 163A.005 to 163A.235 is to assist law enforcement agencies in preventing future sex offenses.
 
-(1) The purpose of ORS 163A.005 to 163A.235 is to assist law enforcement agencies in preventing future sex offenses.
-
-(2) The Department of State Police may adopt rules to carry out the responsibilities of the department under ORS 163A.005 to 163A.235. [Formerly 181.814] 
+(2) The Department of State Police may adopt rules to carry out the responsibilities of the department under ORS 163A.005 to 163A.235. [Formerly 181.814]
 
 ## Provenance & change history
 

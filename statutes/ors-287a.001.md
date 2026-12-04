@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,13 +52,25 @@ ORS 287A.001 — Definitions for ORS chapter 287A. Chapter 287A (Chapter 287A), 
 
 (1) “Advance refunding bond” means a bond all or part of the proceeds of which are to be used to pay an outstanding bond one year or more after the advance refunding bond is issued.
 
-(2) “Agreement for exchange of interest rates” means a contract, or an option or forward commitment to enter into a contract, for an exchange of interest rates for related bonds that provides for: (a) Payments based on levels or changes in interest rates; or (b) Provisions to hedge payment, rate, spread or similar exposure including, but not limited to, an interest rate floor or cap or an option, put or call. (3)(a) “Bond” means a contractual undertaking or instrument of a public body to repay borrowed moneys. (b) “Bond” does not mean a credit enhancement device.
+(2) “Agreement for exchange of interest rates” means a contract, or an option or forward commitment to enter into a contract, for an exchange of interest rates for related bonds that provides for:
+
+(a) Payments based on levels or changes in interest rates; or
+
+(b) Provisions to hedge payment, rate, spread or similar exposure including, but not limited to, an interest rate floor or cap or an option, put or call.
+
+(3)(a) “Bond” means a contractual undertaking or instrument of a public body to repay borrowed moneys.
+
+(b) “Bond” does not mean a credit enhancement device.
 
 (4) “Capital construction” has the meaning given that term in ORS 310.140.
 
 (5) “Capital costs” has the meaning given that term in ORS 310.140.
 
-(6) “Capital improvements” has the meaning given that term in ORS 310.140. (7)(a) “Credit enhancement device” means a letter of credit, line of credit, standby bond purchase agreement, bond insurance policy, reserve surety bond or other device or facility used to enhance the creditworthiness, liquidity or marketability of bonds or agreements for exchange of interest rates. (b) “Credit enhancement device” does not mean a bond.
+(6) “Capital improvements” has the meaning given that term in ORS 310.140.
+
+(7)(a) “Credit enhancement device” means a letter of credit, line of credit, standby bond purchase agreement, bond insurance policy, reserve surety bond or other device or facility used to enhance the creditworthiness, liquidity or marketability of bonds or agreements for exchange of interest rates.
+
+(b) “Credit enhancement device” does not mean a bond.
 
 (8) “Current refunding bond” means a bond the proceeds of which are to be used to pay or purchase an outstanding bond less than one year after the current refunding bond is issued.
 
@@ -70,9 +82,31 @@ ORS 287A.001 — Definitions for ORS chapter 287A. Chapter 287A (Chapter 287A), 
 
 (12) “Operative document” means a bond declaration, trust agreement, indenture, security agreement or other document in which a public body pledges revenue or property as security for a bond.
 
-(13) “Pledge” means: (a) To create a lien on property pursuant to ORS 287A.140. (b) A lien on property created pursuant to ORS 287A.140. (c) To create a lien on property pursuant to ORS 287A.310. (d) A lien on property created pursuant to ORS 287A.310.
+(13) “Pledge” means:
 
-(14) “Public body” means: (a) A county of this state; (b) A city of this state; (c) A local service district as defined in ORS 174.116 (2); (d) A special government body as defined in ORS 174.117; (e) Oregon Health and Science University; (f) A public university listed in ORS 352.002; or (g) Any other political subdivision of this state that is authorized by the Legislative Assembly to issue bonds.
+(a) To create a lien on property pursuant to ORS 287A.140.
+
+(b) A lien on property created pursuant to ORS 287A.140.
+
+(c) To create a lien on property pursuant to ORS 287A.310.
+
+(d) A lien on property created pursuant to ORS 287A.310.
+
+(14) “Public body” means:
+
+(a) A county of this state;
+
+(b) A city of this state;
+
+(c) A local service district as defined in ORS 174.116 (2);
+
+(d) A special government body as defined in ORS 174.117;
+
+(e) Oregon Health and Science University;
+
+(f) A public university listed in ORS 352.002; or
+
+(g) Any other political subdivision of this state that is authorized by the Legislative Assembly to issue bonds.
 
 (15) “Refunding bond” means an advance refunding bond, a current refunding bond or a forward current refunding bond.
 

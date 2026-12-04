@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 77.4010 — Irregularities in issue of receipt or bill or conduct of issuer.
 
 (3) The goods covered by the document were owned by the bailee when the document was issued; or
 
-(4) The person issuing the document is not a warehouse but the document purports to be a warehouse receipt. [1961 c.726 §77.4010; 2009 c.181 §73] 
+(4) The person issuing the document is not a warehouse but the document purports to be a warehouse receipt. [1961 c.726 §77.4010; 2009 c.181 §73]
 
 ## Provenance & change history
 

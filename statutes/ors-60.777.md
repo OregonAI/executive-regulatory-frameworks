@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 60.777 — Scope of inspection right. Chapter 60 (Private Corporations), 202
 
 ## Full text
 
-60.777 Scope of inspection right.
-
-(1) A shareholder’s agent or attorney has the same inspection and copying rights as the shareholder.
+60.777 Scope of inspection right. (1) A shareholder’s agent or attorney has the same inspection and copying rights as the shareholder.
 
 (2) The right to copy records under ORS 60.774 includes, if reasonable, the right to receive copies made by photographic, xerographic or other means.
 
 (3) The corporation may impose a reasonable charge, covering the costs of labor and material, for copies of any documents provided to the shareholder. The charge may not exceed the estimated cost of production or reproduction of the records.
 
-(4) The corporation may comply with a shareholder’s demand to inspect the record of shareholders under ORS 60.774 (2)(c) by providing the shareholder with a list of its shareholders that was compiled no earlier than the date of the shareholder’s demand. [1987 c.52 §171] 
+(4) The corporation may comply with a shareholder’s demand to inspect the record of shareholders under ORS 60.774 (2)(c) by providing the shareholder with a list of its shareholders that was compiled no earlier than the date of the shareholder’s demand. [1987 c.52 §171]
 
 ## Provenance & change history
 

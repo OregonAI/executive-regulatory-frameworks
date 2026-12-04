@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 52.810 — Payment of judgment. Chapter 52 (Civil Actions; Small Claims), 20
 
 ## Full text
 
-52.810 Payment of judgment. If the judgment is against a party to make payment, the party shall pay the same forthwith upon the terms and conditions prescribed by the justice of the peace. [Formerly 55.100] 
+52.810 Payment of judgment. If the judgment is against a party to make payment, the party shall pay the same forthwith upon the terms and conditions prescribed by the justice of the peace. [Formerly 55.100]
 
 ## Provenance & change history
 

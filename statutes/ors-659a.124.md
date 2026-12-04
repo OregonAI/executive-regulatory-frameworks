@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,17 @@ ORS 659A.124 — Illegal use of drugs. Chapter 659A (Chapter 659A), 2025 Edition
 
 ## Full text
 
-659A.124 Illegal use of drugs.
+659A.124 Illegal use of drugs. (1) Subject to the provisions of subsection (2) of this section, the protections of ORS 659A.112 do not apply to any job applicant or employee who is currently engaging in the illegal use of drugs if the employer takes action based on that conduct.
 
-(1) Subject to the provisions of subsection
+(2) The protections of ORS 659A.112 apply to the following individuals:
 
-(2) of this section, the protections of ORS 659A.112 do not apply to any job applicant or employee who is currently engaging in the illegal use of drugs if the employer takes action based on that conduct.
+(a) An individual who has successfully completed a supervised drug rehabilitation program and is no longer engaging in the illegal use of drugs or has otherwise been rehabilitated successfully and is no longer engaging in the illegal use of drugs.
 
-(2) The protections of ORS 659A.112 apply to the following individuals: (a) An individual who has successfully completed a supervised drug rehabilitation program and is no longer engaging in the illegal use of drugs or has otherwise been rehabilitated successfully and is no longer engaging in the illegal use of drugs. (b) An individual who is participating in a supervised rehabilitation program and is no longer engaging in the illegal use of drugs. (c) An individual who is erroneously regarded as engaging in the illegal use of drugs.
+(b) An individual who is participating in a supervised rehabilitation program and is no longer engaging in the illegal use of drugs.
 
-(3) An employer may adopt or administer reasonable policies or procedures, including but not limited to drug testing, designed to ensure that an individual described in subsection (2)(a) or (b) of this section is no longer engaging in the illegal use of drugs. [Formerly 659.442; 2009 c.508 §9] 
+(c) An individual who is erroneously regarded as engaging in the illegal use of drugs.
+
+(3) An employer may adopt or administer reasonable policies or procedures, including but not limited to drug testing, designed to ensure that an individual described in subsection (2)(a) or (b) of this section is no longer engaging in the illegal use of drugs. [Formerly 659.442; 2009 c.508 §9]
 
 ## Provenance & change history
 

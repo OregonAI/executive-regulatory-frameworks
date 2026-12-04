@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 71.3080 — Performance or acceptance under reservation of rights. Chapter 7
 
 ## Full text
 
-71.3080 Performance or acceptance under reservation of rights.
+71.3080 Performance or acceptance under reservation of rights. (1) A party that with explicit reservation of rights performs or promises performance or assents to performance in a manner demanded or offered by the other party does not thereby prejudice the rights reserved. Such words as “without prejudice,” “under protest” or the like are sufficient.
 
-(1) A party that with explicit reservation of rights performs or promises performance or assents to performance in a manner demanded or offered by the other party does not thereby prejudice the rights reserved. Such words as “without prejudice,” “under protest” or the like are sufficient.
+(2) Subsection (1) of this section does not apply to an accord and satisfaction. [2009 c.181 §21]
 
-(2) Subsection
-
-(1) of this section does not apply to an accord and satisfaction. [2009 c.181 §21] Note: See note under 71.3010. 
+Note: See note under 71.3010.
 
 ## Provenance & change history
 

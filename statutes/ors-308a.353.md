@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 308A.353 — Legislative intent. Chapter 308A (Chapter 308A), 2025 Edition.
 
 ## Full text
 
-308A.353 Legislative intent. The Legislative Assembly declares that it is in the best interest of this state to maintain, preserve, conserve and rehabilitate riparian lands to assure the protection of the soil, water, fish and wildlife resources of this state for the economic and social well-being of this state and its people. The Legislative Assembly declares that riparian habitat maintained in a healthy condition is a legitimate land use that contributes to erosion control, improved water quality and prolonged streamflow. The Legislative Assembly further declares that it is in the public interest to prevent the forced conversion of riparian environments to more intensive uses as a result of economic pressures caused by the assessment of those lands for purposes of property taxation at values incompatible with their protection as riparian lands and that tax exemption must be granted to permit the continued availability of riparian environments for these purposes, and it is the intent of ORS 308A.350 to 308A.383 to so provide. [Formerly 308.793; 2017 c.315 §12] 
+308A.353 Legislative intent. The Legislative Assembly declares that it is in the best interest of this state to maintain, preserve, conserve and rehabilitate riparian lands to assure the protection of the soil, water, fish and wildlife resources of this state for the economic and social well-being of this state and its people. The Legislative Assembly declares that riparian habitat maintained in a healthy condition is a legitimate land use that contributes to erosion control, improved water quality and prolonged streamflow. The Legislative Assembly further declares that it is in the public interest to prevent the forced conversion of riparian environments to more intensive uses as a result of economic pressures caused by the assessment of those lands for purposes of property taxation at values incompatible with their protection as riparian lands and that tax exemption must be granted to permit the continued availability of riparian environments for these purposes, and it is the intent of ORS 308A.350 to 308A.383 to so provide. [Formerly 308.793; 2017 c.315 §12]
 
 ## Provenance & change history
 

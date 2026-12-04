@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 285B.280 — Definition of “traded sector”. Chapter 285B (Chapter 285B),
 
 ## Full text
 
-285B.280 Definition of “traded sector.” As used in ORS 285B.280 to 285B.286, unless the context requires otherwise, “traded sector” means industries in which member firms sell their goods or services into markets for which national or international competition exists. [Formerly 285.765; 2005 c.835 §1] 
+285B.280 Definition of “traded sector.” As used in ORS 285B.280 to 285B.286, unless the context requires otherwise, “traded sector” means industries in which member firms sell their goods or services into markets for which national or international competition exists. [Formerly 285.765; 2005 c.835 §1]
 
 ## Provenance & change history
 

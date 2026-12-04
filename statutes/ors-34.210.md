@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 34.210 — Recovery of damages; attorney fees, costs and disbursements. Chap
 
 ## Full text
 
-34.210 Recovery of damages; attorney fees, costs and disbursements.
+34.210 Recovery of damages; attorney fees, costs and disbursements. (1) If the court orders issuance of a peremptory writ of mandamus, the relator shall recover from the defendant damages which the relator has sustained from a false return, to be ascertained in the same manner as in an action.
 
-(1) If the court orders issuance of a peremptory writ of mandamus, the relator shall recover from the defendant damages which the relator has sustained from a false return, to be ascertained in the same manner as in an action.
-
-(2) The court in its discretion may designate a prevailing party and award attorney fees, costs and disbursements to the prevailing party, but no attorney fees, costs and disbursements shall be awarded against a judge as a defendant in a mandamus action for any action taken in the judge’s official capacity. Attorney fees, costs and disbursements may only be awarded against adverse parties who have been served with the petition and writ. [Amended by 1989 c.702 §5] 
+(2) The court in its discretion may designate a prevailing party and award attorney fees, costs and disbursements to the prevailing party, but no attorney fees, costs and disbursements shall be awarded against a judge as a defendant in a mandamus action for any action taken in the judge’s official capacity. Attorney fees, costs and disbursements may only be awarded against adverse parties who have been served with the petition and writ. [Amended by 1989 c.702 §5]
 
 ## Provenance & change history
 

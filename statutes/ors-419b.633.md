@@ -23,7 +23,7 @@ enacted: 2020
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,9 +54,15 @@ ORS 419B.633 — Transfer to tribal court. Chapter 419B (Chapter 419B), 2025 Edi
 
 (2) Transfer all information regarding the proceeding, including pleadings and court records, to the tribal court;
 
-(3) If the Indian child is alleged to be within the jurisdiction of the juvenile court under ORS 419B.100, direct the Department of Human Services to: (a) Coordinate with the tribal court and the Indian child’s tribe to ensure that the transfer of the proceeding and the transfer of custody of the Indian child is accomplished with minimal disruption of services to the Indian child and the Indian child’s family; and (b) Provide the Indian child’s tribe with documentation related to the Indian child’s eligibility for state and federal assistance and information related to the Indian child’s social history, treatment diagnosis and services and other relevant case and service related data; and
+(3) If the Indian child is alleged to be within the jurisdiction of the juvenile court under ORS 419B.100, direct the Department of Human Services to:
 
-(4) Dismiss the proceeding upon confirmation from the tribal court that the tribal court received the transferred information. [2020 s.s.1 c.14 §14; 2021 c.398 §5] Note: See note under 419B.600. 
+(a) Coordinate with the tribal court and the Indian child’s tribe to ensure that the transfer of the proceeding and the transfer of custody of the Indian child is accomplished with minimal disruption of services to the Indian child and the Indian child’s family; and
+
+(b) Provide the Indian child’s tribe with documentation related to the Indian child’s eligibility for state and federal assistance and information related to the Indian child’s social history, treatment diagnosis and services and other relevant case and service related data; and
+
+(4) Dismiss the proceeding upon confirmation from the tribal court that the tribal court received the transferred information. [2020 s.s.1 c.14 §14; 2021 c.398 §5]
+
+Note: See note under 419B.600.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,11 +54,13 @@ ORS 72.3100 — Open time for payment or running of credit; authority to ship un
 
 (2) If the seller is authorized to send the goods the seller may ship them under reservation, and may tender the documents of title, but, pursuant to ORS 72.5130, the buyer may inspect the goods after their arrival before payment is due unless such inspection is inconsistent with the terms of the contract;
 
-(3) If delivery is authorized and made by way of documents of title otherwise than by subsection
+(3) If delivery is authorized and made by way of documents of title otherwise than by subsection (2) of this section then payment is due, regardless of where the goods are to be received:
 
-(2) of this section then payment is due, regardless of where the goods are to be received: (a) At the time and place at which the buyer is to receive delivery of the tangible documents; or (b) At the time the buyer is to receive delivery of the electronic documents and at the seller’s place of business or, if none, the seller’s residence; and
+(a) At the time and place at which the buyer is to receive delivery of the tangible documents; or
 
-(4) Where the seller is required or authorized to ship the goods on credit the credit period runs from the time of shipment but postdating the invoice or delaying its dispatch will correspondingly delay the starting of the credit period. [1961 c.726 §72.3100; 2009 c.181 §27] 
+(b) At the time the buyer is to receive delivery of the electronic documents and at the seller’s place of business or, if none, the seller’s residence; and
+
+(4) Where the seller is required or authorized to ship the goods on credit the credit period runs from the time of shipment but postdating the invoice or delaying its dispatch will correspondingly delay the starting of the credit period. [1961 c.726 §72.3100; 2009 c.181 §27]
 
 ## Provenance & change history
 

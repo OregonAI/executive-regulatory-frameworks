@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 94.956 — Registration required to sell membership camping contract. Chapte
 
 ## Full text
 
-94.956 Registration required to sell membership camping contract. Except as provided in ORS 94.959, and except for transactions pursuant to ORS 94.962, no person shall offer to sell or sell a membership camping contract in this state unless the membership camping contract is registered under ORS 94.953 to 94.989. [1985 c.639 §2] 
+94.956 Registration required to sell membership camping contract. Except as provided in ORS 94.959, and except for transactions pursuant to ORS 94.962, no person shall offer to sell or sell a membership camping contract in this state unless the membership camping contract is registered under ORS 94.953 to 94.989. [1985 c.639 §2]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 51.125 — Keeping of case records. Chapter 51 (Justice Courts; Jurisdiction
 
 ## Full text
 
-51.125 Keeping of case records.
+51.125 Keeping of case records. (1) The justice of the peace shall safely and securely keep all case records of the justice court described in ORS 51.115. The case records are public records for the purposes of ORS 192.311 to 192.478.
 
-(1) The justice of the peace shall safely and securely keep all case records of the justice court described in ORS 51.115. The case records are public records for the purposes of ORS 192.311 to 192.478.
-
-(2) When any justice court is abolished, the justice of the peace shall turn over the case records of that court to the clerk of the circuit court for the county in which the justice court was located. [2025 c.268 §4] 
+(2) When any justice court is abolished, the justice of the peace shall turn over the case records of that court to the clerk of the circuit court for the county in which the justice court was located. [2025 c.268 §4]
 
 ## Provenance & change history
 

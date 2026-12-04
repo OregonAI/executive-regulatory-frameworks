@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 475C.865 — Disclosure of personally identifiable information upon revocati
 
 ## Full text
 
-475C.865 Disclosure of personally identifiable information upon revocation or suspension of registration. Notwithstanding ORS 475C.862, if the Oregon Health Authority suspends or revokes the registration of the marijuana grow site of a person designated to produce marijuana by a registry identification cardholder, a marijuana processing site or a medical marijuana dispensary, or otherwise takes disciplinary action against the marijuana grow site of a person designated to produce marijuana by a registry identification cardholder, a marijuana processing site or a medical marijuana dispensary, the authority shall provide that information to a law enforcement agency. [Formerly 475B.888] 
+475C.865 Disclosure of personally identifiable information upon revocation or suspension of registration. Notwithstanding ORS 475C.862, if the Oregon Health Authority suspends or revokes the registration of the marijuana grow site of a person designated to produce marijuana by a registry identification cardholder, a marijuana processing site or a medical marijuana dispensary, or otherwise takes disciplinary action against the marijuana grow site of a person designated to produce marijuana by a registry identification cardholder, a marijuana processing site or a medical marijuana dispensary, the authority shall provide that information to a law enforcement agency. [Formerly 475B.888]
 
 ## Provenance & change history
 

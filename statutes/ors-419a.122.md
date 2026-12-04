@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,7 +60,7 @@ ORS 419A.122 — Use of findings and recommendations by Department of Human Serv
 
 (2) Give the local citizen review board written notice of such intent within 17 days of receipt of the report if the department does not intend to implement the recommendations.
 
-(3) Cause the findings and recommendations of the local citizen review board to become part of the case file of the department. [1993 c.33 §39; 1993 c.412 §7] 
+(3) Cause the findings and recommendations of the local citizen review board to become part of the case file of the department. [1993 c.33 §39; 1993 c.412 §7]
 
 ## Provenance & change history
 

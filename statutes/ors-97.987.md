@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 97.987 — Department of Transportation use of federal moneys for cemetery c
 
 ## Full text
 
-97.987 Department of Transportation use of federal moneys for cemetery care.
+97.987 Department of Transportation use of federal moneys for cemetery care. (1) In addition to any other duties of the Department of Transportation, the department may apply for, accept and expend, use or dispose of moneys and property received from the federal government for the purpose of establishing any program of restoration, care, maintenance and preservation of cemeteries. The department shall administer any funds received pursuant to this section in accordance with the conditions established by the federal government.
 
-(1) In addition to any other duties of the Department of Transportation, the department may apply for, accept and expend, use or dispose of moneys and property received from the federal government for the purpose of establishing any program of restoration, care, maintenance and preservation of cemeteries. The department shall administer any funds received pursuant to this section in accordance with the conditions established by the federal government.
-
-(2) In carrying out the provisions of subsection
-
-(1) of this section the Department of Transportation may contract or consult with any nonprofit corporation established for the purpose of promoting cemetery care and maintenance. [Formerly 97.975]
+(2) In carrying out the provisions of subsection (1) of this section the Department of Transportation may contract or consult with any nonprofit corporation established for the purpose of promoting cemetery care and maintenance. [Formerly 97.975]
 
 ## Provenance & change history
 

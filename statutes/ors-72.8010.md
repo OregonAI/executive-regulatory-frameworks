@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -64,9 +64,19 @@ ORS 72.8010 — Definitions for ORS 72.8010 to 72.8200. Chapter 72 (Sales), 2025
 
 (7) “Consumable” means any product which is intended for consumption by individuals, or use by individuals for purposes of personal care or in the performance of services ordinarily rendered within the household, and which usually is consumed or expended in the course of such consumption or use.
 
-(8) “Implied warranty of merchantability” of a consumer good or “implied warranty that a consumer good is merchantable” is a warranty that the consumer good: (a) Passes without objection in the trade under the contract description; (b) Is fit for the ordinary purposes for which the good is used; (c) Is adequately contained, packaged and labeled; and (d) Conforms to the promises or affirmations of fact made on the container or label.
+(8) “Implied warranty of merchantability” of a consumer good or “implied warranty that a consumer good is merchantable” is a warranty that the consumer good:
 
-(9) “Implied warranty of fitness” means that when the retailer, distributor or manufacturer has reason to know any particular purpose for which the consumer good is required, and further, that the buyer is relying on the skill and judgment of the seller to select and furnish a suitable good, then there is an implied warranty that the good shall be fit for such purpose. [1973 c.413 §1; 2001 c.445 §140] Note: 72.8010 to 72.8200 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 72 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(a) Passes without objection in the trade under the contract description;
+
+(b) Is fit for the ordinary purposes for which the good is used;
+
+(c) Is adequately contained, packaged and labeled; and
+
+(d) Conforms to the promises or affirmations of fact made on the container or label.
+
+(9) “Implied warranty of fitness” means that when the retailer, distributor or manufacturer has reason to know any particular purpose for which the consumer good is required, and further, that the buyer is relying on the skill and judgment of the seller to select and furnish a suitable good, then there is an implied warranty that the good shall be fit for such purpose. [1973 c.413 §1; 2001 c.445 §140]
+
+Note: 72.8010 to 72.8200 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 72 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

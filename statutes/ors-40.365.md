@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 40.365 — Rule 610. Religious beliefs or opinions. Chapter 40 (Evidence Cod
 
 ## Full text
 
-40.365 Rule 610. Religious beliefs or opinions. Evidence of the beliefs or opinions of a witness on matters of religion is not admissible for the purpose of showing that by reason of their nature the credibility of the witness is impaired or enhanced. [1981 c.892 §54a] 
+40.365 Rule 610. Religious beliefs or opinions. Evidence of the beliefs or opinions of a witness on matters of religion is not admissible for the purpose of showing that by reason of their nature the credibility of the witness is impaired or enhanced. [1981 c.892 §54a]
 
 ## Provenance & change history
 

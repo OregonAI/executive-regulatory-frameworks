@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 70.185 — Rights, restrictions and liabilities of general partner. Chapter 
 
 ## Full text
 
-70.185 Rights, restrictions and liabilities of general partner.
-
-(1) Except as provided in this chapter or in the partnership agreement, a general partner of a limited partnership has the rights and powers and is subject to the restrictions of a partner in a partnership without limited partners.
+70.185 Rights, restrictions and liabilities of general partner. (1) Except as provided in this chapter or in the partnership agreement, a general partner of a limited partnership has the rights and powers and is subject to the restrictions of a partner in a partnership without limited partners.
 
 (2) Except as provided in this chapter, a general partner of a limited partnership has the liabilities of a partner in a partnership without limited partners to persons other than the partnership and the other partners.
 
-(3) Except as provided in this chapter or in the partnership agreement, a general partner of a limited partnership has the liabilities of a partner in a partnership without limited partners to the partnership and to the other partners. [1985 c.677 §25] 
+(3) Except as provided in this chapter or in the partnership agreement, a general partner of a limited partnership has the liabilities of a partner in a partnership without limited partners to the partnership and to the other partners. [1985 c.677 §25]
 
 ## Provenance & change history
 

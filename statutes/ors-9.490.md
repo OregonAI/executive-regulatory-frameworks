@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 9.490 — Formulation of rules of professional conduct; prohibition on certa
 
 ## Full text
 
-9.490 Formulation of rules of professional conduct; prohibition on certain sanctions for violation of rule.
-
-(1) The board of governors, with the approval of the house of delegates given at any regular or special meeting, shall formulate rules of professional conduct for attorneys, and when such rules are adopted by the Supreme Court, shall have power to enforce the same. Such rules shall be binding upon all attorney licensees of the bar.
+9.490 Formulation of rules of professional conduct; prohibition on certain sanctions for violation of rule. (1) The board of governors, with the approval of the house of delegates given at any regular or special meeting, shall formulate rules of professional conduct for attorneys, and when such rules are adopted by the Supreme Court, shall have power to enforce the same. Such rules shall be binding upon all attorney licensees of the bar.
 
 (2) A court of this state may not order that evidence be suppressed or excluded in any criminal trial, grand jury proceeding or other criminal proceeding, or order that any criminal prosecution be dismissed, solely as a sanction or remedy for violation of a rule of professional conduct adopted by the Supreme Court. [Amended by 1995 c.302 §19; 1995 c.708 §2; 2023 c.72 §8; 2025 c.32 §27]
 

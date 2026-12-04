@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.500 — Solicitation of personal injury business by nonlawyer. Chapter 9 (
 
 ## Full text
 
-9.500 Solicitation of personal injury business by nonlawyer. No person shall solicit within the state any business on account of a claim for personal injuries to any person, or solicit any litigation on account of personal injuries to any person within the state, and any contract wherein any person not an attorney agrees to recover, either through litigation or otherwise, any damages for personal injuries to any person shall be void. 
+9.500 Solicitation of personal injury business by nonlawyer. No person shall solicit within the state any business on account of a claim for personal injuries to any person, or solicit any litigation on account of personal injuries to any person within the state, and any contract wherein any person not an attorney agrees to recover, either through litigation or otherwise, any damages for personal injuries to any person shall be void.
 
 ## Provenance & change history
 

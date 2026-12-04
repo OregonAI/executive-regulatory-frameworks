@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 659A.380 — When severance or separation agreements are voidable by employe
 
 ## Full text
 
-659A.380 When severance or separation agreements are voidable by employer. Any agreement entered into between an employer and a person with the authority to hire and fire employees, or the discretion to exercise control over employees, that requires severance or separation payments is voidable by the employer if, after the employer conducts a good faith investigation, the employer determines that the person violated ORS 659A.370 or violated the policy adopted under ORS 659A.375 and that such violations were a substantial contributing factor in causing the separation from employment. [2019 c.343 §4] 
+659A.380 When severance or separation agreements are voidable by employer. Any agreement entered into between an employer and a person with the authority to hire and fire employees, or the discretion to exercise control over employees, that requires severance or separation payments is voidable by the employer if, after the employer conducts a good faith investigation, the employer determines that the person violated ORS 659A.370 or violated the policy adopted under ORS 659A.375 and that such violations were a substantial contributing factor in causing the separation from employment. [2019 c.343 §4]
 
 ## Provenance & change history
 

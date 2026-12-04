@@ -23,7 +23,7 @@ enacted: 1977
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,9 @@ ORS 30.860 — Action for trade discrimination; treble damages; attorney fees. C
 
 ## Full text
 
-30.860 Action for trade discrimination; treble damages; attorney fees.
+30.860 Action for trade discrimination; treble damages; attorney fees. (1) A person or governmental entity may not discriminate against, boycott, blacklist or refuse to buy from, sell to or trade with any person because of foreign government imposed or sanctioned discrimination based upon the race, religion, sex, sexual orientation, gender identity or national origin of the person or of the person’s partners, members, directors, stockholders, agents, employees, business associates, suppliers or customers.
 
-(1) A person or governmental entity may not discriminate against, boycott, blacklist or refuse to buy from, sell to or trade with any person because of foreign government imposed or sanctioned discrimination based upon the race, religion, sex, sexual orientation, gender identity or national origin of the person or of the person’s partners, members, directors, stockholders, agents, employees, business associates, suppliers or customers.
-
-(2) Any person directly injured in business or property by a violation of subsection
-
-(1) of this section may sue whoever knowingly practices, or conspires to practice, activities prohibited by subsection
-
-(1) of this section, and shall recover threefold the damages sustained. The court shall award reasonable attorney fees to the prevailing plaintiff in an action under this section. The court may award reasonable attorney fees and expert witness fees incurred by a defendant who prevails in the action if the court determines that the plaintiff had no objectively reasonable basis for asserting a claim or no objectively reasonable basis for appealing an adverse decision of a trial court. [1977 c.395 §§1,2; 1981 c.897 §9; 1995 c.618 §28; 2007 c.100 §15; 2021 c.367 §4] 
+(2) Any person directly injured in business or property by a violation of subsection (1) of this section may sue whoever knowingly practices, or conspires to practice, activities prohibited by subsection (1) of this section, and shall recover threefold the damages sustained. The court shall award reasonable attorney fees to the prevailing plaintiff in an action under this section. The court may award reasonable attorney fees and expert witness fees incurred by a defendant who prevails in the action if the court determines that the plaintiff had no objectively reasonable basis for asserting a claim or no objectively reasonable basis for appealing an adverse decision of a trial court. [1977 c.395 §§1,2; 1981 c.897 §9; 1995 c.618 §28; 2007 c.100 §15; 2021 c.367 §4]
 
 ## Provenance & change history
 

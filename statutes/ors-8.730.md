@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 8.730 — Partner prosecuting or defending certain cases. Chapter 8 (Court O
 
 ## Full text
 
-8.730 Partner prosecuting or defending certain cases. It is not lawful for any district attorney who has a law partner to allow that partner to prosecute or defend divorce cases or to defend cases in which the state is plaintiff and the district attorney is the public prosecutor. It is the duty of the judicial officers of this state to prohibit such practice in all cases coming before them. [Amended by 2003 c.14 §7] 
+8.730 Partner prosecuting or defending certain cases. It is not lawful for any district attorney who has a law partner to allow that partner to prosecute or defend divorce cases or to defend cases in which the state is plaintiff and the district attorney is the public prosecutor. It is the duty of the judicial officers of this state to prohibit such practice in all cases coming before them. [Amended by 2003 c.14 §7]
 
 ## Provenance & change history
 

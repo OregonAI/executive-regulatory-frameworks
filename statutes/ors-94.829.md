@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 94.829 — Sale not allowed before issuance of public report; distribution a
 
 ## Full text
 
-94.829 Sale not allowed before issuance of public report; distribution and uses of report.
-
-(1) No developer or agent of the developer shall sell a timeshare in a timeshare plan before the issuance of a public report for the timeshare plan, unless the public report has been waived under ORS 94.828 (3).
+94.829 Sale not allowed before issuance of public report; distribution and uses of report. (1) No developer or agent of the developer shall sell a timeshare in a timeshare plan before the issuance of a public report for the timeshare plan, unless the public report has been waived under ORS 94.828 (3).
 
 (2) A copy of the public report, when issued, shall be given to the prospective purchaser of a timeshare by the developer or agent of the developer prior to the execution of a binding contract or agreement for the sale of the timeshare. The developer or the developer’s agent shall take a receipt from the prospective purchaser upon delivery of a copy of the Real Estate Commissioner’s public report. Each such receipt shall be kept on file by the developer within this state subject to inspection by the commissioner or the commissioner’s authorized representative for a period of three years from the date the receipt is taken.
 
@@ -60,7 +58,7 @@ ORS 94.829 — Sale not allowed before issuance of public report; distribution a
 
 (5) The requirements of this section extend to timeshares sold by the developer after repossession.
 
-(6) Remedies and sanctions available for violation of ORS 336.184 and 646.605 to 646.656 are available for violation of this section, in addition to any other remedies or sanctions provided by law. [1985 c.76 §2] 
+(6) Remedies and sanctions available for violation of ORS 336.184 and 646.605 to 646.656 are available for violation of this section, in addition to any other remedies or sanctions provided by law. [1985 c.76 §2]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,25 @@ ORS 60.766 — Proceedings against benefit company; when allowed; who may commen
 
 ## Full text
 
-60.766 Proceedings against benefit company; when allowed; who may commence.
+60.766 Proceedings against benefit company; when allowed; who may commence. (1) Except as provided in subsection (2) of this section, a person may not commence a proceeding against a benefit company, or against the governors, members, officers or managers of a benefit company, to assert a claim that the benefit company, governors, members, officers or managers:
 
-(1) Except as provided in subsection
+(a) Failed to pursue, create or provide a general public benefit or a specific public benefit identified in the benefit company’s articles of incorporation or articles of organization; or
 
-(2) of this section, a person may not commence a proceeding against a benefit company, or against the governors, members, officers or managers of a benefit company, to assert a claim that the benefit company, governors, members, officers or managers: (a) Failed to pursue, create or provide a general public benefit or a specific public benefit identified in the benefit company’s articles of incorporation or articles of organization; or (b) Violated a duty or a standard of conduct prescribed under ORS 60.750 to 60.770.
+(b) Violated a duty or a standard of conduct prescribed under ORS 60.750 to 60.770.
 
-(2) A person may commence a direct or derivative proceeding, as appropriate, to compel a benefit company to provide a general public benefit or a specific public benefit or to require a governor, member, officer or manager to act in accordance with a duty or a standard of conduct set forth in the benefit company’s articles of incorporation or articles of organization, or prescribed under ORS 60.750 to 60.770, only if the person is: (a) The benefit company; (b) A governor; (c) A shareholder or member; or (d) Another person identified in the benefit company’s bylaws, articles of incorporation or articles of organization as having a right to commence a proceeding under this section.
+(2) A person may commence a direct or derivative proceeding, as appropriate, to compel a benefit company to provide a general public benefit or a specific public benefit or to require a governor, member, officer or manager to act in accordance with a duty or a standard of conduct set forth in the benefit company’s articles of incorporation or articles of organization, or prescribed under ORS 60.750 to 60.770, only if the person is:
 
-(3) A benefit company is not liable for money damages as a consequence of failing to provide a general public benefit or a specific public benefit. [2013 c.269 §9] Note: See note under 60.750. 
+(a) The benefit company;
+
+(b) A governor;
+
+(c) A shareholder or member; or
+
+(d) Another person identified in the benefit company’s bylaws, articles of incorporation or articles of organization as having a right to commence a proceeding under this section.
+
+(3) A benefit company is not liable for money damages as a consequence of failing to provide a general public benefit or a specific public benefit. [2013 c.269 §9]
+
+Note: See note under 60.750.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 18.252 — Execution. Chapter 18 (Judgments), 2025 Edition.
 
 ## Full text
 
-18.252 Execution.
-
-(1) Except as provided in this section, and subject to the terms of the judgment, a judgment may be enforced by execution upon entry of the judgment. The ability to enforce a judgment by execution expires as provided in ORS 18.180 to 18.190.
+18.252 Execution. (1) Except as provided in this section, and subject to the terms of the judgment, a judgment may be enforced by execution upon entry of the judgment. The ability to enforce a judgment by execution expires as provided in ORS 18.180 to 18.190.
 
 (2) Any portion of a money award that by the terms of the judgment is to be paid on some date after the date that the judgment is entered may be enforced by execution when payment becomes due under the terms of the money award and is not paid.
 
 (3) Except as provided in ORS 18.255 or by other law, a judgment may be enforced only by the court in which the judgment is entered or, if the judgment is a foreign judgment, the court in which the judgment is first filed under ORS 24.115 or 110.605 to 110.611.
 
-(4) Nothing in ORS 18.252 to 18.993 affects the ability of a judgment creditor to enforce a judgment by means other than execution. [2003 c.576 §29; 2015 c.298 §84] 
+(4) Nothing in ORS 18.252 to 18.993 affects the ability of a judgment creditor to enforce a judgment by means other than execution. [2003 c.576 §29; 2015 c.298 §84]
 
 ## Provenance & change history
 

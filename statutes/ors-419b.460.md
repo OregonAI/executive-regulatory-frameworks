@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 419B.460 — Agency’s responsibility. Chapter 419B (Chapter 419B), 2025 Ed
 
 ## Full text
 
-419B.460 Agency’s responsibility. Where a child has been surrendered for adoption and the agency has not physically placed the child for adoption or initiated adoption proceedings within six months of receiving the child, the agency shall file a petition alleging that the child comes within the jurisdiction of the court. [1993 c.33 §134] (Permanency Hearing) 
+419B.460 Agency’s responsibility. Where a child has been surrendered for adoption and the agency has not physically placed the child for adoption or initiated adoption proceedings within six months of receiving the child, the agency shall file a petition alleging that the child comes within the jurisdiction of the court. [1993 c.33 §134]
+
+(Permanency Hearing)
 
 ## Provenance & change history
 

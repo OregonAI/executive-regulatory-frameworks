@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 62.115 — Purposes for which cooperatives may be organized. Chapter 62 (Coo
 
 ## Full text
 
-62.115 Purposes for which cooperatives may be organized. Cooperatives may be organized under this chapter for any lawful purpose or purposes, except for the purpose of banking or insurance. [1957 c.716 §3] 
+62.115 Purposes for which cooperatives may be organized. Cooperatives may be organized under this chapter for any lawful purpose or purposes, except for the purpose of banking or insurance. [1957 c.716 §3]
 
 ## Provenance & change history
 

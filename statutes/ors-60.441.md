@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,31 @@ ORS 60.441 — Voting on amendments by voting groups. Chapter 60 (Private Corpor
 
 ## Full text
 
-60.441 Voting on amendments by voting groups.
+60.441 Voting on amendments by voting groups. (1) The holders of the outstanding shares of a class are entitled to vote as a separate voting group if shareholder voting is otherwise required by this chapter on a proposed amendment if the amendment would:
 
-(1) The holders of the outstanding shares of a class are entitled to vote as a separate voting group if shareholder voting is otherwise required by this chapter on a proposed amendment if the amendment would: (a) Increase or decrease the aggregate number of authorized shares of the class; (b) Effect an exchange or reclassification of all or part of the shares of the class into shares of another class; (c) Effect an exchange or reclassification, or create the right of exchange, of all or part of the shares of another class into shares of the class; (d) Change the designation, rights, preferences or limitations of all or part of the shares of the class; (e) Change the shares of all or part of the class into a different number of shares of the same class; (f) Create a new class of shares having rights or preferences with respect to distributions or to dissolution that are prior, superior or substantially equal to the shares of the class; (g) Increase the rights, preferences or number of authorized shares of any class that, after giving effect to the amendment, have rights or preferences with respect to distributions or to dissolution that are prior, superior, or substantially equal to the shares of the class; (h) Limit or deny an existing preemptive right of all or part of the shares of the class; or (i) Cancel or otherwise affect rights to distributions or dividends that have accumulated but not yet been declared on all or part of the shares of the class.
+(a) Increase or decrease the aggregate number of authorized shares of the class;
 
-(2) If a proposed amendment would affect a series of a class of shares in one or more of the ways described in subsection
+(b) Effect an exchange or reclassification of all or part of the shares of the class into shares of another class;
 
-(1) of this section, the shares of that series are entitled to vote as a separate voting group on the proposed amendment.
+(c) Effect an exchange or reclassification, or create the right of exchange, of all or part of the shares of another class into shares of the class;
+
+(d) Change the designation, rights, preferences or limitations of all or part of the shares of the class;
+
+(e) Change the shares of all or part of the class into a different number of shares of the same class;
+
+(f) Create a new class of shares having rights or preferences with respect to distributions or to dissolution that are prior, superior or substantially equal to the shares of the class;
+
+(g) Increase the rights, preferences or number of authorized shares of any class that, after giving effect to the amendment, have rights or preferences with respect to distributions or to dissolution that are prior, superior, or substantially equal to the shares of the class;
+
+(h) Limit or deny an existing preemptive right of all or part of the shares of the class; or
+
+(i) Cancel or otherwise affect rights to distributions or dividends that have accumulated but not yet been declared on all or part of the shares of the class.
+
+(2) If a proposed amendment would affect a series of a class of shares in one or more of the ways described in subsection (1) of this section, the shares of that series are entitled to vote as a separate voting group on the proposed amendment.
 
 (3) If a proposed amendment that entitles two or more classes or series of shares to vote as separate voting groups under this section would affect those two or more classes or series in the same or a substantially similar way, the shares of all the classes or series so affected must vote together as a single voting group on the proposed amendment, unless the articles of incorporation provide or the board of directors requires otherwise.
 
-(4) A class or series is entitled to the voting rights granted by this section although the articles of incorporation provide that the shares are nonvoting shares. [1987 c.52 §106; 2009 c.13 §1] 
+(4) A class or series is entitled to the voting rights granted by this section although the articles of incorporation provide that the shares are nonvoting shares. [1987 c.52 §106; 2009 c.13 §1]
 
 ## Provenance & change history
 

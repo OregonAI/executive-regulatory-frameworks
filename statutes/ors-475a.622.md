@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 475A.622 — Exemption from criminal liability. Chapter 475A (Chapter 475A),
 
 ## Full text
 
-475A.622 Exemption from criminal liability. A person who holds a license under ORS 475A.594, and an employee of or other person who performs work for a person who holds a license under ORS 475A.594, are exempt from the criminal laws of this state for possession, delivery or manufacture of psilocybin, aiding and abetting another in the possession, delivery or manufacture of psilocybin, or any other criminal offense in which possession, delivery or manufacture of psilocybin is an element, while performing activities related to testing as described in ORS 475A.590 to 475A.622. [2021 c.1 §104] PACKAGING, LABELING AND CONCENTRATION OF PSILOCYBIN PRODUCTS 
+475A.622 Exemption from criminal liability. A person who holds a license under ORS 475A.594, and an employee of or other person who performs work for a person who holds a license under ORS 475A.594, are exempt from the criminal laws of this state for possession, delivery or manufacture of psilocybin, aiding and abetting another in the possession, delivery or manufacture of psilocybin, or any other criminal offense in which possession, delivery or manufacture of psilocybin is an element, while performing activities related to testing as described in ORS 475A.590 to 475A.622. [2021 c.1 §104]
+
+PACKAGING, LABELING AND CONCENTRATION OF PSILOCYBIN PRODUCTS
 
 ## Provenance & change history
 

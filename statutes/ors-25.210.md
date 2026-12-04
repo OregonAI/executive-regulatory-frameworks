@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 25.210 — Use of obligor’s property for delinquent support payments. Chap
 
 ## Full text
 
-25.210 Use of obligor’s property for delinquent support payments. If by examination of the obligor it appears that the obligor has any property liable to execution, the court, upon motion of the Attorney General or a district attorney, shall order that the obligor apply the same in satisfaction of the arrears or that the property be levied on by execution, or both. [Formerly 23.847; 1989 c.599 §5] 
+25.210 Use of obligor’s property for delinquent support payments. If by examination of the obligor it appears that the obligor has any property liable to execution, the court, upon motion of the Attorney General or a district attorney, shall order that the obligor apply the same in satisfaction of the arrears or that the property be levied on by execution, or both. [Formerly 23.847; 1989 c.599 §5]
 
 ## Provenance & change history
 

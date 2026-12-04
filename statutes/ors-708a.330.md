@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.330 — Bankers’ acceptances of other financial institutions. Chapter
 
 ## Full text
 
-708A.330 Bankers’ acceptances of other financial institutions. In addition to obligations permitted under ORS 708A.295, an Oregon commercial bank may acquire obligations of a person without regard to amount in the form of bankers’ acceptances of other financial institutions of the kind described in section 13 of the Federal Reserve Act. [1997 c.631 §151] 
+708A.330 Bankers’ acceptances of other financial institutions. In addition to obligations permitted under ORS 708A.295, an Oregon commercial bank may acquire obligations of a person without regard to amount in the form of bankers’ acceptances of other financial institutions of the kind described in section 13 of the Federal Reserve Act. [1997 c.631 §151]
 
 ## Provenance & change history
 

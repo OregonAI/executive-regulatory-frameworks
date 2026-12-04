@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 58.087 — When restatement of articles of incorporation required. Chapter 5
 
 ## Full text
 
-58.087 When restatement of articles of incorporation required. A professional corporation shall restate its articles of incorporation under ORS 60.451 and shall comply with ORS 58.085 anytime the professional service or services to be rendered by the professional corporation are changed or as may be required by law. [1993 c.235 §27] 
+58.087 When restatement of articles of incorporation required. A professional corporation shall restate its articles of incorporation under ORS 60.451 and shall comply with ORS 58.085 anytime the professional service or services to be rendered by the professional corporation are changed or as may be required by law. [1993 c.235 §27]
 
 ## Provenance & change history
 

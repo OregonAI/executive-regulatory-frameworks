@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 40.160 — Rule 403. Exclusion of relevant evidence on grounds of prejudice,
 
 ## Full text
 
-40.160 Rule 403. Exclusion of relevant evidence on grounds of prejudice, confusion or undue delay. Although relevant, evidence may be excluded if its probative value is substantially outweighed by the danger of unfair prejudice, confusion of the issues, or misleading the jury, or by considerations of undue delay or needless presentation of cumulative evidence. [1981 c.892 §23] 
+40.160 Rule 403. Exclusion of relevant evidence on grounds of prejudice, confusion or undue delay. Although relevant, evidence may be excluded if its probative value is substantially outweighed by the danger of unfair prejudice, confusion of the issues, or misleading the jury, or by considerations of undue delay or needless presentation of cumulative evidence. [1981 c.892 §23]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 19.380 — Agreed narrative statement. Chapter 19 (Appeals), 2025 Edition.
 
 ## Full text
 
-19.380 Agreed narrative statement. In lieu of or in addition to a transcript, the parties may prepare an agreed narrative statement of the proceedings below or parts thereof. The narrative statement shall be signed by the parties or their attorneys and shall be filed with the trial court administrator within 30 days after the filing of the notice of appeal. When such a statement is filed, the appellant shall promptly notify the State Court Administrator, at Salem. [Formerly 19.088; 1999 c.367 §14] 
+19.380 Agreed narrative statement. In lieu of or in addition to a transcript, the parties may prepare an agreed narrative statement of the proceedings below or parts thereof. The narrative statement shall be signed by the parties or their attorneys and shall be filed with the trial court administrator within 30 days after the filing of the notice of appeal. When such a statement is filed, the appellant shall promptly notify the State Court Administrator, at Salem. [Formerly 19.088; 1999 c.367 §14]
 
 ## Provenance & change history
 

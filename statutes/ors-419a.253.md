@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,25 +49,27 @@ ORS 419A.253 — When information in report, material or document considered by 
 
 ## Full text
 
-419A.253 When information in report, material or document considered by court must be identified in record.
+419A.253 When information in report, material or document considered by court must be identified in record. (1) When, for the purpose of a hearing or proceeding that will result in the entry of an order or judgment, the juvenile court intends to rely upon information in any report, material or document, including information in the supplemental confidential file, and no party has offered the report, material or document as an exhibit or asked the court to take judicial notice of a fact or law in the information pursuant to ORS 40.060 to 40.085 and 40.090, the court shall:
 
-(1) When, for the purpose of a hearing or proceeding that will result in the entry of an order or judgment, the juvenile court intends to rely upon information in any report, material or document, including information in the supplemental confidential file, and no party has offered the report, material or document as an exhibit or asked the court to take judicial notice of a fact or law in the information pursuant to ORS 40.060 to 40.085 and 40.090, the court shall: (a) Identify on the record the report, material or document, or information in the report, material or document, upon which the court intends to rely; and (b) Subject to the court’s ruling on objections by the parties, either: (A) Take judicial notice of a fact or law in the information pursuant to ORS 40.060 to 40.085 and 40.090; or (B) Cause the report, material or document, or a part of the report, material or document, to be marked and received as an exhibit.
+(a) Identify on the record the report, material or document, or information in the report, material or document, upon which the court intends to rely; and
 
-(2) If the court takes judicial notice of a fact or law under subsection
+(b) Subject to the court’s ruling on objections by the parties, either:
 
-(1) of this section, the court shall cause a list to be made that reasonably identifies, by reference to the source, any fact or law that is judicially noticed. The court may include the list in the order or judgment or set out the contents of the list in a separate document attached to the order or judgment.
+(A) Take judicial notice of a fact or law in the information pursuant to ORS 40.060 to 40.085 and 40.090; or
 
-(3) An exhibit marked and received under subsection
+(B) Cause the report, material or document, or a part of the report, material or document, to be marked and received as an exhibit.
 
-(1) of this section and a list made under subsection
+(2) If the court takes judicial notice of a fact or law under subsection (1) of this section, the court shall cause a list to be made that reasonably identifies, by reference to the source, any fact or law that is judicially noticed. The court may include the list in the order or judgment or set out the contents of the list in a separate document attached to the order or judgment.
 
-(2) of this section are part of the record of the case maintained by the clerk of the court under ORS 419A.255 (1).
+(3) An exhibit marked and received under subsection (1) of this section and a list made under subsection (2) of this section are part of the record of the case maintained by the clerk of the court under ORS 419A.255 (1).
 
-(4) If an appeal is taken from the order or judgment following the hearing or proceeding and the designation of record on appeal includes exhibits, the court or the trial court administrator shall cause the following to be transmitted to the appellate court as part of the record of the case on appeal: (a) Exhibits; (b) The list described in subsection
+(4) If an appeal is taken from the order or judgment following the hearing or proceeding and the designation of record on appeal includes exhibits, the court or the trial court administrator shall cause the following to be transmitted to the appellate court as part of the record of the case on appeal:
 
-(2) of this section; and (c) Any report, material or document containing judicially noticed facts or law as identified on the list made under subsection
+(a) Exhibits;
 
-(2) of this section. [2005 c.451 §2; 2013 c.417 §2] 
+(b) The list described in subsection (2) of this section; and
+
+(c) Any report, material or document containing judicially noticed facts or law as identified on the list made under subsection (2) of this section. [2005 c.451 §2; 2013 c.417 §2]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 72.8180 — Buyer’s waiver of ORS 72.8010 to 72.8200. Chapter 72 (Sales), 
 
 ## Full text
 
-72.8180 Buyer’s waiver of ORS 72.8010 to 72.8200. Waiver of the provisions of ORS 72.8010 to 72.8200 by a buyer of consumer goods is void except where such a waiver is expressly allowed by ORS 72.8010 to 72.8200. [1973 c.413 §16] Note: See note under 72.8010. 
+72.8180 Buyer’s waiver of ORS 72.8010 to 72.8200. Waiver of the provisions of ORS 72.8010 to 72.8200 by a buyer of consumer goods is void except where such a waiver is expressly allowed by ORS 72.8010 to 72.8200. [1973 c.413 §16]
+
+Note: See note under 72.8010.
 
 ## Provenance & change history
 

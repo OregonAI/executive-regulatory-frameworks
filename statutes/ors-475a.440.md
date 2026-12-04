@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475A.440 — Prohibition against selling or delivering psilocybin products t
 
 ## Full text
 
-475A.440 Prohibition against selling or delivering psilocybin products to persons under 21 years of age. A licensee or licensee representative may not sell or deliver a psilocybin product to a person under 21 years of age. [2021 c.1 §54] 
+475A.440 Prohibition against selling or delivering psilocybin products to persons under 21 years of age. A licensee or licensee representative may not sell or deliver a psilocybin product to a person under 21 years of age. [2021 c.1 §54]
 
 ## Provenance & change history
 

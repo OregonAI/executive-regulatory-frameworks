@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -90,7 +90,7 @@ ORS 431A.005 — Definitions. Chapter 431A (Chapter 431A), 2025 Edition.
 
 (13) “Test” means any diagnostic or investigative analyses or medical procedures that determine the presence or absence of, or exposure to, a condition of potential public health importance, or its precursor in an individual.
 
-(14) “Toxic substance” means a substance that may cause illness, disability or death to persons who are exposed to it. [Formerly 431.260] 
+(14) “Toxic substance” means a substance that may cause illness, disability or death to persons who are exposed to it. [Formerly 431.260]
 
 ## Provenance & change history
 

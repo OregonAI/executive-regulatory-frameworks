@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,13 @@ ORS 131A.180 — Order restoring custody of property after expedited hearing. Ch
 
 ## Full text
 
-131A.180 Order restoring custody of property after expedited hearing.
+131A.180 Order restoring custody of property after expedited hearing. (1) An order restoring custody of property to a petitioner under ORS 131A.170 or 131A.175 shall:
 
-(1) An order restoring custody of property to a petitioner under ORS 131A.170 or 131A.175 shall: (a) Prohibit the petitioner from using the property in unlawful conduct of any kind, or from allowing the property to be used by any other person in unlawful conduct; (b) Require the petitioner to service and maintain the property as may be reasonably appropriate to preserve the property’s value; and (c) Require the petitioner to inform the court of the exact location of the property at the time of any trial in a forfeiture action and to deliver the property to the forfeiting agency immediately upon the issuance of a judgment of forfeiture.
+(a) Prohibit the petitioner from using the property in unlawful conduct of any kind, or from allowing the property to be used by any other person in unlawful conduct;
+
+(b) Require the petitioner to service and maintain the property as may be reasonably appropriate to preserve the property’s value; and
+
+(c) Require the petitioner to inform the court of the exact location of the property at the time of any trial in a forfeiture action and to deliver the property to the forfeiting agency immediately upon the issuance of a judgment of forfeiture.
 
 (2) An order restoring custody of property to a petitioner under ORS 131A.170 or 131A.175 may include such other requirements as the court finds appropriate pending a final determination as to the disposition of the property. If the property is a motor vehicle with a hidden compartment, the seizing agency is not liable for any diminution in the value of the property as a result of disabling the compartment.
 

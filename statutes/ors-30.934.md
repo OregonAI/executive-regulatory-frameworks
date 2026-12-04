@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 30.934 — Prohibition on local laws that make forest practice a nuisance or
 
 ## Full text
 
-30.934 Prohibition on local laws that make forest practice a nuisance or trespass; exceptions.
+30.934 Prohibition on local laws that make forest practice a nuisance or trespass; exceptions. (1) Any local government or special district ordinance or regulation now in effect or subsequently adopted that makes a forest practice a nuisance or trespass or provides for its abatement as a nuisance or trespass is invalid with respect to forest practices for which no claim or action is allowed under ORS 30.936 or 30.937.
 
-(1) Any local government or special district ordinance or regulation now in effect or subsequently adopted that makes a forest practice a nuisance or trespass or provides for its abatement as a nuisance or trespass is invalid with respect to forest practices for which no claim or action is allowed under ORS 30.936 or 30.937.
+(2) Subsection (1) of this section does not apply to:
 
-(2) Subsection
+(a) City rules, regulations or ordinances adopted in accordance with ORS 527.722; or
 
-(1) of this section does not apply to: (a) City rules, regulations or ordinances adopted in accordance with ORS 527.722; or (b) Any forest practice conducted in violation of a solar energy easement that complies with ORS 105.880 to 105.890. [1993 c.792 §38] 
+(b) Any forest practice conducted in violation of a solar energy easement that complies with ORS 105.880 to 105.890. [1993 c.792 §38]
 
 ## Provenance & change history
 

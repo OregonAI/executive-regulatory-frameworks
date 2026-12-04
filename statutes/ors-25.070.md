@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 25.070 — Order may include payment of support enforcement fees; limitation
 
 ## Full text
 
-25.070 Order may include payment of support enforcement fees; limitation. Any judgment or order entered in a proceeding for the enforcement of any delinquent support obligation, including an order entered under ORS 25.378, shall include, on the motion of the Division of Child Support of the Department of Justice or the district attorney, if either has appeared in the case, an order for payment of any support enforcement fees required by law in addition to any other costs chargeable to the obligor, and in addition to the support obligation. The Department of Justice shall deduct the amount of any previously imposed support enforcement fees from any payment subsequently made by the obligor but the amount of the deduction shall not exceed 25 percent of any payment. The support enforcement fee, when collected, shall be paid to the Division of Child Support of the Department of Justice or the district attorney, whichever appeared in the case. [Formerly 23.787; 1993 c.798 §34; 1997 c.704 §15; 1999 c.80 §79; 2003 c.576 §294] 
+25.070 Order may include payment of support enforcement fees; limitation. Any judgment or order entered in a proceeding for the enforcement of any delinquent support obligation, including an order entered under ORS 25.378, shall include, on the motion of the Division of Child Support of the Department of Justice or the district attorney, if either has appeared in the case, an order for payment of any support enforcement fees required by law in addition to any other costs chargeable to the obligor, and in addition to the support obligation. The Department of Justice shall deduct the amount of any previously imposed support enforcement fees from any payment subsequently made by the obligor but the amount of the deduction shall not exceed 25 percent of any payment. The support enforcement fee, when collected, shall be paid to the Division of Child Support of the Department of Justice or the district attorney, whichever appeared in the case. [Formerly 23.787; 1993 c.798 §34; 1997 c.704 §15; 1999 c.80 §79; 2003 c.576 §294]
 
 ## Provenance & change history
 

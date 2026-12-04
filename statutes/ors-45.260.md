@@ -23,7 +23,7 @@ enacted: 1955
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 45.260 — Introduction, or exclusion, of part of deposition. Chapter 45 (Te
 
 ## Full text
 
-45.260 Introduction, or exclusion, of part of deposition. If only part of a deposition is offered in evidence by a party, an adverse party may require the party to introduce all of it which is relevant to the part introduced and any party may introduce any other parts, so far as admissible under the rules of evidence. When any portion of a deposition is excluded from a case, so much of the adverse examination as relates thereto is excluded also. [1955 c.611 §10] 
+45.260 Introduction, or exclusion, of part of deposition. If only part of a deposition is offered in evidence by a party, an adverse party may require the party to introduce all of it which is relevant to the part introduced and any party may introduce any other parts, so far as admissible under the rules of evidence. When any portion of a deposition is excluded from a case, so much of the adverse examination as relates thereto is excluded also. [1955 c.611 §10]
 
 ## Provenance & change history
 

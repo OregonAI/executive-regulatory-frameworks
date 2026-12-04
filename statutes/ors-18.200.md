@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 18.200 — Release of lien. Chapter 18 (Judgments), 2025 Edition.
 
 ## Full text
 
-18.200 Release of lien.
-
-(1) A judgment creditor may provide a release of lien document to a judgment debtor or to any other person with an interest in real property to which a judgment lien has attached. The release of lien document may be for all real property in a county or for a single piece of real property in a county. A release of lien document may be signed by the judgment creditor, or by any attorney who represents the creditor. The signature of the judgment creditor or attorney signing a release of lien document must be witnessed by a notary public.
+18.200 Release of lien. (1) A judgment creditor may provide a release of lien document to a judgment debtor or to any other person with an interest in real property to which a judgment lien has attached. The release of lien document may be for all real property in a county or for a single piece of real property in a county. A release of lien document may be signed by the judgment creditor, or by any attorney who represents the creditor. The signature of the judgment creditor or attorney signing a release of lien document must be witnessed by a notary public.
 
 (2) A release of lien document may be filed with the court administrator at any time after a judgment lien attaches under ORS 18.150. The court administrator shall note in the register and in the judgment lien record that the release of lien document has been filed, and also shall note whether the release is for all real property in a county or only for a single piece of real property in a county.
 
@@ -60,7 +58,7 @@ ORS 18.200 — Release of lien. Chapter 18 (Judgments), 2025 Edition.
 
 (5) The court administrator may not charge a fee for filing a release of lien document.
 
-(6) This section does not apply to justice courts, municipal courts or county courts performing judicial functions. [2003 c.576 §23; 2007 c.339 §6] 
+(6) This section does not apply to justice courts, municipal courts or county courts performing judicial functions. [2003 c.576 §23; 2007 c.339 §6]
 
 ## Provenance & change history
 

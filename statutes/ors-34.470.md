@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.470 — Service when officer or other person hides or refuses admittance.
 
 ## Full text
 
-34.470 Service when officer or other person hides or refuses admittance. If the officer or person on whom the writ ought to be served hides from the person attempting to make service, or refuses admittance to the person attempting to make service, it may be served by affixing it in some conspicuous place on the outside, either of the dwelling house of the officer or person or the jail or other place where the party is confined. [Amended by 1987 c.158 §5] 
+34.470 Service when officer or other person hides or refuses admittance. If the officer or person on whom the writ ought to be served hides from the person attempting to make service, or refuses admittance to the person attempting to make service, it may be served by affixing it in some conspicuous place on the outside, either of the dwelling house of the officer or person or the jail or other place where the party is confined. [Amended by 1987 c.158 §5]
 
 ## Provenance & change history
 

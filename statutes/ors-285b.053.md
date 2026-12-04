@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,11 +49,9 @@ ORS 285B.053 — Borrowing money from Oregon Business Development Fund; applicat
 
 ## Full text
 
-285B.053 Borrowing money from Oregon Business Development Fund; application; report.
+285B.053 Borrowing money from Oregon Business Development Fund; application; report. (1) Any county, municipality, person or any combination of counties, municipalities and persons may file with the Oregon Business Development Department an application to borrow money from the Oregon Business Development Fund for a business development project as provided in ORS 285B.050 to 285B.098. The application shall be filed in such a manner and contain or be accompanied by such information as the department may prescribe.
 
-(1) Any county, municipality, person or any combination of counties, municipalities and persons may file with the Oregon Business Development Department an application to borrow money from the Oregon Business Development Fund for a business development project as provided in ORS 285B.050 to 285B.098. The application shall be filed in such a manner and contain or be accompanied by such information as the department may prescribe.
-
-(2) Any applicant receiving a loan from the fund shall report to the department the estimated number of jobs affected by the business development project financed under ORS 285B.050 to 285B.098. [Formerly 285.405; 2007 c.804 §41; 2009 c.830 §50] 
+(2) Any applicant receiving a loan from the fund shall report to the department the estimated number of jobs affected by the business development project financed under ORS 285B.050 to 285B.098. [Formerly 285.405; 2007 c.804 §41; 2009 c.830 §50]
 
 ## Provenance & change history
 

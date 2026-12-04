@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 59.365 — Common-law and statutory rights not limited. Chapter 59 (Securiti
 
 ## Full text
 
-59.365 Common-law and statutory rights not limited. Nothing in the Oregon Securities Law limits any statutory or common-law right of a person to bring an action in any court for an act involved in the sale of securities, or the right of the state to punish a person for a violation of any law. [1967 c.537 §33] 
+59.365 Common-law and statutory rights not limited. Nothing in the Oregon Securities Law limits any statutory or common-law right of a person to bring an action in any court for an act involved in the sale of securities, or the right of the state to punish a person for a violation of any law. [1967 c.537 §33]
 
 ## Provenance & change history
 

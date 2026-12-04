@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 58.470 — Evidentiary effect of copy of filed document. Chapter 58 (Profess
 
 ## Full text
 
-58.470 Evidentiary effect of copy of filed document.
+58.470 Evidentiary effect of copy of filed document. (1) A certificate attached to a copy of a document filed by the Secretary of State, bearing the Secretary of State’s signature, which may be in facsimile, is conclusive evidence that the original document, or a facsimile thereof, is on file with the Office of Secretary of State.
 
-(1) A certificate attached to a copy of a document filed by the Secretary of State, bearing the Secretary of State’s signature, which may be in facsimile, is conclusive evidence that the original document, or a facsimile thereof, is on file with the Office of Secretary of State.
-
-(2) The provisions of ORS 56.110 apply to all documents filed pursuant to this chapter. [1987 c.94 §11] 
+(2) The provisions of ORS 56.110 apply to all documents filed pursuant to this chapter. [1987 c.94 §11]
 
 ## Provenance & change history
 

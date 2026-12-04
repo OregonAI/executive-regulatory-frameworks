@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 55.320 — Enforcement of judgment in contract action. Chapter 55 (Appeals),
 
 ## Full text
 
-55.320 Enforcement of judgment in contract action. When a judgment has been given for money in an action upon a contract to pay money, notwithstanding an appeal and undertaking for the stay of proceedings, the respondent may enforce the judgment if, within five days from the date the notice of appeal is filed, the respondent files with the justice court an undertaking, with one or more sureties, to the effect that if the judgment is changed or modified on appeal, the respondent will make such restitution as the circuit court may direct. The undertaking must be filed with the justice court after at least two days’ notice to the other party. [2025 c.268 §28] 
+55.320 Enforcement of judgment in contract action. When a judgment has been given for money in an action upon a contract to pay money, notwithstanding an appeal and undertaking for the stay of proceedings, the respondent may enforce the judgment if, within five days from the date the notice of appeal is filed, the respondent files with the justice court an undertaking, with one or more sureties, to the effect that if the judgment is changed or modified on appeal, the respondent will make such restitution as the circuit court may direct. The undertaking must be filed with the justice court after at least two days’ notice to the other party. [2025 c.268 §28]
 
 ## Provenance & change history
 

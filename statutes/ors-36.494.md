@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 36.494 — Commencement of arbitral proceedings. Chapter 36 (Mediation and A
 
 ## Full text
 
-36.494 Commencement of arbitral proceedings. Unless otherwise agreed by the parties, the arbitral proceedings in respect to a particular dispute commence on the date which a request for referral of that dispute to arbitration is received by the respondent. [1991 c.405 §24] 
+36.494 Commencement of arbitral proceedings. Unless otherwise agreed by the parties, the arbitral proceedings in respect to a particular dispute commence on the date which a request for referral of that dispute to arbitration is received by the respondent. [1991 c.405 §24]
 
 ## Provenance & change history
 

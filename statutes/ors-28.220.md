@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 28.220 — Fees; apportionment between parties. Chapter 28 (Declaratory Judg
 
 ## Full text
 
-28.220 Fees; apportionment between parties. Fees and costs shall be the same as in civil appeals docketed before the Supreme Court and shall be equally divided between the parties unless otherwise ordered by the certifying court in its order of certification. [1983 c.103 §5] Note: See note under 28.200. 
+28.220 Fees; apportionment between parties. Fees and costs shall be the same as in civil appeals docketed before the Supreme Court and shall be equally divided between the parties unless otherwise ordered by the certifying court in its order of certification. [1983 c.103 §5]
+
+Note: See note under 28.200.
 
 ## Provenance & change history
 

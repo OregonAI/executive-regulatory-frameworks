@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,7 +53,7 @@ ORS 420A.035 — Authorization to deposit money belonging to adjudicated youths 
 
 ## Full text
 
-420A.035 Authorization to deposit money belonging to adjudicated youths and youth in authority custody in trust account. The Oregon Youth Authority may deposit money belonging to adjudicated youths or others in youth authority custody in a trust account in the State Treasury separate and distinct from the General Fund. Interest earned by the account, if any, shall accrue to the benefit of the account. [1995 c.422 §12a; 2013 c.229 §11; 2021 c.489 §141] 
+420A.035 Authorization to deposit money belonging to adjudicated youths and youth in authority custody in trust account. The Oregon Youth Authority may deposit money belonging to adjudicated youths or others in youth authority custody in a trust account in the State Treasury separate and distinct from the General Fund. Interest earned by the account, if any, shall accrue to the benefit of the account. [1995 c.422 §12a; 2013 c.229 §11; 2021 c.489 §141]
 
 ## Provenance & change history
 

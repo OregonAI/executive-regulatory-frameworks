@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 60.217 — Waiver of notice. Chapter 60 (Private Corporations), 2025 Edition
 
 ## Full text
 
-60.217 Waiver of notice.
+60.217 Waiver of notice. (1) A shareholder may at any time waive any notice required by this chapter, the articles of incorporation or bylaws. The waiver must be in writing, be signed by the shareholder entitled to the notice and be delivered to the corporation for inclusion in the minutes for filing with the corporate records.
 
-(1) A shareholder may at any time waive any notice required by this chapter, the articles of incorporation or bylaws. The waiver must be in writing, be signed by the shareholder entitled to the notice and be delivered to the corporation for inclusion in the minutes for filing with the corporate records.
+(2) A shareholder’s attendance at a meeting waives objection to:
 
-(2) A shareholder’s attendance at a meeting waives objection to: (a) Lack of notice or defective notice of the meeting, unless the shareholder at the beginning of the meeting objects to holding the meeting or transacting business at the meeting; and (b) Consideration of a particular matter at the meeting that is not within the purpose or purposes described in the meeting notice, unless the shareholder objects to considering the matter when it is presented. [1987 c.52 §54] 
+(a) Lack of notice or defective notice of the meeting, unless the shareholder at the beginning of the meeting objects to holding the meeting or transacting business at the meeting; and
+
+(b) Consideration of a particular matter at the meeting that is not within the purpose or purposes described in the meeting notice, unless the shareholder objects to considering the matter when it is presented. [1987 c.52 §54]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 181A.095 — Headquarters and patrol stations; real property agreements. Cha
 
 ## Full text
 
-181A.095 Headquarters and patrol stations; real property agreements.
-
-(1) The Superintendent of State Police may establish headquarters and patrol stations at such places as the superintendent considers advisable for the patrol and protection of this state and the enforcement of the laws.
+181A.095 Headquarters and patrol stations; real property agreements. (1) The Superintendent of State Police may establish headquarters and patrol stations at such places as the superintendent considers advisable for the patrol and protection of this state and the enforcement of the laws.
 
 (2) For purposes of this section, the superintendent may use lands and buildings for the accommodation of members of the state police and their vehicles and equipment.
 
-(3) The Department of State Police may enter into such lease agreements and take title to such real property as the superintendent considers necessary for the performance of the duties of the department and the Oregon State Police. [Formerly 181.090] 
+(3) The Department of State Police may enter into such lease agreements and take title to such real property as the superintendent considers necessary for the performance of the duties of the department and the Oregon State Police. [Formerly 181.090]
 
 ## Provenance & change history
 

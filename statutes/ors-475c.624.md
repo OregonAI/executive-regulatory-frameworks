@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 475C.624 — Applicability of ORS 475C.600 to 475C.648. Chapter 475C (Chapte
 
 ## Full text
 
-475C.624 Applicability of ORS 475C.600 to 475C.648.
+475C.624 Applicability of ORS 475C.600 to 475C.648. (1) ORS 475C.600 to 475C.648 do not apply to:
 
-(1) ORS 475C.600 to 475C.648 do not apply to: (a) A person responsible for a marijuana grow site under ORS 475C.792 if the person is transferring usable marijuana or an immature marijuana plant, as defined in ORS 475C.009, to: (A) A person who holds a registry identification card under ORS 475C.783 and who designated the person responsible for the marijuana grow site to grow marijuana for the person who holds a registry identification card; or (B) A person who has been designated as the primary caregiver under ORS 475C.789 of a person who holds a registry identification card under ORS 475C.783, and who designated the person responsible for the marijuana grow site to grow marijuana for the person who holds a registry identification card; or (b) A person who has been designated as the primary caregiver under ORS 475C.789 of a person who holds a registry identification card under ORS 475C.783 if the person is transferring a marijuana item to the person who holds a registry identification card.
+(a) A person responsible for a marijuana grow site under ORS 475C.792 if the person is transferring usable marijuana or an immature marijuana plant, as defined in ORS 475C.009, to:
 
-(2) The labeling and packaging requirements and standards of ORS 475C.600 to 475C.648 do not apply to a marijuana processor registered under ORS 475C.141 when the marijuana processor receives marijuana and usable marijuana from, and for a fee processes that marijuana and usable marijuana into cannabinoid products, cannabinoid concentrates and cannabinoid extracts for, a registry identification cardholder or the designated primary caregiver of a registry identification cardholder. [Formerly 475B.630] 
+(A) A person who holds a registry identification card under ORS 475C.783 and who designated the person responsible for the marijuana grow site to grow marijuana for the person who holds a registry identification card; or
+
+(B) A person who has been designated as the primary caregiver under ORS 475C.789 of a person who holds a registry identification card under ORS 475C.783, and who designated the person responsible for the marijuana grow site to grow marijuana for the person who holds a registry identification card; or
+
+(b) A person who has been designated as the primary caregiver under ORS 475C.789 of a person who holds a registry identification card under ORS 475C.783 if the person is transferring a marijuana item to the person who holds a registry identification card.
+
+(2) The labeling and packaging requirements and standards of ORS 475C.600 to 475C.648 do not apply to a marijuana processor registered under ORS 475C.141 when the marijuana processor receives marijuana and usable marijuana from, and for a fee processes that marijuana and usable marijuana into cannabinoid products, cannabinoid concentrates and cannabinoid extracts for, a registry identification cardholder or the designated primary caregiver of a registry identification cardholder. [Formerly 475B.630]
 
 ## Provenance & change history
 

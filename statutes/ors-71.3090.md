@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 71.3090 — Option to accelerate at will. Chapter 71 (General Provisions for
 
 ## Full text
 
-71.3090 Option to accelerate at will. A term providing that one party or that party’s successor in interest may accelerate payment or performance or require collateral or additional collateral “at will” or when the party “deems itself insecure,” or words of similar import, means that the party has power to do so only if that party in good faith believes that the prospect of payment or performance is impaired. The burden of establishing lack of good faith is on the party against which the power has been exercised. [2009 c.181 §22] Note: See note under 71.3010. 
+71.3090 Option to accelerate at will. A term providing that one party or that party’s successor in interest may accelerate payment or performance or require collateral or additional collateral “at will” or when the party “deems itself insecure,” or words of similar import, means that the party has power to do so only if that party in good faith believes that the prospect of payment or performance is impaired. The burden of establishing lack of good faith is on the party against which the power has been exercised. [2009 c.181 §22]
+
+Note: See note under 71.3010.
 
 ## Provenance & change history
 

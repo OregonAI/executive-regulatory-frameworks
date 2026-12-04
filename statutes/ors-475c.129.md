@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 475C.129 — Exclusively medical licensee designation for marijuana wholesal
 
 ## Full text
 
-475C.129 Exclusively medical licensee designation for marijuana wholesaler.
+475C.129 Exclusively medical licensee designation for marijuana wholesaler. (1) The Oregon Liquor and Cannabis Commission shall designate any marijuana wholesaler that holds a license issued under ORS 475C.093 and that is registered under ORS 475C.145 as an exclusively medical licensee if the marijuana wholesaler attests, in a form and manner prescribed by the commission, to:
 
-(1) The Oregon Liquor and Cannabis Commission shall designate any marijuana wholesaler that holds a license issued under ORS 475C.093 and that is registered under ORS 475C.145 as an exclusively medical licensee if the marijuana wholesaler attests, in a form and manner prescribed by the commission, to: (a) Selling marijuana items only for medical purposes; (b) Receiving usable marijuana only from marijuana producers registered under ORS 475C.137 and marijuana processors registered under ORS 475C.141; (c) Receiving cannabinoid products, cannabinoid concentrates and cannabinoid extracts only from a marijuana processor registered under ORS 475C.141; and (d) Transferring usable marijuana, cannabinoid products, cannabinoid concentrates and cannabinoid extracts only to marijuana retailers registered under ORS 475C.149.
+(a) Selling marijuana items only for medical purposes;
 
-(2) If the commission makes a designation under this section, the commission shall keep a record of the designation. [Formerly 475B.129] 
+(b) Receiving usable marijuana only from marijuana producers registered under ORS 475C.137 and marijuana processors registered under ORS 475C.141;
+
+(c) Receiving cannabinoid products, cannabinoid concentrates and cannabinoid extracts only from a marijuana processor registered under ORS 475C.141; and
+
+(d) Transferring usable marijuana, cannabinoid products, cannabinoid concentrates and cannabinoid extracts only to marijuana retailers registered under ORS 475C.149.
+
+(2) If the commission makes a designation under this section, the commission shall keep a record of the designation. [Formerly 475B.129]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 181A.202 — Authority of municipal tax collection agency to require fingerp
 
 ## Full text
 
-181A.202 Authority of municipal tax collection agency to require fingerprints.
+181A.202 Authority of municipal tax collection agency to require fingerprints. (1) For the purpose of requesting a state or nationwide criminal records check under ORS 181A.195, a municipal tax collection agency in a city with a population of 250,000 or more may require the fingerprints of a person who:
 
-(1) For the purpose of requesting a state or nationwide criminal records check under ORS 181A.195, a municipal tax collection agency in a city with a population of 250,000 or more may require the fingerprints of a person who: (a)(A) Is employed or applying for employment by the city; or (B) Provides services or seeks to provide services to the city as a contractor or volunteer; and (b) Is, or will be, working or providing services in a position in which the person will have access to federal tax information.
+(a)(A) Is employed or applying for employment by the city; or
 
-(2) A municipal tax collection agency in a city with a population of 250,000 or more may enter into a written agreement with the Department of State Police for purposes of conducting criminal records checks under this section. An agreement entered into under this subsection must include terms pertaining to the scope of work and reimbursement of costs. [2021 c.528 §20] 
+(B) Provides services or seeks to provide services to the city as a contractor or volunteer; and
+
+(b) Is, or will be, working or providing services in a position in which the person will have access to federal tax information.
+
+(2) A municipal tax collection agency in a city with a population of 250,000 or more may enter into a written agreement with the Department of State Police for purposes of conducting criminal records checks under this section. An agreement entered into under this subsection must include terms pertaining to the scope of work and reimbursement of costs. [2021 c.528 §20]
 
 ## Provenance & change history
 

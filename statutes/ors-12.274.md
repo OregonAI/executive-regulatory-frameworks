@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 12.274 — Action against trustee of express trust. Chapter 12 (Limitations 
 
 ## Full text
 
-12.274 Action against trustee of express trust. Notwithstanding any other provision of this chapter, an action against the trustee of an express trust, whether in contract, tort or otherwise, arising from any act or omission of the trustee constituting a breach of duty shall be commenced within six years from the date the act or omission is discovered or in the exercise of reasonable diligence should have been discovered. However, no such action shall be commenced more than 10 years from the date of the act or omission complained of, or two years from the termination of any fiduciary account established under the trust, whichever date is later. [1991 c.968 §4] 
+12.274 Action against trustee of express trust. Notwithstanding any other provision of this chapter, an action against the trustee of an express trust, whether in contract, tort or otherwise, arising from any act or omission of the trustee constituting a breach of duty shall be commenced within six years from the date the act or omission is discovered or in the exercise of reasonable diligence should have been discovered. However, no such action shall be commenced more than 10 years from the date of the act or omission complained of, or two years from the termination of any fiduciary account established under the trust, whichever date is later. [1991 c.968 §4]
 
 ## Provenance & change history
 

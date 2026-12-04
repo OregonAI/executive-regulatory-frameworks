@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -59,13 +59,39 @@ ORS 285C.540 — Definitions for ORS 285C.540 to 285C.559. Chapter 285C (Chapter
 
 285C.540 Definitions for ORS 285C.540 to 285C.559. As used in ORS 285C.540 to 285C.559:
 
-(1) “Component parts of electric vehicles” does not include: (a) Parts that may be used in both electric and conventional vehicles; or (b) Batteries.
+(1) “Component parts of electric vehicles” does not include:
+
+(a) Parts that may be used in both electric and conventional vehicles; or
+
+(b) Batteries.
 
 (2) “Cost” means the capital costs and expenses necessarily incurred in the erection, construction, installation and acquisition of a facility.
 
-(3) “Electric vehicles” means vehicles that are designed for use as Class I or Class II all-terrain vehicles, as those terms are defined in ORS 801.190 and 801.193, and that are used for agricultural, commercial, industrial or governmental purposes, or vehicles that are designed for use as modes of transportation on public roads and highways. The Director of the Oregon Business Development Department may further define “agricultural, commercial, industrial or governmental purposes” of electric vehicles by rule. (4)(a) “Renewable energy resource” includes, but is not limited to: (A) Straw, forest slash, wood waste or other wastes from farm or forest land, nonpetroleum plant or animal based biomass, ocean wave energy, solar energy, wind power, water power or geothermal energy; (B) A hydroelectric generating facility that obtains all applicable permits and complies with all state and federal statutory requirements for the protection of fish and wildlife and that: (i) Does not exceed 10 megawatts of installed capacity; or (ii) Qualifies as a research, development or demonstration facility; or (C) A renewable energy storage device as defined by the director by rule. (b) “Renewable energy resource” does not include a hydroelectric generating facility that is not described in paragraph (a) of this subsection.
+(3) “Electric vehicles” means vehicles that are designed for use as Class I or Class II all-terrain vehicles, as those terms are defined in ORS 801.190 and 801.193, and that are used for agricultural, commercial, industrial or governmental purposes, or vehicles that are designed for use as modes of transportation on public roads and highways. The Director of the Oregon Business Development Department may further define “agricultural, commercial, industrial or governmental purposes” of electric vehicles by rule.
 
-(5) “Renewable energy resource equipment manufacturing facility” means any structure, building, installation, excavation, device, machinery or equipment, or an addition, reconstruction or improvement to land, to an existing structure, building, installation, excavation or device or to existing machinery or equipment, that is necessarily acquired, constructed or installed by a person in connection with the conduct of a trade or business and that is used primarily to manufacture: (a) Component parts of electric vehicles. (b) Electric vehicles. (c) Equipment, machinery or other products designed to use a renewable energy resource and that meets the criteria established under ORS 285C.543. (d) Renewable energy storage devices. [2011 c.474 §5] 
+(4)(a) “Renewable energy resource” includes, but is not limited to:
+
+(A) Straw, forest slash, wood waste or other wastes from farm or forest land, nonpetroleum plant or animal based biomass, ocean wave energy, solar energy, wind power, water power or geothermal energy;
+
+(B) A hydroelectric generating facility that obtains all applicable permits and complies with all state and federal statutory requirements for the protection of fish and wildlife and that:
+
+(i) Does not exceed 10 megawatts of installed capacity; or
+
+(ii) Qualifies as a research, development or demonstration facility; or
+
+(C) A renewable energy storage device as defined by the director by rule.
+
+(b) “Renewable energy resource” does not include a hydroelectric generating facility that is not described in paragraph (a) of this subsection.
+
+(5) “Renewable energy resource equipment manufacturing facility” means any structure, building, installation, excavation, device, machinery or equipment, or an addition, reconstruction or improvement to land, to an existing structure, building, installation, excavation or device or to existing machinery or equipment, that is necessarily acquired, constructed or installed by a person in connection with the conduct of a trade or business and that is used primarily to manufacture:
+
+(a) Component parts of electric vehicles.
+
+(b) Electric vehicles.
+
+(c) Equipment, machinery or other products designed to use a renewable energy resource and that meets the criteria established under ORS 285C.543.
+
+(d) Renewable energy storage devices. [2011 c.474 §5]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 18.981 — Manner of payment. Chapter 18 (Judgments), 2025 Edition.
 
 ## Full text
 
-18.981 Manner of payment.
-
-(1) Except as provided in this section, a sheriff shall accept as payment from a claimant a cashier’s check or cash. Except as provided in this section, a sheriff shall accept any combination of cashier’s checks or cash that is adequate to pay the redemption amount.
+18.981 Manner of payment. (1) Except as provided in this section, a sheriff shall accept as payment from a claimant a cashier’s check or cash. Except as provided in this section, a sheriff shall accept any combination of cashier’s checks or cash that is adequate to pay the redemption amount.
 
 (2) A sheriff shall accept a cashier’s check as payment only if the cashier’s check is made payable to the sheriff and is drawn on a financial institution that is authorized to do business under the laws of Oregon or the United States. If any part of the redemption amount is paid with a cashier’s check, the sheriff shall give the purchaser a receipt for the funds in lieu of a certificate of redemption under ORS 18.975.
 
@@ -60,7 +58,11 @@ ORS 18.981 — Manner of payment. Chapter 18 (Judgments), 2025 Edition.
 
 (5) If the sheriff does not receive verification from a financial institution within 15 days after the checks are deposited that all cashier’s checks delivered to the sheriff have received final settlement, the redemption is void and the sheriff shall return to the claimant any cash tendered by the claimant and any amounts received for cashier’s checks for which final settlement was received, less any bank charges incurred for cashier’s checks and any other amount allowed by law.
 
-(6) As used in this section: (a) “Cashier’s check” has the meaning given that term in ORS 73.0104. (b) “Financial institution” has the meaning given that term in ORS 706.008. [2005 c.542 §46] 
+(6) As used in this section:
+
+(a) “Cashier’s check” has the meaning given that term in ORS 73.0104.
+
+(b) “Financial institution” has the meaning given that term in ORS 706.008. [2005 c.542 §46]
 
 ## Provenance & change history
 

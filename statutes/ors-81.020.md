@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 81.020 — Objection to tender. Chapter 81 (Tender and Receipts; Choice of F
 
 ## Full text
 
-81.020 Objection to tender. The person to whom a tender is made shall at that time specify any objection the person may have to the money, instrument or property or the person shall be deemed to have waived it; and if the objection is to the amount of money, the terms of the instrument or the amount or kind of property, the person must specify the amount, terms or kind which the person requires or be precluded from objecting afterwards. 
+81.020 Objection to tender. The person to whom a tender is made shall at that time specify any objection the person may have to the money, instrument or property or the person shall be deemed to have waived it; and if the objection is to the amount of money, the terms of the instrument or the amount or kind of property, the person must specify the amount, terms or kind which the person requires or be precluded from objecting afterwards.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 62.690 — Administrative dissolution. Chapter 62 (Cooperatives), 2025 Editi
 
 ## Full text
 
-62.690 Administrative dissolution. The provisions of ORS 60.647 to 60.657, relating to dissolution by the Secretary of State, apply to cooperatives. [1957 c.716 §56; 1987 c.94 §92] 
+62.690 Administrative dissolution. The provisions of ORS 60.647 to 60.657, relating to dissolution by the Secretary of State, apply to cooperatives. [1957 c.716 §56; 1987 c.94 §92]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 8.660 — Attending court and prosecuting offenses. Chapter 8 (Court Officer
 
 ## Full text
 
-8.660 Attending court and prosecuting offenses.
+8.660 Attending court and prosecuting offenses. (1) The district attorney shall attend the terms of all courts having jurisdiction of public offenses within the district attorney’s county, and, except as otherwise provided in this section, conduct, on behalf of the state, all prosecutions for such offenses therein.
 
-(1) The district attorney shall attend the terms of all courts having jurisdiction of public offenses within the district attorney’s county, and, except as otherwise provided in this section, conduct, on behalf of the state, all prosecutions for such offenses therein.
+(2) A district attorney shall not conduct prosecutions under this section when:
 
-(2) A district attorney shall not conduct prosecutions under this section when: (a) A city attorney is prosecuting a violation under ORS chapter 153; or (b) The district attorney is prohibited from appearing in a violation proceeding under the provisions of ORS 153.076. [Amended by 1975 c.451 §170; 1981 c.626 §1; 1981 c.692 §6a; 1999 c.1051 §116] 
+(a) A city attorney is prosecuting a violation under ORS chapter 153; or
+
+(b) The district attorney is prohibited from appearing in a violation proceeding under the provisions of ORS 153.076. [Amended by 1975 c.451 §170; 1981 c.626 §1; 1981 c.692 §6a; 1999 c.1051 §116]
 
 ## Provenance & change history
 

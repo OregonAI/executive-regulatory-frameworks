@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 21.100 — Filing fees payable in advance. Chapter 21 (State Court Fees), 20
 
 ## Full text
 
-21.100 Filing fees payable in advance. A pleading or other document may be filed by the circuit court only if the filing fee required by law is paid by the person filing the document or a request for a fee waiver or deferral is granted by the court. Filing fees are not refundable under any circumstances. Unless otherwise specifically provided by statute, the filing fee for an action or proceeding is the only fee or charge that may be collected for the filing, whether by the court or any other public body, as defined by ORS 174.109. [2011 c.595 §4] 
+21.100 Filing fees payable in advance. A pleading or other document may be filed by the circuit court only if the filing fee required by law is paid by the person filing the document or a request for a fee waiver or deferral is granted by the court. Filing fees are not refundable under any circumstances. Unless otherwise specifically provided by statute, the filing fee for an action or proceeding is the only fee or charge that may be collected for the filing, whether by the court or any other public body, as defined by ORS 174.109. [2011 c.595 §4]
 
 ## Provenance & change history
 

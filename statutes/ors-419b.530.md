@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -55,11 +55,9 @@ ORS 419B.530 — Representation by Attorney General. Chapter 419B (Chapter 419B)
 
 ## Full text
 
-419B.530 Representation by Attorney General.
+419B.530 Representation by Attorney General. (1) Whenever a juvenile court has before it an action to terminate parental rights, the juvenile court or the Department of Human Services may request the services of the Attorney General.
 
-(1) Whenever a juvenile court has before it an action to terminate parental rights, the juvenile court or the Department of Human Services may request the services of the Attorney General.
-
-(2) Whenever an action to terminate parental rights is before a juvenile court pursuant to ORS 419B.500, 419B.502, 419B.504, 419B.506 and 419B.508, the Attorney General shall have the same authority to assist the court as is granted to the district attorney under ORS 8.685. [1993 c.33 §148] 
+(2) Whenever an action to terminate parental rights is before a juvenile court pursuant to ORS 419B.500, 419B.502, 419B.504, 419B.506 and 419B.508, the Attorney General shall have the same authority to assist the court as is granted to the district attorney under ORS 8.685. [1993 c.33 §148]
 
 ## Provenance & change history
 

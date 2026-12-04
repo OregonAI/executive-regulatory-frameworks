@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,23 @@ ORS 65.641 — Known claims against dissolved corporation. Chapter 65 (Nonprofit
 
 ## Full text
 
-65.641 Known claims against dissolved corporation.
+65.641 Known claims against dissolved corporation. (1) A corporation electing to dispose of known claims pursuant to this section shall notify its known claimants in writing of the dissolution at any time after its effective date. The written notice must:
 
-(1) A corporation electing to dispose of known claims pursuant to this section shall notify its known claimants in writing of the dissolution at any time after its effective date. The written notice must: (a) Describe information that must be included in a claim; (b) Provide a mailing address where a claim may be sent; (c) State the deadline, which may not be fewer than 120 days from the effective date of the written notice, by which the dissolved corporation must receive the claim; and (d) State that the claim will be barred if not received by the deadline.
+(a) Describe information that must be included in a claim;
 
-(2) A claim against the dissolved corporation is barred: (a) If a claimant who was given written notice under subsection
+(b) Provide a mailing address where a claim may be sent;
 
-(1) of this section does not deliver the claim to the dissolved corporation by the deadline; and (b) If a claimant whose claim was rejected by the dissolved corporation does not commence a proceeding to enforce the claim within 90 days from the effective date of the rejection notice.
+(c) State the deadline, which may not be fewer than 120 days from the effective date of the written notice, by which the dissolved corporation must receive the claim; and
 
-(3) For purposes of this section, “claim” does not include a contingent liability or a claim based on an event occurring after the effective date of dissolution. [1989 c.1010 §136] 
+(d) State that the claim will be barred if not received by the deadline.
+
+(2) A claim against the dissolved corporation is barred:
+
+(a) If a claimant who was given written notice under subsection (1) of this section does not deliver the claim to the dissolved corporation by the deadline; and
+
+(b) If a claimant whose claim was rejected by the dissolved corporation does not commence a proceeding to enforce the claim within 90 days from the effective date of the rejection notice.
+
+(3) For purposes of this section, “claim” does not include a contingent liability or a claim based on an event occurring after the effective date of dissolution. [1989 c.1010 §136]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 72.7150 — Buyer’s incidental and consequential damages. Chapter 72 (Sale
 
 ## Full text
 
-72.7150 Buyer’s incidental and consequential damages.
+72.7150 Buyer’s incidental and consequential damages. (1) Incidental damages resulting from the seller’s breach include expenses reasonably incurred in inspection, receipt, transportation and care and custody of goods rightfully rejected, any commercially reasonable charges, expenses or commissions in connection with effecting cover and any other reasonable expense incident to the delay or other breach.
 
-(1) Incidental damages resulting from the seller’s breach include expenses reasonably incurred in inspection, receipt, transportation and care and custody of goods rightfully rejected, any commercially reasonable charges, expenses or commissions in connection with effecting cover and any other reasonable expense incident to the delay or other breach.
+(2) Consequential damages resulting from the seller’s breach include:
 
-(2) Consequential damages resulting from the seller’s breach include: (a) Any loss resulting from general or particular requirements and needs of which the seller at the time of contracting had reason to know and which could not reasonably be prevented by cover or otherwise; and (b) Injury to person or property proximately resulting from any breach of warranty. [1961 c.726 §72.7150] 
+(a) Any loss resulting from general or particular requirements and needs of which the seller at the time of contracting had reason to know and which could not reasonably be prevented by cover or otherwise; and
+
+(b) Injury to person or property proximately resulting from any breach of warranty. [1961 c.726 §72.7150]
 
 ## Provenance & change history
 

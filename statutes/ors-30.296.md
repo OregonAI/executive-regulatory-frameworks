@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,23 @@ ORS 30.296 — Immunity of Psychiatric Security Review Board. Chapter 30 (Action
 
 ## Full text
 
-30.296 Immunity of Psychiatric Security Review Board.
+30.296 Immunity of Psychiatric Security Review Board. (1) The Psychiatric Security Review Board is immune from liability for any claim for injury to or death of any person or injury to property resulting from an act or omission of the board with respect to the following functions:
 
-(1) The Psychiatric Security Review Board is immune from liability for any claim for injury to or death of any person or injury to property resulting from an act or omission of the board with respect to the following functions: (a) Conducting hearings as required by law to determine the appropriate status, release or commitment of persons under the jurisdiction of the board. (b) Conducting hearings as required by law to determine whether to classify or reclassify a sex offender or whether to relieve a person from the obligation to report as a sex offender. (c) Conducting hearings as required by law to determine whether to restore a person’s right to possess firearms. (d) Conducting assessments as required by law to classify sex offenders. (e) Making decisions as required by law pertaining to the oversight and supervision of persons placed on conditional release in the community. (f) Making decisions as required by law pertaining to the modification and termination of conditional release plans. (g) Making decisions as required by law pertaining to whether a person should be certified for another period of commitment.
+(a) Conducting hearings as required by law to determine the appropriate status, release or commitment of persons under the jurisdiction of the board.
 
-(2) Except when the board has committed willful or wanton misconduct, the board is immune from liability for any claim for injury to or death of any person or injury to property resulting from an act or omission of a person who is or was under the jurisdiction of the board while the person is on conditional release or discharged from the jurisdiction of the board. [2025 c.57 §2] 
+(b) Conducting hearings as required by law to determine whether to classify or reclassify a sex offender or whether to relieve a person from the obligation to report as a sex offender.
+
+(c) Conducting hearings as required by law to determine whether to restore a person’s right to possess firearms.
+
+(d) Conducting assessments as required by law to classify sex offenders.
+
+(e) Making decisions as required by law pertaining to the oversight and supervision of persons placed on conditional release in the community.
+
+(f) Making decisions as required by law pertaining to the modification and termination of conditional release plans.
+
+(g) Making decisions as required by law pertaining to whether a person should be certified for another period of commitment.
+
+(2) Except when the board has committed willful or wanton misconduct, the board is immune from liability for any claim for injury to or death of any person or injury to property resulting from an act or omission of a person who is or was under the jurisdiction of the board while the person is on conditional release or discharged from the jurisdiction of the board. [2025 c.57 §2]
 
 ## Provenance & change history
 

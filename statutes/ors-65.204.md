@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,19 @@ ORS 65.204 — Special meeting. Chapter 65 (Nonprofit Corporations), 2025 Editio
 
 ## Full text
 
-65.204 Special meeting.
+65.204 Special meeting. (1) A corporation with members shall hold a special meeting of members:
 
-(1) A corporation with members shall hold a special meeting of members: (a) At the call of the corporation’s board of directors or of the person or persons that the articles of incorporation or bylaws authorize to call the meeting; or (b) Except as provided in the articles of incorporation or bylaws, if the holders of at least five percent of the voting power of any corporation sign, date and deliver to the corporation’s secretary one or more written demands for the meeting that describe the purpose or purposes for which the meeting is to be held.
+(a) At the call of the corporation’s board of directors or of the person or persons that the articles of incorporation or bylaws authorize to call the meeting; or
+
+(b) Except as provided in the articles of incorporation or bylaws, if the holders of at least five percent of the voting power of any corporation sign, date and deliver to the corporation’s secretary one or more written demands for the meeting that describe the purpose or purposes for which the meeting is to be held.
 
 (2) If not otherwise fixed under ORS 65.207 or 65.221, the record date for members entitled to demand a special meeting is the date the first member signs the demand.
 
-(3) If a notice for a special meeting demanded under subsection (1)(b) of this section is not given under ORS 65.214 within 30 days after the date the written demand or demands are delivered to the corporation’s secretary, or if the date of the meeting is not set within 30 days after the date the notice is given, regardless of the requirements of subsection
-
-(4) of this section a person that signs the demand or demands may set the time and place of the meeting and give notice in accordance with ORS 65.214.
+(3) If a notice for a special meeting demanded under subsection (1)(b) of this section is not given under ORS 65.214 within 30 days after the date the written demand or demands are delivered to the corporation’s secretary, or if the date of the meeting is not set within 30 days after the date the notice is given, regardless of the requirements of subsection (4) of this section a person that signs the demand or demands may set the time and place of the meeting and give notice in accordance with ORS 65.214.
 
 (4) A special meeting of members may be held in or out of this state at the place stated in or fixed in accordance with the bylaws or at a place the board of directors specifies, provided that the board’s specification is consistent with the bylaws. If the board of directors does not determine that the special meeting will occur solely by means of remote communication and a place for the special meeting is not stated in or otherwise fixed in accordance with the bylaws, the special meeting must be held at the corporation’s principal office.
 
-(5) Only matters within the purpose or purposes described in the meeting notice required by ORS 65.214 may be conducted at a special meeting of members. [1989 c.1010 §53; 2013 c.274 §9; 2019 c.174 §38] 
+(5) Only matters within the purpose or purposes described in the meeting notice required by ORS 65.214 may be conducted at a special meeting of members. [1989 c.1010 §53; 2013 c.274 §9; 2019 c.174 §38]
 
 ## Provenance & change history
 

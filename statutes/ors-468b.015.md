@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -75,7 +75,7 @@ ORS 468B.015 — Policy. Chapter 468B (Chapter 468B), 2025 Edition.
 
 (4) To provide for the prevention, abatement and control of new or existing water pollution; and
 
-(5) To cooperate with other agencies of the state, agencies of other states and the federal government in carrying out these objectives. [Formerly 449.077 and then 468.710; 2009 c.248 §1] 
+(5) To cooperate with other agencies of the state, agencies of other states and the federal government in carrying out these objectives. [Formerly 449.077 and then 468.710; 2009 c.248 §1]
 
 ## Provenance & change history
 

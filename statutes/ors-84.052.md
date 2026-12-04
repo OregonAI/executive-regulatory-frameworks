@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,15 +50,19 @@ ORS 84.052 — Acceptance and distribution of electronic records by governmental
 
 ## Full text
 
-84.052 Acceptance and distribution of electronic records by governmental agencies.
+84.052 Acceptance and distribution of electronic records by governmental agencies. (1) Except as otherwise provided in ORS 84.034 (6), each governmental agency of this state shall determine whether, and the extent to which, it will send and accept electronic records and electronic signatures to and from other persons and otherwise create, generate, communicate, store, process, use and rely upon electronic records and electronic signatures.
 
-(1) Except as otherwise provided in ORS 84.034 (6), each governmental agency of this state shall determine whether, and the extent to which, it will send and accept electronic records and electronic signatures to and from other persons and otherwise create, generate, communicate, store, process, use and rely upon electronic records and electronic signatures.
+(2) To the extent that a governmental agency uses electronic records and electronic signatures under subsection (1) of this section, the governmental agency, giving due consideration to security, may specify:
 
-(2) To the extent that a governmental agency uses electronic records and electronic signatures under subsection
+(a) The manner and format in which the electronic records must be created, generated, sent, communicated, received and stored and the systems established for those purposes;
 
-(1) of this section, the governmental agency, giving due consideration to security, may specify: (a) The manner and format in which the electronic records must be created, generated, sent, communicated, received and stored and the systems established for those purposes; (b) If electronic records must be signed by electronic means, the type of electronic signature required, the manner and format in which the electronic signature must be affixed to the electronic record and the identity of, or criteria that must be met by, any third party used by a person filing a document to facilitate the process; (c) Control processes and procedures as appropriate to ensure adequate preservation, disposition, integrity, security, confidentiality and auditability of electronic records; and (d) Any other required attributes for electronic records that are specified for corresponding nonelectronic records or reasonably necessary under the circumstances.
+(b) If electronic records must be signed by electronic means, the type of electronic signature required, the manner and format in which the electronic signature must be affixed to the electronic record and the identity of, or criteria that must be met by, any third party used by a person filing a document to facilitate the process;
 
-(3) Except as otherwise provided in ORS 84.034 (6), ORS 84.001 to 84.061 do not require a governmental agency of this state to use or permit the use of electronic records or electronic signatures. [2001 c.535 §18] 
+(c) Control processes and procedures as appropriate to ensure adequate preservation, disposition, integrity, security, confidentiality and auditability of electronic records; and
+
+(d) Any other required attributes for electronic records that are specified for corresponding nonelectronic records or reasonably necessary under the circumstances.
+
+(3) Except as otherwise provided in ORS 84.034 (6), ORS 84.001 to 84.061 do not require a governmental agency of this state to use or permit the use of electronic records or electronic signatures. [2001 c.535 §18]
 
 ## Provenance & change history
 

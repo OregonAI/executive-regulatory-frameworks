@@ -23,7 +23,7 @@ enacted: 2022
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 431A.800 — Hospital-based violence intervention grant program. Chapter 431
 
 ## Full text
 
-431A.800 Hospital-based violence intervention grant program.
+431A.800 Hospital-based violence intervention grant program. (1) The Oregon Health Authority shall establish a program to provide grants for planning, provider training and certification and general capacity to hospitals and community-based organizations to develop hospital-based violence intervention programs in communities of need other than in Multnomah County to reduce and interrupt the chronic cycle of community violence.
 
-(1) The Oregon Health Authority shall establish a program to provide grants for planning, provider training and certification and general capacity to hospitals and community-based organizations to develop hospital-based violence intervention programs in communities of need other than in Multnomah County to reduce and interrupt the chronic cycle of community violence.
+(2) The authority shall require a hospital or organization receiving a grant under this section to demonstrate:
 
-(2) The authority shall require a hospital or organization receiving a grant under this section to demonstrate: (a) A commitment to national best practices and standards of care; and (b) An understanding of the hospital-based violence intervention model, the role of trusted community messengers and a plan to certify violence prevention professionals.
+(a) A commitment to national best practices and standards of care; and
 
-(3) The authority may adopt rules to implement this section. [2022 c.30 §3] 
+(b) An understanding of the hospital-based violence intervention model, the role of trusted community messengers and a plan to certify violence prevention professionals.
+
+(3) The authority may adopt rules to implement this section. [2022 c.30 §3]
 
 ## Provenance & change history
 

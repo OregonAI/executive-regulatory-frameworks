@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 62.855 — Application of chapter. Chapter 62 (Cooperatives), 2025 Edition.
 
 ## Full text
 
-62.855 Application of chapter. The provisions of this chapter apply to the fullest extent permitted by the laws and Constitution of the United States and of the State of Oregon, to all existing cooperative associations incorporated under any previously existing Act of this state relating to incorporation of cooperative associations. [1957 c.716 §73] 
+62.855 Application of chapter. The provisions of this chapter apply to the fullest extent permitted by the laws and Constitution of the United States and of the State of Oregon, to all existing cooperative associations incorporated under any previously existing Act of this state relating to incorporation of cooperative associations. [1957 c.716 §73]
 
 ## Provenance & change history
 

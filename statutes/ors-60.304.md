@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 60.304 — Qualifications of directors. Chapter 60 (Private Corporations), 2
 
 ## Full text
 
-60.304 Qualifications of directors. The articles of incorporation or bylaws may prescribe qualifications for directors. A director need not be a resident of this state or a shareholder of the corporation unless required by the articles of incorporation or bylaws. [1987 c.52 §69] 
+60.304 Qualifications of directors. The articles of incorporation or bylaws may prescribe qualifications for directors. A director need not be a resident of this state or a shareholder of the corporation unless required by the articles of incorporation or bylaws. [1987 c.52 §69]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,9 @@ ORS 431A.080 — Duties of Oregon Health Authority related to trauma. Chapter 43
 
 ## Full text
 
-431A.080 Duties of Oregon Health Authority related to trauma. The Oregon Health Authority shall continuously identify the causes of trauma in Oregon, and propose programs of prevention thereof for consideration by the Legislative Assembly or others. [Formerly 431.619] Note: 431A.080 is repealed January 1, 2027. See sections 43 and 44, chapter 32, Oregon Laws 2024. 
+431A.080 Duties of Oregon Health Authority related to trauma. The Oregon Health Authority shall continuously identify the causes of trauma in Oregon, and propose programs of prevention thereof for consideration by the Legislative Assembly or others. [Formerly 431.619]
+
+Note: 431A.080 is repealed January 1, 2027. See sections 43 and 44, chapter 32, Oregon Laws 2024.
 
 ## Provenance & change history
 

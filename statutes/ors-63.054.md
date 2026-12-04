@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 63.054 — Liability for preorganization transactions. Chapter 63 (Limited L
 
 ## Full text
 
-63.054 Liability for preorganization transactions. All persons purporting to act as or on behalf of a limited liability company, knowing the limited liability company was not then in existence, are jointly and severally liable for all liabilities created while so acting. [1993 c.173 §17] 
+63.054 Liability for preorganization transactions. All persons purporting to act as or on behalf of a limited liability company, knowing the limited liability company was not then in existence, are jointly and severally liable for all liabilities created while so acting. [1993 c.173 §17]
 
 ## Provenance & change history
 

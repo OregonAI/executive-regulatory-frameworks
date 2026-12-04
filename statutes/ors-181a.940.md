@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,11 +50,15 @@ ORS 181A.940 — Definitions for ORS 181A.940 to 181A.946. Chapter 181A (State P
 
 181A.940 Definitions for ORS 181A.940 to 181A.946. As used in ORS 181A.940 to 181A.946:
 
-(1) “Authorized tribal police officer” means a tribal police officer who is acting: (a) In accordance with ORS 181A.940 to 181A.946; and (b) While employed by a tribal government that is in compliance with ORS 181A.940 to 181A.946.
+(1) “Authorized tribal police officer” means a tribal police officer who is acting:
+
+(a) In accordance with ORS 181A.940 to 181A.946; and
+
+(b) While employed by a tribal government that is in compliance with ORS 181A.940 to 181A.946.
 
 (2) “Tribal government” means a federally recognized sovereign tribal government whose borders lie within this state or an intertribal organization formed by two or more of those governments.
 
-(3) “Tribal police officer” means an employee of a tribal government whose duties include the enforcement of criminal law. [Formerly 181A.680] 
+(3) “Tribal police officer” means an employee of a tribal government whose duties include the enforcement of criminal law. [Formerly 181A.680]
 
 ## Provenance & change history
 

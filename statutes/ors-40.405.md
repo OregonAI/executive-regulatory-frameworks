@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 40.405 — Rule 701. Opinion testimony by lay witnesses. Chapter 40 (Evidenc
 
 (1) Rationally based on the perception of the witness; and
 
-(2) Helpful to a clear understanding of testimony of the witness or the determination of a fact in issue. [1981 c.892 §57] 
+(2) Helpful to a clear understanding of testimony of the witness or the determination of a fact in issue. [1981 c.892 §57]
 
 ## Provenance & change history
 

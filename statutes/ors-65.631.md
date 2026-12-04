@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,27 @@ ORS 65.631 — Articles of dissolution. Chapter 65 (Nonprofit Corporations), 202
 
 ## Full text
 
-65.631 Articles of dissolution.
+65.631 Articles of dissolution. (1) At any time after dissolution is authorized, a corporation may dissolve by delivering to the Secretary of State for filing, articles of dissolution setting forth:
 
-(1) At any time after dissolution is authorized, a corporation may dissolve by delivering to the Secretary of State for filing, articles of dissolution setting forth: (a) The name of the corporation; (b) The date dissolution was authorized; (c) A statement that dissolution was approved by a sufficient vote of the board of directors; (d) If approval of members was not required, a statement to that effect and a statement that dissolution was approved by a sufficient vote of the board of directors or incorporators; (e) If approval by members entitled to vote was required: (A) The designation and number of members of, and number of votes entitled to be cast by, each class entitled to vote separately on dissolution; and (B) The total number of votes cast for and against dissolution by each class entitled to vote separately on dissolution; (f) If approval of dissolution by some person or persons other than the members entitled to vote on dissolution, the board or the incorporators is required pursuant to ORS 65.624 (1)(c), a statement that the approval was obtained; and (g) If the corporation is a public benefit corporation or religious corporation, that the notice to the Attorney General required by ORS 65.627 has been given.
+(a) The name of the corporation;
 
-(2) A corporation is dissolved upon the effective date of the corporation’s articles of dissolution. [1989 c.1010 §133; 2019 c.174 §91] 
+(b) The date dissolution was authorized;
+
+(c) A statement that dissolution was approved by a sufficient vote of the board of directors;
+
+(d) If approval of members was not required, a statement to that effect and a statement that dissolution was approved by a sufficient vote of the board of directors or incorporators;
+
+(e) If approval by members entitled to vote was required:
+
+(A) The designation and number of members of, and number of votes entitled to be cast by, each class entitled to vote separately on dissolution; and
+
+(B) The total number of votes cast for and against dissolution by each class entitled to vote separately on dissolution;
+
+(f) If approval of dissolution by some person or persons other than the members entitled to vote on dissolution, the board or the incorporators is required pursuant to ORS 65.624 (1)(c), a statement that the approval was obtained; and
+
+(g) If the corporation is a public benefit corporation or religious corporation, that the notice to the Attorney General required by ORS 65.627 has been given.
+
+(2) A corporation is dissolved upon the effective date of the corporation’s articles of dissolution. [1989 c.1010 §133; 2019 c.174 §91]
 
 ## Provenance & change history
 

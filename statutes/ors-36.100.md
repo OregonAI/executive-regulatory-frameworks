@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 36.100 — Policy for ORS 36.100 to 36.238. Chapter 36 (Mediation and Arbitr
 
 ## Full text
 
-36.100 Policy for ORS 36.100 to 36.238. It is the policy and purpose of ORS 36.100 to 36.238 that, when two or more persons cannot settle a dispute directly between themselves, it is preferable that the disputants be encouraged and assisted to resolve their dispute with the assistance of a trusted and competent third party mediator, whenever possible, rather than the dispute remaining unresolved or resulting in litigation. [1989 c.718 §1; 2003 c.791 §9] 
+36.100 Policy for ORS 36.100 to 36.238. It is the policy and purpose of ORS 36.100 to 36.238 that, when two or more persons cannot settle a dispute directly between themselves, it is preferable that the disputants be encouraged and assisted to resolve their dispute with the assistance of a trusted and competent third party mediator, whenever possible, rather than the dispute remaining unresolved or resulting in litigation. [1989 c.718 §1; 2003 c.791 §9]
 
 ## Provenance & change history
 

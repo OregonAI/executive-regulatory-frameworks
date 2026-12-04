@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 543A.810 — Effect of amendment or repeal of law. Chapter 543A (Chapter 543
 
 ## Full text
 
-543A.810 Effect of amendment or repeal of law. Amendment or repeal of any section of ORS chapter 543A does not affect any water right or the rights of any holder of a water right issued thereunder. [2001 c.369 §8] Note: 543A.810 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 543A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+543A.810 Effect of amendment or repeal of law. Amendment or repeal of any section of ORS chapter 543A does not affect any water right or the rights of any holder of a water right issued thereunder. [2001 c.369 §8]
+
+Note: 543A.810 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 543A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

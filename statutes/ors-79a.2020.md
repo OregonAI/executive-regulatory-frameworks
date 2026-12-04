@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 79A.2020 — UCC 9-202. Title to collateral immaterial. Chapter 79A (Secured
 
 ## Full text
 
-79A.2020 UCC 9-202. Title to collateral immaterial. Except as otherwise provided with respect to consignments or sales of accounts, chattel paper, payment intangibles or promissory notes, the provisions of this chapter with regard to rights and obligations apply whether title to collateral is in the secured party or the debtor. [Formerly 79.0202] 
+79A.2020 UCC 9-202. Title to collateral immaterial. Except as otherwise provided with respect to consignments or sales of accounts, chattel paper, payment intangibles or promissory notes, the provisions of this chapter with regard to rights and obligations apply whether title to collateral is in the secured party or the debtor. [Formerly 79.0202]
 
 ## Provenance & change history
 

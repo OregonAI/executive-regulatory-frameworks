@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,19 @@ ORS 659A.118 — Reasonable accommodation. Chapter 659A (Chapter 659A), 2025 Edi
 
 ## Full text
 
-659A.118 Reasonable accommodation.
+659A.118 Reasonable accommodation. (1) For the purposes of ORS 659A.112, reasonable accommodation may include:
 
-(1) For the purposes of ORS 659A.112, reasonable accommodation may include: (a) Making existing facilities used by employees readily accessible to and usable by individuals with disabilities. (b) Job restructuring, part-time or modified work schedules or reassignment to a vacant position. (c) Acquisition or modification of equipment or devices. (d) Appropriate adjustment or modification of examinations, training materials or policies. (e) The provision of qualified readers or interpreters.
+(a) Making existing facilities used by employees readily accessible to and usable by individuals with disabilities.
 
-(2) An employer is not required to provide a reasonable accommodation to an individual who satisfies the criteria for being an individual with a disability for the purposes of ORS 659A.103 to 659A.145 solely because the individual meets the criterion described in ORS 659A.104 (1)(c). [Formerly 659.439; 2007 c.70 §293; 2009 c.508 §8; 2019 c.71 §1] 
+(b) Job restructuring, part-time or modified work schedules or reassignment to a vacant position.
+
+(c) Acquisition or modification of equipment or devices.
+
+(d) Appropriate adjustment or modification of examinations, training materials or policies.
+
+(e) The provision of qualified readers or interpreters.
+
+(2) An employer is not required to provide a reasonable accommodation to an individual who satisfies the criteria for being an individual with a disability for the purposes of ORS 659A.103 to 659A.145 solely because the individual meets the criterion described in ORS 659A.104 (1)(c). [Formerly 659.439; 2007 c.70 §293; 2009 c.508 §8; 2019 c.71 §1]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 67.070 — General powers of partnership. Chapter 67 (Partnerships; Limited 
 
 ## Full text
 
-67.070 General powers of partnership. Unless restricted by applicable law, a partnership has the same powers as an individual to do all things necessary or convenient to carry on its business and affairs. [1997 c.775 §10] (Relations of Partners to Persons Dealing With Partnership) 
+67.070 General powers of partnership. Unless restricted by applicable law, a partnership has the same powers as an individual to do all things necessary or convenient to carry on its business and affairs. [1997 c.775 §10]
+
+(Relations of Partners to Persons Dealing With Partnership)
 
 ## Provenance & change history
 

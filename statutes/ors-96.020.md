@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 96.020 — Failure to repair partition fence. Chapter 96 (Line and Partition
 
 ## Full text
 
-96.020 Failure to repair partition fence. If any party neglects to repair or rebuild such partition fence as is mentioned in ORS 96.010 or the portion thereof which the party ought to maintain, the aggrieved party may complain to a justice of the peace, who, after due notice to each party, shall examine the fence and if the justice of the peace determines it to be insufficient the justice of the peace shall so signify in writing to the delinquent party and direct the latter to repair or rebuild it within such time as the justice of the peace adjudges to be reasonable. 
+96.020 Failure to repair partition fence. If any party neglects to repair or rebuild such partition fence as is mentioned in ORS 96.010 or the portion thereof which the party ought to maintain, the aggrieved party may complain to a justice of the peace, who, after due notice to each party, shall examine the fence and if the justice of the peace determines it to be insufficient the justice of the peace shall so signify in writing to the delinquent party and direct the latter to repair or rebuild it within such time as the justice of the peace adjudges to be reasonable.
 
 ## Provenance & change history
 

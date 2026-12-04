@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,9 @@ ORS 279C.545 — Time limitation on claim for overtime; posting of circular by c
 
 (1) Caused a circular clearly printed in boldfaced 12-point type and containing a copy of this section to be posted in a prominent place alongside the door of the timekeeper’s office or in a similar place that is readily available and freely visible to workers employed on the work.
 
-(2) Maintained the circular continuously posted from the inception to the completion of the contract on which workers are or have been employed. [2003 c.794 §145] (Retainage and Payments) 
+(2) Maintained the circular continuously posted from the inception to the completion of the contract on which workers are or have been employed. [2003 c.794 §145]
+
+(Retainage and Payments)
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -59,7 +59,19 @@ ORS 329A.290 — Qualifications of applicant for certification. Chapter 329A (Ch
 
 (3) The person is physically and mentally capable of caring for children.
 
-(4) The facility and its operation are adequate to protect the health, the safety and the physical, moral and mental well-being of the children to be cared for in the facility, including but not limited to: (a) Adequate staffing by suitable persons qualified by education or experience to meet their respective responsibilities in the care of children. (b) Adequate physical facilities for the care of children, such as: (A) For family child care homes and child care centers, building construction, sanitation, plumbing, heating, lighting, ventilation, maintenance, indoor and outdoor activity areas and fire protection. (B) For outdoor child care programs, sanitation, maintenance, food preparation and food storage areas. (c) A program of activities conforming to recognized practices in the areas of child welfare, education and physical and mental health to provide opportunity for development and recreation. (d) Exclusion from the facility of individuals whose presence may be detrimental to the welfare of children, including exclusion of any individual with a criminal record indicating conviction of any crime which would bar the individual from operating or being employed in a child care facility under ORS 329A.260. [Formerly 657A.290; 2023 c.508 §4; 2023 c.554 §18] 
+(4) The facility and its operation are adequate to protect the health, the safety and the physical, moral and mental well-being of the children to be cared for in the facility, including but not limited to:
+
+(a) Adequate staffing by suitable persons qualified by education or experience to meet their respective responsibilities in the care of children.
+
+(b) Adequate physical facilities for the care of children, such as:
+
+(A) For family child care homes and child care centers, building construction, sanitation, plumbing, heating, lighting, ventilation, maintenance, indoor and outdoor activity areas and fire protection.
+
+(B) For outdoor child care programs, sanitation, maintenance, food preparation and food storage areas.
+
+(c) A program of activities conforming to recognized practices in the areas of child welfare, education and physical and mental health to provide opportunity for development and recreation.
+
+(d) Exclusion from the facility of individuals whose presence may be detrimental to the welfare of children, including exclusion of any individual with a criminal record indicating conviction of any crime which would bar the individual from operating or being employed in a child care facility under ORS 329A.260. [Formerly 657A.290; 2023 c.508 §4; 2023 c.554 §18]
 
 ## Provenance & change history
 

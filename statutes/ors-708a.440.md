@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.440 — Checks drawn by agents presumed to be in authorized manner. Cha
 
 ## Full text
 
-708A.440 Checks drawn by agents presumed to be in authorized manner. If a person who owns a deposit account subject to check authorizes another person as agent to draw checks against the account, the insured institution, in the absence of written notice to the contrary, may presume that any check the agent draws in the manner that the terms and conditions of the account authorize, including a check the agent draws to the agent’s personal order, is for a purpose that the principal authorizes and is within the scope of the authority conferred upon the agent. [1997 c.631 §169; 2015 c.244 §51] 
+708A.440 Checks drawn by agents presumed to be in authorized manner. If a person who owns a deposit account subject to check authorizes another person as agent to draw checks against the account, the insured institution, in the absence of written notice to the contrary, may presume that any check the agent draws in the manner that the terms and conditions of the account authorize, including a check the agent draws to the agent’s personal order, is for a purpose that the principal authorizes and is within the scope of the authority conferred upon the agent. [1997 c.631 §169; 2015 c.244 §51]
 
 ## Provenance & change history
 

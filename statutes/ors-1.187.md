@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 1.187 — State to provide supplies and personal property for courts. Chapte
 
 ## Full text
 
-1.187 State to provide supplies and personal property for courts. Except as provided in ORS 1.185
-
-(1) and subject to applicable provisions of a plan established by the Chief Justice of the Supreme Court, the state shall provide the supplies, materials, equipment and other personal property necessary for the operation of the circuit courts. The cost of property provided by the state shall be paid by the state from funds available for the purpose. [Formerly 1.167] 
+1.187 State to provide supplies and personal property for courts. Except as provided in ORS 1.185 (1) and subject to applicable provisions of a plan established by the Chief Justice of the Supreme Court, the state shall provide the supplies, materials, equipment and other personal property necessary for the operation of the circuit courts. The cost of property provided by the state shall be paid by the state from funds available for the purpose. [Formerly 1.167]
 
 ## Provenance & change history
 

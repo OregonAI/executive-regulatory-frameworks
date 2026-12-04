@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 18.870 — Recording of writ. Chapter 18 (Judgments), 2025 Edition.
 
 ## Full text
 
-18.870 Recording of writ. Upon delivery of a writ of execution to the sheriff of any county, the judgment creditor must record a copy of the writ certified to be true by the court administrator or an abstract of the writ in the County Clerk Lien Record for the county if the writ of execution or the accompanying instructions to the sheriff require the sale of real property. A legal description and a street address, if any, of the real property must be included in, or attached to, the copy of the writ or the abstract. The recording of the writ or abstract in any county in which a judgment lien does not exist under ORS 18.150 or 18.152, or in a county in which a notice of pendency under ORS 93.740 has not been previously recorded for the property to be sold, has the same effect as recording a notice of pendency under ORS 93.740. [2005 c.542 §5; 2011 c.429 §2] (Return on Writ) 
+18.870 Recording of writ. Upon delivery of a writ of execution to the sheriff of any county, the judgment creditor must record a copy of the writ certified to be true by the court administrator or an abstract of the writ in the County Clerk Lien Record for the county if the writ of execution or the accompanying instructions to the sheriff require the sale of real property. A legal description and a street address, if any, of the real property must be included in, or attached to, the copy of the writ or the abstract. The recording of the writ or abstract in any county in which a judgment lien does not exist under ORS 18.150 or 18.152, or in a county in which a notice of pendency under ORS 93.740 has not been previously recorded for the property to be sold, has the same effect as recording a notice of pendency under ORS 93.740. [2005 c.542 §5; 2011 c.429 §2]
+
+(Return on Writ)
 
 ## Provenance & change history
 

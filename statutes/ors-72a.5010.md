@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,15 @@ ORS 72A.5010 — Default; procedure. Chapter 72A (Leases), 2025 Edition.
 
 ## Full text
 
-72A.5010 Default; procedure.
-
-(1) Whether the lessor or the lessee is in default under a lease contract is determined by the lease agreement and this chapter.
+72A.5010 Default; procedure. (1) Whether the lessor or the lessee is in default under a lease contract is determined by the lease agreement and this chapter.
 
 (2) If the lessor or the lessee is in default under the lease contract, the party seeking enforcement has rights and remedies as provided in this chapter and, except as limited by this chapter, as provided in the lease agreement.
 
 (3) If the lessor or the lessee is in default under the lease contract, the party seeking enforcement may reduce the party’s claim to judgment, or otherwise enforce the lease contract by self-help or any available judicial procedure or nonjudicial procedure, including administrative proceeding, arbitration, or the like, in accordance with this chapter.
 
-(4) Except as otherwise provided in ORS 71.3050 (1), this chapter or the lease agreement, the rights and remedies referred to in subsections
+(4) Except as otherwise provided in ORS 71.3050 (1), this chapter or the lease agreement, the rights and remedies referred to in subsections (2) and (3) of this section are cumulative.
 
-(2) and
-
-(3) of this section are cumulative.
-
-(5) If the lease agreement covers both real property and goods, the party seeking enforcement may proceed under ORS 72A.5010 to 72A.5310 as to the goods, or under other applicable law as to both the real property and the goods in accordance with that party’s rights and remedies in respect of the real property, in which case ORS 72A.5010 to 72A.5310 do not apply. [1989 c.676 §48; 1993 c.646 §8; 2009 c.181 §37] 
+(5) If the lease agreement covers both real property and goods, the party seeking enforcement may proceed under ORS 72A.5010 to 72A.5310 as to the goods, or under other applicable law as to both the real property and the goods in accordance with that party’s rights and remedies in respect of the real property, in which case ORS 72A.5010 to 72A.5310 do not apply. [1989 c.676 §48; 1993 c.646 §8; 2009 c.181 §37]
 
 ## Provenance & change history
 

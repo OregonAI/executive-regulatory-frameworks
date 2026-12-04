@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,9 +58,19 @@ ORS 646A.293 — Definitions for ORS 646A.293 and 646A.295. Chapter 646A (Chapte
 
 (4) “Continuous service” means a plan or arrangement in which a paid subscription or purchasing agreement continues until the consumer cancels the service.
 
-(5) “Offer terms” means the following clear and conspicuous disclosures: (a) That the subscription or purchasing agreement will continue until the consumer cancels. (b) The description of the cancellation policy that applies to the offer. (c) The recurring charges that will be charged to the consumer’s credit or debit card or payment account with a third party as part of the automatic renewal or continuous service plan or arrangement, and, if the amount of the charge will change, the amount to which the charge will change, if known. (d) The length of the automatic renewal term or that the service is continuous, unless the length of the term is chosen by the consumer. (e) The minimum purchase obligation, if any.
+(5) “Offer terms” means the following clear and conspicuous disclosures:
 
-(6) “Person” has the meaning given that term in ORS 646.605. [2011 c.509 §2] 
+(a) That the subscription or purchasing agreement will continue until the consumer cancels.
+
+(b) The description of the cancellation policy that applies to the offer.
+
+(c) The recurring charges that will be charged to the consumer’s credit or debit card or payment account with a third party as part of the automatic renewal or continuous service plan or arrangement, and, if the amount of the charge will change, the amount to which the charge will change, if known.
+
+(d) The length of the automatic renewal term or that the service is continuous, unless the length of the term is chosen by the consumer.
+
+(e) The minimum purchase obligation, if any.
+
+(6) “Person” has the meaning given that term in ORS 646.605. [2011 c.509 §2]
 
 ## Provenance & change history
 

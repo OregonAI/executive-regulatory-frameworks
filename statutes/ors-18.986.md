@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,21 @@ ORS 18.986 — Manufactured dwellings and floating homes. Chapter 18 (Judgments)
 
 ## Full text
 
-18.986 Manufactured dwellings and floating homes.
-
-(1) Except as provided in subsection
-
-(2) of this section, a manufactured dwelling or floating home must be levied on and sold in the same manner as provided for real property under ORS 18.860 to 18.993 if the real property upon which the manufactured dwelling or floating home is located is to be sold at the execution sale.
+18.986 Manufactured dwellings and floating homes. (1) Except as provided in subsection (2) of this section, a manufactured dwelling or floating home must be levied on and sold in the same manner as provided for real property under ORS 18.860 to 18.993 if the real property upon which the manufactured dwelling or floating home is located is to be sold at the execution sale.
 
 (2) A manufactured dwelling or floating home that is held as inventory for sale or lease in the normal course of business must be levied on and sold in the same manner as provided for tangible personal property under ORS 18.860 to 18.993.
 
-(3) If the real property upon which a manufactured dwelling or floating home is located is not to be sold at the execution sale, and the manufactured dwelling or floating home is not held as inventory for sale or lease in the normal course of business, the manufactured dwelling or floating home must be levied on and sold in the same manner as provided for real property under ORS 18.860 to 18.993 except that: (a) The legal description required by ORS 18.875 (1)(e) need not be included in the instructions to the sheriff; and (b) The sheriff shall give the purchaser of a manufactured dwelling or floating home a bill of sale under ORS 18.940 and not a certificate of sale under ORS 18.942.
+(3) If the real property upon which a manufactured dwelling or floating home is located is not to be sold at the execution sale, and the manufactured dwelling or floating home is not held as inventory for sale or lease in the normal course of business, the manufactured dwelling or floating home must be levied on and sold in the same manner as provided for real property under ORS 18.860 to 18.993 except that:
 
-(4) For the purposes of this section: (a) “Floating home” has the meaning given that term in ORS 830.700. (b) “Manufactured dwelling” has the meaning given that term in ORS 446.003. [2005 c.542 §49] 
+(a) The legal description required by ORS 18.875 (1)(e) need not be included in the instructions to the sheriff; and
+
+(b) The sheriff shall give the purchaser of a manufactured dwelling or floating home a bill of sale under ORS 18.940 and not a certificate of sale under ORS 18.942.
+
+(4) For the purposes of this section:
+
+(a) “Floating home” has the meaning given that term in ORS 830.700.
+
+(b) “Manufactured dwelling” has the meaning given that term in ORS 446.003. [2005 c.542 §49]
 
 ## Provenance & change history
 

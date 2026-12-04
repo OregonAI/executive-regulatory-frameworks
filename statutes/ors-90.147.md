@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,13 @@ ORS 90.147 — Delivery of possession. Chapter 90 (Residential Landlord and Tena
 
 (1) From the landlord to the tenant, when the landlord gives actual notice to the tenant that the tenant has the right under a rental agreement to occupy the dwelling unit to the exclusion of others. The right to occupy may be implied by actions such as the landlord’s delivery of the keys to the dwelling unit; and
 
-(2) From the tenant to the landlord at the termination of the tenancy, when: (a) The tenant gives actual notice to the landlord that the tenant has relinquished any right to occupy the dwelling unit to the exclusion of others. Relinquishment of the right to occupy may be implied by actions such as the tenant’s return of the keys to the dwelling unit; (b) After the expiration date of an outstanding termination of tenancy notice or the end of a term tenancy, the landlord reasonably believes under all the circumstances that the tenant has relinquished or no longer claims the right to occupy the dwelling unit to the exclusion of others; or (c) The landlord reasonably knows of the tenant’s abandonment of the dwelling unit. [1995 c.559 §9; 1999 c.603 §8] 
+(2) From the tenant to the landlord at the termination of the tenancy, when:
+
+(a) The tenant gives actual notice to the landlord that the tenant has relinquished any right to occupy the dwelling unit to the exclusion of others. Relinquishment of the right to occupy may be implied by actions such as the tenant’s return of the keys to the dwelling unit;
+
+(b) After the expiration date of an outstanding termination of tenancy notice or the end of a term tenancy, the landlord reasonably believes under all the circumstances that the tenant has relinquished or no longer claims the right to occupy the dwelling unit to the exclusion of others; or
+
+(c) The landlord reasonably knows of the tenant’s abandonment of the dwelling unit. [1995 c.559 §9; 1999 c.603 §8]
 
 ## Provenance & change history
 

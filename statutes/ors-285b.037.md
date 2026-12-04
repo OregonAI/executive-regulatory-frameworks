@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,17 @@ ORS 285B.037 — Other forms of financial assistance; rules. Chapter 285B (Chapt
 
 ## Full text
 
-285B.037 Other forms of financial assistance; rules.
+285B.037 Other forms of financial assistance; rules. (1) The Oregon Business Development Department may directly or indirectly expend or loan moneys in the Industrial Site Loan Fund established under ORS 285B.046 or extend credit to:
 
-(1) The Oregon Business Development Department may directly or indirectly expend or loan moneys in the Industrial Site Loan Fund established under ORS 285B.046 or extend credit to: (a) Provide to project sponsors of an eligible project related to industrial land any form of financial assistance that the department considers appropriate, including the refinancing of temporary project financing. (b) Purchase goods or services related to an eligible project on behalf of the project sponsor. (c) Finance guaranty agreements that are issued to guarantee any portion of the obligation of a project sponsor to finance an industrial land development project and that are not sold to the State of Oregon. Guaranty agreements under this subsection shall be payable solely from moneys in the fund and shall not constitute a debt or obligation of the State of Oregon. (2)(a) The department may, on behalf of the state, establish a special account in the fund and commit to deposit into the special account specified portions of current and future moneys credited to the fund. (b) The commitments shall be made by rule of the department and shall constitute covenants of the state for the benefit of the owners of obligations guaranteed by the state pursuant to this section. [2025 c.566 §6] 
+(a) Provide to project sponsors of an eligible project related to industrial land any form of financial assistance that the department considers appropriate, including the refinancing of temporary project financing.
+
+(b) Purchase goods or services related to an eligible project on behalf of the project sponsor.
+
+(c) Finance guaranty agreements that are issued to guarantee any portion of the obligation of a project sponsor to finance an industrial land development project and that are not sold to the State of Oregon. Guaranty agreements under this subsection shall be payable solely from moneys in the fund and shall not constitute a debt or obligation of the State of Oregon.
+
+(2)(a) The department may, on behalf of the state, establish a special account in the fund and commit to deposit into the special account specified portions of current and future moneys credited to the fund.
+
+(b) The commitments shall be made by rule of the department and shall constitute covenants of the state for the benefit of the owners of obligations guaranteed by the state pursuant to this section. [2025 c.566 §6]
 
 ## Provenance & change history
 

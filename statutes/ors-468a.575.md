@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,11 +50,9 @@ ORS 468A.575 — Permits for open burning, propane flaming or stack or pile burn
 
 ## Full text
 
-468A.575 Permits for open burning, propane flaming or stack or pile burning; rules.
+468A.575 Permits for open burning, propane flaming or stack or pile burning; rules. (1) Permits for open burning, propane flaming or stack or pile burning of the residue from perennial grass seed crops, annual grass seed crops and cereal grain crops are required in the counties listed in ORS 468A.560. Permits shall be issued in accordance with rules adopted by the Environmental Quality Commission and subject to the fee prescribed in ORS 468A.615. The permit described in this section shall be issued in conjunction with permits required under ORS 476.380 or 478.960.
 
-(1) Permits for open burning, propane flaming or stack or pile burning of the residue from perennial grass seed crops, annual grass seed crops and cereal grain crops are required in the counties listed in ORS 468A.560. Permits shall be issued in accordance with rules adopted by the Environmental Quality Commission and subject to the fee prescribed in ORS 468A.615. The permit described in this section shall be issued in conjunction with permits required under ORS 476.380 or 478.960.
-
-(2) By rule the Environmental Quality Commission may delegate to any county court, board of county commissioners, fire chief of a rural fire protection district or other responsible person the duty to deliver permits to burn acreage if the acreage has been registered under ORS 468A.615 and fees have been paid as required in ORS 468A.615. [1991 c.920 §7; 2009 c.692 §2] 
+(2) By rule the Environmental Quality Commission may delegate to any county court, board of county commissioners, fire chief of a rural fire protection district or other responsible person the duty to deliver permits to burn acreage if the acreage has been registered under ORS 468A.615 and fees have been paid as required in ORS 468A.615. [1991 c.920 §7; 2009 c.692 §2]
 
 ## Provenance & change history
 

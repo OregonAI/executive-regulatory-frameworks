@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,11 +56,15 @@ ORS 329A.120 — Services by resource and referral entities. Chapter 329A (Chapt
 
 ## Full text
 
-329A.120 Services by resource and referral entities.
+329A.120 Services by resource and referral entities. (1) The Department of Early Learning and Care shall implement, administer and maintain the resource and referral system.
 
-(1) The Department of Early Learning and Care shall implement, administer and maintain the resource and referral system.
+(2) Resource and referral entities must provide services including, but not limited to:
 
-(2) Resource and referral entities must provide services including, but not limited to: (a) Training and technical assistance for existing and potential child care providers that includes, but is not limited to, coaching, mentoring, consulting and advising on professional development; (b) Referrals for parents or guardians seeking child care providers; or (c) Recruitment of qualified individuals to meet the child care needs of a community. [Formerly 657A.120; 2017 c.187 §4; 2019 c.148 §1; 2021 c.631 §38; 2022 c.27 §§3,4] 
+(a) Training and technical assistance for existing and potential child care providers that includes, but is not limited to, coaching, mentoring, consulting and advising on professional development;
+
+(b) Referrals for parents or guardians seeking child care providers; or
+
+(c) Recruitment of qualified individuals to meet the child care needs of a community. [Formerly 657A.120; 2017 c.187 §4; 2019 c.148 §1; 2021 c.631 §38; 2022 c.27 §§3,4]
 
 ## Provenance & change history
 

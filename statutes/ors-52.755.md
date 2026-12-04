@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 52.755 — Commencement of action. Chapter 52 (Civil Actions; Small Claims),
 
 ## Full text
 
-52.755 Commencement of action. An action in the small claims department shall be commenced by the plaintiff filing a claim with the clerk of the court in the form prescribed by the justice of the peace along with the fee prescribed by ORS 51.310 (1)(c). [Formerly 55.020] 
+52.755 Commencement of action. An action in the small claims department shall be commenced by the plaintiff filing a claim with the clerk of the court in the form prescribed by the justice of the peace along with the fee prescribed by ORS 51.310 (1)(c). [Formerly 55.020]
 
 ## Provenance & change history
 

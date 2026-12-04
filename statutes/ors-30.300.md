@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,7 +60,9 @@ ORS 30.300 — ORS 30.260 to 30.300 exclusive. Chapter 30 (Actions and Suits in 
 
 ## Full text
 
-30.300 ORS 30.260 to 30.300 exclusive. ORS 30.260 to 30.300 are exclusive and supersede all home rule charter provisions and conflicting laws and ordinances on the same subject. [1967 c.627 §11] (Certain Retired Health Care Providers) 
+30.300 ORS 30.260 to 30.300 exclusive. ORS 30.260 to 30.300 are exclusive and supersede all home rule charter provisions and conflicting laws and ordinances on the same subject. [1967 c.627 §11]
+
+(Certain Retired Health Care Providers)
 
 ## Provenance & change history
 

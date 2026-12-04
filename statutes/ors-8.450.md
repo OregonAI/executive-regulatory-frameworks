@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 8.450 — Disposition of fees and other revenues. Chapter 8 (Court Officers 
 
 ## Full text
 
-8.450 Disposition of fees and other revenues. All fees, moneys and other revenues received or collected under ORS 8.415 to 8.455 shall be paid into the account established in ORS 45.294, and such moneys are continuously appropriated to the State Court Administrator for the administration and enforcement of ORS 8.415 to 8.455. [Formerly 703.412] 
+8.450 Disposition of fees and other revenues. All fees, moneys and other revenues received or collected under ORS 8.415 to 8.455 shall be paid into the account established in ORS 45.294, and such moneys are continuously appropriated to the State Court Administrator for the administration and enforcement of ORS 8.415 to 8.455. [Formerly 703.412]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 72.4005 — Definitions for ORS 72.4010 and 72.4030. Chapter 72 (Sales), 202
 
 ## Full text
 
-72.4005 Definitions for ORS 72.4010 and 72.4030. As used in ORS 72.4010 and 72.4030, “draft,” “check,” “certificate of deposit” and “note” have the meaning for those terms provided in ORS 73.0104. [1973 c.287 §4; 1993 c.545 §117] 
+72.4005 Definitions for ORS 72.4010 and 72.4030. As used in ORS 72.4010 and 72.4030, “draft,” “check,” “certificate of deposit” and “note” have the meaning for those terms provided in ORS 73.0104. [1973 c.287 §4; 1993 c.545 §117]
 
 ## Provenance & change history
 

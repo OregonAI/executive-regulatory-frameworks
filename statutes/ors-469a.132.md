@@ -23,7 +23,7 @@ enacted: 2016
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,19 @@ ORS 469A.132 — Thermal renewable energy certificates. Chapter 469A (Chapter 46
 
 ## Full text
 
-469A.132 Thermal renewable energy certificates.
+469A.132 Thermal renewable energy certificates. (1) If a facility that generates electricity using biomass also generates thermal energy for a secondary purpose, the State Department of Energy shall provide that renewable energy certificates must be issued for the generation of the thermal energy. Notwithstanding the definition of “qualifying electricity” in ORS 469A.005 or any other provision of law stating or implying that a renewable portfolio standard may be complied with only through the generation of electricity, renewable energy certificates for thermal energy:
 
-(1) If a facility that generates electricity using biomass also generates thermal energy for a secondary purpose, the State Department of Energy shall provide that renewable energy certificates must be issued for the generation of the thermal energy. Notwithstanding the definition of “qualifying electricity” in ORS 469A.005 or any other provision of law stating or implying that a renewable portfolio standard may be complied with only through the generation of electricity, renewable energy certificates for thermal energy: (a) Shall be provided for pursuant to this subsection as part of the system established under ORS 469A.130; (b) Shall be subject to the same requirements for issuance, transfer and use as all other renewable energy certificates created pursuant to the system established under ORS 469A.130; and (c) May be used to comply with a renewable portfolio standard if: (A) The facility that generates the thermal energy for which the renewable energy certificate is issued meets the requirements of ORS 469A.020 and 469A.135 for the electricity generated using biomass at the facility; and (B) Consistent with the provisions of ORS 469A.025 (3), the thermal energy is not generated through the combustion of wood that has been treated with chemical preservatives such as creosote, pentachlorophenol or chromated copper arsenate.
+(a) Shall be provided for pursuant to this subsection as part of the system established under ORS 469A.130;
 
-(2) For purposes of issuing renewable energy certificates under this section, 3,412,000 British thermal units are equivalent to one megawatt-hour. [2016 c.28 §16; 2019 c.76 §1] 
+(b) Shall be subject to the same requirements for issuance, transfer and use as all other renewable energy certificates created pursuant to the system established under ORS 469A.130; and
+
+(c) May be used to comply with a renewable portfolio standard if:
+
+(A) The facility that generates the thermal energy for which the renewable energy certificate is issued meets the requirements of ORS 469A.020 and 469A.135 for the electricity generated using biomass at the facility; and
+
+(B) Consistent with the provisions of ORS 469A.025 (3), the thermal energy is not generated through the combustion of wood that has been treated with chemical preservatives such as creosote, pentachlorophenol or chromated copper arsenate.
+
+(2) For purposes of issuing renewable energy certificates under this section, 3,412,000 British thermal units are equivalent to one megawatt-hour. [2016 c.28 §16; 2019 c.76 §1]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,11 +60,15 @@ ORS 743B.422 — Utilization review requirements for medical services contracts 
 
 (3) Any patient or provider who has had a request for treatment or payment for services denied as not medically necessary or as experimental shall be provided an opportunity for a timely appeal before an appropriate medical consultant or peer review committee.
 
-(4) Except as provided in subsection
+(4) Except as provided in subsection (5) of this section, a determination on a provider’s or an enrollee’s request for prior authorization of a nonemergency service must be issued within a reasonable period of time appropriate to the medical circumstances but no later than two business days after receipt of the request, and qualified health care personnel must be available for same-day telephone responses to inquiries concerning certification of continued length of stay.
 
-(5) of this section, a determination on a provider’s or an enrollee’s request for prior authorization of a nonemergency service must be issued within a reasonable period of time appropriate to the medical circumstances but no later than two business days after receipt of the request, and qualified health care personnel must be available for same-day telephone responses to inquiries concerning certification of continued length of stay.
+(5) If additional information from an enrollee or a provider is necessary to make a determination on a request for prior authorization, no later than two business days after receipt of the request, the enrollee and the provider shall be notified in writing of the specific additional information needed to make the determination. The determination must be issued by the later of:
 
-(5) If additional information from an enrollee or a provider is necessary to make a determination on a request for prior authorization, no later than two business days after receipt of the request, the enrollee and the provider shall be notified in writing of the specific additional information needed to make the determination. The determination must be issued by the later of: (a) Two business days after receipt of a response to the request for additional information; or (b) Fifteen days after the date of the request for additional information unless otherwise provided by federal law. [Formerly 743.806; 2017 c.409 §38; 2019 c.284 §3; 2021 c.205 §12] Note: See note under 743B.405. 
+(a) Two business days after receipt of a response to the request for additional information; or
+
+(b) Fifteen days after the date of the request for additional information unless otherwise provided by federal law. [Formerly 743.806; 2017 c.409 §38; 2019 c.284 §3; 2021 c.205 §12]
+
+Note: See note under 743B.405.
 
 ## Provenance & change history
 

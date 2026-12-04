@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,27 @@ ORS 75.1160 — Choice of law and forum. Chapter 75 (Letters of Credit), 2025 Ed
 
 ## Full text
 
-75.1160 Choice of law and forum.
+75.1160 Choice of law and forum. (1) The liability of an issuer, nominated person or adviser for action or omission is governed by the law of the jurisdiction chosen by an agreement in the form of a record signed by the affected parties or by a provision in the person’s letter of credit, confirmation or other undertaking. The jurisdiction whose law is chosen need not bear any relation to the transaction.
 
-(1) The liability of an issuer, nominated person or adviser for action or omission is governed by the law of the jurisdiction chosen by an agreement in the form of a record signed by the affected parties or by a provision in the person’s letter of credit, confirmation or other undertaking. The jurisdiction whose law is chosen need not bear any relation to the transaction. (2)(a) Unless subsection
+(2)(a) Unless subsection (1) of this section applies, the liability of an issuer, nominated person or adviser for action or omission is governed by the law of the jurisdiction in which the person is located. The person is considered to be located at the address indicated in the person’s undertaking. If more than one address is indicated, the person is considered to be located at the address from which the person’s undertaking was issued.
 
-(1) of this section applies, the liability of an issuer, nominated person or adviser for action or omission is governed by the law of the jurisdiction in which the person is located. The person is considered to be located at the address indicated in the person’s undertaking. If more than one address is indicated, the person is considered to be located at the address from which the person’s undertaking was issued. (b) For the purpose of jurisdiction, choice of law and recognition of interbranch letters of credit, but not enforcement of a judgment, all branches of a bank are considered separate juridical entities and a bank is considered to be located at the place where its relevant branch is considered to be located under paragraph (c) of this subsection. (c) A branch of a bank is considered to be located at the address indicated in the branch’s undertaking. If more than one address is indicated, the branch is considered to be located at the address from which the undertaking was issued. (3)(a) Except as provided in this subsection, the liability of an issuer, nominated person or adviser is governed by any rules of custom or practice, such as the Uniform Customs and Practice for Documentary Credits, to which the letter of credit, confirmation or other undertaking is expressly made subject. (b) Except to the extent of any conflict with the nonvariable provisions specified in ORS 75.1030 (3), rules of custom or practice govern if: (A) This chapter would govern the liability of an issuer, nominated person or adviser under subsection
+(b) For the purpose of jurisdiction, choice of law and recognition of interbranch letters of credit, but not enforcement of a judgment, all branches of a bank are considered separate juridical entities and a bank is considered to be located at the place where its relevant branch is considered to be located under paragraph (c) of this subsection.
 
-(1) or
+(c) A branch of a bank is considered to be located at the address indicated in the branch’s undertaking. If more than one address is indicated, the branch is considered to be located at the address from which the undertaking was issued.
 
-(2) of this section; (B) The relevant undertaking incorporates rules of custom or practice; and (C) There is conflict between this chapter and those rules as applied to that undertaking.
+(3)(a) Except as provided in this subsection, the liability of an issuer, nominated person or adviser is governed by any rules of custom or practice, such as the Uniform Customs and Practice for Documentary Credits, to which the letter of credit, confirmation or other undertaking is expressly made subject.
+
+(b) Except to the extent of any conflict with the nonvariable provisions specified in ORS 75.1030 (3), rules of custom or practice govern if:
+
+(A) This chapter would govern the liability of an issuer, nominated person or adviser under subsection (1) or (2) of this section;
+
+(B) The relevant undertaking incorporates rules of custom or practice; and
+
+(C) There is conflict between this chapter and those rules as applied to that undertaking.
 
 (4) If there is conflict between this chapter and ORS chapters 73, 74, 74A or 79A, this chapter governs.
 
-(5) The forum for settling disputes arising out of an undertaking under this chapter may be chosen in the manner and with the binding effect that governing law may be chosen in accordance with subsection
-
-(1) of this section. [1961 c.726 §75.1160; 1973 c.504 §4; 1997 c.150 §19; 2025 c.33 §36] 
+(5) The forum for settling disputes arising out of an undertaking under this chapter may be chosen in the manner and with the binding effect that governing law may be chosen in accordance with subsection (1) of this section. [1961 c.726 §75.1160; 1973 c.504 §4; 1997 c.150 §19; 2025 c.33 §36]
 
 ## Provenance & change history
 

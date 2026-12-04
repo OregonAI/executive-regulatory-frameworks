@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 91.210 — Rents payable in advance unless otherwise agreed; demand unnecess
 
 ## Full text
 
-91.210 Rents payable in advance unless otherwise agreed; demand unnecessary. Unless otherwise expressly provided by the lease or terms of holding, all rents reserved under the lease or terms of holding are due and payable in advance. The tenant shall pay or tender payment thereof on or prior to the first day of the rent paying period provided in the lease or by the terms of the holding, and no demand therefor is necessary to render a tenant in default. 
+91.210 Rents payable in advance unless otherwise agreed; demand unnecessary. Unless otherwise expressly provided by the lease or terms of holding, all rents reserved under the lease or terms of holding are due and payable in advance. The tenant shall pay or tender payment thereof on or prior to the first day of the rent paying period provided in the lease or by the terms of the holding, and no demand therefor is necessary to render a tenant in default.
 
 ## Provenance & change history
 

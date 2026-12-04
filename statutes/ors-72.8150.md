@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 72.8150 — Service contract in addition to or in lieu of express warranty. 
 
 ## Full text
 
-72.8150 Service contract in addition to or in lieu of express warranty. Nothing in ORS 72.8010 to 72.8200 prevents the sale of a service contract to the buyer in addition to or in lieu of an express warranty if the contract duly and conspicuously discloses in simple and readily understood language the term, duration and conditions of the contract. [1973 c.413 §13] Note: See note under 72.8010. 
+72.8150 Service contract in addition to or in lieu of express warranty. Nothing in ORS 72.8010 to 72.8200 prevents the sale of a service contract to the buyer in addition to or in lieu of an express warranty if the contract duly and conspicuously discloses in simple and readily understood language the term, duration and conditions of the contract. [1973 c.413 §13]
+
+Note: See note under 72.8010.
 
 ## Provenance & change history
 

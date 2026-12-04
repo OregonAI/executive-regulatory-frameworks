@@ -23,7 +23,7 @@ enacted: 2016
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 181A.326 — Notification to law enforcement agency when kit collected. Chap
 
 ## Full text
 
-181A.326 Notification to law enforcement agency when kit collected. A medical facility collecting sexual assault forensic evidence kits shall, within seven days after the collection of a kit, notify the law enforcement agency with jurisdiction over a possible sexual assault criminal investigation that the kit has been collected. [2016 c.89 §5] Note: See note under 181A.322. 
+181A.326 Notification to law enforcement agency when kit collected. A medical facility collecting sexual assault forensic evidence kits shall, within seven days after the collection of a kit, notify the law enforcement agency with jurisdiction over a possible sexual assault criminal investigation that the kit has been collected. [2016 c.89 §5]
+
+Note: See note under 181A.322.
 
 ## Provenance & change history
 

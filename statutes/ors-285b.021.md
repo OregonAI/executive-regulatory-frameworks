@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 285B.021 — Agreement for financial assistance. Chapter 285B (Chapter 285B)
 
 ## Full text
 
-285B.021 Agreement for financial assistance.
+285B.021 Agreement for financial assistance. (1) Upon approval of an application submitted under ORS 285B.018, the Oregon Business Development Department, notwithstanding any other provision of law or any restriction on indebtedness contained in a charter, and the project sponsor of the eligible project to which the application relates may enter into an agreement for financial assistance based on the application. The department shall determine the maximum amount of financial assistance based on a reasonable and prudent expectation of the ability of the project sponsor to repay the financial assistance.
 
-(1) Upon approval of an application submitted under ORS 285B.018, the Oregon Business Development Department, notwithstanding any other provision of law or any restriction on indebtedness contained in a charter, and the project sponsor of the eligible project to which the application relates may enter into an agreement for financial assistance based on the application. The department shall determine the maximum amount of financial assistance based on a reasonable and prudent expectation of the ability of the project sponsor to repay the financial assistance.
+(2) An agreement entered into pursuant to this section must include:
 
-(2) An agreement entered into pursuant to this section must include: (a) A provision that the obligation of the state under the agreement is contingent on the availability of moneys in the Industrial Lands Loan Fund for the financial assistance agreed upon. (b) A provision that grants the department a lien on, or a security interest in, collateral to secure repayment of a loan made to, or bonds issued by, the project sponsor, in a form and amount determined by the department and specified in the agreement. (c) Provisions that the department considers necessary to ensure expenditure of the funds for the purposes set forth in the approved application. (d) Any other provision the department considers necessary or appropriate.
+(a) A provision that the obligation of the state under the agreement is contingent on the availability of moneys in the Industrial Lands Loan Fund for the financial assistance agreed upon.
+
+(b) A provision that grants the department a lien on, or a security interest in, collateral to secure repayment of a loan made to, or bonds issued by, the project sponsor, in a form and amount determined by the department and specified in the agreement.
+
+(c) Provisions that the department considers necessary to ensure expenditure of the funds for the purposes set forth in the approved application.
+
+(d) Any other provision the department considers necessary or appropriate.
 
 (3) For an eligible project owned by a public entity, a loan agreement entered into pursuant to this section must be authorized by an ordinance, resolution or order adopted by the governing body of the project sponsor.
 
@@ -60,7 +66,7 @@ ORS 285B.021 — Agreement for financial assistance. Chapter 285B (Chapter 285B)
 
 (5) Financial assistance approved by the department for an eligible project shall be paid, in accordance with the terms of the agreement entered into pursuant to this section, from the Industrial Lands Loan Fund established under ORS 285B.030.
 
-(6) In assisting project sponsors with eligible projects, and to meet the goals of ORS 285B.003 to 285B.030, the department and other state agencies shall cooperate to the greatest extent possible with each other and federal agencies. [2023 c.25 §20] 
+(6) In assisting project sponsors with eligible projects, and to meet the goals of ORS 285B.003 to 285B.030, the department and other state agencies shall cooperate to the greatest extent possible with each other and federal agencies. [2023 c.25 §20]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 79A.6060 — UCC 9-606. Time of default for agricultural lien. Chapter 79A (
 
 ## Full text
 
-79A.6060 UCC 9-606. Time of default for agricultural lien. For purposes of ORS 79A.6010 to 79A.6280, a default occurs in connection with an agricultural lien at the time the secured party becomes entitled to enforce the lien in accordance with the statute under which it was created. [Formerly 79.0606] 
+79A.6060 UCC 9-606. Time of default for agricultural lien. For purposes of ORS 79A.6010 to 79A.6280, a default occurs in connection with an agricultural lien at the time the secured party becomes entitled to enforce the lien in accordance with the statute under which it was created. [Formerly 79.0606]
 
 ## Provenance & change history
 

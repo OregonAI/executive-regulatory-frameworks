@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 60.301 — Requirement for and duties of board of directors. Chapter 60 (Pri
 
 ## Full text
 
-60.301 Requirement for and duties of board of directors.
+60.301 Requirement for and duties of board of directors. (1) Each corporation shall have a board of directors.
 
-(1) Each corporation shall have a board of directors.
-
-(2) All corporate powers shall be exercised by or under the authority of, and the business and affairs of the corporation managed under the direction of, the board of directors, subject to any limitation set forth in the articles of incorporation or in an agreement authorized by ORS 60.265. [1987 c.52 §68; 1993 c.403 §4] 
+(2) All corporate powers shall be exercised by or under the authority of, and the business and affairs of the corporation managed under the direction of, the board of directors, subject to any limitation set forth in the articles of incorporation or in an agreement authorized by ORS 60.265. [1987 c.52 §68; 1993 c.403 §4]
 
 ## Provenance & change history
 

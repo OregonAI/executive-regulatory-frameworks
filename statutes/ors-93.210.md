@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 93.210 — Presumption respecting deed from trustee of undisclosed beneficia
 
 ## Full text
 
-93.210 Presumption respecting deed from trustee of undisclosed beneficiary. If a deed to real estate has been made to a grantee in trust or designating the grantee as trustee, and no beneficiary is indicated or named in the deed, a deed thereafter executed by such grantee conveying the property is presumed to have been executed with full right and authority and conveys prima facie title to the property. The grantee in the last-mentioned deed is under no duty whatsoever to see to the application of the purchase price. If the last-mentioned deed is recorded after June 7, 1937, after five years from its recording or, if it was recorded prior to June 7, 1937, then after June 7, 1942, the presumption is conclusive as to any undisclosed beneficiary and the title to the real estate, based upon the last-mentioned deed, shall not be called in question by any one claiming as beneficiary under the first-mentioned deed. 
+93.210 Presumption respecting deed from trustee of undisclosed beneficiary. If a deed to real estate has been made to a grantee in trust or designating the grantee as trustee, and no beneficiary is indicated or named in the deed, a deed thereafter executed by such grantee conveying the property is presumed to have been executed with full right and authority and conveys prima facie title to the property. The grantee in the last-mentioned deed is under no duty whatsoever to see to the application of the purchase price. If the last-mentioned deed is recorded after June 7, 1937, after five years from its recording or, if it was recorded prior to June 7, 1937, then after June 7, 1942, the presumption is conclusive as to any undisclosed beneficiary and the title to the real estate, based upon the last-mentioned deed, shall not be called in question by any one claiming as beneficiary under the first-mentioned deed.
 
 ## Provenance & change history
 

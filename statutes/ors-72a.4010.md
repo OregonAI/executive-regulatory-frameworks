@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 72A.4010 — Insecurity; adequate assurance of performance. Chapter 72A (Lea
 
 ## Full text
 
-72A.4010 Insecurity; adequate assurance of performance.
-
-(1) A lease contract imposes an obligation on each party that the other’s expectation of receiving due performance will not be impaired.
+72A.4010 Insecurity; adequate assurance of performance. (1) A lease contract imposes an obligation on each party that the other’s expectation of receiving due performance will not be impaired.
 
 (2) If reasonable grounds for insecurity arise with respect to the performance of either party, the insecure party may demand in writing adequate assurance of due performance. Until the insecure party receives that assurance, if commercially reasonable, the insecure party may suspend any performance for which the insecure party has not already received the agreed return.
 
@@ -58,7 +56,7 @@ ORS 72A.4010 — Insecurity; adequate assurance of performance. Chapter 72A (Lea
 
 (4) Between merchants, the reasonableness of grounds for insecurity and the adequacy of any assurance offered must be determined according to commercial standards.
 
-(5) Acceptance of any nonconforming delivery or payment does not prejudice the aggrieved party’s right to demand adequate assurance of future performance. [1989 c.676 §41] 
+(5) Acceptance of any nonconforming delivery or payment does not prejudice the aggrieved party’s right to demand adequate assurance of future performance. [1989 c.676 §41]
 
 ## Provenance & change history
 

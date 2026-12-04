@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 659A.218 — Disclosure of employee’s name without consent prohibited. Cha
 
 ## Full text
 
-659A.218 Disclosure of employee’s name without consent prohibited.
+659A.218 Disclosure of employee’s name without consent prohibited. (1) The identity of the employee who discloses any of the following shall not be disclosed by a public employer without the written consent of the employee during any investigation of the information provided by the employee, relating to:
 
-(1) The identity of the employee who discloses any of the following shall not be disclosed by a public employer without the written consent of the employee during any investigation of the information provided by the employee, relating to: (a) Matters described in ORS 659A.203 (1)(b). (b) Reports required by ORS 659A.212 (2).
+(a) Matters described in ORS 659A.203 (1)(b).
 
-(2) Violation of this section is an unlawful employment practice. [Formerly 659.535] 
+(b) Reports required by ORS 659A.212 (2).
+
+(2) Violation of this section is an unlawful employment practice. [Formerly 659.535]
 
 ## Provenance & change history
 

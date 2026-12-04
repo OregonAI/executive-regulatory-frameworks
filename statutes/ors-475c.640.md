@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 475C.640 — Authority of Oregon Health Authority to discipline registrants 
 
 (2) Suspend activities conducted by a registrant pursuant to ORS 475C.770 to 475C.919; or
 
-(3) Remove a registrant from a registry kept pursuant to ORS 475C.770 to 475C.919. [Formerly 475B.650] 
+(3) Remove a registrant from a registry kept pursuant to ORS 475C.770 to 475C.919. [Formerly 475B.650]
 
 ## Provenance & change history
 

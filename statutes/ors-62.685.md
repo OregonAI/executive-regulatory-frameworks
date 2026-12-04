@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 62.685 — Effect of filing articles of dissolution. Chapter 62 (Cooperative
 
 ## Full text
 
-62.685 Effect of filing articles of dissolution. When the Secretary of State has filed the articles of dissolution, the existence of the cooperative ceases, except for the purpose of suits, other proceedings and appropriate corporate action, including adopting a plan of merger, by members, shareholders, directors and officers as provided in this chapter. [1957 c.716 §55; 1981 c.633 §66; 1985 c.728 §73; 1987 c.94 §91; 2011 c.147 §8] 
+62.685 Effect of filing articles of dissolution. When the Secretary of State has filed the articles of dissolution, the existence of the cooperative ceases, except for the purpose of suits, other proceedings and appropriate corporate action, including adopting a plan of merger, by members, shareholders, directors and officers as provided in this chapter. [1957 c.716 §55; 1981 c.633 §66; 1985 c.728 §73; 1987 c.94 §91; 2011 c.147 §8]
 
 ## Provenance & change history
 

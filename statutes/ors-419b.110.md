@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419B.110 — Emergency medical care; court may authorize. Chapter 419B (Chap
 
 ## Full text
 
-419B.110 Emergency medical care; court may authorize. Whether or not a petition has been filed, if a child requires emergency medical care, including surgery, and no parent is available or willing to consent to the care, a judge of the juvenile court may authorize the care. The judge may thereafter direct the filing of a new petition. [1993 c.546 §24] 
+419B.110 Emergency medical care; court may authorize. Whether or not a petition has been filed, if a child requires emergency medical care, including surgery, and no parent is available or willing to consent to the care, a judge of the juvenile court may authorize the care. The judge may thereafter direct the filing of a new petition. [1993 c.546 §24]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,9 +53,13 @@ ORS 181A.913 — Required statements to private security professionals. Chapter 
 
 181A.913 Required statements to private security professionals. A licensed private security entity shall:
 
-(1) Furnish to each private security professional employed by a private security entity, at the time of hiring, a written statement that includes a description of: (a) The employee’s rights and remedies under ORS chapters 652, 653, 654, 656 and 659A, the Service Contract Act (41 U.S.C. 351-401) and any other such law specified by the Department of Public Safety Standards and Training, in plain and simple language in a form specified by the department; and (b) The terms and conditions of employment, including the method of computing the rate of compensation.
+(1) Furnish to each private security professional employed by a private security entity, at the time of hiring, a written statement that includes a description of:
 
-(2) Furnish to each private security provider employed by the private security entity, each time the provider receives a compensation payment from the entity, a written statement itemizing the total payment and amount and purpose of each deduction from the total payment, hours worked and rate of pay. [2021 c.618 §6] 
+(a) The employee’s rights and remedies under ORS chapters 652, 653, 654, 656 and 659A, the Service Contract Act (41 U.S.C. 351-401) and any other such law specified by the Department of Public Safety Standards and Training, in plain and simple language in a form specified by the department; and
+
+(b) The terms and conditions of employment, including the method of computing the rate of compensation.
+
+(2) Furnish to each private security provider employed by the private security entity, each time the provider receives a compensation payment from the entity, a written statement itemizing the total payment and amount and purpose of each deduction from the total payment, hours worked and rate of pay. [2021 c.618 §6]
 
 ## Provenance & change history
 

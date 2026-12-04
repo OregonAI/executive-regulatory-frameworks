@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,21 @@ ORS 97.760 — Civil action by Indian tribe or member; time for commencing actio
 
 ## Full text
 
-97.760 Civil action by Indian tribe or member; time for commencing action; venue; damages; attorney fees.
+97.760 Civil action by Indian tribe or member; time for commencing action; venue; damages; attorney fees. (1) Apart from any criminal prosecution, an Indian tribe or enrolled member thereof shall have a civil action to secure an injunction, damages or other appropriate relief against any person who is alleged to have violated ORS 97.745. The action must be brought within two years of the discovery of the violation by the plaintiff. The action may be filed in the circuit court of the county in which the subject grave, cairn, remains or artifacts are located, or within which the defendant resides.
 
-(1) Apart from any criminal prosecution, an Indian tribe or enrolled member thereof shall have a civil action to secure an injunction, damages or other appropriate relief against any person who is alleged to have violated ORS 97.745. The action must be brought within two years of the discovery of the violation by the plaintiff. The action may be filed in the circuit court of the county in which the subject grave, cairn, remains or artifacts are located, or within which the defendant resides.
+(2) Any conviction pursuant to ORS 97.990 (5) shall be prima facie evidence of a violation of ORS 97.745 in an action brought under this section.
 
-(2) Any conviction pursuant to ORS 97.990
+(3) If the plaintiff prevails:
 
-(5) shall be prima facie evidence of a violation of ORS 97.745 in an action brought under this section.
+(a) The court may grant injunctive or such other equitable relief as is appropriate, including forfeiture of any artifacts or remains acquired or equipment used in the violation. The court shall order the disposition of any items forfeited as it sees fit, including the reinterment of any human remains in accordance with ORS 97.745 (1);
 
-(3) If the plaintiff prevails: (a) The court may grant injunctive or such other equitable relief as is appropriate, including forfeiture of any artifacts or remains acquired or equipment used in the violation. The court shall order the disposition of any items forfeited as it sees fit, including the reinterment of any human remains in accordance with ORS 97.745 (1); (b) The plaintiff shall recover imputed damages in an amount not to exceed $10,000 or actual damages, whichever is greater. Actual damages include special and general damages, which include damages for emotional distress; (c) The plaintiff may recover punitive damages upon proof that the violation was willful. Punitive damages may be recovered without proof of actual damages. All punitive damages shall be paid by the defendant to the Commission on Indian Services for the purposes of Indian historic preservation; and (d) An award of imputed or punitive damages may be made only once for a particular violation by a particular person, but shall not preclude the award of such damages based on violations by other persons or on other violations.
+(b) The plaintiff shall recover imputed damages in an amount not to exceed $10,000 or actual damages, whichever is greater. Actual damages include special and general damages, which include damages for emotional distress;
 
-(4) The court may award reasonable attorney fees to the prevailing party in an action under this section. [1981 c.442 §2; 1995 c.543 §1; 1995 c.618 §55] 
+(c) The plaintiff may recover punitive damages upon proof that the violation was willful. Punitive damages may be recovered without proof of actual damages. All punitive damages shall be paid by the defendant to the Commission on Indian Services for the purposes of Indian historic preservation; and
+
+(d) An award of imputed or punitive damages may be made only once for a particular violation by a particular person, but shall not preclude the award of such damages based on violations by other persons or on other violations.
+
+(4) The court may award reasonable attorney fees to the prevailing party in an action under this section. [1981 c.442 §2; 1995 c.543 §1; 1995 c.618 §55]
 
 ## Provenance & change history
 

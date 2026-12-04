@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,7 +53,7 @@ ORS 279C.300 — Policy on competition. Chapter 279C (Public Contracting - Publi
 
 ## Full text
 
-279C.300 Policy on competition. It is the policy of the State of Oregon that public improvement contracts awarded under this chapter must be based on competitive bidding, except as otherwise specifically provided in ORS 279C.335 for exceptions and formal exemptions from competitive bidding requirements. [2003 c.794 §97] 
+279C.300 Policy on competition. It is the policy of the State of Oregon that public improvement contracts awarded under this chapter must be based on competitive bidding, except as otherwise specifically provided in ORS 279C.335 for exceptions and formal exemptions from competitive bidding requirements. [2003 c.794 §97]
 
 ## Provenance & change history
 

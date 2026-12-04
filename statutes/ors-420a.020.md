@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -61,11 +61,9 @@ ORS 420A.020 — Subordinate officers and employees; appointment. Chapter 420A (
 
 ## Full text
 
-420A.020 Subordinate officers and employees; appointment.
+420A.020 Subordinate officers and employees; appointment. (1) The Director of the Oregon Youth Authority may appoint, subject to the approval of the Governor, a deputy director to serve at the pleasure of the director, with authority to act for the director in the absence of the director but subject to the control of the director at all times. The designation of the deputy director must be by written order, filed with the Secretary of State.
 
-(1) The Director of the Oregon Youth Authority may appoint, subject to the approval of the Governor, a deputy director to serve at the pleasure of the director, with authority to act for the director in the absence of the director but subject to the control of the director at all times. The designation of the deputy director must be by written order, filed with the Secretary of State.
-
-(2) Subject to any applicable provisions of the State Personnel Relations Law, the director shall appoint all subordinate officers and employees of the youth authority, prescribe their duties and fix their compensation. [1995 c.422 §7] 
+(2) Subject to any applicable provisions of the State Personnel Relations Law, the director shall appoint all subordinate officers and employees of the youth authority, prescribe their duties and fix their compensation. [1995 c.422 §7]
 
 ## Provenance & change history
 

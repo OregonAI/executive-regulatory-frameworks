@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,13 +56,11 @@ ORS 285C.065 — Designation of enterprise zone; consent of governing body; posi
 
 ## Full text
 
-285C.065 Designation of enterprise zone; consent of governing body; positive determination by department required.
-
-(1) Any city, county or port may designate an area within the city, county or port as an enterprise zone. A port shall obtain the consent of the governing body of the county prior to designating an area as an enterprise zone. With the prior consent of the governing body of the city or port, a county may, on behalf of a city or port, designate any area within the city or port as an enterprise zone. With the prior consent of the governing body of a city, a port may, on behalf of a city, designate any area that is wholly or partially shared territory of both the port and city as an enterprise zone. With the prior consent of the governing body of a port, a city may, on behalf of a port, designate any area that is wholly or partially shared territory of both the city and port as an enterprise zone.
+285C.065 Designation of enterprise zone; consent of governing body; positive determination by department required. (1) Any city, county or port may designate an area within the city, county or port as an enterprise zone. A port shall obtain the consent of the governing body of the county prior to designating an area as an enterprise zone. With the prior consent of the governing body of the city or port, a county may, on behalf of a city or port, designate any area within the city or port as an enterprise zone. With the prior consent of the governing body of a city, a port may, on behalf of a city, designate any area that is wholly or partially shared territory of both the port and city as an enterprise zone. With the prior consent of the governing body of a port, a city may, on behalf of a port, designate any area that is wholly or partially shared territory of both the city and port as an enterprise zone.
 
 (2) One or more cities, counties and ports may designate an area situated partly within each city and partly in unincorporated territory within the counties or ports as an enterprise zone.
 
-(3) Designation of an enterprise zone under this section shall be made by resolution of the governing body of the city, county or port and is not final until a positive determination in favor of the zone has been made by the Oregon Business Development Department under ORS 285C.074. [Formerly 285B.656; 2005 c.704 §4; 2015 c.648 §3] 
+(3) Designation of an enterprise zone under this section shall be made by resolution of the governing body of the city, county or port and is not final until a positive determination in favor of the zone has been made by the Oregon Business Development Department under ORS 285C.074. [Formerly 285B.656; 2005 c.704 §4; 2015 c.648 §3]
 
 ## Provenance & change history
 

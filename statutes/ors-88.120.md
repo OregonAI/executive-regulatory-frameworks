@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 88.120 — When foreclosure not barred by ORS 88.110. Chapter 88 (Foreclosur
 
 ## Full text
 
-88.120 When foreclosure not barred by ORS 88.110.
+88.120 When foreclosure not barred by ORS 88.110. (1) Foreclosure of a mortgage on real property is not barred by ORS 88.110 when the mortgage is held of record by the State of Oregon or when all the following facts exist at the time the foreclosure suit is commenced:
 
-(1) Foreclosure of a mortgage on real property is not barred by ORS 88.110 when the mortgage is held of record by the State of Oregon or when all the following facts exist at the time the foreclosure suit is commenced: (a) Any portion of the mortgage debt, or any interest thereon, has been voluntarily paid within the 10 years immediately preceding commencement of the suit. (b) The original mortgagor still owns the mortgaged property. (c) No lien or right of a third person has attached to the property after the expiration of the 10-year period referred to in ORS 88.110.
+(a) Any portion of the mortgage debt, or any interest thereon, has been voluntarily paid within the 10 years immediately preceding commencement of the suit.
 
-(2) A mortgage that is not enforceable by the transferor at the time of transfer to the State of Oregon does not become enforceable thereafter under this section. [Amended by 1997 c.298 §1] 
+(b) The original mortgagor still owns the mortgaged property.
+
+(c) No lien or right of a third person has attached to the property after the expiration of the 10-year period referred to in ORS 88.110.
+
+(2) A mortgage that is not enforceable by the transferor at the time of transfer to the State of Oregon does not become enforceable thereafter under this section. [Amended by 1997 c.298 §1]
 
 ## Provenance & change history
 

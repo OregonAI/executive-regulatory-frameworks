@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 419B.223 — Duties and tenure of surrogate. Chapter 419B (Chapter 419B), 20
 
 (2) The ward is determined to be no longer eligible for special education; or
 
-(3) The juvenile court terminates wardship and determines that the child’s parent or guardian is both known and available to protect the special educational rights of the child. [1993 c.33 §78; 2003 c.396 §52] 
+(3) The juvenile court terminates wardship and determines that the child’s parent or guardian is both known and available to protect the special educational rights of the child. [1993 c.33 §78; 2003 c.396 §52]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 98.326 — Property of business associations or financial institutions held 
 
 ## Full text
 
-98.326 Property of business associations or financial institutions held in the course of dissolution. All intangible personal property distributable in the course of a dissolution of a business association or financial institution that is unclaimed by the owner for more than one year after the date for final distribution is presumed abandoned. [1957 c.670 §8; 1983 c.716 §4; 1993 c.694 §41; 2003 c.272 §3] 
+98.326 Property of business associations or financial institutions held in the course of dissolution. All intangible personal property distributable in the course of a dissolution of a business association or financial institution that is unclaimed by the owner for more than one year after the date for final distribution is presumed abandoned. [1957 c.670 §8; 1983 c.716 §4; 1993 c.694 §41; 2003 c.272 §3]
 
 ## Provenance & change history
 

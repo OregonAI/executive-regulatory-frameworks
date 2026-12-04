@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,11 +56,33 @@ ORS 70.180 — When person ceases to be general partner. Chapter 70 (Limited Par
 
 (3) The general partner is removed as a general partner in accordance with the partnership agreement.
 
-(4) Unless otherwise provided in writing in the partnership agreement, the general partner: (a) Makes an assignment for the benefit of creditors; (b) Files a voluntary petition in bankruptcy; (c) Is adjudicated a bankrupt or insolvent; (d) Files a petition or answer seeking for the general partner any reorganization, arrangement, composition, readjustment, liquidation, dissolution or similar relief under any statute, law or rule; (e) Files an answer or other pleading admitting or failing to contest the material allegations of a petition filed against the general partner in any proceeding of this nature; or (f) Seeks, consents to or acquiesces in the appointment of a trustee, receiver or liquidator of the general partner or of all or any substantial part of the general partner’s properties.
+(4) Unless otherwise provided in writing in the partnership agreement, the general partner:
 
-(5) Unless otherwise provided in writing in the partnership agreement: (a) If a proceeding against the general partner seeking reorganization, arrangement, composition, readjustment, liquidation, dissolution or similar relief under any statute, law or rule has not been dismissed on or before the 120th day after commencement of the proceeding; (b) If an appointment, without the general partner’s consent, of a trustee, receiver or liquidator either of the general partner or of all or any substantial part of the general partner’s properties is not vacated or stayed on or before the 90th day after the appointment; or (c) If an appointment described in paragraph (b) of this subsection is not vacated on or before the 90th day after expiration of the stay under paragraph (b) of this subsection.
+(a) Makes an assignment for the benefit of creditors;
 
-(6) In the case of a general partner who is an individual: (a) The death of the general partner. (b) The entry of a judgment by a court of competent jurisdiction adjudicating the general partner incompetent to manage the general partner’s person or estate.
+(b) Files a voluntary petition in bankruptcy;
+
+(c) Is adjudicated a bankrupt or insolvent;
+
+(d) Files a petition or answer seeking for the general partner any reorganization, arrangement, composition, readjustment, liquidation, dissolution or similar relief under any statute, law or rule;
+
+(e) Files an answer or other pleading admitting or failing to contest the material allegations of a petition filed against the general partner in any proceeding of this nature; or
+
+(f) Seeks, consents to or acquiesces in the appointment of a trustee, receiver or liquidator of the general partner or of all or any substantial part of the general partner’s properties.
+
+(5) Unless otherwise provided in writing in the partnership agreement:
+
+(a) If a proceeding against the general partner seeking reorganization, arrangement, composition, readjustment, liquidation, dissolution or similar relief under any statute, law or rule has not been dismissed on or before the 120th day after commencement of the proceeding;
+
+(b) If an appointment, without the general partner’s consent, of a trustee, receiver or liquidator either of the general partner or of all or any substantial part of the general partner’s properties is not vacated or stayed on or before the 90th day after the appointment; or
+
+(c) If an appointment described in paragraph (b) of this subsection is not vacated on or before the 90th day after expiration of the stay under paragraph (b) of this subsection.
+
+(6) In the case of a general partner who is an individual:
+
+(a) The death of the general partner.
+
+(b) The entry of a judgment by a court of competent jurisdiction adjudicating the general partner incompetent to manage the general partner’s person or estate.
 
 (7) In the case of a general partner who is acting as a general partner by virtue of being a trustee of a trust, the termination of the trust, but not merely the substitution of a new trustee.
 
@@ -68,7 +90,7 @@ ORS 70.180 — When person ceases to be general partner. Chapter 70 (Limited Par
 
 (9) In the case of a general partner that is a corporation, the voluntary dissolution of the corporation, the involuntary dissolution of the corporation or the entry of a judgment or judicial order of involuntary dissolution of the corporation.
 
-(10) In the case of an estate, the distribution by the fiduciary of the estate’s entire interest in the partnership. [1985 c.677 §24; 1987 c.543 §18] 
+(10) In the case of an estate, the distribution by the fiduciary of the estate’s entire interest in the partnership. [1985 c.677 §24; 1987 c.543 §18]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 468A.410 — Administration and enforcement of rules adopted under ORS 468A.
 
 ## Full text
 
-468A.410 Administration and enforcement of rules adopted under ORS 468A.405. Cities, counties, municipal corporations and other agencies, including the Department of State Police and the Department of Transportation, shall cooperate with the Environmental Quality Commission and regional air pollution control authorities in the administration and enforcement of the terms of any rule adopted pursuant to ORS 468A.405. [Formerly 449.751 and then 468.415] 
+468A.410 Administration and enforcement of rules adopted under ORS 468A.405. Cities, counties, municipal corporations and other agencies, including the Department of State Police and the Department of Transportation, shall cooperate with the Environmental Quality Commission and regional air pollution control authorities in the administration and enforcement of the terms of any rule adopted pursuant to ORS 468A.405. [Formerly 449.751 and then 468.415]
 
 ## Provenance & change history
 

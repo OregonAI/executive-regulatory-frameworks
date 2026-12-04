@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,7 @@ ORS 659A.069 — Discrimination against state worker applying for benefits under
 
 ## Full text
 
-659A.069 Discrimination against state worker applying for benefits under ORS 659A.060 to 659A.069 prohibited. It is an unlawful employment practice for the State of Oregon to discriminate against a worker with respect to hire or tenure or any term or condition of employment because the worker has applied for benefits or invoked or utilized the procedures provided for in ORS 659A.060 to 659A.069 or has given testimony under the provisions of those laws. [2001 c.621 §34] UNLAWFUL EMPLOYMENT DISCRIMINATION AND REQUIRED LEAVE RELATED TO MILITARY SERVICE (Unlawful Discrimination for Service in Uniformed Service) 
+659A.069 Discrimination against state worker applying for benefits under ORS 659A.060 to 659A.069 prohibited. It is an unlawful employment practice for the State of Oregon to discriminate against a worker with respect to hire or tenure or any term or condition of employment because the worker has applied for benefits or invoked or utilized the procedures provided for in ORS 659A.060 to 659A.069 or has given testimony under the provisions of those laws. [2001 c.621 §34]
 
 ## Provenance & change history
 

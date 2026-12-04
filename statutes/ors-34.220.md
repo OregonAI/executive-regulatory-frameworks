@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.220 — Recovery as a bar. Chapter 34 (Writs), 2025 Edition.
 
 ## Full text
 
-34.220 Recovery as a bar. A recovery of damages by virtue of ORS 34.210 against a party who has made a return to a writ of mandamus is a bar to any other action or suit against the same party for the same cause. 
+34.220 Recovery as a bar. A recovery of damages by virtue of ORS 34.210 against a party who has made a return to a writ of mandamus is a bar to any other action or suit against the same party for the same cause.
 
 ## Provenance & change history
 

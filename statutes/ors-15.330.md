@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 15.330 — Capacity to contract. Chapter 15 (Choice of Laws), 2025 Edition.
 
 ## Full text
 
-15.330 Capacity to contract.
+15.330 Capacity to contract. (1) A party has the capacity to enter into a contract if the party has that capacity under the law of the state in which the party resides or the law applicable to this issue under ORS 15.320, 15.360 or 15.380.
 
-(1) A party has the capacity to enter into a contract if the party has that capacity under the law of the state in which the party resides or the law applicable to this issue under ORS 15.320, 15.360 or 15.380.
-
-(2) A party that lacks capacity to enter into a contract under the law of the state in which the party resides may assert that incapacity against a party that knew or should have known of the incapacity at the time the parties entered into the contract. If a party establishes lack of capacity in the manner provided by this subsection, the consequences of the party’s incapacity are governed by the law of the state in which the incapable party resides. [Formerly 81.112] 
+(2) A party that lacks capacity to enter into a contract under the law of the state in which the party resides may assert that incapacity against a party that knew or should have known of the incapacity at the time the parties entered into the contract. If a party establishes lack of capacity in the manner provided by this subsection, the consequences of the party’s incapacity are governed by the law of the state in which the incapable party resides. [Formerly 81.112]
 
 ## Provenance & change history
 

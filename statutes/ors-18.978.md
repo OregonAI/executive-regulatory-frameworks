@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 18.978 — Court proceedings on objections. Chapter 18 (Judgments), 2025 Edi
 
 ## Full text
 
-18.978 Court proceedings on objections.
-
-(1) If an objection is filed under ORS 18.971 or 18.973, the sheriff shall transmit to the court administrator copies of all records relating to the sale that are within the sheriff’s possession.
+18.978 Court proceedings on objections. (1) If an objection is filed under ORS 18.971 or 18.973, the sheriff shall transmit to the court administrator copies of all records relating to the sale that are within the sheriff’s possession.
 
 (2) The court shall schedule a hearing on an objection filed under ORS 18.971 or 18.973 as soon as possible.
 
@@ -60,9 +58,7 @@ ORS 18.978 — Court proceedings on objections. Chapter 18 (Judgments), 2025 Edi
 
 (5) Upon issuance of a certificate of redemption under this section, the sheriff shall deliver to the certificate holder the amount determined to be the proper redemption amount.
 
-(6) If the court determines under subsection
-
-(4) of this section that the proper redemption amount is greater than the amount paid under ORS 18.975, and determines that the amount specified in the redemption notice does not represent a good faith attempt to determine the proper redemption amount, the court shall enter judgment against the claimant for all attorney fees incurred by the certificate holder in the proceedings. [2005 c.542 §44f] 
+(6) If the court determines under subsection (4) of this section that the proper redemption amount is greater than the amount paid under ORS 18.975, and determines that the amount specified in the redemption notice does not represent a good faith attempt to determine the proper redemption amount, the court shall enter judgment against the claimant for all attorney fees incurred by the certificate holder in the proceedings. [2005 c.542 §44f]
 
 ## Provenance & change history
 

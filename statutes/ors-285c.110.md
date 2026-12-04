@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,7 @@ ORS 285C.110 — Availability of public property. Chapter 285C (Chapter 285C), 2
 
 ## Full text
 
-285C.110 Availability of public property. Subject to the requirements of the Oregon Constitution or any other applicable law, the State of Oregon and municipal corporations that own any real property within an enterprise zone that is zoned for use by eligible businesses and that is not used or designated for some public purpose shall make that real property available for lease or purchase by authorized business firms. Real property shall be leased or sold under this section only upon the condition that the authorized business firm promptly develop the real property for a use that is consistent with the use described in the application for authorization under ORS 285C.140. [Formerly 285B.674] 
+285C.110 Availability of public property. Subject to the requirements of the Oregon Constitution or any other applicable law, the State of Oregon and municipal corporations that own any real property within an enterprise zone that is zoned for use by eligible businesses and that is not used or designated for some public purpose shall make that real property available for lease or purchase by authorized business firms. Real property shall be leased or sold under this section only upon the condition that the authorized business firm promptly develop the real property for a use that is consistent with the use described in the application for authorization under ORS 285C.140. [Formerly 285B.674]
 
 ## Provenance & change history
 

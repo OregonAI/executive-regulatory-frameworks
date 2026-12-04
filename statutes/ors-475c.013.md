@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -63,7 +63,9 @@ ORS 475C.013 — Construction of ORS 475C.005 to 475C.525. Chapter 475C (Chapter
 
 (6) To exempt a person from a federal law or obstruct the enforcement of a federal law; or
 
-(7) To amend or affect the Oregon Medical Marijuana Act. [Formerly 475B.020] (Powers and Duties of Oregon Liquor and Cannabis Commission) 
+(7) To amend or affect the Oregon Medical Marijuana Act. [Formerly 475B.020]
+
+(Powers and Duties of Oregon Liquor and Cannabis Commission)
 
 ## Provenance & change history
 

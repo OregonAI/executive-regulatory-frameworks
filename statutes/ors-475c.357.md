@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,23 @@ ORS 475C.357 — Arson incident to manufacture of cannabinoid extract in first d
 
 ## Full text
 
-475C.357 Arson incident to manufacture of cannabinoid extract in first degree.
+475C.357 Arson incident to manufacture of cannabinoid extract in first degree. (1) As used in this section:
 
-(1) As used in this section: (a) “Property” has the meaning given that term in ORS 164.005. (b) “Property of another” and “protected property” have the meanings given those terms in ORS 164.305.
+(a) “Property” has the meaning given that term in ORS 164.005.
 
-(2) A person commits the crime of arson incident to manufacture of a cannabinoid extract in the first degree if, by knowingly engaging in the manufacture of a cannabinoid extract, the person causes a fire or causes an explosion that damages: (a) The protected property of another person; (b) Any property, whether the property of the person or the property of another person, if the fire or explosion recklessly places another person in danger of physical injury or the protected property of another person in danger of damage; or (c) Any property, whether the property of the person or the property of another person, if the fire or explosion recklessly causes serious physical injury to a firefighter or peace officer acting in the line of duty relating to the fire or explosion.
+(b) “Property of another” and “protected property” have the meanings given those terms in ORS 164.305.
+
+(2) A person commits the crime of arson incident to manufacture of a cannabinoid extract in the first degree if, by knowingly engaging in the manufacture of a cannabinoid extract, the person causes a fire or causes an explosion that damages:
+
+(a) The protected property of another person;
+
+(b) Any property, whether the property of the person or the property of another person, if the fire or explosion recklessly places another person in danger of physical injury or the protected property of another person in danger of damage; or
+
+(c) Any property, whether the property of the person or the property of another person, if the fire or explosion recklessly causes serious physical injury to a firefighter or peace officer acting in the line of duty relating to the fire or explosion.
 
 (3) Arson incident to manufacture of a cannabinoid extract in the first degree is a Class A felony.
 
-(4) This section does not apply to a licensee that is authorized under the laws of this state to engage in the manufacture of cannabinoid extracts. [Formerly 475B.359] 
+(4) This section does not apply to a licensee that is authorized under the laws of this state to engage in the manufacture of cannabinoid extracts. [Formerly 475B.359]
 
 ## Provenance & change history
 

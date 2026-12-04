@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,9 +49,13 @@ ORS 419B.558 — Entry of judgment of emancipation. Chapter 419B (Chapter 419B),
 
 ## Full text
 
-419B.558 Entry of judgment of emancipation.
+419B.558 Entry of judgment of emancipation. (1) The juvenile court in its discretion may enter a judgment of emancipation where the minor is at least 16 years of age and the court finds that the best interests of the minor will be served by emancipation. In making its determination, the court shall take into consideration the following factors:
 
-(1) The juvenile court in its discretion may enter a judgment of emancipation where the minor is at least 16 years of age and the court finds that the best interests of the minor will be served by emancipation. In making its determination, the court shall take into consideration the following factors: (a) Whether the parent of the minor consents to the proposed emancipation; (b) Whether the minor has been living away from the family home and is substantially able to be self-maintained and self-supported without parental guidance and supervision; and (c) Whether the minor can demonstrate to the satisfaction of the court that the minor is sufficiently mature and knowledgeable to manage the minor’s affairs without parental assistance.
+(a) Whether the parent of the minor consents to the proposed emancipation;
+
+(b) Whether the minor has been living away from the family home and is substantially able to be self-maintained and self-supported without parental guidance and supervision; and
+
+(c) Whether the minor can demonstrate to the satisfaction of the court that the minor is sufficiently mature and knowledgeable to manage the minor’s affairs without parental assistance.
 
 (2) Upon entry of a judgment of emancipation by the court, the applicant shall be given a copy of the judgment. The judgment shall instruct that the applicant obtain an Oregon driver’s license or an Oregon identification card through the Department of Transportation and that the Department of Transportation make a notation of the minor’s emancipated status on the license or identification card.
 

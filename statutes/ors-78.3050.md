@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 78.3050 — Instruction. Chapter 78 (Investment Securities), 2025 Edition.
 
 ## Full text
 
-78.3050 Instruction.
+78.3050 Instruction. (1) If an instruction has been originated by an appropriate person but is incomplete in any other respect, any person may complete it as authorized and the issuer may rely on it as completed, even though it has been completed incorrectly.
 
-(1) If an instruction has been originated by an appropriate person but is incomplete in any other respect, any person may complete it as authorized and the issuer may rely on it as completed, even though it has been completed incorrectly.
-
-(2) Unless otherwise agreed, a person initiating an instruction assumes only the obligations imposed by ORS 78.1080 and not an obligation that the security will be honored by the issuer. [1961 c.726 §78.3050; 1985 c.676 §78.3050; 1995 c.328 §31] 
+(2) Unless otherwise agreed, a person initiating an instruction assumes only the obligations imposed by ORS 78.1080 and not an obligation that the security will be honored by the issuer. [1961 c.726 §78.3050; 1985 c.676 §78.3050; 1995 c.328 §31]
 
 ## Provenance & change history
 

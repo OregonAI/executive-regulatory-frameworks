@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -59,7 +59,9 @@ ORS 459A.911 — Other duties of local governments. Chapter 459A (Chapter 459A),
 
 (4) Ensure that container placement is accessible to residents, including children and individuals who use a wheelchair.
 
-(5) Report on activities to meet the requirements of this section in the periodic report submitted according to the requirements of ORS 459A.050. [2021 c.681 §20] (Responsibilities of Environmental Quality Commission and Department of Environmental Quality) 
+(5) Report on activities to meet the requirements of this section in the periodic report submitted according to the requirements of ORS 459A.050. [2021 c.681 §20]
+
+(Responsibilities of Environmental Quality Commission and Department of Environmental Quality)
 
 ## Provenance & change history
 

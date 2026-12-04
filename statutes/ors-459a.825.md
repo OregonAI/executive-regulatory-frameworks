@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,13 @@ ORS 459A.825 — Participation in architectural paint stewardship program. Chapt
 
 ## Full text
 
-459A.825 Participation in architectural paint stewardship program.
+459A.825 Participation in architectural paint stewardship program. (1) A producer or retailer may not sell or offer for sale architectural paint to any person in this state unless the producer is participating in an approved statewide architectural paint stewardship program organized by a stewardship organization. A retailer is in compliance with this subsection if, on the date the architectural paint was ordered from the producer or its agent, the website maintained by the Department of Environmental Quality lists the producer, along with the producer’s product brand, as participating in an approved architectural paint stewardship program.
 
-(1) A producer or retailer may not sell or offer for sale architectural paint to any person in this state unless the producer is participating in an approved statewide architectural paint stewardship program organized by a stewardship organization. A retailer is in compliance with this subsection if, on the date the architectural paint was ordered from the producer or its agent, the website maintained by the Department of Environmental Quality lists the producer, along with the producer’s product brand, as participating in an approved architectural paint stewardship program. (2)(a) A stewardship organization must provide retailers selling or offering for sale architectural paint with information on available collection opportunities for post-consumer architectural paint offered through the organization’s architectural paint stewardship program. (b) A retailer that sells or offers for sale architectural paint must provide the information described in paragraph (a) of this subsection to the consumer at the time of sale. [2009 c.777 §3; 2013 c.677 §2] Note: See note under 459A.820. 
+(2)(a) A stewardship organization must provide retailers selling or offering for sale architectural paint with information on available collection opportunities for post-consumer architectural paint offered through the organization’s architectural paint stewardship program.
+
+(b) A retailer that sells or offers for sale architectural paint must provide the information described in paragraph (a) of this subsection to the consumer at the time of sale. [2009 c.777 §3; 2013 c.677 §2]
+
+Note: See note under 459A.820.
 
 ## Provenance & change history
 

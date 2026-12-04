@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 53.240 — Judgment imposing monetary obligation; requirements. Chapter 53 (
 
 ## Full text
 
-53.240 Judgment imposing monetary obligation; requirements. Except as provided in ORS 18.048
-
-(3) and (4), any judgment rendered by a justice court on an offense that imposes a monetary obligation must contain the separate section required by ORS 18.048 (1). [Formerly 156.220] 
+53.240 Judgment imposing monetary obligation; requirements. Except as provided in ORS 18.048 (3) and (4), any judgment rendered by a justice court on an offense that imposes a monetary obligation must contain the separate section required by ORS 18.048 (1). [Formerly 156.220]
 
 ## Provenance & change history
 

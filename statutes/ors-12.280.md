@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 12.280 — Action based on practice of land surveying. Chapter 12 (Limitatio
 
 ## Full text
 
-12.280 Action based on practice of land surveying. Notwithstanding ORS 12.135 or any other statute of limitation, an action against a person for the practice of land surveying, as defined in ORS 672.005, to recover damages for injury to a person, property or to any interest in property, including damages for delay or economic loss, regardless of legal theory, arising out of the survey of real property must be commenced within two years after the date the injury or damage is first discovered or in the exercise of reasonable care should have been discovered. In no event may an action arising out of a survey be commenced more than 10 years after the date on which any map prepared by the land surveyor is filed under the provisions of ORS 209.250, or, if no map is filed, more than 10 years after the completion of work on the survey. [1995 c.310 §2; 2009 c.715 §2] 
+12.280 Action based on practice of land surveying. Notwithstanding ORS 12.135 or any other statute of limitation, an action against a person for the practice of land surveying, as defined in ORS 672.005, to recover damages for injury to a person, property or to any interest in property, including damages for delay or economic loss, regardless of legal theory, arising out of the survey of real property must be commenced within two years after the date the injury or damage is first discovered or in the exercise of reasonable care should have been discovered. In no event may an action arising out of a survey be commenced more than 10 years after the date on which any map prepared by the land surveyor is filed under the provisions of ORS 209.250, or, if no map is filed, more than 10 years after the completion of work on the survey. [1995 c.310 §2; 2009 c.715 §2]
 
 ## Provenance & change history
 

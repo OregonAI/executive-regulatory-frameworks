@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 59.810 — Delivery to customer of true statement of purchase or sale made b
 
 ## Full text
 
-59.810 Delivery to customer of true statement of purchase or sale made by broker. No person engaged in the business of purchasing or selling stocks or bonds as a broker shall refuse to deliver to each customer on whose behalf a purchase or sale of such securities is made by the person, within five days after written demand therefor made within six months following the purchase or sale, a statement or memorandum of the purchase or sale which is true in all material respects and which contains a description of the securities purchased or sold, the name of the person from whom the securities were purchased or to whom they were sold, and the day and hours between which the transaction took place. 
+59.810 Delivery to customer of true statement of purchase or sale made by broker. No person engaged in the business of purchasing or selling stocks or bonds as a broker shall refuse to deliver to each customer on whose behalf a purchase or sale of such securities is made by the person, within five days after written demand therefor made within six months following the purchase or sale, a statement or memorandum of the purchase or sale which is true in all material respects and which contains a description of the securities purchased or sold, the name of the person from whom the securities were purchased or to whom they were sold, and the day and hours between which the transaction took place.
 
 ## Provenance & change history
 

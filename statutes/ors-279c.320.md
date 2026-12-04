@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,13 +54,11 @@ ORS 279C.320 — Contracts for construction other than public improvements. Chap
 
 ## Full text
 
-279C.320 Contracts for construction other than public improvements.
-
-(1) Contracting agencies shall enter into contracts for emergency work, minor alteration, ordinary repair or maintenance of public improvements, as well as any other construction contract that is not defined as a public improvement under ORS 279A.010, in accordance with the provisions of ORS chapter 279B. Contracts for emergency work are regulated under ORS 279B.080.
+279C.320 Contracts for construction other than public improvements. (1) Contracting agencies shall enter into contracts for emergency work, minor alteration, ordinary repair or maintenance of public improvements, as well as any other construction contract that is not defined as a public improvement under ORS 279A.010, in accordance with the provisions of ORS chapter 279B. Contracts for emergency work are regulated under ORS 279B.080.
 
 (2) Nothing in this section relieves contracting agencies or contractors of any other relevant requirements under this chapter, including payment of prevailing wage rates when applicable.
 
-(3) When construction services are not considered to be a public improvement under this chapter because no funds of a public agency are directly or indirectly used, except for participation that is incidental or related primarily to project design or inspection, the benefiting public body may nonetheless condition acceptance of the services on receipt of such protections as the public body considers to be in the public interest, including a performance bond, a payment bond and appropriate insurance. [2003 c.794 §101; 2007 c.764 §13] 
+(3) When construction services are not considered to be a public improvement under this chapter because no funds of a public agency are directly or indirectly used, except for participation that is incidental or related primarily to project design or inspection, the benefiting public body may nonetheless condition acceptance of the services on receipt of such protections as the public body considers to be in the public interest, including a performance bond, a payment bond and appropriate insurance. [2003 c.794 §101; 2007 c.764 §13]
 
 ## Provenance & change history
 

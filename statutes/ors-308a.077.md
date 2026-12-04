@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,25 @@ ORS 308A.077 — Application to qualify nonexclusive farm use zone farmland. Cha
 
 ## Full text
 
-308A.077 Application to qualify nonexclusive farm use zone farmland.
+308A.077 Application to qualify nonexclusive farm use zone farmland. (1) Any owner of nonexclusive farm use zone farmland entitled to special assessment under ORS 308A.068 must, to secure the assessment, make application therefor to the county assessor on or before April 1 of the first year in which the assessment is desired.
 
-(1) Any owner of nonexclusive farm use zone farmland entitled to special assessment under ORS 308A.068 must, to secure the assessment, make application therefor to the county assessor on or before April 1 of the first year in which the assessment is desired. (2)(a) The application shall be made upon forms prepared by the Department of Revenue and supplied by the county assessor and shall include any information as may reasonably be required to determine the entitlement of the applicant. (b) The application may be signed by any one of the following: (A) The owner of the farmland who holds an estate therein in fee simple or for life. (B) Any one of tenants in common or tenants by the entirety, holding an estate in the farmland in fee simple or for life. (C) Any person of legal age, duly authorized in writing to sign an application on behalf of any person described in subparagraph (A) or (B) of this paragraph. (D) The guardian or conservator of an owner, or the executor or administrator of an owner’s estate. (E) The purchaser of the fee simple or life estate of an owner under a contract of sale. (c) The assessor or the deputy of the assessor may not approve an application signed by a person whose authority to sign is not a matter of public record unless there is filed with the assessor a true copy of the deed, contract of sale, power of attorney or other appropriate instrument evidencing the signer’s interest or authority. When filed with the assessor only, such instrument shall not constitute a public record.
+(2)(a) The application shall be made upon forms prepared by the Department of Revenue and supplied by the county assessor and shall include any information as may reasonably be required to determine the entitlement of the applicant.
 
-(3) There shall be attached to each application the affidavit or affirmation of the applicant that the statements contained therein are true. [Formerly 308.375; 2003 c.46 §23] 
+(b) The application may be signed by any one of the following:
+
+(A) The owner of the farmland who holds an estate therein in fee simple or for life.
+
+(B) Any one of tenants in common or tenants by the entirety, holding an estate in the farmland in fee simple or for life.
+
+(C) Any person of legal age, duly authorized in writing to sign an application on behalf of any person described in subparagraph (A) or (B) of this paragraph.
+
+(D) The guardian or conservator of an owner, or the executor or administrator of an owner’s estate.
+
+(E) The purchaser of the fee simple or life estate of an owner under a contract of sale.
+
+(c) The assessor or the deputy of the assessor may not approve an application signed by a person whose authority to sign is not a matter of public record unless there is filed with the assessor a true copy of the deed, contract of sale, power of attorney or other appropriate instrument evidencing the signer’s interest or authority. When filed with the assessor only, such instrument shall not constitute a public record.
+
+(3) There shall be attached to each application the affidavit or affirmation of the applicant that the statements contained therein are true. [Formerly 308.375; 2003 c.46 §23]
 
 ## Provenance & change history
 

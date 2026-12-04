@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 287A.484 — Master warrant procedure authorized if warrants would be not pa
 
 ## Full text
 
-287A.484 Master warrant procedure authorized if warrants would be not paid. Whenever the county fiscal officer audits and approves a claim and issues a warrant therefor and at the same time or subsequently ascertains that the county treasurer has not sufficient moneys in the particular fund of the county from which the claim so approved and allowed is payable and that the warrant as issued against that fund for the payment of the claim would be indorsed “Not Paid for Want of Funds,” the county fiscal officer may, with approval by resolution of the county court or the board of county commissioners, issue a master warrant to any person for the purpose of obtaining money to pay such claim. The money shall be obtained only in the manner provided in ORS 287A.486. [Formerly 287.484] 
+287A.484 Master warrant procedure authorized if warrants would be not paid. Whenever the county fiscal officer audits and approves a claim and issues a warrant therefor and at the same time or subsequently ascertains that the county treasurer has not sufficient moneys in the particular fund of the county from which the claim so approved and allowed is payable and that the warrant as issued against that fund for the payment of the claim would be indorsed “Not Paid for Want of Funds,” the county fiscal officer may, with approval by resolution of the county court or the board of county commissioners, issue a master warrant to any person for the purpose of obtaining money to pay such claim. The money shall be obtained only in the manner provided in ORS 287A.486. [Formerly 287.484]
 
 ## Provenance & change history
 

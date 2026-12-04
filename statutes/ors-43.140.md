@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 43.140 — Judicial orders that create a disputable presumption. Chapter 43 
 
 ## Full text
 
-43.140 Judicial orders that create a disputable presumption. A judicial order, other than a judgment, decree or final order, in an action, suit or proceeding before a court or judge of this state or of the United States creates a disputable presumption concerning the matter directly determined between the same parties, their representatives and their successors in interest by title subsequent to the commencement of the action, suit or proceeding, litigating for the same thing, under the same title and in the same capacity. 
+43.140 Judicial orders that create a disputable presumption. A judicial order, other than a judgment, decree or final order, in an action, suit or proceeding before a court or judge of this state or of the United States creates a disputable presumption concerning the matter directly determined between the same parties, their representatives and their successors in interest by title subsequent to the commencement of the action, suit or proceeding, litigating for the same thing, under the same title and in the same capacity.
 
 ## Provenance & change history
 

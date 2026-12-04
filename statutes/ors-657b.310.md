@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 657B.310 — Release, compromise or satisfaction of lien. Chapter 657B (Fami
 
 ## Full text
 
-657B.310 Release, compromise or satisfaction of lien. (1)(a) The Director of the Employment Department may release, compromise or satisfy any lien provided for in ORS 657B.280 and 657B.290 by filing a notice of release or satisfaction with the county clerk of the county in which the notice of lien claim was filed. (b) Upon filing of the notice under this subsection, the property against which the lien is claimed shall be released from the lien.
+657B.310 Release, compromise or satisfaction of lien. (1)(a) The Director of the Employment Department may release, compromise or satisfy any lien provided for in ORS 657B.280 and 657B.290 by filing a notice of release or satisfaction with the county clerk of the county in which the notice of lien claim was filed.
+
+(b) Upon filing of the notice under this subsection, the property against which the lien is claimed shall be released from the lien.
 
 (2) The director may include in the amount received for the release of the lien any costs incurred by the director in collecting the amounts due.
 
-(3) Amounts collected pursuant to this section shall be deposited in the Paid Family and Medical Leave Insurance Fund established under ORS 657B.430. [2019 c.700 §20] 
+(3) Amounts collected pursuant to this section shall be deposited in the Paid Family and Medical Leave Insurance Fund established under ORS 657B.430. [2019 c.700 §20]
 
 ## Provenance & change history
 

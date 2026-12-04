@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 72A.1060 — Limitation on power of parties to consumer lease to choose appl
 
 ## Full text
 
-72A.1060 Limitation on power of parties to consumer lease to choose applicable law and judicial forum.
+72A.1060 Limitation on power of parties to consumer lease to choose applicable law and judicial forum. (1) If the law chosen by the parties to a consumer lease is that of a jurisdiction other than a jurisdiction in which the lessee or lessor resides at the time the lease agreement becomes enforceable or within 30 days thereafter or in which the goods are to be used, the choice is not enforceable.
 
-(1) If the law chosen by the parties to a consumer lease is that of a jurisdiction other than a jurisdiction in which the lessee or lessor resides at the time the lease agreement becomes enforceable or within 30 days thereafter or in which the goods are to be used, the choice is not enforceable.
-
-(2) If the judicial forum chosen by the parties to a consumer lease is a forum that would not otherwise have jurisdiction over the lessee, the choice is not enforceable. [1989 c.676 §6] 
+(2) If the judicial forum chosen by the parties to a consumer lease is a forum that would not otherwise have jurisdiction over the lessee, the choice is not enforceable. [1989 c.676 §6]
 
 ## Provenance & change history
 

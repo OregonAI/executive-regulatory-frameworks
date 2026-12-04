@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,19 +52,21 @@ ORS 238A.025 — Oregon Public Service Retirement Plan established. Chapter 238A
 
 ## Full text
 
-238A.025 Oregon Public Service Retirement Plan established.
-
-(1) The Oregon Public Service Retirement Plan is established. The purpose of the Oregon Public Service Retirement Plan is to provide career public employees with a secure and fair retirement income at an affordable, stable and predictable cost to the taxpayers. The Oregon Public Service Retirement Plan is composed of a pension program and an individual account program. The pension program and the individual account program are separate accounts for purposes of federal income tax qualification, and the assets of each program must be held as part of the trust established by ORS 238.660 for the exclusive benefit of the participants and beneficiaries. It is the intent of the Legislative Assembly that pursuant to section 414(k) of the Internal Revenue Code the individual account program be established and maintained as a tax-qualified defined contribution governmental plan for the purposes of sections 72(d) and 415 of the Internal Revenue Code. The Public Employees Retirement Board may create separate accounts within the Public Employees Retirement Fund for the pension program and the individual account program.
+238A.025 Oregon Public Service Retirement Plan established. (1) The Oregon Public Service Retirement Plan is established. The purpose of the Oregon Public Service Retirement Plan is to provide career public employees with a secure and fair retirement income at an affordable, stable and predictable cost to the taxpayers. The Oregon Public Service Retirement Plan is composed of a pension program and an individual account program. The pension program and the individual account program are separate accounts for purposes of federal income tax qualification, and the assets of each program must be held as part of the trust established by ORS 238.660 for the exclusive benefit of the participants and beneficiaries. It is the intent of the Legislative Assembly that pursuant to section 414(k) of the Internal Revenue Code the individual account program be established and maintained as a tax-qualified defined contribution governmental plan for the purposes of sections 72(d) and 415 of the Internal Revenue Code. The Public Employees Retirement Board may create separate accounts within the Public Employees Retirement Fund for the pension program and the individual account program.
 
 (2) Notwithstanding any provision of ORS chapter 238, any person who is employed by a participating public employer on or after August 29, 2003, and who has not established membership in the Public Employees Retirement System before August 29, 2003, is entitled to receive only the benefits provided under the Oregon Public Service Retirement Plan for periods of service with participating public employers on and after August 29, 2003, and has no right or claim to any benefit under ORS chapter 238 except as specifically provided by this chapter.
 
 (3) Any person who is a member of the Public Employees Retirement System on August 28, 2003, is entitled to receive the benefits provided by ORS chapter 238 for all service performed before, on and after August 29, 2003, unless the person’s membership in the system is subsequently terminated under ORS 238.095. If the person’s membership in the system is terminated under ORS 238.095 on or after August 29, 2003, the person is entitled to receive the benefits provided under the Oregon Public Service Retirement Plan for periods of service with participating public employers after the termination of membership.
 
-(4) A person establishes membership in the system before August 29, 2003, for the purposes of this section if: (a) The person is a member of the system, or a judge member of the system, on August 28, 2003; or (b) The person performed any period of service for a participating public employer before August 29, 2003, that is credited to the six-month period of employment required of an employee under ORS 238.015 before an employee may become a member of the system.
+(4) A person establishes membership in the system before August 29, 2003, for the purposes of this section if:
+
+(a) The person is a member of the system, or a judge member of the system, on August 28, 2003; or
+
+(b) The person performed any period of service for a participating public employer before August 29, 2003, that is credited to the six-month period of employment required of an employee under ORS 238.015 before an employee may become a member of the system.
 
 (5) Except as provided in this chapter, ORS chapter 238 does not apply to the Oregon Public Service Retirement Plan.
 
-(6) The provisions of this section do not apply to a person elected or appointed as a judge as defined in ORS 238.500. [2003 c.733 §2; 2005 c.332 §6; 2005 c.808 §9; 2007 c.624 §1; 2007 c.769 §1a] 
+(6) The provisions of this section do not apply to a person elected or appointed as a judge as defined in ORS 238.500. [2003 c.733 §2; 2005 c.332 §6; 2005 c.808 §9; 2007 c.624 §1; 2007 c.769 §1a]
 
 ## Provenance & change history
 

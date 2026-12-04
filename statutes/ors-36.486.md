@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 36.486 — Interim measures of protection ordered by arbitral tribunal; secu
 
 ## Full text
 
-36.486 Interim measures of protection ordered by arbitral tribunal; security. Unless otherwise agreed by the parties, at the request of a party, the arbitral tribunal may order any party to take such interim measure of protection as the arbitral tribunal may consider necessary in respect to the subject matter of the dispute. The arbitral tribunal may require any party to provide appropriate security in connection with such measure. [1991 c.405 §20] 
+36.486 Interim measures of protection ordered by arbitral tribunal; security. Unless otherwise agreed by the parties, at the request of a party, the arbitral tribunal may order any party to take such interim measure of protection as the arbitral tribunal may consider necessary in respect to the subject matter of the dispute. The arbitral tribunal may require any party to provide appropriate security in connection with such measure. [1991 c.405 §20]
 
 ## Provenance & change history
 

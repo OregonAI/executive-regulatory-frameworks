@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 60.061 — Bylaws. Chapter 60 (Private Corporations), 2025 Edition.
 
 ## Full text
 
-60.061 Bylaws.
+60.061 Bylaws. (1) The incorporators or board of directors of a corporation shall adopt initial bylaws for the corporation.
 
-(1) The incorporators or board of directors of a corporation shall adopt initial bylaws for the corporation.
-
-(2) The bylaws of a corporation may contain any provision for managing the business and regulating the affairs of the corporation that is not inconsistent with law or the articles of incorporation. [1987 c.52 §20] 
+(2) The bylaws of a corporation may contain any provision for managing the business and regulating the affairs of the corporation that is not inconsistent with law or the articles of incorporation. [1987 c.52 §20]
 
 ## Provenance & change history
 

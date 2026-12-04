@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,9 @@ ORS 475C.377 — Prohibition against using marijuana item in public place. Chapt
 
 ## Full text
 
-475C.377 Prohibition against using marijuana item in public place.
+475C.377 Prohibition against using marijuana item in public place. (1) It is unlawful for any person to engage in the use of marijuana items in a public place.
 
-(1) It is unlawful for any person to engage in the use of marijuana items in a public place.
-
-(2) A violation of subsection
-
-(1) of this section is a Class B violation. [Formerly 475B.381] 
+(2) A violation of subsection (1) of this section is a Class B violation. [Formerly 475B.381]
 
 ## Provenance & change history
 

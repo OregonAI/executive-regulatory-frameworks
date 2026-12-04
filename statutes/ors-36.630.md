@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,17 @@ ORS 36.630 — Provisional remedies. Chapter 36 (Mediation and Arbitration), 202
 
 ## Full text
 
-36.630 Provisional remedies.
+36.630 Provisional remedies. (1) Before an arbitrator is appointed and is authorized and able to act, the court, upon petition of a party to an arbitration proceeding and for good cause shown, may enter an order for provisional remedies to protect the effectiveness of the arbitration proceeding to the same extent and under the same conditions as if the controversy were the subject of a civil action.
 
-(1) Before an arbitrator is appointed and is authorized and able to act, the court, upon petition of a party to an arbitration proceeding and for good cause shown, may enter an order for provisional remedies to protect the effectiveness of the arbitration proceeding to the same extent and under the same conditions as if the controversy were the subject of a civil action.
+(2) After an arbitrator is appointed and is authorized and able to act:
 
-(2) After an arbitrator is appointed and is authorized and able to act: (a) The arbitrator may issue such orders for provisional remedies, including interim awards, as the arbitrator finds necessary to protect the effectiveness of the arbitration proceeding and to promote the fair and expeditious resolution of the controversy, to the same extent and under the same conditions as if the controversy were the subject of a civil action; and (b) A party to an arbitration proceeding may move the court for a provisional remedy only if the matter is urgent and the arbitrator is not able to act timely or the arbitrator cannot provide an adequate remedy.
+(a) The arbitrator may issue such orders for provisional remedies, including interim awards, as the arbitrator finds necessary to protect the effectiveness of the arbitration proceeding and to promote the fair and expeditious resolution of the controversy, to the same extent and under the same conditions as if the controversy were the subject of a civil action; and
 
-(3) A party does not waive a right of arbitration by making a petition under subsection
+(b) A party to an arbitration proceeding may move the court for a provisional remedy only if the matter is urgent and the arbitrator is not able to act timely or the arbitrator cannot provide an adequate remedy.
 
-(1) or
+(3) A party does not waive a right of arbitration by making a petition under subsection (1) or (2) of this section. [2003 c.598 §8]
 
-(2) of this section. [2003 c.598 §8] Note: See note under 36.600. 
+Note: See note under 36.600.
 
 ## Provenance & change history
 

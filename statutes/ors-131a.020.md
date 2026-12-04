@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,17 +54,9 @@ ORS 131A.020 — Property subject to forfeiture. Chapter 131A (Civil Forfeiture)
 
 (2) All raw materials, products and equipment of any kind that are used in providing, manufacturing, compounding, processing, delivering, importing or exporting any service or substance in the course of prohibited conduct.
 
-(3) All property that is used as a container for property described in subsection
+(3) All property that is used as a container for property described in subsection (1) or (2) of this section.
 
-(1) or
-
-(2) of this section.
-
-(4) All conveyances, including aircraft, vehicles or vessels, that are used to transport or in any manner facilitate the transportation, sale, receipt, possession or concealment of property described in subsection
-
-(1) or
-
-(2) of this section, and all conveyances, including aircraft, vehicles or vessels, that are used in prohibited conduct or that are used to facilitate prohibited conduct in any manner.
+(4) All conveyances, including aircraft, vehicles or vessels, that are used to transport or in any manner facilitate the transportation, sale, receipt, possession or concealment of property described in subsection (1) or (2) of this section, and all conveyances, including aircraft, vehicles or vessels, that are used in prohibited conduct or that are used to facilitate prohibited conduct in any manner.
 
 (5) All books, records, computers and research, including formulae, microfilm, tapes and data that are used to facilitate prohibited conduct in any manner.
 
@@ -74,7 +66,7 @@ ORS 131A.020 — Property subject to forfeiture. Chapter 131A (Civil Forfeiture)
 
 (8) All weapons possessed, used or available for use in any manner to facilitate prohibited conduct.
 
-(9) Any property described in this section that was intended for use in committing or facilitating an attempt to commit a crime as described in ORS 161.405, a solicitation as described in ORS 161.435 or a conspiracy as described in ORS 161.450. [2009 c.78 §4] 
+(9) Any property described in this section that was intended for use in committing or facilitating an attempt to commit a crime as described in ORS 161.405, a solicitation as described in ORS 161.435 or a conspiracy as described in ORS 161.450. [2009 c.78 §4]
 
 ## Provenance & change history
 

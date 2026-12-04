@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 25.140 — Copies of new or modified support orders to department. Chapter 2
 
 ## Full text
 
-25.140 Copies of new or modified support orders to department. Counties that have heretofore transferred the collection, accounting and disbursement responsibilities to the Department of Justice, or that have elected not to maintain support collections, accounting and disbursement services, and clerks of courts not maintaining support collection services, shall forward to the department copies of all new and modified support orders, satisfactions or other pertinent documents in a timely manner. [Formerly 23.808; 1997 c.704 §20] 
+25.140 Copies of new or modified support orders to department. Counties that have heretofore transferred the collection, accounting and disbursement responsibilities to the Department of Justice, or that have elected not to maintain support collections, accounting and disbursement services, and clerks of courts not maintaining support collection services, shall forward to the department copies of all new and modified support orders, satisfactions or other pertinent documents in a timely manner. [Formerly 23.808; 1997 c.704 §20]
 
 ## Provenance & change history
 

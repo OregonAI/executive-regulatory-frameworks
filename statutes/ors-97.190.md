@@ -23,7 +23,7 @@ enacted: 1959
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 97.190 — Post-mortem examination of body. Chapter 97 (Rights and Duties Re
 
 ## Full text
 
-97.190 Post-mortem examination of body. Unless required by a medical examiner to determine the cause of death or specifically authorized and ordered by the superintendent of the hospital or institution in which any person coming under the provisions of ORS 97.170 may die, no such body as is mentioned in ORS 97.170 is subject to post-mortem examination, except by consent of the State Mortuary and Cemetery Board. [Amended by 1959 c.629 §43; 1965 c.221 §13; 1977 c.582 §1; 2015 c.651 §3] 
+97.190 Post-mortem examination of body. Unless required by a medical examiner to determine the cause of death or specifically authorized and ordered by the superintendent of the hospital or institution in which any person coming under the provisions of ORS 97.170 may die, no such body as is mentioned in ORS 97.170 is subject to post-mortem examination, except by consent of the State Mortuary and Cemetery Board. [Amended by 1959 c.629 §43; 1965 c.221 §13; 1977 c.582 §1; 2015 c.651 §3]
 
 ## Provenance & change history
 

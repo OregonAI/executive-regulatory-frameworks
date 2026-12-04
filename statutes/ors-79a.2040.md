@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,21 @@ ORS 79A.2040 — UCC 9-204. After-acquired property; future advances. Chapter 79
 
 ## Full text
 
-79A.2040 UCC 9-204. After-acquired property; future advances.
+79A.2040 UCC 9-204. After-acquired property; future advances. (1) Except as otherwise provided in subsection (2) of this section, a security agreement may create or provide for a security interest in after-acquired collateral.
 
-(1) Except as otherwise provided in subsection
+(2)(a) Subject to paragraph (b) of this subsection, a security interest does not attach under a term constituting an after-acquired property clause to:
 
-(2) of this section, a security agreement may create or provide for a security interest in after-acquired collateral. (2)(a) Subject to paragraph (b) of this subsection, a security interest does not attach under a term constituting an after-acquired property clause to: (A) Consumer goods, other than an accession when given as additional security, unless the debtor acquires rights in them within 10 days after the secured party gives value; or (B) A commercial tort claim. (b) Paragraph (a) of this subsection does not prevent a security interest from attaching: (A) To consumer goods as proceeds under ORS 79A.3150 (1); or (B) Under an after-acquired property clause to property that is proceeds of consumer goods or a commercial tort claim.
+(A) Consumer goods, other than an accession when given as additional security, unless the debtor acquires rights in them within 10 days after the secured party gives value; or
 
-(3) A security agreement may provide that collateral secures, or that accounts, chattel paper, payment intangibles or promissory notes are sold in connection with, future advances or other value, whether or not the advances or value are given pursuant to commitment. [Formerly 79.0204] 
+(B) A commercial tort claim.
+
+(b) Paragraph (a) of this subsection does not prevent a security interest from attaching:
+
+(A) To consumer goods as proceeds under ORS 79A.3150 (1); or
+
+(B) Under an after-acquired property clause to property that is proceeds of consumer goods or a commercial tort claim.
+
+(3) A security agreement may provide that collateral secures, or that accounts, chattel paper, payment intangibles or promissory notes are sold in connection with, future advances or other value, whether or not the advances or value are given pursuant to commitment. [Formerly 79.0204]
 
 ## Provenance & change history
 

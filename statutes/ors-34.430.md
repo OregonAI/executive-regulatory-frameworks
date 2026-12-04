@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 34.430 — Defect of form; designation of persons. Chapter 34 (Writs), 2025 
 
 (1) If the officer or person having the custody of the person imprisoned or restrained is designated either by name of office, if the officer or person has any, or by the own name of the officer or person, or if both such names are unknown or uncertain, the officer or person may be described by an assumed appellation; and anyone who may be served with the writ is to be deemed the officer or person to whom it was directed, although it may be directed to the officer or person by a wrong name or description, or to another person.
 
-(2) If the person who is directed to be produced is designated by name, or if the name of the person is uncertain or unknown, the person may be described in any other way, so as to designate the person intended. 
+(2) If the person who is directed to be produced is designated by name, or if the name of the person is uncertain or unknown, the person may be described in any other way, so as to designate the person intended.
 
 ## Provenance & change history
 

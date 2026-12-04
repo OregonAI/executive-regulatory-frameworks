@@ -23,7 +23,7 @@ enacted: 2012
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,9 @@ ORS 97.928 — Prohibitions. Chapter 97 (Rights and Duties Relating to Cemeterie
 
 (3) Engage in any act, practice or course of business that operates or would operate as a fraud or deceit upon any person; or
 
-(4) Make or file, or cause to be made or filed, to or with the Director of the Department of Consumer and Business Services any statement, report or document that is known to be false in any material respect or matter. [2012 c.7 §13; 2019 c.8 §8] Note: See note under 97.923. 
+(4) Make or file, or cause to be made or filed, to or with the Director of the Department of Consumer and Business Services any statement, report or document that is known to be false in any material respect or matter. [2012 c.7 §13; 2019 c.8 §8]
+
+Note: See note under 97.923.
 
 ## Provenance & change history
 

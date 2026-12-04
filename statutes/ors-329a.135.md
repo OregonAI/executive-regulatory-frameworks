@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,11 +56,9 @@ ORS 329A.135 — Duties of department related to resource and referral system. C
 
 ## Full text
 
-329A.135 Duties of department related to resource and referral system.
+329A.135 Duties of department related to resource and referral system. (1) The Department of Early Learning and Care shall implement federal requirements for the resource and referral system.
 
-(1) The Department of Early Learning and Care shall implement federal requirements for the resource and referral system.
-
-(2) The department shall establish criteria for proposals, prepare requests for proposals, receive proposals and award grants or enter into agreements to establish, support, fund, maintain and expand resource and referral entities. [2017 c.187 §8; 2021 c.631 §39; 2022 c.27 §§5,6] 
+(2) The department shall establish criteria for proposals, prepare requests for proposals, receive proposals and award grants or enter into agreements to establish, support, fund, maintain and expand resource and referral entities. [2017 c.187 §8; 2021 c.631 §39; 2022 c.27 §§5,6]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 86.120 — Discharge of mortgage on real property; effect of discharge. Chap
 
 ## Full text
 
-86.120 Discharge of mortgage on real property; effect of discharge. No mortgage upon real property shall be discharged except as provided in ORS 86.110 or by the person appearing upon the records of the county where the mortgage is recorded to be the owner thereof. A discharge of the mortgage by such person shall operate to free the land described in the mortgage from the lien of the mortgage as against all subsequent purchasers and incumbrances for value and without notice. 
+86.120 Discharge of mortgage on real property; effect of discharge. No mortgage upon real property shall be discharged except as provided in ORS 86.110 or by the person appearing upon the records of the county where the mortgage is recorded to be the owner thereof. A discharge of the mortgage by such person shall operate to free the land described in the mortgage from the lien of the mortgage as against all subsequent purchasers and incumbrances for value and without notice.
 
 ## Provenance & change history
 

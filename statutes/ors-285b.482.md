@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,15 +58,13 @@ ORS 285B.482 — Revenue bonds as parity bonds; consolidation of bond proceeds; 
 
 ## Full text
 
-285B.482 Revenue bonds as parity bonds; consolidation of bond proceeds; loans and consolidated funds as security for water or development projects.
-
-(1) Notwithstanding any other law relating to revenue bonds issued and sold under ORS 285B.467 to 285B.479 or ORS 285B.572, 285B.575 and 285B.578, revenue bonds may be issued and sold as parity bonds.
+285B.482 Revenue bonds as parity bonds; consolidation of bond proceeds; loans and consolidated funds as security for water or development projects. (1) Notwithstanding any other law relating to revenue bonds issued and sold under ORS 285B.467 to 285B.479 or ORS 285B.572, 285B.575 and 285B.578, revenue bonds may be issued and sold as parity bonds.
 
 (2) Proceeds of revenue bonds issued and sold under ORS 285B.467 to 285B.479 or ORS 285B.572, 285B.575 and 285B.578, together with the investment earnings thereon, may be consolidated into one or more funds or accounts and may be pledged to the holders of revenue bonds issued to finance water projects, as defined in ORS 285B.560, or development projects.
 
 (3) Any loan to a municipality made pursuant to ORS 285B.467 to 285B.479, 285B.560 to 285B.569 or 285B.572 to 285B.599, including loans funded in whole or in part with the proceeds of revenue bonds and loans funded with moneys in the Water Fund or the Special Public Works Fund, may be pledged to the holders of revenue bonds issued to finance water projects or development projects.
 
-(4) Funds or accounts established by the Oregon Business Development Department or the State Treasurer in connection with the issuance of revenue bonds under ORS 285B.467 to 285B.479 or ORS 285B.572, 285B.575 and 285B.578 and moneys held in the funds and accounts, together with the investment earnings thereon, may be consolidated into one or more funds or accounts and may be pledged to the holders of revenue bonds issued to finance water projects or development projects. [1997 c.800 §14; 2003 c.773 §49; 2005 c.835 §19; 2007 c.804 §35; 2009 c.830 §109] 
+(4) Funds or accounts established by the Oregon Business Development Department or the State Treasurer in connection with the issuance of revenue bonds under ORS 285B.467 to 285B.479 or ORS 285B.572, 285B.575 and 285B.578 and moneys held in the funds and accounts, together with the investment earnings thereon, may be consolidated into one or more funds or accounts and may be pledged to the holders of revenue bonds issued to finance water projects or development projects. [1997 c.800 §14; 2003 c.773 §49; 2005 c.835 §19; 2007 c.804 §35; 2009 c.830 §109]
 
 ## Provenance & change history
 

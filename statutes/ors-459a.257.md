@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 459A.257 — Nonapplicability of Uniform Controlled Substances Act. Chapter 
 
 ## Full text
 
-459A.257 Nonapplicability of Uniform Controlled Substances Act. The provisions of the Uniform Controlled Substances Act do not apply to a program operator or authorized collector, insofar as the program operator is collecting, transporting and disposing of covered drugs pursuant to ORS 459A.200 to 459A.266. [2019 c.659 §20] Note: See note under 459A.200. 
+459A.257 Nonapplicability of Uniform Controlled Substances Act. The provisions of the Uniform Controlled Substances Act do not apply to a program operator or authorized collector, insofar as the program operator is collecting, transporting and disposing of covered drugs pursuant to ORS 459A.200 to 459A.266. [2019 c.659 §20]
+
+Note: See note under 459A.200.
 
 ## Provenance & change history
 

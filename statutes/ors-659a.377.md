@@ -23,7 +23,7 @@ enacted: 2022
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 659A.377 — Requirements for mediation related to claims or allegations of 
 
 ## Full text
 
-659A.377 Requirements for mediation related to claims or allegations of unlawful conduct as described under ORS 659A.370. For purposes of mediation related to claims or allegations of the unlawful conduct described under ORS 659A.370 (1)(a) and (b), a mediator in the mediation shall provide a person who is a party to the mediation and who is not represented by an attorney with a copy of the model procedures and policies made available by the Bureau of Labor and Industries under ORS 659A.375. [2022 c.107 §2] Note: 659A.377 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 659A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+659A.377 Requirements for mediation related to claims or allegations of unlawful conduct as described under ORS 659A.370. For purposes of mediation related to claims or allegations of the unlawful conduct described under ORS 659A.370 (1)(a) and (b), a mediator in the mediation shall provide a person who is a party to the mediation and who is not represented by an attorney with a copy of the model procedures and policies made available by the Bureau of Labor and Industries under ORS 659A.375. [2022 c.107 §2]
+
+Note: 659A.377 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 659A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 44.545 — Expediting proceedings. Chapter 44 (Witnesses), 2025 Edition.
 
 ## Full text
 
-44.545 Expediting proceedings.
+44.545 Expediting proceedings. (1) Except as otherwise provided in subsection (2) of this section or except for good cause shown by either party, in any case where a child or a member of the family of the child is a victim of a crime and where a child under 18 years of age is called to give testimony, the court, consistent with the rules of civil or criminal procedure, shall expedite the action and insure that it takes precedence over any other. When determining whether or not to grant a continuance, the judge shall take into consideration the age of the child and the potential adverse impact the delay may have on the well-being of the child. The court shall make written findings of fact and conclusions of law when granting a continuance.
 
-(1) Except as otherwise provided in subsection
+(2) The provisions of subsection (1) of this section do not apply to any juvenile proceeding other than the termination of parental rights. [1991 c.387 §1]
 
-(2) of this section or except for good cause shown by either party, in any case where a child or a member of the family of the child is a victim of a crime and where a child under 18 years of age is called to give testimony, the court, consistent with the rules of civil or criminal procedure, shall expedite the action and insure that it takes precedence over any other. When determining whether or not to grant a continuance, the judge shall take into consideration the age of the child and the potential adverse impact the delay may have on the well-being of the child. The court shall make written findings of fact and conclusions of law when granting a continuance.
-
-(2) The provisions of subsection
-
-(1) of this section do not apply to any juvenile proceeding other than the termination of parental rights. [1991 c.387 §1] Note: 44.545 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 44 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+Note: 44.545 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 44 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

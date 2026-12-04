@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 65.061 — Bylaws. Chapter 65 (Nonprofit Corporations), 2025 Edition.
 
 ## Full text
 
-65.061 Bylaws.
-
-(1) The incorporators or board of directors of a corporation, whichever completes the organization of the corporation at the corporation’s organizational meeting, shall adopt initial bylaws for the corporation.
+65.061 Bylaws. (1) The incorporators or board of directors of a corporation, whichever completes the organization of the corporation at the corporation’s organizational meeting, shall adopt initial bylaws for the corporation.
 
 (2) The bylaws may contain any provision for managing and regulating the affairs of the corporation that is consistent with law and the articles of incorporation.
 
-(3) Except with respect to a corporation’s articles of incorporation, provisions in the bylaws control provisions in any other document for managing or regulating the affairs of the corporation. If a provision in the bylaws is inconsistent with a provision in the articles of incorporation, the provision in the articles of incorporation controls. [1989 c.1010 §25; 2019 c.174 §20] 
+(3) Except with respect to a corporation’s articles of incorporation, provisions in the bylaws control provisions in any other document for managing or regulating the affairs of the corporation. If a provision in the bylaws is inconsistent with a provision in the articles of incorporation, the provision in the articles of incorporation controls. [1989 c.1010 §25; 2019 c.174 §20]
 
 ## Provenance & change history
 

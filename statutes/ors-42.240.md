@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 42.240 — Intention of the parties; general and particular provisions and i
 
 ## Full text
 
-42.240 Intention of the parties; general and particular provisions and intents. In the construction of an instrument the intention of the parties is to be pursued if possible; and when a general and particular provision are inconsistent, the latter is paramount to the former. So a particular intent shall control a general one that is inconsistent with it. 
+42.240 Intention of the parties; general and particular provisions and intents. In the construction of an instrument the intention of the parties is to be pursued if possible; and when a general and particular provision are inconsistent, the latter is paramount to the former. So a particular intent shall control a general one that is inconsistent with it.
 
 ## Provenance & change history
 

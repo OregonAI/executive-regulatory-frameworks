@@ -23,7 +23,7 @@ enacted: 2012
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 1.860 — Reports relating to municipal courts and justice courts. Chapter 1
 
 ## Full text
 
-1.860 Reports relating to municipal courts and justice courts.
+1.860 Reports relating to municipal courts and justice courts. (1) Once every two years, the League of Oregon Cities and the Association of Oregon Counties shall report to the Legislative Fiscal Officer information identified by the Legislative Fiscal Officer relating to the caseload, revenues and expenditures of municipal courts and justice courts. Before establishing the list of information to be provided, the Legislative Fiscal Officer shall consult with the League of Oregon Cities and the Association of Oregon Counties. The Legislative Fiscal Officer may not request information that requires additional data gathering by municipal courts, justice courts, cities and counties. The reported information shall be based on the fiscal year used by each municipal court and justice court.
 
-(1) Once every two years, the League of Oregon Cities and the Association of Oregon Counties shall report to the Legislative Fiscal Officer information identified by the Legislative Fiscal Officer relating to the caseload, revenues and expenditures of municipal courts and justice courts. Before establishing the list of information to be provided, the Legislative Fiscal Officer shall consult with the League of Oregon Cities and the Association of Oregon Counties. The Legislative Fiscal Officer may not request information that requires additional data gathering by municipal courts, justice courts, cities and counties. The reported information shall be based on the fiscal year used by each municipal court and justice court.
-
-(2) The reports required by this section must be made not later than October 1 of each even-numbered year. The Legislative Fiscal Officer may specify the manner in which the reports are made. The Legislative Fiscal Officer shall provide a summary of the information provided under this section to the Joint Committee on Ways and Means upon the convening of the next odd-numbered year regular session of the Legislative Assembly. Copies of the summary shall be provided to the League of Oregon Cities and the Association of Oregon Counties. [2012 c.107 §86] 
+(2) The reports required by this section must be made not later than October 1 of each even-numbered year. The Legislative Fiscal Officer may specify the manner in which the reports are made. The Legislative Fiscal Officer shall provide a summary of the information provided under this section to the Joint Committee on Ways and Means upon the convening of the next odd-numbered year regular session of the Legislative Assembly. Copies of the summary shall be provided to the League of Oregon Cities and the Association of Oregon Counties. [2012 c.107 §86]
 
 ## Provenance & change history
 

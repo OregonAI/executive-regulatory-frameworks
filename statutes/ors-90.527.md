@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,45 @@ ORS 90.527 — Renter’s liability insurance in park. Chapter 90 (Residential L
 
 ## Full text
 
-90.527 Renter’s liability insurance in park.
+90.527 Renter’s liability insurance in park. (1) A landlord may require a tenant in a manufactured dwelling park to obtain and maintain renter’s liability insurance only if:
 
-(1) A landlord may require a tenant in a manufactured dwelling park to obtain and maintain renter’s liability insurance only if: (a) The insurance requirement is in the park’s statement of policy and in the written rental agreement. (b) The landlord obtains and maintains comparable liability insurance. (c) Documentation, including a certificate of coverage, that shows the landlord’s insurance coverage is posted in a common area or delivered or made available to any tenant by request, orally or in writing. (d) The amount of required coverage does not exceed $100,000 per occurrence.
+(a) The insurance requirement is in the park’s statement of policy and in the written rental agreement.
 
-(2) A landlord may require an applicant to: (a) Provide documentation of renter’s liability insurance coverage before the tenancy begins. (b) Name the landlord as an interested party on the tenant’s renter’s insurance policy authorizing the insurer to notify the landlord of: (A) Cancellation or nonrenewal of the policy; (B) Reduction of policy coverage; or (C) Removal of the landlord as an interested party. (c) Provide documentation on a periodic basis related to the coverage period of the renter’s liability insurance policy.
+(b) The landlord obtains and maintains comparable liability insurance.
 
-(3) A landlord may not: (a) Require that a tenant obtain renter’s liability insurance from a particular insurer; (b) Require that a tenant name the landlord as an additional insured or as having any special status on the tenant’s renter’s liability insurance policy other than as an interested party for the purposes described in subsection (2)(b) of this section; (c) Require that a tenant waive the insurer’s subrogation rights; or (d) Make a claim against the tenant’s renter’s liability insurance unless: (A) The claim is for damages or costs for which the tenant is legally liable and not for damages or costs that result from ordinary wear and tear, acts of God or the conduct of the landlord; (B) The claim is greater than any security deposit of the tenant; and (C) The landlord provides a copy of the claim to the tenant contemporaneous with filing the claim with the insurer. [2021 c.260 §11] 
+(c) Documentation, including a certificate of coverage, that shows the landlord’s insurance coverage is posted in a common area or delivered or made available to any tenant by request, orally or in writing.
+
+(d) The amount of required coverage does not exceed $100,000 per occurrence.
+
+(2) A landlord may require an applicant to:
+
+(a) Provide documentation of renter’s liability insurance coverage before the tenancy begins.
+
+(b) Name the landlord as an interested party on the tenant’s renter’s insurance policy authorizing the insurer to notify the landlord of:
+
+(A) Cancellation or nonrenewal of the policy;
+
+(B) Reduction of policy coverage; or
+
+(C) Removal of the landlord as an interested party.
+
+(c) Provide documentation on a periodic basis related to the coverage period of the renter’s liability insurance policy.
+
+(3) A landlord may not:
+
+(a) Require that a tenant obtain renter’s liability insurance from a particular insurer;
+
+(b) Require that a tenant name the landlord as an additional insured or as having any special status on the tenant’s renter’s liability insurance policy other than as an interested party for the purposes described in subsection (2)(b) of this section;
+
+(c) Require that a tenant waive the insurer’s subrogation rights; or
+
+(d) Make a claim against the tenant’s renter’s liability insurance unless:
+
+(A) The claim is for damages or costs for which the tenant is legally liable and not for damages or costs that result from ordinary wear and tear, acts of God or the conduct of the landlord;
+
+(B) The claim is greater than any security deposit of the tenant; and
+
+(C) The landlord provides a copy of the claim to the tenant contemporaneous with filing the claim with the insurer. [2021 c.260 §11]
 
 ## Provenance & change history
 

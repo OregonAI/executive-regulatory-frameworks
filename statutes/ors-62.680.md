@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 62.680 — Articles of dissolution. Chapter 62 (Cooperatives), 2025 Edition.
 
 ## Full text
 
-62.680 Articles of dissolution.
+62.680 Articles of dissolution. (1) If voluntary dissolution proceedings have not been revoked, articles of dissolution may be filed when all debts, liabilities and obligations of the cooperative have been paid and discharged or adequate provision has been made therefor, or all of the assets of the cooperative have been distributed to its creditors for application to the outstanding debts, obligations and liabilities of the cooperative to the fullest extent possible, and all of the remaining property and assets of the cooperative, if any, have been distributed to the persons entitled thereto. Articles of dissolution shall set forth:
 
-(1) If voluntary dissolution proceedings have not been revoked, articles of dissolution may be filed when all debts, liabilities and obligations of the cooperative have been paid and discharged or adequate provision has been made therefor, or all of the assets of the cooperative have been distributed to its creditors for application to the outstanding debts, obligations and liabilities of the cooperative to the fullest extent possible, and all of the remaining property and assets of the cooperative, if any, have been distributed to the persons entitled thereto. Articles of dissolution shall set forth: (a) The name of the cooperative. (b) The date dissolution was authorized. (c) The number of member votes for and against the resolution. (d) If shareholders were authorized to vote on the resolution, the total number of authorized shareholder votes, the numbers of such votes cast for and against the resolution and the number of such votes required by the articles for adoption thereof.
+(a) The name of the cooperative.
 
-(2) A cooperative is dissolved upon the effective date of its articles of dissolution. [1957 c.716 §54; 1965 c.631 §24; 1981 c.633 §65; 1985 c.728 §72; 1987 c.94 §90; 1995 c.195 §34] 
+(b) The date dissolution was authorized.
+
+(c) The number of member votes for and against the resolution.
+
+(d) If shareholders were authorized to vote on the resolution, the total number of authorized shareholder votes, the numbers of such votes cast for and against the resolution and the number of such votes required by the articles for adoption thereof.
+
+(2) A cooperative is dissolved upon the effective date of its articles of dissolution. [1957 c.716 §54; 1965 c.631 §24; 1981 c.633 §65; 1985 c.728 §72; 1987 c.94 §90; 1995 c.195 §34]
 
 ## Provenance & change history
 

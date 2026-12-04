@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 62.275 — Quorum of members. Chapter 62 (Cooperatives), 2025 Edition.
 
 ## Full text
 
-62.275 Quorum of members.
+62.275 Quorum of members. (1) Those members present at any annual or special member meeting of a cooperative constitute a quorum at the meeting, unless the bylaws of that cooperative provide that a greater number constitutes a quorum.
 
-(1) Those members present at any annual or special member meeting of a cooperative constitute a quorum at the meeting, unless the bylaws of that cooperative provide that a greater number constitutes a quorum.
-
-(2) Any action taken at a member meeting of a cooperative subsequent to December 31, 1953, and prior to January 1, 1958, which would have been effective except for the absence of a quorum shall be deemed effective in all respects if there were present at such meeting a quorum of members as provided in the bylaws of that cooperative which were in effect at the time of that meeting. [1957 c.716 §22] 
+(2) Any action taken at a member meeting of a cooperative subsequent to December 31, 1953, and prior to January 1, 1958, which would have been effective except for the absence of a quorum shall be deemed effective in all respects if there were present at such meeting a quorum of members as provided in the bylaws of that cooperative which were in effect at the time of that meeting. [1957 c.716 §22]
 
 ## Provenance & change history
 

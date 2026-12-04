@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 72A.5140 — Waiver of lessee’s objections. Chapter 72A (Leases), 2025 Edi
 
 ## Full text
 
-72A.5140 Waiver of lessee’s objections.
+72A.5140 Waiver of lessee’s objections. (1) In rejecting goods, a lessee’s failure to state a particular defect that is ascertainable by reasonable inspection precludes the lessee from relying on the defect to justify rejection or to establish default:
 
-(1) In rejecting goods, a lessee’s failure to state a particular defect that is ascertainable by reasonable inspection precludes the lessee from relying on the defect to justify rejection or to establish default: (a) If, stated seasonably, the lessor or the supplier could have cured it under ORS 72A.5130; or (b) Between merchants if the lessor or the supplier after rejection has made a request, in writing, for a full and final written statement of all defects on which the lessee proposes to rely.
+(a) If, stated seasonably, the lessor or the supplier could have cured it under ORS 72A.5130; or
 
-(2) A lessee’s failure to reserve rights when paying rent or other consideration against documents precludes recovery of the payment for defects apparent in the documents. [1989 c.676 §61; 2009 c.181 §38] 
+(b) Between merchants if the lessor or the supplier after rejection has made a request, in writing, for a full and final written statement of all defects on which the lessee proposes to rely.
+
+(2) A lessee’s failure to reserve rights when paying rent or other consideration against documents precludes recovery of the payment for defects apparent in the documents. [1989 c.676 §61; 2009 c.181 §38]
 
 ## Provenance & change history
 

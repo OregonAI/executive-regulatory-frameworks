@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 81.010 — Effect of unaccepted offer in writing to pay or deliver. Chapter 
 
 ## Full text
 
-81.010 Effect of unaccepted offer in writing to pay or deliver. An offer in writing to pay a particular sum of money or to deliver a written instrument or specific personal property is, if not accepted, equivalent to the actual production and tender of the money, instrument or property. 
+81.010 Effect of unaccepted offer in writing to pay or deliver. An offer in writing to pay a particular sum of money or to deliver a written instrument or specific personal property is, if not accepted, equivalent to the actual production and tender of the money, instrument or property.
 
 ## Provenance & change history
 

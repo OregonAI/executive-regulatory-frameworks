@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 19.430 — Review of trial court order granting a new trial on court’s own
 
 ## Full text
 
-19.430 Review of trial court order granting a new trial on court’s own initiative. If an appeal is taken from an order of the trial court granting a new trial on its own initiative, the order shall be affirmed on appeal only on grounds set forth in the order or because of reversible error affirmatively appearing in the record. [Formerly 19.200] 
+19.430 Review of trial court order granting a new trial on court’s own initiative. If an appeal is taken from an order of the trial court granting a new trial on its own initiative, the order shall be affirmed on appeal only on grounds set forth in the order or because of reversible error affirmatively appearing in the record. [Formerly 19.200]
 
 ## Provenance & change history
 

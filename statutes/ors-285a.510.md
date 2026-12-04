@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 285A.510 — Definitions for ORS 285A.510 to 285A.522. Chapter 285A (Chapter
 
 (1) “Community” means an area or locality in which the inhabitants have common economic or employment interests and which is undergoing an economic emergency. The term is not limited to a city, county or other political subdivision and need not, but may, be limited by political lines and boundaries. A large populous area under one or more governing bodies may be composed of several communities.
 
-(2) “Employer,” “mass layoff” and “plant closing” have the meanings given those terms on October 3, 1989, in the Worker Adjustment and Retraining Notification Act (P.L. 100-379). [Formerly 285.450] 
+(2) “Employer,” “mass layoff” and “plant closing” have the meanings given those terms on October 3, 1989, in the Worker Adjustment and Retraining Notification Act (P.L. 100-379). [Formerly 285.450]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1955
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 92.014 — Approval of city or county required for specified divisions of la
 
 ## Full text
 
-92.014 Approval of city or county required for specified divisions of land.
+92.014 Approval of city or county required for specified divisions of land. (1) A person may not create a street or road for the purpose of subdividing or partitioning an area or tract of land without the approval of the city or county having jurisdiction over the area or tract of land to be subdivided or partitioned.
 
-(1) A person may not create a street or road for the purpose of subdividing or partitioning an area or tract of land without the approval of the city or county having jurisdiction over the area or tract of land to be subdivided or partitioned.
-
-(2) Notwithstanding ORS 92.175, an instrument dedicating land to public use may not be accepted for recording in this state unless the instrument bears the approval of the city or county authorized by law to accept the dedication. [1955 c.756 §3; 1973 c.696 §4; 1991 c.763 §4; 2005 c.399 §2] 
+(2) Notwithstanding ORS 92.175, an instrument dedicating land to public use may not be accepted for recording in this state unless the instrument bears the approval of the city or county authorized by law to accept the dedication. [1955 c.756 §3; 1973 c.696 §4; 1991 c.763 §4; 2005 c.399 §2]
 
 ## Provenance & change history
 

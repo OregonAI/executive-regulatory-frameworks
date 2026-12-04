@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 9.815 — County law libraries and law library services. Chapter 9 (Oregon S
 
 ## Full text
 
-9.815 County law libraries and law library services.
+9.815 County law libraries and law library services. (1) Each county shall:
 
-(1) Each county shall: (a) Operate a free law library at a location that is convenient and available at reasonable hours; or (b) Provide free law library services at one or more locations that are convenient and available at reasonable hours.
+(a) Operate a free law library at a location that is convenient and available at reasonable hours; or
 
-(2) A county governing body may enter into a contract with a law library association or other organization for the operation of the law library, or the provision of law library services, required by this section. [2011 c.224 §1; 2011 c.595 §176] 
+(b) Provide free law library services at one or more locations that are convenient and available at reasonable hours.
+
+(2) A county governing body may enter into a contract with a law library association or other organization for the operation of the law library, or the provision of law library services, required by this section. [2011 c.224 §1; 2011 c.595 §176]
 
 ## Provenance & change history
 

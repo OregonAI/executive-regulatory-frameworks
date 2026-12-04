@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,9 +54,7 @@ ORS 279C.460 — Action by or on behalf of adversely affected bidder or proposer
 
 ## Full text
 
-279C.460 Action by or on behalf of adversely affected bidder or proposer; exception for personal services contract.
-
-(1) Any bidder or proposer adversely affected or any trade association of construction contractors acting on behalf of a member of the association to protect interests common to construction contractor members may commence an action in the circuit court for the county where the principal offices of a contracting agency are located, for the purpose of requiring compliance with, or prevention of violations of, ORS 279C.300 to 279C.470 or to determine the applicability of ORS 279C.300 to 279C.470 to matters or decisions of the contracting agency.
+279C.460 Action by or on behalf of adversely affected bidder or proposer; exception for personal services contract. (1) Any bidder or proposer adversely affected or any trade association of construction contractors acting on behalf of a member of the association to protect interests common to construction contractor members may commence an action in the circuit court for the county where the principal offices of a contracting agency are located, for the purpose of requiring compliance with, or prevention of violations of, ORS 279C.300 to 279C.470 or to determine the applicability of ORS 279C.300 to 279C.470 to matters or decisions of the contracting agency.
 
 (2) The court may order such equitable relief as the court considers appropriate in the circumstances. In addition to or in lieu of any equitable relief, the court may award an aggrieved bidder or proposer any damages suffered by the bidder or proposer as a result of violations of ORS 279C.300 to 279C.470 for the reasonable cost of preparing and submitting a bid or proposal. A decision of the contracting agency may not be voided if other equitable relief is available.
 
@@ -64,7 +62,7 @@ ORS 279C.460 — Action by or on behalf of adversely affected bidder or proposer
 
 (4) The court may order payment of reasonable attorney fees and costs on trial and on appeal to a successful party in an action brought under this section.
 
-(5) This section does not apply to personal services contracts under ORS 279C.100 to 279C.125. [2003 c.794 §134; 2007 c.764 §33] 
+(5) This section does not apply to personal services contracts under ORS 279C.100 to 279C.125. [2003 c.794 §134; 2007 c.764 §33]
 
 ## Provenance & change history
 

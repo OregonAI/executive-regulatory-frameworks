@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 98.485 — Duty to make mold unusable when title not taken. Chapter 98 (Lost
 
 ## Full text
 
-98.485 Duty to make mold unusable when title not taken. If a molder does not choose to exercise the rights provided under ORS 87.870 to 87.876 or 98.475, the molder shall render the mold unusable as a mold and destroy or otherwise dispose of the mold. [1981 c.333 §4; 2001 c.863 §5] 
+98.485 Duty to make mold unusable when title not taken. If a molder does not choose to exercise the rights provided under ORS 87.870 to 87.876 or 98.475, the molder shall render the mold unusable as a mold and destroy or otherwise dispose of the mold. [1981 c.333 §4; 2001 c.863 §5]
 
 ## Provenance & change history
 

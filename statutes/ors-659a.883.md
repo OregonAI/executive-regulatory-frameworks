@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 659A.883 — Contractual shortening of statute of limitations prohibited. Ch
 
 ## Full text
 
-659A.883 Contractual shortening of statute of limitations prohibited. It is an unlawful employment practice for an employer to enter into an agreement with a former, current or prospective employee that has the effect of shortening a statute of limitations with respect to a violation over which the Bureau of Labor and Industries has enforcement authority. [2025 c.379 §2] 
+659A.883 Contractual shortening of statute of limitations prohibited. It is an unlawful employment practice for an employer to enter into an agreement with a former, current or prospective employee that has the effect of shortening a statute of limitations with respect to a violation over which the Bureau of Labor and Industries has enforcement authority. [2025 c.379 §2]
 
 ## Provenance & change history
 

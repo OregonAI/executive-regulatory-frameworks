@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 287A.472 — Interest on municipal warrants not paid on presentation. Chapte
 
 ## Full text
 
-287A.472 Interest on municipal warrants not paid on presentation. All warrants for payment of money issued by cities and other municipalities that are not paid upon presentation and so indorsed shall draw interest at the legal rate after such indorsements but municipalities may by proper resolution fix the rate at less than the legal rate and may make such interest payable semiannually. [Formerly 287.452] 
+287A.472 Interest on municipal warrants not paid on presentation. All warrants for payment of money issued by cities and other municipalities that are not paid upon presentation and so indorsed shall draw interest at the legal rate after such indorsements but municipalities may by proper resolution fix the rate at less than the legal rate and may make such interest payable semiannually. [Formerly 287.452]
 
 ## Provenance & change history
 

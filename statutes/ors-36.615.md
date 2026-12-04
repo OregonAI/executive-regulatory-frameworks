@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 36.615 — Application for judicial relief; fees. Chapter 36 (Mediation and 
 
 ## Full text
 
-36.615 Application for judicial relief; fees.
+36.615 Application for judicial relief; fees. (1) Except as otherwise provided in ORS 36.730, an application for judicial relief under ORS 36.600 to 36.740 must be made by petition to the court. The petitioner and the respondent must pay the filing fees established under ORS 21.135.
 
-(1) Except as otherwise provided in ORS 36.730, an application for judicial relief under ORS 36.600 to 36.740 must be made by petition to the court. The petitioner and the respondent must pay the filing fees established under ORS 21.135.
+(2) Unless a civil action involving the agreement to arbitrate is pending, notice of a first petition to the court under ORS 36.600 to 36.740 must be served in the manner provided by ORCP 7 D. Otherwise, notice of the petition must be given in the manner provided by ORCP 9. [2003 c.598 §5; 2003 c.737 §§40a,40c; 2005 c.702 §§45,46,47; 2007 c.860 §6; 2010 c.107 §§40,41; 2011 c.595 §44]
 
-(2) Unless a civil action involving the agreement to arbitrate is pending, notice of a first petition to the court under ORS 36.600 to 36.740 must be served in the manner provided by ORCP 7 D. Otherwise, notice of the petition must be given in the manner provided by ORCP 9. [2003 c.598 §5; 2003 c.737 §§40a,40c; 2005 c.702 §§45,46,47; 2007 c.860 §6; 2010 c.107 §§40,41; 2011 c.595 §44] Note: See note under 36.600. 
+Note: See note under 36.600.
 
 ## Provenance & change history
 

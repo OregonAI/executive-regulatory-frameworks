@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 74.5040 — Privilege of presenting bank to deal with goods; security intere
 
 ## Full text
 
-74.5040 Privilege of presenting bank to deal with goods; security interest for expenses.
+74.5040 Privilege of presenting bank to deal with goods; security interest for expenses. (1) A presenting bank that, following the dishonor of a documentary draft, has seasonably requested instructions but does not receive them within a reasonable time may store, sell, or otherwise deal with the goods in any reasonable manner.
 
-(1) A presenting bank that, following the dishonor of a documentary draft, has seasonably requested instructions but does not receive them within a reasonable time may store, sell, or otherwise deal with the goods in any reasonable manner.
-
-(2) For its reasonable expenses incurred by action under subsection
-
-(1) of this section the presenting bank has a lien upon the goods or their proceeds, which may be foreclosed in the same manner as an unpaid seller’s lien. [1961 c.726 §74.5040; 1993 c.545 §113] 
+(2) For its reasonable expenses incurred by action under subsection (1) of this section the presenting bank has a lien upon the goods or their proceeds, which may be foreclosed in the same manner as an unpaid seller’s lien. [1961 c.726 §74.5040; 1993 c.545 §113]
 
 ## Provenance & change history
 

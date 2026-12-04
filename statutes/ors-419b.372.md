@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,11 @@ ORS 419B.372 — Guardianship as incident of custody. Chapter 419B (Chapter 419B
 
 ## Full text
 
-419B.372 Guardianship as incident of custody.
-
-(1) When the court grants legal custody to the Department of Human Services, it may also grant guardianship of the ward to the department, to remain in effect solely while the ward remains in the legal custody of the department.
+419B.372 Guardianship as incident of custody. (1) When the court grants legal custody to the Department of Human Services, it may also grant guardianship of the ward to the department, to remain in effect solely while the ward remains in the legal custody of the department.
 
 (2) When the court grants legal custody to a private institution or agency or to a suitable person or entity, the court may grant guardianship of the ward to the private institution or agency to which the ward is committed or to the suitable person or entity if it appears necessary to do so in the interests of the ward.
 
-(3) Unless guardianship is granted as provided in subsection
-
-(1) or
-
-(2) of this section, the court as an incident of its wardship has the duties and authority of the guardian as provided in ORS 419B.376 and 419B.379. [Formerly 419B.370] 
+(3) Unless guardianship is granted as provided in subsection (1) or (2) of this section, the court as an incident of its wardship has the duties and authority of the guardian as provided in ORS 419B.376 and 419B.379. [Formerly 419B.370]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 36.735 — Uniformity of application and construction. Chapter 36 (Mediation
 
 ## Full text
 
-36.735 Uniformity of application and construction. In applying and construing ORS 36.600 to 36.740, consideration must be given to the need to promote uniformity of the law with respect to its subject matter among states that enact it. [2003 c.598 §29] Note: See note under 36.600. 
+36.735 Uniformity of application and construction. In applying and construing ORS 36.600 to 36.740, consideration must be given to the need to promote uniformity of the law with respect to its subject matter among states that enact it. [2003 c.598 §29]
+
+Note: See note under 36.600.
 
 ## Provenance & change history
 

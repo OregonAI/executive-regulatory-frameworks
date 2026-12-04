@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 41.560 — Grant or assignment of trust. Chapter 41 (Evidence Generally), 20
 
 ## Full text
 
-41.560 Grant or assignment of trust. Every grant or assignment of any existing trust in lands, tenements, hereditaments, goods or things in action is void, unless it is in writing and subscribed by the party making it or by the lawfully authorized agent of the party. 
+41.560 Grant or assignment of trust. Every grant or assignment of any existing trust in lands, tenements, hereditaments, goods or things in action is void, unless it is in writing and subscribed by the party making it or by the lawfully authorized agent of the party.
 
 ## Provenance & change history
 

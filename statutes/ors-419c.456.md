@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419C.456 — Detention after escape. Chapter 419C (Chapter 419C), 2025 Editi
 
 ## Full text
 
-419C.456 Detention after escape. Pursuant to a hearing, the juvenile court may order an adjudicated youth 12 years of age or older placed in a detention facility for a specific period of time not to exceed eight days, in addition to time already spent in the facility, when the adjudicated youth has been found to be within the jurisdiction of the juvenile court by reason of having escaped from a detention facility, after having been placed in the facility pursuant to the filing of a petition alleging that the youth has committed an act which would be a crime if committed by an adult or the offense described in ORS 419C.159. [1993 c.33 §232; 2003 c.396 §112; 2021 c.489 §74] 
+419C.456 Detention after escape. Pursuant to a hearing, the juvenile court may order an adjudicated youth 12 years of age or older placed in a detention facility for a specific period of time not to exceed eight days, in addition to time already spent in the facility, when the adjudicated youth has been found to be within the jurisdiction of the juvenile court by reason of having escaped from a detention facility, after having been placed in the facility pursuant to the filing of a petition alleging that the youth has committed an act which would be a crime if committed by an adult or the offense described in ORS 419C.159. [1993 c.33 §232; 2003 c.396 §112; 2021 c.489 §74]
 
 ## Provenance & change history
 

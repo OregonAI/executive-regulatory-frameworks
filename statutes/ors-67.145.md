@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 67.145 — Distributions in kind. Chapter 67 (Partnerships; Limited Liabilit
 
 ## Full text
 
-67.145 Distributions in kind. A partner has no right to receive, and may not be required to accept, a distribution in kind. [1997 c.775 §18] 
+67.145 Distributions in kind. A partner has no right to receive, and may not be required to accept, a distribution in kind. [1997 c.775 §18]
 
 ## Provenance & change history
 

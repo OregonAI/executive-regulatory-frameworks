@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,33 @@ ORS 181A.010 — Definitions for ORS 181A.010 to 181A.350. Chapter 181A (State P
 
 181A.010 Definitions for ORS 181A.010 to 181A.350. As used in ORS 181A.010 to 181A.350, unless the context requires otherwise:
 
-(1) “Criminal justice agency” means: (a) The Governor; (b) Courts of criminal jurisdiction; (c) The Attorney General; (d) District attorneys, city attorneys with criminal prosecutorial functions, attorney employees of the Oregon Public Defense Commission and nonprofit public defender organizations established under contract with the commission; (e) Law enforcement agencies; (f) The Department of Corrections; (g) The Oregon Youth Authority; (h) The State Board of Parole and Post-Prison Supervision; (i) The Department of Public Safety Standards and Training; (j) The enforcement division of the Oregon Liquor and Cannabis Commission in performing duties related to investigating and enforcing the criminal laws of this state that the commission is charged to enforce; (k) Civilian or community oversight boards, agencies or review bodies designated by a municipality or a law enforcement agency in performing duties related to investigating allegations of officer misconduct or reviewing police policies and practices; (L) Regional information systems that share programs to track, identify and remove cross-jurisdictional criminal and terrorist conspiracies; and (m) Any other state or local agency with law enforcement authority.
+(1) “Criminal justice agency” means:
+
+(a) The Governor;
+
+(b) Courts of criminal jurisdiction;
+
+(c) The Attorney General;
+
+(d) District attorneys, city attorneys with criminal prosecutorial functions, attorney employees of the Oregon Public Defense Commission and nonprofit public defender organizations established under contract with the commission;
+
+(e) Law enforcement agencies;
+
+(f) The Department of Corrections;
+
+(g) The Oregon Youth Authority;
+
+(h) The State Board of Parole and Post-Prison Supervision;
+
+(i) The Department of Public Safety Standards and Training;
+
+(j) The enforcement division of the Oregon Liquor and Cannabis Commission in performing duties related to investigating and enforcing the criminal laws of this state that the commission is charged to enforce;
+
+(k) Civilian or community oversight boards, agencies or review bodies designated by a municipality or a law enforcement agency in performing duties related to investigating allegations of officer misconduct or reviewing police policies and practices;
+
+(L) Regional information systems that share programs to track, identify and remove cross-jurisdictional criminal and terrorist conspiracies; and
+
+(m) Any other state or local agency with law enforcement authority.
 
 (2) “Criminal offender information” includes records and related data as to physical description and vital statistics, fingerprints received and compiled for purposes of identifying criminal offenders and alleged offenders, records of arrests and the nature and disposition of criminal charges, including sentencing, confinement, parole and release.
 
@@ -68,11 +94,19 @@ ORS 181A.010 — Definitions for ORS 181A.010 to 181A.350. Chapter 181A (State P
 
 (6) “Disposition report” means a form or process prescribed or furnished by the department, containing a description of the ultimate action taken subsequent to an arrest.
 
-(7) “Law enforcement agency” means: (a) County sheriffs, municipal police departments, police departments established by a university under ORS 352.121 or 353.125 and state police; (b) Other police officers of this state or another state, including humane special agents as defined in ORS 181A.345; (c) A tribal government as defined in ORS 181A.940 that employs authorized tribal police officers as defined in ORS 181A.940; and (d) Law enforcement agencies of the federal government.
+(7) “Law enforcement agency” means:
+
+(a) County sheriffs, municipal police departments, police departments established by a university under ORS 352.121 or 353.125 and state police;
+
+(b) Other police officers of this state or another state, including humane special agents as defined in ORS 181A.345;
+
+(c) A tribal government as defined in ORS 181A.940 that employs authorized tribal police officers as defined in ORS 181A.940; and
+
+(d) Law enforcement agencies of the federal government.
 
 (8) “State police” means the sworn members of the state police force appointed under ORS 181A.050.
 
-(9) “Superintendent” means the Superintendent of State Police appointed under ORS 181A.030. [Formerly 181.010; 2021 c.351 §7; 2021 c.481 §1; 2023 c.281 §46] 
+(9) “Superintendent” means the Superintendent of State Police appointed under ORS 181A.030. [Formerly 181.010; 2021 c.351 §7; 2021 c.481 §1; 2023 c.281 §46]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 197A.208 — Disqualification of farm use assessment upon sale for land zone
 
 ## Full text
 
-197A.208 Disqualification of farm use assessment upon sale for land zoned for urban services.
+197A.208 Disqualification of farm use assessment upon sale for land zoned for urban services. (1) Upon the sale of a lot or parcel located inside an urban growth boundary that is assessed at its value for farm use under ORS 308A.050 to 308A.128, the lot or parcel shall be disqualified for farm use assessment if:
 
-(1) Upon the sale of a lot or parcel located inside an urban growth boundary that is assessed at its value for farm use under ORS 308A.050 to 308A.128, the lot or parcel shall be disqualified for farm use assessment if: (a) The lot or parcel is in an area identified for urban services under ORS 197A.207; and (b) The urban services are available by ordinance for urbanization.
+(a) The lot or parcel is in an area identified for urban services under ORS 197A.207; and
 
-(2) Disqualification under subsection
+(b) The urban services are available by ordinance for urbanization.
 
-(1) of this section shall not apply to the sale of a lot or parcel to the owner’s spouse, parent, stepparent, grandparent, sister, brother, daughter, son, stepchild or grandchild, or sale to a lessee of the owner if the lessee is conducting farm use as defined in ORS 215.203 on the lot or parcel at the time of sale. [Formerly 197.756] 
+(2) Disqualification under subsection (1) of this section shall not apply to the sale of a lot or parcel to the owner’s spouse, parent, stepparent, grandparent, sister, brother, daughter, son, stepchild or grandchild, or sale to a lessee of the owner if the lessee is conducting farm use as defined in ORS 215.203 on the lot or parcel at the time of sale. [Formerly 197.756]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,9 +50,21 @@ ORS 181A.500 — Lapse of certification; reapplication for certification; rules;
 
 ## Full text
 
-181A.500 Lapse of certification; reapplication for certification; rules; fees. (1)(a) The certification of any police officer who does not serve as a police officer, or any certified reserve officer who is not utilized as a certified reserve officer, for any period of time in excess of three consecutive months is lapsed. Upon reemployment as a police officer, or recommencing service as a reserve officer, the person whose certification has lapsed may apply for certification in the manner provided in ORS 181A.355 to 181A.689. (b) Notwithstanding paragraph (a) of this subsection, the certification of a police officer or certified reserve officer does not lapse if the officer: (A) Is on leave from a law enforcement unit; or (B) Is an honorably retired police officer who meets the requirements established by the Department of Public Safety Standards and Training under paragraph (c) of this subsection for maintaining certification. (c) The department, in consultation with the Board on Public Safety Standards and Training, may adopt rules establishing: (A) A program of continuing training for honorably retired police officers that would enable a police officer whose certification would otherwise lapse under paragraph (a) of this subsection to maintain certification for as long as the police officer meets the training requirements; and (B) A fee to be paid by honorably retired police officers to maintain certification under this subsection. The fee may not exceed the costs incurred by the department and board in administering the training program.
+181A.500 Lapse of certification; reapplication for certification; rules; fees. (1)(a) The certification of any police officer who does not serve as a police officer, or any certified reserve officer who is not utilized as a certified reserve officer, for any period of time in excess of three consecutive months is lapsed. Upon reemployment as a police officer, or recommencing service as a reserve officer, the person whose certification has lapsed may apply for certification in the manner provided in ORS 181A.355 to 181A.689.
 
-(2) The certification of any fire service professional, telecommunicator or emergency medical dispatcher who is not utilized as a fire service professional, telecommunicator or emergency medical dispatcher for any period of time in excess of 12 consecutive months, unless the fire service professional, telecommunicator or emergency medical dispatcher is on leave from a public or private safety agency, is lapsed. Upon reemployment as a fire service professional, telecommunicator or emergency medical dispatcher, the person whose certification has lapsed may apply for certification in the manner provided in ORS 181A.355 to 181A.689. [Formerly 181.667] 
+(b) Notwithstanding paragraph (a) of this subsection, the certification of a police officer or certified reserve officer does not lapse if the officer:
+
+(A) Is on leave from a law enforcement unit; or
+
+(B) Is an honorably retired police officer who meets the requirements established by the Department of Public Safety Standards and Training under paragraph (c) of this subsection for maintaining certification.
+
+(c) The department, in consultation with the Board on Public Safety Standards and Training, may adopt rules establishing:
+
+(A) A program of continuing training for honorably retired police officers that would enable a police officer whose certification would otherwise lapse under paragraph (a) of this subsection to maintain certification for as long as the police officer meets the training requirements; and
+
+(B) A fee to be paid by honorably retired police officers to maintain certification under this subsection. The fee may not exceed the costs incurred by the department and board in administering the training program.
+
+(2) The certification of any fire service professional, telecommunicator or emergency medical dispatcher who is not utilized as a fire service professional, telecommunicator or emergency medical dispatcher for any period of time in excess of 12 consecutive months, unless the fire service professional, telecommunicator or emergency medical dispatcher is on leave from a public or private safety agency, is lapsed. Upon reemployment as a fire service professional, telecommunicator or emergency medical dispatcher, the person whose certification has lapsed may apply for certification in the manner provided in ORS 181A.355 to 181A.689. [Formerly 181.667]
 
 ## Provenance & change history
 

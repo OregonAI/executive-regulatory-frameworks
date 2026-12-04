@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,7 +51,9 @@ ORS 659A.233 — Discrimination for reporting certain violations or testifying a
 
 ## Full text
 
-659A.233 Discrimination for reporting certain violations or testifying at unemployment compensation hearing prohibited. It is an unlawful employment practice for an employer to discharge, demote, suspend or in any manner discriminate or retaliate against an employee with regard to promotion, compensation or other terms, conditions or privileges of employment for the reason that the employee has in good faith reported possible violations of ORS chapter 441 or of ORS 443.400 to 443.455 or has testified in good faith at an unemployment compensation hearing or other hearing conducted pursuant to ORS chapter 657. [Formerly 659.035] (Legislative Testimony) 
+659A.233 Discrimination for reporting certain violations or testifying at unemployment compensation hearing prohibited. It is an unlawful employment practice for an employer to discharge, demote, suspend or in any manner discriminate or retaliate against an employee with regard to promotion, compensation or other terms, conditions or privileges of employment for the reason that the employee has in good faith reported possible violations of ORS chapter 441 or of ORS 443.400 to 443.455 or has testified in good faith at an unemployment compensation hearing or other hearing conducted pursuant to ORS chapter 657. [Formerly 659.035]
+
+(Legislative Testimony)
 
 ## Provenance & change history
 

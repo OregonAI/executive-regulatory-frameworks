@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 60.571 — Duty to demand payment. Chapter 60 (Private Corporations), 2025 E
 
 ## Full text
 
-60.571 Duty to demand payment.
+60.571 Duty to demand payment. (1) A shareholder sent a dissenters’ notice described in ORS 60.567 must demand payment, certify whether the shareholder acquired beneficial ownership of the shares before the date required to be set forth in the dissenters’ notice pursuant to ORS 60.567 (2)(c), and deposit the shareholder’s certificates in accordance with the terms of the notice.
 
-(1) A shareholder sent a dissenters’ notice described in ORS 60.567 must demand payment, certify whether the shareholder acquired beneficial ownership of the shares before the date required to be set forth in the dissenters’ notice pursuant to ORS 60.567 (2)(c), and deposit the shareholder’s certificates in accordance with the terms of the notice.
+(2) The shareholder who demands payment and deposits the shareholder’s shares under subsection (1) of this section retains all other rights of a shareholder until these rights are canceled or modified by the taking of the proposed corporate action.
 
-(2) The shareholder who demands payment and deposits the shareholder’s shares under subsection
-
-(1) of this section retains all other rights of a shareholder until these rights are canceled or modified by the taking of the proposed corporate action.
-
-(3) A shareholder who does not demand payment or deposit the shareholder’s share certificates where required, each by the date set in the dissenters’ notice, is not entitled to payment for the shareholder’s shares under this chapter. [1987 c.52 §130] 
+(3) A shareholder who does not demand payment or deposit the shareholder’s share certificates where required, each by the date set in the dissenters’ notice, is not entitled to payment for the shareholder’s shares under this chapter. [1987 c.52 §130]
 
 ## Provenance & change history
 

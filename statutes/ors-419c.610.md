@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 419C.610 — Authority to modify or set aside orders. Chapter 419C (Chapter 
 
 ## Full text
 
-419C.610 Authority to modify or set aside orders.
+419C.610 Authority to modify or set aside orders. (1) Except as provided in ORS 419C.613, 419C.615 and 419C.616, the court may modify or set aside any order made by it upon such notice and with such hearing as the court may direct.
 
-(1) Except as provided in ORS 419C.613, 419C.615 and 419C.616, the court may modify or set aside any order made by it upon such notice and with such hearing as the court may direct.
-
-(2) When the court modifies or sets aside an order of jurisdiction based on a petition alleging that an adjudicated youth has committed an act that would constitute a sex crime, as defined in ORS 163A.005, if committed by an adult, the court shall make written findings stating the reason for modifying or setting aside the order. [1993 c.33 §261; 2001 c.803 §1; 2021 c.489 §103] 
+(2) When the court modifies or sets aside an order of jurisdiction based on a petition alleging that an adjudicated youth has committed an act that would constitute a sex crime, as defined in ORS 163A.005, if committed by an adult, the court shall make written findings stating the reason for modifying or setting aside the order. [1993 c.33 §261; 2001 c.803 §1; 2021 c.489 §103]
 
 ## Provenance & change history
 

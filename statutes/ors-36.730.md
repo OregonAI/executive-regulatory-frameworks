@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,23 @@ ORS 36.730 — Appeals. Chapter 36 (Mediation and Arbitration), 2025 Edition.
 
 ## Full text
 
-36.730 Appeals.
+36.730 Appeals. (1) An appeal may be taken from:
 
-(1) An appeal may be taken from: (a) An order denying a petition to compel arbitration. (b) An order granting a petition to stay arbitration. (c) A judgment entered pursuant to ORS 36.600 to 36.740, including but not limited to a judgment: (A) Confirming or denying confirmation of an award. (B) Modifying or correcting an award. (C) Vacating an award without directing a rehearing.
+(a) An order denying a petition to compel arbitration.
 
-(2) An appeal under this section must be taken as provided in ORS chapter 19. [2003 c.598 §28] Note: See note under 36.600. 
+(b) An order granting a petition to stay arbitration.
+
+(c) A judgment entered pursuant to ORS 36.600 to 36.740, including but not limited to a judgment:
+
+(A) Confirming or denying confirmation of an award.
+
+(B) Modifying or correcting an award.
+
+(C) Vacating an award without directing a rehearing.
+
+(2) An appeal under this section must be taken as provided in ORS chapter 19. [2003 c.598 §28]
+
+Note: See note under 36.600.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 646A.542 — Requirement to document compliance. Chapter 646A (Chapter 646A)
 
 ## Full text
 
-646A.542 Requirement to document compliance. Within 90 days after receiving a request from a city, county or special district that provides wastewater service, a covered entity shall submit to the city, county or special district business information and documentation that is not confidential and that demonstrates compliance with ORS 646A.540. The information must be written and organized for ease of comprehension. [2021 c.181 §2] 
+646A.542 Requirement to document compliance. Within 90 days after receiving a request from a city, county or special district that provides wastewater service, a covered entity shall submit to the city, county or special district business information and documentation that is not confidential and that demonstrates compliance with ORS 646A.540. The information must be written and organized for ease of comprehension. [2021 c.181 §2]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -66,21 +66,35 @@ ORS 420A.125 — Adjudicated youths; intake assessments; reformation plan; place
 
 ## Full text
 
-420A.125 Adjudicated youths; intake assessments; reformation plan; placement.
-
-(1) The Oregon Youth Authority shall conduct, or cause to be conducted, intake assessments when adjudicated youths and other persons are initially placed in a youth correction facility.
+420A.125 Adjudicated youths; intake assessments; reformation plan; placement. (1) The Oregon Youth Authority shall conduct, or cause to be conducted, intake assessments when adjudicated youths and other persons are initially placed in a youth correction facility.
 
 (2) At the time of the intake assessment, the youth authority shall provide the person with a copy of the rules of conduct for adjudicated youths and other persons in custody in youth correction facilities. The youth authority shall also provide an adjudicated youth with information concerning the process for transferring from one level of custody to another.
 
-(3) An intake assessment shall include the following for each person: (a) A physical health evaluation; (b) If appropriate, a psychiatric evaluation; (c) A psychological evaluation if a psychological evaluation of the person has not been done in the six months prior to the person’s commitment to the youth correction facility; (d) A drug and alcohol abuse evaluation; (e) If appropriate, a sex offender evaluation; and (f) If appropriate, a vocational evaluation.
+(3) An intake assessment shall include the following for each person:
+
+(a) A physical health evaluation;
+
+(b) If appropriate, a psychiatric evaluation;
+
+(c) A psychological evaluation if a psychological evaluation of the person has not been done in the six months prior to the person’s commitment to the youth correction facility;
+
+(d) A drug and alcohol abuse evaluation;
+
+(e) If appropriate, a sex offender evaluation; and
+
+(f) If appropriate, a vocational evaluation.
 
 (4) For an adjudicated youth, the intake assessment must also include an educational evaluation to be provided by the Department of Education. The educational evaluation must include evaluations for special education as required by the Individuals with Disabilities Education Act, 20 U.S.C. 1400 et seq.
 
-(5) Following assessment of an adjudicated youth, the Director of the Oregon Youth Authority shall prepare, or cause to be prepared, a reformation plan for the adjudicated youth and make the initial placement of the adjudicated youth based upon the plan. The director shall base the placement on: (a) The evaluations required by subsections
+(5) Following assessment of an adjudicated youth, the Director of the Oregon Youth Authority shall prepare, or cause to be prepared, a reformation plan for the adjudicated youth and make the initial placement of the adjudicated youth based upon the plan. The director shall base the placement on:
 
-(3) and
+(a) The evaluations required by subsections (3) and (4) of this section;
 
-(4) of this section; (b) The severity of the conduct engaged in by the adjudicated youth; (c) The juvenile record of the adjudicated youth; and (d) The conduct of the adjudicated youth during assessment. [1995 c.422 §20; 1999 c.369 §1; 2021 c.489 §150] 
+(b) The severity of the conduct engaged in by the adjudicated youth;
+
+(c) The juvenile record of the adjudicated youth; and
+
+(d) The conduct of the adjudicated youth during assessment. [1995 c.422 §20; 1999 c.369 §1; 2021 c.489 §150]
 
 ## Provenance & change history
 

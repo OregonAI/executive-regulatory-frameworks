@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,33 @@ ORS 73.0302 — Holder in due course. Chapter 73 (Negotiable Instruments), 2025 
 
 ## Full text
 
-73.0302 Holder in due course.
+73.0302 Holder in due course. (1) Subject to ORS 73.0106 (3) and (4), “holder in due course” means the holder of an instrument if:
 
-(1) Subject to ORS 73.0106
+(a) The instrument when issued or negotiated to the holder does not bear such apparent evidence of forgery or alteration or is not otherwise so irregular or incomplete as to call into question its authenticity; and
 
-(3) and (4), “holder in due course” means the holder of an instrument if: (a) The instrument when issued or negotiated to the holder does not bear such apparent evidence of forgery or alteration or is not otherwise so irregular or incomplete as to call into question its authenticity; and (b) The holder took the instrument: (A) For value; (B) In good faith; (C) Without notice that the instrument is overdue or has been dishonored or that there is an uncured default with respect to payment of another instrument issued as part of the same series; (D) Without notice that the instrument contains an unauthorized signature or has been altered; (E) Without notice of any claim to the instrument described in ORS 73.0306; and (F) Without notice that any party has a defense or claim in recoupment described in ORS 73.0305.
+(b) The holder took the instrument:
 
-(2) Notice of discharge of a party, other than discharge in an insolvency proceeding, is not notice of a defense under subsection
+(A) For value;
 
-(1) of this section, but discharge is effective against a person who became a holder in due course with notice of the discharge. Public filing or recording of a document does not of itself constitute notice of a defense, claim in recoupment or claim to the instrument.
+(B) In good faith;
 
-(3) Except to the extent a transferor or predecessor in interest has rights as a holder in due course, a person does not acquire rights of a holder in due course of an instrument taken: (a) By legal process or by purchase in an execution, bankruptcy or creditor’s sale or similar proceeding; (b) By purchase as part of a bulk transaction not in ordinary course of business of the transferor; or (c) As the successor in interest to an estate or other organization.
+(C) Without notice that the instrument is overdue or has been dishonored or that there is an uncured default with respect to payment of another instrument issued as part of the same series;
+
+(D) Without notice that the instrument contains an unauthorized signature or has been altered;
+
+(E) Without notice of any claim to the instrument described in ORS 73.0306; and
+
+(F) Without notice that any party has a defense or claim in recoupment described in ORS 73.0305.
+
+(2) Notice of discharge of a party, other than discharge in an insolvency proceeding, is not notice of a defense under subsection (1) of this section, but discharge is effective against a person who became a holder in due course with notice of the discharge. Public filing or recording of a document does not of itself constitute notice of a defense, claim in recoupment or claim to the instrument.
+
+(3) Except to the extent a transferor or predecessor in interest has rights as a holder in due course, a person does not acquire rights of a holder in due course of an instrument taken:
+
+(a) By legal process or by purchase in an execution, bankruptcy or creditor’s sale or similar proceeding;
+
+(b) By purchase as part of a bulk transaction not in ordinary course of business of the transferor; or
+
+(c) As the successor in interest to an estate or other organization.
 
 (4) If, under ORS 73.0303 (1)(a), the promise of performance that is the consideration for an instrument has been partially performed, the holder may assert rights as a holder in due course of the instrument only to the fraction of the amount payable under the instrument equal to the value of the partial performance divided by the value of the promised performance.
 
@@ -66,7 +82,7 @@ ORS 73.0302 — Holder in due course. Chapter 73 (Negotiable Instruments), 2025 
 
 (6) To be effective, notice must be received at a time and in a manner that gives a reasonable opportunity to act on it.
 
-(7) This section is subject to any law limiting status as a holder in due course in particular classes of transactions. [1993 c.545 §31] 
+(7) This section is subject to any law limiting status as a holder in due course in particular classes of transactions. [1993 c.545 §31]
 
 ## Provenance & change history
 

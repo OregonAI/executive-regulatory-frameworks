@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,23 @@ ORS 60.454 — Amendment pursuant to reorganization. Chapter 60 (Private Corpora
 
 ## Full text
 
-60.454 Amendment pursuant to reorganization.
+60.454 Amendment pursuant to reorganization. (1) A corporation’s articles of incorporation may be amended without action by the board of directors or shareholders to carry out a plan of reorganization ordered or decreed by a court of competent jurisdiction under federal statute if the articles of incorporation after amendment contain only provisions required or permitted by ORS 60.047.
 
-(1) A corporation’s articles of incorporation may be amended without action by the board of directors or shareholders to carry out a plan of reorganization ordered or decreed by a court of competent jurisdiction under federal statute if the articles of incorporation after amendment contain only provisions required or permitted by ORS 60.047.
+(2) The individual or individuals designated by the court shall deliver to the office for filing articles of amendment setting forth:
 
-(2) The individual or individuals designated by the court shall deliver to the office for filing articles of amendment setting forth: (a) The name of the corporation; (b) The text of each amendment approved by the court; (c) The date of the court’s order or decree approving the articles of amendment; (d) The title of the reorganization proceeding in which the order or decree was entered; and (e) A statement that the court had jurisdiction of the proceeding under federal statute.
+(a) The name of the corporation;
+
+(b) The text of each amendment approved by the court;
+
+(c) The date of the court’s order or decree approving the articles of amendment;
+
+(d) The title of the reorganization proceeding in which the order or decree was entered; and
+
+(e) A statement that the court had jurisdiction of the proceeding under federal statute.
 
 (3) Shareholders of a corporation undergoing reorganization do not have dissenters’ rights except as and to the extent provided in the reorganization plan.
 
-(4) This section does not apply after entry of a final decree in the reorganization proceeding even though the court retains jurisdiction of the proceeding for limited purposes unrelated to consummation of the reorganization plan. [1987 c.52 §110] 
+(4) This section does not apply after entry of a final decree in the reorganization proceeding even though the court retains jurisdiction of the proceeding for limited purposes unrelated to consummation of the reorganization plan. [1987 c.52 §110]
 
 ## Provenance & change history
 

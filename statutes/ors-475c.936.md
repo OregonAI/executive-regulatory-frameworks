@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475C.936 — Staff support for commission. Chapter 475C (Chapter 475C), 2025
 
 ## Full text
 
-475C.936 Staff support for commission. The Oregon Health Authority shall provide staff support to the Oregon Cannabis Commission and shall perform other services as necessary for the effective operation of the commission. [Formerly 475B.958] 
+475C.936 Staff support for commission. The Oregon Health Authority shall provide staff support to the Oregon Cannabis Commission and shall perform other services as necessary for the effective operation of the commission. [Formerly 475B.958]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,11 +49,47 @@ ORS 431A.105 — Emergency Medical Services for Children Program; duties of Oreg
 
 ## Full text
 
-431A.105 Emergency Medical Services for Children Program; duties of Oregon Health Authority.
+431A.105 Emergency Medical Services for Children Program; duties of Oregon Health Authority. (1) Subject to available funding from gifts, grants or donations, the Emergency Medical Services for Children Program is established in the Oregon Health Authority. The Emergency Medical Services for Children Program shall operate in cooperation with the Emergency Medical Services and Trauma Systems Program to promote the delivery of emergency medical and trauma services to the children of Oregon.
 
-(1) Subject to available funding from gifts, grants or donations, the Emergency Medical Services for Children Program is established in the Oregon Health Authority. The Emergency Medical Services for Children Program shall operate in cooperation with the Emergency Medical Services and Trauma Systems Program to promote the delivery of emergency medical and trauma services to the children of Oregon.
+(2) The Oregon Health Authority shall:
 
-(2) The Oregon Health Authority shall: (a) Employ or contract with professional, technical, research and clerical staff as required to implement this section. (b) Provide technical assistance to the State Trauma Advisory Board on the integration of an emergency medical services for children program into the statewide emergency medical services and trauma system. (c) Provide advice and technical assistance to area trauma advisory boards on the integration of an emergency medical services for children program into area trauma system plans. (d) Establish an Emergency Medical Services for Children Advisory Committee. (e) Establish guidelines for: (A) The approval of emergency and critical care medical service facilities for pediatric care, and for the designation of specialized regional pediatric critical care centers and pediatric trauma care centers. (B) Referring children to appropriate emergency or critical care medical facilities. (C) Necessary prehospital and other pediatric emergency and critical care medical service equipment. (D) Developing a coordinated system that will allow children to receive appropriate initial stabilization and treatment with timely provision of, or referral to, the appropriate level of care, including critical care, trauma care or pediatric subspecialty care. (E) Protocols for prehospital and hospital facilities encompassing all levels of pediatric emergency services, pediatric critical care and pediatric trauma care. (F) Rehabilitation services for critically ill or injured children. (G) An interfacility transfer system for critically ill or injured children. (H) Initial and continuing professional education programs for emergency medical services personnel, including training in the emergency care of infants and children. (I) A public education program concerning the Emergency Medical Services for Children Program including information on emergency access telephone numbers. (J) The collection and analysis of statewide pediatric emergency and critical care medical services data from emergency and critical care medical service facilities for the purpose of quality improvement by such facilities, subject to relevant confidentiality requirements. (K) The establishment of cooperative interstate relationships to facilitate the provision of appropriate care for pediatric patients who must cross state borders to receive emergency and critical care services. (L) Coordination and cooperation between the Emergency Medical Services for Children Program and other public and private organizations interested or involved in emergency and critical care for children. [Formerly 431.671] Note: 431A.105 is repealed January 1, 2027. See sections 43 and 44, chapter 32, Oregon Laws 2024. HEMOGLOBINOPATHIES AND HEMATOLOGISTS 
+(a) Employ or contract with professional, technical, research and clerical staff as required to implement this section.
+
+(b) Provide technical assistance to the State Trauma Advisory Board on the integration of an emergency medical services for children program into the statewide emergency medical services and trauma system.
+
+(c) Provide advice and technical assistance to area trauma advisory boards on the integration of an emergency medical services for children program into area trauma system plans.
+
+(d) Establish an Emergency Medical Services for Children Advisory Committee.
+
+(e) Establish guidelines for:
+
+(A) The approval of emergency and critical care medical service facilities for pediatric care, and for the designation of specialized regional pediatric critical care centers and pediatric trauma care centers.
+
+(B) Referring children to appropriate emergency or critical care medical facilities.
+
+(C) Necessary prehospital and other pediatric emergency and critical care medical service equipment.
+
+(D) Developing a coordinated system that will allow children to receive appropriate initial stabilization and treatment with timely provision of, or referral to, the appropriate level of care, including critical care, trauma care or pediatric subspecialty care.
+
+(E) Protocols for prehospital and hospital facilities encompassing all levels of pediatric emergency services, pediatric critical care and pediatric trauma care.
+
+(F) Rehabilitation services for critically ill or injured children.
+
+(G) An interfacility transfer system for critically ill or injured children.
+
+(H) Initial and continuing professional education programs for emergency medical services personnel, including training in the emergency care of infants and children.
+
+(I) A public education program concerning the Emergency Medical Services for Children Program including information on emergency access telephone numbers.
+
+(J) The collection and analysis of statewide pediatric emergency and critical care medical services data from emergency and critical care medical service facilities for the purpose of quality improvement by such facilities, subject to relevant confidentiality requirements.
+
+(K) The establishment of cooperative interstate relationships to facilitate the provision of appropriate care for pediatric patients who must cross state borders to receive emergency and critical care services.
+
+(L) Coordination and cooperation between the Emergency Medical Services for Children Program and other public and private organizations interested or involved in emergency and critical care for children. [Formerly 431.671]
+
+Note: 431A.105 is repealed January 1, 2027. See sections 43 and 44, chapter 32, Oregon Laws 2024.
+
+HEMOGLOBINOPATHIES AND HEMATOLOGISTS
 
 ## Provenance & change history
 

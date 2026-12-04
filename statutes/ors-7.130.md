@@ -23,7 +23,7 @@ enacted: 1971
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 7.130 — Search and examination of records and files; certified copies. Cha
 
 ## Full text
 
-7.130 Search and examination of records and files; certified copies. Whenever requested, the clerk or court administrator shall furnish to any person a certified copy of any portion of the records or files in the custody of the clerk or court administrator. No person other than the clerk or court administrator or a representative designated by the clerk or court administrator is entitled to make such copy, or to have the use of the records or files for such purpose. Whenever requested, the clerk or court administrator shall search the records and files, and give a certificate thereof according to the nature of the inquiry. [Amended by 1971 c.193 §16; 1979 c.833 §2; 1985 c.540 §9] 
+7.130 Search and examination of records and files; certified copies. Whenever requested, the clerk or court administrator shall furnish to any person a certified copy of any portion of the records or files in the custody of the clerk or court administrator. No person other than the clerk or court administrator or a representative designated by the clerk or court administrator is entitled to make such copy, or to have the use of the records or files for such purpose. Whenever requested, the clerk or court administrator shall search the records and files, and give a certificate thereof according to the nature of the inquiry. [Amended by 1971 c.193 §16; 1979 c.833 §2; 1985 c.540 §9]
 
 ## Provenance & change history
 

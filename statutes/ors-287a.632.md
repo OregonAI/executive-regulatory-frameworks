@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,21 @@ ORS 287A.632 — Meetings; quorum; personnel. Chapter 287A (Chapter 287A), 2025 
 
 ## Full text
 
-287A.632 Meetings; quorum; personnel.
+287A.632 Meetings; quorum; personnel. (1) The Oregon Municipal Debt Advisory Commission shall meet:
 
-(1) The Oregon Municipal Debt Advisory Commission shall meet: (a) At the call of the chairperson; or (b) At the request of: (A) A majority of the members; (B) The State Treasurer; or (C) The Governor.
+(a) At the call of the chairperson; or
+
+(b) At the request of:
+
+(A) A majority of the members;
+
+(B) The State Treasurer; or
+
+(C) The Governor.
 
 (2) A majority of all members of the advisory commission constitutes a quorum for the transaction of business.
 
-(3) The office of the State Treasurer shall provide the commission with administrative and clerical assistance required by the commission. [Formerly 287.032] 
+(3) The office of the State Treasurer shall provide the commission with administrative and clerical assistance required by the commission. [Formerly 287.032]
 
 ## Provenance & change history
 

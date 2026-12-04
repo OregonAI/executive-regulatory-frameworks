@@ -23,7 +23,7 @@ enacted: 2012
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 86.744 — Foreclosure Avoidance Fund. Chapter 86 (Mortgages; Trust Deeds), 
 
 ## Full text
 
-86.744 Foreclosure Avoidance Fund.
+86.744 Foreclosure Avoidance Fund. (1) The Foreclosure Avoidance Fund is established in the State Treasury, separate and distinct from the General Fund. The Foreclosure Avoidance Fund consists of moneys the Attorney General collects or receives for the purpose of paying the expenses of coordinating a program to implement the provisions of ORS 86.726, 86.729, 86.732 and 86.736 and to pay related expenses. The moneys in the fund are continuously appropriated to the Attorney General for the purposes of paying the expenses of coordinating a program to implement ORS 86.726, 86.729, 86.732 and 86.736 and paying related expenses.
 
-(1) The Foreclosure Avoidance Fund is established in the State Treasury, separate and distinct from the General Fund. The Foreclosure Avoidance Fund consists of moneys the Attorney General collects or receives for the purpose of paying the expenses of coordinating a program to implement the provisions of ORS 86.726, 86.729, 86.732 and 86.736 and to pay related expenses. The moneys in the fund are continuously appropriated to the Attorney General for the purposes of paying the expenses of coordinating a program to implement ORS 86.726, 86.729, 86.732 and 86.736 and paying related expenses.
-
-(2) The Attorney General may receive moneys for the purposes set forth in subsection
-
-(1) of this section from any public or private source. [2012 c.112 §4; 2013 c.304 §8] 
+(2) The Attorney General may receive moneys for the purposes set forth in subsection (1) of this section from any public or private source. [2012 c.112 §4; 2013 c.304 §8]
 
 ## Provenance & change history
 

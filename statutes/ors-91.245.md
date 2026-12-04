@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 91.245 — Penalty for letting or renting a place for gambling purposes. Cha
 
 ## Full text
 
-91.245 Penalty for letting or renting a place for gambling purposes. Violation of ORS 91.240
-
-(1) results in a forfeiture of twice the amount of the rent of such building or other place for six months to be recovered by action at law instituted by the district attorney in the name of the state. [Formerly 91.420]
+91.245 Penalty for letting or renting a place for gambling purposes. Violation of ORS 91.240 (1) results in a forfeiture of twice the amount of the rent of such building or other place for six months to be recovered by action at law instituted by the district attorney in the name of the state. [Formerly 91.420]
 
 ## Provenance & change history
 

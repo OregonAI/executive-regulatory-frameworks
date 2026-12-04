@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 34.360 — Contents of petition when person challenges authority for confine
 
 (4) If the original imprisonment or restraint is by virtue of any order, warrant or process, a copy thereof shall be annexed to the petition, or it must be alleged that, by reason of the removal or concealment of the party before the application, a demand of such copy could not be made, or that the demand was made, and the legal fees therefor tendered to the person having the party in custody, and that a copy was refused.
 
-(5) That the claim has not already been adjudged upon a prior writ of habeas corpus, to the knowledge or belief of the plaintiff. [Amended by 1991 c.884 §3; 1999 c.114 §3; 2003 c.576 §312] 
+(5) That the claim has not already been adjudged upon a prior writ of habeas corpus, to the knowledge or belief of the plaintiff. [Amended by 1991 c.884 §3; 1999 c.114 §3; 2003 c.576 §312]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,11 +53,11 @@ ORS 279B.100 — Cancellation, rejection, delay of invitations for bids or reque
 
 ## Full text
 
-279B.100 Cancellation, rejection, delay of invitations for bids or requests for proposals.
+279B.100 Cancellation, rejection, delay of invitations for bids or requests for proposals. (1) Any solicitation or procurement described in a solicitation may be canceled, or any or all bids or proposals may be rejected in whole or in part, when the cancellation or rejection is in the best interest of the contracting agency as determined by the contracting agency. The reasons for the cancellation or rejection must be made part of the solicitation file. A contracting agency is not liable to any bidder or proposer for any loss or expense caused by or resulting from the cancellation or rejection of a solicitation, bid, proposal or award.
 
-(1) Any solicitation or procurement described in a solicitation may be canceled, or any or all bids or proposals may be rejected in whole or in part, when the cancellation or rejection is in the best interest of the contracting agency as determined by the contracting agency. The reasons for the cancellation or rejection must be made part of the solicitation file. A contracting agency is not liable to any bidder or proposer for any loss or expense caused by or resulting from the cancellation or rejection of a solicitation, bid, proposal or award.
+(2) Any solicitation or procurement described in a solicitation may be delayed or suspended when the delay or suspension is in the best interest of the contracting agency as determined by the contracting agency. The contracting agency shall make the reasons for the delay or suspension part of the solicitation file. A contracting agency is not liable to any bidder or proposer for any loss or expense caused by or resulting from the delay or suspension of a solicitation, bid, proposal or award. [2003 c.794 §58]
 
-(2) Any solicitation or procurement described in a solicitation may be delayed or suspended when the delay or suspension is in the best interest of the contracting agency as determined by the contracting agency. The contracting agency shall make the reasons for the delay or suspension part of the solicitation file. A contracting agency is not liable to any bidder or proposer for any loss or expense caused by or resulting from the delay or suspension of a solicitation, bid, proposal or award. [2003 c.794 §58] (Qualifications) 
+(Qualifications)
 
 ## Provenance & change history
 

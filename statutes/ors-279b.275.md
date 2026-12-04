@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 279B.275 — Purchase of goods containing recycled polyethylene material. Ch
 
 ## Full text
 
-279B.275 Purchase of goods containing recycled polyethylene material. The Oregon Department of Administrative Services, in consultation with the Department of Environmental Quality, shall revise its procedures and specifications for state procurement of goods containing recycled PETE, as well as other recycled plastic resins, to encourage the procurement of such goods, provided similarities in quality and price exist between recycled PETE products and products not qualifying as recycled PETE products. [2003 c.794 §80] 
+279B.275 Purchase of goods containing recycled polyethylene material. The Oregon Department of Administrative Services, in consultation with the Department of Environmental Quality, shall revise its procedures and specifications for state procurement of goods containing recycled PETE, as well as other recycled plastic resins, to encourage the procurement of such goods, provided similarities in quality and price exist between recycled PETE products and products not qualifying as recycled PETE products. [2003 c.794 §80]
 
 ## Provenance & change history
 

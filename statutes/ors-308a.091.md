@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 308A.091 — Rules for farm use special assessment pursuant to remediation p
 
 ## Full text
 
-308A.091 Rules for farm use special assessment pursuant to remediation plan; fee; limitation.
-
-(1) The Director of the Department of Revenue shall adopt rules necessary for administration of farm use special assessment pursuant to a remediation plan under ORS 308A.056.
+308A.091 Rules for farm use special assessment pursuant to remediation plan; fee; limitation. (1) The Director of the Department of Revenue shall adopt rules necessary for administration of farm use special assessment pursuant to a remediation plan under ORS 308A.056.
 
 (2) The Director of the Oregon State University Extension Service may establish by rule a fee, payable by persons seeking to implement remediation plans, in an amount necessary to reimburse the Oregon State University Extension Service for the costs of certifying the plans.
 
-(3) Only the portions of farmland on which the remediation plan is actually implemented qualify for farm use special assessment under ORS 308A.062 and 308A.068 pursuant to a remediation plan under ORS 308A.056. [2009 c.776 §9] Note: 308A.091 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 308A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. (Valuation) 
+(3) Only the portions of farmland on which the remediation plan is actually implemented qualify for farm use special assessment under ORS 308A.062 and 308A.068 pursuant to a remediation plan under ORS 308A.056. [2009 c.776 §9]
+
+Note: 308A.091 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 308A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
+
+(Valuation)
 
 ## Provenance & change history
 

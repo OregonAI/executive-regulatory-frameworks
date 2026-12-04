@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419C.233 — Nature of agreement. Chapter 419C (Chapter 419C), 2025 Edition.
 
 ## Full text
 
-419C.233 Nature of agreement. A formal accountability agreement is a voluntary contract between a youth described in ORS 419C.230 and a juvenile department whereby the youth agrees to fulfill certain conditions in exchange for not having a petition filed against the youth. [1993 c.33 §190; 1995 c.422 §123] 
+419C.233 Nature of agreement. A formal accountability agreement is a voluntary contract between a youth described in ORS 419C.230 and a juvenile department whereby the youth agrees to fulfill certain conditions in exchange for not having a petition filed against the youth. [1993 c.33 §190; 1995 c.422 §123]
 
 ## Provenance & change history
 

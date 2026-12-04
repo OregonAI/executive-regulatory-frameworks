@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 73.0201 — Negotiation. Chapter 73 (Negotiable Instruments), 2025 Edition.
 
 ## Full text
 
-73.0201 Negotiation.
+73.0201 Negotiation. (1) “Negotiation” means a transfer of possession, whether voluntary or involuntary, of an instrument by a person other than the issuer to a person who thereby becomes its holder.
 
-(1) “Negotiation” means a transfer of possession, whether voluntary or involuntary, of an instrument by a person other than the issuer to a person who thereby becomes its holder.
-
-(2) Except for negotiation by a remitter, if an instrument is payable to an identified person, negotiation requires transfer of possession of the instrument and its indorsement by the holder. If an instrument is payable to bearer, it may be negotiated by transfer of possession alone. [1993 c.545 §23] 
+(2) Except for negotiation by a remitter, if an instrument is payable to an identified person, negotiation requires transfer of possession of the instrument and its indorsement by the holder. If an instrument is payable to bearer, it may be negotiated by transfer of possession alone. [1993 c.545 §23]
 
 ## Provenance & change history
 

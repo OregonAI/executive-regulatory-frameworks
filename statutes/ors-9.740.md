@@ -23,7 +23,7 @@ enacted: 1979
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.740 — Court orders appealable; stay. Chapter 9 (Oregon State Bar; Attorn
 
 ## Full text
 
-9.740 Court orders appealable; stay. Jurisdictional and final orders of the circuit court pursuant to ORS 9.705 to 9.757 are appealable but may not be stayed except as ordered by the circuit court or any appellate court. [1979 c.252 §7; 1985 c.512 §10; 1989 c.1052 §21] 
+9.740 Court orders appealable; stay. Jurisdictional and final orders of the circuit court pursuant to ORS 9.705 to 9.757 are appealable but may not be stayed except as ordered by the circuit court or any appellate court. [1979 c.252 §7; 1985 c.512 §10; 1989 c.1052 §21]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,21 @@ ORS 743B.445 — Application programming interface; requirements. Chapter 743B (
 
 ## Full text
 
-743B.445 Application programming interface; requirements.
+743B.445 Application programming interface; requirements. (1) An insurer offering a health benefit plan in this state that provides utilization review or has utilization review provided on the insurer’s behalf shall utilize a prior authorization application programming interface as described in 45 C.F.R. 156.223(b), as in effect on February 28, 2024. The application programming interface shall enable a provider to:
 
-(1) An insurer offering a health benefit plan in this state that provides utilization review or has utilization review provided on the insurer’s behalf shall utilize a prior authorization application programming interface as described in 45 C.F.R. 156.223(b), as in effect on February 28, 2024. The application programming interface shall enable a provider to: (a) Determine whether prior authorization is required; (b) Identify the information and documentation necessary to submit the request; and (c) Transfer prior authorization requests and determinations from the provider’s electronic health records or practice management system through a secure electronic transmission.
+(a) Determine whether prior authorization is required;
 
-(2) An insurer shall respond through the application programming interface described in subsection
+(b) Identify the information and documentation necessary to submit the request; and
 
-(1) of this section to a request that was submitted by a provider through the application programming interface. [2025 c.388 §3] Note: 743B.445 becomes operative January 1, 2027. See section 12, chapter 388, Oregon Laws 2025. Note: 743B.445 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743B or any series therein. See Preface to Oregon Revised Statutes for further explanation. PAYMENT OF CLAIMS 
+(c) Transfer prior authorization requests and determinations from the provider’s electronic health records or practice management system through a secure electronic transmission.
+
+(2) An insurer shall respond through the application programming interface described in subsection (1) of this section to a request that was submitted by a provider through the application programming interface. [2025 c.388 §3]
+
+Note: 743B.445 becomes operative January 1, 2027. See section 12, chapter 388, Oregon Laws 2025.
+
+Note: 743B.445 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743B or any series therein. See Preface to Oregon Revised Statutes for further explanation.
+
+PAYMENT OF CLAIMS
 
 ## Provenance & change history
 

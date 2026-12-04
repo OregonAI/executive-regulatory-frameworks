@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 78.5020 — Assertion of adverse claim against entitlement holder. Chapter 7
 
 ## Full text
 
-78.5020 Assertion of adverse claim against entitlement holder. An action based on an adverse claim to a financial asset, whether framed in conversion, replevin, constructive trust, equitable lien or other theory, may not be asserted against a person who acquires a security entitlement under ORS 78.5010 for value and without notice of the adverse claim. [1995 c.328 §42] 
+78.5020 Assertion of adverse claim against entitlement holder. An action based on an adverse claim to a financial asset, whether framed in conversion, replevin, constructive trust, equitable lien or other theory, may not be asserted against a person who acquires a security entitlement under ORS 78.5010 for value and without notice of the adverse claim. [1995 c.328 §42]
 
 ## Provenance & change history
 

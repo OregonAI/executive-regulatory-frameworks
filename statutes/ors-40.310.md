@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 40.310 — Rule 601. General rule of competency. Chapter 40 (Evidence Code),
 
 ## Full text
 
-40.310 Rule 601. General rule of competency. Except as provided in ORS 40.310 to 40.335, any person who, having organs of sense can perceive, and perceiving can make known the perception to others, may be a witness. [1981 c.892 §43] 
+40.310 Rule 601. General rule of competency. Except as provided in ORS 40.310 to 40.335, any person who, having organs of sense can perceive, and perceiving can make known the perception to others, may be a witness. [1981 c.892 §43]
 
 ## Provenance & change history
 

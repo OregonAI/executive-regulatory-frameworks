@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 65.147 — Transfers. Chapter 65 (Nonprofit Corporations), 2025 Edition.
 
 ## Full text
 
-65.147 Transfers.
-
-(1) Except as provided in ORS 65.231 pertaining to proxies or as set forth in or authorized by the articles of incorporation or bylaws, a member may not transfer a membership or any right arising from a membership.
+65.147 Transfers. (1) Except as provided in ORS 65.231 pertaining to proxies or as set forth in or authorized by the articles of incorporation or bylaws, a member may not transfer a membership or any right arising from a membership.
 
 (2) A member of a public benefit corporation or religious corporation may not transfer for value a membership or any right arising from a membership, unless the transferring member is a public benefit corporation or religious corporation.
 
-(3) If transfer rights have been provided, a restriction on the transfer rights is not binding with respect to a member holding a membership issued before the adoption of the restriction unless the restriction is approved by the members and the affected member. [1989 c.1010 §43; 2019 c.174 §32] 
+(3) If transfer rights have been provided, a restriction on the transfer rights is not binding with respect to a member holding a membership issued before the adoption of the restriction unless the restriction is approved by the members and the affected member. [1989 c.1010 §43; 2019 c.174 §32]
 
 ## Provenance & change history
 

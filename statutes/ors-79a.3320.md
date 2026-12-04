@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 79A.3320 — UCC 9-332. Transfer of money; transfer of funds from deposit ac
 
 ## Full text
 
-79A.3320 UCC 9-332. Transfer of money; transfer of funds from deposit account.
-
-(1) A transferee of tangible money takes the money free of a security interest if the transferee receives possession of the money without acting in collusion with the debtor in violating the rights of the secured party.
+79A.3320 UCC 9-332. Transfer of money; transfer of funds from deposit account. (1) A transferee of tangible money takes the money free of a security interest if the transferee receives possession of the money without acting in collusion with the debtor in violating the rights of the secured party.
 
 (2) A transferee of funds from a deposit account takes the funds free of a security interest in the deposit account if the transferee receives the funds without acting in collusion with the debtor in violating the rights of the secured party.
 
-(3) A transferee of electronic money takes the money free of a security interest if the transferee obtains control of the money without acting in collusion with the debtor in violating the rights of the secured party. [Formerly 79.0332] 
+(3) A transferee of electronic money takes the money free of a security interest if the transferee obtains control of the money without acting in collusion with the debtor in violating the rights of the secured party. [Formerly 79.0332]
 
 ## Provenance & change history
 

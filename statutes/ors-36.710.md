@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,21 @@ ORS 36.710 — Modification or correction of award. Chapter 36 (Mediation and Ar
 
 ## Full text
 
-36.710 Modification or correction of award.
+36.710 Modification or correction of award. (1) Upon petition filed within 20 days after the petitioner is served with a petition for confirmation of an award under ORS 36.700, the court shall modify or correct the award if:
 
-(1) Upon petition filed within 20 days after the petitioner is served with a petition for confirmation of an award under ORS 36.700, the court shall modify or correct the award if: (a) There was an evident mathematical miscalculation or an evident mistake in the description of a person, thing or property referred to in the award; (b) The arbitrator has made an award on a claim not submitted to the arbitrator and the award may be corrected without affecting the merits of the decision upon the claims submitted; or (c) The award is imperfect in a matter of form not affecting the merits of the decision on the claims submitted.
+(a) There was an evident mathematical miscalculation or an evident mistake in the description of a person, thing or property referred to in the award;
 
-(2) If a petition made under subsection
+(b) The arbitrator has made an award on a claim not submitted to the arbitrator and the award may be corrected without affecting the merits of the decision upon the claims submitted; or
 
-(1) of this section is granted, the court shall modify or correct and confirm the award as modified or corrected. Otherwise, unless a petition to vacate is pending, the court shall confirm the award.
+(c) The award is imperfect in a matter of form not affecting the merits of the decision on the claims submitted.
+
+(2) If a petition made under subsection (1) of this section is granted, the court shall modify or correct and confirm the award as modified or corrected. Otherwise, unless a petition to vacate is pending, the court shall confirm the award.
 
 (3) A petition to modify or correct an award pursuant to this section may be joined with a petition to vacate the award.
 
-(4) A party filing a petition under this section must serve a copy of the petition on all other parties to the proceedings. [2003 c.598 §24] Note: See note under 36.600. 
+(4) A party filing a petition under this section must serve a copy of the petition on all other parties to the proceedings. [2003 c.598 §24]
+
+Note: See note under 36.600.
 
 ## Provenance & change history
 

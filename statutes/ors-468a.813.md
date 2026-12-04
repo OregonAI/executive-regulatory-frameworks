@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -57,19 +57,13 @@ ORS 468A.813 — Voluntary emission control label program; rules; fees. Chapter 
 
 ## Full text
 
-468A.813 Voluntary emission control label program; rules; fees.
+468A.813 Voluntary emission control label program; rules; fees. (1) The Environmental Quality Commission shall adopt by rule a program allowing for an owner or operator of a piece of construction equipment powered by a nonroad diesel engine and operated in Oregon to voluntarily demonstrate to the Department of Environmental Quality the emissions profile of the nonroad diesel engine powering the equipment, and to receive and display an emission control label on the piece of construction equipment.
 
-(1) The Environmental Quality Commission shall adopt by rule a program allowing for an owner or operator of a piece of construction equipment powered by a nonroad diesel engine and operated in Oregon to voluntarily demonstrate to the Department of Environmental Quality the emissions profile of the nonroad diesel engine powering the equipment, and to receive and display an emission control label on the piece of construction equipment.
-
-(2) The department may contract with an independent third-party to implement the program described in subsection
-
-(1) of this section.
+(2) The department may contract with an independent third-party to implement the program described in subsection (1) of this section.
 
 (3) The commission may establish by rule a schedule of fees for participation in the program developed under this section. The fees established under this section shall be based upon the costs of the department in carrying out the program.
 
-(4) The fees collected under subsection
-
-(3) of this section shall be deposited into the State Treasury to the credit of an account of the department and are continuously appropriated to the department for payment of the costs of the department in carrying out the provisions of this section. [2019 c.645 §15]
+(4) The fees collected under subsection (3) of this section shall be deposited into the State Treasury to the credit of an account of the department and are continuously appropriated to the department for payment of the costs of the department in carrying out the provisions of this section. [2019 c.645 §15]
 
 ## Provenance & change history
 

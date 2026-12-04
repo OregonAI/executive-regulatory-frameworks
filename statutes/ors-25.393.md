@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 25.393 — Remedy additional to other remedies. Chapter 25 (Child Support Se
 
 ## Full text
 
-25.393 Remedy additional to other remedies. Collection of support by withholding income pursuant to ORS chapter 25 is in addition to any other remedy provided by law for the enforcement of support. [Formerly 25.313] 
+25.393 Remedy additional to other remedies. Collection of support by withholding income pursuant to ORS chapter 25 is in addition to any other remedy provided by law for the enforcement of support. [Formerly 25.313]
 
 ## Provenance & change history
 

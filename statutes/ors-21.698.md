@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,17 @@ ORS 21.698 — Confidentiality of information related to waiver or deferral. Cha
 
 ## Full text
 
-21.698 Confidentiality of information related to waiver or deferral.
+21.698 Confidentiality of information related to waiver or deferral. (1) Except as provided in subsection (2) of this section, information supplied by a person filing an application for waiver or deferral of fees or court costs, and information collected by the courts for purposes of determining eligibility for waiver or deferral of fees or costs, is confidential and may not be used for any purpose other than determining eligibility for waiver or deferral.
 
-(1) Except as provided in subsection
+(2) Information described in subsection (1) of this section may be:
 
-(2) of this section, information supplied by a person filing an application for waiver or deferral of fees or court costs, and information collected by the courts for purposes of determining eligibility for waiver or deferral of fees or costs, is confidential and may not be used for any purpose other than determining eligibility for waiver or deferral.
+(a) Introduced in an action or proceeding arising out of a determination that a person is not eligible for waiver or deferral of fees or court costs;
 
-(2) Information described in subsection
+(b) Introduced in a proceeding arising as a result of an allegation that a person has supplied false information in seeking waiver or deferral of fees or court costs;
 
-(1) of this section may be: (a) Introduced in an action or proceeding arising out of a determination that a person is not eligible for waiver or deferral of fees or court costs; (b) Introduced in a proceeding arising as a result of an allegation that a person has supplied false information in seeking waiver or deferral of fees or court costs; (c) Used by a court, the Department of Revenue and the assignees of a court or the Department of Revenue for the purpose of collecting delinquent amounts owed to this state by the person providing the information; and (d) Released pursuant to a subpoena issued as a result of an allegation that a person has supplied false information in seeking waiver or deferral of fees or court costs. [2007 c.493 §7] 
+(c) Used by a court, the Department of Revenue and the assignees of a court or the Department of Revenue for the purpose of collecting delinquent amounts owed to this state by the person providing the information; and
+
+(d) Released pursuant to a subpoena issued as a result of an allegation that a person has supplied false information in seeking waiver or deferral of fees or court costs. [2007 c.493 §7]
 
 ## Provenance & change history
 

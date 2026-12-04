@@ -23,7 +23,7 @@ enacted: 1969
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 58.345 — Registration and renewal with professional licensing agency; fees
 
 ## Full text
 
-58.345 Registration and renewal with professional licensing agency; fees; rules. The regulatory board by rule or regulation may require that professional corporations register with it and may establish a fee, with the approval of the Oregon Department of Administrative Services, for the registration and renewal thereof. [1969 c.592 §25; 1983 c.128 §1; 1985 c.728 §44; 1993 c.235 §21] 
+58.345 Registration and renewal with professional licensing agency; fees; rules. The regulatory board by rule or regulation may require that professional corporations register with it and may establish a fee, with the approval of the Oregon Department of Administrative Services, for the registration and renewal thereof. [1969 c.592 §25; 1983 c.128 §1; 1985 c.728 §44; 1993 c.235 §21]
 
 ## Provenance & change history
 

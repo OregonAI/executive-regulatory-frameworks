@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 72.8040 — Retailer’s or distributor’s implied warranty of fitness. Cha
 
 ## Full text
 
-72.8040 Retailer’s or distributor’s implied warranty of fitness. Except if the retailer or distributor disclaims the warranty in the manner prescribed by ORS 72.8010 to 72.8200, on every sale or consignment for sale of a consumer good sold at retail in this state by a retail dealer or distributor who has reason to know at the time of the retail sale that the good is required for a particular purpose, and that the buyer relies on the retailer’s or distributor’s skill or judgment to select or furnish a suitable good, the retailer or distributor gives the retailer’s or distributor’s implied warranty of fitness for that purpose. [1973 c.413 §5] Note: See note under 72.8010. 
+72.8040 Retailer’s or distributor’s implied warranty of fitness. Except if the retailer or distributor disclaims the warranty in the manner prescribed by ORS 72.8010 to 72.8200, on every sale or consignment for sale of a consumer good sold at retail in this state by a retail dealer or distributor who has reason to know at the time of the retail sale that the good is required for a particular purpose, and that the buyer relies on the retailer’s or distributor’s skill or judgment to select or furnish a suitable good, the retailer or distributor gives the retailer’s or distributor’s implied warranty of fitness for that purpose. [1973 c.413 §5]
+
+Note: See note under 72.8010.
 
 ## Provenance & change history
 

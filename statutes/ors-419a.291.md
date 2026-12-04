@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 419A.291 — Officers; quorum; meetings. Chapter 419A (Chapter 419A), 2025 E
 
 ## Full text
 
-419A.291 Officers; quorum; meetings.
-
-(1) The Governor shall select one of the voting members of the Juvenile Justice Policy Commission as a chairperson who shall serve at the pleasure of the Governor. The term of the chairperson is one year. A person may be reappointed as chairperson for no more than two consecutive years.
+419A.291 Officers; quorum; meetings. (1) The Governor shall select one of the voting members of the Juvenile Justice Policy Commission as a chairperson who shall serve at the pleasure of the Governor. The term of the chairperson is one year. A person may be reappointed as chairperson for no more than two consecutive years.
 
 (2) The members of the commission shall select one of the voting members as a vice chairperson.
 
@@ -58,7 +56,9 @@ ORS 419A.291 — Officers; quorum; meetings. Chapter 419A (Chapter 419A), 2025 E
 
 (4) The commission shall meet at least four times per year at a time and place determined by the commission. The commission also may meet at other times and places specified by the call of the chairperson or of a majority of the members of the commission.
 
-(5) The Oregon Criminal Justice Commission shall provide staff support to the Juvenile Justice Policy Commission. [2023 c.406 §3] Note: See first note under 419A.289. 
+(5) The Oregon Criminal Justice Commission shall provide staff support to the Juvenile Justice Policy Commission. [2023 c.406 §3]
+
+Note: See first note under 419A.289.
 
 ## Provenance & change history
 

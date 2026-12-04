@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419B.352 — Hospitalization; mental health examination. Chapter 419B (Chapt
 
 ## Full text
 
-419B.352 Hospitalization; mental health examination. The court may direct that the child or ward be examined or treated by a physician, psychiatrist, psychologist, physician associate licensed under ORS 677.505 to 677.525, naturopathic physician licensed under ORS chapter 685 or nurse practitioner licensed under ORS 678.375 to 678.390, or receive other special care or treatment in a hospital or other suitable facility. If the court determines that mental health examination and treatment should be provided by services delivered through the Department of Human Services, the department shall determine the appropriate placement or services in consultation with the court and other affected agencies. If an affected agency objects to the type of placement or services, the court shall determine the appropriate type of placement or service. During the examination or treatment of the child or ward, the department may, if appropriate, be appointed guardian of the child or ward. [1993 c.33 §113; 2001 c.900 §123; 2003 c.396 §62; 2014 c.45 §44; 2017 c.356 §44; 2024 c.73 §69] 
+419B.352 Hospitalization; mental health examination. The court may direct that the child or ward be examined or treated by a physician, psychiatrist, psychologist, physician associate licensed under ORS 677.505 to 677.525, naturopathic physician licensed under ORS chapter 685 or nurse practitioner licensed under ORS 678.375 to 678.390, or receive other special care or treatment in a hospital or other suitable facility. If the court determines that mental health examination and treatment should be provided by services delivered through the Department of Human Services, the department shall determine the appropriate placement or services in consultation with the court and other affected agencies. If an affected agency objects to the type of placement or services, the court shall determine the appropriate type of placement or service. During the examination or treatment of the child or ward, the department may, if appropriate, be appointed guardian of the child or ward. [1993 c.33 §113; 2001 c.900 §123; 2003 c.396 §62; 2014 c.45 §44; 2017 c.356 §44; 2024 c.73 §69]
 
 ## Provenance & change history
 

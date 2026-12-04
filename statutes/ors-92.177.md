@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 92.177 — Creation of parcel by less than all owners of lawfully establishe
 
 ## Full text
 
-92.177 Creation of parcel by less than all owners of lawfully established unit of land. When a unit of land was sold before January 1, 2007, but was not a lawfully established unit of land, the governing body of the city or county or its designee shall consider and may approve an application for the creation of a parcel pursuant to ORS 92.176, notwithstanding that less than all of the owners of the existing lawfully established unit of land have applied for the approval. [1993 c.436 §2; 1995 c.595 §14; 2007 c.866 §6] 
+92.177 Creation of parcel by less than all owners of lawfully established unit of land. When a unit of land was sold before January 1, 2007, but was not a lawfully established unit of land, the governing body of the city or county or its designee shall consider and may approve an application for the creation of a parcel pursuant to ORS 92.176, notwithstanding that less than all of the owners of the existing lawfully established unit of land have applied for the approval. [1993 c.436 §2; 1995 c.595 §14; 2007 c.866 §6]
 
 ## Provenance & change history
 

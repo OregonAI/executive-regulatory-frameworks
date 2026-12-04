@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.550 — Action for damages. Chapter 30 (Actions and Suits in Particular C
 
 ## Full text
 
-30.550 Action for damages. If judgment is given upon the right of and in favor of the person alleged in the complaint to be entitled to the office or franchise, the person may afterwards maintain an action to recover the damages which the person has sustained by reason of the premises. [Amended by 1973 c.836 §320; 1981 c.898 §35] 
+30.550 Action for damages. If judgment is given upon the right of and in favor of the person alleged in the complaint to be entitled to the office or franchise, the person may afterwards maintain an action to recover the damages which the person has sustained by reason of the premises. [Amended by 1973 c.836 §320; 1981 c.898 §35]
 
 ## Provenance & change history
 

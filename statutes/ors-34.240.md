@@ -23,7 +23,7 @@ enacted: 1965
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 34.240 — Appeal. Chapter 34 (Writs), 2025 Edition.
 
 ## Full text
 
-34.240 Appeal. From the judgment of the circuit court or Oregon Tax Court, or judge thereof, refusing to allow a mandamus, or directing a peremptory mandamus, an appeal may be taken in like manner and with like effect as in an action. [Amended by 1965 c.6 §12; 1973 c.197 §3] (Mandamus Under Supreme Court’s Original Jurisdiction) 
+34.240 Appeal. From the judgment of the circuit court or Oregon Tax Court, or judge thereof, refusing to allow a mandamus, or directing a peremptory mandamus, an appeal may be taken in like manner and with like effect as in an action. [Amended by 1965 c.6 §12; 1973 c.197 §3]
+
+(Mandamus Under Supreme Court’s Original Jurisdiction)
 
 ## Provenance & change history
 

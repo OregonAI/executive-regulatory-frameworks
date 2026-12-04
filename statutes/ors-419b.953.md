@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 419B.953 — Training and continuing education for caseworkers. Chapter 419B
 
 ## Full text
 
-419B.953 Training and continuing education for caseworkers.
-
-(1) The Department of Human Services shall, in consultation with the Department of Justice, develop and implement a training and continuing education curriculum for persons who are employed by the Department of Human Services as caseworkers that informs and instructs caseworkers about their roles in juvenile dependency proceedings for children and wards whose matters the caseworkers have responsibility for or for whom the caseworker provides services.
+419B.953 Training and continuing education for caseworkers. (1) The Department of Human Services shall, in consultation with the Department of Justice, develop and implement a training and continuing education curriculum for persons who are employed by the Department of Human Services as caseworkers that informs and instructs caseworkers about their roles in juvenile dependency proceedings for children and wards whose matters the caseworkers have responsibility for or for whom the caseworker provides services.
 
 (2) The curriculum shall include instruction and materials presented by Department of Justice attorneys with expertise in juvenile dependency proceedings. The curriculum shall, in particular, address circumstances under which a caseworker may be engaging in the unlicensed practice of law and shall describe the parameters of the role that a caseworker may play in courtroom proceedings.
 
-(3) The Department of Human Services shall require caseworkers to participate in continuing education at least once every four years that updates caseworkers on their roles in juvenile dependency proceedings. [2017 c.159 §1] Note: 419B.953 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 419B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(3) The Department of Human Services shall require caseworkers to participate in continuing education at least once every four years that updates caseworkers on their roles in juvenile dependency proceedings. [2017 c.159 §1]
+
+Note: 419B.953 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 419B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

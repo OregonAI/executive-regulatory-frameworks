@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 308A.324 — Prepayment of additional taxes; extending taxes on tax roll; co
 
 ## Full text
 
-308A.324 Prepayment of additional taxes; extending taxes on tax roll; collection; distribution.
+308A.324 Prepayment of additional taxes; extending taxes on tax roll; collection; distribution. (1) The amount determined to be due under ORS 308A.318 or 308A.321 may be paid to the tax collector prior to the completion of the next general property tax roll, pursuant to ORS 311.370.
 
-(1) The amount determined to be due under ORS 308A.318 or 308A.321 may be paid to the tax collector prior to the completion of the next general property tax roll, pursuant to ORS 311.370.
-
-(2) The amounts under ORS 308A.318 or 308A.321 shall be added to the tax extended against the land on the next general property tax roll, to be collected and distributed in the same manner as the remainder of the real property taxes. [Formerly 308.780] 
+(2) The amounts under ORS 308A.318 or 308A.321 shall be added to the tax extended against the land on the next general property tax roll, to be collected and distributed in the same manner as the remainder of the real property taxes. [Formerly 308.780]
 
 ## Provenance & change history
 

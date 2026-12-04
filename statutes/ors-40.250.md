@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 40.250 — Rule 504-4. Regulated social worker-client privilege. Chapter 40 
 
 (4) The communication reveals that a minor was the victim of a crime, abuse or neglect; or
 
-(5) The regulated social worker is a public employee and the public employer has determined that examination in a civil or criminal court proceeding is necessary in the performance of the duty of the regulated social worker as a public employee. [1981 c.892 §33d; 1989 c.721 §46; 2009 c.442 §28] 
+(5) The regulated social worker is a public employee and the public employer has determined that examination in a civil or criminal court proceeding is necessary in the performance of the duty of the regulated social worker as a public employee. [1981 c.892 §33d; 1989 c.721 §46; 2009 c.442 §28]
 
 ## Provenance & change history
 

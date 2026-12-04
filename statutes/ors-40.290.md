@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 40.290 — Rule 513. Comment upon or inference from claim of privilege. Chap
 
 ## Full text
 
-40.290 Rule 513. Comment upon or inference from claim of privilege.
-
-(1) The claim of a privilege, whether in the present proceeding or upon a prior occasion, is not a proper subject of comment by judge or counsel. No inference may be drawn from a claim of privilege.
+40.290 Rule 513. Comment upon or inference from claim of privilege. (1) The claim of a privilege, whether in the present proceeding or upon a prior occasion, is not a proper subject of comment by judge or counsel. No inference may be drawn from a claim of privilege.
 
 (2) In jury cases, proceedings shall be conducted, to the extent practicable, so as to facilitate the making of claims of privilege without the knowledge of the jury.
 
-(3) Upon request, any party against whom the jury might draw an adverse inference from a claim of privilege is entitled to an instruction that no inference may be drawn therefrom. [1981 c.892 §41] 
+(3) Upon request, any party against whom the jury might draw an adverse inference from a claim of privilege is entitled to an instruction that no inference may be drawn therefrom. [1981 c.892 §41]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,11 @@ ORS 475C.325 — Requirements for assessment and treatment under ORS 475C.317. C
 
 (2) Complete an examination by an agency or organization designated by the court to determine whether the person has a problem condition involving marijuana as described in ORS 813.040. The designated agencies or organizations must meet minimum standards established under ORS 430.357 to perform the diagnostic assessment and treatment of problem marijuana use and must be certified by the Director of the Oregon Health Authority.
 
-(3) Complete a treatment program, paid at the expense of the person convicted, as follows: (a) If the examination required under this section shows that the person has a problem condition involving marijuana, a program for rehabilitation for problem marijuana use approved by the director. (b) If the examination required by this section shows that the person does not have a problem condition involving marijuana, a marijuana information program approved by the director. [Formerly 475B.326] 
+(3) Complete a treatment program, paid at the expense of the person convicted, as follows:
+
+(a) If the examination required under this section shows that the person has a problem condition involving marijuana, a program for rehabilitation for problem marijuana use approved by the director.
+
+(b) If the examination required by this section shows that the person does not have a problem condition involving marijuana, a marijuana information program approved by the director. [Formerly 475B.326]
 
 ## Provenance & change history
 

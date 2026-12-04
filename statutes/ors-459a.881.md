@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,25 @@ ORS 459A.881 — Producer responsibility program plan amendments. Chapter 459A (
 
 ## Full text
 
-459A.881 Producer responsibility program plan amendments.
+459A.881 Producer responsibility program plan amendments. (1) A producer responsibility organization shall submit an amendment to a producer responsibility program plan:
 
-(1) A producer responsibility organization shall submit an amendment to a producer responsibility program plan: (a) When proposing to change an approved producer responsibility program plan as it relates to the producer responsibility organization’s obligations: (A) Under ORS 459A.875 (2)(a), (g) to (i), (L) to (n), (p) or (q); or (B) Under ORS 459A.914. (b) When changing methods used to establish membership fees under ORS 459A.884. (c) When changing methods of compensating local governments or local governments’ service providers as required under ORS 459A.890. (d) When the Department of Environmental Quality identifies or removes one or more specifically identified materials under ORS 459A.917. (e) When required to do so under ORS 459A.926. (f) When required to do so by rules adopted by the Environmental Quality Commission.
+(a) When proposing to change an approved producer responsibility program plan as it relates to the producer responsibility organization’s obligations:
 
-(2) Not less than once per calendar quarter, a producer responsibility organization shall provide written notice to the department and the Oregon Recycling System Advisory Council of any changes made during the previous month to a producer responsibility program plan that are changes for which an amendment is not required under subsection
+(A) Under ORS 459A.875 (2)(a), (g) to (i), (L) to (n), (p) or (q); or
 
-(1) of this section. [2021 c.681 §10] 
+(B) Under ORS 459A.914.
+
+(b) When changing methods used to establish membership fees under ORS 459A.884.
+
+(c) When changing methods of compensating local governments or local governments’ service providers as required under ORS 459A.890.
+
+(d) When the Department of Environmental Quality identifies or removes one or more specifically identified materials under ORS 459A.917.
+
+(e) When required to do so under ORS 459A.926.
+
+(f) When required to do so by rules adopted by the Environmental Quality Commission.
+
+(2) Not less than once per calendar quarter, a producer responsibility organization shall provide written notice to the department and the Oregon Recycling System Advisory Council of any changes made during the previous month to a producer responsibility program plan that are changes for which an amendment is not required under subsection (1) of this section. [2021 c.681 §10]
 
 ## Provenance & change history
 

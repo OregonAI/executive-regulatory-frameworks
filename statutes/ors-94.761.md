@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,21 @@ ORS 94.761 — Legislative findings regarding electric vehicle charging stations
 
 ## Full text
 
-94.761 Legislative findings regarding electric vehicle charging stations.
+94.761 Legislative findings regarding electric vehicle charging stations. (1) The Legislative Assembly finds and declares that:
 
-(1) The Legislative Assembly finds and declares that: (a) The purpose of ORS 94.762 is to facilitate the installation of an electric vehicle charging station by an owner in a planned community for the owner’s personal residential use. (b) Oregon courts have identified the following factors in determining whether personal property is a fixture: (A) Whether the personal property is physically annexed to the real property; (B) Whether the personal property is specifically adapted to the property; and (C) Whether the person attaching the personal property objectively intended the personal property to become part of the real property when attached. (c) Oregon courts have identified the objective intent of the annexer, described in paragraph (b)(C) of this subsection, as the most important of the three factors.
+(a) The purpose of ORS 94.762 is to facilitate the installation of an electric vehicle charging station by an owner in a planned community for the owner’s personal residential use.
 
-(2) Unless an owner and the homeowners association, or the declarant in lieu of the association, have negotiated a different outcome, an electric vehicle charging station installed under ORS 94.762 on or before June 4, 2015, is deemed to be the personal property of the owner of the lot with which the charging station is associated. [2015 c.249 §2] 
+(b) Oregon courts have identified the following factors in determining whether personal property is a fixture:
+
+(A) Whether the personal property is physically annexed to the real property;
+
+(B) Whether the personal property is specifically adapted to the property; and
+
+(C) Whether the person attaching the personal property objectively intended the personal property to become part of the real property when attached.
+
+(c) Oregon courts have identified the objective intent of the annexer, described in paragraph (b)(C) of this subsection, as the most important of the three factors.
+
+(2) Unless an owner and the homeowners association, or the declarant in lieu of the association, have negotiated a different outcome, an electric vehicle charging station installed under ORS 94.762 on or before June 4, 2015, is deemed to be the personal property of the owner of the lot with which the charging station is associated. [2015 c.249 §2]
 
 ## Provenance & change history
 

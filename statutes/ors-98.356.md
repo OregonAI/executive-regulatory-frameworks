@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,11 +49,7 @@ ORS 98.356 — Notice and publication of lists of unclaimed property; rules. Cha
 
 ## Full text
 
-98.356 Notice and publication of lists of unclaimed property; rules.
-
-(1) The State Treasurer shall publish notice of owners’ unclaimed accounts reported under ORS 98.352. The notice shall be published at least twice in a newspaper or other generally circulated periodical published in this state. The State Treasurer may publish such notices at intervals to locate owners of accounts received under ORS 98.352
-
-(4) in an expedient manner, but shall complete publication of all such accounts within one year of remittance.
+98.356 Notice and publication of lists of unclaimed property; rules. (1) The State Treasurer shall publish notice of owners’ unclaimed accounts reported under ORS 98.352. The notice shall be published at least twice in a newspaper or other generally circulated periodical published in this state. The State Treasurer may publish such notices at intervals to locate owners of accounts received under ORS 98.352 (4) in an expedient manner, but shall complete publication of all such accounts within one year of remittance.
 
 (2) The State Treasurer is not required to publish in such notice any item of less than $100 unless the State Treasurer deems such publication to be in the public interest.
 
@@ -61,7 +57,7 @@ ORS 98.356 — Notice and publication of lists of unclaimed property; rules. Cha
 
 (4) The State Treasurer shall undertake reasonable efforts to locate owners of unclaimed property reported under ORS 98.352. The costs of such efforts may be deducted from the proceeds that are paid to the owners when and if an owner is located. The State Treasurer shall specify, by rule, a maximum percentage of costs that may be deducted from a verified claim for unclaimed property.
 
-(5) The State Treasurer may not disclose to the general public any confidential information provided by the Department of Revenue from taxpayer returns. [1957 c.670 §14; 1967 c.357 §3; 1983 c.716 §10; 1989 c.183 §1; 1993 c.694 §8; 1997 c.134 §1; 2003 c.253 §5; 2019 c.678 §13] 
+(5) The State Treasurer may not disclose to the general public any confidential information provided by the Department of Revenue from taxpayer returns. [1957 c.670 §14; 1967 c.357 §3; 1983 c.716 §10; 1989 c.183 §1; 1993 c.694 §8; 1997 c.134 §1; 2003 c.253 §5; 2019 c.678 §13]
 
 ## Provenance & change history
 

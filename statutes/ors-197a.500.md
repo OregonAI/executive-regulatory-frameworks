@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -62,7 +62,11 @@ ORS 197A.500 — Definitions for ORS 197A.500 to 197A.521. Chapter 197A (Chapter
 
 (6) “Full Funding Grant Agreement” means the contractual agreement entered into between the federal government and the local grant recipient establishing the maximum federal financing contribution for construction of the project and setting forth terms, conditions and limitations for federal financing of the project.
 
-(7) “Highway improvements” means improvements to the highway, street and other ancillary facilities for the project and improvements related to construction or operation of the project. As used in this subsection: (a) “Ancillary facilities” includes retaining walls, bridges, signals, electrification equipment, lighting equipment, staging areas, facilities for bus or rail travel, stormwater facilities, wetland mitigation facilities and facilities designed for vehicle, pedestrian and bicycle traffic. (b) “Improvement” includes any development or alteration to land related to the project.
+(7) “Highway improvements” means improvements to the highway, street and other ancillary facilities for the project and improvements related to construction or operation of the project. As used in this subsection:
+
+(a) “Ancillary facilities” includes retaining walls, bridges, signals, electrification equipment, lighting equipment, staging areas, facilities for bus or rail travel, stormwater facilities, wetland mitigation facilities and facilities designed for vehicle, pedestrian and bicycle traffic.
+
+(b) “Improvement” includes any development or alteration to land related to the project.
 
 (8) “Land use final order” means a written order or orders of the Metro Council deciding the project improvements for the project, including their locations.
 
@@ -76,13 +80,19 @@ ORS 197A.500 — Definitions for ORS 197A.500 to 197A.521. Chapter 197A (Chapter
 
 (13) “Metro Council” means the elected governing body of Metro.
 
-(14) “Project” means the portion of the Southwest Corridor MAX Light Rail Project within Metro’s urban growth boundary. “Project” includes: (a) All project improvements described in the Locally Preferred Alternative Report, as may be amended from time to time by a Draft Statement, Final Statement, Full Funding Grant Agreement or similar document for the Southwest Corridor MAX Light Rail Project; and (b) All phases and extensions of the Southwest Corridor MAX Light Rail Project as described in a Locally Preferred Alternative Report, Draft Statement, Final Statement, Full Funding Grant Agreement or similar document.
+(14) “Project” means the portion of the Southwest Corridor MAX Light Rail Project within Metro’s urban growth boundary. “Project” includes:
+
+(a) All project improvements described in the Locally Preferred Alternative Report, as may be amended from time to time by a Draft Statement, Final Statement, Full Funding Grant Agreement or similar document for the Southwest Corridor MAX Light Rail Project; and
+
+(b) All phases and extensions of the Southwest Corridor MAX Light Rail Project as described in a Locally Preferred Alternative Report, Draft Statement, Final Statement, Full Funding Grant Agreement or similar document.
 
 (15) “Project improvements” means the light rail route, stations, lots and maintenance facilities and the highway improvements related to the project as described in the Locally Preferred Alternative Report, as may be amended from time to time by a Draft Statement, Final Statement, Full Funding Grant Agreement or similar document for the Southwest Corridor MAX Light Rail Project.
 
 (16) “Stations, lots and maintenance facilities” means the light rail stations, light rail park-and-ride lots and light rail vehicle maintenance facilities to be selected from among alternatives described in a Draft Statement, Final Statement or similar document to be included in the project.
 
-(17) “TriMet” means the Tri-County Metropolitan Transportation District of Oregon, a mass transit district created under ORS chapter 267. [2017 c.714 §1] Note: 197A.500 to 197A.521 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 197A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(17) “TriMet” means the Tri-County Metropolitan Transportation District of Oregon, a mass transit district created under ORS chapter 267. [2017 c.714 §1]
+
+Note: 197A.500 to 197A.521 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 197A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

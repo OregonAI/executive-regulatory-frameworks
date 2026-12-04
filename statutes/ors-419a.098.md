@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -64,7 +64,7 @@ ORS 419A.098 — Rules. Chapter 419A (Chapter 419A), 2025 Edition.
 
 (7) Terms of board members; and
 
-(8) Organization of individual boards. [1993 c.33 §23; 1993 c.546 §6; 2001 c.962 §95; 2003 c.396 §§16,17] 
+(8) Organization of individual boards. [1993 c.33 §23; 1993 c.546 §6; 2001 c.962 §95; 2003 c.396 §§16,17]
 
 ## Provenance & change history
 

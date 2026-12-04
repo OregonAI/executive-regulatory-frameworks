@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 98.515 — Unauthorized appropriation of shopping carts. Chapter 98 (Lost, U
 
 ## Full text
 
-98.515 Unauthorized appropriation of shopping carts.
+98.515 Unauthorized appropriation of shopping carts. (1) A local government may enact or adopt an ordinance, charter provision, resolution or other regulation to prohibit the unauthorized appropriation of a shopping cart from the business premises of the person that owns the shopping cart and to provide for the salvage or reclamation of an abandoned shopping cart.
 
-(1) A local government may enact or adopt an ordinance, charter provision, resolution or other regulation to prohibit the unauthorized appropriation of a shopping cart from the business premises of the person that owns the shopping cart and to provide for the salvage or reclamation of an abandoned shopping cart.
+(2) An ordinance, charter provision, resolution or other regulation enacted or adopted as described in subsection (1) of this section shall substantially conform with the requirements set forth in ORS 98.520. This subsection does not preclude a local government from enacting or adopting an ordinance, charter provision, resolution or other regulation related to persons that supply shopping carts for public use and that are subject to but not in compliance with ORS 98.520 (1).
 
-(2) An ordinance, charter provision, resolution or other regulation enacted or adopted as described in subsection
-
-(1) of this section shall substantially conform with the requirements set forth in ORS 98.520. This subsection does not preclude a local government from enacting or adopting an ordinance, charter provision, resolution or other regulation related to persons that supply shopping carts for public use and that are subject to but not in compliance with ORS 98.520 (1).
-
-(3) For purposes of this section, “local government” means a city, county, special district or other public commission, authority or entity organized under state statute or city or county charter. [Formerly 199.890] 
+(3) For purposes of this section, “local government” means a city, county, special district or other public commission, authority or entity organized under state statute or city or county charter. [Formerly 199.890]
 
 ## Provenance & change history
 

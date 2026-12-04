@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,11 +50,17 @@ ORS 459A.236 — Inspection and audit. Chapter 459A (Chapter 459A), 2025 Edition
 
 459A.236 Inspection and audit. The Department of Environmental Quality shall ensure compliance with ORS 459A.200 to 459A.266 by:
 
-(1) Entering into an agreement with the State Board of Pharmacy whereby the board, during routine inspections of retail drug outlets: (a) Inspects drop-off sites located at retail drug outlets; and (b) Informs the department of drop-off sites that are not in compliance with ORS 459A.200 to 459A.266;
+(1) Entering into an agreement with the State Board of Pharmacy whereby the board, during routine inspections of retail drug outlets:
+
+(a) Inspects drop-off sites located at retail drug outlets; and
+
+(b) Informs the department of drop-off sites that are not in compliance with ORS 459A.200 to 459A.266;
 
 (2) Inspecting drop-off sites not located at retail drug outlets; and
 
-(3) Auditing the records of program operators. [2019 c.659 §13] Note: See note under 459A.200. 
+(3) Auditing the records of program operators. [2019 c.659 §13]
+
+Note: See note under 459A.200.
 
 ## Provenance & change history
 

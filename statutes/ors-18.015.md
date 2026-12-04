@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 18.015 — Statutory references to decrees and judgments. Chapter 18 (Judgme
 
 ## Full text
 
-18.015 Statutory references to decrees and judgments.
+18.015 Statutory references to decrees and judgments. (1) References in the statutes of this state to decrees include judgments, and references in the statutes of this state to judgments include decrees.
 
-(1) References in the statutes of this state to decrees include judgments, and references in the statutes of this state to judgments include decrees.
-
-(2) References in the statutes of this state to judgments of other states include decrees of other states, and references in the statutes of this state to decrees of other states include judgments of other states. [2003 c.576 §1a] 
+(2) References in the statutes of this state to judgments of other states include decrees of other states, and references in the statutes of this state to decrees of other states include judgments of other states. [2003 c.576 §1a]
 
 ## Provenance & change history
 

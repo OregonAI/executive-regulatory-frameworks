@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,11 @@ ORS 181A.785 — Components of plan. Chapter 181A (State Police; Public Safety S
 
 ## Full text
 
-181A.785 Components of plan. In the plan required by ORS 181A.780 (4), a deadly physical force planning authority shall, at a minimum: (1)(a) Address, under ORS 181A.780 (4)(a), the manner in which each law enforcement agency within the county will comply with ORS 181A.790 (2); and (b) Attach a copy of each policy adopted under ORS 181A.790
+181A.785 Components of plan. In the plan required by ORS 181A.780 (4), a deadly physical force planning authority shall, at a minimum:
 
-(2) to the plan.
+(1)(a) Address, under ORS 181A.780 (4)(a), the manner in which each law enforcement agency within the county will comply with ORS 181A.790 (2); and
+
+(b) Attach a copy of each policy adopted under ORS 181A.790 (2) to the plan.
 
 (2) Address, under ORS 181A.780 (4)(b), the manner in which each law enforcement agency within the county will comply with ORS 181A.790 (3)(a) and (4).
 
@@ -58,7 +60,7 @@ ORS 181A.785 — Components of plan. Chapter 181A (State Police; Public Safety S
 
 (4) Address, under ORS 181A.780 (4)(d), the manner in which the district attorney of the county will exercise discretion to resolve issues of potential criminal responsibility.
 
-(5) Address, under ORS 181A.780 (4)(e), the manner in which each law enforcement agency within the county will comply with ORS 181A.790 (6). [Formerly 181.786] 
+(5) Address, under ORS 181A.780 (4)(e), the manner in which each law enforcement agency within the county will comply with ORS 181A.790 (6). [Formerly 181.786]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,7 +60,7 @@ ORS 18.967 — Redemption amount payable to redemptioner. Chapter 18 (Judgments)
 
 (5) Any amounts paid by the redemptioner on liens superior to the lien of the redemptioner, with interest at the rate of nine percent per annum from the date of payment; and
 
-(6) Any amounts paid by the redemptioner to a homeowners association under ORS 94.550 to 94.783, or to an association of unit owners under ORS chapter 100, with interest at the rate of nine percent per annum from the date of payment. [2005 c.542 §42; 2015 c.120 §2] 
+(6) Any amounts paid by the redemptioner to a homeowners association under ORS 94.550 to 94.783, or to an association of unit owners under ORS chapter 100, with interest at the rate of nine percent per annum from the date of payment. [2005 c.542 §42; 2015 c.120 §2]
 
 ## Provenance & change history
 

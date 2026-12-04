@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -55,7 +55,7 @@ ORS 469A.450 — Cost cap for electricity service suppliers; comparable exemptio
 
 ## Full text
 
-469A.450 Cost cap for electricity service suppliers; comparable exemption and procedures. The Public Utility Commission shall provide the same opportunity to an electricity service supplier as provided an electric company under ORS 469A.445 to receive a comparable exemption from further compliance with the requirements of ORS 469A.400 to 469A.475. A comparable exemption shall be provided based on comparable procedures and criteria, to the extent the procedures and criteria apply to an electricity service supplier as applied to an electric company under ORS 469A.445 and adjusted to reflect applicable differences between electricity service suppliers and electric companies. [2021 c.508 §11] 
+469A.450 Cost cap for electricity service suppliers; comparable exemption and procedures. The Public Utility Commission shall provide the same opportunity to an electricity service supplier as provided an electric company under ORS 469A.445 to receive a comparable exemption from further compliance with the requirements of ORS 469A.400 to 469A.475. A comparable exemption shall be provided based on comparable procedures and criteria, to the extent the procedures and criteria apply to an electricity service supplier as applied to an electric company under ORS 469A.445 and adjusted to reflect applicable differences between electricity service suppliers and electric companies. [2021 c.508 §11]
 
 ## Provenance & change history
 

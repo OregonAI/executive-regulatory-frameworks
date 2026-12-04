@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 468B.120 — Definitions for ORS 468B.120 to 468B.135. Chapter 468B (Chapter
 
 (3) “Person” means any individual, firm, partnership or corporation.
 
-(4) “Phosphorus” means elemental phosphorus. [1991 c.764 §3; 2009 c.246 §2] 
+(4) “Phosphorus” means elemental phosphorus. [1991 c.764 §3; 2009 c.246 §2]
 
 ## Provenance & change history
 

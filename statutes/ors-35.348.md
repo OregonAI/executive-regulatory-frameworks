@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 35.348 — Immediate possession of property. Chapter 35 (Eminent Domain; Pub
 
 ## Full text
 
-35.348 Immediate possession of property. Notwithstanding ORS 35.346, if a condemner determines that an emergency that poses a threat to persons or property exists and that immediate possession of the property is necessary, the condemner may immediately file a condemnation action after making the written offer required under ORS 35.346
-
-(1) accompanied by the appraisal or explanation required by ORS 35.346 (2). [1997 c.797 §3; 2003 c.476 §3; 2009 c.530 §2] 
+35.348 Immediate possession of property. Notwithstanding ORS 35.346, if a condemner determines that an emergency that poses a threat to persons or property exists and that immediate possession of the property is necessary, the condemner may immediately file a condemnation action after making the written offer required under ORS 35.346 (1) accompanied by the appraisal or explanation required by ORS 35.346 (2). [1997 c.797 §3; 2003 c.476 §3; 2009 c.530 §2]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,11 @@ ORS 469A.031 — Eligibility; registration date of generating facility that uses
 
 ## Full text
 
-469A.031 Eligibility; registration date of generating facility that uses biomass with Western Renewable Energy Generation Information System. Notwithstanding ORS 469A.029, a facility described in ORS 469A.020
+469A.031 Eligibility; registration date of generating facility that uses biomass with Western Renewable Energy Generation Information System. Notwithstanding ORS 469A.029, a facility described in ORS 469A.020 (5) is eligible for renewable energy certificates if the owner or operator of the generating facility registered the generating facility with the Western Renewable Energy Generation Information System on or after January 1, 2011. [2017 c.249 §1]
 
-(5) is eligible for renewable energy certificates if the owner or operator of the generating facility registered the generating facility with the Western Renewable Energy Generation Information System on or after January 1, 2011. [2017 c.249 §1] Note: See note under 469A.027. (Renewable Portfolio Standards) 
+Note: See note under 469A.027.
+
+(Renewable Portfolio Standards)
 
 ## Provenance & change history
 

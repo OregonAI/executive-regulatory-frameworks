@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 31.225 — Publisher’s defenses and privileges not affected. Chapter 31 (T
 
 ## Full text
 
-31.225 Publisher’s defenses and privileges not affected. Nothing in ORS 31.205 to 31.220 shall be deemed to affect any defense or privilege which the publisher may possess by virtue of existing law. [Formerly 30.175] (Wrongful Use of Civil Proceeding) 
+31.225 Publisher’s defenses and privileges not affected. Nothing in ORS 31.205 to 31.220 shall be deemed to affect any defense or privilege which the publisher may possess by virtue of existing law. [Formerly 30.175]
+
+(Wrongful Use of Civil Proceeding)
 
 ## Provenance & change history
 

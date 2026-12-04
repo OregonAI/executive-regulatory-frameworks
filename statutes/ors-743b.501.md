@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 743B.501 — Registration of contracting entity. Chapter 743B (Chapter 743B)
 
 ## Full text
 
-743B.501 Registration of contracting entity.
+743B.501 Registration of contracting entity. (1) A contracting entity that does not have a certificate of authority shall register with the Department of Consumer and Business Services as a contracting entity by submitting the following information to the department in written or electronic form as prescribed by the department along with any fee prescribed by the department:
 
-(1) A contracting entity that does not have a certificate of authority shall register with the Department of Consumer and Business Services as a contracting entity by submitting the following information to the department in written or electronic form as prescribed by the department along with any fee prescribed by the department: (a) The official name of the entity and any secondary, alternative or substitute designations. (b) The mailing address and telephone number of the headquarters of the entity. (c) The name and telephone number of a representative of the entity who shall serve as the primary contact for the department.
+(a) The official name of the entity and any secondary, alternative or substitute designations.
 
-(2) The requirements of this section do not apply to a contracting entity that is under common ownership and control of a contracting entity that is licensed by or has a certificate of authority from the department. [Formerly 743.083] Note: 743B.501 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743B or any series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(b) The mailing address and telephone number of the headquarters of the entity.
+
+(c) The name and telephone number of a representative of the entity who shall serve as the primary contact for the department.
+
+(2) The requirements of this section do not apply to a contracting entity that is under common ownership and control of a contracting entity that is licensed by or has a certificate of authority from the department. [Formerly 743.083]
+
+Note: 743B.501 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743B or any series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

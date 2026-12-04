@@ -23,7 +23,7 @@ enacted: 1979
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,27 @@ ORS 1.525 — Uniform citation and petition forms for certain offenses. Chapter 
 
 ## Full text
 
-1.525 Uniform citation and petition forms for certain offenses.
+1.525 Uniform citation and petition forms for certain offenses. (1) The Supreme Court shall adopt one or more forms for the following purposes:
 
-(1) The Supreme Court shall adopt one or more forms for the following purposes: (a) A form of uniform violation citation for the purposes of ORS 153.045; (b) A form of uniform criminal citation without complaint for the purposes of ORS 133.068; (c) A form of uniform criminal citation with complaint for the purposes of ORS 133.069; (d) Any form of uniform citation for categories of offenses as the court finds necessary or convenient; and (e) A uniform petition for a driving while under the influence of intoxicants diversion agreement for the purposes of ORS 813.210.
+(a) A form of uniform violation citation for the purposes of ORS 153.045;
+
+(b) A form of uniform criminal citation without complaint for the purposes of ORS 133.068;
+
+(c) A form of uniform criminal citation with complaint for the purposes of ORS 133.069;
+
+(d) Any form of uniform citation for categories of offenses as the court finds necessary or convenient; and
+
+(e) A uniform petition for a driving while under the influence of intoxicants diversion agreement for the purposes of ORS 813.210.
 
 (2) If changes are made to a uniform citation form under this section, the Supreme Court shall make a reasonable effort to minimize the financial impact of the changes on the state agencies and political subdivisions of this state that use the uniform citation form. Where possible, the effort to minimize the financial impact shall include a reasonable time for the state agencies and political subdivisions to exhaust their existing supplies of the citation form before the changes become effective.
 
-(3) Except as provided in subsection
+(3) Except as provided in subsection (4) of this section, the uniform citation forms adopted by the Supreme Court under this section must be used by all enforcement officers, as defined in ORS 153.005, when issuing a violation citation or criminal citation.
 
-(4) of this section, the uniform citation forms adopted by the Supreme Court under this section must be used by all enforcement officers, as defined in ORS 153.005, when issuing a violation citation or criminal citation.
+(4) The uniform citation forms adopted by the Supreme Court under this section need not be used for:
 
-(4) The uniform citation forms adopted by the Supreme Court under this section need not be used for: (a) Offenses created by ordinance or agency rule governing parking of vehicles; or (b) Offenses created by the ordinances of political subdivisions. [1979 c.477 §3; 1981 c.692 §5; 1981 c.803 §1; 1983 c.338 §879; 1985 c.725 §9; 1999 c.1051 §73] 
+(a) Offenses created by ordinance or agency rule governing parking of vehicles; or
+
+(b) Offenses created by the ordinances of political subdivisions. [1979 c.477 §3; 1981 c.692 §5; 1981 c.803 §1; 1983 c.338 §879; 1985 c.725 §9; 1999 c.1051 §73]
 
 ## Provenance & change history
 

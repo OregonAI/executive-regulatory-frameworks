@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 468B.112 — Definitions. Chapter 468B (Chapter 468B), 2025 Edition.
 
 (3) “Motorized in-stream placer mining” means mining using any form of motorized equipment, including but not limited to the use of a motorized suction dredge, for the purpose of extracting gold, silver or any other precious metals from placer deposits of the beds or banks of the waters of the state.
 
-(4) “Operator” means any person that is engaged in motorized in-stream placer mining operations. [2017 c.300 §3] 
+(4) “Operator” means any person that is engaged in motorized in-stream placer mining operations. [2017 c.300 §3]
 
 ## Provenance & change history
 

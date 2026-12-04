@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 419B.652 — Determination regarding improper removal or retainment; effect 
 
 ## Full text
 
-419B.652 Determination regarding improper removal or retainment; effect of determination; exception.
+419B.652 Determination regarding improper removal or retainment; effect of determination; exception. (1) The juvenile court, on the court’s own motion or on the motion of any party, shall expeditiously determine whether an Indian child asserted to be within the jurisdiction of the juvenile court under ORS 419B.100 has been improperly removed or improperly retained following a visit or temporary relinquishment of custody. A motion under this section may be made orally on the record or in writing.
 
-(1) The juvenile court, on the court’s own motion or on the motion of any party, shall expeditiously determine whether an Indian child asserted to be within the jurisdiction of the juvenile court under ORS 419B.100 has been improperly removed or improperly retained following a visit or temporary relinquishment of custody. A motion under this section may be made orally on the record or in writing.
+(2) If the court finds that the Indian child has been improperly removed or improperly retained, the court shall order the Department of Human Services to immediately return the Indian child to the child’s parent or Indian custodian and dismiss the proceeding, unless the court determines by clear and convincing evidence that doing so would subject the child to substantial and immediate danger or a threat of substantial and immediate danger. [2021 c.398 §39]
 
-(2) If the court finds that the Indian child has been improperly removed or improperly retained, the court shall order the Department of Human Services to immediately return the Indian child to the child’s parent or Indian custodian and dismiss the proceeding, unless the court determines by clear and convincing evidence that doing so would subject the child to substantial and immediate danger or a threat of substantial and immediate danger. [2021 c.398 §39] Note: See note under 419B.600. 
+Note: See note under 419B.600.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,15 @@ ORS 468B.162 — Coordination of ground water activities; report. Chapter 468B (
 
 ## Full text
 
-468B.162 Coordination of ground water activities; report.
+468B.162 Coordination of ground water activities; report. (1) The Department of Environmental Quality shall coordinate the interagency management of ground water quality as necessary to achieve the goal set forth in ORS 468B.155.
 
-(1) The Department of Environmental Quality shall coordinate the interagency management of ground water quality as necessary to achieve the goal set forth in ORS 468B.155. (2)(a) The Department of Environmental Quality shall provide staff for project oversight and for those activities authorized under ORS 468B.165 to 468B.188, including scheduling meetings, providing public notice of meetings and other group activities and keeping records of group activities. (b) Notwithstanding paragraph (a) of this subsection, the department shall provide staff support for projects or activities related to a ground water quality concern area or a ground water quality management area only as directed by the lead agency designated under ORS 468B.177
+(2)(a) The Department of Environmental Quality shall provide staff for project oversight and for those activities authorized under ORS 468B.165 to 468B.188, including scheduling meetings, providing public notice of meetings and other group activities and keeping records of group activities.
 
-(1) to
+(b) Notwithstanding paragraph (a) of this subsection, the department shall provide staff support for projects or activities related to a ground water quality concern area or a ground water quality management area only as directed by the lead agency designated under ORS 468B.177 (1) to (7) or 468B.184.
 
-(7) or 468B.184.
+(3) In addition to its duties under subsection (1) of this section, the department shall, on or before January 1 of each odd-numbered year, prepare a report to the Legislative Assembly. The report shall include the status of ground water in Oregon, efforts made in the immediately preceding year to protect, conserve and restore Oregon’s ground water resources and grants awarded under ORS 468B.169. [Formerly 536.108; 1999 c.1074 §4; 2025 c.605 §24]
 
-(3) In addition to its duties under subsection
-
-(1) of this section, the department shall, on or before January 1 of each odd-numbered year, prepare a report to the Legislative Assembly. The report shall include the status of ground water in Oregon, efforts made in the immediately preceding year to protect, conserve and restore Oregon’s ground water resources and grants awarded under ORS 468B.169. [Formerly 536.108; 1999 c.1074 §4; 2025 c.605 §24] Note: See note under 468B.150. 
+Note: See note under 468B.150.
 
 ## Provenance & change history
 

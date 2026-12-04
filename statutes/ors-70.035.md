@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 70.035 — Scope of agency of registered agent. Chapter 70 (Limited Partners
 
 ## Full text
 
-70.035 Scope of agency of registered agent. The registered agent of a domestic or foreign limited partnership shall be an agent of that domestic or foreign limited partnership and the general partners thereof. Any process, notice or demand that arises out of a conduct of the affairs of the domestic or foreign limited partnership and that is required or permitted by law to be served upon the domestic or foreign limited partnership or any general partner thereof may be served upon the registered agent. [1985 c.677 §5c; 1987 c.543 §5] 
+70.035 Scope of agency of registered agent. The registered agent of a domestic or foreign limited partnership shall be an agent of that domestic or foreign limited partnership and the general partners thereof. Any process, notice or demand that arises out of a conduct of the affairs of the domestic or foreign limited partnership and that is required or permitted by law to be served upon the domestic or foreign limited partnership or any general partner thereof may be served upon the registered agent. [1985 c.677 §5c; 1987 c.543 §5]
 
 ## Provenance & change history
 

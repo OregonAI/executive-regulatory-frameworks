@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,13 @@ ORS 469B.991 — Civil penalty when contractor certificate revoked. Chapter 469B
 
 ## Full text
 
-469B.991 Civil penalty when contractor certificate revoked.
+469B.991 Civil penalty when contractor certificate revoked. (1) The Director of the State Department of Energy may impose a civil penalty against a contractor if a contractor certificate is revoked under ORS 469B.118. The amount of the penalty shall be equal to the total amount of tax relief estimated to have been provided under ORS 316.116 to the contractor or to purchasers of the system for which a contractor’s certificate has been revoked.
 
-(1) The Director of the State Department of Energy may impose a civil penalty against a contractor if a contractor certificate is revoked under ORS 469B.118. The amount of the penalty shall be equal to the total amount of tax relief estimated to have been provided under ORS 316.116 to the contractor or to purchasers of the system for which a contractor’s certificate has been revoked.
-
-(2) The State Department of Energy may not collect any of the amount of a civil penalty imposed under subsection
-
-(1) of this section from a purchaser of the system for which the final certificate has been revoked.
+(2) The State Department of Energy may not collect any of the amount of a civil penalty imposed under subsection (1) of this section from a purchaser of the system for which the final certificate has been revoked.
 
 (3) Civil penalties under this section shall be imposed as provided in ORS 183.745.
 
-(4) A penalty recovered under this section shall be paid into the State Treasury and credited to the General Fund and is available for general governmental expenses. [Formerly 469.994; 2015 c.701 §34; 2019 c.483 §12] 
+(4) A penalty recovered under this section shall be paid into the State Treasury and credited to the General Fund and is available for general governmental expenses. [Formerly 469.994; 2015 c.701 §34; 2019 c.483 §12]
 
 ## Provenance & change history
 

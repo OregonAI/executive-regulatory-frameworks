@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 459A.251 — Application of antitrust laws. Chapter 459A (Chapter 459A), 202
 
 ## Full text
 
-459A.251 Application of antitrust laws. The Legislative Assembly declares that program operators providing covered entities with drug take-back program services, including the safe and secure collection, transportation and disposal of covered drugs, is in the best interests of the public. Therefore, the Legislative Assembly declares its intent that participating in drug take-back programs as required by ORS 459A.200 to 459A.266 shall be exempt from state antitrust laws. The Legislative Assembly further declares its intent to provide immunity for participating in drug take-back programs as required by ORS 459A.200 to 459A.266 from federal antitrust laws. This section does not authorize any person to engage in activities or to conspire to engage in activities that constitute per se violations of state or federal antitrust laws that are not authorized under ORS 459A.200 to 459A.266. [2019 c.659 §18] Note: See note under 459A.200. 
+459A.251 Application of antitrust laws. The Legislative Assembly declares that program operators providing covered entities with drug take-back program services, including the safe and secure collection, transportation and disposal of covered drugs, is in the best interests of the public. Therefore, the Legislative Assembly declares its intent that participating in drug take-back programs as required by ORS 459A.200 to 459A.266 shall be exempt from state antitrust laws. The Legislative Assembly further declares its intent to provide immunity for participating in drug take-back programs as required by ORS 459A.200 to 459A.266 from federal antitrust laws. This section does not authorize any person to engage in activities or to conspire to engage in activities that constitute per se violations of state or federal antitrust laws that are not authorized under ORS 459A.200 to 459A.266. [2019 c.659 §18]
+
+Note: See note under 459A.200.
 
 ## Provenance & change history
 

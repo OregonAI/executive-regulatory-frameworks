@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 97.984 — Liability of executor who carries out anatomical gift. Chapter 97
 
 ## Full text
 
-97.984 Liability of executor who carries out anatomical gift. A person named executor who carries out an anatomical gift of the testator made under the provisions of ORS 97.957 before issuance of letters testamentary or under a will which is not admitted to probate shall not be liable to the surviving spouse or next of kin for performing acts necessary to carry out the gift of the testator. [Formerly 97.966] 
+97.984 Liability of executor who carries out anatomical gift. A person named executor who carries out an anatomical gift of the testator made under the provisions of ORS 97.957 before issuance of letters testamentary or under a will which is not admitted to probate shall not be liable to the surviving spouse or next of kin for performing acts necessary to carry out the gift of the testator. [Formerly 97.966]
 
 ## Provenance & change history
 

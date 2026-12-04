@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 459A.852 — Fees. Chapter 459A (Chapter 459A), 2025 Edition.
 
 ## Full text
 
-459A.852 Fees.
+459A.852 Fees. (1) The Department of Environmental Quality shall charge the following fees to be paid by a stewardship organization for administering ORS 459A.820 to 459A.855:
 
-(1) The Department of Environmental Quality shall charge the following fees to be paid by a stewardship organization for administering ORS 459A.820 to 459A.855: (a) $10,000 when the plan or updated plan specified in ORS 459A.827 is submitted to the Director of the Department of Environmental Quality; and (b) $40,000 each year that an approved architectural paint stewardship program is implemented for administrative costs related to the program.
+(a) $10,000 when the plan or updated plan specified in ORS 459A.827 is submitted to the Director of the Department of Environmental Quality; and
 
-(2) Fees collected by the department under this section shall be deposited in the Product Stewardship Fund established under ORS 459A.855. [2009 c.777 §9; 2013 c.677 §10] Note: See note under 459A.820. 
+(b) $40,000 each year that an approved architectural paint stewardship program is implemented for administrative costs related to the program.
+
+(2) Fees collected by the department under this section shall be deposited in the Product Stewardship Fund established under ORS 459A.855. [2009 c.777 §9; 2013 c.677 §10]
+
+Note: See note under 459A.820.
 
 ## Provenance & change history
 

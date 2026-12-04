@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 19.300 — Undertakings on appeal generally; filing and service. Chapter 19 
 
 ## Full text
 
-19.300 Undertakings on appeal generally; filing and service.
-
-(1) An appellant must serve and file an undertaking for costs within 14 days after the filing of a notice of appeal. Unless the undertaking is waived, reduced or limited under ORS 19.310, an undertaking for costs must be in the amount of $500.
+19.300 Undertakings on appeal generally; filing and service. (1) An appellant must serve and file an undertaking for costs within 14 days after the filing of a notice of appeal. Unless the undertaking is waived, reduced or limited under ORS 19.310, an undertaking for costs must be in the amount of $500.
 
 (2) A supersedeas undertaking may be served and filed by an appellant at any time while a case is pending on appeal.
 
-(3) The original of an undertaking on appeal, with proof of service, must be filed with the trial court administrator. A copy of the undertaking must be served on each adverse party on appeal in the manner prescribed by ORCP 9 B. [1997 c.71 §2; 1999 c.367 §7] 
+(3) The original of an undertaking on appeal, with proof of service, must be filed with the trial court administrator. A copy of the undertaking must be served on each adverse party on appeal in the manner prescribed by ORCP 9 B. [1997 c.71 §2; 1999 c.367 §7]
 
 ## Provenance & change history
 

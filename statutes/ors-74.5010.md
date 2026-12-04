@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 74.5010 — Handling of documentary drafts; duty to send for presentment and
 
 ## Full text
 
-74.5010 Handling of documentary drafts; duty to send for presentment and to notify customer of dishonor. A bank that takes a documentary draft for collection shall present or send the draft and accompanying documents for presentment and upon learning that the draft has not been paid or accepted in due course, shall seasonably notify its customer of the fact even though it may have discounted or bought the draft or extended credit available for withdrawal as of right. [1961 c.726 §74.5010; 1993 c.545 §110] 
+74.5010 Handling of documentary drafts; duty to send for presentment and to notify customer of dishonor. A bank that takes a documentary draft for collection shall present or send the draft and accompanying documents for presentment and upon learning that the draft has not been paid or accepted in due course, shall seasonably notify its customer of the fact even though it may have discounted or bought the draft or extended credit available for withdrawal as of right. [1961 c.726 §74.5010; 1993 c.545 §110]
 
 ## Provenance & change history
 

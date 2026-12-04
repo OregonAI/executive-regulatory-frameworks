@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 15.380 — Presumptive rules for specific types of contracts. Chapter 15 (Ch
 
 ## Full text
 
-15.380 Presumptive rules for specific types of contracts.
+15.380 Presumptive rules for specific types of contracts. (1) To the extent that an effective choice of law has not been made by the parties pursuant to ORS 15.350 or 15.355, or is not prescribed by ORS 15.320, 15.325, 15.330 or 15.335, contracts described in subsection (2) of this section are governed by the law of the state specified in subsection (2) of this section unless a party demonstrates that the application of that law would be clearly inappropriate under the principles of ORS 15.360.
 
-(1) To the extent that an effective choice of law has not been made by the parties pursuant to ORS 15.350 or 15.355, or is not prescribed by ORS 15.320, 15.325, 15.330 or 15.335, contracts described in subsection
+(2)(a) Contracts involving the occupancy of real property, the land use of property or the recording of interests in real property are governed by the law of the state where the property is situated.
 
-(2) of this section are governed by the law of the state specified in subsection
+(b) Contracts for personal services are governed by the law of the state where the services are to be primarily rendered pursuant to the contract.
 
-(2) of this section unless a party demonstrates that the application of that law would be clearly inappropriate under the principles of ORS 15.360. (2)(a) Contracts involving the occupancy of real property, the land use of property or the recording of interests in real property are governed by the law of the state where the property is situated. (b) Contracts for personal services are governed by the law of the state where the services are to be primarily rendered pursuant to the contract. (c) Contracts for franchises, as defined in ORS 650.005, except for licensing clauses in such contracts, are governed by the law of the state where the franchise is to operate pursuant to the contract. (d) Licensing contracts and licensing clauses in contracts for franchises, as defined in ORS 650.005, are governed by the law of the state where the licensor has its place of business or residence with the closest connection to the transactions between the parties. For purposes of this subsection, “licensing” means a grant of a privilege, created by contract, that allows one party, the licensee, to use the property or right of another party, the licensor. (e) Agency contracts are governed by the law of the state where the agent’s duties are to be primarily performed. [Formerly 81.135]
+(c) Contracts for franchises, as defined in ORS 650.005, except for licensing clauses in such contracts, are governed by the law of the state where the franchise is to operate pursuant to the contract.
+
+(d) Licensing contracts and licensing clauses in contracts for franchises, as defined in ORS 650.005, are governed by the law of the state where the licensor has its place of business or residence with the closest connection to the transactions between the parties. For purposes of this subsection, “licensing” means a grant of a privilege, created by contract, that allows one party, the licensee, to use the property or right of another party, the licensor.
+
+(e) Agency contracts are governed by the law of the state where the agent’s duties are to be primarily performed. [Formerly 81.135]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 131A.350 — Disposition generally. Chapter 131A (Civil Forfeiture), 2025 Ed
 
 (3) Retain forfeited property.
 
-(4) With written authorization from the district attorney for the county in which the property was seized, destroy any forfeited firearms or controlled substances. [2009 c.78 §41] 
+(4) With written authorization from the district attorney for the county in which the property was seized, destroy any forfeited firearms or controlled substances. [2009 c.78 §41]
 
 ## Provenance & change history
 

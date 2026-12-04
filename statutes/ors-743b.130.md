@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,17 +53,13 @@ ORS 743B.130 — Requirement to offer bronze and silver plans; rules. Chapter 74
 
 ## Full text
 
-743B.130 Requirement to offer bronze and silver plans; rules.
+743B.130 Requirement to offer bronze and silver plans; rules. (1) In each individual or small group market, in which a carrier offers a health benefit plan through or outside of the health insurance exchange described in ORS 741.310, the carrier must offer to residents of this state bronze and silver plans meeting the requirements of subsection (2) of this section and, if offered through the health insurance exchange, certified by the Oregon Health Authority as qualified health plans.
 
-(1) In each individual or small group market, in which a carrier offers a health benefit plan through or outside of the health insurance exchange described in ORS 741.310, the carrier must offer to residents of this state bronze and silver plans meeting the requirements of subsection
+(2) The department shall prescribe by rule, in accordance with federal requirements, the form, level of coverage and benefit design for the bronze and silver plans that must be offered under subsection (1) of this section.
 
-(2) of this section and, if offered through the health insurance exchange, certified by the Oregon Health Authority as qualified health plans.
+(3) As used in this section, “health benefit plan” has the meaning given that term in ORS 743B.005. [Formerly 743.822; 2019 c.285 §9; 2021 c.569 §38]
 
-(2) The department shall prescribe by rule, in accordance with federal requirements, the form, level of coverage and benefit design for the bronze and silver plans that must be offered under subsection
-
-(1) of this section.
-
-(3) As used in this section, “health benefit plan” has the meaning given that term in ORS 743B.005. [Formerly 743.822; 2019 c.285 §9; 2021 c.569 §38] Note: 743B.130 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743B or any series therein. See Preface to Oregon Revised Statutes for further explanation. 
+Note: 743B.130 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743B or any series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

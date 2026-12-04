@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 97.778 — Chairperson; quorum; meetings. Chapter 97 (Rights and Duties Rela
 
 ## Full text
 
-97.778 Chairperson; quorum; meetings.
-
-(1) The Oregon Commission on Historic Cemeteries shall select one of its members as chairperson and another as vice chairperson for such terms and with duties and powers necessary for the performance of the functions of such offices as the commission determines.
+97.778 Chairperson; quorum; meetings. (1) The Oregon Commission on Historic Cemeteries shall select one of its members as chairperson and another as vice chairperson for such terms and with duties and powers necessary for the performance of the functions of such offices as the commission determines.
 
 (2) A majority of the members of the commission constitutes a quorum for the transaction of business.
 
-(3) The commission shall meet at least once every three months at a place, day and hour determined by the commission. The commission also shall meet at other times and places specified by the call of the chairperson or of a majority of the members of the commission. [1999 c.731 §5; 2003 c.173 §4] Note: See note under 97.772. 
+(3) The commission shall meet at least once every three months at a place, day and hour determined by the commission. The commission also shall meet at other times and places specified by the call of the chairperson or of a majority of the members of the commission. [1999 c.731 §5; 2003 c.173 §4]
+
+Note: See note under 97.772.
 
 ## Provenance & change history
 

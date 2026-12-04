@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 62.165 — Actions in excess of authority. Chapter 62 (Cooperatives), 2025 E
 
 (2) A cooperative, its legal representative, or through its members or shareholders in a representative suit, against the officers or directors or former officers or directors of the cooperative.
 
-(3) The Attorney General against the cooperative in an action to dissolve the cooperative or to enjoin it from the transaction of unauthorized business. [1957 c.716 §11] 
+(3) The Attorney General against the cooperative in an action to dissolve the cooperative or to enjoin it from the transaction of unauthorized business. [1957 c.716 §11]
 
 ## Provenance & change history
 

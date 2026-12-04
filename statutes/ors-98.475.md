@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 98.475 — Molder may take title to unclaimed mold. Chapter 98 (Lost, Unclai
 
 ## Full text
 
-98.475 Molder may take title to unclaimed mold. If a customer fails to take possession of any mold within three years after the date on which the customer last caused the molder to use the mold, the molder may take all rights, title and interest in the mold pursuant to ORS 98.480. [1981 c.333 §2] 
+98.475 Molder may take title to unclaimed mold. If a customer fails to take possession of any mold within three years after the date on which the customer last caused the molder to use the mold, the molder may take all rights, title and interest in the mold pursuant to ORS 98.480. [1981 c.333 §2]
 
 ## Provenance & change history
 

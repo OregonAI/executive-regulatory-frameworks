@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -82,7 +82,7 @@ ORS 285A.010 — Definitions for ORS 284.101 to 284.148 and ORS chapters 285A, 2
 
 (16) “State agency” includes state officers, departments, boards and commissions.
 
-(17) “Traded sector” means industries in which member firms sell their goods or services into markets for which national or international competition exists. [Formerly 285.001; 1999 c.509 §1; 2003 c.114 §1; 2007 c.804 §1; 2009 c.830 §8] 
+(17) “Traded sector” means industries in which member firms sell their goods or services into markets for which national or international competition exists. [Formerly 285.001; 1999 c.509 §1; 2003 c.114 §1; 2007 c.804 §1; 2009 c.830 §8]
 
 ## Provenance & change history
 

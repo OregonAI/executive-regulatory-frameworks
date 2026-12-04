@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 238A.460 — Limitation on powers of board, director and staff. Chapter 238A
 
 ## Full text
 
-238A.460 Limitation on powers of board, director and staff.
+238A.460 Limitation on powers of board, director and staff. (1) The Public Employees Retirement Board, the director employed by the board and staff employed by the board may not adopt any rule or take any administrative action that has the effect of increasing the total liability for benefits under this chapter that is in excess of one-tenth of one percent.
 
-(1) The Public Employees Retirement Board, the director employed by the board and staff employed by the board may not adopt any rule or take any administrative action that has the effect of increasing the total liability for benefits under this chapter that is in excess of one-tenth of one percent.
-
-(2) Subsection
-
-(1) of this section does not apply to any rule or administrative action necessary to maintain qualification of the Public Employees Retirement System and the Public Employees Retirement Fund as a qualified governmental retirement plan and trust under the Internal Revenue Code and under regulations adopted pursuant to the Internal Revenue Code. [2003 c.733 §44b] 
+(2) Subsection (1) of this section does not apply to any rule or administrative action necessary to maintain qualification of the Public Employees Retirement System and the Public Employees Retirement Fund as a qualified governmental retirement plan and trust under the Internal Revenue Code and under regulations adopted pursuant to the Internal Revenue Code. [2003 c.733 §44b]
 
 ## Provenance & change history
 

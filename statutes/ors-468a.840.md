@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,21 @@ ORS 468A.840 — Report to Legislative Assembly. Chapter 468A (Chapter 468A), 20
 
 ## Full text
 
-468A.840 Report to Legislative Assembly.
+468A.840 Report to Legislative Assembly. (1) The Department of Environmental Quality shall annually report regarding community smoke response plans and the wildfire smoke monitoring program to a committee or interim committee of the Legislative Assembly related to wildfire issues, in the manner provided in ORS 192.245, to the State Wildfire Programs Director and to the Wildfire Programs Advisory Council.
 
-(1) The Department of Environmental Quality shall annually report regarding community smoke response plans and the wildfire smoke monitoring program to a committee or interim committee of the Legislative Assembly related to wildfire issues, in the manner provided in ORS 192.245, to the State Wildfire Programs Director and to the Wildfire Programs Advisory Council.
+(2) The report shall include, but need not be limited to:
 
-(2) The report shall include, but need not be limited to: (a) A status report on the implementation of community smoke response plans, a status report regarding communities with a one-hour smoke intrusion exemption and a report on wildfire smoke monitoring, including prescribed fire activities as tracked and reported by the State Forestry Department; (b) The amount of moneys expended during the prior 12 months for wildfire and prescribed fire smoke monitoring, along with amounts expended for community smoke response plan development and implementation; and (c) Any recommendations of the Department of Environmental Quality for legislative action, including but not limited to current or future resource or funding needs for the wildfire smoke monitoring program.
+(a) A status report on the implementation of community smoke response plans, a status report regarding communities with a one-hour smoke intrusion exemption and a report on wildfire smoke monitoring, including prescribed fire activities as tracked and reported by the State Forestry Department;
 
-(3) As used in this section “community smoke response plans,” “one-hour smoke intrusion exemption” and “wildfire smoke monitoring” refer to components of programs the department develops and implements under ORS 468A.830, 468A.833 and 468A.836. [2025 c.590 §13] Note: 468A.840 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 468A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. CREMATORY INCINERATORS 
+(b) The amount of moneys expended during the prior 12 months for wildfire and prescribed fire smoke monitoring, along with amounts expended for community smoke response plan development and implementation; and
+
+(c) Any recommendations of the Department of Environmental Quality for legislative action, including but not limited to current or future resource or funding needs for the wildfire smoke monitoring program.
+
+(3) As used in this section “community smoke response plans,” “one-hour smoke intrusion exemption” and “wildfire smoke monitoring” refer to components of programs the department develops and implements under ORS 468A.830, 468A.833 and 468A.836. [2025 c.590 §13]
+
+Note: 468A.840 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 468A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
+
+CREMATORY INCINERATORS
 
 ## Provenance & change history
 

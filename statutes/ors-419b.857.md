@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 419B.857 — Pleadings; construction. Chapter 419B (Chapter 419B), 2025 Edit
 
 ## Full text
 
-419B.857 Pleadings; construction.
+419B.857 Pleadings; construction. (1) All petitions, answers, motions and other papers must be liberally construed with a view of substantial justice between the parties.
 
-(1) All petitions, answers, motions and other papers must be liberally construed with a view of substantial justice between the parties.
-
-(2) In every stage of an action, the court shall disregard an error or defect in a petition, answer, motion, other paper or proceeding that does not affect the substantial rights of the adverse party. [2001 c.622 §17] 
+(2) In every stage of an action, the court shall disregard an error or defect in a petition, answer, motion, other paper or proceeding that does not affect the substantial rights of the adverse party. [2001 c.622 §17]
 
 ## Provenance & change history
 

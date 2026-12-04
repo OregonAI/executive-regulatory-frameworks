@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,7 @@ ORS 56.080 — Withdrawal of certificates issued and filings accepted; explanato
 
 ## Full text
 
-56.080 Withdrawal of certificates issued and filings accepted; explanatory statement; withdrawal from filing.
-
-(1) Except as provided in subsections (2), (3),
-
-(4) and
-
-(5) of this section, within one year after a filing, the Secretary of State may withdraw any certificate the secretary issued or document the secretary filed, except filings under ORS chapter 647, on any ground existing at the time of the filing for which the secretary could have originally refused to issue the certificate or file the document. The secretary shall include in the record for the filing a statement that specifies the reason for the withdrawal and the nature of any other action the secretary took.
+56.080 Withdrawal of certificates issued and filings accepted; explanatory statement; withdrawal from filing. (1) Except as provided in subsections (2), (3), (4) and (5) of this section, within one year after a filing, the Secretary of State may withdraw any certificate the secretary issued or document the secretary filed, except filings under ORS chapter 647, on any ground existing at the time of the filing for which the secretary could have originally refused to issue the certificate or file the document. The secretary shall include in the record for the filing a statement that specifies the reason for the withdrawal and the nature of any other action the secretary took.
 
 (2) The secretary, within one year after a filing, may withdraw from filing any document the secretary filed if the person that submitted the document advises the office that the document was submitted prematurely or by inadvertence or mistake. The person that requests the withdrawal shall accompany the request with a written statement that reflects the basis of the person’s authority to request the withdrawal.
 
@@ -68,7 +62,7 @@ ORS 56.080 — Withdrawal of certificates issued and filings accepted; explanato
 
 (7) A withdrawal of a document from filing under this section is retroactive to the date of the filing but does not relieve a person of any liability the person may have incurred while the document was filed with the office. The Secretary of State is not required to refund any fees paid in conjunction with a document that the secretary withdraws.
 
-(8) At any time before a delayed effective date specified in a document, the secretary shall withdraw the document at the written request of the person or persons who originally filed the document with the secretary. The document after withdrawal has no further effect and must be treated as if the document had not been filed. The person that requests the withdrawal shall accompany the request with a written statement that reflects the basis of the person’s authority to request the withdrawal. [1967 c.576 §2; 1981 c.633 §2; 1983 c.717 §4; 1985 c.728 §§3,3a; 1987 c.414 §59; 1989 c.1040 §1; 1999 c.652 §6; 2001 c.315 §§39,40; 2009 c.541 §1; 2013 c.158 §18; 2023 c.34 §1] 
+(8) At any time before a delayed effective date specified in a document, the secretary shall withdraw the document at the written request of the person or persons who originally filed the document with the secretary. The document after withdrawal has no further effect and must be treated as if the document had not been filed. The person that requests the withdrawal shall accompany the request with a written statement that reflects the basis of the person’s authority to request the withdrawal. [1967 c.576 §2; 1981 c.633 §2; 1983 c.717 §4; 1985 c.728 §§3,3a; 1987 c.414 §59; 1989 c.1040 §1; 1999 c.652 §6; 2001 c.315 §§39,40; 2009 c.541 §1; 2013 c.158 §18; 2023 c.34 §1]
 
 ## Provenance & change history
 

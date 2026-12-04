@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419C.085 — Citation in lieu of custody. Chapter 419C (Chapter 419C), 2025 
 
 ## Full text
 
-419C.085 Citation in lieu of custody. In lieu of taking a youth into custody, a peace officer may issue a citation to a youth for the same offenses and under the same circumstances that a citation may be issued to an adult. Unless the citation is issued for violation of law or ordinance for which an order has been entered pursuant to ORS 419C.370, the citation is returnable to the juvenile court of the county in which the citation is issued. Law enforcement agencies in a county, in consultation with the juvenile court of the county, may develop a form for citations issued pursuant to this section. The peace officer shall send a copy of the citation to the district attorney. [1993 c.33 §159; 2001 c.870 §16] 
+419C.085 Citation in lieu of custody. In lieu of taking a youth into custody, a peace officer may issue a citation to a youth for the same offenses and under the same circumstances that a citation may be issued to an adult. Unless the citation is issued for violation of law or ordinance for which an order has been entered pursuant to ORS 419C.370, the citation is returnable to the juvenile court of the county in which the citation is issued. Law enforcement agencies in a county, in consultation with the juvenile court of the county, may develop a form for citations issued pursuant to this section. The peace officer shall send a copy of the citation to the district attorney. [1993 c.33 §159; 2001 c.870 §16]
 
 ## Provenance & change history
 

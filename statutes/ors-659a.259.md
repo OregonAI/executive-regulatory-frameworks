@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 659A.259 — Eviction from employee housing or discrimination against employ
 
 ## Full text
 
-659A.259 Eviction from employee housing or discrimination against employee for reporting violations of ORS 659A.250 to 659A.262 prohibited; enforcement.
+659A.259 Eviction from employee housing or discrimination against employee for reporting violations of ORS 659A.250 to 659A.262 prohibited; enforcement. (1) It is an unlawful employment practice for an employer to expel or evict from housing referred to in ORS 659A.250 to 659A.262 or to discharge, demote, suspend from employment or in any other manner discriminate or retaliate against an employee or any member of the employee’s household for the reason that the employee or any member of the employee’s household has:
 
-(1) It is an unlawful employment practice for an employer to expel or evict from housing referred to in ORS 659A.250 to 659A.262 or to discharge, demote, suspend from employment or in any other manner discriminate or retaliate against an employee or any member of the employee’s household for the reason that the employee or any member of the employee’s household has: (a) Reported or complained concerning possible violations of ORS 659A.250 to 659A.262; or (b) Conferred with or invited to residential areas, any authorized person or invited person.
+(a) Reported or complained concerning possible violations of ORS 659A.250 to 659A.262; or
 
-(2) An employee or any member of the employee’s household may file a complaint under ORS 659A.820 for violations of this section and may bring a civil action under ORS 659A.885 and recover the relief as provided by ORS 659A.885
+(b) Conferred with or invited to residential areas, any authorized person or invited person.
 
-(1) and (3). [Formerly 659.295] 
+(2) An employee or any member of the employee’s household may file a complaint under ORS 659A.820 for violations of this section and may bring a civil action under ORS 659A.885 and recover the relief as provided by ORS 659A.885 (1) and (3). [Formerly 659.295]
 
 ## Provenance & change history
 

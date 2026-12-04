@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 72.3240 — “No arrival, no sale” term. Chapter 72 (Sales), 2025 Edition
 
 (1) The seller must properly ship conforming goods and if they arrive by any means the seller must tender them on arrival but the seller assumes no obligation that the goods will arrive unless the seller has caused the nonarrival; and
 
-(2) Where without fault of the seller the goods are in part lost or have so deteriorated as no longer to conform to the contract or arrive after the contract time, the buyer may proceed as if there had been casualty to identified goods as provided in ORS 72.6130. [1961 c.726 §72.3240] 
+(2) Where without fault of the seller the goods are in part lost or have so deteriorated as no longer to conform to the contract or arrive after the contract time, the buyer may proceed as if there had been casualty to identified goods as provided in ORS 72.6130. [1961 c.726 §72.3240]
 
 ## Provenance & change history
 

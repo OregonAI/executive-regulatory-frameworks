@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -63,7 +63,11 @@ ORS 36.110 — Definitions for ORS 36.100 to 36.238. Chapter 36 (Mediation and A
 
 (6) “Mediation agreement” means an agreement arising out of a mediation, including any term or condition of the agreement.
 
-(7) “Mediation communications” means: (a) All communications that are made, in the course of or in connection with a mediation, to a mediator, a mediation program or a party to, or any other person present at, the mediation proceedings; and (b) All memoranda, work products, documents and other materials, including any draft mediation agreement, that are prepared for or submitted in the course of or in connection with a mediation or by a mediator, a mediation program or a party to, or any other person present at, mediation proceedings.
+(7) “Mediation communications” means:
+
+(a) All communications that are made, in the course of or in connection with a mediation, to a mediator, a mediation program or a party to, or any other person present at, the mediation proceedings; and
+
+(b) All memoranda, work products, documents and other materials, including any draft mediation agreement, that are prepared for or submitted in the course of or in connection with a mediation or by a mediator, a mediation program or a party to, or any other person present at, mediation proceedings.
 
 (8) “Mediation program” means a program through which mediation is made available and includes the director, agents and employees of the program.
 
@@ -71,7 +75,7 @@ ORS 36.110 — Definitions for ORS 36.100 to 36.238. Chapter 36 (Mediation and A
 
 (10) “Public body” has the meaning given that term in ORS 174.109.
 
-(11) “State agency” means any state officer, board, commission, bureau, department, or division thereof, in the executive branch of state government. [1989 c.718 §3; 1997 c.670 §11; 2003 c.791 §§11,11a; 2005 c.817 §3] 
+(11) “State agency” means any state officer, board, commission, bureau, department, or division thereof, in the executive branch of state government. [1989 c.718 §3; 1997 c.670 §11; 2003 c.791 §§11,11a; 2005 c.817 §3]
 
 ## Provenance & change history
 

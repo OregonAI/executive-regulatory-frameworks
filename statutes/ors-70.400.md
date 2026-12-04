@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 70.400 — Action by limited partner upon refusal of general partner. Chapte
 
 ## Full text
 
-70.400 Action by limited partner upon refusal of general partner. A limited partner may bring an action in the right of a limited partnership to recover a judgment in its favor if general partners with authority to do so have refused to bring the action or if an effort to cause those general partners to bring the action is not likely to succeed. [1985 c.677 §57] 
+70.400 Action by limited partner upon refusal of general partner. A limited partner may bring an action in the right of a limited partnership to recover a judgment in its favor if general partners with authority to do so have refused to bring the action or if an effort to cause those general partners to bring the action is not likely to succeed. [1985 c.677 §57]
 
 ## Provenance & change history
 

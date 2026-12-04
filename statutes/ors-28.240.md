@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 28.240 — Procedure for certification to another state. Chapter 28 (Declara
 
 ## Full text
 
-28.240 Procedure for certification to another state. The procedures for certification from this state to the receiving state shall be those provided in the laws of the receiving state. [1983 c.103 §9] Note: See note under 28.200. 
+28.240 Procedure for certification to another state. The procedures for certification from this state to the receiving state shall be those provided in the laws of the receiving state. [1983 c.103 §9]
+
+Note: See note under 28.200.
 
 ## Provenance & change history
 

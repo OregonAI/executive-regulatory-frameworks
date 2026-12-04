@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 181A.310 — When notification of missing children clearinghouse required. C
 
 ## Full text
 
-181A.310 When notification of missing children clearinghouse required. A member of a law enforcement agency who has probable cause to believe that custodial interference in the first or second degree, or kidnapping in the first or second degree, with respect to a child has occurred shall notify the Oregon State Police missing children clearinghouse within 24 hours. [2015 c.134 §1] 
+181A.310 When notification of missing children clearinghouse required. A member of a law enforcement agency who has probable cause to believe that custodial interference in the first or second degree, or kidnapping in the first or second degree, with respect to a child has occurred shall notify the Oregon State Police missing children clearinghouse within 24 hours. [2015 c.134 §1]
 
 ## Provenance & change history
 

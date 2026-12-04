@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 87.730 — Expiration of lien for failure to bring timely foreclosure suit. 
 
 ## Full text
 
-87.730 Expiration of lien for failure to bring timely foreclosure suit. A lien created under ORS 87.705 expires unless suit to foreclose the lien is brought in an appropriate court no later than the 45th day after the date final payment to the agricultural producer is originally due or, if the producer extends the lien by filing a notice of lien under ORS 87.710, no later than the 225th day after the date final payment to the producer is originally due. [1973 c.647 §8; 2001 c.301 §14] 
+87.730 Expiration of lien for failure to bring timely foreclosure suit. A lien created under ORS 87.705 expires unless suit to foreclose the lien is brought in an appropriate court no later than the 45th day after the date final payment to the agricultural producer is originally due or, if the producer extends the lien by filing a notice of lien under ORS 87.710, no later than the 225th day after the date final payment to the producer is originally due. [1973 c.647 §8; 2001 c.301 §14]
 
 ## Provenance & change history
 

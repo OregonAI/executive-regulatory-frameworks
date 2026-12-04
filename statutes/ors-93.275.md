@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,19 @@ ORS 93.275 — Incidents not material facts to real property transaction; legisl
 
 ## Full text
 
-93.275 Incidents not material facts to real property transaction; legislative findings.
+93.275 Incidents not material facts to real property transaction; legislative findings. (1) The following are among incidents that are not material facts to a real property transaction:
 
-(1) The following are among incidents that are not material facts to a real property transaction: (a) The fact or suspicion that the real property or a neighboring property was the site of a death by violent crime, by suicide or by any other manner; (b) The fact or suspicion that the real property or a neighboring property was the site of a crime, political activity, religious activity or any other act or occurrence that does not adversely affect the physical condition of or title to real property; (c) The fact or suspicion that an owner or occupant of the real property has or had a blood-borne infection; (d) The fact or suspicion that a sex offender registered under ORS 163A.010, 163A.015, 163A.020 or 163A.025 resides in the area; and (e) The fact that a notice has been received that a neighboring property has been determined to be not fit for use under ORS 453.876.
+(a) The fact or suspicion that the real property or a neighboring property was the site of a death by violent crime, by suicide or by any other manner;
 
-(2) The Legislative Assembly finds that there is no known risk of the transmission of human immunodeficiency virus or acquired immune deficiency syndrome by casual contact. [1989 c.523 §3; subsection
+(b) The fact or suspicion that the real property or a neighboring property was the site of a crime, political activity, religious activity or any other act or occurrence that does not adversely affect the physical condition of or title to real property;
 
-(3) formerly 93.273; 2001 c.701 §1; 2003 c.559 §2; 2011 c.271 §21; 2019 c.280 §1] 
+(c) The fact or suspicion that an owner or occupant of the real property has or had a blood-borne infection;
+
+(d) The fact or suspicion that a sex offender registered under ORS 163A.010, 163A.015, 163A.020 or 163A.025 resides in the area; and
+
+(e) The fact that a notice has been received that a neighboring property has been determined to be not fit for use under ORS 453.876.
+
+(2) The Legislative Assembly finds that there is no known risk of the transmission of human immunodeficiency virus or acquired immune deficiency syndrome by casual contact. [1989 c.523 §3; subsection (3) formerly 93.273; 2001 c.701 §1; 2003 c.559 §2; 2011 c.271 §21; 2019 c.280 §1]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,7 @@ ORS 181A.800 — Compliance. Chapter 181A (State Police; Public Safety Standards
 
 ## Full text
 
-181A.800 Compliance. Notwithstanding ORS 181A.780, 181A.785 and 181A.790
-
-(3) and (6), if sufficient moneys are not appropriated to the Department of Justice for purposes of making grants under ORS 181A.805, a deadly physical force planning authority created by ORS 181A.780 or a law enforcement agency is not required to comply with any requirement of ORS 181A.780, 181A.785 or 181A.790
-
-(3) or
-
-(6) for which the law enforcement agency is entitled to reimbursement under ORS 181A.805. [Formerly 181.793] 
+181A.800 Compliance. Notwithstanding ORS 181A.780, 181A.785 and 181A.790 (3) and (6), if sufficient moneys are not appropriated to the Department of Justice for purposes of making grants under ORS 181A.805, a deadly physical force planning authority created by ORS 181A.780 or a law enforcement agency is not required to comply with any requirement of ORS 181A.780, 181A.785 or 181A.790 (3) or (6) for which the law enforcement agency is entitled to reimbursement under ORS 181A.805. [Formerly 181.793]
 
 ## Provenance & change history
 

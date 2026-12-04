@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419C.136 — Temporary hold to develop release plan; duration. Chapter 419C 
 
 ## Full text
 
-419C.136 Temporary hold to develop release plan; duration. If a parent, guardian or other person responsible for the youth cannot be found or will not take responsibility for the youth, no appropriate shelter care space is available and the youth cannot be released safely on recognizance or conditionally, a youth who is accused of an act which would be a crime if committed by an adult may be detained for a period of time not exceeding 36 hours from the time the youth first is taken into custody to allow the juvenile department counselor or other person designated by the juvenile court to develop a release plan to insure the youth’s safety and appearance in court. Such detention shall conform to the limitations of ORS 419C.130. [1993 c.33 §170; 1995 c.422 §73e] 
+419C.136 Temporary hold to develop release plan; duration. If a parent, guardian or other person responsible for the youth cannot be found or will not take responsibility for the youth, no appropriate shelter care space is available and the youth cannot be released safely on recognizance or conditionally, a youth who is accused of an act which would be a crime if committed by an adult may be detained for a period of time not exceeding 36 hours from the time the youth first is taken into custody to allow the juvenile department counselor or other person designated by the juvenile court to develop a release plan to insure the youth’s safety and appearance in court. Such detention shall conform to the limitations of ORS 419C.130. [1993 c.33 §170; 1995 c.422 §73e]
 
 ## Provenance & change history
 

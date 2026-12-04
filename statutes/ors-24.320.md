@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 24.320 — Supplementary general principles of law. Chapter 24 (Enforcement 
 
 ## Full text
 
-24.320 Supplementary general principles of law. Unless displaced by particular provisions of ORS 24.260 to 24.335, the principles of law and equity, including the law merchant, and the law relative to capacity to contract, principal and agent, estoppel, fraud, misrepresentation, duress, coercion, mistake, bankruptcy or other validating or invalidating causes supplement its provisions. [1991 c.202 §14] 
+24.320 Supplementary general principles of law. Unless displaced by particular provisions of ORS 24.260 to 24.335, the principles of law and equity, including the law merchant, and the law relative to capacity to contract, principal and agent, estoppel, fraud, misrepresentation, duress, coercion, mistake, bankruptcy or other validating or invalidating causes supplement its provisions. [1991 c.202 §14]
 
 ## Provenance & change history
 

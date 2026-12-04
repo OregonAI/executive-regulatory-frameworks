@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -160,7 +160,7 @@ ORS 468A.035 — General comprehensive plan. Chapter 468A (Chapter 468A), 2025 E
 
 ## Full text
 
-468A.035 General comprehensive plan. Subject to policy direction by the Environmental Quality Commission, the Department of Environmental Quality shall prepare and develop a general comprehensive plan for the control or abatement of existing air pollution and for the control or prevention of new air pollution in any area of the state in which air pollution is found already existing or in danger of existing. The plan shall recognize varying requirements for different areas of the state. [Formerly 449.782 and then 468.305] 
+468A.035 General comprehensive plan. Subject to policy direction by the Environmental Quality Commission, the Department of Environmental Quality shall prepare and develop a general comprehensive plan for the control or abatement of existing air pollution and for the control or prevention of new air pollution in any area of the state in which air pollution is found already existing or in danger of existing. The plan shall recognize varying requirements for different areas of the state. [Formerly 449.782 and then 468.305]
 
 ## Provenance & change history
 

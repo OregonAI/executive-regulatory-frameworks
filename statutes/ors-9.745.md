@@ -23,7 +23,7 @@ enacted: 1979
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.745 — Statutes of limitation suspended. Chapter 9 (Oregon State Bar; Att
 
 ## Full text
 
-9.745 Statutes of limitation suspended. Any applicable statute of limitations or time limit for the filing set by statute or rule of court as it relates to the affected licensee’s clients shall be suspended automatically by the filing of a petition for jurisdiction under ORS 9.705 to 9.757 for a period of 120 days following the date of filing of such petition. [1979 c.252 §8; 1985 c.512 §11; 1989 c.1052 §22; 2023 c.72 §28; 2025 c.32 §55] 
+9.745 Statutes of limitation suspended. Any applicable statute of limitations or time limit for the filing set by statute or rule of court as it relates to the affected licensee’s clients shall be suspended automatically by the filing of a petition for jurisdiction under ORS 9.705 to 9.757 for a period of 120 days following the date of filing of such petition. [1979 c.252 §8; 1985 c.512 §11; 1989 c.1052 §22; 2023 c.72 §28; 2025 c.32 §55]
 
 ## Provenance & change history
 

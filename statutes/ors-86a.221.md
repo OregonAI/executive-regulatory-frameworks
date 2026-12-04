@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,23 +48,31 @@ ORS 86A.221 — Continuing education requirements for mortgage loan originator; 
 
 ## Full text
 
-86A.221 Continuing education requirements for mortgage loan originator; credit allowed.
+86A.221 Continuing education requirements for mortgage loan originator; credit allowed. (1) A licensed mortgage loan originator each year shall complete at least eight hours of an approved course of continuing education that:
 
-(1) A licensed mortgage loan originator each year shall complete at least eight hours of an approved course of continuing education that: (a) At a minimum, must include: (A) Three hours devoted to federal laws and regulations; (B) Two hours devoted to ethics, with instruction concerning fraud, consumer protection and fair lending; and (C) Two hours devoted to lending standards applicable to nontraditional mortgages; and (b) May include additional requirements as the Director of the Department of Consumer and Business Services may establish by rule, including on topics of implicit bias, including racial bias.
+(a) At a minimum, must include:
+
+(A) Three hours devoted to federal laws and regulations;
+
+(B) Two hours devoted to ethics, with instruction concerning fraud, consumer protection and fair lending; and
+
+(C) Two hours devoted to lending standards applicable to nontraditional mortgages; and
+
+(b) May include additional requirements as the Director of the Department of Consumer and Business Services may establish by rule, including on topics of implicit bias, including racial bias.
 
 (2) For purposes of this section, an approved course of continuing education is a course that the Nationwide Mortgage Licensing System and Registry has reviewed and for which the Nationwide Mortgage Licensing System and Registry has approved the contents, provider, instructional standards and means and methods of delivery, using reasonable standards.
 
 (3) This section does not preclude a licensed mortgage loan originator’s employer or a subsidiary, agent or affiliate of the employer from providing an approved course of continuing education.
 
-(4) For the purposes of the requirement set forth in subsection
+(4) For the purposes of the requirement set forth in subsection (1) of this section, the director shall accept an approved course of continuing education that a licensed mortgage loan originator completed in another state.
 
-(1) of this section, the director shall accept an approved course of continuing education that a licensed mortgage loan originator completed in another state.
+(5) A licensed mortgage loan originator:
 
-(5) A licensed mortgage loan originator: (a) May receive credit for a continuing education course only in the year in which the licensed mortgage loan originator takes the course, unless the director under ORS 86A.218 permits or requires the mortgage loan originator to make up a deficiency in continuing education; and (b) May not for the purposes of meeting the requirement set forth in subsection
+(a) May receive credit for a continuing education course only in the year in which the licensed mortgage loan originator takes the course, unless the director under ORS 86A.218 permits or requires the mortgage loan originator to make up a deficiency in continuing education; and
 
-(1) of this section take the same approved course of continuing education in the same year or in any two successive years.
+(b) May not for the purposes of meeting the requirement set forth in subsection (1) of this section take the same approved course of continuing education in the same year or in any two successive years.
 
-(6) A licensed mortgage loan originator who is also approved as an instructor for an approved course of continuing education may receive two hours of credit toward the licensed mortgage loan originator’s own continuing education requirement for each hour of the approved course of continuing education that the licensed mortgage loan originator teaches. [2009 c.863 §7; 2021 c.506 §2] 
+(6) A licensed mortgage loan originator who is also approved as an instructor for an approved course of continuing education may receive two hours of credit toward the licensed mortgage loan originator’s own continuing education requirement for each hour of the approved course of continuing education that the licensed mortgage loan originator teaches. [2009 c.863 §7; 2021 c.506 §2]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 657B.355 — Bureau of Labor and Industries to have oversight for provisions
 
 ## Full text
 
-657B.355 Bureau of Labor and Industries to have oversight for provisions relating to job retention, retaliation and discrimination; rules. Notwithstanding any other provision under this chapter, the Bureau of Labor and Industries is responsible for administrative and regulatory oversight regarding the requirements under ORS 657B.060, and the provisions of ORS 657B.070 relating to retaliation and discrimination, and shall adopt any rules necessary and proper for the administration of those sections. [2025 c.85 §2] 
+657B.355 Bureau of Labor and Industries to have oversight for provisions relating to job retention, retaliation and discrimination; rules. Notwithstanding any other provision under this chapter, the Bureau of Labor and Industries is responsible for administrative and regulatory oversight regarding the requirements under ORS 657B.060, and the provisions of ORS 657B.070 relating to retaliation and discrimination, and shall adopt any rules necessary and proper for the administration of those sections. [2025 c.85 §2]
 
 ## Provenance & change history
 

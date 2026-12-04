@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,27 @@ ORS 286A.830 — Definitions for ORS 286A.830 to 286A.863. Chapter 286A (Chapter
 
 (2) “Article XI-G bonds” means bonds issued under the authority of Article XI-G of the Oregon Constitution for the benefit of a public university or a community college.
 
-(3) “Bond-related costs” means: (a) The costs of paying the principal of, the interest on and the premium, if any, on higher education bonds; (b) The costs and expenses of issuing, administering and maintaining higher education bonds including, but not limited to: (A) Costs and expenses of redeeming higher education bonds; (B) Amounts due in connection with credit enhancement devices or agreements for exchange of interest rates; and (C) Fees, administrative costs and expenses of the State Treasurer, the Oregon Department of Administrative Services or the Higher Education Coordinating Commission, including the costs of consultants or advisers retained by the State Treasurer, the department or the commission; (c) The costs of funding reserves for the higher education bonds; (d) Capitalized interest for the higher education bonds; (e) Rebates or penalties due to the United States in connection with the higher education bonds; (f) Expenses and liabilities arising from an inquiry, audit or other action relating to the higher education bonds by a federal or state regulatory body, including, but not limited to, legal expenses; and (g) Any other costs or expenses that the State Treasurer, the department or the commission determines are necessary or desirable in connection with issuing and maintaining the higher education bonds.
+(3) “Bond-related costs” means:
+
+(a) The costs of paying the principal of, the interest on and the premium, if any, on higher education bonds;
+
+(b) The costs and expenses of issuing, administering and maintaining higher education bonds including, but not limited to:
+
+(A) Costs and expenses of redeeming higher education bonds;
+
+(B) Amounts due in connection with credit enhancement devices or agreements for exchange of interest rates; and
+
+(C) Fees, administrative costs and expenses of the State Treasurer, the Oregon Department of Administrative Services or the Higher Education Coordinating Commission, including the costs of consultants or advisers retained by the State Treasurer, the department or the commission;
+
+(c) The costs of funding reserves for the higher education bonds;
+
+(d) Capitalized interest for the higher education bonds;
+
+(e) Rebates or penalties due to the United States in connection with the higher education bonds;
+
+(f) Expenses and liabilities arising from an inquiry, audit or other action relating to the higher education bonds by a federal or state regulatory body, including, but not limited to, legal expenses; and
+
+(g) Any other costs or expenses that the State Treasurer, the department or the commission determines are necessary or desirable in connection with issuing and maintaining the higher education bonds.
 
 (4) “Community college” means a community college or community college district as defined in ORS 341.005.
 
@@ -76,7 +96,7 @@ ORS 286A.830 — Definitions for ORS 286A.830 to 286A.863. Chapter 286A (Chapter
 
 (13) “Refunding bond” means an Article XI-F(1) bond issued for the purpose of refunding an outstanding Article XI-F(1) bond, or an Article XI-G bond issued for the purpose of refunding an outstanding Article XI-G bond, regardless of whether the refunding is on a current, advance, forward delivery, synthetic or other basis.
 
-(14) “Revenue sufficiency” means the condition of having revenues, not including amounts appropriated by the Legislative Assembly from the General Fund, that are conservatively estimated to be lawfully available and sufficient to pay debt service on particular Article XI-F(1) bonds and operate the projects financed with the proceeds of those Article XI-F(1) bonds. [2015 c.828 §2; 2016 c.66 §9; 2017 c.9 §9] 
+(14) “Revenue sufficiency” means the condition of having revenues, not including amounts appropriated by the Legislative Assembly from the General Fund, that are conservatively estimated to be lawfully available and sufficient to pay debt service on particular Article XI-F(1) bonds and operate the projects financed with the proceeds of those Article XI-F(1) bonds. [2015 c.828 §2; 2016 c.66 §9; 2017 c.9 §9]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 60.813 — Dissenters’ rights. Chapter 60 (Private Corporations), 2025 Edi
 
 ## Full text
 
-60.813 Dissenters’ rights. Unless otherwise provided in a corporation’s articles of incorporation or bylaws before a control share acquisition has occurred, in the event control shares acquired in a control share acquisition are accorded voting rights and the acquiring person or acquiring group owns, or has the power to direct the voting of, other than solely through the holding of immediately revocable proxies, voting shares with a majority or more of the total voting power of all voting shares, any holder of voting shares of the issuing public corporation who does not vote in favor of the restoration of voting rights shall be entitled to dissent from such restoration and obtain the fair value of the holder’s shares. ORS 60.551 and 60.557 to 60.594 shall apply to dissenters’ rights created under this section, except that for purposes of this section, fair value may not be a value less than the highest price paid per share by the acquiring person or acquiring group in the control share acquisition. ORS 60.554 shall not apply to dissenters’ rights created under this section. [1989 c.4 §5] Note: See note under 60.801. 
+60.813 Dissenters’ rights. Unless otherwise provided in a corporation’s articles of incorporation or bylaws before a control share acquisition has occurred, in the event control shares acquired in a control share acquisition are accorded voting rights and the acquiring person or acquiring group owns, or has the power to direct the voting of, other than solely through the holding of immediately revocable proxies, voting shares with a majority or more of the total voting power of all voting shares, any holder of voting shares of the issuing public corporation who does not vote in favor of the restoration of voting rights shall be entitled to dissent from such restoration and obtain the fair value of the holder’s shares. ORS 60.551 and 60.557 to 60.594 shall apply to dissenters’ rights created under this section, except that for purposes of this section, fair value may not be a value less than the highest price paid per share by the acquiring person or acquiring group in the control share acquisition. ORS 60.554 shall not apply to dissenters’ rights created under this section. [1989 c.4 §5]
+
+Note: See note under 60.801.
 
 ## Provenance & change history
 

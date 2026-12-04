@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 98.362 — Delivery of unclaimed securities or distributions. Chapter 98 (Lo
 
 ## Full text
 
-98.362 Delivery of unclaimed securities or distributions.
+98.362 Delivery of unclaimed securities or distributions. (1) The holder of a security or distribution presumed abandoned under ORS 98.322 shall deliver a certificate of ownership or other evidence of ownership to the State Treasurer as follows:
 
-(1) The holder of a security or distribution presumed abandoned under ORS 98.322 shall deliver a certificate of ownership or other evidence of ownership to the State Treasurer as follows: (a) The original certificate shall be delivered to the State Treasurer when it is held or controlled by the holder. (b) A duplicate certificate shall be issued to the State Treasurer when the holder does not hold or control the original.
+(a) The original certificate shall be delivered to the State Treasurer when it is held or controlled by the holder.
 
-(2) After issuance of a duplicate certificate under subsection
+(b) A duplicate certificate shall be issued to the State Treasurer when the holder does not hold or control the original.
 
-(1) of this section, the rights of a protected purchaser of the original certificate are governed by ORS 78.4050. In such event, the protected purchaser may seek recovery against the State Treasurer to the extent allowed under the Oregon Constitution. [1957 c.670 §15; 1967 c.357 §4; 1983 c.716 §11; 1985 c.403 §2; 1993 c.694 §9; 1995 c.328 §70; 2019 c.678 §14; 2023 c.238 §2] 
+(2) After issuance of a duplicate certificate under subsection (1) of this section, the rights of a protected purchaser of the original certificate are governed by ORS 78.4050. In such event, the protected purchaser may seek recovery against the State Treasurer to the extent allowed under the Oregon Constitution. [1957 c.670 §15; 1967 c.357 §4; 1983 c.716 §11; 1985 c.403 §2; 1993 c.694 §9; 1995 c.328 §70; 2019 c.678 §14; 2023 c.238 §2]
 
 ## Provenance & change history
 

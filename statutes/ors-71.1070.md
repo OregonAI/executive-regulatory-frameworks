@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 71.1070 — Captions. Chapter 71 (General Provisions for Uniform Commercial 
 
 ## Full text
 
-71.1070 Captions. The unit and section captions, though set forth in the Uniform Commercial Code, are not part of the statutory law of Oregon. [1961 c.726 §71.1070; 2009 c.181 §6] 
+71.1070 Captions. The unit and section captions, though set forth in the Uniform Commercial Code, are not part of the statutory law of Oregon. [1961 c.726 §71.1070; 2009 c.181 §6]
 
 ## Provenance & change history
 

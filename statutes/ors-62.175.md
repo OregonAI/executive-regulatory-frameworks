@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 62.175 — Capital stock; membership stock. Chapter 62 (Cooperatives), 2025 
 
 ## Full text
 
-62.175 Capital stock; membership stock.
-
-(1) Any cooperative, including a cooperative which requires a membership fee rather than the holding of membership stock as a prerequisite of membership, has power to issue the number of shares of capital stock stated in its articles. Such shares may be divided into more than one class with such designations, preferences, limitations and relative rights as shall be stated in the articles, except that capital stock as such shall have no voting power except as specifically authorized in this chapter.
+62.175 Capital stock; membership stock. (1) Any cooperative, including a cooperative which requires a membership fee rather than the holding of membership stock as a prerequisite of membership, has power to issue the number of shares of capital stock stated in its articles. Such shares may be divided into more than one class with such designations, preferences, limitations and relative rights as shall be stated in the articles, except that capital stock as such shall have no voting power except as specifically authorized in this chapter.
 
 (2) The articles may require that members own one or more shares of membership stock, and may provide limitations on the issuance and transferability of such stock. Unless restricted by the articles, stock other than membership stock may be issued or transferred without limitation.
 
@@ -58,7 +56,7 @@ ORS 62.175 — Capital stock; membership stock. Chapter 62 (Cooperatives), 2025 
 
 (4) No certificate shall be issued for any share until such share is fully paid.
 
-(5) Shareholders as such have no preemptive right to purchase additional shares. [1957 c.716 §12; 1963 c.156 §1] 
+(5) Shareholders as such have no preemptive right to purchase additional shares. [1957 c.716 §12; 1963 c.156 §1]
 
 ## Provenance & change history
 

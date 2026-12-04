@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.539 — Application to admission and reinstatement proceedings. Chapter 9 
 
 ## Full text
 
-9.539 Application to admission and reinstatement proceedings. ORS 9.534 and 9.536 apply to admission and reinstatement proceedings to the extent provided in the rules of procedure and the rules of the Supreme Court. However, the Supreme Court shall review the decisions of the disciplinary board in all such matters. [1983 c.618 §8; 2025 c.32 §35] 
+9.539 Application to admission and reinstatement proceedings. ORS 9.534 and 9.536 apply to admission and reinstatement proceedings to the extent provided in the rules of procedure and the rules of the Supreme Court. However, the Supreme Court shall review the decisions of the disciplinary board in all such matters. [1983 c.618 §8; 2025 c.32 §35]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 31.205 — Damages recoverable for defamation by periodical, radio, televisi
 
 ## Full text
 
-31.205 Damages recoverable for defamation by periodical, radio, television or motion pictures. Except as provided in ORS 31.210, in an action for damages on account of a defamatory statement published or broadcast in a printed or electronic newspaper, magazine or other periodical, or by radio, television or motion pictures, the plaintiff may recover any general and special damages that, by competent evidence, the plaintiff can prove to have suffered as a direct and proximate result of the publication of the defamatory statement. [Formerly 30.155; 2025 c.393 §1] 
+31.205 Damages recoverable for defamation by periodical, radio, television or motion pictures. Except as provided in ORS 31.210, in an action for damages on account of a defamatory statement published or broadcast in a printed or electronic newspaper, magazine or other periodical, or by radio, television or motion pictures, the plaintiff may recover any general and special damages that, by competent evidence, the plaintiff can prove to have suffered as a direct and proximate result of the publication of the defamatory statement. [Formerly 30.155; 2025 c.393 §1]
 
 ## Provenance & change history
 

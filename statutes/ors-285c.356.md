@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 285C.356 — Application for authorization. Chapter 285C (Chapter 285C), 202
 
 ## Full text
 
-285C.356 Application for authorization.
-
-(1) Following designation of a rural renewable energy development zone, an eligible business firm seeking an exemption under ORS 285C.362 may apply for authorization under ORS 285C.140.
+285C.356 Application for authorization. (1) Following designation of a rural renewable energy development zone, an eligible business firm seeking an exemption under ORS 285C.362 may apply for authorization under ORS 285C.140.
 
 (2) The firm shall include a written description of the locations, extent and expected real market value of the proposed renewable energy development project.
 
-(3) The firm shall be authorized if the firm would otherwise be authorized under ORS 285C.140, but the authorization is limited to investments in the renewable energy development project described in the application submitted by the firm. [2003 c.662 §71] 
+(3) The firm shall be authorized if the firm would otherwise be authorized under ORS 285C.140, but the authorization is limited to investments in the renewable energy development project described in the application submitted by the firm. [2003 c.662 §71]
 
 ## Provenance & change history
 

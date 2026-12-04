@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,11 @@ ORS 708A.680 — Contractual rights not restricted. Chapter 708A (Chapter 708A),
 
 (1) Restricts the rights of a financial institution to take or refuse to take any action pursuant to the financial institution’s deposit or other contract with the financial institution’s customer; or
 
-(2) Requires a financial institution to comply with any provision of ORS 708A.675 when acting pursuant to the provisions of the financial institution’s deposit or other contract with the financial institution’s customer. [2017 c.290 §3] Note: See note under 708A.670. PENALTIES 
+(2) Requires a financial institution to comply with any provision of ORS 708A.675 when acting pursuant to the provisions of the financial institution’s deposit or other contract with the financial institution’s customer. [2017 c.290 §3]
+
+Note: See note under 708A.670.
+
+PENALTIES
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -59,7 +59,7 @@ ORS 659A.272 — Employer required to provide leave. Chapter 659A (Chapter 659A)
 
 (4) To obtain services from a victim services provider for the eligible employee or the employee’s minor child or dependent.
 
-(5) To relocate or take steps to secure an existing home to ensure the health and safety of the eligible employee or the employee’s minor child or dependent. [2007 c.180 §3; 2011 c.687 §2; 2023 c.549 §12] 
+(5) To relocate or take steps to secure an existing home to ensure the health and safety of the eligible employee or the employee’s minor child or dependent. [2007 c.180 §3; 2011 c.687 §2; 2023 c.549 §12]
 
 ## Provenance & change history
 

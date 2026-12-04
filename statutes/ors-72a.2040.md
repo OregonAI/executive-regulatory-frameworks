@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 72A.2040 — Formation in general. Chapter 72A (Leases), 2025 Edition.
 
 ## Full text
 
-72A.2040 Formation in general.
-
-(1) A lease contract may be made in any manner sufficient to show agreement, including conduct by both parties which recognizes the existence of a lease contract.
+72A.2040 Formation in general. (1) A lease contract may be made in any manner sufficient to show agreement, including conduct by both parties which recognizes the existence of a lease contract.
 
 (2) An agreement sufficient to constitute a lease contract may be found although the moment of its making is undetermined.
 
-(3) Although one or more terms are left open, a lease contract does not fail for indefiniteness if the parties have intended to make a lease contract and there is a reasonably certain basis for giving an appropriate remedy. [1989 c.676 §13] 
+(3) Although one or more terms are left open, a lease contract does not fail for indefiniteness if the parties have intended to make a lease contract and there is a reasonably certain basis for giving an appropriate remedy. [1989 c.676 §13]
 
 ## Provenance & change history
 

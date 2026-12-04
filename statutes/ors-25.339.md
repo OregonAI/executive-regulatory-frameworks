@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 25.339 — Priority of medical support notice. Chapter 25 (Child Support Ser
 
 ## Full text
 
-25.339 Priority of medical support notice. A medical support notice issued under ORS 25.325 has priority over any previously filed attachment, execution, garnishment or assignment of income other than a withholding order issued for monetary support, unless otherwise requested by the obligee. [2003 c.637 §11] 
+25.339 Priority of medical support notice. A medical support notice issued under ORS 25.325 has priority over any previously filed attachment, execution, garnishment or assignment of income other than a withholding order issued for monetary support, unless otherwise requested by the obligee. [2003 c.637 §11]
 
 ## Provenance & change history
 

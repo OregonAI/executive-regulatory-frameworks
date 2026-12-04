@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -61,13 +61,9 @@ ORS 181A.650 — Judicial review of department’s final order; reapplication fo
 
 ## Full text
 
-181A.650 Judicial review of department’s final order; reapplication for certification; rules.
+181A.650 Judicial review of department’s final order; reapplication for certification; rules. (1) An instructor or a public safety officer, except a youth correction officer, aggrieved by the findings and order of the Department of Public Safety Standards and Training may, as provided in ORS 183.480, file an appeal with the Court of Appeals from the final order of the department.
 
-(1) An instructor or a public safety officer, except a youth correction officer, aggrieved by the findings and order of the Department of Public Safety Standards and Training may, as provided in ORS 183.480, file an appeal with the Court of Appeals from the final order of the department.
-
-(2) The department shall recommend and the Board on Public Safety Standards and Training shall establish by rule a policy and procedures governing the circumstances under which a public safety officer or instructor who has had certification denied or revoked pursuant to ORS 181A.630 and 181A.640 and subsection
-
-(1) of this section may reapply for certification and specifying the circumstances under which the public safety officer or instructor may not reapply. [Formerly 181.664] 
+(2) The department shall recommend and the Board on Public Safety Standards and Training shall establish by rule a policy and procedures governing the circumstances under which a public safety officer or instructor who has had certification denied or revoked pursuant to ORS 181A.630 and 181A.640 and subsection (1) of this section may reapply for certification and specifying the circumstances under which the public safety officer or instructor may not reapply. [Formerly 181.664]
 
 ## Provenance & change history
 

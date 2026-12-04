@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 36.264 — Civil immunity for mediators and mediation service providers. Cha
 
 ## Full text
 
-36.264 Civil immunity for mediators and mediation service providers. Mediators and agricultural mediation service providers are immune from civil liability for, or resulting from, any act or omission done or made while engaged in efforts to assist or facilitate a mediation under ORS 36.252 to 36.268, unless the act or omission was made or done in bad faith, with malicious intent or in a manner exhibiting a willful, wanton disregard of the rights, safety or property of another. [1989 c.967 §9; 2015 c.202 §8] Note: See note under 36.252. 
+36.264 Civil immunity for mediators and mediation service providers. Mediators and agricultural mediation service providers are immune from civil liability for, or resulting from, any act or omission done or made while engaged in efforts to assist or facilitate a mediation under ORS 36.252 to 36.268, unless the act or omission was made or done in bad faith, with malicious intent or in a manner exhibiting a willful, wanton disregard of the rights, safety or property of another. [1989 c.967 §9; 2015 c.202 §8]
+
+Note: See note under 36.252.
 
 ## Provenance & change history
 

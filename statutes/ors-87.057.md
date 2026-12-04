@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,19 +49,11 @@ ORS 87.057 — Notice of intent to foreclose; list of materials furnished and st
 
 ## Full text
 
-87.057 Notice of intent to foreclose; list of materials furnished and statement of prices; effect of failure to give notice.
+87.057 Notice of intent to foreclose; list of materials furnished and statement of prices; effect of failure to give notice. (1) A person intending to foreclose a lien shall deliver to the owner of the property upon which the lien is claimed and to the mortgagee a notice in writing not later than 10 days prior to commencement of the suit stating that such person, or others, intends to commence suit to foreclose the lien. Notice delivered to the mortgagee who received the notice required by ORS 87.025 shall be deemed in compliance with this subsection, unless the person giving notice has actual knowledge of a change of mortgagee.
 
-(1) A person intending to foreclose a lien shall deliver to the owner of the property upon which the lien is claimed and to the mortgagee a notice in writing not later than 10 days prior to commencement of the suit stating that such person, or others, intends to commence suit to foreclose the lien. Notice delivered to the mortgagee who received the notice required by ORS 87.025 shall be deemed in compliance with this subsection, unless the person giving notice has actual knowledge of a change of mortgagee.
+(2) Where a notice of intent to foreclose a lien has been given as provided by subsection (1) of this section, the sender of the notice upon demand of the owner shall furnish to the owner within five days after the demand a list of the materials and supplies with the charge therefor, or a statement of a contractual basis for the owner’s obligation, for which a claim will be made in the suit to foreclose.
 
-(2) Where a notice of intent to foreclose a lien has been given as provided by subsection
-
-(1) of this section, the sender of the notice upon demand of the owner shall furnish to the owner within five days after the demand a list of the materials and supplies with the charge therefor, or a statement of a contractual basis for the owner’s obligation, for which a claim will be made in the suit to foreclose.
-
-(3) A plaintiff or cross-complainant seeking to foreclose a lien in a suit to foreclose shall plead and prove compliance with subsections
-
-(1) and
-
-(2) of this section. No costs, disbursements or attorney fees otherwise allowable as provided by ORS 87.060 shall be allowed to any party failing to comply with the provisions of this section. [1975 c.466 §15; 1987 c.662 §11] 
+(3) A plaintiff or cross-complainant seeking to foreclose a lien in a suit to foreclose shall plead and prove compliance with subsections (1) and (2) of this section. No costs, disbursements or attorney fees otherwise allowable as provided by ORS 87.060 shall be allowed to any party failing to comply with the provisions of this section. [1975 c.466 §15; 1987 c.662 §11]
 
 ## Provenance & change history
 

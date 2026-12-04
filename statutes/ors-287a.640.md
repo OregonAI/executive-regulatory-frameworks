@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,11 +49,9 @@ ORS 287A.640 — Notice to commission of proposed issues; duty of public bodies 
 
 ## Full text
 
-287A.640 Notice to commission of proposed issues; duty of public bodies to assist; rules.
+287A.640 Notice to commission of proposed issues; duty of public bodies to assist; rules. (1) The Oregon Municipal Debt Advisory Commission may, by rule, require a public body to provide the commission with prior notice of proposed issuance of new bonds in a form and at times specified by the commission.
 
-(1) The Oregon Municipal Debt Advisory Commission may, by rule, require a public body to provide the commission with prior notice of proposed issuance of new bonds in a form and at times specified by the commission.
-
-(2) To assist the commission in carrying out its duties, a public body shall verify, at the request of the commission, the information maintained by the commission or the State Treasurer on the public body’s outstanding bonds. [Formerly 287.040] 
+(2) To assist the commission in carrying out its duties, a public body shall verify, at the request of the commission, the information maintained by the commission or the State Treasurer on the public body’s outstanding bonds. [Formerly 287.040]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 1.645 — Transfer, challenge, disqualification, supervision of person appoi
 
 ## Full text
 
-1.645 Transfer, challenge, disqualification, supervision of person appointed under ORS 1.635.
-
-(1) A judge pro tempore of a circuit court appointed to serve in any county or judicial district as provided in ORS 1.635 may, at any time while serving under the appointment, be transferred and assigned by the Supreme Court to serve as judge pro tempore in any one or more other counties or judicial districts during the term of the appointment.
+1.645 Transfer, challenge, disqualification, supervision of person appointed under ORS 1.635. (1) A judge pro tempore of a circuit court appointed to serve in any county or judicial district as provided in ORS 1.635 may, at any time while serving under the appointment, be transferred and assigned by the Supreme Court to serve as judge pro tempore in any one or more other counties or judicial districts during the term of the appointment.
 
 (2) Each judge pro tempore appointed and qualified as provided in ORS 1.635 has all the judicial powers, duties, jurisdiction and authority, while serving under the appointment, of a regularly elected and qualified judge of the court to which the judge pro tempore is appointed or assigned.
 
@@ -58,9 +56,7 @@ ORS 1.645 — Transfer, challenge, disqualification, supervision of person appoi
 
 (4) A judge pro tempore appointed as provided in ORS 1.635 is subject to disqualification to sit in any case for any of the causes specified in ORS 14.210 or 14.250.
 
-(5) A judge pro tempore appointed as provided in ORS 1.635 or assigned as provided in subsection
-
-(1) of this section to a court with one or more regularly elected and qualified judges on active duty shall be subject to the directions of the regular presiding judge of the court in respect to the assignment of cases and the general administration of the business of the court. [1975 c.706 §6] 
+(5) A judge pro tempore appointed as provided in ORS 1.635 or assigned as provided in subsection (1) of this section to a court with one or more regularly elected and qualified judges on active duty shall be subject to the directions of the regular presiding judge of the court in respect to the assignment of cases and the general administration of the business of the court. [1975 c.706 §6]
 
 ## Provenance & change history
 

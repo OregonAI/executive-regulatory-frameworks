@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -68,9 +68,15 @@ ORS 59.535 — Definitions for ORS 59.535 to 59.585. Chapter 59 (Securities Regu
 
 (9) “Security” means a share, participation or other interest in property, in a business, or in an obligation of an enterprise or other issuer, and includes a certificated security, an uncertificated security and a security account.
 
-(10) “Security account” means: (a) A reinvestment account associated with a security, a securities account with a broker, cash, cash equivalents, interest, earnings or dividends earned or declared on a security in an account, a reinvestment account or a brokerage account, whether or not credited to the account before the owner’s death; (b) A cash balance or other property held for or due to the owner of a security as a replacement for or product of an account security, whether or not credited to the account before the owner’s death; or (c) An investment management account, a safekeeping account or a custody account with a financial institution or trust company, as those terms are defined in ORS 706.008, including the securities in the account and cash, cash equivalents, interest, earnings or dividends earned or declared on a security in the account, whether or not credited to the account before the owner’s death.
+(10) “Security account” means:
 
-(11) “State” includes any state of the United States, the District of Columbia, the Commonwealth of Puerto Rico and any territory or possession subject to the legislative authority of the United States. [1991 c.306 §1; 2007 c.514 §1] 
+(a) A reinvestment account associated with a security, a securities account with a broker, cash, cash equivalents, interest, earnings or dividends earned or declared on a security in an account, a reinvestment account or a brokerage account, whether or not credited to the account before the owner’s death;
+
+(b) A cash balance or other property held for or due to the owner of a security as a replacement for or product of an account security, whether or not credited to the account before the owner’s death; or
+
+(c) An investment management account, a safekeeping account or a custody account with a financial institution or trust company, as those terms are defined in ORS 706.008, including the securities in the account and cash, cash equivalents, interest, earnings or dividends earned or declared on a security in the account, whether or not credited to the account before the owner’s death.
+
+(11) “State” includes any state of the United States, the District of Columbia, the Commonwealth of Puerto Rico and any territory or possession subject to the legislative authority of the United States. [1991 c.306 §1; 2007 c.514 §1]
 
 ## Provenance & change history
 

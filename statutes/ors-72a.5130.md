@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 72A.5130 — Cure by lessor of improper tender or delivery; replacement. Cha
 
 ## Full text
 
-72A.5130 Cure by lessor of improper tender or delivery; replacement.
+72A.5130 Cure by lessor of improper tender or delivery; replacement. (1) If any tender or delivery by the lessor or the supplier is rejected because it is nonconforming and the time for performance has not yet expired, the lessor or the supplier may seasonably notify the lessee of the lessor’s or the supplier’s intention to cure and may then make a conforming delivery within the time provided in the lease contract.
 
-(1) If any tender or delivery by the lessor or the supplier is rejected because it is nonconforming and the time for performance has not yet expired, the lessor or the supplier may seasonably notify the lessee of the lessor’s or the supplier’s intention to cure and may then make a conforming delivery within the time provided in the lease contract.
-
-(2) If the lessee rejects a nonconforming tender that the lessor or the supplier had reasonable grounds to believe would be acceptable with or without money allowance, the lessor or the supplier may have a further reasonable time to substitute a conforming tender if the lessor or the supplier seasonably notifies the lessee. [1989 c.676 §60] 
+(2) If the lessee rejects a nonconforming tender that the lessor or the supplier had reasonable grounds to believe would be acceptable with or without money allowance, the lessor or the supplier may have a further reasonable time to substitute a conforming tender if the lessor or the supplier seasonably notifies the lessee. [1989 c.676 §60]
 
 ## Provenance & change history
 

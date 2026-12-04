@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.497 — When limitation on liability not applicable. Chapter 30 (Actions 
 
 ## Full text
 
-30.497 When limitation on liability not applicable. Nothing in ORS 30.492 shall be construed to limit or otherwise affect the liability of any person for damages resulting from the person’s gross negligence or from the person’s reckless, wanton or intentional misconduct. [1985 c.376 §4] 
+30.497 When limitation on liability not applicable. Nothing in ORS 30.492 shall be construed to limit or otherwise affect the liability of any person for damages resulting from the person’s gross negligence or from the person’s reckless, wanton or intentional misconduct. [1985 c.376 §4]
 
 ## Provenance & change history
 

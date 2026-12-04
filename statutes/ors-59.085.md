@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -61,7 +61,11 @@ ORS 59.085 — Conditions imposed on registration. Chapter 59 (Securities Regula
 
 (2) That the security be sold only on a specified form of subscription or sale contract and that a signed or conformed copy of each contract be filed with the director or preserved for a period up to three years specified in the rule or order.
 
-(3) That any of the following be deposited in escrow on terms approved by the director: (a) Any security issued or to be issued for a consideration substantially different from the public offering price or for a consideration other than cash. (b) The proceeds from the sale of the security until the issuer receives an amount specified by the director. [1967 c.537 §10] 
+(3) That any of the following be deposited in escrow on terms approved by the director:
+
+(a) Any security issued or to be issued for a consideration substantially different from the public offering price or for a consideration other than cash.
+
+(b) The proceeds from the sale of the security until the issuer receives an amount specified by the director. [1967 c.537 §10]
 
 ## Provenance & change history
 

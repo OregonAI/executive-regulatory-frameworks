@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 40.085 — Rule 201(g). Instructing the jury. Chapter 40 (Evidence Code), 20
 
 ## Full text
 
-40.085 Rule 201(g). Instructing the jury.
+40.085 Rule 201(g). Instructing the jury. (1) In a civil action or proceeding, the court shall instruct the jury to accept as conclusive any fact or law judicially noticed.
 
-(1) In a civil action or proceeding, the court shall instruct the jury to accept as conclusive any fact or law judicially noticed.
-
-(2) In a criminal case, the court shall instruct the jury that it may, but is not required to, accept as conclusive any fact judicially noticed in favor of the prosecution. [1981 c.892 §12] 
+(2) In a criminal case, the court shall instruct the jury that it may, but is not required to, accept as conclusive any fact judicially noticed in favor of the prosecution. [1981 c.892 §12]
 
 ## Provenance & change history
 

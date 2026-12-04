@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 52.610 — Enforcement of judgment given by other justice. Chapter 52 (Civil
 
 ## Full text
 
-52.610 Enforcement of judgment given by other justice. A justice of the peace has authority and power to enforce a judgment given by the predecessor in office, or by a justice whose docket has been transferred to the justice of the peace, and to complete any unfinished business begun before such predecessor, or entered in such docket, as if the same had been given or begun before the justice of the peace. 
+52.610 Enforcement of judgment given by other justice. A justice of the peace has authority and power to enforce a judgment given by the predecessor in office, or by a justice whose docket has been transferred to the justice of the peace, and to complete any unfinished business begun before such predecessor, or entered in such docket, as if the same had been given or begun before the justice of the peace.
 
 ## Provenance & change history
 

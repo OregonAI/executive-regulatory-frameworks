@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 70.430 — Grounds for administrative action to inactivate certificate or re
 
 (4) The limited partnership does not notify the Secretary of State that its registered agent or registered office has been changed, that its registered agent has resigned or that its registered office has been discontinued; or
 
-(5) The limited partnership’s period of duration stated in its certificate of limited partnership expires. [1993 c.190 §13] 
+(5) The limited partnership’s period of duration stated in its certificate of limited partnership expires. [1993 c.190 §13]
 
 ## Provenance & change history
 

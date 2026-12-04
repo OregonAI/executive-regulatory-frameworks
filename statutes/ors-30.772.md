@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,37 @@ ORS 30.772 — Liability of landowner arising out of aviation activity; exceptio
 
 ## Full text
 
-30.772 Liability of landowner arising out of aviation activity; exceptions.
+30.772 Liability of landowner arising out of aviation activity; exceptions. (1) As used in this section:
 
-(1) As used in this section: (a) “Airstrip” means land that contains a runway or heliport operated and maintained for the takeoff and landing of motorized aircraft and that is registered with the Oregon Department of Aviation or the Federal Aviation Administration at the time of the flight at issue. (b) “Aviation activity” includes but is not limited to hang gliding, parachuting, paragliding and operating airplanes or ultralight aircraft. (c) “Charge” has the meaning given that term in ORS 105.672. (d) “Land” has the meaning given that term in ORS 105.672. (e) “Nonpublic airstrip” means an airstrip that is registered as a private use airport with the Oregon Department of Aviation or the Federal Aviation Administration at the time of the flight at issue. (f) “Owner” has the meaning given that term in ORS 105.672. (g) “Public airstrip” means an airstrip that is not a nonpublic airstrip.
+(a) “Airstrip” means land that contains a runway or heliport operated and maintained for the takeoff and landing of motorized aircraft and that is registered with the Oregon Department of Aviation or the Federal Aviation Administration at the time of the flight at issue.
+
+(b) “Aviation activity” includes but is not limited to hang gliding, parachuting, paragliding and operating airplanes or ultralight aircraft.
+
+(c) “Charge” has the meaning given that term in ORS 105.672.
+
+(d) “Land” has the meaning given that term in ORS 105.672.
+
+(e) “Nonpublic airstrip” means an airstrip that is registered as a private use airport with the Oregon Department of Aviation or the Federal Aviation Administration at the time of the flight at issue.
+
+(f) “Owner” has the meaning given that term in ORS 105.672.
+
+(g) “Public airstrip” means an airstrip that is not a nonpublic airstrip.
 
 (2) An owner of land is not liable for any personal injury, death or property damage arising from the use of land for purposes of aviation activity, unless the owner intentionally causes the injury, death or property damage.
 
-(3) Subsection
+(3) Subsection (2) of this section does not apply to any of the following:
 
-(2) of this section does not apply to any of the following: (a) An owner of a public airstrip. (b) An owner of a nonpublic airstrip if: (A) The owner is contacted by the operator of a motorized aircraft prior to the beginning of the aircraft’s flight; (B) The owner provides permission to the operator to use the owner’s land for activities related to the aircraft’s flight; and (C) Gross negligence of the owner causes injury, death or property damage related to the aircraft’s flight. (c) An owner of land who imposes a charge for the use of the land for aviation purposes. [2015 c.308 §1] 
+(a) An owner of a public airstrip.
+
+(b) An owner of a nonpublic airstrip if:
+
+(A) The owner is contacted by the operator of a motorized aircraft prior to the beginning of the aircraft’s flight;
+
+(B) The owner provides permission to the operator to use the owner’s land for activities related to the aircraft’s flight; and
+
+(C) Gross negligence of the owner causes injury, death or property damage related to the aircraft’s flight.
+
+(c) An owner of land who imposes a charge for the use of the land for aviation purposes. [2015 c.308 §1]
 
 ## Provenance & change history
 

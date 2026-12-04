@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 285B.596 — Funding of distressed area or nonurban water projects. Chapter 
 
 ## Full text
 
-285B.596 Funding of distressed area or nonurban water projects. Not less than 60 percent of the grants awarded from the Water Fund shall be used to provide assistance to distressed area or nonurban water projects. [Formerly 285.966; 2001 c.883 §39b; 2003 c.773 §52] 
+285B.596 Funding of distressed area or nonurban water projects. Not less than 60 percent of the grants awarded from the Water Fund shall be used to provide assistance to distressed area or nonurban water projects. [Formerly 285.966; 2001 c.883 §39b; 2003 c.773 §52]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 475C.916 — Authority of nurse to discuss medical use of marijuana. Chapter
 
 ## Full text
 
-475C.916 Authority of nurse to discuss medical use of marijuana. A nurse licensed under ORS 678.040 to 678.101 may discuss the medical use of marijuana with a person with whom the nurse has a patient-provider relationship. [2021 c.130 §2] (Rulemaking) 
+475C.916 Authority of nurse to discuss medical use of marijuana. A nurse licensed under ORS 678.040 to 678.101 may discuss the medical use of marijuana with a person with whom the nurse has a patient-provider relationship. [2021 c.130 §2]
+
+(Rulemaking)
 
 ## Provenance & change history
 

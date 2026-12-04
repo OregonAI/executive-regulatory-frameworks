@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 21.685 — Application for waiver or deferral of fees or court costs. Chapte
 
 ## Full text
 
-21.685 Application for waiver or deferral of fees or court costs. Upon request of a party, a court administrator shall provide a party with an application for waiver or deferral of fees or court costs. The form of the application must be consistent with the standards prescribed by the Chief Justice of the Supreme Court under ORS 21.682 (4). The application must contain a notice that the court may enter judgment against the applicant for any deferred fees or court costs. A fee may not be charged for providing the application or for the filing of an application. [2007 c.493 §3] 
+21.685 Application for waiver or deferral of fees or court costs. Upon request of a party, a court administrator shall provide a party with an application for waiver or deferral of fees or court costs. The form of the application must be consistent with the standards prescribed by the Chief Justice of the Supreme Court under ORS 21.682 (4). The application must contain a notice that the court may enter judgment against the applicant for any deferred fees or court costs. A fee may not be charged for providing the application or for the filing of an application. [2007 c.493 §3]
 
 ## Provenance & change history
 

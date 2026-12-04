@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 36.420 — Notice of arbitration hearing; open proceeding; compensation and 
 
 ## Full text
 
-36.420 Notice of arbitration hearing; open proceeding; compensation and expenses.
-
-(1) At least five days before the date set for an arbitration hearing, the arbitrator shall notify the clerk of the court of the time and place of the hearing. The clerk shall post a notice of the time and place of the hearing in a conspicuous place for trial notices at the principal location for the sitting of the court in the county in which the action was commenced.
+36.420 Notice of arbitration hearing; open proceeding; compensation and expenses. (1) At least five days before the date set for an arbitration hearing, the arbitrator shall notify the clerk of the court of the time and place of the hearing. The clerk shall post a notice of the time and place of the hearing in a conspicuous place for trial notices at the principal location for the sitting of the court in the county in which the action was commenced.
 
 (2) The arbitration proceeding and the records thereof shall be open to the public to the same extent as would a trial of the action in the court and the records thereof.
 
-(3) The compensation of the arbitrator and other expenses of the arbitration proceeding shall be the obligation of the parties or any of them as provided by rules made under ORS 36.400. However, if those rules require the parties or any of them to pay any of those expenses in advance, in the form of fees or otherwise, as a condition of arbitration, the rules shall also provide for the waiver in whole or in part, deferral in whole or in part, or both, of that payment by a party whom the court finds is then unable to pay all or any part of those advance expenses. Expenses so waived shall be paid by the state from funds available for the purpose. Expenses so deferred shall be paid, if necessary, by the state from funds available for the purpose, and the state shall be reimbursed according to the terms of the deferral. [Formerly 33.390; 1993 c.482 §2] 
+(3) The compensation of the arbitrator and other expenses of the arbitration proceeding shall be the obligation of the parties or any of them as provided by rules made under ORS 36.400. However, if those rules require the parties or any of them to pay any of those expenses in advance, in the form of fees or otherwise, as a condition of arbitration, the rules shall also provide for the waiver in whole or in part, deferral in whole or in part, or both, of that payment by a party whom the court finds is then unable to pay all or any part of those advance expenses. Expenses so waived shall be paid by the state from funds available for the purpose. Expenses so deferred shall be paid, if necessary, by the state from funds available for the purpose, and the state shall be reimbursed according to the terms of the deferral. [Formerly 33.390; 1993 c.482 §2]
 
 ## Provenance & change history
 

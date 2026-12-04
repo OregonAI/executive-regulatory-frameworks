@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 459A.872 — Exemptions; rules. Chapter 459A (Chapter 459A), 2025 Edition.
 
 ## Full text
 
-459A.872 Exemptions; rules.
+459A.872 Exemptions; rules. (1) A small producer is exempt from the requirement to be a member of a producer responsibility organization under ORS 459A.869.
 
-(1) A small producer is exempt from the requirement to be a member of a producer responsibility organization under ORS 459A.869.
-
-(2) The Environmental Quality Commission may adopt rules to exempt from the requirements of ORS 459A.869 producers that do not exceed a minimum market share of covered products sold in or into this state. [2021 c.681 §5] 
+(2) The Environmental Quality Commission may adopt rules to exempt from the requirements of ORS 459A.869 producers that do not exceed a minimum market share of covered products sold in or into this state. [2021 c.681 §5]
 
 ## Provenance & change history
 

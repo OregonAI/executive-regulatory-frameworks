@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.184 — Amount recoverable; attorney fees. Chapter 30 (Actions and Suits 
 
 ## Full text
 
-30.184 Amount recoverable; attorney fees. In any civil action brought under this section, the utility shall recover from the defendant the greater of actual damages, if any, or $100. Actual damages include the costs incurred on account of the bypassing, tampering or unauthorized reconnection, including but not limited to costs and expenses for investigation, disconnection, reconnection and service calls. The utility may recover punitive damages in addition to actual damages. The court may award reasonable attorney fees and expert witness fees to the prevailing party in an action under this section. [1989 c.670 §2; 1993 c.217 §1; 1995 c.618 §22] 
+30.184 Amount recoverable; attorney fees. In any civil action brought under this section, the utility shall recover from the defendant the greater of actual damages, if any, or $100. Actual damages include the costs incurred on account of the bypassing, tampering or unauthorized reconnection, including but not limited to costs and expenses for investigation, disconnection, reconnection and service calls. The utility may recover punitive damages in addition to actual damages. The court may award reasonable attorney fees and expert witness fees to the prevailing party in an action under this section. [1989 c.670 §2; 1993 c.217 §1; 1995 c.618 §22]
 
 ## Provenance & change history
 

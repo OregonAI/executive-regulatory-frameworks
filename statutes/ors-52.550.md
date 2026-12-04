@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 52.550 — When change of venue deemed complete. Chapter 52 (Civil Actions; 
 
 ## Full text
 
-52.550 When change of venue deemed complete. Upon the filing of the transcript and papers with the justice to whom the cause has been transferred, the change of venue shall be deemed complete, and thereafter the action shall proceed as though it had been commenced before such justice. 
+52.550 When change of venue deemed complete. Upon the filing of the transcript and papers with the justice to whom the cause has been transferred, the change of venue shall be deemed complete, and thereafter the action shall proceed as though it had been commenced before such justice.
 
 ## Provenance & change history
 

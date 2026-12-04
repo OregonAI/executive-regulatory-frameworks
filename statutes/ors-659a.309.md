@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,25 @@ ORS 659A.309 — Discrimination solely because of employment of another family m
 
 ## Full text
 
-659A.309 Discrimination solely because of employment of another family member prohibited; exceptions.
+659A.309 Discrimination solely because of employment of another family member prohibited; exceptions. (1) Except as provided in subsection (2) of this section, it is an unlawful employment practice for an employer solely because another member of an individual’s family works or has worked for that employer to:
 
-(1) Except as provided in subsection
+(a) Refuse to hire or employ an individual;
 
-(2) of this section, it is an unlawful employment practice for an employer solely because another member of an individual’s family works or has worked for that employer to: (a) Refuse to hire or employ an individual; (b) Bar or discharge from employment an individual; or (c) Discriminate against an individual in compensation or in terms, conditions or privileges of employment.
+(b) Bar or discharge from employment an individual; or
 
-(2) An employer is not required to hire or employ and is not prohibited from barring or discharging an individual if such action: (a) Would constitute a violation of any law of this state or of the United States, or any rule promulgated pursuant thereto, with which the employer is required to comply; (b) Would constitute a violation of the conditions of eligibility for receipt by the employer of financial assistance from the government of this state or the United States; (c) Would place the individual in a position of exercising supervisory, appointment or grievance adjustment authority over a member of the individual’s family or in a position of being subject to such authority which a member of the individual’s family exercises; or (d) Would cause the employer to disregard a bona fide occupational requirement reasonably necessary to the normal operation of the employer’s business.
+(c) Discriminate against an individual in compensation or in terms, conditions or privileges of employment.
 
-(3) As used in this section, “member of an individual’s family” means the spouse in a marriage, son, daughter, parent, brother, brother-in-law, sister, sister-in-law, son-in-law, daughter-in-law, parent-in-law, aunt, uncle, niece, nephew, stepparent or stepchild of the individual. [Formerly 659.340; 2015 c.629 §56] 
+(2) An employer is not required to hire or employ and is not prohibited from barring or discharging an individual if such action:
+
+(a) Would constitute a violation of any law of this state or of the United States, or any rule promulgated pursuant thereto, with which the employer is required to comply;
+
+(b) Would constitute a violation of the conditions of eligibility for receipt by the employer of financial assistance from the government of this state or the United States;
+
+(c) Would place the individual in a position of exercising supervisory, appointment or grievance adjustment authority over a member of the individual’s family or in a position of being subject to such authority which a member of the individual’s family exercises; or
+
+(d) Would cause the employer to disregard a bona fide occupational requirement reasonably necessary to the normal operation of the employer’s business.
+
+(3) As used in this section, “member of an individual’s family” means the spouse in a marriage, son, daughter, parent, brother, brother-in-law, sister, sister-in-law, son-in-law, daughter-in-law, parent-in-law, aunt, uncle, niece, nephew, stepparent or stepchild of the individual. [Formerly 659.340; 2015 c.629 §56]
 
 ## Provenance & change history
 

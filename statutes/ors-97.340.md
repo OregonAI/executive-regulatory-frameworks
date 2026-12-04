@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 97.340 — Effect of dedication. Chapter 97 (Rights and Duties Relating to C
 
 ## Full text
 
-97.340 Effect of dedication. After property is dedicated to cemetery purposes pursuant to ORS 97.310 to 97.330 and 97.360 (1), neither the dedication nor the title of a plot owner shall be affected by the dissolution of the cemetery authority by nonuser on its part, by alienation of the property, by any encumbrances, by sale under execution or otherwise, except as provided in ORS 97.310 to 97.350, 97.360 (2), 97.440, 97.510 to 97.650, 97.710, 97.720 and 97.810 to 97.865. 
+97.340 Effect of dedication. After property is dedicated to cemetery purposes pursuant to ORS 97.310 to 97.330 and 97.360 (1), neither the dedication nor the title of a plot owner shall be affected by the dissolution of the cemetery authority by nonuser on its part, by alienation of the property, by any encumbrances, by sale under execution or otherwise, except as provided in ORS 97.310 to 97.350, 97.360 (2), 97.440, 97.510 to 97.650, 97.710, 97.720 and 97.810 to 97.865.
 
 ## Provenance & change history
 

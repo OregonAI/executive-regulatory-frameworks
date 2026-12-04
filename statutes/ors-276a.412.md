@@ -23,7 +23,7 @@ enacted: 2018
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 276A.412 — Contracts for telecommunications equipment and services not to 
 
 ## Full text
 
-276A.412 Contracts for telecommunications equipment and services not to exceed 10 years; exception for broadband infrastructure; contract benefits for designated communities of interest.
+276A.412 Contracts for telecommunications equipment and services not to exceed 10 years; exception for broadband infrastructure; contract benefits for designated communities of interest. (1) For the purposes of ORS 276A.400 to 276A.412, the State Chief Information Officer may, in a manner that is consistent with the State Chief Information Officer’s rules, policies and standards, enter into a contract or contracts with telecommunications providers and equipment manufacturers for purchasing, using or operating telecommunications equipment and services for a period not to exceed 10 years.
 
-(1) For the purposes of ORS 276A.400 to 276A.412, the State Chief Information Officer may, in a manner that is consistent with the State Chief Information Officer’s rules, policies and standards, enter into a contract or contracts with telecommunications providers and equipment manufacturers for purchasing, using or operating telecommunications equipment and services for a period not to exceed 10 years.
+(2) Notwithstanding subsection (1) of this section, the State Chief Information Officer may enter into a contract or a configuration of agreements related to broadband infrastructure, including leases, maintenance and operations of broadband transmission equipment, for a period that exceeds 10 years.
 
-(2) Notwithstanding subsection
-
-(1) of this section, the State Chief Information Officer may enter into a contract or a configuration of agreements related to broadband infrastructure, including leases, maintenance and operations of broadband transmission equipment, for a period that exceeds 10 years.
-
-(3) For purposes of ORS 276A.206, the State Chief Information Officer may extend the benefits of telecommunications contracts for broadband networks, communications systems, equipment and services to nonprofit organizations that the State Chief Information Officer designates as communities of interest under ORS 276A.206. [Formerly 283.520; 2018 c.51 §6] 
+(3) For purposes of ORS 276A.206, the State Chief Information Officer may extend the benefits of telecommunications contracts for broadband networks, communications systems, equipment and services to nonprofit organizations that the State Chief Information Officer designates as communities of interest under ORS 276A.206. [Formerly 283.520; 2018 c.51 §6]
 
 ## Provenance & change history
 

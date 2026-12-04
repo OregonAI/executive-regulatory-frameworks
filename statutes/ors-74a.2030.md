@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,19 @@ ORS 74A.2030 — Unenforceability of certain verified payment orders. Chapter 74
 
 ## Full text
 
-74A.2030 Unenforceability of certain verified payment orders.
+74A.2030 Unenforceability of certain verified payment orders. (1) If an accepted payment order is not, under ORS 74A.2020, an authorized order of a customer identified as sender, but is effective as an order of the customer pursuant to ORS 74A.2020, the following rules apply:
 
-(1) If an accepted payment order is not, under ORS 74A.2020, an authorized order of a customer identified as sender, but is effective as an order of the customer pursuant to ORS 74A.2020, the following rules apply: (a) By express agreement evidenced by a record, the receiving bank may limit the extent to which it is entitled to enforce or retain payment of the payment order. (b) The receiving bank is not entitled to enforce or retain payment of the payment order if the customer proves that the order was not caused, directly or indirectly, by a person: (A) Entrusted at any time with duties to act for the customer with respect to payment orders or the security procedure; or (B) Who obtained access to transmitting facilities of the customer or who obtained from a source controlled by the customer and without authority of the receiving bank, information facilitating breach of the security procedure, regardless of how the information was obtained or whether the customer was at fault.
+(a) By express agreement evidenced by a record, the receiving bank may limit the extent to which it is entitled to enforce or retain payment of the payment order.
+
+(b) The receiving bank is not entitled to enforce or retain payment of the payment order if the customer proves that the order was not caused, directly or indirectly, by a person:
+
+(A) Entrusted at any time with duties to act for the customer with respect to payment orders or the security procedure; or
+
+(B) Who obtained access to transmitting facilities of the customer or who obtained from a source controlled by the customer and without authority of the receiving bank, information facilitating breach of the security procedure, regardless of how the information was obtained or whether the customer was at fault.
 
 (2) “Information” includes any access device, computer software or the like.
 
-(3) This section applies to amendments of payment orders to the same extent it applies to payment orders. [1991 c.442 §11; 2025 c.33 §29] 
+(3) This section applies to amendments of payment orders to the same extent it applies to payment orders. [1991 c.442 §11; 2025 c.33 §29]
 
 ## Provenance & change history
 

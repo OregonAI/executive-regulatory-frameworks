@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 469B.303 — Limitations on amount of potential tax credits for energy conse
 
 ## Full text
 
-469B.303 Limitations on amount of potential tax credits for energy conservation projects; allocation; rules.
+469B.303 Limitations on amount of potential tax credits for energy conservation projects; allocation; rules. (1) The total amount of potential tax credits for all energy conservation projects in this state may not, at the time of preliminary certification under ORS 469B.288, exceed:
 
-(1) The total amount of potential tax credits for all energy conservation projects in this state may not, at the time of preliminary certification under ORS 469B.288, exceed: (a) $28 million for any biennium; or (b) $7.5 million for the six months beginning July 1, 2017, and ending December 31, 2017.
+(a) $28 million for any biennium; or
 
-(2) In the event that the Director of the State Department of Energy receives applications for preliminary certification with a total amount of certified costs for potential tax credits in excess of the limitations in subsection
+(b) $7.5 million for the six months beginning July 1, 2017, and ending December 31, 2017.
 
-(1) of this section, the director shall allocate the issuance of preliminary certifications according to standards and criteria established by rule by the director. [2011 c.730 §49] 
+(2) In the event that the Director of the State Department of Energy receives applications for preliminary certification with a total amount of certified costs for potential tax credits in excess of the limitations in subsection (1) of this section, the director shall allocate the issuance of preliminary certifications according to standards and criteria established by rule by the director. [2011 c.730 §49]
 
 ## Provenance & change history
 

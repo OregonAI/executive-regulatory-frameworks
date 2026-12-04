@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 10.065 — Mileage fee and reimbursement of other expenses. Chapter 10 (Juri
 
 ## Full text
 
-10.065 Mileage fee and reimbursement of other expenses.
-
-(1) In addition to the fees prescribed in ORS 10.061, a juror who is required to travel from the juror’s usual place of abode in order to execute or perform service as a juror in a court other than a circuit court shall be paid mileage at the rate of eight cents a mile for travel in going to and returning from the place where the service is performed.
+10.065 Mileage fee and reimbursement of other expenses. (1) In addition to the fees prescribed in ORS 10.061, a juror who is required to travel from the juror’s usual place of abode in order to execute or perform service as a juror in a court other than a circuit court shall be paid mileage at the rate of eight cents a mile for travel in going to and returning from the place where the service is performed.
 
 (2) In addition to the fees prescribed in ORS 10.061, a juror who is required to travel from the juror’s usual place of abode in order to execute or perform service as a juror in a circuit court shall be paid mileage at the rate of 20 cents a mile for travel in going to and returning from the place where the service is performed. Mileage paid to a juror shall be based on the shortest practicable route between the juror’s residence and the place where court is held.
 
@@ -60,11 +58,7 @@ ORS 10.065 — Mileage fee and reimbursement of other expenses. Chapter 10 (Juri
 
 (5) A juror shall be paid the mileage and other expenses provided for in this section for each day’s attendance at court.
 
-(6) The State Court Administrator shall establish policies and procedures on eligibility, authorization and payment of mileage and expenses under subsections
-
-(2) to
-
-(4) of this section. [1957 c.676 §1; 1971 c.358 §2; 1981 c.509 §2; 1999 c.1085 §5; 2002 s.s.1 c.10 §4] 
+(6) The State Court Administrator shall establish policies and procedures on eligibility, authorization and payment of mileage and expenses under subsections (2) to (4) of this section. [1957 c.676 §1; 1971 c.358 §2; 1981 c.509 §2; 1999 c.1085 §5; 2002 s.s.1 c.10 §4]
 
 ## Provenance & change history
 

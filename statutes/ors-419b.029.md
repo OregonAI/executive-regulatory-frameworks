@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 419B.029 — Power to subpoena documents and records in child abuse investig
 
 ## Full text
 
-419B.029 Power to subpoena documents and records in child abuse investigations. In connection with an investigation under ORS 419B.020, the Director of Human Services may by subpoena compel the production of documents and records, including audio records, video records, photographs and student records, that the director deems relevant or material to the investigation. [2023 c.195 §1] Note: 419B.029 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 419B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+419B.029 Power to subpoena documents and records in child abuse investigations. In connection with an investigation under ORS 419B.020, the Director of Human Services may by subpoena compel the production of documents and records, including audio records, video records, photographs and student records, that the director deems relevant or material to the investigation. [2023 c.195 §1]
+
+Note: 419B.029 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 419B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

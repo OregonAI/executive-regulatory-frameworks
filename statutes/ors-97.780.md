@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -71,7 +71,9 @@ ORS 97.780 — Duties. Chapter 97 (Rights and Duties Relating to Cemeteries, Hum
 
 (7) Assist cemeteries listed as historic cemeteries with the commission to rehabilitate and maintain those cemeteries and to promote public education relating to historic cemeteries.
 
-(8) Establish a process to obtain advice from authorities on the subject of the care of old grave markers and graveyards as part of any restoration process. [1999 c.731 §6; 2003 c.173 §5] Note: See note under 97.772. 
+(8) Establish a process to obtain advice from authorities on the subject of the care of old grave markers and graveyards as part of any restoration process. [1999 c.731 §6; 2003 c.173 §5]
+
+Note: See note under 97.772.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 72.7020 — Seller’s remedies on discovery of buyer’s insolvency. Chapte
 
 ## Full text
 
-72.7020 Seller’s remedies on discovery of buyer’s insolvency.
-
-(1) Where the seller discovers the buyer to be insolvent the seller may refuse delivery except for cash including payment for all goods theretofore delivered under the contract, and stop delivery under ORS 72.7050.
+72.7020 Seller’s remedies on discovery of buyer’s insolvency. (1) Where the seller discovers the buyer to be insolvent the seller may refuse delivery except for cash including payment for all goods theretofore delivered under the contract, and stop delivery under ORS 72.7050.
 
 (2) Where the seller discovers that the buyer has received goods on credit while insolvent the seller may reclaim the goods upon demand made within 10 days after the receipt, but if misrepresentation of solvency has been made to the particular seller in writing within three months before delivery the 10-day limitation does not apply. Except as provided in this subsection the seller may not base a right to reclaim goods on the buyer’s fraudulent or innocent misrepresentation of solvency or of intent to pay.
 
-(3) The seller’s right to reclaim under subsection
-
-(2) of this section is subject to the rights of a buyer in ordinary course or other good faith purchaser or lien creditor under ORS 72.4030. Successful reclamation of goods excludes all other remedies with respect to them. [1961 c.726 §72.7020] 
+(3) The seller’s right to reclaim under subsection (2) of this section is subject to the rights of a buyer in ordinary course or other good faith purchaser or lien creditor under ORS 72.4030. Successful reclamation of goods excludes all other remedies with respect to them. [1961 c.726 §72.7020]
 
 ## Provenance & change history
 

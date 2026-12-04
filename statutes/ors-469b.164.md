@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 469B.164 — Fees for certification; rules. Chapter 469B (Chapter 469B), 202
 
 ## Full text
 
-469B.164 Fees for certification; rules. By rule and after hearing, the Director of the State Department of Energy may adopt a schedule of reasonable fees which the State Department of Energy may require of applicants for preliminary or final certification under ORS 469B.130 to 469B.169. Before the adoption or revision of the fees, the department shall estimate the total cost of the program to the department. The fees shall be used to recover the anticipated cost of filing, investigating, granting and rejecting applications for certification and shall be designed not to exceed the total cost estimated by the department. Any excess fees shall be held by the department and shall be used by the department to reduce any future fee increases. The fee may vary according to the size and complexity of the facility. The fee shall not be considered as part of the cost of the facility to be certified. [Formerly 469.217] 
+469B.164 Fees for certification; rules. By rule and after hearing, the Director of the State Department of Energy may adopt a schedule of reasonable fees which the State Department of Energy may require of applicants for preliminary or final certification under ORS 469B.130 to 469B.169. Before the adoption or revision of the fees, the department shall estimate the total cost of the program to the department. The fees shall be used to recover the anticipated cost of filing, investigating, granting and rejecting applications for certification and shall be designed not to exceed the total cost estimated by the department. Any excess fees shall be held by the department and shall be used by the department to reduce any future fee increases. The fee may vary according to the size and complexity of the facility. The fee shall not be considered as part of the cost of the facility to be certified. [Formerly 469.217]
 
 ## Provenance & change history
 

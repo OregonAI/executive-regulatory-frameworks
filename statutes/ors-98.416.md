@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 98.416 — Proceeding to compel delivery of unclaimed property; interest. Ch
 
 ## Full text
 
-98.416 Proceeding to compel delivery of unclaimed property; interest.
+98.416 Proceeding to compel delivery of unclaimed property; interest. (1) The State Treasurer may bring a suit or action in a court of appropriate jurisdiction to enforce delivery of property not delivered by a holder as required under ORS 98.352.
 
-(1) The State Treasurer may bring a suit or action in a court of appropriate jurisdiction to enforce delivery of property not delivered by a holder as required under ORS 98.352.
-
-(2) The State Treasurer may require a holder who fails to pay or deliver property within the time prescribed by ORS 98.302 to 98.436 and 98.992 to pay interest from the date the State Treasurer determines interest should have been paid. Interest shall be paid at the rate set by the Director of the Department of Revenue pursuant to ORS 305.220
-
-(1) and (3). [1957 c.670 §26; 1983 c.716 §23; 1993 c.694 §26; 2003 c.272 §7; 2019 c.678 §26] 
+(2) The State Treasurer may require a holder who fails to pay or deliver property within the time prescribed by ORS 98.302 to 98.436 and 98.992 to pay interest from the date the State Treasurer determines interest should have been paid. Interest shall be paid at the rate set by the Director of the Department of Revenue pursuant to ORS 305.220 (1) and (3). [1957 c.670 §26; 1983 c.716 §23; 1993 c.694 §26; 2003 c.272 §7; 2019 c.678 §26]
 
 ## Provenance & change history
 

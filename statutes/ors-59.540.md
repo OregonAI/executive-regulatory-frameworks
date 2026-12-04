@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 59.540 — Registration in beneficiary form; sole or joint tenancy ownership
 
 ## Full text
 
-59.540 Registration in beneficiary form; sole or joint tenancy ownership. Only individuals whose registration of a security shows sole ownership by one individual or multiple ownership by two or more with right of survivorship, rather than as tenants in common, may obtain registration in beneficiary form. Multiple owners of a security registered in beneficiary form hold as joint tenants with right of survivorship, as tenants by the entireties, or as owners of community property held in survivorship form, and not as tenants in common. [1991 c.306 §2] 
+59.540 Registration in beneficiary form; sole or joint tenancy ownership. Only individuals whose registration of a security shows sole ownership by one individual or multiple ownership by two or more with right of survivorship, rather than as tenants in common, may obtain registration in beneficiary form. Multiple owners of a security registered in beneficiary form hold as joint tenants with right of survivorship, as tenants by the entireties, or as owners of community property held in survivorship form, and not as tenants in common. [1991 c.306 §2]
 
 ## Provenance & change history
 

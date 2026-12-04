@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -55,9 +55,7 @@ ORS 86A.112 — Licensees to keep records; inspection; filing financial reports;
 
 ## Full text
 
-86A.112 Licensees to keep records; inspection; filing financial reports; rules.
-
-(1) A mortgage banker or mortgage broker shall make and keep accounts, correspondence, memoranda, papers, books and other records that the Director of the Department of Consumer and Business Services by rule or order prescribes. The mortgage banker or mortgage broker shall preserve the records for five years unless the director by rule prescribes otherwise. The director may examine the records within or outside this state at any reasonable time or times and may require without subpoena the production of the records at the office of the director as often as is reasonably necessary.
+86A.112 Licensees to keep records; inspection; filing financial reports; rules. (1) A mortgage banker or mortgage broker shall make and keep accounts, correspondence, memoranda, papers, books and other records that the Director of the Department of Consumer and Business Services by rule or order prescribes. The mortgage banker or mortgage broker shall preserve the records for five years unless the director by rule prescribes otherwise. The director may examine the records within or outside this state at any reasonable time or times and may require without subpoena the production of the records at the office of the director as often as is reasonably necessary.
 
 (2) A mortgage banker or mortgage broker shall file financial reports or other information that the director by rule or order requires and shall promptly correct a document filed with the director that is or becomes incomplete or inaccurate in any material respect.
 
@@ -65,11 +63,7 @@ ORS 86A.112 — Licensees to keep records; inspection; filing financial reports;
 
 (4) The report and any records submitted to the director under this section are exempt from disclosure or production and are confidential as provided under ORS 705.137.
 
-(5) Notwithstanding the exemption and confidentiality provisions of subsection
-
-(4) of this section, the director may abstract information contained in reports submitted under subsection
-
-(3) of this section and may make the abstracted information available for public inspection provided that the abstracted information does not identify a particular mortgage banker or mortgage broker as a source of the information. [Formerly 59.860] 
+(5) Notwithstanding the exemption and confidentiality provisions of subsection (4) of this section, the director may abstract information contained in reports submitted under subsection (3) of this section and may make the abstracted information available for public inspection provided that the abstracted information does not identify a particular mortgage banker or mortgage broker as a source of the information. [Formerly 59.860]
 
 ## Provenance & change history
 

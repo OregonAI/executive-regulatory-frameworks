@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 419C.382 — Duties of Oregon Health Authority; rules. Chapter 419C (Chapter
 
 ## Full text
 
-419C.382 Duties of Oregon Health Authority; rules.
+419C.382 Duties of Oregon Health Authority; rules. (1) The Oregon Health Authority shall:
 
-(1) The Oregon Health Authority shall: (a) Develop training standards for psychiatrists, licensed psychologists and regulated social workers conducting evaluations under ORS 419C.380; (b) Develop guidelines for the conduct of evaluations; and (c) Provide courts with a current list of qualified evaluators from which an evaluator may be selected. Neither the parties nor the court is required to choose an evaluator from the list provided by the authority, provided that the evaluator chosen is otherwise qualified.
+(a) Develop training standards for psychiatrists, licensed psychologists and regulated social workers conducting evaluations under ORS 419C.380;
 
-(2) The authority shall adopt rules necessary to implement this section. [2013 c.709 §3] Note: See note under 419C.378. 
+(b) Develop guidelines for the conduct of evaluations; and
+
+(c) Provide courts with a current list of qualified evaluators from which an evaluator may be selected. Neither the parties nor the court is required to choose an evaluator from the list provided by the authority, provided that the evaluator chosen is otherwise qualified.
+
+(2) The authority shall adopt rules necessary to implement this section. [2013 c.709 §3]
+
+Note: See note under 419C.378.
 
 ## Provenance & change history
 

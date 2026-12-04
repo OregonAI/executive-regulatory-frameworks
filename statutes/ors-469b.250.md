@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -67,7 +67,7 @@ ORS 469B.250 — Definitions for ORS 469B.250 to 469B.265. Chapter 469B (Chapter
 
 (3) “Renewable energy production system” means a system that uses biomass, solar, geothermal, hydroelectric, wind, landfill gas, biogas or wave, tidal or ocean thermal energy technology to produce energy.
 
-(4) “Solar technology” means any system, mechanism or series of mechanisms, including photovoltaic systems, that uses solar radiation to generate electrical energy. [2011 c.730 §27] 
+(4) “Solar technology” means any system, mechanism or series of mechanisms, including photovoltaic systems, that uses solar radiation to generate electrical energy. [2011 c.730 §27]
 
 ## Provenance & change history
 

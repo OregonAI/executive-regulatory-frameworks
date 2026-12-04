@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 8.440 — Grounds for revocation, suspension or refusal to issue certificate
 
 ## Full text
 
-8.440 Grounds for revocation, suspension or refusal to issue certificate.
+8.440 Grounds for revocation, suspension or refusal to issue certificate. (1) The State Court Administrator may:
 
-(1) The State Court Administrator may: (a) Revoke, suspend or refuse to issue any certificate described in ORS 8.415 to 8.455 or policies of the administrator. (b) Require additional education or training.
+(a) Revoke, suspend or refuse to issue any certificate described in ORS 8.415 to 8.455 or policies of the administrator.
+
+(b) Require additional education or training.
 
 (2) The administrator may revoke, suspend or refuse to issue any certificate described in ORS 8.415 to 8.455 or policies of the administrator in the case of a violation of any provision of ORS 8.415 to 8.455 or policies of the administrator.
 
-(3) The administrator may require additional education or training if the administrator finds the person engages in or has engaged in conduct that evidences a lack of knowledge or ability to apply skills of stenographic reporting or voicewriting reporting. [Formerly 703.408; 2013 c.470 §4] 
+(3) The administrator may require additional education or training if the administrator finds the person engages in or has engaged in conduct that evidences a lack of knowledge or ability to apply skills of stenographic reporting or voicewriting reporting. [Formerly 703.408; 2013 c.470 §4]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 475C.113 — Ordinance allowing delivery of marijuana items to consumers; pr
 
 ## Full text
 
-475C.113 Ordinance allowing delivery of marijuana items to consumers; prohibition on local tax or fee.
-
-(1) The governing body of a city or county may adopt ordinances that allow the delivery of marijuana items to consumers located within the jurisdiction of the city or county from an adjacent city or county.
+475C.113 Ordinance allowing delivery of marijuana items to consumers; prohibition on local tax or fee. (1) The governing body of a city or county may adopt ordinances that allow the delivery of marijuana items to consumers located within the jurisdiction of the city or county from an adjacent city or county.
 
 (2) If the governing body of a city or county adopts an ordinance under this section, the governing body must provide the text of the ordinance to the Oregon Liquor and Cannabis Commission.
 
-(3) A city or county that adopts an ordinance under this section may not impose a tax or fee on the retail price or delivery cost of marijuana items delivered within the city or county. [2021 c.155 §2] 
+(3) A city or county that adopts an ordinance under this section may not impose a tax or fee on the retail price or delivery cost of marijuana items delivered within the city or county. [2021 c.155 §2]
 
 ## Provenance & change history
 

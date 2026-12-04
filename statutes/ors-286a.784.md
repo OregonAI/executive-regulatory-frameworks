@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 286A.784 — Article XI-N Bond Fund; purposes. Chapter 286A (Chapter 286A), 
 
 ## Full text
 
-286A.784 Article XI-N Bond Fund; purposes.
+286A.784 Article XI-N Bond Fund; purposes. (1) The Article XI-N Bond Fund is established in the State Treasury, separate and distinct from the General Fund. Amounts in the bond fund may be invested as provided in ORS 293.701 to 293.857, and interest earned on the bond fund must be credited to the bond fund. Amounts credited to the bond fund are continuously appropriated to the Oregon Department of Administrative Services for the purpose of paying, when due, the principal of, the interest on and the premium, if any, on outstanding Article XI-N bonds. The department shall deposit in the bond fund:
 
-(1) The Article XI-N Bond Fund is established in the State Treasury, separate and distinct from the General Fund. Amounts in the bond fund may be invested as provided in ORS 293.701 to 293.857, and interest earned on the bond fund must be credited to the bond fund. Amounts credited to the bond fund are continuously appropriated to the Oregon Department of Administrative Services for the purpose of paying, when due, the principal of, the interest on and the premium, if any, on outstanding Article XI-N bonds. The department shall deposit in the bond fund: (a) Capitalized or accrued interest on Article XI-N bonds; (b) Amounts appropriated or otherwise provided by the Legislative Assembly for deposit in the bond fund; and (c) Reserves established for the payment of Article XI-N bonds.
+(a) Capitalized or accrued interest on Article XI-N bonds;
 
-(2) The department may create separate accounts in the bond fund for reserves and debt service for each series of Article XI-N bonds. [Formerly 286.784] 
+(b) Amounts appropriated or otherwise provided by the Legislative Assembly for deposit in the bond fund; and
+
+(c) Reserves established for the payment of Article XI-N bonds.
+
+(2) The department may create separate accounts in the bond fund for reserves and debt service for each series of Article XI-N bonds. [Formerly 286.784]
 
 ## Provenance & change history
 

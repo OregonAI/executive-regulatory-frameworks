@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475C.181 — Authority to prevent diversion of marijuana. Chapter 475C (Chap
 
 ## Full text
 
-475C.181 Authority to prevent diversion of marijuana. Except as otherwise provided by law, the Oregon Liquor and Cannabis Commission has any power, and may perform any function, necessary for the commission to prevent the diversion of marijuana from licensees to a source that is not operating legally under the laws of this state. [Formerly 475B.182] 
+475C.181 Authority to prevent diversion of marijuana. Except as otherwise provided by law, the Oregon Liquor and Cannabis Commission has any power, and may perform any function, necessary for the commission to prevent the diversion of marijuana from licensees to a source that is not operating legally under the laws of this state. [Formerly 475B.182]
 
 ## Provenance & change history
 

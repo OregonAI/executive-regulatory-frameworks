@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,29 @@ ORS 181A.445 — Best practices for interacting with persons who have experience
 
 ## Full text
 
-181A.445 Best practices for interacting with persons who have experienced trauma; rules.
+181A.445 Best practices for interacting with persons who have experienced trauma; rules. (1) The Department of Public Safety Standards and Training, in consultation with the Department of Justice, shall develop best practices for law enforcement agencies when interacting with persons who have experienced trauma.
 
-(1) The Department of Public Safety Standards and Training, in consultation with the Department of Justice, shall develop best practices for law enforcement agencies when interacting with persons who have experienced trauma. (2)(a) The best practices developed under this section must offer alternative options for law enforcement agencies of varying size and resource capacity. (b) The best practices developed under this section must, at a minimum: (A) Be research-based and take into account the psychological and neurological effects of trauma; (B) Recommend techniques for interacting with persons who have experienced trauma; (C) Have the objective of minimizing further trauma; (D) Take into account the impact of structural racism and other forms of historical trauma; (E) Require law enforcement officers to consider the effects of trauma when working on a case; (F) Recommend techniques for interviewing persons who have experienced trauma; and (G) Provide recommendations for writing reports based on interviews with persons who have experienced trauma.
+(2)(a) The best practices developed under this section must offer alternative options for law enforcement agencies of varying size and resource capacity.
+
+(b) The best practices developed under this section must, at a minimum:
+
+(A) Be research-based and take into account the psychological and neurological effects of trauma;
+
+(B) Recommend techniques for interacting with persons who have experienced trauma;
+
+(C) Have the objective of minimizing further trauma;
+
+(D) Take into account the impact of structural racism and other forms of historical trauma;
+
+(E) Require law enforcement officers to consider the effects of trauma when working on a case;
+
+(F) Recommend techniques for interviewing persons who have experienced trauma; and
+
+(G) Provide recommendations for writing reports based on interviews with persons who have experienced trauma.
 
 (3) Law enforcement agencies within this state shall adopt appropriate best practice policies for interacting with persons who have experienced trauma no later than the date established by the Department of Public Safety Standards and Training by rule.
 
-(4) The Department of Public Safety Standards and Training shall adopt rules to carry out the provisions of this section. [2021 c.532 §2; 2021 c.532 §5] 
+(4) The Department of Public Safety Standards and Training shall adopt rules to carry out the provisions of this section. [2021 c.532 §2; 2021 c.532 §5]
 
 ## Provenance & change history
 

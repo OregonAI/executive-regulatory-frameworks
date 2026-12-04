@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -55,7 +55,7 @@ ORS 459A.035 — Solid waste composition study. Chapter 459A (Chapter 459A), 202
 
 (1) Measurement and composition of wastes disposed of through nonstandard methods such as litter; and
 
-(2) The composition of commingled and other recovered materials collected or processed in Oregon. [1991 c.385 §5; 1993 c.560 §79; 2015 c.534 §11] 
+(2) The composition of commingled and other recovered materials collected or processed in Oregon. [1991 c.385 §5; 1993 c.560 §79; 2015 c.534 §11]
 
 ## Provenance & change history
 

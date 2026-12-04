@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 30.495 — Exceptions to limitation. Chapter 30 (Actions and Suits in Partic
 
 (1) Whose act or omission caused in whole or in part the actual or threatened discharge and who would otherwise be liable for the damages; or
 
-(2) Who receives compensation other than reimbursement for expenses for the person’s service in rendering such assistance or advice. [1985 c.376 §3] 
+(2) Who receives compensation other than reimbursement for expenses for the person’s service in rendering such assistance or advice. [1985 c.376 §3]
 
 ## Provenance & change history
 

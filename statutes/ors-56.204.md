@@ -23,7 +23,7 @@ enacted: 2016
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 56.204 — Response to requests for assistance; data compilations. Chapter 5
 
 ## Full text
 
-56.204 Response to requests for assistance; data compilations.
+56.204 Response to requests for assistance; data compilations. (1) In performing its duties under ORS 56.203 (2)(e), the Office of Small Business Assistance shall:
 
-(1) In performing its duties under ORS 56.203 (2)(e), the Office of Small Business Assistance shall: (a) Within 30 days after a request for assistance from a small business or local government, notify the requester of whether the office will work with the requester. (b) Upon inquiry, inform the requester of the status of the office’s work. (c) Notify the requester upon completing its work.
+(a) Within 30 days after a request for assistance from a small business or local government, notify the requester of whether the office will work with the requester.
 
-(2) In performing its duties under ORS 56.203 (2)(f), the office may compile statistical data or compile reports regarding requests for assistance or other communications that the office receives from small businesses or local governments. [2016 c.25 §4] 
+(b) Upon inquiry, inform the requester of the status of the office’s work.
+
+(c) Notify the requester upon completing its work.
+
+(2) In performing its duties under ORS 56.203 (2)(f), the office may compile statistical data or compile reports regarding requests for assistance or other communications that the office receives from small businesses or local governments. [2016 c.25 §4]
 
 ## Provenance & change history
 

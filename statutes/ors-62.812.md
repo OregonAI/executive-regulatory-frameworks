@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,25 @@ ORS 62.812 — Distribution of cooperative assets upon dissolution. Chapter 62 (
 
 ## Full text
 
-62.812 Distribution of cooperative assets upon dissolution.
+62.812 Distribution of cooperative assets upon dissolution. (1) As used in this section, “debts, liabilities and obligations” includes, but is not limited to, the repurchase of each membership in the cooperative for the amount that was charged by the cooperative as a membership fee.
 
-(1) As used in this section, “debts, liabilities and obligations” includes, but is not limited to, the repurchase of each membership in the cooperative for the amount that was charged by the cooperative as a membership fee.
+(2) If a manufactured dwelling park nonprofit cooperative dissolves, after payment or provision for all debts, liabilities and obligations of the cooperative, the cooperative shall distribute the assets of the cooperative to:
 
-(2) If a manufactured dwelling park nonprofit cooperative dissolves, after payment or provision for all debts, liabilities and obligations of the cooperative, the cooperative shall distribute the assets of the cooperative to: (a) Another manufactured dwelling park nonprofit cooperative; (b) An organization organized for a public or charitable purpose; (c) A religious corporation; (d) The United States; (e) This state; (f) A local government in this state; (g) A housing authority created under ORS 456.055 to 456.235; or (h) A person that is recognized as tax exempt under section 501(c)(3) of the Internal Revenue Code. [2007 c.607 §6; 2009 c.609 §6] 
+(a) Another manufactured dwelling park nonprofit cooperative;
+
+(b) An organization organized for a public or charitable purpose;
+
+(c) A religious corporation;
+
+(d) The United States;
+
+(e) This state;
+
+(f) A local government in this state;
+
+(g) A housing authority created under ORS 456.055 to 456.235; or
+
+(h) A person that is recognized as tax exempt under section 501(c)(3) of the Internal Revenue Code. [2007 c.607 §6; 2009 c.609 §6]
 
 ## Provenance & change history
 

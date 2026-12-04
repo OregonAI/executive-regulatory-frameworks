@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 419C.067 — Case transferred to juvenile court after verdict in criminal co
 
 ## Full text
 
-419C.067 Case transferred to juvenile court after verdict in criminal court. When a case is transferred to the juvenile court under ORS 137.707, the juvenile court shall enter an order finding the youth within the jurisdiction of the court under ORS 419C.005 based on the verdict in the criminal court. The juvenile court’s order has the same effect as an adjudication under ORS 419C.400. [1995 c.422 §82] CUSTODY 
+419C.067 Case transferred to juvenile court after verdict in criminal court. When a case is transferred to the juvenile court under ORS 137.707, the juvenile court shall enter an order finding the youth within the jurisdiction of the court under ORS 419C.005 based on the verdict in the criminal court. The juvenile court’s order has the same effect as an adjudication under ORS 419C.400. [1995 c.422 §82]
+
+CUSTODY
 
 ## Provenance & change history
 

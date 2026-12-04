@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 657B.025 — Coordination of leave. Chapter 657B (Family and Medical Leave I
 
 ## Full text
 
-657B.025 Coordination of leave. Any family leave or medical leave taken under this chapter must be taken concurrently with any leave taken by an eligible employee under the federal Family and Medical Leave Act of 1993 (P.L. 103-3) for the same purposes. [2019 c.700 §5; 2024 c.20 §14] 
+657B.025 Coordination of leave. Any family leave or medical leave taken under this chapter must be taken concurrently with any leave taken by an eligible employee under the federal Family and Medical Leave Act of 1993 (P.L. 103-3) for the same purposes. [2019 c.700 §5; 2024 c.20 §14]
 
 ## Provenance & change history
 

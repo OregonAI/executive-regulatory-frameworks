@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,19 @@ ORS 276A.259 — Transparency Oregon Advisory Commission; members; duties; terms
 
 ## Full text
 
-276A.259 Transparency Oregon Advisory Commission; members; duties; terms; reports.
+276A.259 Transparency Oregon Advisory Commission; members; duties; terms; reports. (1) There is created the Transparency Oregon Advisory Commission consisting of nine members appointed as follows:
 
-(1) There is created the Transparency Oregon Advisory Commission consisting of nine members appointed as follows: (a) The President of the Senate shall appoint two members from among members of the Senate, one from the majority party and one from the minority party. (b) The Speaker of the House of Representatives shall appoint two members from among members of the House of Representatives, one from the majority party and one from the minority party. (c) The Governor shall appoint one member from an executive branch agency. (d) The State Chief Information Officer shall appoint one member. (e) The Legislative Fiscal Officer shall appoint one member. (f) The President of the Senate and the Speaker of the House of Representatives shall each appoint one member of the public with experience or interest in public finance, public relations, measurement of performance outcomes or technology.
+(a) The President of the Senate shall appoint two members from among members of the Senate, one from the majority party and one from the minority party.
+
+(b) The Speaker of the House of Representatives shall appoint two members from among members of the House of Representatives, one from the majority party and one from the minority party.
+
+(c) The Governor shall appoint one member from an executive branch agency.
+
+(d) The State Chief Information Officer shall appoint one member.
+
+(e) The Legislative Fiscal Officer shall appoint one member.
+
+(f) The President of the Senate and the Speaker of the House of Representatives shall each appoint one member of the public with experience or interest in public finance, public relations, measurement of performance outcomes or technology.
 
 (2) The commission shall advise and make recommendations to the State Chief Information Officer regarding the creation, contents and operation of, and enhancements to, the Oregon transparency website.
 
@@ -74,9 +84,29 @@ ORS 276A.259 — Transparency Oregon Advisory Commission; members; duties; terms
 
 (12) All agencies of state government, as defined in ORS 174.111, shall assist the commission in performing the commission’s duties and, to the extent permitted by laws relating to confidentiality, to furnish such information and advice as the members of the commission consider necessary to perform the members’ duties.
 
-(13) The commission shall report to the Legislative Assembly not later than February 15 of each odd-numbered year. The report must describe: (a) Enhancements made to the Oregon transparency website during the previous two calendar years; (b) Possible future enhancements to the website, including but not limited to including information that relates to: (A) Performance outcomes that measure the success of state agency programs in achieving goals; (B) State agency bond debt; (C) State agency expenses for capital improvements; (D) Numbers and descriptions of jobs created through state agency contracts and subcontracts; (E) Lists of businesses and individuals that receive tax credits, deductions, refunds, rebates and other subsidies from a state agency; (F) Lists of the names of contractors that received a contract from a state agency, including the number of contracts and compensation the contractors received; and (G) Lists of the number of contracts that each state agency entered into during a biennium and the amount of moneys each state agency spent on the contracts; and (c) The feasibility of including an interactive application where citizens can simulate balancing a biennial budget for the state.
+(13) The commission shall report to the Legislative Assembly not later than February 15 of each odd-numbered year. The report must describe:
 
-(14) The term of office of each member is four years, but a member serves at the pleasure of the appointing authority. Before a member’s term expires, the appointing authority shall appoint a successor whose term begins on January 1 next following. A member is eligible for reappointment. If there is a vacancy for any cause, the appointing authority shall make an appointment that becomes immediately effective for the unexpired term. [Formerly 184.486] 
+(a) Enhancements made to the Oregon transparency website during the previous two calendar years;
+
+(b) Possible future enhancements to the website, including but not limited to including information that relates to:
+
+(A) Performance outcomes that measure the success of state agency programs in achieving goals;
+
+(B) State agency bond debt;
+
+(C) State agency expenses for capital improvements;
+
+(D) Numbers and descriptions of jobs created through state agency contracts and subcontracts;
+
+(E) Lists of businesses and individuals that receive tax credits, deductions, refunds, rebates and other subsidies from a state agency;
+
+(F) Lists of the names of contractors that received a contract from a state agency, including the number of contracts and compensation the contractors received; and
+
+(G) Lists of the number of contracts that each state agency entered into during a biennium and the amount of moneys each state agency spent on the contracts; and
+
+(c) The feasibility of including an interactive application where citizens can simulate balancing a biennial budget for the state.
+
+(14) The term of office of each member is four years, but a member serves at the pleasure of the appointing authority. Before a member’s term expires, the appointing authority shall appoint a successor whose term begins on January 1 next following. A member is eligible for reappointment. If there is a vacancy for any cause, the appointing authority shall make an appointment that becomes immediately effective for the unexpired term. [Formerly 184.486]
 
 ## Provenance & change history
 

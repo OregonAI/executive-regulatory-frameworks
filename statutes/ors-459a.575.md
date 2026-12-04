@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,9 @@ ORS 459A.575 — Oil recycling information to be posted; rules. Chapter 459A (Ch
 
 ## Full text
 
-459A.575 Oil recycling information to be posted; rules. The Environmental Quality Commission shall adopt rules, in accordance with the provisions of ORS 468.020, requiring sellers of more than 500 gallons of lubrication or other oil annually, in containers for use off the premises, to post and maintain at or near the point of sale durable and legible signs, unless otherwise prohibited by law, informing the public of the importance of proper collection and disposal of used oil, and how and where used oil may be properly disposed of, including locations and hours of operation of conveniently located collection facilities. [Formerly 468.862] Note: See note under 459A.552. 
+459A.575 Oil recycling information to be posted; rules. The Environmental Quality Commission shall adopt rules, in accordance with the provisions of ORS 468.020, requiring sellers of more than 500 gallons of lubrication or other oil annually, in containers for use off the premises, to post and maintain at or near the point of sale durable and legible signs, unless otherwise prohibited by law, informing the public of the importance of proper collection and disposal of used oil, and how and where used oil may be properly disposed of, including locations and hours of operation of conveniently located collection facilities. [Formerly 468.862]
+
+Note: See note under 459A.552.
 
 ## Provenance & change history
 

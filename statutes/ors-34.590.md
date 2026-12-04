@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.590 — Discharge when no legal cause for restraint is shown. Chapter 34 
 
 ## Full text
 
-34.590 Discharge when no legal cause for restraint is shown. If no legal cause is shown for the imprisonment or restraint, or for the continuation thereof, the court or judge shall discharge such party from the custody or restraint under which the person is held. 
+34.590 Discharge when no legal cause for restraint is shown. If no legal cause is shown for the imprisonment or restraint, or for the continuation thereof, the court or judge shall discharge such party from the custody or restraint under which the person is held.
 
 ## Provenance & change history
 

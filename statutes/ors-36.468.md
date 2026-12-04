@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,11 @@ ORS 36.468 — Application to stay judicial proceedings and compel arbitration. 
 
 ## Full text
 
-36.468 Application to stay judicial proceedings and compel arbitration.
+36.468 Application to stay judicial proceedings and compel arbitration. (1) When a party to an international commercial arbitration agreement commences judicial proceedings seeking relief with respect to a matter covered by the agreement to arbitrate, the court shall, if a party so requests not later than when submitting the party’s first statement on the substance of the dispute, stay the proceedings and refer the parties to arbitration unless it finds that the agreement is null and void, inoperative or incapable of being performed.
 
-(1) When a party to an international commercial arbitration agreement commences judicial proceedings seeking relief with respect to a matter covered by the agreement to arbitrate, the court shall, if a party so requests not later than when submitting the party’s first statement on the substance of the dispute, stay the proceedings and refer the parties to arbitration unless it finds that the agreement is null and void, inoperative or incapable of being performed.
+(2) Arbitral proceedings may begin or continue, and an award may be made, while a judicial proceeding described in subsection (1) of this section is pending before the court.
 
-(2) Arbitral proceedings may begin or continue, and an award may be made, while a judicial proceeding described in subsection
-
-(1) of this section is pending before the court.
-
-(3) A court may not, without a request from a party made pursuant to subsection
-
-(1) of this section, refer the parties to arbitration. [1991 c.405 §11; 1993 c.244 §1] 
+(3) A court may not, without a request from a party made pursuant to subsection (1) of this section, refer the parties to arbitration. [1991 c.405 §11; 1993 c.244 §1]
 
 ## Provenance & change history
 

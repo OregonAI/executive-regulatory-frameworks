@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 3.185 — Habeas corpus hearings by Circuit Court for Marion County. Chapter
 
 ## Full text
 
-3.185 Habeas corpus hearings by Circuit Court for Marion County.
+3.185 Habeas corpus hearings by Circuit Court for Marion County. (1) Notwithstanding ORS 1.040, a judge of the Circuit Court for Marion County when hearing matters relating to writs of habeas corpus as provided in ORS 34.310 to 34.730 may direct that the court be held or continued at any location designated under ORS 1.085 and under such conditions as may be ordered.
 
-(1) Notwithstanding ORS 1.040, a judge of the Circuit Court for Marion County when hearing matters relating to writs of habeas corpus as provided in ORS 34.310 to 34.730 may direct that the court be held or continued at any location designated under ORS 1.085 and under such conditions as may be ordered.
-
-(2) When a court is held at a location directed as provided by subsection
-
-(1) of this section, every person held or required to appear at the court shall appear at the location so directed. [1975 c.236 §1; 1983 c.763 §6; 2007 c.547 §10] 
+(2) When a court is held at a location directed as provided by subsection (1) of this section, every person held or required to appear at the court shall appear at the location so directed. [1975 c.236 §1; 1983 c.763 §6; 2007 c.547 §10]
 
 ## Provenance & change history
 

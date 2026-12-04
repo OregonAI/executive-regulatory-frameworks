@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 67.720 — Limitations applicable to foreign limited liability partnerships.
 
 ## Full text
 
-67.720 Limitations applicable to foreign limited liability partnerships.
+67.720 Limitations applicable to foreign limited liability partnerships. (1) Except as provided in subsection (2) of this section, a foreign limited liability partnership may not be denied authorization to transact business in this state by the Secretary of State by reason of any difference between the laws of this state and the laws of the state or other jurisdiction under which the foreign limited liability partnership is registered.
 
-(1) Except as provided in subsection
+(2) Notwithstanding subsection (1) of this section, a foreign limited liability partnership shall not be authorized or permitted to exercise any powers or purposes or conduct any business or affairs in this state that a limited liability partnership is proscribed from exercising, pursuing or undertaking in this state. [1997 c.775 §72]
 
-(2) of this section, a foreign limited liability partnership may not be denied authorization to transact business in this state by the Secretary of State by reason of any difference between the laws of this state and the laws of the state or other jurisdiction under which the foreign limited liability partnership is registered.
-
-(2) Notwithstanding subsection
-
-(1) of this section, a foreign limited liability partnership shall not be authorized or permitted to exercise any powers or purposes or conduct any business or affairs in this state that a limited liability partnership is proscribed from exercising, pursuing or undertaking in this state. [1997 c.775 §72] (Name) 
+(Name)
 
 ## Provenance & change history
 

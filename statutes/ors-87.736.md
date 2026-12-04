@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,11 +49,9 @@ ORS 87.736 — Form of notices filed under ORS 87.710 and certificates filed und
 
 ## Full text
 
-87.736 Form of notices filed under ORS 87.710 and certificates filed under ORS 87.735; fees for filing and for furnishing copies.
+87.736 Form of notices filed under ORS 87.710 and certificates filed under ORS 87.735; fees for filing and for furnishing copies. (1) Notices filed with the Secretary of State under ORS 87.710 and certificates filed with the Secretary of State under ORS 87.735 must be in a form prescribed by the Secretary of State. The Secretary of State shall include the notices and certificates in the index maintained by the secretary for filing financing statements pursuant to ORS chapter 79A. The secretary shall maintain the notices and certificates as public records for a period of time established by the secretary.
 
-(1) Notices filed with the Secretary of State under ORS 87.710 and certificates filed with the Secretary of State under ORS 87.735 must be in a form prescribed by the Secretary of State. The Secretary of State shall include the notices and certificates in the index maintained by the secretary for filing financing statements pursuant to ORS chapter 79A. The secretary shall maintain the notices and certificates as public records for a period of time established by the secretary.
-
-(2) The Secretary of State shall establish fees pursuant to ORS 177.130 for filing notices and certificates and for furnishing copies of notices or certificates. Fees established pursuant to this subsection are nonrefundable. [2001 c.301 §2] 
+(2) The Secretary of State shall establish fees pursuant to ORS 177.130 for filing notices and certificates and for furnishing copies of notices or certificates. Fees established pursuant to this subsection are nonrefundable. [2001 c.301 §2]
 
 ## Provenance & change history
 

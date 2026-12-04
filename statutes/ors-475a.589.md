@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,21 @@ ORS 475A.589 — Disclosure of confidential information to public entities. Chap
 
 ## Full text
 
-475A.589 Disclosure of confidential information to public entities.
+475A.589 Disclosure of confidential information to public entities. (1) As used in this section, “public entity” means:
 
-(1) As used in this section, “public entity” means: (a) A board or agency of this state; (b) A board or agency of another state with regulatory or enforcement functions similar to those of the Oregon Health Authority under ORS 475A.210 to 475A.722; (c) A district attorney; (d) The Department of Justice; or (e) A law enforcement agency.
+(a) A board or agency of this state;
+
+(b) A board or agency of another state with regulatory or enforcement functions similar to those of the Oregon Health Authority under ORS 475A.210 to 475A.722;
+
+(c) A district attorney;
+
+(d) The Department of Justice; or
+
+(e) A law enforcement agency.
 
 (2) Subject to ORS 475A.587, the Oregon Health Authority may disclose confidential information to another public entity if the information reasonably relates to the regulatory or enforcement function of the other public entity. A public entity that receives information under this subsection shall take all reasonable steps to maintain the confidentiality of the information, except that the public entity may use or disclose the information to the extent necessary to carry out the regulatory or enforcement functions of the public entity.
 
-(3) The authority may not disclose information described in subsection
-
-(2) of this section to another public entity if the information relates to the provision of or referral for reproductive or gender-affirming health care services. [2025 c.147 §3]
+(3) The authority may not disclose information described in subsection (2) of this section to another public entity if the information relates to the provision of or referral for reproductive or gender-affirming health care services. [2025 c.147 §3]
 
 ## Provenance & change history
 

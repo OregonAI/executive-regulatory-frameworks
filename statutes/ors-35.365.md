@@ -23,7 +23,7 @@ enacted: 1971
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 35.365 — Effect of withdrawal of award; disposition of award. Chapter 35 (
 
 ## Full text
 
-35.365 Effect of withdrawal of award; disposition of award. If the defendant withdraws the compensation awarded by the court or jury, the defendant waives the right of appeal; and, if the defendant does not, such sum shall remain in the control of the court, to abide the event of the appeal. If an unknown owner of the property or other defendant does not appear and claim the sum, it shall be invested for the benefit of whom it may concern, as in case of unclaimed moneys in the sale and partition of lands. [1971 c.741 §20] 
+35.365 Effect of withdrawal of award; disposition of award. If the defendant withdraws the compensation awarded by the court or jury, the defendant waives the right of appeal; and, if the defendant does not, such sum shall remain in the control of the court, to abide the event of the appeal. If an unknown owner of the property or other defendant does not appear and claim the sum, it shall be invested for the benefit of whom it may concern, as in case of unclaimed moneys in the sale and partition of lands. [1971 c.741 §20]
 
 ## Provenance & change history
 

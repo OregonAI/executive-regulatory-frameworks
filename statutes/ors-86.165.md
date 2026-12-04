@@ -23,7 +23,7 @@ enacted: 1977
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,11 +54,9 @@ ORS 86.165 — Late charge. Chapter 86 (Mortgages; Trust Deeds), 2025 Edition.
 
 (2) In a dollar amount which exceeds five percent of the sum of principal and interest of the delinquent periodic installment payment or the amount provided in the note or mortgage held by the lender, whichever is the lesser.
 
-(3) Unless the note or mortgage held by the lender provides for payment of a late charge on delinquent periodic installments and a monthly billing, coupon or notice is provided by the lender disclosing the date on which periodic installments are due and that a late charge may be imposed if payment is not received by lender within 15 days thereafter. However, if the lender and the borrower have provided in the note or other written loan agreement that the payments on the loan shall be made by the means of automatic deductions from a deposit account maintained by the borrower, the lender shall not be required to provide the borrower with a monthly billing, coupon or notice under this subsection with respect to any occasion on which there are insufficient funds in the borrower’s account to cover the amount of a loan payment on the date the loan payment becomes due and within the period described in subsection
+(3) Unless the note or mortgage held by the lender provides for payment of a late charge on delinquent periodic installments and a monthly billing, coupon or notice is provided by the lender disclosing the date on which periodic installments are due and that a late charge may be imposed if payment is not received by lender within 15 days thereafter. However, if the lender and the borrower have provided in the note or other written loan agreement that the payments on the loan shall be made by the means of automatic deductions from a deposit account maintained by the borrower, the lender shall not be required to provide the borrower with a monthly billing, coupon or notice under this subsection with respect to any occasion on which there are insufficient funds in the borrower’s account to cover the amount of a loan payment on the date the loan payment becomes due and within the period described in subsection (1) of this section.
 
-(1) of this section.
-
-(4) More than once on any single installment. [1977 c.427 §2; 1979 c.101 §1; 1993 c.280 §1] 
+(4) More than once on any single installment. [1977 c.427 §2; 1979 c.101 §1; 1993 c.280 §1]
 
 ## Provenance & change history
 

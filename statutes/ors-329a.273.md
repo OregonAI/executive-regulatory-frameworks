@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 329A.273 — Child Care Fund. Chapter 329A (Chapter 329A), 2025 Edition.
 
 ## Full text
 
-329A.273 Child Care Fund.
-
-(1) There is established in the State Treasury, separate and distinct from the General Fund, the Child Care Fund.
+329A.273 Child Care Fund. (1) There is established in the State Treasury, separate and distinct from the General Fund, the Child Care Fund.
 
 (2) The Child Care Fund shall consist of moneys collected, received and administered by the Department of Early Learning and Care or any divisions or offices of the department pursuant to ORS 329A.310, 329A.700 to 329A.712, 329A.750 and 329A.992 and such moneys as may be otherwise made available by law.
 
 (3) Interest earned by the Child Care Fund shall be credited to the fund.
 
-(4) Moneys in the Child Care Fund are continuously appropriated to the Department of Early Learning and Care and shall be used in a manner consistent with the grant of funds or for the administration of ORS 181A.200, 329A.030, 329A.250 to 329A.450 and 329A.700 to 329A.712. [2023 c.554 §6] 
+(4) Moneys in the Child Care Fund are continuously appropriated to the Department of Early Learning and Care and shall be used in a manner consistent with the grant of funds or for the administration of ORS 181A.200, 329A.030, 329A.250 to 329A.450 and 329A.700 to 329A.712. [2023 c.554 §6]
 
 ## Provenance & change history
 

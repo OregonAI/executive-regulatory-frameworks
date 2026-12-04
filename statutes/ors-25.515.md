@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,15 +51,15 @@ ORS 25.515 — Past support; consolidation in court proceeding. Chapter 25 (Chil
 
 ## Full text
 
-25.515 Past support; consolidation in court proceeding.
+25.515 Past support; consolidation in court proceeding. (1) Past support may not be ordered for any period of time prior to the later of:
 
-(1) Past support may not be ordered for any period of time prior to the later of: (a) The date of the most recent application for service from the Oregon Child Support Program administered under Title IV-D of the Social Security Act; or (b) In the case of a mandatory referral based on the receipt of public assistance, the date of the last referral to the program.
+(a) The date of the most recent application for service from the Oregon Child Support Program administered under Title IV-D of the Social Security Act; or
+
+(b) In the case of a mandatory referral based on the receipt of public assistance, the date of the last referral to the program.
 
 (2) If the administrator has issued a notice and proposed order under ORS 25.511 that includes a statement of past support but the administrator or an administrative law judge has not issued a final order, and a court proceeding that involves the same obligor and child support for the same child is pending or is commenced after the notice and proposed order are issued, the administrator may certify all matters under the notice and proposed order to the court for consolidation in the court proceeding. After the matter is certified to the court, the court may, in the same manner as the administrator, order a parent to pay an amount of past support.
 
-(3) If the administrator does not certify the matter to the court under subsection
-
-(2) of this section and the court’s judgment or order does not address past support, the administrator or an administrative law judge may thereafter issue an order directing a parent to pay an amount of past support. [Formerly 416.422; 2025 c.99 §36] 
+(3) If the administrator does not certify the matter to the court under subsection (2) of this section and the court’s judgment or order does not address past support, the administrator or an administrative law judge may thereafter issue an order directing a parent to pay an amount of past support. [Formerly 416.422; 2025 c.99 §36]
 
 ## Provenance & change history
 

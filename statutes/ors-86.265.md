@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 86.265 — Effect of lender violation of ORS 86.205 to 86.275. Chapter 86 (M
 
 (1) The borrower’s actual damages or $100, whichever is greater, and
 
-(2) In the case of any successful action to enforce the foregoing liability, the court costs of the action together with reasonable attorney fees at trial and on appeal as determined by the court if the court finds that written demand for the payment of the borrower’s claim was made on the lender not less than 10 days before the commencement of the action. No attorney fees shall be allowed to the borrower if the court finds that the lender tendered to the borrower, prior to the commencement of the action, an amount not less than the damages awarded to the borrower. [1975 c.337 §14; 1981 c.897 §19] 
+(2) In the case of any successful action to enforce the foregoing liability, the court costs of the action together with reasonable attorney fees at trial and on appeal as determined by the court if the court finds that written demand for the payment of the borrower’s claim was made on the lender not less than 10 days before the commencement of the action. No attorney fees shall be allowed to the borrower if the court finds that the lender tendered to the borrower, prior to the commencement of the action, an amount not less than the damages awarded to the borrower. [1975 c.337 §14; 1981 c.897 §19]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,29 @@ ORS 79A.5130 — UCC 9-513. Termination statement. Chapter 79A (Secured Transact
 
 ## Full text
 
-79A.5130 UCC 9-513. Termination statement.
+79A.5130 UCC 9-513. Termination statement. (1) A secured party shall cause the secured party of record for a financing statement to file a termination statement for the financing statement if the financing statement covers consumer goods and:
 
-(1) A secured party shall cause the secured party of record for a financing statement to file a termination statement for the financing statement if the financing statement covers consumer goods and: (a) There is no obligation secured by the collateral covered by the financing statement and no commitment to make an advance, incur an obligation, or otherwise give value; or (b) The debtor did not authorize the filing of the initial financing statement.
+(a) There is no obligation secured by the collateral covered by the financing statement and no commitment to make an advance, incur an obligation, or otherwise give value; or
 
-(2) To comply with subsection
+(b) The debtor did not authorize the filing of the initial financing statement.
 
-(1) of this section, a secured party shall cause the secured party of record to file the termination statement: (a) Within one month after there is no obligation secured by the collateral covered by the financing statement and no commitment to make an advance, incur an obligation or otherwise give value; or (b) If earlier, within 20 days after the secured party receives a signed demand from a debtor.
+(2) To comply with subsection (1) of this section, a secured party shall cause the secured party of record to file the termination statement:
 
-(3) In cases not governed by subsection
+(a) Within one month after there is no obligation secured by the collateral covered by the financing statement and no commitment to make an advance, incur an obligation or otherwise give value; or
 
-(1) of this section, within 20 days after a secured party receives a signed demand from a debtor, the secured party shall cause the secured party of record for a financing statement to send to the debtor a termination statement for the financing statement or file the termination statement in the filing office if: (a) Except in the case of a financing statement covering accounts or chattel paper that has been sold or goods that are the subject of a consignment, there is no obligation secured by the collateral covered by the financing statement and no commitment to make an advance, incur an obligation, or otherwise give value; (b) The financing statement covers accounts or chattel paper that has been sold but as to which the account debtor or other person obligated has discharged its obligation; (c) The financing statement covers goods that were the subject of a consignment to the debtor but are not in the debtor’s possession; or (d) The debtor did not authorize the filing of the initial financing statement.
+(b) If earlier, within 20 days after the secured party receives a signed demand from a debtor.
 
-(4) Except as otherwise provided in ORS 79A.5100, upon the filing of a termination statement with the filing office, the financing statement to which the termination statement relates ceases to be effective. Except as otherwise provided in ORS 79A.5100, for purposes of ORS 79A.5190 (7), 79A.5220
+(3) In cases not governed by subsection (1) of this section, within 20 days after a secured party receives a signed demand from a debtor, the secured party shall cause the secured party of record for a financing statement to send to the debtor a termination statement for the financing statement or file the termination statement in the filing office if:
 
-(1) and 79A.5230 (3), the filing with the filing office of a termination statement relating to a financing statement that indicates that the debtor is a transmitting utility also causes the effectiveness of the financing statement to lapse. [Formerly 79.0513] 
+(a) Except in the case of a financing statement covering accounts or chattel paper that has been sold or goods that are the subject of a consignment, there is no obligation secured by the collateral covered by the financing statement and no commitment to make an advance, incur an obligation, or otherwise give value;
+
+(b) The financing statement covers accounts or chattel paper that has been sold but as to which the account debtor or other person obligated has discharged its obligation;
+
+(c) The financing statement covers goods that were the subject of a consignment to the debtor but are not in the debtor’s possession; or
+
+(d) The debtor did not authorize the filing of the initial financing statement.
+
+(4) Except as otherwise provided in ORS 79A.5100, upon the filing of a termination statement with the filing office, the financing statement to which the termination statement relates ceases to be effective. Except as otherwise provided in ORS 79A.5100, for purposes of ORS 79A.5190 (7), 79A.5220 (1) and 79A.5230 (3), the filing with the filing office of a termination statement relating to a financing statement that indicates that the debtor is a transmitting utility also causes the effectiveness of the financing statement to lapse. [Formerly 79.0513]
 
 ## Provenance & change history
 

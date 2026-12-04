@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,15 @@ ORS 60.804 — Applicability of ORS 60.801 to 60.816. Chapter 60 (Private Corpor
 
 ## Full text
 
-60.804 Applicability of ORS 60.801 to 60.816.
-
-(1) An issuing public corporation shall be subject to ORS 60.801 to 60.816 unless the corporation’s articles of incorporation or bylaws provide that ORS 60.801 to 60.816 do not apply to acquisitions of its voting shares. After a corporation’s articles of incorporation or bylaws are amended to provide that ORS 60.801 to 60.816 do not apply to acquisitions of its voting shares, any voting shares that were control shares prior to the amendment shall cease to be considered control shares.
+60.804 Applicability of ORS 60.801 to 60.816. (1) An issuing public corporation shall be subject to ORS 60.801 to 60.816 unless the corporation’s articles of incorporation or bylaws provide that ORS 60.801 to 60.816 do not apply to acquisitions of its voting shares. After a corporation’s articles of incorporation or bylaws are amended to provide that ORS 60.801 to 60.816 do not apply to acquisitions of its voting shares, any voting shares that were control shares prior to the amendment shall cease to be considered control shares.
 
 (2) An issuing public corporation whose articles of incorporation or bylaws provide that it is not subject to ORS 60.801 to 60.816 may, at any time, amend its articles of incorporation or bylaws in accordance with ORS 60.431 to 60.467 to remove the provision and become subject to ORS 60.801 to 60.816.
 
 (3) Any amendment to the articles of incorporation or bylaws of an issuing public corporation relating to whether or not the corporation is subject to ORS 60.801 to 60.816 that is adopted or approved by the shareholders must be adopted or approved by holders of voting shares with at least a majority of the votes entitled to be cast by holders of voting shares in addition to any other vote that may be required by statute or the articles of incorporation.
 
-(4) Upon request by any person, a corporation shall inform the person whether or not the corporation’s articles of incorporation or bylaws provide that ORS 60.801 to 60.816 do not apply to acquisitions of its voting shares. [1989 c.4 §2; 1991 c.7 §2] Note: See note under 60.801. 
+(4) Upon request by any person, a corporation shall inform the person whether or not the corporation’s articles of incorporation or bylaws provide that ORS 60.801 to 60.816 do not apply to acquisitions of its voting shares. [1989 c.4 §2; 1991 c.7 §2]
+
+Note: See note under 60.801.
 
 ## Provenance & change history
 

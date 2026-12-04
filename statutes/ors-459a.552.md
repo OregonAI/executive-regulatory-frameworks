@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 459A.552 — Recycling and recovery of used oil; goal. Chapter 459A (Chapter
 
 ## Full text
 
-459A.552 Recycling and recovery of used oil; goal. It is the goal of the State of Oregon that the amount of recycling and recovery of used oil from households in Oregon shall be at least 70 percent. [1993 c.527 §2; 2005 c.22 §337] Note: 459A.552 to 459A.599 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 459A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+459A.552 Recycling and recovery of used oil; goal. It is the goal of the State of Oregon that the amount of recycling and recovery of used oil from households in Oregon shall be at least 70 percent. [1993 c.527 §2; 2005 c.22 §337]
+
+Note: 459A.552 to 459A.599 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 459A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

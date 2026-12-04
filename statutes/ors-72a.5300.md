@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 72A.5300 — Lessor’s incidental damages. Chapter 72A (Leases), 2025 Editi
 
 ## Full text
 
-72A.5300 Lessor’s incidental damages. Incidental damages to an aggrieved lessor include any commercially reasonable charges, expenses or commissions incurred in stopping delivery, in the transportation, care and custody of goods after the lessee’s default, in connection with return or disposition of the goods, or otherwise resulting from the default. [1989 c.676 §77] 
+72A.5300 Lessor’s incidental damages. Incidental damages to an aggrieved lessor include any commercially reasonable charges, expenses or commissions incurred in stopping delivery, in the transportation, care and custody of goods after the lessee’s default, in connection with return or disposition of the goods, or otherwise resulting from the default. [1989 c.676 §77]
 
 ## Provenance & change history
 

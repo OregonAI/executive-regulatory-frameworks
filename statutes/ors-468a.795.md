@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -78,7 +78,15 @@ ORS 468A.795 — Definitions. Chapter 468A (Chapter 468A), 2025 Edition.
 
 (14) “Oregon diesel truck engine” means a diesel engine in a truck at least 50 percent of the use of which, as measured by miles driven or hours operated, has occurred in Oregon for the two years preceding the scrapping of the engine.
 
-(15) “Public highway” has the meaning given that term in ORS 825.005. (16)(a) “Replacement” means: (A) To scrap a motor vehicle powered by a diesel engine and replace the motor vehicle with an equivalent motor vehicle; or (B) To scrap a piece of equipment powered by a nonroad diesel engine and replace the equipment with equivalent equipment. (b) “Replacement” does not mean ordinary maintenance, repair or replacement of a diesel engine.
+(15) “Public highway” has the meaning given that term in ORS 825.005.
+
+(16)(a) “Replacement” means:
+
+(A) To scrap a motor vehicle powered by a diesel engine and replace the motor vehicle with an equivalent motor vehicle; or
+
+(B) To scrap a piece of equipment powered by a nonroad diesel engine and replace the equipment with equivalent equipment.
+
+(b) “Replacement” does not mean ordinary maintenance, repair or replacement of a diesel engine.
 
 (17) “Repower” means to scrap an old diesel engine and substitute it with a new engine, a used engine or a remanufactured engine, or with electric motors, drives or fuel cells, with a minimum useful life of seven years.
 
@@ -86,7 +94,7 @@ ORS 468A.795 — Definitions. Chapter 468A (Chapter 468A), 2025 Edition.
 
 (19) “Scrap” means to destroy, render inoperable and recycle.
 
-(20) “Truck” means a motor vehicle or combination of vehicles operated as a unit that has a gross vehicle weight rating that is greater than 14,000 pounds. [2007 c.855 §6; 2007 c.855 §6a; 2017 c.742 §§1,2; 2019 c.645 §1] 
+(20) “Truck” means a motor vehicle or combination of vehicles operated as a unit that has a gross vehicle weight rating that is greater than 14,000 pounds. [2007 c.855 §6; 2007 c.855 §6a; 2017 c.742 §§1,2; 2019 c.645 §1]
 
 ## Provenance & change history
 

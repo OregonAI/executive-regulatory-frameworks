@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 92.410 — Review of subdivisions for which public report issued; revised pu
 
 ## Full text
 
-92.410 Review of subdivisions for which public report issued; revised public report; compliance with ORS 92.305 to 92.495.
+92.410 Review of subdivisions for which public report issued; revised public report; compliance with ORS 92.305 to 92.495. (1) Notwithstanding the effective date of chapter 643, Oregon Laws 1975, prior to February 1, 1976, the Real Estate Commissioner may review any subdivision for which a public report has been issued and is dated prior to September 13, 1975, and when the commissioner considers it necessary for the protection of the public from fraud, deceit or misrepresentation, the commissioner may, after notice to the subdivider, issue a revised public report for the subdivider and subsequent developers of interests in the subdivision to comply with the provisions of ORS 92.305 to 92.495 as though the public report had been issued and dated after September 13, 1975.
 
-(1) Notwithstanding the effective date of chapter 643, Oregon Laws 1975, prior to February 1, 1976, the Real Estate Commissioner may review any subdivision for which a public report has been issued and is dated prior to September 13, 1975, and when the commissioner considers it necessary for the protection of the public from fraud, deceit or misrepresentation, the commissioner may, after notice to the subdivider, issue a revised public report for the subdivider and subsequent developers of interests in the subdivision to comply with the provisions of ORS 92.305 to 92.495 as though the public report had been issued and dated after September 13, 1975.
+(2) Any subdivision for which a public report has been issued and is dated prior to September 13, 1975, and for which the commissioner has not issued a revised public report under subsection (1) of this section prior to February 1, 1976, shall not be required to comply with the amendments to ORS 92.305 to 92.495 and made by chapter 643, Oregon Laws 1975. [1975 c.643 §22]
 
-(2) Any subdivision for which a public report has been issued and is dated prior to September 13, 1975, and for which the commissioner has not issued a revised public report under subsection
-
-(1) of this section prior to February 1, 1976, shall not be required to comply with the amendments to ORS 92.305 to 92.495 and made by chapter 643, Oregon Laws 1975. [1975 c.643 §22] Note: Legislative Counsel has substituted “chapter 643, Oregon Laws 1975,” for the words “this 1975 Act” in section 22, chapter 643, Oregon Laws 1975, compiled as 92.410. Specific ORS references have not been substituted pursuant to 173.160. These sections may be determined by referring to the 1975 Comparative Section Table located in Volume 22 of ORS. 
+Note: Legislative Counsel has substituted “chapter 643, Oregon Laws 1975,” for the words “this 1975 Act” in section 22, chapter 643, Oregon Laws 1975, compiled as 92.410. Specific ORS references have not been substituted pursuant to 173.160. These sections may be determined by referring to the 1975 Comparative Section Table located in Volume 22 of ORS.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,17 +54,17 @@ ORS 279C.125 — Architectural, engineering, photogrammetric mapping, transporta
 
 ## Full text
 
-279C.125 Architectural, engineering, photogrammetric mapping, transportation planning and land surveying services selection process for local public improvements procured through state agency; rules.
+279C.125 Architectural, engineering, photogrammetric mapping, transportation planning and land surveying services selection process for local public improvements procured through state agency; rules. (1) The Department of Transportation, the Oregon Department of Administrative Services or any other state contracting agency shall adopt rules establishing a two-tiered selection process for contracts with architects, engineers, photogrammetrists, transportation planners and land surveyors to perform personal services contracts. The selection process shall apply only if:
 
-(1) The Department of Transportation, the Oregon Department of Administrative Services or any other state contracting agency shall adopt rules establishing a two-tiered selection process for contracts with architects, engineers, photogrammetrists, transportation planners and land surveyors to perform personal services contracts. The selection process shall apply only if: (a) A public improvement is owned and maintained by a local government; and (b) The Department of Transportation, the Oregon Department of Administrative Services or another state contracting agency will serve as the lead state contracting agency and will execute personal services contracts with architects, engineers, photogrammetrists, transportation planners and land surveyors for work on the public improvement project.
+(a) A public improvement is owned and maintained by a local government; and
 
-(2) The selection process required by subsection
+(b) The Department of Transportation, the Oregon Department of Administrative Services or another state contracting agency will serve as the lead state contracting agency and will execute personal services contracts with architects, engineers, photogrammetrists, transportation planners and land surveyors for work on the public improvement project.
 
-(1) of this section must require the lead state contracting agency to select no fewer than the three most qualified consultants when feasible in accordance with ORS 279C.110.
+(2) The selection process required by subsection (1) of this section must require the lead state contracting agency to select no fewer than the three most qualified consultants when feasible in accordance with ORS 279C.110.
 
 (3) The local government is responsible for the final selection of the consultant from the list of qualified consultants selected by the lead state contracting agency or through an alternative process adopted by the local government.
 
-(4) Nothing in this section applies to the selection process used by a local contracting agency when the contracting agency executes a contract directly with architects, engineers, photogrammetrists, transportation planners or land surveyors. [2003 c.794 §96; 2011 c.458 §6] PROCUREMENT OF CONSTRUCTION SERVICES (General Policies) 
+(4) Nothing in this section applies to the selection process used by a local contracting agency when the contracting agency executes a contract directly with architects, engineers, photogrammetrists, transportation planners or land surveyors. [2003 c.794 §96; 2011 c.458 §6]
 
 ## Provenance & change history
 

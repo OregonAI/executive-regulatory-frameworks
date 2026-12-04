@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 93.180 — Forms of tenancy in conveyance or devise to two or more persons. 
 
 ## Full text
 
-93.180 Forms of tenancy in conveyance or devise to two or more persons.
+93.180 Forms of tenancy in conveyance or devise to two or more persons. (1) A conveyance or devise of real property, or an interest in real property, that is made to two or more persons:
 
-(1) A conveyance or devise of real property, or an interest in real property, that is made to two or more persons: (a) Creates a tenancy in common unless the conveyance or devise clearly and expressly declares that the grantees or devisees take the real property with right of survivorship. (b) Creates a tenancy by the entirety if the conveyance or devise is to spouses married to each other unless the conveyance or devise clearly and expressly declares otherwise. (c) Creates a joint tenancy as described in ORS 93.190 if the conveyance or devise is to a trustee or personal representative.
+(a) Creates a tenancy in common unless the conveyance or devise clearly and expressly declares that the grantees or devisees take the real property with right of survivorship.
+
+(b) Creates a tenancy by the entirety if the conveyance or devise is to spouses married to each other unless the conveyance or devise clearly and expressly declares otherwise.
+
+(c) Creates a joint tenancy as described in ORS 93.190 if the conveyance or devise is to a trustee or personal representative.
 
 (2) A declaration of a right to survivorship creates a tenancy in common in the life estate with cross-contingent remainders in the fee simple.
 
-(3) Except as provided in ORS 93.190, joint tenancy in real property is abolished and the use in a conveyance or devise of the words “joint tenants” or similar words without any other indication of an intent to create a right of survivorship creates a tenancy in common. [Amended by 1983 c.555 §1; 2007 c.64 §1; 2015 c.629 §5] 
+(3) Except as provided in ORS 93.190, joint tenancy in real property is abolished and the use in a conveyance or devise of the words “joint tenants” or similar words without any other indication of an intent to create a right of survivorship creates a tenancy in common. [Amended by 1983 c.555 §1; 2007 c.64 §1; 2015 c.629 §5]
 
 ## Provenance & change history
 

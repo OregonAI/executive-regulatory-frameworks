@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 77.5050 — Indorser not a guarantor for other parties. Chapter 77 (Warehous
 
 ## Full text
 
-77.5050 Indorser not a guarantor for other parties. The indorsement of a tangible document of title issued by a bailee does not make the indorser liable for any default by the bailee or by previous indorsers. [1961 c.726 §77.5050; 2009 c.181 §81] 
+77.5050 Indorser not a guarantor for other parties. The indorsement of a tangible document of title issued by a bailee does not make the indorser liable for any default by the bailee or by previous indorsers. [1961 c.726 §77.5050; 2009 c.181 §81]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,9 @@ ORS 12.195 — Effect of attorney death on limitations. Chapter 12 (Limitations 
 
 (2) The attorney-client relationship between the person and the attorney is confirmed in a writing prepared by the attorney or at the direction of the attorney; and
 
-(3) The attorney dies before the expiration of the time allowed by statute for commencement of the action. [2005 c.457 §2] Note: 12.195 was added to and made a part of ORS chapter 12 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(3) The attorney dies before the expiration of the time allowed by statute for commencement of the action. [2005 c.457 §2]
+
+Note: 12.195 was added to and made a part of ORS chapter 12 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

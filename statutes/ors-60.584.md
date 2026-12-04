@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 60.584 — After-acquired shares. Chapter 60 (Private Corporations), 2025 Ed
 
 ## Full text
 
-60.584 After-acquired shares.
+60.584 After-acquired shares. (1) A corporation may elect to withhold payment required by ORS 60.577 from a dissenter unless the dissenter was the beneficial owner of the shares before the date set forth in the dissenters’ notice as the date of the first announcement to news media or to shareholders of the terms of the proposed corporate action.
 
-(1) A corporation may elect to withhold payment required by ORS 60.577 from a dissenter unless the dissenter was the beneficial owner of the shares before the date set forth in the dissenters’ notice as the date of the first announcement to news media or to shareholders of the terms of the proposed corporate action.
-
-(2) To the extent the corporation elects to withhold payment under subsection
-
-(1) of this section, after taking the proposed corporate action, it shall estimate the fair value of the shares plus accrued interest and shall pay this amount to each dissenter who agrees to accept it in full satisfaction of such demand. The corporation shall send with its offer a statement of its estimate of the fair value of the shares an explanation of how the interest was calculated and a statement of the dissenter’s right to demand payment under ORS 60.587. [1987 c.52 §134] 
+(2) To the extent the corporation elects to withhold payment under subsection (1) of this section, after taking the proposed corporate action, it shall estimate the fair value of the shares plus accrued interest and shall pay this amount to each dissenter who agrees to accept it in full satisfaction of such demand. The corporation shall send with its offer a statement of its estimate of the fair value of the shares an explanation of how the interest was calculated and a statement of the dissenter’s right to demand payment under ORS 60.587. [1987 c.52 §134]
 
 ## Provenance & change history
 

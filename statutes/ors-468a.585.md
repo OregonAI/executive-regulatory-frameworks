@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -74,15 +74,15 @@ ORS 468A.585 — Memorandum of understanding with State Department of Agricultur
 
 ## Full text
 
-468A.585 Memorandum of understanding with State Department of Agriculture.
+468A.585 Memorandum of understanding with State Department of Agriculture. (1) The Environmental Quality Commission shall enter into a memorandum of understanding with the State Department of Agriculture that provides for the State Department of Agriculture to operate all of the field burning program.
 
-(1) The Environmental Quality Commission shall enter into a memorandum of understanding with the State Department of Agriculture that provides for the State Department of Agriculture to operate all of the field burning program.
+(2) Subject to the terms of the memorandum of understanding required by subsection (1) of this section, the State Department of Agriculture:
 
-(2) Subject to the terms of the memorandum of understanding required by subsection
+(a) May perform any function of the Environmental Quality Commission or the Department of Environmental Quality relating to the operation and enforcement of the field burning smoke management program, except for making findings pursuant to ORS 468A.610 (10) and (11).
 
-(1) of this section, the State Department of Agriculture: (a) May perform any function of the Environmental Quality Commission or the Department of Environmental Quality relating to the operation and enforcement of the field burning smoke management program, except for making findings pursuant to ORS 468A.610
+(b) May enter onto and inspect, at any reasonable time, the premises and fields of any person registered under ORS 468A.615 for an open field burn, propane flaming or stack or pile burning to ascertain compliance with a statute, rule, standard or permit condition relating to the field burning smoke management program.
 
-(10) and (11). (b) May enter onto and inspect, at any reasonable time, the premises and fields of any person registered under ORS 468A.615 for an open field burn, propane flaming or stack or pile burning to ascertain compliance with a statute, rule, standard or permit condition relating to the field burning smoke management program. (c) May conduct a program for the research and development of alternatives to field burning. [1991 c.920 §4; 1995 c.358 §3; 2001 c.70 §2; 2009 c.692 §4] 
+(c) May conduct a program for the research and development of alternatives to field burning. [1991 c.920 §4; 1995 c.358 §3; 2001 c.70 §2; 2009 c.692 §4]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,11 +50,9 @@ ORS 459A.657 — Recycling rate; hearings on decreased rate. Chapter 459A (Chapt
 
 ## Full text
 
-459A.657 Recycling rate; hearings on decreased rate.
+459A.657 Recycling rate; hearings on decreased rate. (1) The Department of Environmental Quality shall determine a recycling rate under ORS 459A.655 for rigid plastic containers in the aggregate on or before December 31, 1995, and thereafter, in accordance with the standards and procedures used to calculate such rate for calendar year 1996, as determined necessary by the department. If for any year thereafter, the department determines that the aggregate rate is less than 25 percent, the department also shall determine whether the recycling rate for compliance for rigid plastic containers made from the major resin types is 25 percent or more.
 
-(1) The Department of Environmental Quality shall determine a recycling rate under ORS 459A.655 for rigid plastic containers in the aggregate on or before December 31, 1995, and thereafter, in accordance with the standards and procedures used to calculate such rate for calendar year 1996, as determined necessary by the department. If for any year thereafter, the department determines that the aggregate rate is less than 25 percent, the department also shall determine whether the recycling rate for compliance for rigid plastic containers made from the major resin types is 25 percent or more.
-
-(2) If the recycling rate for rigid plastic containers in the aggregate determined by the department for compliance purposes is less than 25 percent for 1996 or any subsequent year, the department shall present relevant information regarding the decrease in the rate to the appropriate legislative committees or interim committees. The legislative committees shall hold hearings to determine the factors that caused the rate to decrease, including a review of the status of collection programs in the state and the capacity available to process rigid plastic containers collected and reclaim the resin from the collected containers. [1995 c.584 §2; 1997 c.552 §16] 
+(2) If the recycling rate for rigid plastic containers in the aggregate determined by the department for compliance purposes is less than 25 percent for 1996 or any subsequent year, the department shall present relevant information regarding the decrease in the rate to the appropriate legislative committees or interim committees. The legislative committees shall hold hearings to determine the factors that caused the rate to decrease, including a review of the status of collection programs in the state and the capacity available to process rigid plastic containers collected and reclaim the resin from the collected containers. [1995 c.584 §2; 1997 c.552 §16]
 
 ## Provenance & change history
 

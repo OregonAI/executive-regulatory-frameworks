@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 238A.142 — Accrual by academic employees of community college. Chapter 238
 
 ## Full text
 
-238A.142 Accrual by academic employees of community college. For purposes of calculating hours of service of an academic employee of a community college operated under ORS chapter 341 or a public university listed in ORS 352.002, each hour assigned to the academic employee as an hour of lecture time or as an hour of classroom time constitutes 2.67 hours of service. [2005 c.332 §20; 2007 c.769 §10; 2023 c.512 §2] 
+238A.142 Accrual by academic employees of community college. For purposes of calculating hours of service of an academic employee of a community college operated under ORS chapter 341 or a public university listed in ORS 352.002, each hour assigned to the academic employee as an hour of lecture time or as an hour of classroom time constitutes 2.67 hours of service. [2005 c.332 §20; 2007 c.769 §10; 2023 c.512 §2]
 
 ## Provenance & change history
 

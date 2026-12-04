@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 287A.343 — Public body purchase of own bonds. Chapter 287A (Chapter 287A),
 
 ## Full text
 
-287A.343 Public body purchase of own bonds.
+287A.343 Public body purchase of own bonds. (1) Notwithstanding any limitation in a local charter, a public body may bid for, purchase, hold, cause to be held in trust and remarket bonds issued by the public body.
 
-(1) Notwithstanding any limitation in a local charter, a public body may bid for, purchase, hold, cause to be held in trust and remarket bonds issued by the public body.
+(2) Except as otherwise provided in the operative documents, the purchase or acquisition of bonds under this section does not cancel or extinguish the bonds unless the public body elects in writing to cancel or extinguish the bonds. [2009 c.537 §4]
 
-(2) Except as otherwise provided in the operative documents, the purchase or acquisition of bonds under this section does not cancel or extinguish the bonds unless the public body elects in writing to cancel or extinguish the bonds. [2009 c.537 §4] Note: 287A.343 was added to and made a part of ORS chapter 287A by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+Note: 287A.343 was added to and made a part of ORS chapter 287A by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

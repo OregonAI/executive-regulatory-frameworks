@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,23 +48,15 @@ ORS 36.484 — Arbitral tribunal may rule on own jurisdiction; time for raising 
 
 ## Full text
 
-36.484 Arbitral tribunal may rule on own jurisdiction; time for raising issue of jurisdiction; review by circuit court.
-
-(1) The arbitral tribunal may rule on its own jurisdiction, including any objections with respect to the existence or validity of the arbitration agreement and, for that purpose, an arbitration clause which forms part of a contract shall be treated as an agreement independent of the other terms of the contract. A decision by the arbitral tribunal that the contract is null and void shall not entail ipso jure the invalidity of the arbitration clause.
+36.484 Arbitral tribunal may rule on own jurisdiction; time for raising issue of jurisdiction; review by circuit court. (1) The arbitral tribunal may rule on its own jurisdiction, including any objections with respect to the existence or validity of the arbitration agreement and, for that purpose, an arbitration clause which forms part of a contract shall be treated as an agreement independent of the other terms of the contract. A decision by the arbitral tribunal that the contract is null and void shall not entail ipso jure the invalidity of the arbitration clause.
 
 (2) A plea that the arbitral tribunal does not have jurisdiction shall be raised no later than the submission of the statement of defense. However, a party is not precluded from raising such a plea by the fact that the party has appointed, or participated in the appointment of, an arbitrator. A plea that the arbitral tribunal is exceeding the scope of its authority shall be raised as soon as the matter alleged to be beyond the scope of its authority is raised during the arbitral proceedings. In either case, the arbitral tribunal may admit a later plea if it considers the delay justified.
 
-(3) The arbitral tribunal may rule on a plea referred to in subsection
+(3) The arbitral tribunal may rule on a plea referred to in subsection (2) of this section either as a preliminary question or in an award on the merits. If the arbitral tribunal rules as a preliminary question that it has jurisdiction, any party shall request the circuit court, within 30 days after having received notice of that ruling, to decide the matter or shall be deemed to have waived objection to such finding.
 
-(2) of this section either as a preliminary question or in an award on the merits. If the arbitral tribunal rules as a preliminary question that it has jurisdiction, any party shall request the circuit court, within 30 days after having received notice of that ruling, to decide the matter or shall be deemed to have waived objection to such finding.
+(4) The decision of the circuit court under subsection (3) of this section is not subject to appeal.
 
-(4) The decision of the circuit court under subsection
-
-(3) of this section is not subject to appeal.
-
-(5) While a request under subsection
-
-(3) of this section is pending, the arbitral tribunal may continue with the arbitral proceedings and make an arbitral award. [1991 c.405 §19; 1993 c.244 §5] 
+(5) While a request under subsection (3) of this section is pending, the arbitral tribunal may continue with the arbitral proceedings and make an arbitral award. [1991 c.405 §19; 1993 c.244 §5]
 
 ## Provenance & change history
 

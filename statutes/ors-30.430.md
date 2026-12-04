@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.430 — Amount of penalty. Chapter 30 (Actions and Suits in Particular Ca
 
 ## Full text
 
-30.430 Amount of penalty. When an action is commenced for a penalty, which by law is not to exceed a certain amount, the action may be commenced for that amount, and if judgment is given for the plaintiff, it may be for such amount or less, in the discretion of the court, in proportion to the offense. 
+30.430 Amount of penalty. When an action is commenced for a penalty, which by law is not to exceed a certain amount, the action may be commenced for that amount, and if judgment is given for the plaintiff, it may be for such amount or less, in the discretion of the court, in proportion to the offense.
 
 ## Provenance & change history
 

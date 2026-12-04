@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,11 @@ ORS 35.550 — Definitions for ORS 35.550 to 35.575. Chapter 35 (Eminent Domain;
 
 (1) “Property” means real property, water, watercourses, and water and riparian rights, or any right or interest therein.
 
-(2) “Board” means: (a) The state board of commissioners, trustees, or other state board, having direction of the state department or institution for which the property is desired; or (b) The Department of State Lands, if there is no other state board for the department or institution for which the property is sought to be acquired. [Formerly 281.210] 
+(2) “Board” means:
+
+(a) The state board of commissioners, trustees, or other state board, having direction of the state department or institution for which the property is desired; or
+
+(b) The Department of State Lands, if there is no other state board for the department or institution for which the property is sought to be acquired. [Formerly 281.210]
 
 ## Provenance & change history
 

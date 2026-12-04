@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,7 @@ ORS 279C.435 — Effect of prequalification by Department of Transportation or O
 
 ## Full text
 
-279C.435 Effect of prequalification by Department of Transportation or Oregon Department of Administrative Services. If a person is prequalified with the Department of Transportation or with the Oregon Department of Administrative Services, the person is rebuttably presumed qualified with any other contracting agency for the same kind of work. When qualifying for the same kind of work with another contracting agency, the person may submit proof of the prequalification in lieu of a prequalification application as required by ORS 279C.430. [2003 c.794 §128] 
+279C.435 Effect of prequalification by Department of Transportation or Oregon Department of Administrative Services. If a person is prequalified with the Department of Transportation or with the Oregon Department of Administrative Services, the person is rebuttably presumed qualified with any other contracting agency for the same kind of work. When qualifying for the same kind of work with another contracting agency, the person may submit proof of the prequalification in lieu of a prequalification application as required by ORS 279C.430. [2003 c.794 §128]
 
 ## Provenance & change history
 

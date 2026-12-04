@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 42.210 — Effect of the place of execution. Chapter 42 (Execution, Formalit
 
 ## Full text
 
-42.210 Effect of the place of execution. The language of a writing is to be interpreted according to the meaning it bears in the place of execution, unless the parties have reference to a different place. 
+42.210 Effect of the place of execution. The language of a writing is to be interpreted according to the meaning it bears in the place of execution, unless the parties have reference to a different place.
 
 ## Provenance & change history
 

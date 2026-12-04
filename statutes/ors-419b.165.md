@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,21 @@ ORS 419B.165 — Release of child taken into custody; rules. Chapter 419B (Chapt
 
 ## Full text
 
-419B.165 Release of child taken into custody; rules.
+419B.165 Release of child taken into custody; rules. (1) Subject to subsection (2) of this section, the person taking the child into protective custody shall release the child to the custody of the child’s parent or other responsible person in this state, except in the following cases:
 
-(1) Subject to subsection
+(a) Where the court has issued an order directing that the child be taken into protective custody.
 
-(2) of this section, the person taking the child into protective custody shall release the child to the custody of the child’s parent or other responsible person in this state, except in the following cases: (a) Where the court has issued an order directing that the child be taken into protective custody. (b) Where the person taking the child into protective custody has probable cause to believe that the welfare of the child or others may be immediately endangered by the release of the child. (2)(a) Prior to releasing a child to the custody of the child’s noncustodial parent, a person who has taken a child into protective custody shall request the Department of Human Services to conduct a criminal records check on: (A) The noncustodial parent; and (B) All adults in the same home as the noncustodial parent. (b) The department shall conduct a criminal records check under ORS 181A.200
+(b) Where the person taking the child into protective custody has probable cause to believe that the welfare of the child or others may be immediately endangered by the release of the child.
 
-(3) based on a request received under paragraph (a) of this subsection. (c) The department shall adopt rules consistent with this subsection and the requirements of the Department of State Police for use of the Law Enforcement Data System. [1993 c.33 §65; 1993 c.546 §31; 2019 c.382 §10; 2019 c.631 §1] 
+(2)(a) Prior to releasing a child to the custody of the child’s noncustodial parent, a person who has taken a child into protective custody shall request the Department of Human Services to conduct a criminal records check on:
+
+(A) The noncustodial parent; and
+
+(B) All adults in the same home as the noncustodial parent.
+
+(b) The department shall conduct a criminal records check under ORS 181A.200 (3) based on a request received under paragraph (a) of this subsection.
+
+(c) The department shall adopt rules consistent with this subsection and the requirements of the Department of State Police for use of the Law Enforcement Data System. [1993 c.33 §65; 1993 c.546 §31; 2019 c.382 §10; 2019 c.631 §1]
 
 ## Provenance & change history
 

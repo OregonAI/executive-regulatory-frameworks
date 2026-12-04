@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 19.390 — Bill of exceptions not required. Chapter 19 (Appeals), 2025 Editi
 
 ## Full text
 
-19.390 Bill of exceptions not required. A bill of exceptions is not required. For the purposes of section 3, Article VII (Amended) of the Oregon Constitution, the transcript, as defined in ORS 19.005, is the bill of exceptions. [Formerly 19.114] 
+19.390 Bill of exceptions not required. A bill of exceptions is not required. For the purposes of section 3, Article VII (Amended) of the Oregon Constitution, the transcript, as defined in ORS 19.005, is the bill of exceptions. [Formerly 19.114]
 
 ## Provenance & change history
 

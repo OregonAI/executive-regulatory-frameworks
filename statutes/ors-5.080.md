@@ -23,7 +23,7 @@ enacted: 1969
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 5.080 — County judge as interested party. Chapter 5 (County Courts (Judici
 
 ## Full text
 
-5.080 County judge as interested party. Except as otherwise provided in ORS 111.115, any judicial proceedings commenced in the county court in which the county judge is a party or directly interested, may be certified to the circuit court for the county in which the proceedings are pending, and the matter shall be proceeded with in the circuit court as upon appeal from the county court to the circuit court. [Amended by 1969 c.591 §265] 
+5.080 County judge as interested party. Except as otherwise provided in ORS 111.115, any judicial proceedings commenced in the county court in which the county judge is a party or directly interested, may be certified to the circuit court for the county in which the proceedings are pending, and the matter shall be proceeded with in the circuit court as upon appeal from the county court to the circuit court. [Amended by 1969 c.591 §265]
 
 ## Provenance & change history
 

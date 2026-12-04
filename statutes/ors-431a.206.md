@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 431A.206 — Suspense account for administration and enforcement. Chapter 43
 
 ## Full text
 
-431A.206 Suspense account for administration and enforcement.
-
-(1) Amounts collected by the Department of Revenue under ORS 431A.198 shall be paid to the State Treasurer to be held in a suspense account established under ORS 293.445.
+431A.206 Suspense account for administration and enforcement. (1) Amounts collected by the Department of Revenue under ORS 431A.198 shall be paid to the State Treasurer to be held in a suspense account established under ORS 293.445.
 
 (2) From moneys held in the suspense account, the department may pay expenses for the administration and enforcement of ORS 431A.190 to 431A.216 and the collection of fees under ORS 431A.190 to 431A.216. Refunds, including refunds of erroneous overpayments or refunds of other moneys received in which the department has no legal interest, shall be paid out of the suspense account.
 
-(3) Amounts necessary to make payments as described in subsection
-
-(2) of this section are continuously appropriated to the department from the suspense account. [2021 c.586 §10] 
+(3) Amounts necessary to make payments as described in subsection (2) of this section are continuously appropriated to the department from the suspense account. [2021 c.586 §10]
 
 ## Provenance & change history
 

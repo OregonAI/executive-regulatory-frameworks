@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,27 +48,23 @@ ORS 35.015 — Prohibition on condemnation of certain properties with intent to 
 
 ## Full text
 
-35.015 Prohibition on condemnation of certain properties with intent to convey property to private party; exceptions.
+35.015 Prohibition on condemnation of certain properties with intent to convey property to private party; exceptions. (1) Except as otherwise provided in this section, a public body as defined in ORS 174.109 may not condemn private real property used as a residence, business establishment, farm or forest operation if at the time of the condemnation the public body intends to convey fee title to all or a portion of the real property, or a lesser interest than fee title, to another private party.
 
-(1) Except as otherwise provided in this section, a public body as defined in ORS 174.109 may not condemn private real property used as a residence, business establishment, farm or forest operation if at the time of the condemnation the public body intends to convey fee title to all or a portion of the real property, or a lesser interest than fee title, to another private party.
+(2) Subsection (1) of this section does not apply to condemnation of:
 
-(2) Subsection
+(a) Improved or unimproved real property that constitutes a danger to the health or safety of the community by reason of contamination, dilapidated structures, improper or insufficient water or sanitary facilities, or any combination of these factors;
 
-(1) of this section does not apply to condemnation of: (a) Improved or unimproved real property that constitutes a danger to the health or safety of the community by reason of contamination, dilapidated structures, improper or insufficient water or sanitary facilities, or any combination of these factors; (b) Any timber, crops, topsoil, gravel or fixtures to be removed from the real property being condemned; or (c) Real property condemned for maintenance, improvement, or construction of transportation facilities, transportation systems, utility facilities or utility transmission systems.
+(b) Any timber, crops, topsoil, gravel or fixtures to be removed from the real property being condemned; or
 
-(3) Subsection
+(c) Real property condemned for maintenance, improvement, or construction of transportation facilities, transportation systems, utility facilities or utility transmission systems.
 
-(1) of this section does not prohibit a public body from leasing a portion of a public facility to a privately owned business for the provision of retail services designed primarily to serve the patrons of the public facility.
+(3) Subsection (1) of this section does not prohibit a public body from leasing a portion of a public facility to a privately owned business for the provision of retail services designed primarily to serve the patrons of the public facility.
 
-(4) A public body as defined in ORS 174.109 may at any time publish notice that the public body intends to consider condemnation of a lot or parcel. If the public body publishes notice under this subsection, subsection
+(4) A public body as defined in ORS 174.109 may at any time publish notice that the public body intends to consider condemnation of a lot or parcel. If the public body publishes notice under this subsection, subsection (1) of this section does not apply for such time necessary to provide the public body reasonable opportunity to condemn the property, if the lot or parcel is conveyed by the owner of the lot or parcel to another private party after the notice is published, but prior to the time the property is condemned.
 
-(1) of this section does not apply for such time necessary to provide the public body reasonable opportunity to condemn the property, if the lot or parcel is conveyed by the owner of the lot or parcel to another private party after the notice is published, but prior to the time the property is condemned.
+(5) Subsection (1) of this section does not affect the ability of a public body as defined in ORS 174.109 to make a conveyance of a nonpossessory interest in condemned property for the purpose of financing acquisition of the property.
 
-(5) Subsection
-
-(1) of this section does not affect the ability of a public body as defined in ORS 174.109 to make a conveyance of a nonpossessory interest in condemned property for the purpose of financing acquisition of the property.
-
-(6) A court shall independently determine whether a taking of property complies with the requirements of this section, without deference to any determination made by the public body. If a court determines that a taking of property does not comply with the requirements of this section, the owner of the lot or parcel that is the subject of the condemnation proceeding shall be entitled to reasonable attorney fees, expenses, costs and other disbursements reasonably incurred to defend against the proposed condemnation. [2007 c.1 §2; 2009 c.11 §6] 
+(6) A court shall independently determine whether a taking of property complies with the requirements of this section, without deference to any determination made by the public body. If a court determines that a taking of property does not comply with the requirements of this section, the owner of the lot or parcel that is the subject of the condemnation proceeding shall be entitled to reasonable attorney fees, expenses, costs and other disbursements reasonably incurred to defend against the proposed condemnation. [2007 c.1 §2; 2009 c.11 §6]
 
 ## Provenance & change history
 

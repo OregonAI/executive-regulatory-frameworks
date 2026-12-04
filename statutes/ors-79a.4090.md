@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,23 @@ ORS 79A.4090 — UCC 9-409. Restrictions on assignment of letter-of-credit right
 
 ## Full text
 
-79A.4090 UCC 9-409. Restrictions on assignment of letter-of-credit rights ineffective.
+79A.4090 UCC 9-409. Restrictions on assignment of letter-of-credit rights ineffective. (1) A term in a letter of credit or a rule of law, statute, regulation, custom or practice applicable to the letter of credit which prohibits, restricts or requires the consent of an applicant, issuer or nominated person to a beneficiary’s assignment of or creation of a security interest in a letter-of-credit right is ineffective to the extent that the term or rule of law, statute, regulation, custom or practice:
 
-(1) A term in a letter of credit or a rule of law, statute, regulation, custom or practice applicable to the letter of credit which prohibits, restricts or requires the consent of an applicant, issuer or nominated person to a beneficiary’s assignment of or creation of a security interest in a letter-of-credit right is ineffective to the extent that the term or rule of law, statute, regulation, custom or practice: (a) Would impair the creation, attachment or perfection of a security interest in the letter-of-credit right; or (b) Provides that the assignment or the creation, attachment or perfection of the security interest may give rise to a default, breach, right of recoupment, claim, defense, termination, right of termination or remedy under the letter-of-credit right.
+(a) Would impair the creation, attachment or perfection of a security interest in the letter-of-credit right; or
 
-(2) To the extent that a term in a letter of credit is ineffective under subsection
+(b) Provides that the assignment or the creation, attachment or perfection of the security interest may give rise to a default, breach, right of recoupment, claim, defense, termination, right of termination or remedy under the letter-of-credit right.
 
-(1) of this section but would be effective under law other than this chapter or a custom or practice applicable to the letter of credit, to the transfer of a right to draw or otherwise demand performance under the letter of credit, or to the assignment of a right to proceeds of the letter of credit, the creation, attachment or perfection of a security interest in the letter-of-credit right: (a) Is not enforceable against the applicant, issuer, nominated person or transferee beneficiary; (b) Imposes no duties or obligations on the applicant, issuer, nominated person or transferee beneficiary; and (c) Does not require the applicant, issuer, nominated person or transferee beneficiary to recognize the security interest, pay or render performance to the secured party, or accept payment or other performance from the secured party. [Formerly 79.0409] FILING (Filing Office; Contents and Effectiveness of Financing Statement) 
+(2) To the extent that a term in a letter of credit is ineffective under subsection (1) of this section but would be effective under law other than this chapter or a custom or practice applicable to the letter of credit, to the transfer of a right to draw or otherwise demand performance under the letter of credit, or to the assignment of a right to proceeds of the letter of credit, the creation, attachment or perfection of a security interest in the letter-of-credit right:
+
+(a) Is not enforceable against the applicant, issuer, nominated person or transferee beneficiary;
+
+(b) Imposes no duties or obligations on the applicant, issuer, nominated person or transferee beneficiary; and
+
+(c) Does not require the applicant, issuer, nominated person or transferee beneficiary to recognize the security interest, pay or render performance to the secured party, or accept payment or other performance from the secured party. [Formerly 79.0409]
+
+FILING
+
+(Filing Office; Contents and Effectiveness of Financing Statement)
 
 ## Provenance & change history
 

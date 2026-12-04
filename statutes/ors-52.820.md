@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 52.820 — Notice of appeal; proceedings in circuit court. Chapter 52 (Civil
 
 ## Full text
 
-52.820 Notice of appeal; proceedings in circuit court.
+52.820 Notice of appeal; proceedings in circuit court. (1) Except as otherwise provided in this section, an appeal under ORS 52.815 shall be taken in the manner provided in ORS 55.160 to 55.335, including satisfactory security for payment of the judgment and costs.
 
-(1) Except as otherwise provided in this section, an appeal under ORS 52.815 shall be taken in the manner provided in ORS 55.160 to 55.335, including satisfactory security for payment of the judgment and costs. (2)(a) The State Court Administrator shall create a model notice of appeal form, for appeals under ORS 52.815 that, when completed by the appellant, contains the information described in ORS 55.165 (1). (b) The clerk of the justice court shall provide a party, at the party’s request, a copy of the notice of appeal form.
+(2)(a) The State Court Administrator shall create a model notice of appeal form, for appeals under ORS 52.815 that, when completed by the appellant, contains the information described in ORS 55.165 (1).
+
+(b) The clerk of the justice court shall provide a party, at the party’s request, a copy of the notice of appeal form.
 
 (3) The circuit court shall decide the appeal anew without a jury. A party may not file any additional pleadings, but the circuit court may require the parties to file further statements or information as the court deems necessary for proper consideration of any issue raised on appeal.
 
-(4) The decision of the circuit court on appeal shall be final and conclusive, and an appeal may not be taken from the judgment of the circuit court. [2025 c.268 §30c] 
+(4) The decision of the circuit court on appeal shall be final and conclusive, and an appeal may not be taken from the judgment of the circuit court. [2025 c.268 §30c]
 
 ## Provenance & change history
 

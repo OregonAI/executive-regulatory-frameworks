@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 90.736 — Civil penalties. Chapter 90 (Residential Landlord and Tenant), 20
 
 ## Full text
 
-90.736 Civil penalties.
-
-(1) The Housing and Community Services Department may assess a civil penalty against a landlord or owner if the department finds that the landlord or owner has not complied with ORS 90.732 or 90.734. The civil penalty may not exceed $1,000. The department shall assess the civil penalty according to the schedule of penalties developed by the department under ORS 90.738. In assessing a civil penalty under this section, the department shall take into consideration any good faith efforts by the landlord or owner to comply with ORS 90.732 or 90.734.
+90.736 Civil penalties. (1) The Housing and Community Services Department may assess a civil penalty against a landlord or owner if the department finds that the landlord or owner has not complied with ORS 90.732 or 90.734. The civil penalty may not exceed $1,000. The department shall assess the civil penalty according to the schedule of penalties developed by the department under ORS 90.738. In assessing a civil penalty under this section, the department shall take into consideration any good faith efforts by the landlord or owner to comply with ORS 90.732 or 90.734.
 
 (2) The department shall deposit a civil penalty assessed under this section in the Manufactured and Marina Communities Account.
 
-(3) If a civil penalty assessed under this section is not paid on or before 90 days after the order assessing the civil penalty becomes final by operation of law, the department may file the order with the county clerk of the county where the facility is located as a lien against the facility. In addition to any other available remedy, recording the order in the County Clerk Lien Record has the effect provided for in ORS 205.125 and 205.126 and the order may be enforced as provided in ORS 205.125 and 205.126. [2005 c.619 §4; 2009 c.816 §12; 2019 c.625 §§6,20] Note: 90.736 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 90 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(3) If a civil penalty assessed under this section is not paid on or before 90 days after the order assessing the civil penalty becomes final by operation of law, the department may file the order with the county clerk of the county where the facility is located as a lien against the facility. In addition to any other available remedy, recording the order in the County Clerk Lien Record has the effect provided for in ORS 205.125 and 205.126 and the order may be enforced as provided in ORS 205.125 and 205.126. [2005 c.619 §4; 2009 c.816 §12; 2019 c.625 §§6,20]
+
+Note: 90.736 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 90 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

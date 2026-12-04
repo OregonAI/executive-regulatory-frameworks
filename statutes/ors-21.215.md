@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,13 @@ ORS 21.215 — Fees for settlement conferences. Chapter 21 (State Court Fees), 2
 
 ## Full text
 
-21.215 Fees for settlement conferences.
+21.215 Fees for settlement conferences. (1) In any civil proceeding subject to a fee under ORS 21.155 in which the parties request a settlement conference before a judge, or in which a settlement conference before a judge is required by law or by the court, each party participating in the conference shall pay a $111 fee to the court for each day or partial day during which the conference is conducted.
 
-(1) In any civil proceeding subject to a fee under ORS 21.155 in which the parties request a settlement conference before a judge, or in which a settlement conference before a judge is required by law or by the court, each party participating in the conference shall pay a $111 fee to the court for each day or partial day during which the conference is conducted.
+(2) Notwithstanding ORS 3.428 (3), the fee required under subsection (1) of this section must be paid when parties request a settlement conference through a family law facilitation program.
 
-(2) Notwithstanding ORS 3.428 (3), the fee required under subsection
+(3) In civil proceedings other than those described in subsection (1) of this section, if the parties request a settlement conference before a judge, or a settlement conference before a judge is required by law or by the court, each party participating in the conference shall pay a $223 fee to the court for each day or partial day during which the conference is conducted.
 
-(1) of this section must be paid when parties request a settlement conference through a family law facilitation program.
-
-(3) In civil proceedings other than those described in subsection
-
-(1) of this section, if the parties request a settlement conference before a judge, or a settlement conference before a judge is required by law or by the court, each party participating in the conference shall pay a $223 fee to the court for each day or partial day during which the conference is conducted.
-
-(4) The fees required by this section shall be collected in advance, and are due and payable on the first day of the settlement conference. [2009 c.659 §32; 2011 c.595 §§83,83a; 2017 c.663 §15; 2019 c.605 §15] 
+(4) The fees required by this section shall be collected in advance, and are due and payable on the first day of the settlement conference. [2009 c.659 §32; 2011 c.595 §§83,83a; 2017 c.663 §15; 2019 c.605 §15]
 
 ## Provenance & change history
 

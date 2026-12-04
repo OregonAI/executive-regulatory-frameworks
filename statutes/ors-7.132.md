@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 7.132 — Access to case information not otherwise open to public. Chapter 7
 
 ## Full text
 
-7.132 Access to case information not otherwise open to public. Notwithstanding any other provision of law, the State Court Administrator may authorize access to case calendars, case registers and other case information that is kept in electronic form and that is otherwise not open to public inspection, including information on cases under ORS chapters 419A, 419B, 419C, 426 and 427. Any person granted access to records under this section must preserve the confidentiality of the records. The State Court Administrator shall prescribe standards and procedures for access to case information under this section for persons who need access to the information in order to perform duties with respect to the case. [2007 c.331 §2] Note: 7.132 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 7 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+7.132 Access to case information not otherwise open to public. Notwithstanding any other provision of law, the State Court Administrator may authorize access to case calendars, case registers and other case information that is kept in electronic form and that is otherwise not open to public inspection, including information on cases under ORS chapters 419A, 419B, 419C, 426 and 427. Any person granted access to records under this section must preserve the confidentiality of the records. The State Court Administrator shall prescribe standards and procedures for access to case information under this section for persons who need access to the information in order to perform duties with respect to the case. [2007 c.331 §2]
+
+Note: 7.132 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 7 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

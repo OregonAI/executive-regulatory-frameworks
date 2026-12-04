@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 97.982 — Alteration of document of anatomical gift prohibited. Chapter 97 
 
 ## Full text
 
-97.982 Alteration of document of anatomical gift prohibited.
+97.982 Alteration of document of anatomical gift prohibited. (1) A person commits the crime of alteration of a document of gift if the person, in order to obtain a financial gain, intentionally falsifies, forges, conceals, defaces or obliterates a document of gift, an amendment or revocation of a document of gift or a refusal.
 
-(1) A person commits the crime of alteration of a document of gift if the person, in order to obtain a financial gain, intentionally falsifies, forges, conceals, defaces or obliterates a document of gift, an amendment or revocation of a document of gift or a refusal.
+(2) Alteration of a document of gift is a Class C felony. [2007 c.681 §22]
 
-(2) Alteration of a document of gift is a Class C felony. [2007 c.681 §22] Note: See note under 97.951. 
+Note: See note under 97.951.
 
 ## Provenance & change history
 

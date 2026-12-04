@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 65.407 — Indemnification of officers, employees and agents. Chapter 65 (No
 
 (1) An officer of the corporation is entitled to mandatory indemnification under ORS 65.394, and is entitled to apply for court-ordered indemnification under ORS 65.401 in each case, to the same extent as a director under ORS 65.394 and 65.401.
 
-(2) The corporation may indemnify and advance expenses under ORS 65.387 to 65.411 an officer, employee or agent of the corporation who is not a director to the same extent as to a director. [1989 c.1010 §104] 
+(2) The corporation may indemnify and advance expenses under ORS 65.387 to 65.411 an officer, employee or agent of the corporation who is not a director to the same extent as to a director. [1989 c.1010 §104]
 
 ## Provenance & change history
 

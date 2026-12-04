@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 56.023 — Approval of name of entity by Director of Department of Consumer 
 
 ## Full text
 
-56.023 Approval of name of entity by Director of Department of Consumer and Business Services required in certain business registry filings; exception.
+56.023 Approval of name of entity by Director of Department of Consumer and Business Services required in certain business registry filings; exception. (1) If a person seeks to make a business registry filing of a name with the Secretary of State under ORS chapter 58, 60, 62, 63, 65, 67, 70, 554 or 648 or ORS 128.560 to 128.600 that contains the word or words “banc,” “bancorp,” “bank,” “banker,” “banking,” “savings,” “safe deposit,” “trust,” “trustee,” “building and loan” or their equivalents in a language other than English, or a similar word or words in English or an equivalent in a language other than English, implying a business primarily engaged in the lending of money, underwriting or sale of financial products, acting as a depository institution, acting as a financial planner, financial adviser or acting as a loan broker, the Secretary of State may not accept the name for filing without first receiving specific written approval from the Director of the Department of Consumer and Business Services under the provisions of ORS 705.635.
 
-(1) If a person seeks to make a business registry filing of a name with the Secretary of State under ORS chapter 58, 60, 62, 63, 65, 67, 70, 554 or 648 or ORS 128.560 to 128.600 that contains the word or words “banc,” “bancorp,” “bank,” “banker,” “banking,” “savings,” “safe deposit,” “trust,” “trustee,” “building and loan” or their equivalents in a language other than English, or a similar word or words in English or an equivalent in a language other than English, implying a business primarily engaged in the lending of money, underwriting or sale of financial products, acting as a depository institution, acting as a financial planner, financial adviser or acting as a loan broker, the Secretary of State may not accept the name for filing without first receiving specific written approval from the Director of the Department of Consumer and Business Services under the provisions of ORS 705.635.
-
-(2) The provisions of subsection
-
-(1) of this section do not apply if the Secretary of State is satisfied that the name at issue is in a context clearly not purporting to refer to a banking or other financial activity or not likely to mislead the public about the nature of the business or lead to a pattern and practice of abuse that might cause harm to the interests of the public or the State of Oregon as determined by the Secretary of State. [2001 c.315 §42] 
+(2) The provisions of subsection (1) of this section do not apply if the Secretary of State is satisfied that the name at issue is in a context clearly not purporting to refer to a banking or other financial activity or not likely to mislead the public about the nature of the business or lead to a pattern and practice of abuse that might cause harm to the interests of the public or the State of Oregon as determined by the Secretary of State. [2001 c.315 §42]
 
 ## Provenance & change history
 

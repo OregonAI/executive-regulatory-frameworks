@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 286A.620 — Private activity bond volume cap. Chapter 286A (Chapter 286A), 
 
 ## Full text
 
-286A.620 Private activity bond volume cap. The Legislative Assembly may allocate the amount of private activity bond volume cap among state agencies and the Private Activity Bond Committee for the two calendar years that begin in a biennium. Any volume cap that the state receives that is not allocated by the Legislative Assembly may be allocated by the Private Activity Bond Committee. [2007 c.783 §31] 
+286A.620 Private activity bond volume cap. The Legislative Assembly may allocate the amount of private activity bond volume cap among state agencies and the Private Activity Bond Committee for the two calendar years that begin in a biennium. Any volume cap that the state receives that is not allocated by the Legislative Assembly may be allocated by the Private Activity Bond Committee. [2007 c.783 §31]
 
 ## Provenance & change history
 

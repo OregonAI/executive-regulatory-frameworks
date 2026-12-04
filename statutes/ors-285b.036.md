@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,19 @@ ORS 285B.036 — Forgivable loans for planning projects. Chapter 285B (Chapter 2
 
 ## Full text
 
-285B.036 Forgivable loans for planning projects. (1)(a) The Oregon Business Development Department may make a forgivable loan to a project sponsor, for allowable costs related to a planning project, from moneys in the Industrial Site Loan Fund established under ORS 285B.046, in accordance with this section. (b) The department shall determine the amount of a forgivable loan on a case-by-case basis.
+285B.036 Forgivable loans for planning projects. (1)(a) The Oregon Business Development Department may make a forgivable loan to a project sponsor, for allowable costs related to a planning project, from moneys in the Industrial Site Loan Fund established under ORS 285B.046, in accordance with this section.
+
+(b) The department shall determine the amount of a forgivable loan on a case-by-case basis.
 
 (2) The department may not expend in any biennium more than one percent of the value of the Industrial Site Loan Fund for planning projects.
 
-(3) A planning project eligible for a forgivable loan under this section may: (a) Be a stand-alone project that is not intended to lead to a development project. (b) Be a project that is intended to lead to a development project. (c) Include planning or investigation for an environmental action on a brownfield. [2025 c.566 §5] 
+(3) A planning project eligible for a forgivable loan under this section may:
+
+(a) Be a stand-alone project that is not intended to lead to a development project.
+
+(b) Be a project that is intended to lead to a development project.
+
+(c) Include planning or investigation for an environmental action on a brownfield. [2025 c.566 §5]
 
 ## Provenance & change history
 

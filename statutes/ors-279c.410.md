@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,9 +52,11 @@ ORS 279C.410 — Receipt of proposals; evaluation and award. Chapter 279C (Publi
 
 ## Full text
 
-279C.410 Receipt of proposals; evaluation and award.
+279C.410 Receipt of proposals; evaluation and award. (1) Notwithstanding the public records law, ORS 192.311 to 192.478:
 
-(1) Notwithstanding the public records law, ORS 192.311 to 192.478: (a) Proposals may be opened so as to avoid disclosure of contents to competing proposers during, when applicable, the process of negotiation. (b) Proposals are not required to be open for public inspection until after the notice of intent to award a contract is issued.
+(a) Proposals may be opened so as to avoid disclosure of contents to competing proposers during, when applicable, the process of negotiation.
+
+(b) Proposals are not required to be open for public inspection until after the notice of intent to award a contract is issued.
 
 (2) For each request for proposals, the contracting agency shall prepare a list of proposals.
 
@@ -68,7 +70,7 @@ ORS 279C.410 — Receipt of proposals; evaluation and award. Chapter 279C (Publi
 
 (7) At least seven days before the award of a public improvement contract, unless the contracting agency determines that seven days is impractical under rules adopted under ORS 279A.065, the contracting agency shall issue to each proposer or post, electronically or otherwise, a notice of intent to award.
 
-(8) If a public improvement contract is awarded, the contracting agency shall award a public improvement contract to the responsible proposer whose proposal is determined in writing to be the most advantageous to the contracting agency based on the evaluation factors set forth in the request for proposals and, when applicable, the outcome of any negotiations authorized by the request for proposals. Other factors may not be used in the evaluation. [2003 c.794 §131; 2005 c.103 §24; 2007 c.764 §31] 
+(8) If a public improvement contract is awarded, the contracting agency shall award a public improvement contract to the responsible proposer whose proposal is determined in writing to be the most advantageous to the contracting agency based on the evaluation factors set forth in the request for proposals and, when applicable, the outcome of any negotiations authorized by the request for proposals. Other factors may not be used in the evaluation. [2003 c.794 §131; 2005 c.103 §24; 2007 c.764 §31]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,23 +48,31 @@ ORS 197A.436 — Planning for parks; inventory; placement and design standards. 
 
 ## Full text
 
-197A.436 Planning for parks; inventory; placement and design standards.
+197A.436 Planning for parks; inventory; placement and design standards. (1) Each city and county governing body shall provide for mobile home or manufactured dwelling parks as an allowed use:
 
-(1) Each city and county governing body shall provide for mobile home or manufactured dwelling parks as an allowed use: (a) By zoning ordinance and by comprehensive plan designation on buildable lands within urban growth boundaries; and (b) In areas planned and zoned for a residential density of six to 12 units per acre sufficient to accommodate the need established pursuant to subsections
+(a) By zoning ordinance and by comprehensive plan designation on buildable lands within urban growth boundaries; and
 
-(2) and
+(b) In areas planned and zoned for a residential density of six to 12 units per acre sufficient to accommodate the need established pursuant to subsections (2) and (3) of this section.
 
-(3) of this section.
+(2) A city or county shall establish a projection of need for mobile home or manufactured dwelling parks based on:
 
-(2) A city or county shall establish a projection of need for mobile home or manufactured dwelling parks based on: (a) Population projections; (b) Household income levels; (c) Housing market trends of the region; and (d) An inventory of mobile home or manufactured dwelling parks sited in areas planned and zoned or generally used for commercial, industrial or high density residential development.
+(a) Population projections;
 
-(3) The inventory required by subsection (2)(d) and subsection
+(b) Household income levels;
 
-(4) of this section shall establish the need for areas to be planned and zoned to accommodate the potential displacement of the inventoried mobile home or manufactured dwelling parks.
+(c) Housing market trends of the region; and
 
-(4) Notwithstanding the provisions of subsection
+(d) An inventory of mobile home or manufactured dwelling parks sited in areas planned and zoned or generally used for commercial, industrial or high density residential development.
 
-(1) of this section, a city or county within Metro, shall inventory the mobile home or manufactured dwelling parks sited in areas planned and zoned or generally used for commercial, industrial or high density residential development. (5)(a) A city or county may establish clear and objective criteria and standards for the placement and design of mobile home or manufactured dwelling parks. (b) If a city or county requires a hearing before approval of a mobile home or manufactured dwelling park, application of the criteria and standards adopted pursuant to paragraph (a) of this subsection shall be the sole issue to be determined at the hearing. (c) No criteria or standards established under paragraph (a) of this subsection may be adopted which would preclude the development of mobile home or manufactured dwelling parks within the intent of ORS 197A.431 to 197A.438. [Formerly 197.480] 
+(3) The inventory required by subsection (2)(d) and subsection (4) of this section shall establish the need for areas to be planned and zoned to accommodate the potential displacement of the inventoried mobile home or manufactured dwelling parks.
+
+(4) Notwithstanding the provisions of subsection (1) of this section, a city or county within Metro, shall inventory the mobile home or manufactured dwelling parks sited in areas planned and zoned or generally used for commercial, industrial or high density residential development.
+
+(5)(a) A city or county may establish clear and objective criteria and standards for the placement and design of mobile home or manufactured dwelling parks.
+
+(b) If a city or county requires a hearing before approval of a mobile home or manufactured dwelling park, application of the criteria and standards adopted pursuant to paragraph (a) of this subsection shall be the sole issue to be determined at the hearing.
+
+(c) No criteria or standards established under paragraph (a) of this subsection may be adopted which would preclude the development of mobile home or manufactured dwelling parks within the intent of ORS 197A.431 to 197A.438. [Formerly 197.480]
 
 ## Provenance & change history
 

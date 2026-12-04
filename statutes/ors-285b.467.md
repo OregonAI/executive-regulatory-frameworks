@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 285B.467 — Oregon Infrastructure Finance Authority to determine eligibilit
 
 ## Full text
 
-285B.467 Oregon Infrastructure Finance Authority to determine eligibility for revenue bond financing; rules; request for issuance; allowable costs.
-
-(1) The Oregon Infrastructure Finance Authority shall determine eligibility for revenue bond financing under ORS 285B.467 to 285B.479 of development projects that have qualified under ORS 285B.419 to 285B.437 and 285B.449 pursuant to rules adopted by the Oregon Business Development Department.
+285B.467 Oregon Infrastructure Finance Authority to determine eligibility for revenue bond financing; rules; request for issuance; allowable costs. (1) The Oregon Infrastructure Finance Authority shall determine eligibility for revenue bond financing under ORS 285B.467 to 285B.479 of development projects that have qualified under ORS 285B.419 to 285B.437 and 285B.449 pursuant to rules adopted by the Oregon Business Development Department.
 
 (2) After a determination is made that a development project is eligible for revenue bond financing under ORS 285B.467 to 285B.479, the department shall forward a request for the issuance of revenue bonds to the State Treasurer, who shall determine whether to issue revenue bonds.
 
@@ -60,7 +58,7 @@ ORS 285B.467 — Oregon Infrastructure Finance Authority to determine eligibilit
 
 (5) The authority may pledge all or any portion of the existing or future assets and receipts of the Special Public Works Fund to pay debt service on bonds issued pursuant to ORS 285B.410 to 285B.482. The pledge shall take effect immediately, without delivery of the pledged funds to third parties, and the lien of the pledge shall be superior to all other liens of any nature.
 
-(6) The authority is authorized to establish separate accounts within the fund for separate bond issues. [Formerly 285.740; 2001 c.883 §34; 2003 c.773 §45; 2005 c.835 §15; 2009 c.830 §106] 
+(6) The authority is authorized to establish separate accounts within the fund for separate bond issues. [Formerly 285.740; 2001 c.883 §34; 2003 c.773 §45; 2005 c.835 §15; 2009 c.830 §106]
 
 ## Provenance & change history
 

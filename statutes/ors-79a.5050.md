@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 79A.5050 — UCC 9-505. Filing and compliance with other statutes and treati
 
 ## Full text
 
-79A.5050 UCC 9-505. Filing and compliance with other statutes and treaties for consignments, leases, other bailments and other transactions.
+79A.5050 UCC 9-505. Filing and compliance with other statutes and treaties for consignments, leases, other bailments and other transactions. (1) A consignor, lessor or other bailor of goods, a licensor or a buyer of a payment intangible or promissory note may file a financing statement, or may comply with a statute or treaty described in ORS 79A.3110 (1), using the terms “consignor,” “consignee,” “lessor,” “lessee,” “bailor,” “bailee,” “licensor,” “licensee,” “owner,” “registered owner,” “buyer,” “seller” or words of similar import, instead of the terms “secured party” and “debtor.”
 
-(1) A consignor, lessor or other bailor of goods, a licensor or a buyer of a payment intangible or promissory note may file a financing statement, or may comply with a statute or treaty described in ORS 79A.3110 (1), using the terms “consignor,” “consignee,” “lessor,” “lessee,” “bailor,” “bailee,” “licensor,” “licensee,” “owner,” “registered owner,” “buyer,” “seller” or words of similar import, instead of the terms “secured party” and “debtor.”
-
-(2) ORS 79A.5010 to 79A.5280 apply to the filing of a financing statement under subsection
-
-(1) of this section and, as appropriate, to compliance that is equivalent to filing a financing statement under ORS 79A.3110 (2), but the filing or compliance is not of itself a factor in determining whether the collateral secures an obligation. If it is determined for another reason that the collateral secures an obligation, a security interest held by the consignor, lessor, bailor, licensor, owner or buyer which attaches to the collateral is perfected by the filing or compliance. [Formerly 79.0505] 
+(2) ORS 79A.5010 to 79A.5280 apply to the filing of a financing statement under subsection (1) of this section and, as appropriate, to compliance that is equivalent to filing a financing statement under ORS 79A.3110 (2), but the filing or compliance is not of itself a factor in determining whether the collateral secures an obligation. If it is determined for another reason that the collateral secures an obligation, a security interest held by the consignor, lessor, bailor, licensor, owner or buyer which attaches to the collateral is perfected by the filing or compliance. [Formerly 79.0505]
 
 ## Provenance & change history
 

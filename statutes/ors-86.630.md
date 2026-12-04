@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 86.630 — Eligibility of securities described in ORS 86.620 as security for
 
 ## Full text
 
-86.630 Eligibility of securities described in ORS 86.620 as security for deposits, investment or reserve of securities. Whenever, by statute, collateral is required as security for the deposit of public or other funds, or deposits are required to be made with any public official or department, or an investment of capital or surplus, or a reserve or other fund is required to be maintained consisting of designated securities, the securities described in ORS 86.620 shall be eligible for such purposes. 
+86.630 Eligibility of securities described in ORS 86.620 as security for deposits, investment or reserve of securities. Whenever, by statute, collateral is required as security for the deposit of public or other funds, or deposits are required to be made with any public official or department, or an investment of capital or surplus, or a reserve or other fund is required to be maintained consisting of designated securities, the securities described in ORS 86.620 shall be eligible for such purposes.
 
 ## Provenance & change history
 

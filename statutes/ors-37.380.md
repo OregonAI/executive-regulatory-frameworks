@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 37.380 — Secured claims against after-acquired property. Chapter 37 (Recei
 
 ## Full text
 
-37.380 Secured claims against after-acquired property. Property acquired by the estate or by the owner after the date of appointment of the receiver is subject to an allowed secured claim to the same extent as would be the case in the absence of a receivership. [2017 c.358 §38] 
+37.380 Secured claims against after-acquired property. Property acquired by the estate or by the owner after the date of appointment of the receiver is subject to an allowed secured claim to the same extent as would be the case in the absence of a receivership. [2017 c.358 §38]
 
 ## Provenance & change history
 

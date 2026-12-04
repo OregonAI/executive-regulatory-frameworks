@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,29 @@ ORS 36.690 — Change of award by arbitrator. Chapter 36 (Mediation and Arbitrat
 
 ## Full text
 
-36.690 Change of award by arbitrator.
+36.690 Change of award by arbitrator. (1) Upon request by a party to an arbitration proceeding, an arbitrator may modify or correct an award:
 
-(1) Upon request by a party to an arbitration proceeding, an arbitrator may modify or correct an award: (a) Upon a ground stated in ORS 36.710 (1)(a) or (c); (b) Because the arbitrator has not made a final and definite award upon a claim submitted by the parties to the arbitration proceeding; or (c) To clarify the award.
+(a) Upon a ground stated in ORS 36.710 (1)(a) or (c);
 
-(2) A request under subsection
+(b) Because the arbitrator has not made a final and definite award upon a claim submitted by the parties to the arbitration proceeding; or
 
-(1) of this section must be made and notice given to all parties within 20 days after the requesting party receives notice of the award.
+(c) To clarify the award.
 
-(3) A party to the arbitration proceeding must give notice of any objection to the request within 10 days after receipt of the notice under subsection
+(2) A request under subsection (1) of this section must be made and notice given to all parties within 20 days after the requesting party receives notice of the award.
 
-(2) of this section.
+(3) A party to the arbitration proceeding must give notice of any objection to the request within 10 days after receipt of the notice under subsection (2) of this section.
 
-(4) If a petition to the court is pending under ORS 36.700, 36.705 or 36.710, the court may submit the claim to the arbitrator to consider whether to modify or correct the award: (a) Upon a ground stated in ORS 36.710 (1)(a) or (c); (b) Because the arbitrator has not made a final and definite award upon a claim submitted by the parties to the arbitration proceeding; or (c) To clarify the award.
+(4) If a petition to the court is pending under ORS 36.700, 36.705 or 36.710, the court may submit the claim to the arbitrator to consider whether to modify or correct the award:
 
-(5) An award modified or corrected pursuant to this section is subject to ORS 36.685 (1), 36.700, 36.705 and 36.710. [2003 c.598 §20] Note: See note under 36.600. 
+(a) Upon a ground stated in ORS 36.710 (1)(a) or (c);
+
+(b) Because the arbitrator has not made a final and definite award upon a claim submitted by the parties to the arbitration proceeding; or
+
+(c) To clarify the award.
+
+(5) An award modified or corrected pursuant to this section is subject to ORS 36.685 (1), 36.700, 36.705 and 36.710. [2003 c.598 §20]
+
+Note: See note under 36.600.
 
 ## Provenance & change history
 

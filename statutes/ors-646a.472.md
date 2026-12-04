@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 646A.472 — Dispute resolution. Chapter 646A (Chapter 646A), 2025 Edition.
 
 ## Full text
 
-646A.472 Dispute resolution.
-
-(1) A consumer shall have the option of submitting any dispute arising under ORS 646A.460 to 646A.476 to a dispute resolution procedure. A manufacturer shall submit to the dispute resolution procedure.
+646A.472 Dispute resolution. (1) A consumer shall have the option of submitting any dispute arising under ORS 646A.460 to 646A.476 to a dispute resolution procedure. A manufacturer shall submit to the dispute resolution procedure.
 
 (2) The procedure shall provide at a minimum the right of each party to present its case, to be in attendance during any presentation made by the other party and to rebut or refute such presentation. The individuals conducting the dispute resolution procedure must be objective.
 
@@ -58,7 +56,7 @@ ORS 646A.472 — Dispute resolution. Chapter 646A (Chapter 646A), 2025 Edition.
 
 (4) The records of the results of disputes settled under this section shall be submitted to the Department of Justice if the department requests them and shall be available to any person who makes a request for the records free of cost within 10 business days of the person’s request. The department may review all records created under this section to determine whether or not the procedure and decisions comply with the provisions of ORS 646A.460 to 646A.476.
 
-(5) The Department of Justice shall establish a roster of dispute resolution providers for consumers seeking to resolve disputes with manufacturers or to assert their rights under this section. [Formerly 646.494] 
+(5) The Department of Justice shall establish a roster of dispute resolution providers for consumers seeking to resolve disputes with manufacturers or to assert their rights under this section. [Formerly 646.494]
 
 ## Provenance & change history
 

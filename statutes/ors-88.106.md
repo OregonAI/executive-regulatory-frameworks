@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 88.106 — Sale and redemption; effect of sheriff’s deed. Chapter 88 (Fore
 
 ## Full text
 
-88.106 Sale and redemption; effect of sheriff’s deed. A judgment of foreclosure shall order the mortgaged property sold. Property sold on execution issued upon a judgment may be redeemed in like manner and with like effect as property sold at an execution sale pursuant to ORS 18.860 to 18.993, and not otherwise. A sheriff’s deed for property sold on execution issued upon a judgment shall have the same force and effect as a sheriff’s deed issued for property sold at an execution sale pursuant to ORS 18.860 to 18.993. [Formerly 88.080] 
+88.106 Sale and redemption; effect of sheriff’s deed. A judgment of foreclosure shall order the mortgaged property sold. Property sold on execution issued upon a judgment may be redeemed in like manner and with like effect as property sold at an execution sale pursuant to ORS 18.860 to 18.993, and not otherwise. A sheriff’s deed for property sold on execution issued upon a judgment shall have the same force and effect as a sheriff’s deed issued for property sold at an execution sale pursuant to ORS 18.860 to 18.993. [Formerly 88.080]
 
 ## Provenance & change history
 

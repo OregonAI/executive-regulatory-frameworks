@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 285A.516 — Notification of plant closing or mass layoff under Worker Adjus
 
 ## Full text
 
-285A.516 Notification of plant closing or mass layoff under Worker Adjustment and Retraining Notification Act. The Higher Education Coordinating Commission is the state agency that shall be notified when an employer is required to provide written notice of a plant closing or mass layoff under section 3 of the Worker Adjustment and Retraining Notification Act (P.L. 100-379). [Formerly 285.457; 2001 c.684 §18; 2015 c.366 §69; 2023 c.557 §3] 
+285A.516 Notification of plant closing or mass layoff under Worker Adjustment and Retraining Notification Act. The Higher Education Coordinating Commission is the state agency that shall be notified when an employer is required to provide written notice of a plant closing or mass layoff under section 3 of the Worker Adjustment and Retraining Notification Act (P.L. 100-379). [Formerly 285.457; 2001 c.684 §18; 2015 c.366 §69; 2023 c.557 §3]
 
 ## Provenance & change history
 

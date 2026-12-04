@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 286A.740 — Article XI-O Bond Fund; purposes. Chapter 286A (Chapter 286A), 
 
 ## Full text
 
-286A.740 Article XI-O Bond Fund; purposes.
+286A.740 Article XI-O Bond Fund; purposes. (1) The Article XI-O Bond Fund is established in the State Treasury, separate and distinct from the General Fund. Interest earned on the bond fund must be credited to the bond fund. Amounts credited to the bond fund are continuously appropriated to the Oregon Department of Administrative Services for the purpose of paying, when due, the principal of, the interest on and the premium, if any, on outstanding Article XI-O bonds. The Oregon Department of Administrative Services shall credit to the bond fund:
 
-(1) The Article XI-O Bond Fund is established in the State Treasury, separate and distinct from the General Fund. Interest earned on the bond fund must be credited to the bond fund. Amounts credited to the bond fund are continuously appropriated to the Oregon Department of Administrative Services for the purpose of paying, when due, the principal of, the interest on and the premium, if any, on outstanding Article XI-O bonds. The Oregon Department of Administrative Services shall credit to the bond fund: (a) Capitalized or accrued interest on Article XI-O bonds; (b) Amounts appropriated or otherwise provided by the Legislative Assembly for deposit in the bond fund; (c) Reserves established for the payment of Article XI-O bonds; and (d) Amounts received in payment of a bill for bond-related costs in amounts and at times so that sufficient moneys are available in the bond fund to pay the principal of, the interest on and the premium, if any, on Article XI-O bonds when due.
+(a) Capitalized or accrued interest on Article XI-O bonds;
 
-(2) The department may create separate accounts in the bond fund for reserves and debt service for each series of Article XI-O bonds. [Formerly 286.740] 
+(b) Amounts appropriated or otherwise provided by the Legislative Assembly for deposit in the bond fund;
+
+(c) Reserves established for the payment of Article XI-O bonds; and
+
+(d) Amounts received in payment of a bill for bond-related costs in amounts and at times so that sufficient moneys are available in the bond fund to pay the principal of, the interest on and the premium, if any, on Article XI-O bonds when due.
+
+(2) The department may create separate accounts in the bond fund for reserves and debt service for each series of Article XI-O bonds. [Formerly 286.740]
 
 ## Provenance & change history
 

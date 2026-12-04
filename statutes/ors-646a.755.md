@@ -23,7 +23,7 @@ enacted: 2008
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 646A.755 — Acts not precluded. Chapter 646A (Chapter 646A), 2025 Edition.
 
 (1) Seeking to have a transfer of interest under an equity conveyance declared to be an equitable mortgage; or
 
-(2) Asserting any claim against an equity purchaser for an equitable mortgage. [2008 c.19 §15] 
+(2) Asserting any claim against an equity purchaser for an equitable mortgage. [2008 c.19 §15]
 
 ## Provenance & change history
 

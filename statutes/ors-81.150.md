@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,11 @@ ORS 81.150 — Revocation of contract provision requiring consumer to assert cla
 
 ## Full text
 
-81.150 Revocation of contract provision requiring consumer to assert claim outside state; requirements; attorney fees.
+81.150 Revocation of contract provision requiring consumer to assert claim outside state; requirements; attorney fees. (1) For the purposes of this section:
 
-(1) For the purposes of this section: (a) “Consumer” means an individual who is purchasing goods or services for personal, family or household purposes. (b) “Consumer contract” means a contract entered into by a consumer for the purchase of goods or services for personal, family or household purposes, in which the total cost of the purchase is $15,000 or less.
+(a) “Consumer” means an individual who is purchasing goods or services for personal, family or household purposes.
+
+(b) “Consumer contract” means a contract entered into by a consumer for the purchase of goods or services for personal, family or household purposes, in which the total cost of the purchase is $15,000 or less.
 
 (2) A consumer may revoke a provision in a consumer contract that requires the consumer to assert a claim against the other party to the contract, or respond to a claim by the other party to the contract, in a forum that is not in this state. If the provision requires arbitration in a forum that is not in this state, the sole effect of a revocation under this section is that any evidentiary hearing, oral argument or other proceeding that requires or allows attendance by the consumer must be conducted in this state.
 

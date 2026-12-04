@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,29 @@ ORS 18.842 — Release of garnishment form. Chapter 18 (Judgments), 2025 Edition
 
 ## Full text
 
-18.842 Release of garnishment form. A release of garnishment must be in substantially the following form: ______________________________________________________________________________ ________ COURT COUNTY OF ________ ______ ) Plaintiff, ) RELEASE OF ) GARNISHMENT vs. ) ) Case No. _____ ) ______ ) Defendant. ) TO: _______________ (Garnishee). A writ of garnishment was delivered to you by the Garnishor named below on the ___ day of _____, 2__. The following money or other property that is subject to the writ is hereby released: __ All money and property of the Debtor held by you. __ The following money or property of the Debtor held by you (provide details): ______________________ ______________________ The writ of garnishment has no further force or effect with respect to the specified property. Dated _____, 2__ _______________ Name of Garnishor _______________ Signature _______________ Address ______________________________________________________________________________ [2001 c.249 §63a] 
+18.842 Release of garnishment form. A release of garnishment must be in substantially the following form: ______________________________________________________________________________ ________ COURT COUNTY OF ________
+
+______ ) Plaintiff, ) RELEASE OF
+
+) GARNISHMENT
+
+vs. )
+
+) Case No. _____
+
+) ______ ) Defendant. )
+
+TO: _______________ (Garnishee).
+
+A writ of garnishment was delivered to you by the Garnishor named below on the ___ day of _____, 2__. The following money or other property that is subject to the writ is hereby released:
+
+__ All money and property of the Debtor held by you.
+
+__ The following money or property of the Debtor held by you (provide details): ______________________ ______________________
+
+The writ of garnishment has no further force or effect with respect to the specified property.
+
+Dated _____, 2__ _______________ Name of Garnishor _______________ Signature _______________ Address ______________________________________________________________________________ [2001 c.249 §63a]
 
 ## Provenance & change history
 

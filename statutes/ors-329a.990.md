@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 329A.990 — Criminal penalty. Chapter 329A (Chapter 329A), 2025 Edition.
 
 ## Full text
 
-329A.990 Criminal penalty. A person who violates ORS 329A.280 commits a Class A misdemeanor. Each day of violation is a separate offense. [Formerly 657A.990] 
+329A.990 Criminal penalty. A person who violates ORS 329A.280 commits a Class A misdemeanor. Each day of violation is a separate offense. [Formerly 657A.990]
 
 ## Provenance & change history
 

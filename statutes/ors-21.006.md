@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 21.006 — Transfers to State Court Technology Fund. Chapter 21 (State Court
 
 ## Full text
 
-21.006 Transfers to State Court Technology Fund. Notwithstanding ORS 21.005, each month the State Court Administrator shall transfer to the State Court Technology Fund 8.85 percent of the fees collected by the State Court Administrator under ORS 21.010, 21.135, 21.145, 21.155, 21.160, 21.170, 21.180, 21.235, 46.570, 105.130 and 106.120. [2013 c.685 §47; 2017 c.663 §27] 
+21.006 Transfers to State Court Technology Fund. Notwithstanding ORS 21.005, each month the State Court Administrator shall transfer to the State Court Technology Fund 8.85 percent of the fees collected by the State Court Administrator under ORS 21.010, 21.135, 21.145, 21.155, 21.160, 21.170, 21.180, 21.235, 46.570, 105.130 and 106.120. [2013 c.685 §47; 2017 c.663 §27]
 
 ## Provenance & change history
 

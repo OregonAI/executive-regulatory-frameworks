@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 181A.710 — Use of other law enforcement agencies to engage in barred condu
 
 ## Full text
 
-181A.710 Use of other law enforcement agencies to engage in barred conduct.
+181A.710 Use of other law enforcement agencies to engage in barred conduct. (1) As used in this section, “law enforcement agency” means the Department of State Police, the Department of Justice, a district attorney, a political subdivision of the State of Oregon, a municipal corporation of the State of Oregon and a university, that maintains a law enforcement unit as defined in ORS 181A.355 (12)(a)(A).
 
-(1) As used in this section, “law enforcement agency” means the Department of State Police, the Department of Justice, a district attorney, a political subdivision of the State of Oregon, a municipal corporation of the State of Oregon and a university, that maintains a law enforcement unit as defined in ORS 181A.355 (12)(a)(A).
+(2) A law enforcement agency or a person acting on behalf of a law enforcement agency may not:
 
-(2) A law enforcement agency or a person acting on behalf of a law enforcement agency may not: (a) Use a proxy law enforcement agency to use crowd management measures that a court or statute has barred the law enforcement agency from using. (b) Act in concert with another law enforcement agency to engage in misconduct barred by a court order or statute.
+(a) Use a proxy law enforcement agency to use crowd management measures that a court or statute has barred the law enforcement agency from using.
+
+(b) Act in concert with another law enforcement agency to engage in misconduct barred by a court order or statute.
 
 (3) Intentional violation of this section constitutes official misconduct in the second degree under ORS 162.405. [2021 c.540 §3; 2022 c.40 §4]
 

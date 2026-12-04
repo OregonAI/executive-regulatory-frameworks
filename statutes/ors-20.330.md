@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 20.330 — Costs and disbursements in cases of original jurisdiction. Chapte
 
 ## Full text
 
-20.330 Costs and disbursements in cases of original jurisdiction. Litigants shall recover their costs and disbursements in cases of original jurisdiction in the Supreme Court, the same as provided in cases on appeal. CONTINGENT FEE AGREEMENTS 
+20.330 Costs and disbursements in cases of original jurisdiction. Litigants shall recover their costs and disbursements in cases of original jurisdiction in the Supreme Court, the same as provided in cases on appeal.
+
+CONTINGENT FEE AGREEMENTS
 
 ## Provenance & change history
 

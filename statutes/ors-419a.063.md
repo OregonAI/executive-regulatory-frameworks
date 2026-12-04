@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,11 @@ ORS 419A.063 — Requirements for detention facilities. Chapter 419A (Chapter 41
 
 ## Full text
 
-419A.063 Requirements for detention facilities.
+419A.063 Requirements for detention facilities. (1) The juvenile court may not place an adjudicated youth in a detention facility under ORS 419C.453 unless the facility:
 
-(1) The juvenile court may not place an adjudicated youth in a detention facility under ORS 419C.453 unless the facility: (a) Houses adjudicated youths in a room or ward screened from the sight and sound of adults who may be detained in the facility; and (b) Is staffed by juvenile department employees.
+(a) Houses adjudicated youths in a room or ward screened from the sight and sound of adults who may be detained in the facility; and
+
+(b) Is staffed by juvenile department employees.
 
 (2) In no case may the court order, pursuant to ORS 419C.453, that an adjudicated youth under 14 years of age be placed in any detention facility in which adults are detained or imprisoned.
 

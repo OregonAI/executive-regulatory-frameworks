@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 92.104 — District to report boundary locations. Chapter 92 (Subdivisions a
 
 ## Full text
 
-92.104 District to report boundary locations.
+92.104 District to report boundary locations. (1) For the purposes of providing cities and counties with the necessary information to fulfill the requirements of ORS 92.103, each irrigation district, drainage district, water control district and water improvement district shall submit a report detailing the locations of the district boundaries, district facilities and any easements and rights of way held by the district to each city and county in which any part of the district is located.
 
-(1) For the purposes of providing cities and counties with the necessary information to fulfill the requirements of ORS 92.103, each irrigation district, drainage district, water control district and water improvement district shall submit a report detailing the locations of the district boundaries, district facilities and any easements and rights of way held by the district to each city and county in which any part of the district is located.
+(2) An irrigation district, drainage district, water control district or water improvement district that submits a report to a city or a county under subsection (1) of this section shall give notice to the city or the county within 90 days of any change to the location of a district boundary, district facility or any easement or right of way held by the district. [2017 c.357 §4]
 
-(2) An irrigation district, drainage district, water control district or water improvement district that submits a report to a city or a county under subsection
-
-(1) of this section shall give notice to the city or the county within 90 days of any change to the location of a district boundary, district facility or any easement or right of way held by the district. [2017 c.357 §4] Note: 92.104 was added to and made a part of ORS chapter 92 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+Note: 92.104 was added to and made a part of ORS chapter 92 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

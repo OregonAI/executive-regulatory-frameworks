@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 329A.460 — Separate sleeping quarters not required for certain persons pro
 
 ## Full text
 
-329A.460 Separate sleeping quarters not required for certain persons providing child care or babysitting services; exemption from age group segregation requirements. Notwithstanding any other provision of law, children of any person providing babysitting or child care services within the person’s own home shall not be required to sleep in any area other than their normal sleeping quarters. Such children related by blood within the first degree of consanguinity shall not be segregated by age grouping while in the care of a person providing babysitting or child care services if the parents request exemption from the operation of any statute or rule requiring such segregation or separation by age. [Formerly 657A.460] 
+329A.460 Separate sleeping quarters not required for certain persons providing child care or babysitting services; exemption from age group segregation requirements. Notwithstanding any other provision of law, children of any person providing babysitting or child care services within the person’s own home shall not be required to sleep in any area other than their normal sleeping quarters. Such children related by blood within the first degree of consanguinity shall not be segregated by age grouping while in the care of a person providing babysitting or child care services if the parents request exemption from the operation of any statute or rule requiring such segregation or separation by age. [Formerly 657A.460]
 
 ## Provenance & change history
 

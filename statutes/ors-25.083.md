@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,23 @@ ORS 25.083 — High-volume automated administrative enforcement services. Chapte
 
 ## Full text
 
-25.083 High-volume automated administrative enforcement services.
+25.083 High-volume automated administrative enforcement services. (1) As necessary to meet the requirements of 42 U.S.C. 666(a)(14), the Division of Child Support of the Department of Justice, when requested by another state, shall provide high-volume automated administrative enforcement services. In providing services to another state under this section, the division may:
 
-(1) As necessary to meet the requirements of 42 U.S.C. 666(a)(14), the Division of Child Support of the Department of Justice, when requested by another state, shall provide high-volume automated administrative enforcement services. In providing services to another state under this section, the division may: (a) Through automated data matches with financial institutions and other entities where assets may be found, identify assets owned by persons who owe child support in other states; and (b) Seize such assets by execution as defined in ORS 18.005 or by such other processes to seize property as the division is authorized by law to use.
+(a) Through automated data matches with financial institutions and other entities where assets may be found, identify assets owned by persons who owe child support in other states; and
 
-(2) A request by another state for services provided under subsection
+(b) Seize such assets by execution as defined in ORS 18.005 or by such other processes to seize property as the division is authorized by law to use.
 
-(1) of this section: (a) Must include information, as required by rule, that will enable the department to compare the information about the case with information in databases within Oregon; and (b) Constitutes a certification by the state requesting the services: (A) Of the amount of periodic support under an order, the payment of which is in arrears; and (B) That it has complied with all procedural due process requirements applicable to the case.
+(2) A request by another state for services provided under subsection (1) of this section:
 
-(3) The administrator is authorized to request from other states services of the type provided under subsection
+(a) Must include information, as required by rule, that will enable the department to compare the information about the case with information in databases within Oregon; and
 
-(1) of this section. [1999 c.930 §2; 2001 c.249 §71; 2003 c.576 §576] 
+(b) Constitutes a certification by the state requesting the services:
+
+(A) Of the amount of periodic support under an order, the payment of which is in arrears; and
+
+(B) That it has complied with all procedural due process requirements applicable to the case.
+
+(3) The administrator is authorized to request from other states services of the type provided under subsection (1) of this section. [1999 c.930 §2; 2001 c.249 §71; 2003 c.576 §576]
 
 ## Provenance & change history
 

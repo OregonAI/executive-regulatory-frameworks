@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,7 +53,9 @@ ORS 468A.780 — Schedule of fees; accreditation and certification programs; rul
 
 (1) Voluntary accreditation program under ORS 468A.775 (1); and
 
-(2) Voluntary contractor certification program under ORS 468A.775 (2). [Formerly 468.358] Note: See note under 468A.775. 
+(2) Voluntary contractor certification program under ORS 468A.775 (2). [Formerly 468.358]
+
+Note: See note under 468A.775.
 
 ## Provenance & change history
 

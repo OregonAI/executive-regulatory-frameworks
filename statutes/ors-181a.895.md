@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 181A.895 — State preemption of local laws relating to private security pro
 
 ## Full text
 
-181A.895 State preemption of local laws relating to private security providers. The provisions of ORS 181A.360, 181A.840 to 181A.918 and 181A.995 preempt any laws of the political subdivisions of this state relating to the regulation of private security providers. [Formerly 203.090] Note: 181A.895 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 181A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+181A.895 State preemption of local laws relating to private security providers. The provisions of ORS 181A.360, 181A.840 to 181A.918 and 181A.995 preempt any laws of the political subdivisions of this state relating to the regulation of private security providers. [Formerly 203.090]
+
+Note: 181A.895 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 181A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

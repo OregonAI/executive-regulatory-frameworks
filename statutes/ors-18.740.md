@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 18.740 — Payments erroneously sent to court. Chapter 18 (Judgments), 2025 
 
 ## Full text
 
-18.740 Payments erroneously sent to court.
+18.740 Payments erroneously sent to court. (1) If a garnishee erroneously sends a payment to the court that should have been sent to the garnishor, the court administrator shall immediately forward to the garnishor any cash or check made payable to the garnishor. If a garnishee erroneously sends a payment in the form of a check made payable to the court, the court administrator may deposit and hold the check until the check has cleared and then forward the payment to the garnishor.
 
-(1) If a garnishee erroneously sends a payment to the court that should have been sent to the garnishor, the court administrator shall immediately forward to the garnishor any cash or check made payable to the garnishor. If a garnishee erroneously sends a payment in the form of a check made payable to the court, the court administrator may deposit and hold the check until the check has cleared and then forward the payment to the garnishor.
+(2) The court administrator is not liable for interest on money erroneously sent to the court if the court administrator transmits the money to the garnishor in a timely manner. [2001 c.249 §42; 2003 c.576 §67]
 
-(2) The court administrator is not liable for interest on money erroneously sent to the court if the court administrator transmits the money to the garnishor in a timely manner. [2001 c.249 §42; 2003 c.576 §67] (Crediting of Payments) 
+(Crediting of Payments)
 
 ## Provenance & change history
 

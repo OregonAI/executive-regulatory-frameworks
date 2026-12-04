@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 286A.800 — School capital matching bond program; rules. Chapter 286A (Chap
 
 ## Full text
 
-286A.800 School capital matching bond program; rules.
+286A.800 School capital matching bond program; rules. (1) The State Board of Education shall establish by rule a program to provide school districts with matching fund grants or loans for the capital costs of school districts financed with the net proceeds of Article XI-P bonds issued under ORS 286A.796 to 286A.806. The state board shall establish, by rule, ratios for matching local moneys with grants, and ratios for matching local moneys with loans.
 
-(1) The State Board of Education shall establish by rule a program to provide school districts with matching fund grants or loans for the capital costs of school districts financed with the net proceeds of Article XI-P bonds issued under ORS 286A.796 to 286A.806. The state board shall establish, by rule, ratios for matching local moneys with grants, and ratios for matching local moneys with loans.
+(2) The Department of Education, subject to rules adopted by the state board:
 
-(2) The Department of Education, subject to rules adopted by the state board: (a) May provide matching funds only to a school district that has received voter approval for local general obligation bonds to finance capital costs. (b) May not provide financing through grants or loans to finance operating costs of school districts. [2011 c.699 §3] 
+(a) May provide matching funds only to a school district that has received voter approval for local general obligation bonds to finance capital costs.
+
+(b) May not provide financing through grants or loans to finance operating costs of school districts. [2011 c.699 §3]
 
 ## Provenance & change history
 

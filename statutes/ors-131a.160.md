@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,11 @@ ORS 131A.160 — Transfer of proceedings prohibited. Chapter 131A (Civil Forfeit
 
 (2) The seized property may be forfeited only under federal law; or
 
-(3) Pursuing forfeiture under state law would unduly burden the forfeiting agency. [2009 c.78 §20] CLAIMS (Generally) 
+(3) Pursuing forfeiture under state law would unduly burden the forfeiting agency. [2009 c.78 §20]
+
+CLAIMS
+
+(Generally)
 
 ## Provenance & change history
 

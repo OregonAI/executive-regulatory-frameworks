@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,9 @@ ORS 72.5150 — Preserving evidence of goods in dispute. Chapter 72 (Sales), 202
 
 (1) Either party on reasonable notification to the other and for the purpose of ascertaining the facts and preserving evidence has the right to inspect, test and sample the goods including such of them as may be in the possession or control of the other; and
 
-(2) The parties may agree to a third party inspection or survey to determine the conformity or condition of the goods and may agree that the findings shall be binding upon them in any subsequent litigation or adjustment. [1961 c.726 §72.5150] BREACH, REPUDIATION AND EXCUSE 
+(2) The parties may agree to a third party inspection or survey to determine the conformity or condition of the goods and may agree that the findings shall be binding upon them in any subsequent litigation or adjustment. [1961 c.726 §72.5150]
+
+BREACH, REPUDIATION AND EXCUSE
 
 ## Provenance & change history
 

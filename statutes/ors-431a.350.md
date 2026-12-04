@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,35 @@ ORS 431A.350 — Lead poisoning. Chapter 431A (Chapter 431A), 2025 Edition.
 
 ## Full text
 
-431A.350 Lead poisoning.
-
-(1) Lead poisoning is a significant health concern because lead is a potent neurotoxin that affects every system of the human body. It is harmful to individuals of all ages and is especially harmful to children, fetuses and women of childbearing age. Lead poisoning is one of the most common and preventable pediatric health problems in Oregon.
+431A.350 Lead poisoning. (1) Lead poisoning is a significant health concern because lead is a potent neurotoxin that affects every system of the human body. It is harmful to individuals of all ages and is especially harmful to children, fetuses and women of childbearing age. Lead poisoning is one of the most common and preventable pediatric health problems in Oregon.
 
 (2) Common renovation activities such as sanding, cutting and demolition can create hazardous lead dust and chips by disturbing lead-based paint, which can be harmful to adults and children.
 
-(3) The federal government assists states in preventing lead poisoning and reducing lead hazards through: (a)(A) The Lead-Based Paint Poisoning Prevention Act; (B) The Lead Contamination Control Act of 1988; (C) The Safe Drinking Water Act; and (D) The Resource Conservation and Recovery Act of 1976. (b) Implementing regulations of: (A) The Department of Housing and Urban Development; (B) The Environmental Protection Agency; (C) The Occupational Safety and Health Administration; and (D) The Centers for Disease Control and Prevention. (c) The Residential Lead-Based Paint Hazard Reduction Act of 1992, which: (A) Requires that sellers and landlords of residential housing constructed before 1978 notify buyers and tenants of known lead-based paint hazards; and (B) Allows states to receive authorization from the Environmental Protection Agency to provide for the accreditation of lead-based paint activities and renovation training programs, the certification of persons completing training programs and the certification of lead-based paint activities and renovation contractors pursuant to standards developed by the agency. [Formerly 431.917] 
+(3) The federal government assists states in preventing lead poisoning and reducing lead hazards through:
+
+(a)(A) The Lead-Based Paint Poisoning Prevention Act;
+
+(B) The Lead Contamination Control Act of 1988;
+
+(C) The Safe Drinking Water Act; and
+
+(D) The Resource Conservation and Recovery Act of 1976.
+
+(b) Implementing regulations of:
+
+(A) The Department of Housing and Urban Development;
+
+(B) The Environmental Protection Agency;
+
+(C) The Occupational Safety and Health Administration; and
+
+(D) The Centers for Disease Control and Prevention.
+
+(c) The Residential Lead-Based Paint Hazard Reduction Act of 1992, which:
+
+(A) Requires that sellers and landlords of residential housing constructed before 1978 notify buyers and tenants of known lead-based paint hazards; and
+
+(B) Allows states to receive authorization from the Environmental Protection Agency to provide for the accreditation of lead-based paint activities and renovation training programs, the certification of persons completing training programs and the certification of lead-based paint activities and renovation contractors pursuant to standards developed by the agency. [Formerly 431.917]
 
 ## Provenance & change history
 

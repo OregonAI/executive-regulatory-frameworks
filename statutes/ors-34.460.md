@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.460 — Manner of service. Chapter 34 (Writs), 2025 Edition.
 
 ## Full text
 
-34.460 Manner of service. The writ of habeas corpus may be served by delivery of the original to the officer or person to whom it is directed, or if the officer or person cannot be found, by leaving it at the jail or other place in which the party is imprisoned or restrained, with any under officer or other person having charge for the time of such party. 
+34.460 Manner of service. The writ of habeas corpus may be served by delivery of the original to the officer or person to whom it is directed, or if the officer or person cannot be found, by leaving it at the jail or other place in which the party is imprisoned or restrained, with any under officer or other person having charge for the time of such party.
 
 ## Provenance & change history
 

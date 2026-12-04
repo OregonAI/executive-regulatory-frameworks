@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 279B.230 — Condition concerning payment for medical care and providing wor
 
 ## Full text
 
-279B.230 Condition concerning payment for medical care and providing workers’ compensation.
+279B.230 Condition concerning payment for medical care and providing workers’ compensation. (1) Every public contract shall contain a condition that the contractor shall promptly, as due, make payment to any person, copartnership, association or corporation furnishing medical, surgical and hospital care services or other needed care and attention, incident to sickness or injury, to the employees of the contractor, of all sums that the contractor agrees to pay for the services and all moneys and sums that the contractor collected or deducted from the wages of employees under any law, contract or agreement for the purpose of providing or paying for the services.
 
-(1) Every public contract shall contain a condition that the contractor shall promptly, as due, make payment to any person, copartnership, association or corporation furnishing medical, surgical and hospital care services or other needed care and attention, incident to sickness or injury, to the employees of the contractor, of all sums that the contractor agrees to pay for the services and all moneys and sums that the contractor collected or deducted from the wages of employees under any law, contract or agreement for the purpose of providing or paying for the services.
-
-(2) Every public contract shall contain a clause or condition that all subject employers working under the contract are either employers that will comply with ORS 656.017 or employers that are exempt under ORS 656.126. [2003 c.794 §76c] 
+(2) Every public contract shall contain a clause or condition that all subject employers working under the contract are either employers that will comply with ORS 656.017 or employers that are exempt under ORS 656.126. [2003 c.794 §76c]
 
 ## Provenance & change history
 

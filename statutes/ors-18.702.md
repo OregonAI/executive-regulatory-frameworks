@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 18.702 — Notice to garnishor and garnishee of challenge to garnishment. Ch
 
 ## Full text
 
-18.702 Notice to garnishor and garnishee of challenge to garnishment.
+18.702 Notice to garnishor and garnishee of challenge to garnishment. (1) Without unreasonable delay, a court administrator who has received a challenge to a garnishment under ORS 18.700 shall provide written notice of the challenge as provided in this section. The notice must include a statement reflecting the consequences of failure of a garnishor or garnishee to comply with the requirements of ORS 18.705 and 18.708. The notice may include the notice of hearing under ORS 18.710.
 
-(1) Without unreasonable delay, a court administrator who has received a challenge to a garnishment under ORS 18.700 shall provide written notice of the challenge as provided in this section. The notice must include a statement reflecting the consequences of failure of a garnishor or garnishee to comply with the requirements of ORS 18.705 and 18.708. The notice may include the notice of hearing under ORS 18.710.
+(2) The court administrator shall provide the notice of a challenge required by subsection (1) of this section to:
 
-(2) The court administrator shall provide the notice of a challenge required by subsection
+(a) The garnishor.
 
-(1) of this section to: (a) The garnishor. (b) The garnishee, unless the court administrator knows that the garnishee has already delivered all garnishable property to the garnishor. (c) The sheriff of the county identified in any notice delivered to the court administrator under ORS 18.755 (5). [2001 c.249 §31; 2003 c.576 §58] 
+(b) The garnishee, unless the court administrator knows that the garnishee has already delivered all garnishable property to the garnishor.
+
+(c) The sheriff of the county identified in any notice delivered to the court administrator under ORS 18.755 (5). [2001 c.249 §31; 2003 c.576 §58]
 
 ## Provenance & change history
 

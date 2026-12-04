@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 98.811 — Notice of parking violation; certificate of nonliability; dismiss
 
 ## Full text
 
-98.811 Notice of parking violation; certificate of nonliability; dismissal of notice.
+98.811 Notice of parking violation; certificate of nonliability; dismissal of notice. (1) If the owner of a parking facility or the owner of proscribed property has issued a citation or other notice of a parking violation alleging that a vehicle owned by a person engaged in the business of selling, renting, leasing or repairing motor vehicles has been left or parked in violation of ORS 98.810 and mailed a copy of the citation or notice to the person, the person is relieved of liability for the violation if, within 30 days from the mailing of the citation or notice, the person:
 
-(1) If the owner of a parking facility or the owner of proscribed property has issued a citation or other notice of a parking violation alleging that a vehicle owned by a person engaged in the business of selling, renting, leasing or repairing motor vehicles has been left or parked in violation of ORS 98.810 and mailed a copy of the citation or notice to the person, the person is relieved of liability for the violation if, within 30 days from the mailing of the citation or notice, the person: (a) Submits a certificate of nonliability stating that the vehicle was not in the custody and control of the person, under the terms of an agreement permitting an individual to use a motor vehicle owned by the person, when the alleged violation occurred; and (b) Provides the name and address of the individual who was in control of the vehicle at the time of the alleged violation.
+(a) Submits a certificate of nonliability stating that the vehicle was not in the custody and control of the person, under the terms of an agreement permitting an individual to use a motor vehicle owned by the person, when the alleged violation occurred; and
 
-(2) Upon receipt of the certificate of nonliability and information described in subsection
+(b) Provides the name and address of the individual who was in control of the vehicle at the time of the alleged violation.
 
-(1) of this section, the owner of the parking facility or the owner of the proscribed property must dismiss the citation or notice with respect to the person and may reissue the citation or notice in the name of the individual in control of the vehicle when the alleged violation occurred. [2009 c.90 §2] 
+(2) Upon receipt of the certificate of nonliability and information described in subsection (1) of this section, the owner of the parking facility or the owner of the proscribed property must dismiss the citation or notice with respect to the person and may reissue the citation or notice in the name of the individual in control of the vehicle when the alleged violation occurred. [2009 c.90 §2]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 91.010 — When tenancy is deemed to exist. Chapter 91 (Tenancy), 2025 Editi
 
 ## Full text
 
-91.010 When tenancy is deemed to exist. A tenancy is deemed to exist under this chapter and ORS 105.115 and 105.120 when one has let real estate as a landlord to another. [Amended by 1987 c.158 §16] 
+91.010 When tenancy is deemed to exist. A tenancy is deemed to exist under this chapter and ORS 105.115 and 105.120 when one has let real estate as a landlord to another. [Amended by 1987 c.158 §16]
 
 ## Provenance & change history
 

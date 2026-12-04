@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 79A.5240 — UCC 9-524. Delay by filing office. Chapter 79A (Secured Transac
 
 (1) The delay is caused by interruption of communication or computer facilities, war, emergency conditions, failure of equipment or other circumstances beyond control of the filing office; and
 
-(2) The filing office exercises reasonable diligence under the circumstances. [Formerly 79.0524] 
+(2) The filing office exercises reasonable diligence under the circumstances. [Formerly 79.0524]
 
 ## Provenance & change history
 

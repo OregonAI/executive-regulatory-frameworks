@@ -23,7 +23,7 @@ enacted: 1971
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 9.030 — Voting rights; eligibility of licensees for board of governors and
 
 ## Full text
 
-9.030 Voting rights; eligibility of licensees for board of governors and house of delegates.
+9.030 Voting rights; eligibility of licensees for board of governors and house of delegates. (1) An active licensee of the Oregon State Bar shall vote for members of the board of governors and house of delegates representing the region in which the licensee maintains the licensee’s principal office.
 
-(1) An active licensee of the Oregon State Bar shall vote for members of the board of governors and house of delegates representing the region in which the licensee maintains the licensee’s principal office.
-
-(2) An active licensee of the Oregon State Bar is eligible to be a candidate for, and to be appointed or elected to, the board of governors or house of delegates to represent the region in which the licensee maintains the licensee’s principal office. [Amended by 1971 c.103 §2; 1973 c.114 §2; 1995 c.302 §16; 2011 c.303 §2; 2025 c.32 §4] 
+(2) An active licensee of the Oregon State Bar is eligible to be a candidate for, and to be appointed or elected to, the board of governors or house of delegates to represent the region in which the licensee maintains the licensee’s principal office. [Amended by 1971 c.103 §2; 1973 c.114 §2; 1995 c.302 §16; 2011 c.303 §2; 2025 c.32 §4]
 
 ## Provenance & change history
 

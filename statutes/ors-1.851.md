@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,23 @@ ORS 1.851 — Local criminal justice advisory councils. Chapter 1 (Courts and Ju
 
 ## Full text
 
-1.851 Local criminal justice advisory councils.
+1.851 Local criminal justice advisory councils. (1) The presiding judge of each judicial district shall establish a local criminal justice advisory council, unless one already exists, in each county in the judicial district. Membership of the council shall include, but is not limited to, representatives of the following:
 
-(1) The presiding judge of each judicial district shall establish a local criminal justice advisory council, unless one already exists, in each county in the judicial district. Membership of the council shall include, but is not limited to, representatives of the following: (a) The presiding judge; (b) The district attorney; (c) The local correctional administrator; (d) Public defense service providers; (e) The county bar association; (f) Local law enforcement; and (g) State law enforcement.
+(a) The presiding judge;
 
-(2) In addition to the persons listed in subsection
+(b) The district attorney;
 
-(1) of this section, the judge may invite the participation of any other persons involved in the criminal justice system whose participation would be of benefit.
+(c) The local correctional administrator;
+
+(d) Public defense service providers;
+
+(e) The county bar association;
+
+(f) Local law enforcement; and
+
+(g) State law enforcement.
+
+(2) In addition to the persons listed in subsection (1) of this section, the judge may invite the participation of any other persons involved in the criminal justice system whose participation would be of benefit.
 
 (3) The local criminal justice advisory council shall meet regularly to consider and address methods of coordinating court, public defense and related services and resources in the most efficient and cost-effective manner that complies with the constitutional and statutory mandates and responsibilities of all participants.
 

@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 72.5050 — Seller’s shipment under reservation. Chapter 72 (Sales), 2025 
 
 ## Full text
 
-72.5050 Seller’s shipment under reservation.
+72.5050 Seller’s shipment under reservation. (1) Where the seller has identified goods to the contract by or before shipment:
 
-(1) Where the seller has identified goods to the contract by or before shipment: (a) The procurement by the seller of a negotiable bill of lading to the order of the seller or otherwise reserves in the seller a security interest in the goods. The procurement of the seller of the bill to the order of a financing agency or of the buyer indicates in addition only the seller’s expectation of transferring that interest to the person named. (b) A nonnegotiable bill of lading to the seller or nominee of the seller reserves possession of the goods as security but except in a case of conditional delivery as provided in ORS 72.5070
+(a) The procurement by the seller of a negotiable bill of lading to the order of the seller or otherwise reserves in the seller a security interest in the goods. The procurement of the seller of the bill to the order of a financing agency or of the buyer indicates in addition only the seller’s expectation of transferring that interest to the person named.
 
-(2) a nonnegotiable bill of lading naming the buyer as consignee reserves no security interest even though the seller retains possession or control of the bill of lading.
+(b) A nonnegotiable bill of lading to the seller or nominee of the seller reserves possession of the goods as security but except in a case of conditional delivery as provided in ORS 72.5070 (2) a nonnegotiable bill of lading naming the buyer as consignee reserves no security interest even though the seller retains possession or control of the bill of lading.
 
-(2) When shipment by the seller with reservation of a security interest is in violation of the contract for sale it constitutes an improper contract for transportation within ORS 72.5040 but impairs neither the rights given to the buyer by shipment and identification of the goods to the contract nor the seller’s powers as a holder of a negotiable document of title. [1961 c.726 §72.5050; 2009 c.181 §31] 
+(2) When shipment by the seller with reservation of a security interest is in violation of the contract for sale it constitutes an improper contract for transportation within ORS 72.5040 but impairs neither the rights given to the buyer by shipment and identification of the goods to the contract nor the seller’s powers as a holder of a negotiable document of title. [1961 c.726 §72.5050; 2009 c.181 §31]
 
 ## Provenance & change history
 

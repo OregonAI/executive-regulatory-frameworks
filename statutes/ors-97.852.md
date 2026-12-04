@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,31 @@ ORS 97.852 — Receivership of endowment care cemetery. Chapter 97 (Rights and D
 
 ## Full text
 
-97.852 Receivership of endowment care cemetery.
+97.852 Receivership of endowment care cemetery. (1) The following may petition the circuit courts of this state for an appointment of receiver for an endowment care cemetery:
 
-(1) The following may petition the circuit courts of this state for an appointment of receiver for an endowment care cemetery: (a) The Department of Consumer and Business Services; (b) The district attorney of the county where the endowment care cemetery is located; or (c) A local government with jurisdiction over the county or municipality where the endowment care cemetery is located.
+(a) The Department of Consumer and Business Services;
 
-(2) If a court determines that a receivership is necessary or advisable, the court shall appoint a receiver: (a) To ensure the orderly and proper conduct of an endowment care cemetery’s professional business and affairs during or after an administrative proceeding; (b) To protect the public’s interest and rights in the business, premises or activities of the endowment care cemetery; (c) Upon a showing of serious and repeated violations of ORS 97.810 to 97.920 demonstrating an inability or unwillingness to comply with the provisions of ORS 97.810 to 97.920; (d) To prevent loss, wasting, dissipation, theft or conversion of assets that should be marshaled and held available for the honoring of obligations under ORS 97.810 to 97.920; or (e) When the court receives proof of other grounds that the court deems good and sufficient for instituting receivership action concerning the endowment care cemetery. (3)(a) A receivership under this section may be temporary or for the winding up and dissolution of a business, as the petitioner may request and as the court determines to be necessary or advisable in the circumstances. (b) Venue of receivership proceedings shall be in the county where the endowment care cemetery is located. The receiver shall be the petitioner or a person nominated by the petitioner and approved by the court. [2019 c.8 §3] Note: 97.852 was added to and made a part of 97.810 to 97.920 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(b) The district attorney of the county where the endowment care cemetery is located; or
+
+(c) A local government with jurisdiction over the county or municipality where the endowment care cemetery is located.
+
+(2) If a court determines that a receivership is necessary or advisable, the court shall appoint a receiver:
+
+(a) To ensure the orderly and proper conduct of an endowment care cemetery’s professional business and affairs during or after an administrative proceeding;
+
+(b) To protect the public’s interest and rights in the business, premises or activities of the endowment care cemetery;
+
+(c) Upon a showing of serious and repeated violations of ORS 97.810 to 97.920 demonstrating an inability or unwillingness to comply with the provisions of ORS 97.810 to 97.920;
+
+(d) To prevent loss, wasting, dissipation, theft or conversion of assets that should be marshaled and held available for the honoring of obligations under ORS 97.810 to 97.920; or
+
+(e) When the court receives proof of other grounds that the court deems good and sufficient for instituting receivership action concerning the endowment care cemetery.
+
+(3)(a) A receivership under this section may be temporary or for the winding up and dissolution of a business, as the petitioner may request and as the court determines to be necessary or advisable in the circumstances.
+
+(b) Venue of receivership proceedings shall be in the county where the endowment care cemetery is located. The receiver shall be the petitioner or a person nominated by the petitioner and approved by the court. [2019 c.8 §3]
+
+Note: 97.852 was added to and made a part of 97.810 to 97.920 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

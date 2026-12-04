@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,15 +50,9 @@ ORS 197A.210 — Development-ready lands. Chapter 197A (Chapter 197A), 2025 Edit
 
 ## Full text
 
-197A.210 Development-ready lands.
+197A.210 Development-ready lands. (1) At the time that a city is required to inventory its buildable lands under ORS 197A.270 (2), 197A.280 (2) or 197A.335 (1), the city shall inventory its development-ready lands.
 
-(1) At the time that a city is required to inventory its buildable lands under ORS 197A.270 (2), 197A.280
-
-(2) or 197A.335 (1), the city shall inventory its development-ready lands.
-
-(2) If the total housing production target is greater than the housing capacity of development-ready lands, the local government shall take any actions in ORS 197A.100
-
-(3) that demonstrably prepare lands for development or redevelopment or increase the housing capacity of existing development-ready lands. [2023 c.13 §13; 2023 c.326 §9; 2024 c.102 §37] 
+(2) If the total housing production target is greater than the housing capacity of development-ready lands, the local government shall take any actions in ORS 197A.100 (3) that demonstrably prepare lands for development or redevelopment or increase the housing capacity of existing development-ready lands. [2023 c.13 §13; 2023 c.326 §9; 2024 c.102 §37]
 
 ## Provenance & change history
 

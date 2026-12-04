@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 543A.125 — Approval or rejection of application for reauthorization. Chapt
 
 ## Full text
 
-543A.125 Approval or rejection of application for reauthorization.
+543A.125 Approval or rejection of application for reauthorization. (1) Subject to the provisions of subsection (2) of this section and ORS 543A.130 and 543A.140, the Water Resources Department shall approve all applications for reauthorization of a water right for the use of water for hydroelectric purposes made in proper form, unless the proposed reauthorization conflicts with existing rights.
 
-(1) Subject to the provisions of subsection
-
-(2) of this section and ORS 543A.130 and 543A.140, the Water Resources Department shall approve all applications for reauthorization of a water right for the use of water for hydroelectric purposes made in proper form, unless the proposed reauthorization conflicts with existing rights.
-
-(2) The department shall reject any application for a permit to appropriate water to develop hydroelectric power if the department finds that the proposed project does not comply with the standards set forth in ORS 543A.025 or rules adopted by the Water Resources Commission under ORS 543A.025. [1997 c.449 §24] 
+(2) The department shall reject any application for a permit to appropriate water to develop hydroelectric power if the department finds that the proposed project does not comply with the standards set forth in ORS 543A.025 or rules adopted by the Water Resources Commission under ORS 543A.025. [1997 c.449 §24]
 
 ## Provenance & change history
 

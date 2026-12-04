@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 475C.798 — Personal agreements. Chapter 475C (Chapter 475C), 2025 Edition.
 
 ## Full text
 
-475C.798 Personal agreements. Notwithstanding ORS 475C.792 (7), a person responsible for a marijuana grow site may enter into an agreement with a registry identification cardholder under which the registry identification cardholder assigns, to the person responsible for the marijuana grow site, a portion of the right to possess the seeds, immature marijuana plants and usable marijuana that are the property of the registry identification cardholder. [Formerly 475B.822] 
+475C.798 Personal agreements. Notwithstanding ORS 475C.792 (7), a person responsible for a marijuana grow site may enter into an agreement with a registry identification cardholder under which the registry identification cardholder assigns, to the person responsible for the marijuana grow site, a portion of the right to possess the seeds, immature marijuana plants and usable marijuana that are the property of the registry identification cardholder. [Formerly 475B.822]
 
 ## Provenance & change history
 

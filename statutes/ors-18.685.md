@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -70,7 +70,7 @@ ORS 18.685 — Contents of response; manner of making payment. Chapter 18 (Judgm
 
 (10) If, before delivering the garnishee response, the garnishee receives an order to withhold income issued under ORS chapter 25 that applies to the income of the debtor, the garnishee must so note on the response. The garnishee must provide details of the order to withhold income, including the name of the agency serving the order, the date the order was served on the garnishee and the amount to be withheld. If the garnishee employs the debtor, the garnishee must make the responses required under ORS 18.688.
 
-(11) If the garnishee receives notice of a challenge to the garnishment before delivering the response, the garnishee must so note on the response. The garnishee must thereafter comply with ORS 18.708. [2001 c.249 §26; 2005 c.542 §65; 2007 c.496 §5; 2009 c.430 §7] 
+(11) If the garnishee receives notice of a challenge to the garnishment before delivering the response, the garnishee must so note on the response. The garnishee must thereafter comply with ORS 18.708. [2001 c.249 §26; 2005 c.542 §65; 2007 c.496 §5; 2009 c.430 §7]
 
 ## Provenance & change history
 

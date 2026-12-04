@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 79A.3060 — UCC 9-306. Law governing perfection and priority of security in
 
 ## Full text
 
-79A.3060 UCC 9-306. Law governing perfection and priority of security interests in letter-of-credit rights.
-
-(1) Subject to subsection
-
-(3) of this section, the local law of the issuer’s jurisdiction or a nominated person’s jurisdiction governs perfection, the effect of perfection or nonperfection and the priority of a security interest in a letter-of-credit right if the issuer’s jurisdiction or nominated person’s jurisdiction is a state.
+79A.3060 UCC 9-306. Law governing perfection and priority of security interests in letter-of-credit rights. (1) Subject to subsection (3) of this section, the local law of the issuer’s jurisdiction or a nominated person’s jurisdiction governs perfection, the effect of perfection or nonperfection and the priority of a security interest in a letter-of-credit right if the issuer’s jurisdiction or nominated person’s jurisdiction is a state.
 
 (2) For purposes of ORS 79A.3010 to 79A.3420, an issuer’s jurisdiction or nominated person’s jurisdiction is the jurisdiction whose law governs the liability of the issuer or nominated person with respect to the letter-of-credit right as provided in ORS 75.1160.
 
-(3) This section does not apply to a security interest that is perfected only under ORS 79A.3080 (4). [Formerly 79.0306] 
+(3) This section does not apply to a security interest that is perfected only under ORS 79A.3080 (4). [Formerly 79.0306]
 
 ## Provenance & change history
 

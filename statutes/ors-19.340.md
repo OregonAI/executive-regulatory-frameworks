@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 19.340 — Waiver of supersedeas undertaking; sale of perishables. Chapter 1
 
 ## Full text
 
-19.340 Waiver of supersedeas undertaking; sale of perishables.
+19.340 Waiver of supersedeas undertaking; sale of perishables. (1) The trial court, in its discretion, may stay a judgment without requiring a supersedeas undertaking, or reduce the amount of the supersedeas undertaking required of the appellant, if the appellant is an executor, administrator, trustee or other person acting on behalf of another.
 
-(1) The trial court, in its discretion, may stay a judgment without requiring a supersedeas undertaking, or reduce the amount of the supersedeas undertaking required of the appellant, if the appellant is an executor, administrator, trustee or other person acting on behalf of another.
-
-(2) If a judgment that has been stayed requires the sale of perishable property, or if perishable property has been seized to satisfy or secure a judgment that has been stayed, the trial court may order that perishable property be sold and the proceeds of the sale deposited or invested until issuance of the appellate judgment terminating the appeal. [1997 c.71 §7] 
+(2) If a judgment that has been stayed requires the sale of perishable property, or if perishable property has been seized to satisfy or secure a judgment that has been stayed, the trial court may order that perishable property be sold and the proceeds of the sale deposited or invested until issuance of the appellate judgment terminating the appeal. [1997 c.71 §7]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1977
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.070 — Stay of proceedings. Chapter 34 (Writs), 2025 Edition.
 
 ## Full text
 
-34.070 Stay of proceedings. In the discretion of the court issuing the writ, the writ may contain a requirement that the defendant desist from further proceedings in the matter to be reviewed, whereupon the proceedings shall be stayed accordingly. [Amended by 1977 c.515 §4; 1979 c.772 §10] 
+34.070 Stay of proceedings. In the discretion of the court issuing the writ, the writ may contain a requirement that the defendant desist from further proceedings in the matter to be reviewed, whereupon the proceedings shall be stayed accordingly. [Amended by 1977 c.515 §4; 1979 c.772 §10]
 
 ## Provenance & change history
 

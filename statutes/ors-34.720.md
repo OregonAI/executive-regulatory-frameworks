@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 34.720 — Imprisonment after discharge. Chapter 34 (Writs), 2025 Edition.
 
 (3) In a civil action or suit, the party has been discharged for illegality in the judgment or process, and afterwards is imprisoned for the same cause of action or suit; or
 
-(4) In a civil action or suit, the person has been discharged from commitment on a writ of arrest, and afterwards is committed on execution, in the same action or suit, or on a writ of arrest in another action or suit, after the dismissal of the first one. [Amended by 1973 c.836 §325; 2003 c.14 §17; 2003 c.576 §316] 
+(4) In a civil action or suit, the person has been discharged from commitment on a writ of arrest, and afterwards is committed on execution, in the same action or suit, or on a writ of arrest in another action or suit, after the dismissal of the first one. [Amended by 1973 c.836 §325; 2003 c.14 §17; 2003 c.576 §316]
 
 ## Provenance & change history
 

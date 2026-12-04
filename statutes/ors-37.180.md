@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,25 @@ ORS 37.180 — When court order required. Chapter 37 (Receivership), 2025 Editio
 
 ## Full text
 
-37.180 When court order required.
+37.180 When court order required. (1) A receiver may not take any of the following actions unless the receiver, after giving notice, obtains a court order specifically authorizing the action, except as provided in subsection (2) of this section:
 
-(1) A receiver may not take any of the following actions unless the receiver, after giving notice, obtains a court order specifically authorizing the action, except as provided in subsection
+(a) Sale or other disposition of real property;
 
-(2) of this section: (a) Sale or other disposition of real property; (b) Use or transfer of property outside the ordinary course of business; (c) Sale of a co-owner’s interest in jointly owned property; (d) Assumption of an executory contract; (e) Obtaining credit or incurring debt outside the ordinary course of business; (f) Compromise or settlement of a controversy that might affect the distribution to creditors from the estate; (g) Disallowance of all or part of a claim against the estate; and (h) Termination of the receivership.
+(b) Use or transfer of property outside the ordinary course of business;
 
-(2) For any action described in subsection (1)(a) to (f) of this section, a court may establish conditions under which a receiver may take the action without first obtaining an order specifically authorizing the action, if the court finds that the burden of seeking a court order is likely to outweigh the materiality of the actions under those conditions. The court may establish such conditions in the order appointing the receiver or in any other order. [2017 c.358 §18] 
+(c) Sale of a co-owner’s interest in jointly owned property;
+
+(d) Assumption of an executory contract;
+
+(e) Obtaining credit or incurring debt outside the ordinary course of business;
+
+(f) Compromise or settlement of a controversy that might affect the distribution to creditors from the estate;
+
+(g) Disallowance of all or part of a claim against the estate; and
+
+(h) Termination of the receivership.
+
+(2) For any action described in subsection (1)(a) to (f) of this section, a court may establish conditions under which a receiver may take the action without first obtaining an order specifically authorizing the action, if the court finds that the burden of seeking a court order is likely to outweigh the materiality of the actions under those conditions. The court may establish such conditions in the order appointing the receiver or in any other order. [2017 c.358 §18]
 
 ## Provenance & change history
 

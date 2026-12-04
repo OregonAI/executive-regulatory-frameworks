@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 90.390 — Discrimination against tenant or applicant; tenant defense. Chapt
 
 ## Full text
 
-90.390 Discrimination against tenant or applicant; tenant defense.
+90.390 Discrimination against tenant or applicant; tenant defense. (1) A landlord may not discriminate against a tenant in violation of local, state or federal law, including ORS 659A.145 and 659A.421.
 
-(1) A landlord may not discriminate against a tenant in violation of local, state or federal law, including ORS 659A.145 and 659A.421.
-
-(2) If the tenant can prove that the landlord violated subsection
-
-(1) of this section, the tenant has a defense in any discriminatory action brought by the landlord against the tenant for possession, unless the tenant is in default in rent.
+(2) If the tenant can prove that the landlord violated subsection (1) of this section, the tenant has a defense in any discriminatory action brought by the landlord against the tenant for possession, unless the tenant is in default in rent.
 
 (3) A tenant may prove a landlord’s discrimination in violation of ORS 659A.145 or 659A.421 by demonstrating that a facially neutral housing policy has a disparate adverse impact, as described in ORS 659A.425, on members of a protected class. [1993 c.369 §24; 1997 c.577 §22; 2003 c.378 §12; 2005 c.391 §32; 2007 c.903 §14; 2008 c.36 §3; 2013 c.294 §11; 2013 c.530 §5]
 

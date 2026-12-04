@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 659A.196 — Notice to employer; records confidential. Chapter 659A (Chapter
 
 ## Full text
 
-659A.196 Notice to employer; records confidential.
+659A.196 Notice to employer; records confidential. (1) An eligible employee shall give the covered employer:
 
-(1) An eligible employee shall give the covered employer: (a) Reasonable notice of the employee’s intention to take leave to attend a criminal proceeding; and (b) Copies of any notices of scheduled criminal proceedings that the employee receives from a law enforcement agency under ORS 147.417.
+(a) Reasonable notice of the employee’s intention to take leave to attend a criminal proceeding; and
 
-(2) All records kept by a covered employer regarding an eligible employee’s leave under ORS 659A.192 or notices received under subsection
+(b) Copies of any notices of scheduled criminal proceedings that the employee receives from a law enforcement agency under ORS 147.417.
 
-(1) of this section are subject to the laws relating to confidentiality. [2003 c.603 §5] 
+(2) All records kept by a covered employer regarding an eligible employee’s leave under ORS 659A.192 or notices received under subsection (1) of this section are subject to the laws relating to confidentiality. [2003 c.603 §5]
 
 ## Provenance & change history
 

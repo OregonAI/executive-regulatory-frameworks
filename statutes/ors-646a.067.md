@@ -23,7 +23,7 @@ enacted: 2012
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 646A.067 — Preemption of local requirements applicable to pawnbrokers. Cha
 
 ## Full text
 
-646A.067 Preemption of local requirements applicable to pawnbrokers. A city or county in this state may not require a precious metal secondhand dealer in this state who is also a pawnbroker licensed under ORS chapter 726 to provide a photograph of an item of precious metal acquired through a transaction. [2012 c.99 §4] 
+646A.067 Preemption of local requirements applicable to pawnbrokers. A city or county in this state may not require a precious metal secondhand dealer in this state who is also a pawnbroker licensed under ORS chapter 726 to provide a photograph of an item of precious metal acquired through a transaction. [2012 c.99 §4]
 
 ## Provenance & change history
 

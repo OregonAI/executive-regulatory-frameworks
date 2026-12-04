@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,21 @@ ORS 18.182 — Extension of judgment remedies. Chapter 18 (Judgments), 2025 Edit
 
 ## Full text
 
-18.182 Extension of judgment remedies.
+18.182 Extension of judgment remedies. (1) Judgment remedies for a judgment may be extended by filing a certificate of extension in the court that entered the judgment. The court administrator shall enter the certificate in the register of the court and in the judgment lien record. Except as provided in ORS 18.180 to 18.190, a judgment creditor may file a certificate of extension only if:
 
-(1) Judgment remedies for a judgment may be extended by filing a certificate of extension in the court that entered the judgment. The court administrator shall enter the certificate in the register of the court and in the judgment lien record. Except as provided in ORS 18.180 to 18.190, a judgment creditor may file a certificate of extension only if: (a) Judgment remedies for the judgment have not expired under ORS 18.180; and (b) A full satisfaction document for the money award portion of the judgment has not been filed.
+(a) Judgment remedies for the judgment have not expired under ORS 18.180; and
 
-(2) Notwithstanding subsection
+(b) A full satisfaction document for the money award portion of the judgment has not been filed.
 
-(1) of this section, if the judgment debtor has been discharged from debt under federal bankruptcy laws, a certificate of extension may not be filed except as provided in this subsection. Judgments are presumed to have not been discharged in bankruptcy until the judgment debtor establishes that the judgment has been discharged. If the judgment debtor is discharged from a debt, a certificate of extension may be filed if: (a) The debtor owned real property and the judgment lien attached to that property before the filing of the bankruptcy petition; (b) The judgment lien was not avoided by action of the bankruptcy court; (c) The judgment lien has not been discharged under ORS 18.238; and (d) The certificate of extension includes a legal description of the real property and a statement that the extension affects only the lien on the real property described in the certificate.
+(2) Notwithstanding subsection (1) of this section, if the judgment debtor has been discharged from debt under federal bankruptcy laws, a certificate of extension may not be filed except as provided in this subsection. Judgments are presumed to have not been discharged in bankruptcy until the judgment debtor establishes that the judgment has been discharged. If the judgment debtor is discharged from a debt, a certificate of extension may be filed if:
+
+(a) The debtor owned real property and the judgment lien attached to that property before the filing of the bankruptcy petition;
+
+(b) The judgment lien was not avoided by action of the bankruptcy court;
+
+(c) The judgment lien has not been discharged under ORS 18.238; and
+
+(d) The certificate of extension includes a legal description of the real property and a statement that the extension affects only the lien on the real property described in the certificate.
 
 (3) A certificate of extension must be signed by the judgment creditor, or by an attorney who represents the judgment creditor.
 
@@ -68,7 +76,7 @@ ORS 18.182 — Extension of judgment remedies. Chapter 18 (Judgments), 2025 Edit
 
 (8) The judgment remedies for a judgment in a criminal action may not be extended under this section.
 
-(9) This section does not apply to justice courts, municipal courts or county courts performing judicial functions. [2003 c.576 §19; 2007 c.339 §5; 2015 c.212 §23] 
+(9) This section does not apply to justice courts, municipal courts or county courts performing judicial functions. [2003 c.576 §19; 2007 c.339 §5; 2015 c.212 §23]
 
 ## Provenance & change history
 

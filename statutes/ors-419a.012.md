@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 419A.012 — Duties of director or counselor. Chapter 419A (Chapter 419A), 2
 
 (3) Furnish such information and assistance as the court requires.
 
-(4) Take charge of any child, ward, youth or adjudicated youth before and after the hearing as may be directed by the court. [1993 c.33 §5; 2003 c.396 §2; 2021 c.489 §31] 
+(4) Take charge of any child, ward, youth or adjudicated youth before and after the hearing as may be directed by the court. [1993 c.33 §5; 2003 c.396 §2; 2021 c.489 §31]
 
 ## Provenance & change history
 

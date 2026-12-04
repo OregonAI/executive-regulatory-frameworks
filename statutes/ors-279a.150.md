@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,11 +50,9 @@ ORS 279A.150 — Procurement of goods containing recycled polyethylene material.
 
 ## Full text
 
-279A.150 Procurement of goods containing recycled polyethylene material.
+279A.150 Procurement of goods containing recycled polyethylene material. (1) The Oregon Department of Administrative Services shall provide guidelines to state agencies and contractors on the availability of necessary goods that contain recycled PETE, as well as other recycled plastic resin supplies and materials.
 
-(1) The Oregon Department of Administrative Services shall provide guidelines to state agencies and contractors on the availability of necessary goods that contain recycled PETE, as well as other recycled plastic resin supplies and materials.
-
-(2) The department shall identify suppliers able to provide necessary goods containing recycled PETE, as well as other recycled plastic resin supplies and materials. [2003 c.794 §20] 
+(2) The department shall identify suppliers able to provide necessary goods containing recycled PETE, as well as other recycled plastic resin supplies and materials. [2003 c.794 §20]
 
 ## Provenance & change history
 

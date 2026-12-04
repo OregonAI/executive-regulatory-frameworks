@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,11 +49,9 @@ ORS 285B.068 — Payment of moneys for project; applicant to pay percentage of l
 
 ## Full text
 
-285B.068 Payment of moneys for project; applicant to pay percentage of loan principal to Oregon Business Development Fund.
+285B.068 Payment of moneys for project; applicant to pay percentage of loan principal to Oregon Business Development Fund. (1) If the Oregon Business Development Commission approves a loan for a business development project and the applicant has received all necessary permits required by federal, state and local agencies, the commission shall pay moneys for the project from the Oregon Business Development Fund, in accordance with the terms of the loan contract as prescribed by the commission.
 
-(1) If the Oregon Business Development Commission approves a loan for a business development project and the applicant has received all necessary permits required by federal, state and local agencies, the commission shall pay moneys for the project from the Oregon Business Development Fund, in accordance with the terms of the loan contract as prescribed by the commission.
-
-(2) Immediately upon receiving the loan proceeds, the applicant shall pay to the commission one and one-half percent of the principal amount of the loan, to be paid back to the Oregon Business Development Fund. A maximum of three percent of the principal amount of the loan may be paid from the fund to local development groups for the purposes set forth in ORS 285B.092 (1)(a). [Formerly 285.417; 2009 c.830 §55] 
+(2) Immediately upon receiving the loan proceeds, the applicant shall pay to the commission one and one-half percent of the principal amount of the loan, to be paid back to the Oregon Business Development Fund. A maximum of three percent of the principal amount of the loan may be paid from the fund to local development groups for the purposes set forth in ORS 285B.092 (1)(a). [Formerly 285.417; 2009 c.830 §55]
 
 ## Provenance & change history
 

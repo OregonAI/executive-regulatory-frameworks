@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -80,7 +80,7 @@ ORS 285B.362 — Covenants in bonds. Chapter 285B (Chapter 285B), 2025 Edition.
 
 (15) A procedure by which the terms of any official action authorizing bonds or of any other contract with bondholders, including but not limited to an indenture of trust or similar instrument, may be amended or abrogated, and the amount of bonds the holders of which may consent thereto, and the manner in which such consent may be given; and
 
-(16) The subordination of the security of any bonds issued under ORS 285B.320 to 285B.371 and the payment of principal and interest thereof, to the extent deemed feasible and desirable by the state, to other bonds or obligations of the state issued to finance the eligible project or that may be outstanding when the bonds thus subordinated are issued and delivered. [Formerly 285.380; 1999 c.509 §38; 2007 c.783 §101; 2009 c.830 §91] 
+(16) The subordination of the security of any bonds issued under ORS 285B.320 to 285B.371 and the payment of principal and interest thereof, to the extent deemed feasible and desirable by the state, to other bonds or obligations of the state issued to finance the eligible project or that may be outstanding when the bonds thus subordinated are issued and delivered. [Formerly 285.380; 1999 c.509 §38; 2007 c.783 §101; 2009 c.830 §91]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,15 +49,13 @@ ORS 181A.829 — Prohibition on agreements related to immigration enforcement; o
 
 ## Full text
 
-181A.829 Prohibition on agreements related to immigration enforcement; operation of private immigration detention facility; civil action.
-
-(1) A public body, law enforcement agency or an officer of a law enforcement agency may not enter into or renew an agreement, contract, memorandum of understanding or other arrangement that authorizes the public body, law enforcement agency or officer to exercise federal immigration enforcement powers, including those powers specified in 8 U.S.C. 1357(g), or that otherwise permits the public body, law enforcement agency or officer to detain or house individuals for federal civil immigration violations.
+181A.829 Prohibition on agreements related to immigration enforcement; operation of private immigration detention facility; civil action. (1) A public body, law enforcement agency or an officer of a law enforcement agency may not enter into or renew an agreement, contract, memorandum of understanding or other arrangement that authorizes the public body, law enforcement agency or officer to exercise federal immigration enforcement powers, including those powers specified in 8 U.S.C. 1357(g), or that otherwise permits the public body, law enforcement agency or officer to detain or house individuals for federal civil immigration violations.
 
 (2) A public body or law enforcement agency may not enter into or renew an agreement, contract, memorandum of understanding or other arrangement under which the public body or law enforcement agency detains or houses individuals who are in the custody of a federal immigration authority for violations of federal immigration law.
 
 (3) A person may not operate a private immigration detention facility within this state.
 
-(4) Any person may bring a civil action against a law enforcement agency or public body that violates this section to enjoin the violation. [2021 c.550 §6] 
+(4) Any person may bring a civil action against a law enforcement agency or public body that violates this section to enjoin the violation. [2021 c.550 §6]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 97.782 — Listing of historic cemeteries; form. Chapter 97 (Rights and Duti
 
 ## Full text
 
-97.782 Listing of historic cemeteries; form. A historic cemetery that is not an operating cemetery, as defined in ORS 692.010, shall be listed with the Oregon Commission on Historic Cemeteries. An owner or any other person or association of individuals that maintains such a historic cemetery shall list the historic cemetery with the Oregon Commission on Historic Cemeteries on a form provided by the commission. No fee shall be required from a historic cemetery for listing. [1999 c.731 §7; 2003 c.173 §6] Note: See note under 97.772. 
+97.782 Listing of historic cemeteries; form. A historic cemetery that is not an operating cemetery, as defined in ORS 692.010, shall be listed with the Oregon Commission on Historic Cemeteries. An owner or any other person or association of individuals that maintains such a historic cemetery shall list the historic cemetery with the Oregon Commission on Historic Cemeteries on a form provided by the commission. No fee shall be required from a historic cemetery for listing. [1999 c.731 §7; 2003 c.173 §6]
+
+Note: See note under 97.772.
 
 ## Provenance & change history
 

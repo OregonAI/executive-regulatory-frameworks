@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -62,7 +62,17 @@ ORS 94.536 — Definitions for ORS 94.536 and 94.538. Chapter 94 (Real Property 
 
 (6) “Receiving area” means a designated area of land to which a holder of development credits generated from a sending area may transfer the development credits and in which additional uses or development, not otherwise allowed, are allowed by reason of the transfer.
 
-(7) “Resource land” means: (a) Lands outside an urban growth boundary planned and zoned for farm use, forest use or mixed farm and forest use. (b) Lands inside or outside urban growth boundaries identified: (A) In an acknowledged local or regional government inventory as containing significant wetland, riparian, wildlife habitat, historic, scenic or open space resources; or (B) As containing important natural resources, estuaries, coastal shorelands, beaches and dunes or other resources described in the statewide land use planning goals. (c) “Conservation Opportunity Areas” identified in the “Oregon Conservation Strategy” adopted by the State Fish and Wildlife Commission and published by the State Department of Fish and Wildlife in September of 2006.
+(7) “Resource land” means:
+
+(a) Lands outside an urban growth boundary planned and zoned for farm use, forest use or mixed farm and forest use.
+
+(b) Lands inside or outside urban growth boundaries identified:
+
+(A) In an acknowledged local or regional government inventory as containing significant wetland, riparian, wildlife habitat, historic, scenic or open space resources; or
+
+(B) As containing important natural resources, estuaries, coastal shorelands, beaches and dunes or other resources described in the statewide land use planning goals.
+
+(c) “Conservation Opportunity Areas” identified in the “Oregon Conservation Strategy” adopted by the State Fish and Wildlife Commission and published by the State Department of Fish and Wildlife in September of 2006.
 
 (8) “Sending area” means a designated area of resource land from which development credits generated from forgone development are transferable, for uses or development not otherwise allowed, to a receiving area.
 
@@ -74,7 +84,9 @@ ORS 94.536 — Definitions for ORS 94.536 and 94.538. Chapter 94 (Real Property 
 
 (12) “Urban growth boundary” has the meaning given that term in ORS 197.015.
 
-(13) “Urban reserve” has the meaning given that term in ORS 197A.230. [2009 c.504 §2; 2010 c.5 §1; 2023 c.13 §72] Note: See note under 94.534. 
+(13) “Urban reserve” has the meaning given that term in ORS 197A.230. [2009 c.504 §2; 2010 c.5 §1; 2023 c.13 §72]
+
+Note: See note under 94.534.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -59,11 +59,23 @@ ORS 25.329 — Actions required after service of medical support notice; rules. 
 
 (4) If a health benefit plan is offered or available to the providing party, the employer shall send the plan administrator’s portion of the notice to each appropriate plan administrator within 20 business days after the date of the medical support notice;
 
-(5) Within 40 business days after the date of the medical support notice, the plan administrator shall do all of the following as directed by the notice: (a) Complete the appropriate portion of the notice and return the portion to the enforcing agency; (b) If the child is or will be enrolled, notify the parties and furnish the obligee with the information necessary to effectuate coverage and submit claims for benefits; (c) If the child has been or will be enrolled, provide the enforcing agency with the type of health benefit plan under which the child has been or will be enrolled, including whether dental, optical, office visits and prescription drugs are covered services; (d) If more than one health benefit plan is available to the providing party and the providing party is not enrolled, forward the health benefit plan descriptions and documents to the enforcing agency; (e) If the providing party is subject to a waiting period that expires more than 90 days after the date of receipt of the medical support notice by the plan administrator or if the providing party has not completed a waiting period that is measured in a manner other than the passage of time, notify the employer, the enforcing agency and the parties; and (f) Upon completion of the enrollment, notify the employer of the enrollment;
+(5) Within 40 business days after the date of the medical support notice, the plan administrator shall do all of the following as directed by the notice:
+
+(a) Complete the appropriate portion of the notice and return the portion to the enforcing agency;
+
+(b) If the child is or will be enrolled, notify the parties and furnish the obligee with the information necessary to effectuate coverage and submit claims for benefits;
+
+(c) If the child has been or will be enrolled, provide the enforcing agency with the type of health benefit plan under which the child has been or will be enrolled, including whether dental, optical, office visits and prescription drugs are covered services;
+
+(d) If more than one health benefit plan is available to the providing party and the providing party is not enrolled, forward the health benefit plan descriptions and documents to the enforcing agency;
+
+(e) If the providing party is subject to a waiting period that expires more than 90 days after the date of receipt of the medical support notice by the plan administrator or if the providing party has not completed a waiting period that is measured in a manner other than the passage of time, notify the employer, the enforcing agency and the parties; and
+
+(f) Upon completion of the enrollment, notify the employer of the enrollment;
 
 (6) If the plan administrator notifies the employer that the providing party is subject to a waiting period that expires more than 90 days after the date of receipt of the medical support notice by the plan administrator or that the providing party is subject to a waiting period that is measured in a manner other than the passage of time, the employer shall, when the providing party becomes eligible to enroll in the plan, notify the plan administrator that the medical support notice requires that the child named in the notice be enrolled in the plan; and
 
-(7) The plan administrator shall enroll the child and, if necessary to the enrollment of the child, enroll the providing party in the plan as provided by rules adopted by the Department of Justice. [2003 c.637 §6; 2007 c.878 §9] 
+(7) The plan administrator shall enroll the child and, if necessary to the enrollment of the child, enroll the providing party in the plan as provided by rules adopted by the Department of Justice. [2003 c.637 §6; 2007 c.878 §9]
 
 ## Provenance & change history
 

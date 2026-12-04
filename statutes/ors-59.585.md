@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 59.585 — Short title; rules of construction. Chapter 59 (Securities Regula
 
 ## Full text
 
-59.585 Short title; rules of construction.
-
-(1) ORS 59.535 to 59.585 shall be known as and may be cited as the Uniform TOD Security Registration Act.
+59.585 Short title; rules of construction. (1) ORS 59.535 to 59.585 shall be known as and may be cited as the Uniform TOD Security Registration Act.
 
 (2) ORS 59.535 to 59.585 shall be liberally construed and applied to promote its underlying purposes and policy and to make uniform the laws with respect to the subject of ORS 59.535 to 59.585 among states enacting it.
 
-(3) Unless displaced by the particular provisions of ORS 59.535 to 59.585, the principles of law and equity supplement its provisions. [1991 c.306 §11] 
+(3) Unless displaced by the particular provisions of ORS 59.535 to 59.585, the principles of law and equity supplement its provisions. [1991 c.306 §11]
 
 ## Provenance & change history
 

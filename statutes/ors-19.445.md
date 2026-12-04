@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 19.445 — Damages upon affirmance of judgment. Chapter 19 (Appeals), 2025 E
 
 ## Full text
 
-19.445 Damages upon affirmance of judgment. Whenever a judgment is affirmed on appeal, and it is for recovery of money, or personal property or the value thereof, the judgment shall be given for 10 percent of the amount thereof, for damages for the delay, unless it appears evident to the appellate court that there was probable cause for taking the appeal. [Formerly 19.160; 2003 c.576 §284] (Appellate Judgment) 
+19.445 Damages upon affirmance of judgment. Whenever a judgment is affirmed on appeal, and it is for recovery of money, or personal property or the value thereof, the judgment shall be given for 10 percent of the amount thereof, for damages for the delay, unless it appears evident to the appellate court that there was probable cause for taking the appeal. [Formerly 19.160; 2003 c.576 §284]
+
+(Appellate Judgment)
 
 ## Provenance & change history
 

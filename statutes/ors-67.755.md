@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 67.755 — Procedure for and effect of revocation. Chapter 67 (Partnerships;
 
 ## Full text
 
-67.755 Procedure for and effect of revocation.
-
-(1) If the Secretary of State determines that one or more grounds exist under ORS 67.750 for revocation of authority of a foreign limited liability partnership to transact business in this state, the Secretary of State shall give the foreign limited liability partnership written notice of the determination.
+67.755 Procedure for and effect of revocation. (1) If the Secretary of State determines that one or more grounds exist under ORS 67.750 for revocation of authority of a foreign limited liability partnership to transact business in this state, the Secretary of State shall give the foreign limited liability partnership written notice of the determination.
 
 (2) If the foreign limited liability partnership does not correct each ground for revocation or demonstrate to the reasonable satisfaction of the Secretary of State that each ground determined by the Secretary of State does not exist within 45 days after notice is given, the Secretary of State shall revoke the authority of the foreign limited liability partnership.
 
 (3) The authority of a foreign limited liability partnership to transact business in this state ceases as of the date of revocation of its authority to transact business in this state.
 
-(4) The Secretary of State’s revocation of a foreign limited liability partnership’s authority to transact business in this state appoints the Secretary of State as the foreign limited liability partnership’s agent for service of process in any proceeding based on a cause of action which arose during the time the foreign limited liability partnership was authorized to transact business in this state. [1997 c.775 §76] 
+(4) The Secretary of State’s revocation of a foreign limited liability partnership’s authority to transact business in this state appoints the Secretary of State as the foreign limited liability partnership’s agent for service of process in any proceeding based on a cause of action which arose during the time the foreign limited liability partnership was authorized to transact business in this state. [1997 c.775 §76]
 
 ## Provenance & change history
 

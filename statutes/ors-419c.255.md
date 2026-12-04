@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 419C.255 — Facts to be pleaded. Chapter 419C (Chapter 419C), 2025 Edition.
 
 ## Full text
 
-419C.255 Facts to be pleaded.
+419C.255 Facts to be pleaded. (1) The petition shall set forth in ordinary and concise language such of the following facts as are known and indicate any which are not known:
 
-(1) The petition shall set forth in ordinary and concise language such of the following facts as are known and indicate any which are not known: (a) The name, age and residence of the youth. (b) The facts which bring the youth within the jurisdiction of the court as provided in ORS 419C.005. (c) The name and residence of the youth’s parents or, if the youth has no parents or the names and residences of both parents are unknown, then the name and address of the youth’s guardian, if the youth has a guardian. (d) The name and residence of the person having physical custody of the youth.
+(a) The name, age and residence of the youth.
 
-(2) A petition alleging jurisdiction under ORS 419C.005 shall set forth in addition the name of any person who was physically injured or who suffered loss of or damage to property as a result of the conduct alleged. [1993 c.33 §198; 2007 c.609 §20] 
+(b) The facts which bring the youth within the jurisdiction of the court as provided in ORS 419C.005.
+
+(c) The name and residence of the youth’s parents or, if the youth has no parents or the names and residences of both parents are unknown, then the name and address of the youth’s guardian, if the youth has a guardian.
+
+(d) The name and residence of the person having physical custody of the youth.
+
+(2) A petition alleging jurisdiction under ORS 419C.005 shall set forth in addition the name of any person who was physically injured or who suffered loss of or damage to property as a result of the conduct alleged. [1993 c.33 §198; 2007 c.609 §20]
 
 ## Provenance & change history
 

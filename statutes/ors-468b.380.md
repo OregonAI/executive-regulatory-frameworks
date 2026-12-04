@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 468B.380 — Tank vessel inspection program; rules. Chapter 468B (Chapter 46
 
 ## Full text
 
-468B.380 Tank vessel inspection program; rules. If the Department of Environmental Quality determines under ORS 468B.375 that a state tank vessel inspection program is necessary, the Environmental Quality Commission shall adopt rules necessary to enable the department to implement the state tank vessel inspection program. [1991 c.651 §11] 
+468B.380 Tank vessel inspection program; rules. If the Department of Environmental Quality determines under ORS 468B.375 that a state tank vessel inspection program is necessary, the Environmental Quality Commission shall adopt rules necessary to enable the department to implement the state tank vessel inspection program. [1991 c.651 §11]
 
 ## Provenance & change history
 

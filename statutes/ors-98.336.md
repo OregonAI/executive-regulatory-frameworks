@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,11 @@ ORS 98.336 — Wages or property held by government and public authorities. Chap
 
 ## Full text
 
-98.336 Wages or property held by government and public authorities.
-
-(1) As used in this section, “wages” means wages, commissions, bonuses or reimbursements to which an employee is entitled as an owner, or other compensation for personal services, other than amounts held in a payroll card.
+98.336 Wages or property held by government and public authorities. (1) As used in this section, “wages” means wages, commissions, bonuses or reimbursements to which an employee is entitled as an owner, or other compensation for personal services, other than amounts held in a payroll card.
 
 (2) Intangible property, including uncashed warrants and excluding unpaid wages, held for the owner by a court, state or other government, governmental subdivision or agency, public corporation or public authority that remains unclaimed by the owner for more than two years is presumed abandoned.
 
-(3) Tangible property held for the owner by a court, state or other government, governmental subdivision or agency, law enforcement agency, public corporation or public authority that remains unclaimed by the owner for more than two years is presumed abandoned. [1957 c.670 §10; 1983 c.716 §6; 1987 c.708 §3; 1993 c.694 §4; 2001 c.302 §5; 2023 c.238 §5] 
+(3) Tangible property held for the owner by a court, state or other government, governmental subdivision or agency, law enforcement agency, public corporation or public authority that remains unclaimed by the owner for more than two years is presumed abandoned. [1957 c.670 §10; 1983 c.716 §6; 1987 c.708 §3; 1993 c.694 §4; 2001 c.302 §5; 2023 c.238 §5]
 
 ## Provenance & change history
 

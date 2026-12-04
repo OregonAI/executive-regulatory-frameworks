@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,11 +52,19 @@ ORS 468B.190 — Ground water monitoring and assessment. Chapter 468B (Chapter 4
 
 ## Full text
 
-468B.190 Ground water monitoring and assessment.
+468B.190 Ground water monitoring and assessment. (1) In cooperation with the Water Resources Department, the Department of Environmental Quality and the Oregon State University Agricultural Experiment Station shall conduct an ongoing statewide monitoring and assessment program of the quality of the ground water resource of this state. The program shall be designed to identify:
 
-(1) In cooperation with the Water Resources Department, the Department of Environmental Quality and the Oregon State University Agricultural Experiment Station shall conduct an ongoing statewide monitoring and assessment program of the quality of the ground water resource of this state. The program shall be designed to identify: (a) Areas of the state that are especially vulnerable to ground water contamination; (b) Long-term trends in ground water quality; (c) Ambient quality of the ground water resource of Oregon; and (d) Any emerging ground water quality problems.
+(a) Areas of the state that are especially vulnerable to ground water contamination;
 
-(2) The Oregon State University Agricultural Experiment Station shall forward copies of all information acquired from the statewide monitoring and assessment program conducted under this section to the Department of Environmental Quality for inclusion in the central repository of information about Oregon’s ground water resource established pursuant to ORS 468B.167. [Formerly 468B.185] (Underground Injection Control Program) 
+(b) Long-term trends in ground water quality;
+
+(c) Ambient quality of the ground water resource of Oregon; and
+
+(d) Any emerging ground water quality problems.
+
+(2) The Oregon State University Agricultural Experiment Station shall forward copies of all information acquired from the statewide monitoring and assessment program conducted under this section to the Department of Environmental Quality for inclusion in the central repository of information about Oregon’s ground water resource established pursuant to ORS 468B.167. [Formerly 468B.185]
+
+(Underground Injection Control Program)
 
 ## Provenance & change history
 

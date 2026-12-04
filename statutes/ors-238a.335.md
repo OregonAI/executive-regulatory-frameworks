@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,17 +50,19 @@ ORS 238A.335 — Employer payment of employee contribution. Chapter 238A (Chapte
 
 ## Full text
 
-238A.335 Employer payment of employee contribution.
+238A.335 Employer payment of employee contribution. (1) A participating public employer may agree, by a written employment policy or by a collective bargaining agreement, to pay the employee contribution required under ORS 238A.330 (1). The policy or agreement need not include all members of the individual account program employed by the employer.
 
-(1) A participating public employer may agree, by a written employment policy or by a collective bargaining agreement, to pay the employee contribution required under ORS 238A.330 (1). The policy or agreement need not include all members of the individual account program employed by the employer.
+(2) An agreement under this section may provide that:
 
-(2) An agreement under this section may provide that: (a) Amounts be deducted from employee compensation to generate the funds needed to make employee contributions; or (b) Additional amounts be paid by the employer for the purpose of making employee contributions.
+(a) Amounts be deducted from employee compensation to generate the funds needed to make employee contributions; or
 
-(3) A participating public employer must give written notice to the Public Employees Retirement Board at the time that an agreement under subsection
+(b) Additional amounts be paid by the employer for the purpose of making employee contributions.
 
-(1) of this section is adopted or changed. The notice must specifically indicate whether the agreement is as described in subsection (2)(a) or (b) of this section. An agreement under this section, and any change to an agreement under this section, applies only to employee contributions for pay periods beginning on or after the date that the notice is received by the board.
+(3) A participating public employer must give written notice to the Public Employees Retirement Board at the time that an agreement under subsection (1) of this section is adopted or changed. The notice must specifically indicate whether the agreement is as described in subsection (2)(a) or (b) of this section. An agreement under this section, and any change to an agreement under this section, applies only to employee contributions for pay periods beginning on or after the date that the notice is received by the board.
 
-(4) The board may charge a participating public employer accrued earnings for late payment of employee contributions made under this section. [2003 c.733 §34; 2019 c.355 §7; 2021 c.137 §2] (Employer Contributions) 
+(4) The board may charge a participating public employer accrued earnings for late payment of employee contributions made under this section. [2003 c.733 §34; 2019 c.355 §7; 2021 c.137 §2]
+
+(Employer Contributions)
 
 ## Provenance & change history
 

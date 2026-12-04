@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,9 +56,7 @@ ORS 163A.035 — Registration forms; Department of State Police to provide; dist
 
 ## Full text
 
-163A.035 Registration forms; Department of State Police to provide; distribution of information; rules; fee.
-
-(1) Agencies registering offenders under ORS 163A.010, 163A.015, 163A.020 and 163A.025 shall use forms and procedures adopted by the Department of State Police by administrative rule. The department shall include places on the form to list all the names used by the offender and the address of the offender. No later than three working days after registration, the agency or official completing the form shall forward the registration information to the department in the manner prescribed by the department.
+163A.035 Registration forms; Department of State Police to provide; distribution of information; rules; fee. (1) Agencies registering offenders under ORS 163A.010, 163A.015, 163A.020 and 163A.025 shall use forms and procedures adopted by the Department of State Police by administrative rule. The department shall include places on the form to list all the names used by the offender and the address of the offender. No later than three working days after registration, the agency or official completing the form shall forward the registration information to the department in the manner prescribed by the department.
 
 (2) The department shall enter into the Law Enforcement Data System the sex offender information obtained from the sex offender registration forms. If a conviction or adjudication that gave rise to the registration obligation is reversed or vacated or if the registrant is pardoned, the department shall remove from the Law Enforcement Data System the sex offender information obtained from the form.
 
@@ -66,7 +64,7 @@ ORS 163A.035 — Registration forms; Department of State Police to provide; dist
 
 (4) If the person is no longer under supervision, the department shall verify the residence address of a person determined to be a sexually violent dangerous offender as defined in ORS 137.765 every 90 days by mailing a verification form to the person at the person’s last reported residence address. No later than 10 days after receiving the form, the person shall sign and return the form to the department.
 
-(5) The department shall assess a person who is required to report under ORS 163A.010, 163A.015 or 163A.020 and who is not under supervision a fee of $70 each year. Moneys received by the department under this subsection are continuously appropriated to the department for the purpose of carrying out the department’s duties under ORS 163A.005 to 163A.235. [Formerly 181.810; 2021 c.597 §34] 
+(5) The department shall assess a person who is required to report under ORS 163A.010, 163A.015 or 163A.020 and who is not under supervision a fee of $70 each year. Moneys received by the department under this subsection are continuously appropriated to the department for the purpose of carrying out the department’s duties under ORS 163A.005 to 163A.235. [Formerly 181.810; 2021 c.597 §34]
 
 ## Provenance & change history
 

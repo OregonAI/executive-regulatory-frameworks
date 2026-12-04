@@ -23,7 +23,7 @@ enacted: 1969
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -57,7 +57,7 @@ ORS 58.085 — Who may incorporate; contents of articles of incorporation. Chapt
 
 (1) The professional service or services to be rendered through the corporation.
 
-(2) Any other business purposes permitted under ORS 58.076. [1969 c.592 §7; 1971 c.200 §4; 1985 c.764 §4; 1987 c.94 §123a; 1993 c.235 §3; 1997 c.774 §5] 
+(2) Any other business purposes permitted under ORS 58.076. [1969 c.592 §7; 1971 c.200 §4; 1985 c.764 §4; 1987 c.94 §123a; 1993 c.235 §3; 1997 c.774 §5]
 
 ## Provenance & change history
 

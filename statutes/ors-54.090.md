@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 54.090 — Justice not in office or present when list was made must procure 
 
 ## Full text
 
-54.090 Justice not in office or present when list was made must procure and file copy thereof. A justice of the peace not in office or attendance when a jury list is made must procure, and file in the office of the justice of the peace, a certified copy thereof. 
+54.090 Justice not in office or present when list was made must procure and file copy thereof. A justice of the peace not in office or attendance when a jury list is made must procure, and file in the office of the justice of the peace, a certified copy thereof.
 
 ## Provenance & change history
 

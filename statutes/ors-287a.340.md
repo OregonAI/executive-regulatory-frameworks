@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 287A.340 — Credit enhancement devices. Chapter 287A (Chapter 287A), 2025 E
 
 ## Full text
 
-287A.340 Credit enhancement devices.
-
-(1) A public body may obtain a credit enhancement device and enter into related agreements.
+287A.340 Credit enhancement devices. (1) A public body may obtain a credit enhancement device and enter into related agreements.
 
 (2) The public body may pay the provider of the credit enhancement device from the same sources that the public body may lawfully use to pay the related bonds or from any other legally available source.
 
-(3) The public body may issue a bond to the provider of a credit enhancement device to secure the obligations of the public body or to pay amounts due to the provider. [2007 c.783 §52] 
+(3) The public body may issue a bond to the provider of a credit enhancement device to secure the obligations of the public body or to pay amounts due to the provider. [2007 c.783 §52]
 
 ## Provenance & change history
 

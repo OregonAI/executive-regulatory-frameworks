@@ -23,7 +23,7 @@ enacted: 2018
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 31.770 — Inadmissibility of calculation of future earning potential based 
 
 ## Full text
 
-31.770 Inadmissibility of calculation of future earning potential based on race or ethnicity; jury instruction.
-
-(1) A calculation of the projected future earning potential of the plaintiff that takes into account the race or ethnicity of the plaintiff is inadmissible in any civil action.
+31.770 Inadmissibility of calculation of future earning potential based on race or ethnicity; jury instruction. (1) A calculation of the projected future earning potential of the plaintiff that takes into account the race or ethnicity of the plaintiff is inadmissible in any civil action.
 
 (2) The court shall instruct the jury in a civil action involving a claim for projected future earnings that the jury may not consider the race or ethnicity of the plaintiff in determining whether to award damages for projected future earnings or the amount of damages for projected future earnings. [2018 c.11 §1]
 

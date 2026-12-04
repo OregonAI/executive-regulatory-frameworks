@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,7 +60,7 @@ ORS 97.231 — Definitions. Chapter 97 (Rights and Duties Relating to Cemeteries
 
 (5) “Veteran status information” means the data required by the United States Department of Veterans Affairs to verify that cremated remains are those of a veteran or spouse, dependent or survivor of a veteran for purposes of eligibility for interment in a national cemetery, including the person’s name, service number, Social Security number, date of birth, date of death, place of birth, branch of the service and military rank.
 
-(6) “Veterans’ remains coordinator” means a person recognized by a county as a paid employee or unpaid volunteer authorized to verify and assist in the interment of unclaimed cremated remains of a veteran or spouse, dependent or survivor of a veteran. [2023 c.402 §2] 
+(6) “Veterans’ remains coordinator” means a person recognized by a county as a paid employee or unpaid volunteer authorized to verify and assist in the interment of unclaimed cremated remains of a veteran or spouse, dependent or survivor of a veteran. [2023 c.402 §2]
 
 ## Provenance & change history
 

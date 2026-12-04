@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.210 — To whom official bonds are security. Chapter 30 (Actions and Suit
 
 ## Full text
 
-30.210 To whom official bonds are security. The official undertaking or other security of a public officer to the state, or to any county, city or other public corporation of like character therein, is a security to the state, county, city or public corporation, as the case may be, and also, to all persons severally for the official delinquencies against which it is intended to provide. 
+30.210 To whom official bonds are security. The official undertaking or other security of a public officer to the state, or to any county, city or other public corporation of like character therein, is a security to the state, county, city or public corporation, as the case may be, and also, to all persons severally for the official delinquencies against which it is intended to provide.
 
 ## Provenance & change history
 

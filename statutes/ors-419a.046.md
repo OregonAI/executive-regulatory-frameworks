@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419A.046 — Definition for ORS 419A.046 and 419A.048. Chapter 419A (Chapter
 
 ## Full text
 
-419A.046 Definition for ORS 419A.046 and 419A.048. As used in ORS 419A.046 and 419A.048, “state contribution” means the amount of money to which each county is entitled from the funds appropriated for the purposes of carrying out the provisions of ORS 419A.046 and 419A.048. [Formerly 423.330] 
+419A.046 Definition for ORS 419A.046 and 419A.048. As used in ORS 419A.046 and 419A.048, “state contribution” means the amount of money to which each county is entitled from the funds appropriated for the purposes of carrying out the provisions of ORS 419A.046 and 419A.048. [Formerly 423.330]
 
 ## Provenance & change history
 

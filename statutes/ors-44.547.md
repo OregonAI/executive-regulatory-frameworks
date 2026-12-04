@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,29 @@ ORS 44.547 — Notice to court; accommodations. Chapter 44 (Witnesses), 2025 Edi
 
 ## Full text
 
-44.547 Notice to court; accommodations.
+44.547 Notice to court; accommodations. (1) In any case in which a child under 12 years of age or a person with a developmental disability described in subsection (2) of this section is called to give testimony, the attorney or party who plans to call the witness must notify the court at least seven days before the trial or proceeding of any special accommodations needed by the witness. Upon receiving the notice, the court shall order such accommodations as are appropriate under the circumstances considering the age or disability of the witness. Accommodations ordered by the court may include:
 
-(1) In any case in which a child under 12 years of age or a person with a developmental disability described in subsection
+(a) Break periods during the proceedings for the benefit of the witness.
 
-(2) of this section is called to give testimony, the attorney or party who plans to call the witness must notify the court at least seven days before the trial or proceeding of any special accommodations needed by the witness. Upon receiving the notice, the court shall order such accommodations as are appropriate under the circumstances considering the age or disability of the witness. Accommodations ordered by the court may include: (a) Break periods during the proceedings for the benefit of the witness. (b) Designation of a waiting area appropriate to the special needs of the witness. (c) Conducting proceedings in clothing other than judicial robes. (d) Relaxing the formalities of the proceedings. (e) Adjusting the layout of the courtroom for the comfort of the witness. (f) Conducting the proceedings outside of the normal courtroom.
+(b) Designation of a waiting area appropriate to the special needs of the witness.
 
-(2) For the purposes of this section, “developmental disability” means a disability attributable to mental retardation, autism, cerebral palsy, epilepsy or other disabling neurological condition that requires training or support similar to that required by persons with mental retardation, if either of the following apply: (a) The disability originates before the person attains 22 years of age, or if the disability is attributable to mental retardation the condition is manifested before the person attains 18 years of age, the disability can be expected to continue indefinitely, and the disability constitutes a substantial handicap to the ability of the person to function in society. (b) The disability results in a significant subaverage general intellectual functioning with concurrent deficits in adaptive behavior that are manifested during the developmental period. [1995 c.804 §1] Note: 44.547 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 44 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. LAW ENFORCEMENT PERSONNEL AS WITNESSES 
+(c) Conducting proceedings in clothing other than judicial robes.
+
+(d) Relaxing the formalities of the proceedings.
+
+(e) Adjusting the layout of the courtroom for the comfort of the witness.
+
+(f) Conducting the proceedings outside of the normal courtroom.
+
+(2) For the purposes of this section, “developmental disability” means a disability attributable to mental retardation, autism, cerebral palsy, epilepsy or other disabling neurological condition that requires training or support similar to that required by persons with mental retardation, if either of the following apply:
+
+(a) The disability originates before the person attains 22 years of age, or if the disability is attributable to mental retardation the condition is manifested before the person attains 18 years of age, the disability can be expected to continue indefinitely, and the disability constitutes a substantial handicap to the ability of the person to function in society.
+
+(b) The disability results in a significant subaverage general intellectual functioning with concurrent deficits in adaptive behavior that are manifested during the developmental period. [1995 c.804 §1]
+
+Note: 44.547 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 44 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
+
+LAW ENFORCEMENT PERSONNEL AS WITNESSES
 
 ## Provenance & change history
 

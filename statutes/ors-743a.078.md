@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,13 +51,9 @@ ORS 743A.078 — Newborn nurse home visiting services. Chapter 743A (Chapter 743
 
 ## Full text
 
-743A.078 Newborn nurse home visiting services.
+743A.078 Newborn nurse home visiting services. (1) As used in this section, “carrier,” “enrollee” and “health benefit plan” have the meanings given those terms in ORS 743B.005.
 
-(1) As used in this section, “carrier,” “enrollee” and “health benefit plan” have the meanings given those terms in ORS 743B.005.
-
-(2) A health benefit plan offered in this state must reimburse in full the cost to a provider of delivering universal newborn nurse home visiting services, as prescribed by the Oregon Health Authority by rule under ORS 433.301
-
-(7) and (8).
+(2) A health benefit plan offered in this state must reimburse in full the cost to a provider of delivering universal newborn nurse home visiting services, as prescribed by the Oregon Health Authority by rule under ORS 433.301 (7) and (8).
 
 (3) The coverage must be provided without any cost-sharing, coinsurance or deductible applicable to the services.
 
@@ -69,7 +65,9 @@ ORS 743A.078 — Newborn nurse home visiting services. Chapter 743A (Chapter 743
 
 (7) Carriers shall report to the authority, in the form and manner prescribed by the authority, data regarding claims submitted for services covered under this section to monitor the provision of the services.
 
-(8) This section is exempt from ORS 743A.001. [2019 c.552 §3; 2022 c.94 §1] Note: 743A.078 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743A or any series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(8) This section is exempt from ORS 743A.001. [2019 c.552 §3; 2022 c.94 §1]
+
+Note: 743A.078 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743A or any series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

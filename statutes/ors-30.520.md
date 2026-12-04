@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.520 — Joinder of defendants. Chapter 30 (Actions and Suits in Particula
 
 ## Full text
 
-30.520 Joinder of defendants. Several persons may be joined as defendants in an action for the causes specified in ORS 30.510 (1), and in such action their respective rights to such office or franchise may be determined. 
+30.520 Joinder of defendants. Several persons may be joined as defendants in an action for the causes specified in ORS 30.510 (1), and in such action their respective rights to such office or franchise may be determined.
 
 ## Provenance & change history
 

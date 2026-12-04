@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 9.542 — Rules for investigation of licensees and applicants; authority of 
 
 ## Full text
 
-9.542 Rules for investigation of licensees and applicants; authority of board of governors to require fingerprints.
+9.542 Rules for investigation of licensees and applicants; authority of board of governors to require fingerprints. (1) The board of governors, subject to the approval of the Supreme Court, may adopt rules of procedure relating to the investigation of the conduct of licensees and applicants for admission and reinstatement to the bar, and relating to the conduct of admission, reinstatement and disciplinary proceedings.
 
-(1) The board of governors, subject to the approval of the Supreme Court, may adopt rules of procedure relating to the investigation of the conduct of licensees and applicants for admission and reinstatement to the bar, and relating to the conduct of admission, reinstatement and disciplinary proceedings.
-
-(2) For the purpose of requesting a state or nationwide criminal records check under ORS 181A.195, the board of governors may require the fingerprints of a person who is applying for admission or reinstatement to the bar or for renewal of a license issued by the bar. [1983 c.618 §9; 2005 c.730 §56; 2023 c.72 §12; 2025 c.32 §36] 
+(2) For the purpose of requesting a state or nationwide criminal records check under ORS 181A.195, the board of governors may require the fingerprints of a person who is applying for admission or reinstatement to the bar or for renewal of a license issued by the bar. [1983 c.618 §9; 2005 c.730 §56; 2023 c.72 §12; 2025 c.32 §36]
 
 ## Provenance & change history
 

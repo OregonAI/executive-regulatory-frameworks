@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,11 @@ ORS 35.018 — Severability. Chapter 35 (Eminent Domain; Public Acquisition of P
 
 ## Full text
 
-35.018 Severability. If any portion or portions of chapter 1, Oregon Laws 2007, are declared invalid by a court of competent jurisdiction, the remaining portions of chapter 1, Oregon Laws 2007, shall remain in full force and effect. [2007 c.1 §3] Note: 35.018 was enacted into law but was not added to or made a part of ORS chapter 35 or any series therein by law. See Preface to Oregon Revised Statutes for further explanation. Note: Legislative Counsel has substituted “chapter 1, Oregon Laws 2007,” for the words “this 2006 Act” in section 3, chapter 1, Oregon Laws 2007, compiled as 35.018. Specific ORS references have not been substituted, pursuant to 173.160. The sections for which substitution otherwise would be made may be determined by referring to the 2007 Comparative Section Table located in Volume 22 of ORS. 
+35.018 Severability. If any portion or portions of chapter 1, Oregon Laws 2007, are declared invalid by a court of competent jurisdiction, the remaining portions of chapter 1, Oregon Laws 2007, shall remain in full force and effect. [2007 c.1 §3]
+
+Note: 35.018 was enacted into law but was not added to or made a part of ORS chapter 35 or any series therein by law. See Preface to Oregon Revised Statutes for further explanation.
+
+Note: Legislative Counsel has substituted “chapter 1, Oregon Laws 2007,” for the words “this 2006 Act” in section 3, chapter 1, Oregon Laws 2007, compiled as 35.018. Specific ORS references have not been substituted, pursuant to 173.160. The sections for which substitution otherwise would be made may be determined by referring to the 2007 Comparative Section Table located in Volume 22 of ORS.
 
 ## Provenance & change history
 

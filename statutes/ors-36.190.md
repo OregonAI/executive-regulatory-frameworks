@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 36.190 — Stipulation to mediation; selection of mediator; stay of proceedi
 
 ## Full text
 
-36.190 Stipulation to mediation; selection of mediator; stay of proceedings.
-
-(1) On written stipulation of all parties at any time prior to trial, the parties may elect to mediate their civil dispute under the terms and conditions of ORS 36.185 to 36.210.
+36.190 Stipulation to mediation; selection of mediator; stay of proceedings. (1) On written stipulation of all parties at any time prior to trial, the parties may elect to mediate their civil dispute under the terms and conditions of ORS 36.185 to 36.210.
 
 (2) Upon referral or election to mediate, the parties shall select a mediator by written stipulation or shall follow procedures for assignment of a mediator from the court’s panel of mediators.
 
-(3) During the period of any referred or elected mediation under ORS 36.185 to 36.210, all trial and discovery timelines and requirements shall be tolled and stayed as to the participants. Such tolling shall commence on the date of the referral or election to mediate and shall end on the date the court is notified in writing of the termination of the mediation by the mediator or one party requests the case be put back on the docket. All time limits and schedules shall be tolled, except that a judge shall have discretion to adhere to preexisting pretrial order dates, trial dates or dates relating to temporary relief. [1989 c.718 §20] 
+(3) During the period of any referred or elected mediation under ORS 36.185 to 36.210, all trial and discovery timelines and requirements shall be tolled and stayed as to the participants. Such tolling shall commence on the date of the referral or election to mediate and shall end on the date the court is notified in writing of the termination of the mediation by the mediator or one party requests the case be put back on the docket. All time limits and schedules shall be tolled, except that a judge shall have discretion to adhere to preexisting pretrial order dates, trial dates or dates relating to temporary relief. [1989 c.718 §20]
 
 ## Provenance & change history
 

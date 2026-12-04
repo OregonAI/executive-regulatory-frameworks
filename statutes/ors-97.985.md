@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,9 +49,7 @@ ORS 97.985 — Transplants not covered by implied warranty. Chapter 97 (Rights a
 
 ## Full text
 
-97.985 Transplants not covered by implied warranty.
-
-(1) The procuring, processing, furnishing, distributing, administering or using of any part of a human body for the purpose of injecting, transfusing or transplanting that part into a human body is not a sales transaction covered by an implied warranty under the Uniform Commercial Code or otherwise.
+97.985 Transplants not covered by implied warranty. (1) The procuring, processing, furnishing, distributing, administering or using of any part of a human body for the purpose of injecting, transfusing or transplanting that part into a human body is not a sales transaction covered by an implied warranty under the Uniform Commercial Code or otherwise.
 
 (2) As used in this section, “part” means organs or parts of organs, tissues, eyes or parts of eyes, bones, arteries, blood, other fluids and any other portions of a human body. [Formerly 97.968]
 

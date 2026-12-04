@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,23 +48,27 @@ ORS 73.0416 — Transfer warranties. Chapter 73 (Negotiable Instruments), 2025 E
 
 ## Full text
 
-73.0416 Transfer warranties.
+73.0416 Transfer warranties. (1) A person who transfers an instrument for consideration warrants to the transferee and, if the transfer is by indorsement, to any subsequent transferee that:
 
-(1) A person who transfers an instrument for consideration warrants to the transferee and, if the transfer is by indorsement, to any subsequent transferee that: (a) The warrantor is a person entitled to enforce the instrument; (b) All signatures on the instrument are authentic and authorized; (c) The instrument has not been altered; (d) The instrument is not subject to a defense or claim in recoupment of any party which can be asserted against the warrantor; (e) The warrantor has no knowledge of any insolvency proceeding commenced with respect to the maker or acceptor or, in the case of an unaccepted draft, the drawer; and (f) If the instrument is a demand draft, creation of the instrument according to the terms on its face was authorized by the person identified as drawer.
+(a) The warrantor is a person entitled to enforce the instrument;
 
-(2) A person to whom the warranties under subsection
+(b) All signatures on the instrument are authentic and authorized;
 
-(1) of this section are made and who took the instrument in good faith may recover from the warrantor as damages for breach of warranty an amount equal to the loss suffered as a result of the breach, but not more than the amount of the instrument plus expenses and loss of interest incurred as a result of the breach.
+(c) The instrument has not been altered;
 
-(3) The warranties stated in subsection
+(d) The instrument is not subject to a defense or claim in recoupment of any party which can be asserted against the warrantor;
 
-(1) of this section cannot be disclaimed with respect to checks. Unless notice of a claim for breach of warranty is given to the warrantor within 30 days after the claimant has reason to know of the breach and the identity of the warrantor, the liability of the warrantor under subsection
+(e) The warrantor has no knowledge of any insolvency proceeding commenced with respect to the maker or acceptor or, in the case of an unaccepted draft, the drawer; and
 
-(2) of this section is discharged to the extent of any loss caused by the delay in giving notice of the claim.
+(f) If the instrument is a demand draft, creation of the instrument according to the terms on its face was authorized by the person identified as drawer.
+
+(2) A person to whom the warranties under subsection (1) of this section are made and who took the instrument in good faith may recover from the warrantor as damages for breach of warranty an amount equal to the loss suffered as a result of the breach, but not more than the amount of the instrument plus expenses and loss of interest incurred as a result of the breach.
+
+(3) The warranties stated in subsection (1) of this section cannot be disclaimed with respect to checks. Unless notice of a claim for breach of warranty is given to the warrantor within 30 days after the claimant has reason to know of the breach and the identity of the warrantor, the liability of the warrantor under subsection (2) of this section is discharged to the extent of any loss caused by the delay in giving notice of the claim.
 
 (4) A claim for relief for breach of warranty under this section accrues when the claimant has reason to know of the breach.
 
-(5) If the warranty in subsection (1)(f) of this section is not given by a transferor under applicable conflict of law rules, then the warranty is not given to that transferor when that transferor is a transferee. [1993 c.545 §57; 1997 c.822 §3] 
+(5) If the warranty in subsection (1)(f) of this section is not given by a transferor under applicable conflict of law rules, then the warranty is not given to that transferor when that transferor is a transferee. [1993 c.545 §57; 1997 c.822 §3]
 
 ## Provenance & change history
 

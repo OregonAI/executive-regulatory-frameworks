@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,21 +49,25 @@ ORS 468A.740 — Accreditation requirements; rules. Chapter 468A (Chapter 468A),
 
 ## Full text
 
-468A.740 Accreditation requirements; rules.
+468A.740 Accreditation requirements; rules. (1) The Environmental Quality Commission by rule shall provide for accreditation of courses that satisfy training requirements contractors must comply with to qualify for an asbestos abatement license under ORS 468A.720 and courses that workers must successfully complete to become certified under ORS 468A.730.
 
-(1) The Environmental Quality Commission by rule shall provide for accreditation of courses that satisfy training requirements contractors must comply with to qualify for an asbestos abatement license under ORS 468A.720 and courses that workers must successfully complete to become certified under ORS 468A.730.
+(2) The accreditation requirements established by the commission under subsection (1) of this section shall reflect the level of training that a course provider must offer to satisfy the licensing requirements under ORS 468A.720 and the certification requirements under ORS 468A.730.
 
-(2) The accreditation requirements established by the commission under subsection
+(3) In order to be accredited under subsection (1) of this section, a training course shall include at a minimum material relating to:
 
-(1) of this section shall reflect the level of training that a course provider must offer to satisfy the licensing requirements under ORS 468A.720 and the certification requirements under ORS 468A.730.
+(a) The characteristics and uses of asbestos and the associated health hazards;
 
-(3) In order to be accredited under subsection
+(b) Local, state and federal standards relating to asbestos abatement work practices;
 
-(1) of this section, a training course shall include at a minimum material relating to: (a) The characteristics and uses of asbestos and the associated health hazards; (b) Local, state and federal standards relating to asbestos abatement work practices; (c) Methods to protect personal and public health from asbestos hazards; (d) Air monitoring; (e) Safe and proper asbestos abatement techniques; and (f) Proper disposal of waste containing asbestos.
+(c) Methods to protect personal and public health from asbestos hazards;
 
-(4) In addition to the requirements under subsection
+(d) Air monitoring;
 
-(3) of this section, the person providing a training course for which accreditation is sought shall demonstrate to the satisfaction of the Department of Environmental Quality the ability and proficiency to conduct the training.
+(e) Safe and proper asbestos abatement techniques; and
+
+(f) Proper disposal of waste containing asbestos.
+
+(4) In addition to the requirements under subsection (3) of this section, the person providing a training course for which accreditation is sought shall demonstrate to the satisfaction of the Department of Environmental Quality the ability and proficiency to conduct the training.
 
 (5) Any person providing accredited asbestos abatement training shall make available to the department for audit purposes, at no cost to the department, all course materials, records and access to training sessions.
 
@@ -71,7 +75,7 @@ ORS 468A.740 — Accreditation requirements; rules. Chapter 468A (Chapter 468A),
 
 (7) The department may suspend or revoke training course accreditation if the provider fails to meet and maintain any standard established by the commission.
 
-(8) The commission by rule shall establish provisions to allow a worker or contractor trained in another state to use training in other states to satisfy Oregon licensing and certification requirements, if the commission finds that the training received in the other state would meet the requirements of this section. [Formerly 468.891] 
+(8) The commission by rule shall establish provisions to allow a worker or contractor trained in another state to use training in other states to satisfy Oregon licensing and certification requirements, if the commission finds that the training received in the other state would meet the requirements of this section. [Formerly 468.891]
 
 ## Provenance & change history
 

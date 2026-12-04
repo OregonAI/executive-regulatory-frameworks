@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 475C.241 — Prohibition against certain licensees possessing mature marijua
 
 ## Full text
 
-475C.241 Prohibition against certain licensees possessing mature marijuana plants.
+475C.241 Prohibition against certain licensees possessing mature marijuana plants. (1) Except for a marijuana producer that holds a license issued under ORS 475C.065 or licensee representative of a marijuana producer that holds a license issued under ORS 475C.065, a licensee or licensee representative may not possess a mature marijuana plant.
 
-(1) Except for a marijuana producer that holds a license issued under ORS 475C.065 or licensee representative of a marijuana producer that holds a license issued under ORS 475C.065, a licensee or licensee representative may not possess a mature marijuana plant.
-
-(2) A licensee or licensee representative may not sell a mature marijuana plant. [Formerly 475B.241] 
+(2) A licensee or licensee representative may not sell a mature marijuana plant. [Formerly 475B.241]
 
 ## Provenance & change history
 

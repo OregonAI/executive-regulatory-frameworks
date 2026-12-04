@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,27 +48,23 @@ ORS 78.5030 — Property interest of entitlement holder in financial asset held 
 
 ## Full text
 
-78.5030 Property interest of entitlement holder in financial asset held by securities intermediary.
+78.5030 Property interest of entitlement holder in financial asset held by securities intermediary. (1) To the extent necessary for a securities intermediary to satisfy all security entitlements with respect to a particular financial asset, all interests in that financial asset held by the securities intermediary are held by the securities intermediary for the entitlement holders, are not property of the securities intermediary and are not subject to claims of creditors of the securities intermediary, except as otherwise provided in ORS 78.5110.
 
-(1) To the extent necessary for a securities intermediary to satisfy all security entitlements with respect to a particular financial asset, all interests in that financial asset held by the securities intermediary are held by the securities intermediary for the entitlement holders, are not property of the securities intermediary and are not subject to claims of creditors of the securities intermediary, except as otherwise provided in ORS 78.5110.
+(2) An entitlement holder’s property interest with respect to a particular financial asset under subsection (1) of this section is a pro rata property interest in all interests in that financial asset held by the securities intermediary, without regard to the time the entitlement holder acquired the security entitlement or the time the securities intermediary acquired the interest in that financial asset.
 
-(2) An entitlement holder’s property interest with respect to a particular financial asset under subsection
+(3) An entitlement holder’s property interest with respect to a particular financial asset under subsection (1) of this section may be enforced against the securities intermediary only by exercise of the entitlement holder’s rights under ORS 78.5050, 78.5060, 78.5070 and 78.5080.
 
-(1) of this section is a pro rata property interest in all interests in that financial asset held by the securities intermediary, without regard to the time the entitlement holder acquired the security entitlement or the time the securities intermediary acquired the interest in that financial asset.
+(4) An entitlement holder’s property interest with respect to a particular financial asset under subsection (1) of this section may be enforced against a purchaser of the financial asset or interest therein only if:
 
-(3) An entitlement holder’s property interest with respect to a particular financial asset under subsection
+(a) Insolvency proceedings have been initiated by or against the securities intermediary;
 
-(1) of this section may be enforced against the securities intermediary only by exercise of the entitlement holder’s rights under ORS 78.5050, 78.5060, 78.5070 and 78.5080.
+(b) The securities intermediary does not have sufficient interests in the financial asset to satisfy the security entitlements of all of its entitlement holders to that financial asset;
 
-(4) An entitlement holder’s property interest with respect to a particular financial asset under subsection
+(c) The securities intermediary violated its obligations under ORS 78.5040 by transferring the financial asset or interest therein to the purchaser; and
 
-(1) of this section may be enforced against a purchaser of the financial asset or interest therein only if: (a) Insolvency proceedings have been initiated by or against the securities intermediary; (b) The securities intermediary does not have sufficient interests in the financial asset to satisfy the security entitlements of all of its entitlement holders to that financial asset; (c) The securities intermediary violated its obligations under ORS 78.5040 by transferring the financial asset or interest therein to the purchaser; and (d) The purchaser is not protected under subsection
+(d) The purchaser is not protected under subsection (5) of this section. The trustee or other liquidator, acting on behalf of all entitlement holders having security entitlements with respect to a particular financial asset, may recover the financial asset, or interest therein, from the purchaser. If the trustee or other liquidator elects not to pursue that right, an entitlement holder whose security entitlement remains unsatisfied has the right to recover its interest in the financial asset from the purchaser.
 
-(5) of this section. The trustee or other liquidator, acting on behalf of all entitlement holders having security entitlements with respect to a particular financial asset, may recover the financial asset, or interest therein, from the purchaser. If the trustee or other liquidator elects not to pursue that right, an entitlement holder whose security entitlement remains unsatisfied has the right to recover its interest in the financial asset from the purchaser.
-
-(5) An action based on the entitlement holder’s property interest with respect to a particular financial asset under subsection
-
-(1) of this section, whether framed in conversion, replevin, constructive trust, equitable lien or other theory, may not be asserted against any purchaser of a financial asset or interest therein who gives value, obtains control and does not act in collusion with the securities intermediary in violating the securities intermediary’s obligations under ORS 78.5040. [1995 c.328 §43] 
+(5) An action based on the entitlement holder’s property interest with respect to a particular financial asset under subsection (1) of this section, whether framed in conversion, replevin, constructive trust, equitable lien or other theory, may not be asserted against any purchaser of a financial asset or interest therein who gives value, obtains control and does not act in collusion with the securities intermediary in violating the securities intermediary’s obligations under ORS 78.5040. [1995 c.328 §43]
 
 ## Provenance & change history
 

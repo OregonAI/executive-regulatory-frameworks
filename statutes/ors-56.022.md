@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 56.022 — Authority of Secretary of State to carry out business registry fu
 
 ## Full text
 
-56.022 Authority of Secretary of State to carry out business registry functions; rules. The Secretary of State shall have the power and authority reasonably necessary to enable the Secretary of State to carry out business registry functions and other duties imposed on the Secretary of State under ORS chapters 58, 60, 62, 63, 65, 67, 70, 554, 647 and 648 and ORS 128.560 to 128.600, 649.010 to 649.080, 649.990 and 661.210 to 661.280, including the authority to promulgate rules governing the procedure and form for submitting documents to be filed by the Secretary of State and the procedure and form for filing and retaining the documents and any other records required to be kept. [1985 c.728 §5; 1987 c.414 §57; 1995 c.215 §3; 1995 c.689 §36; 1997 c.775 §88; 1999 c.652 §3] 
+56.022 Authority of Secretary of State to carry out business registry functions; rules. The Secretary of State shall have the power and authority reasonably necessary to enable the Secretary of State to carry out business registry functions and other duties imposed on the Secretary of State under ORS chapters 58, 60, 62, 63, 65, 67, 70, 554, 647 and 648 and ORS 128.560 to 128.600, 649.010 to 649.080, 649.990 and 661.210 to 661.280, including the authority to promulgate rules governing the procedure and form for submitting documents to be filed by the Secretary of State and the procedure and form for filing and retaining the documents and any other records required to be kept. [1985 c.728 §5; 1987 c.414 §57; 1995 c.215 §3; 1995 c.689 §36; 1997 c.775 §88; 1999 c.652 §3]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,11 +56,25 @@ ORS 285B.600 — Definitions for ORS 285B.600 to 285B.620. Chapter 285B (Chapter
 
 (3) “Eligible employee” means a new full-time employee who is paid qualifying compensation and is hired by a certified employer after the employer is certified under ORS 285B.605.
 
-(4) “Eligible employer” means an employer that, in the month in which the employer submits an application under ORS 285B.608: (a) Has at least 150 employees; (b) Plans to hire at least 50 eligible employees in this state; (c) Operates in an industry in the traded sector, as that term is defined in ORS 285A.010; and (d) Is not a retailer, as that term is defined in ORS 72.8010.
+(4) “Eligible employer” means an employer that, in the month in which the employer submits an application under ORS 285B.608:
+
+(a) Has at least 150 employees;
+
+(b) Plans to hire at least 50 eligible employees in this state;
+
+(c) Operates in an industry in the traded sector, as that term is defined in ORS 285A.010; and
+
+(d) Is not a retailer, as that term is defined in ORS 72.8010.
 
 (5) “Estimated incremental Oregon Business Retention and Expansion Program tax revenues” means the Oregon personal income tax revenues that are estimated pursuant to ORS 285B.618 to be substantially equivalent to the amount of tax that eligible employees of an eligible employer will be required to pay under ORS chapter 316 as a result of qualifying compensation paid to the eligible employees by the eligible employer in the two consecutive tax years beginning with the tax year following the tax year in which the employer receives certification under ORS 285B.605.
 
-(6) “Qualifying compensation” means: (a) Compensation that averages at least 150 percent of the lesser of the county or state average annual per employee compensation; or (b) If the employees are to be hired in a county that is outside all metropolitan statistical areas, as defined by the most recent federal decennial census, compensation that averages at least 130 percent of the lesser of the county or state average annual per employee compensation. [2011 c.549 §1; 2017 c.610 §31] Note: 285B.600 to 285B.620 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 285B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(6) “Qualifying compensation” means:
+
+(a) Compensation that averages at least 150 percent of the lesser of the county or state average annual per employee compensation; or
+
+(b) If the employees are to be hired in a county that is outside all metropolitan statistical areas, as defined by the most recent federal decennial census, compensation that averages at least 130 percent of the lesser of the county or state average annual per employee compensation. [2011 c.549 §1; 2017 c.610 §31]
+
+Note: 285B.600 to 285B.620 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 285B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

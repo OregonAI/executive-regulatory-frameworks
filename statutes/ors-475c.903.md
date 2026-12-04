@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,7 @@ ORS 475C.903 — Authority to possess, seize or dispose of marijuana and marijua
 
 ## Full text
 
-475C.903 Authority to possess, seize or dispose of marijuana and marijuana-derived products. Subject to any applicable provision of ORS chapter 183, the Oregon Health Authority, the State Department of Agriculture and the Oregon Liquor and Cannabis Commission may possess, seize or dispose of marijuana, usable marijuana, medical cannabinoid products, cannabinoid concentrates and cannabinoid extracts as is necessary for the authority to ensure compliance with and enforce the provisions of ORS 475C.770 to 475C.919 and any rule adopted under ORS 475C.770 to 475C.919. [Formerly 475B.937] 
+475C.903 Authority to possess, seize or dispose of marijuana and marijuana-derived products. Subject to any applicable provision of ORS chapter 183, the Oregon Health Authority, the State Department of Agriculture and the Oregon Liquor and Cannabis Commission may possess, seize or dispose of marijuana, usable marijuana, medical cannabinoid products, cannabinoid concentrates and cannabinoid extracts as is necessary for the authority to ensure compliance with and enforce the provisions of ORS 475C.770 to 475C.919 and any rule adopted under ORS 475C.770 to 475C.919. [Formerly 475B.937]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 28.070 — Appeal or review. Chapter 28 (Declaratory Judgments; Certificatio
 
 ## Full text
 
-28.070 Appeal or review. All orders and judgments under this chapter may be appealed from or reviewed as other orders and judgments. [Amended by 2003 c.576 §305] 
+28.070 Appeal or review. All orders and judgments under this chapter may be appealed from or reviewed as other orders and judgments. [Amended by 2003 c.576 §305]
 
 ## Provenance & change history
 

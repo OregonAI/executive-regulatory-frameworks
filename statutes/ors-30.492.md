@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 30.492 — Limitation on liability of volunteer providing assistance or advi
 
 ## Full text
 
-30.492 Limitation on liability of volunteer providing assistance or advice related to mitigation or cleanup of discharge of hazardous material.
+30.492 Limitation on liability of volunteer providing assistance or advice related to mitigation or cleanup of discharge of hazardous material. (1) Except as provided in ORS 30.495 and 30.497, no person may maintain an action for damages against a person for voluntarily providing assistance or advice directly related to:
 
-(1) Except as provided in ORS 30.495 and 30.497, no person may maintain an action for damages against a person for voluntarily providing assistance or advice directly related to: (a) Mitigating or attempting to mitigate the effects of an actual or threatened discharge of hazardous material; or (b) Preventing, cleaning up or disposing of or in attempting to prevent, clean up or dispose of any discharge of hazardous material.
+(a) Mitigating or attempting to mitigate the effects of an actual or threatened discharge of hazardous material; or
 
-(2) Except as provided in ORS 30.495 and 30.497, no state or local agency may assess a civil or criminal penalty against a person for voluntarily providing assistance or advice directly related to: (a) Mitigating or attempting to mitigate the effects of an actual or threatened discharge of hazardous material; or (b) Preventing, cleaning up or disposing of or in attempting to prevent, clean up or dispose of any discharge of hazardous material. [1985 c.376 §2] 
+(b) Preventing, cleaning up or disposing of or in attempting to prevent, clean up or dispose of any discharge of hazardous material.
+
+(2) Except as provided in ORS 30.495 and 30.497, no state or local agency may assess a civil or criminal penalty against a person for voluntarily providing assistance or advice directly related to:
+
+(a) Mitigating or attempting to mitigate the effects of an actual or threatened discharge of hazardous material; or
+
+(b) Preventing, cleaning up or disposing of or in attempting to prevent, clean up or dispose of any discharge of hazardous material. [1985 c.376 §2]
 
 ## Provenance & change history
 

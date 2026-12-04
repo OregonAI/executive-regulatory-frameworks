@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 743B.420 — Prior authorization requirements. Chapter 743B (Chapter 743B), 
 
 (1) Prior authorization determinations relating to benefit coverage and medical necessity shall be binding on the insurer if obtained no more than 60 days prior to the date the service is provided.
 
-(2) Prior authorization determinations relating to enrollee eligibility shall be binding on the insurer if obtained no more than five business days prior to the date the service is provided. [Formerly 743.837; 2021 c.154 §4] 
+(2) Prior authorization determinations relating to enrollee eligibility shall be binding on the insurer if obtained no more than five business days prior to the date the service is provided. [Formerly 743.837; 2021 c.154 §4]
 
 ## Provenance & change history
 

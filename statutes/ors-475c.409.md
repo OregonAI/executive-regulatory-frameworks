@@ -23,7 +23,7 @@ enacted: 2022
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 475C.409 — Forfeiture of building or premises for violating ORS 475C.005 t
 
 ## Full text
 
-475C.409 Forfeiture of building or premises for violating ORS 475C.005 to 475C.525. If the owner of a building or premises knowingly has used the building or premises for, or allowed the building or premises to be occupied for, the production, processing, sale or use of marijuana items contrary to the provisions of ORS 475C.005 to 475C.525, 475C.540 to 475C.586, 475C.600 to 475C.648 or 475C.770 to 475C.919, or contrary to the provisions of any other state law or local ordinance regulating the production, processing, sale or use of marijuana items, the building or premises is subject to a lien for, and may be sold to pay all fines and costs, including but not limited to any costs of cleanup and removal of marijuana, assessed against the occupants of the building or premises for, any violation of ORS 475C.005 to 475C.525, 475C.540 to 475C.586, 475C.600 to 475C.648 or 475C.770 to 475C.919, or any other state law or local ordinance regulating the production, processing, sale or use of marijuana items. The lien may be enforced immediately by civil action in a court that has jurisdiction over the area in which the building or premises is located, by the district attorney of the county in which the building or premises is located. [Formerly 475B.424; 2022 c.108 §7] (Criminal Enforcement of ORS 475C.005 to 475C.525) 
+475C.409 Forfeiture of building or premises for violating ORS 475C.005 to 475C.525. If the owner of a building or premises knowingly has used the building or premises for, or allowed the building or premises to be occupied for, the production, processing, sale or use of marijuana items contrary to the provisions of ORS 475C.005 to 475C.525, 475C.540 to 475C.586, 475C.600 to 475C.648 or 475C.770 to 475C.919, or contrary to the provisions of any other state law or local ordinance regulating the production, processing, sale or use of marijuana items, the building or premises is subject to a lien for, and may be sold to pay all fines and costs, including but not limited to any costs of cleanup and removal of marijuana, assessed against the occupants of the building or premises for, any violation of ORS 475C.005 to 475C.525, 475C.540 to 475C.586, 475C.600 to 475C.648 or 475C.770 to 475C.919, or any other state law or local ordinance regulating the production, processing, sale or use of marijuana items. The lien may be enforced immediately by civil action in a court that has jurisdiction over the area in which the building or premises is located, by the district attorney of the county in which the building or premises is located. [Formerly 475B.424; 2022 c.108 §7]
+
+(Criminal Enforcement of ORS 475C.005 to 475C.525)
 
 ## Provenance & change history
 

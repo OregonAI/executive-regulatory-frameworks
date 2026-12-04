@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 53.215 — Rendition and entry of verdict on docket. Chapter 53 (Criminal Ac
 
 ## Full text
 
-53.215 Rendition and entry of verdict on docket. When the jury has agreed upon a verdict, it shall deliver the same to the justice publicly, who shall enter it in the docket of the justice. [Formerly 156.140] 
+53.215 Rendition and entry of verdict on docket. When the jury has agreed upon a verdict, it shall deliver the same to the justice publicly, who shall enter it in the docket of the justice. [Formerly 156.140]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 94.915 — Inspection of records; rules; uniform standards. Chapter 94 (Real
 
 ## Full text
 
-94.915 Inspection of records; rules; uniform standards.
-
-(1) Records of the sale of timeshares in a timeshare plan shall be subject to inspection by the Real Estate Commissioner.
+94.915 Inspection of records; rules; uniform standards. (1) Records of the sale of timeshares in a timeshare plan shall be subject to inspection by the Real Estate Commissioner.
 
 (2) The Real Estate Agency shall adopt rules necessary to carry out ORS 94.803 and 94.807 to 94.945.
 
-(3) The agency may cooperate with agencies performing similar functions in other jurisdictions to develop uniform filing procedures, forms, disclosure standards and administrative practices. [1983 c.530 §§38,40] 
+(3) The agency may cooperate with agencies performing similar functions in other jurisdictions to develop uniform filing procedures, forms, disclosure standards and administrative practices. [1983 c.530 §§38,40]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 469B.262 — Limitations on amount of potential tax credits for certified re
 
 ## Full text
 
-469B.262 Limitations on amount of potential tax credits for certified renewable energy development contributions; allocation; rules.
+469B.262 Limitations on amount of potential tax credits for certified renewable energy development contributions; allocation; rules. (1) The total amount of potential tax credits for certified renewable energy development contributions in this state may not, at the time of certification under ORS 315.326, exceed:
 
-(1) The total amount of potential tax credits for certified renewable energy development contributions in this state may not, at the time of certification under ORS 315.326, exceed: (a) $3 million for any biennium; or (b) $750,000 for the six months beginning July 1, 2017, and ending December 31, 2017.
+(a) $3 million for any biennium; or
 
-(2) In the event that the Director of the State Department of Energy receives applications for grants under ORS 469B.256 in excess of the contributions received pursuant to ORS 315.326, the director shall allocate the issuance of grants according to standards and criteria established by rule by the director. [2011 c.730 §32] 
+(b) $750,000 for the six months beginning July 1, 2017, and ending December 31, 2017.
+
+(2) In the event that the Director of the State Department of Energy receives applications for grants under ORS 469B.256 in excess of the contributions received pursuant to ORS 315.326, the director shall allocate the issuance of grants according to standards and criteria established by rule by the director. [2011 c.730 §32]
 
 ## Provenance & change history
 

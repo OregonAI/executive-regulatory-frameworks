@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,25 @@ ORS 420A.040 — Provision of juvenile corrections programs and services to trib
 
 ## Full text
 
-420A.040 Provision of juvenile corrections programs and services to tribal adjudicated youth; agreements; award of funds.
+420A.040 Provision of juvenile corrections programs and services to tribal adjudicated youth; agreements; award of funds. (1) An agency that provides juvenile corrections programs may enter into an agreement with a tribe for the purposes of placing a tribal adjudicated youth into a state youth correction facility or program. The tribe shall pay the agency reasonable expenses associated with the incarceration and treatment of the adjudicated youth.
 
-(1) An agency that provides juvenile corrections programs may enter into an agreement with a tribe for the purposes of placing a tribal adjudicated youth into a state youth correction facility or program. The tribe shall pay the agency reasonable expenses associated with the incarceration and treatment of the adjudicated youth. (2)(a) The Oregon Youth Authority may receive applications from, and award funds under a competitive process to, tribes for the administration and provision of services to tribal youth. The services eligible for funding under this subsection must be intended to protect the public and reduce juvenile delinquency. (b) As used in this subsection, “tribal youth” means a member of a tribe who is: (A) A youth as defined in ORS 419A.004; or (B) A person under 18 years of age who: (i) Has more than one of the risk factors identified in ORS 417.855 (2)(a); or (ii) Is demonstrating at-risk behaviors that will lead to imminent or increased involvement in the juvenile justice system.
+(2)(a) The Oregon Youth Authority may receive applications from, and award funds under a competitive process to, tribes for the administration and provision of services to tribal youth. The services eligible for funding under this subsection must be intended to protect the public and reduce juvenile delinquency.
 
-(3) As used in this section, “tribe” means a federally recognized Indian tribe in Oregon. [1995 c.422 §131L; 2009 c.239 §1; 2021 c.489 §142] Note: 420A.040 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 420A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. YOUTH CORRECTION FACILITIES 
+(b) As used in this subsection, “tribal youth” means a member of a tribe who is:
+
+(A) A youth as defined in ORS 419A.004; or
+
+(B) A person under 18 years of age who:
+
+(i) Has more than one of the risk factors identified in ORS 417.855 (2)(a); or
+
+(ii) Is demonstrating at-risk behaviors that will lead to imminent or increased involvement in the juvenile justice system.
+
+(3) As used in this section, “tribe” means a federally recognized Indian tribe in Oregon. [1995 c.422 §131L; 2009 c.239 §1; 2021 c.489 §142]
+
+Note: 420A.040 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 420A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
+
+YOUTH CORRECTION FACILITIES
 
 ## Provenance & change history
 

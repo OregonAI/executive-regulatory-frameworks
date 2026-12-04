@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,21 @@ ORS 93.855 — Special warranty deed form; effect. Chapter 93 (Conveyancing and 
 
 ## Full text
 
-93.855 Special warranty deed form; effect.
+93.855 Special warranty deed form; effect. (1) Special warranty deeds may be in the following form: ______________________________________________________________________________
 
-(1) Special warranty deeds may be in the following form: ______________________________________________________________________________ _____, Grantor, conveys and specially warrants to _____, Grantee, the following described real property free of encumbrances created or suffered by the grantor except as specifically set forth herein: (Describe the property conveyed.) (If there are to be exceptions to the covenants described in ORS 93.855 (2), here insert such exceptions.) (Following statement of exceptions, here insert statement required under ORS 93.040 (1).) The true consideration for this conveyance is $_____. (Here comply with the requirements of ORS 93.030.) Dated this _____ day of _____, 2___. ______________________________________________________________________________
+_____, Grantor, conveys and specially warrants to _____, Grantee, the following described real property free of encumbrances created or suffered by the grantor except as specifically set forth herein: (Describe the property conveyed.)
 
-(2) A deed in the form of subsection
+(If there are to be exceptions to the covenants described in ORS 93.855 (2), here insert such exceptions.)
 
-(1) of this section shall have the same effect as a warranty deed as described in ORS 93.850, except that the covenant of freedom from encumbrances shall be limited to those encumbrances created or suffered by the grantor and the covenant of warranty shall be limited to read: “That the grantor warrants and will defend the title to the property against all persons who may lawfully claim the same by, through or under the grantor.”
+(Following statement of exceptions, here insert statement required under ORS 93.040 (1).)
 
-(3) If the grantor desires to exclude any encumbrances or other interests from the scope of the covenants of the grantor, such exclusions must be expressly set forth on the deed. [1973 c.194 §2; 1999 c.214 §2] 
+The true consideration for this conveyance is $_____. (Here comply with the requirements of ORS 93.030.)
+
+Dated this _____ day of _____, 2___. ______________________________________________________________________________
+
+(2) A deed in the form of subsection (1) of this section shall have the same effect as a warranty deed as described in ORS 93.850, except that the covenant of freedom from encumbrances shall be limited to those encumbrances created or suffered by the grantor and the covenant of warranty shall be limited to read: “That the grantor warrants and will defend the title to the property against all persons who may lawfully claim the same by, through or under the grantor.”
+
+(3) If the grantor desires to exclude any encumbrances or other interests from the scope of the covenants of the grantor, such exclusions must be expressly set forth on the deed. [1973 c.194 §2; 1999 c.214 §2]
 
 ## Provenance & change history
 

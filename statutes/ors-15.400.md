@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -64,7 +64,7 @@ ORS 15.400 — Definitions for ORS 15.400 to 15.460. Chapter 15 (Choice of Laws)
 
 (7) “Public body” means a public body as defined in ORS 174.109, the Oregon Health and Science University, and the Oregon State Bar.
 
-(8) “State” means, unless the context requires otherwise, the United States, any state, territory, possession or other jurisdiction of the United States, any Indian tribe or other Native American, Hawaiian or Alaskan group recognized by federal law or formally acknowledged by a state of the United States, and any foreign country or territorial subdivision of such country that has its own system of laws. [Formerly 31.850] 
+(8) “State” means, unless the context requires otherwise, the United States, any state, territory, possession or other jurisdiction of the United States, any Indian tribe or other Native American, Hawaiian or Alaskan group recognized by federal law or formally acknowledged by a state of the United States, and any foreign country or territorial subdivision of such country that has its own system of laws. [Formerly 31.850]
 
 ## Provenance & change history
 

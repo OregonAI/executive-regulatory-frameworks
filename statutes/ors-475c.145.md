@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,15 +49,21 @@ ORS 475C.145 — Wholesale selling for medical purposes; rules. Chapter 475C (Ch
 
 ## Full text
 
-475C.145 Wholesale selling for medical purposes; rules.
+475C.145 Wholesale selling for medical purposes; rules. (1) To sell marijuana items at wholesale for medical purposes, a marijuana wholesaler that holds a license issued under ORS 475C.093 must register with the Oregon Liquor and Cannabis Commission under this section.
 
-(1) To sell marijuana items at wholesale for medical purposes, a marijuana wholesaler that holds a license issued under ORS 475C.093 must register with the Oregon Liquor and Cannabis Commission under this section.
+(2) The commission shall register a marijuana wholesaler for the purpose of selling marijuana items at wholesale for medical purposes if the marijuana wholesaler:
 
-(2) The commission shall register a marijuana wholesaler for the purpose of selling marijuana items at wholesale for medical purposes if the marijuana wholesaler: (a) Holds a license under ORS 475C.093; (b) Meets any qualifications adopted by the commission by rule; (c) Applies to the commission in a form and manner prescribed by the commission; and (d) Pays any fee adopted by the commission by rule.
+(a) Holds a license under ORS 475C.093;
+
+(b) Meets any qualifications adopted by the commission by rule;
+
+(c) Applies to the commission in a form and manner prescribed by the commission; and
+
+(d) Pays any fee adopted by the commission by rule.
 
 (3) A marijuana wholesaler registered under this section may sell medical grade cannabinoid products, cannabinoid concentrates and cannabinoid extracts at wholesale.
 
-(4) The commission shall adopt rules necessary to administer this section. The rules must provide that any fee adopted by the commission under subsection (2)(d) of this section be in an amount reasonably calculated to not exceed, together with other fees collected under ORS 475C.005 to 475C.525, the cost of administering ORS 475C.005 to 475C.525. [Formerly 475B.144] 
+(4) The commission shall adopt rules necessary to administer this section. The rules must provide that any fee adopted by the commission under subsection (2)(d) of this section be in an amount reasonably calculated to not exceed, together with other fees collected under ORS 475C.005 to 475C.525, the cost of administering ORS 475C.005 to 475C.525. [Formerly 475B.144]
 
 ## Provenance & change history
 

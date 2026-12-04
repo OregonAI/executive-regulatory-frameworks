@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 90.875 — Remedy for failure to give notice. Chapter 90 (Residential Landlo
 
 ## Full text
 
-90.875 Remedy for failure to give notice. If a seller fails to provide notice under ORS 90.870, a buyer, landlord or secured party without actual notice that suffers an ascertainable loss as a result of the failure may bring an individual action to recover actual damages or $200, whichever is greater. [2001 c.112 §4] Note: See first note under 90.860. 
+90.875 Remedy for failure to give notice. If a seller fails to provide notice under ORS 90.870, a buyer, landlord or secured party without actual notice that suffers an ascertainable loss as a result of the failure may bring an individual action to recover actual damages or $200, whichever is greater. [2001 c.112 §4]
+
+Note: See first note under 90.860.
 
 ## Provenance & change history
 

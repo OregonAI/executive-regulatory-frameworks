@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 9.380 — Changing attorneys and terminating attorney-client relationship. C
 
 ## Full text
 
-9.380 Changing attorneys and terminating attorney-client relationship.
+9.380 Changing attorneys and terminating attorney-client relationship. (1) The attorney in an action or proceeding may be changed, or the relationship of attorney and client terminated, as follows:
 
-(1) The attorney in an action or proceeding may be changed, or the relationship of attorney and client terminated, as follows: (a) Before judgment or final determination, upon the consent of the attorney filed with the clerk or entered in the appropriate record of the court; or (b) At any time, upon the order of the court, based on the application of the client or the attorney, for good and sufficient cause.
+(a) Before judgment or final determination, upon the consent of the attorney filed with the clerk or entered in the appropriate record of the court; or
 
-(2) The relationship of attorney and client may be terminated after the entry of a judgment or other final determination in an action or proceeding by the filing of a notice of termination of the relationship in the action or proceeding. The notice must be signed by the attorney and must state that all services required of the attorney under the agreement between the attorney and the client have been provided. [Amended by 1985 c.540 §24; 2003 c.576 §278; 2011 c.60 §1] 
+(b) At any time, upon the order of the court, based on the application of the client or the attorney, for good and sufficient cause.
+
+(2) The relationship of attorney and client may be terminated after the entry of a judgment or other final determination in an action or proceeding by the filing of a notice of termination of the relationship in the action or proceeding. The notice must be signed by the attorney and must state that all services required of the attorney under the agreement between the attorney and the client have been provided. [Amended by 1985 c.540 §24; 2003 c.576 §278; 2011 c.60 §1]
 
 ## Provenance & change history
 

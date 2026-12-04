@@ -23,7 +23,7 @@ enacted: 1953
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 98.640 — Owner’s duty to remove trees, logs, poles or piling deposited o
 
 ## Full text
 
-98.640 Owner’s duty to remove trees, logs, poles or piling deposited on state highways.
+98.640 Owner’s duty to remove trees, logs, poles or piling deposited on state highways. (1) No person shall place or deposit any trees, timber, logs, poles or piling upon the right of way of any state highway or upon any real property adjacent thereto which is owned by the state, by and through its Department of Transportation, except with permission of any duly authorized weighmaster, motor carrier enforcement officer or peace officer given in connection with the removal of portions of loads, which removal is pursuant to ORS 810.490.
 
-(1) No person shall place or deposit any trees, timber, logs, poles or piling upon the right of way of any state highway or upon any real property adjacent thereto which is owned by the state, by and through its Department of Transportation, except with permission of any duly authorized weighmaster, motor carrier enforcement officer or peace officer given in connection with the removal of portions of loads, which removal is pursuant to ORS 810.490.
-
-(2) Any trees, timber, logs, poles or piling so placed or deposited whether pursuant to said permission of a weighmaster, motor carrier enforcement officer or peace officer or accidentally or in violation of this section, or which have fallen, dropped or been blown upon said right of way or said adjacent property, shall be removed by the owner thereof within a period of not more than 30 days. [1953 c.312 §1; 1983 c.338 §884; 1993 c.741 §103] 
+(2) Any trees, timber, logs, poles or piling so placed or deposited whether pursuant to said permission of a weighmaster, motor carrier enforcement officer or peace officer or accidentally or in violation of this section, or which have fallen, dropped or been blown upon said right of way or said adjacent property, shall be removed by the owner thereof within a period of not more than 30 days. [1953 c.312 §1; 1983 c.338 §884; 1993 c.741 §103]
 
 ## Provenance & change history
 

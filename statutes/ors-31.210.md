@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 31.210 — When general damages allowed. Chapter 31 (Tort Actions), 2025 Edi
 
 ## Full text
 
-31.210 When general damages allowed.
+31.210 When general damages allowed. (1) In an action for damages on account of a defamatory statement published or broadcast in a printed or electronic newspaper, magazine or other periodical, or by radio, television or motion pictures, the plaintiff shall not recover general damages unless:
 
-(1) In an action for damages on account of a defamatory statement published or broadcast in a printed or electronic newspaper, magazine or other periodical, or by radio, television or motion pictures, the plaintiff shall not recover general damages unless: (a) A correction or retraction is demanded but not published as provided in ORS 31.215; or (b) The plaintiff proves by a preponderance of the evidence that the defendant actually intended to defame the plaintiff.
+(a) A correction or retraction is demanded but not published as provided in ORS 31.215; or
 
-(2) Where the plaintiff is entitled to recover general damages, the publication of a correction or retraction may be considered in mitigation of damages. [Formerly 30.160; 2025 c.393 §2] 
+(b) The plaintiff proves by a preponderance of the evidence that the defendant actually intended to defame the plaintiff.
+
+(2) Where the plaintiff is entitled to recover general damages, the publication of a correction or retraction may be considered in mitigation of damages. [Formerly 30.160; 2025 c.393 §2]
 
 ## Provenance & change history
 

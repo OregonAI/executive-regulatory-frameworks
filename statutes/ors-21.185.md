@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 21.185 — Child support cases exempt from certain filing fees. Chapter 21 (
 
 ## Full text
 
-21.185 Child support cases exempt from certain filing fees. The filing fees described in ORS 21.135, 21.145, 21.155 and 21.160 may not be charged to a district attorney or to the Division of Child Support of the Department of Justice for the filing of any proceeding related to the provision of child support services as described in ORS 25.080. [2011 c.595 §16a; 2025 c.99 §51] (Motion Fees) 
+21.185 Child support cases exempt from certain filing fees. The filing fees described in ORS 21.135, 21.145, 21.155 and 21.160 may not be charged to a district attorney or to the Division of Child Support of the Department of Justice for the filing of any proceeding related to the provision of child support services as described in ORS 25.080. [2011 c.595 §16a; 2025 c.99 §51]
+
+(Motion Fees)
 
 ## Provenance & change history
 

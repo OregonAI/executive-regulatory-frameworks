@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 70.020 — Office in state. Chapter 70 (Limited Partnerships), 2025 Edition.
 
 ## Full text
 
-70.020 Office in state. Each limited partnership shall continuously maintain in this state an office at which the records referred to in ORS 70.050 shall be kept. The records office may be but need not be a place of business of the limited partnership in this state and may not be a mail forwarding business, a virtual office or a commercial mail receiving agency, except that a commercial mail receiving agency may be a records office if the physical street address of the records office is the same as the physical street address of the commercial mail receiving agency. [1985 c.677 §5; 2017 c.705 §28; 2025 c.158 §5] 
+70.020 Office in state. Each limited partnership shall continuously maintain in this state an office at which the records referred to in ORS 70.050 shall be kept. The records office may be but need not be a place of business of the limited partnership in this state and may not be a mail forwarding business, a virtual office or a commercial mail receiving agency, except that a commercial mail receiving agency may be a records office if the physical street address of the records office is the same as the physical street address of the commercial mail receiving agency. [1985 c.677 §5; 2017 c.705 §28; 2025 c.158 §5]
 
 ## Provenance & change history
 

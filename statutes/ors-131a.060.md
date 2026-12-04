@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,13 @@ ORS 131A.060 — Seizure with court order. Chapter 131A (Civil Forfeiture), 2025
 
 ## Full text
 
-131A.060 Seizure with court order.
+131A.060 Seizure with court order. (1) Property may be seized by any police officer pursuant to an order of the court. Forfeiture counsel or a seizing agency may apply for an ex parte order directing seizure of specified property.
 
-(1) Property may be seized by any police officer pursuant to an order of the court. Forfeiture counsel or a seizing agency may apply for an ex parte order directing seizure of specified property.
-
-(2) An application for an order directing seizure under subsection
-
-(1) of this section may be made to any judge as defined in ORS 133.525. The application shall be supported by one or more affidavits setting forth facts and circumstances that support a finding that probable cause exists to believe that the described property is subject to forfeiture. The court shall issue the order upon a finding of probable cause to believe that the described property is subject to forfeiture. The order may be made as part of a search warrant.
+(2) An application for an order directing seizure under subsection (1) of this section may be made to any judge as defined in ORS 133.525. The application shall be supported by one or more affidavits setting forth facts and circumstances that support a finding that probable cause exists to believe that the described property is subject to forfeiture. The court shall issue the order upon a finding of probable cause to believe that the described property is subject to forfeiture. The order may be made as part of a search warrant.
 
 (3) An order issued under this section may specify the manner in which intangible property may be seized for forfeiture.
 
-(4) Except as provided in ORS 131A.080 (3), an order under this section shall direct any person having control or custody of the property, including money and other assets held in the form of an account in a financial institution, to deliver the property to the police officer. [2009 c.78 §9] 
+(4) Except as provided in ORS 131A.080 (3), an order under this section shall direct any person having control or custody of the property, including money and other assets held in the form of an account in a financial institution, to deliver the property to the police officer. [2009 c.78 §9]
 
 ## Provenance & change history
 

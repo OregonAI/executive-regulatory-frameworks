@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -134,7 +134,7 @@ ORS 468A.265 — Definitions. Chapter 468A (Chapter 468A), 2025 Edition.
 
 (12) “Regulated party” means a person responsible for complying with the low carbon fuel standards.
 
-(13) “Small deficit” means a net deficit balance at the end of a compliance period, after retirement of all credits held by a regulated party, that does not exceed a percentage set by the commission by rule of the total number of deficits that the regulated party generated for a compliance period and that may not be greater than 10 percent of the total number of deficits that the regulated party generated for a compliance period. [2017 c.750 §159] 
+(13) “Small deficit” means a net deficit balance at the end of a compliance period, after retirement of all credits held by a regulated party, that does not exceed a percentage set by the commission by rule of the total number of deficits that the regulated party generated for a compliance period and that may not be greater than 10 percent of the total number of deficits that the regulated party generated for a compliance period. [2017 c.750 §159]
 
 ## Provenance & change history
 

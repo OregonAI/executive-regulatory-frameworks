@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 285B.572 — Eligibility of project for revenue bond financing; rules; decis
 
 ## Full text
 
-285B.572 Eligibility of project for revenue bond financing; rules; decision to issue bonds.
+285B.572 Eligibility of project for revenue bond financing; rules; decision to issue bonds. (1) The Oregon Infrastructure Finance Authority shall determine eligibility of a water project for revenue bond financing under ORS 285B.560 to 285B.599 pursuant to rules adopted by the Oregon Business Development Department.
 
-(1) The Oregon Infrastructure Finance Authority shall determine eligibility of a water project for revenue bond financing under ORS 285B.560 to 285B.599 pursuant to rules adopted by the Oregon Business Development Department.
-
-(2) Upon determining that a water project is eligible for revenue bond financing, the authority shall forward a description of the project to the State Treasurer. The State Treasurer shall determine whether to issue revenue bonds. [Formerly 285.950; 2009 c.830 §123] 
+(2) Upon determining that a water project is eligible for revenue bond financing, the authority shall forward a description of the project to the State Treasurer. The State Treasurer shall determine whether to issue revenue bonds. [Formerly 285.950; 2009 c.830 §123]
 
 ## Provenance & change history
 

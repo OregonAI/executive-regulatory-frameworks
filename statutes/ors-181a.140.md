@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 181A.140 — Department responsible for criminal identification information.
 
 (3) Provide information to persons and agencies as provided in ORS 181A.230 and 181A.245; and
 
-(4) Undertake other projects as necessary or appropriate to the speedy collection and dissemination of information relating to crimes and criminals. [Formerly 181.066] 
+(4) Undertake other projects as necessary or appropriate to the speedy collection and dissemination of information relating to crimes and criminals. [Formerly 181.066]
 
 ## Provenance & change history
 

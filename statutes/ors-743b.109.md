@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 743B.109 — Short term health insurance policies; rules. Chapter 743B (Chap
 
 ## Full text
 
-743B.109 Short term health insurance policies; rules.
+743B.109 Short term health insurance policies; rules. (1) An insurer offering a short term health insurance policy in this state shall include in any policy document, application materials or advertisements related to the policy a notice informing an insured or prospective insured under the policy that:
 
-(1) An insurer offering a short term health insurance policy in this state shall include in any policy document, application materials or advertisements related to the policy a notice informing an insured or prospective insured under the policy that: (a) The policy is not subject to certain federal requirements for health insurance, including requirements in the Patient Protection and Affordable Care Act (P.L. 111-148) as amended by the Health Care and Education Reconciliation Act (P.L. 111-152); (b) The insured or prospective insured should carefully review the policy documents; and (c) If the policy expires or an insured loses coverage under the policy, the insured may have to wait until the next annual open enrollment period to enroll in another policy of health insurance.
+(a) The policy is not subject to certain federal requirements for health insurance, including requirements in the Patient Protection and Affordable Care Act (P.L. 111-148) as amended by the Health Care and Education Reconciliation Act (P.L. 111-152);
 
-(2) The Department of Consumer and Business Services may adopt rules to implement this section, including rules prescribing the form or manner of the notice described in subsection
+(b) The insured or prospective insured should carefully review the policy documents; and
 
-(1) of this section or any additional information that must be included in the notice. [2021 c.205 §2] Note: 743B.109 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743B or any series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(c) If the policy expires or an insured loses coverage under the policy, the insured may have to wait until the next annual open enrollment period to enroll in another policy of health insurance.
+
+(2) The Department of Consumer and Business Services may adopt rules to implement this section, including rules prescribing the form or manner of the notice described in subsection (1) of this section or any additional information that must be included in the notice. [2021 c.205 §2]
+
+Note: 743B.109 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743B or any series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

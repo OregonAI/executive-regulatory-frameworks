@@ -23,7 +23,7 @@ enacted: 1963
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -74,7 +74,7 @@ ORS 83.010 — Definitions for ORS 83.010 to 83.190. Chapter 83 (Retail Installm
 
 (12) “Services” means work, labor or services of any kind when purchased primarily for personal, family or household use and not for commercial or business use whether or not furnished in connection with the delivery, installation, servicing, repair or improvement of goods and includes repairs, alterations or improvements upon or in connection with real property, but does not include services for which the price charged is required by law to be determined or approved by or to be filed, subject to approval or disapproval, with the United States or any state, or any department, division, agency, officer or official of either as in the case of transportation services.
 
-(13) “Time balance” means the principal balance plus the service charge. [1963 c.489 §1] 
+(13) “Time balance” means the principal balance plus the service charge. [1963 c.489 §1]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,19 @@ ORS 86A.327 — Complaints; director’s power to investigate; confidentiality; 
 
 ## Full text
 
-86A.327 Complaints; director’s power to investigate; confidentiality; exceptions.
+86A.327 Complaints; director’s power to investigate; confidentiality; exceptions. (1) If the Director of the Department of Consumer and Business Services receives a complaint concerning a person that services a residential mortgage loan, the director:
 
-(1) If the Director of the Department of Consumer and Business Services receives a complaint concerning a person that services a residential mortgage loan, the director: (a) Shall notify the person of the complaint, provide a copy of the complaint in the notice and require the person to respond to the complaint and to the director within 30 days after the date of the notice; (b) May investigate the complaint and require the person to provide books, accounts, papers, records, files, correspondence, contracts and agreements, disclosures, documentation and other information, material or evidence necessary for the director’s investigation; and (c) May investigate the person and the person’s policies and practices with respect to servicing a residential mortgage loan and require the person to provide books, accounts, papers, records, files, documentation and other information, material or evidence necessary for the director’s investigation. (2)(a) Except as provided in paragraph (b) of this subsection, books, accounts, papers, records, files, correspondence, contracts and agreements, disclosures, documentation and other information, material or evidence the director receives or possesses as a consequence of an investigation under subsection
+(a) Shall notify the person of the complaint, provide a copy of the complaint in the notice and require the person to respond to the complaint and to the director within 30 days after the date of the notice;
 
-(1) of this section are confidential unless state or federal law or a court order permits or requires disclosure. (b) The director may share any item listed in paragraph (a) of this subsection with any state or federal agency.
+(b) May investigate the complaint and require the person to provide books, accounts, papers, records, files, correspondence, contracts and agreements, disclosures, documentation and other information, material or evidence necessary for the director’s investigation; and
 
-(3) The director may charge and collect from a person the director investigates under this section the costs the director incurs in conducting the investigation. [2017 c.636 §10] 
+(c) May investigate the person and the person’s policies and practices with respect to servicing a residential mortgage loan and require the person to provide books, accounts, papers, records, files, documentation and other information, material or evidence necessary for the director’s investigation.
+
+(2)(a) Except as provided in paragraph (b) of this subsection, books, accounts, papers, records, files, correspondence, contracts and agreements, disclosures, documentation and other information, material or evidence the director receives or possesses as a consequence of an investigation under subsection (1) of this section are confidential unless state or federal law or a court order permits or requires disclosure.
+
+(b) The director may share any item listed in paragraph (a) of this subsection with any state or federal agency.
+
+(3) The director may charge and collect from a person the director investigates under this section the costs the director incurs in conducting the investigation. [2017 c.636 §10]
 
 ## Provenance & change history
 

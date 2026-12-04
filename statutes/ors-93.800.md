@@ -23,7 +23,7 @@ enacted: 1969
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 93.800 — Matter not to be recorded when accompanying short form instrument
 
 ## Full text
 
-93.800 Matter not to be recorded when accompanying short form instrument; liability for nonrecording.
+93.800 Matter not to be recorded when accompanying short form instrument; liability for nonrecording. (1) A county clerk may not record matter accompanying a short form instrument presented for recording if the matter:
 
-(1) A county clerk may not record matter accompanying a short form instrument presented for recording if the matter: (a) Purports to be copied or reproduced from a master form instrument recorded and identified as required by ORS 93.780; (b) Is preceded by the words “do not record” or “not to be recorded”; and (c) Is separated from the short form instrument so that it will not appear on a photographic reproduction of any page containing a part of the short form instrument.
+(a) Purports to be copied or reproduced from a master form instrument recorded and identified as required by ORS 93.780;
 
-(2) Notwithstanding any law to the contrary, a county clerk is not liable for refusing to record matter the county clerk is prohibited by this section from recording. [1969 c.583 §4; 2012 c.6 §5] 
+(b) Is preceded by the words “do not record” or “not to be recorded”; and
+
+(c) Is separated from the short form instrument so that it will not appear on a photographic reproduction of any page containing a part of the short form instrument.
+
+(2) Notwithstanding any law to the contrary, a county clerk is not liable for refusing to record matter the county clerk is prohibited by this section from recording. [1969 c.583 §4; 2012 c.6 §5]
 
 ## Provenance & change history
 

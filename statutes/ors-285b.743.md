@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,11 +54,9 @@ ORS 285B.743 — Application for entrepreneurial development loan; eligibility; 
 
 ## Full text
 
-285B.743 Application for entrepreneurial development loan; eligibility; rules.
+285B.743 Application for entrepreneurial development loan; eligibility; rules. (1) Any individual or business firm may file with the Oregon Business Development Department an application to borrow money from the Oregon Entrepreneurial Development Loan Fund as provided in ORS 285B.740 to 285B.758. The application shall be filed in such a manner and contain or be accompanied by such information as the department may require.
 
-(1) Any individual or business firm may file with the Oregon Business Development Department an application to borrow money from the Oregon Entrepreneurial Development Loan Fund as provided in ORS 285B.740 to 285B.758. The application shall be filed in such a manner and contain or be accompanied by such information as the department may require.
-
-(2) Upon receipt of an application under this section, the department shall determine whether the applicant is eligible to receive a loan under ORS 285B.740 to 285B.758. The department may adopt rules for processing applications from applicants that are not eligible to receive a loan under this section. [1991 c.688 §7; 2001 c.684 §21; 2007 c.804 §37; 2009 c.830 §131] 
+(2) Upon receipt of an application under this section, the department shall determine whether the applicant is eligible to receive a loan under ORS 285B.740 to 285B.758. The department may adopt rules for processing applications from applicants that are not eligible to receive a loan under this section. [1991 c.688 §7; 2001 c.684 §21; 2007 c.804 §37; 2009 c.830 §131]
 
 ## Provenance & change history
 

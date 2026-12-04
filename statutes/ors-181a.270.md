@@ -23,7 +23,7 @@ enacted: 2016
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 181A.270 — Duties of state criminal justice agencies. Chapter 181A (State 
 
 ## Full text
 
-181A.270 Duties of state criminal justice agencies.
+181A.270 Duties of state criminal justice agencies. (1) State criminal justice agencies, as part of their agency request budget and information resource management plans, shall address the goals of the Criminal Justice Information Standards program with particular attention to:
 
-(1) State criminal justice agencies, as part of their agency request budget and information resource management plans, shall address the goals of the Criminal Justice Information Standards program with particular attention to: (a) Data access, availability and information sharing among criminal justice agencies; and (b) The plan developed under ORS 181A.265.
+(a) Data access, availability and information sharing among criminal justice agencies; and
+
+(b) The plan developed under ORS 181A.265.
 
 (2) Information resource management plans must be based on industry standards for open systems to the greatest extent possible.
 
-(3) A state criminal justice agency shall submit a copy of its information resource management plan to the Criminal Justice Information Standards Advisory Board. [Formerly 181.720; 2016 c.117 §41] 
+(3) A state criminal justice agency shall submit a copy of its information resource management plan to the Criminal Justice Information Standards Advisory Board. [Formerly 181.720; 2016 c.117 §41]
 
 ## Provenance & change history
 

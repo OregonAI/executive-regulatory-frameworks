@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 459A.248 — Liability. Chapter 459A (Chapter 459A), 2025 Edition.
 
 ## Full text
 
-459A.248 Liability. An authorized collector, covered manufacturer, drug take-back organization, drug take-back program and program operator may not be held criminally or civilly liable for any function, duty or power performed for the purpose of complying with ORS 459A.200 to 459A.266, unless the function, duty or power was performed with gross negligence or willful and wanton misconduct. [2019 c.659 §17] Note: See note under 459A.200. 
+459A.248 Liability. An authorized collector, covered manufacturer, drug take-back organization, drug take-back program and program operator may not be held criminally or civilly liable for any function, duty or power performed for the purpose of complying with ORS 459A.200 to 459A.266, unless the function, duty or power was performed with gross negligence or willful and wanton misconduct. [2019 c.659 §17]
+
+Note: See note under 459A.200.
 
 ## Provenance & change history
 

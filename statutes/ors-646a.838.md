@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 646A.838 — Rules. Chapter 646A (Chapter 646A), 2025 Edition.
 
 ## Full text
 
-646A.838 Rules. The Department of Consumer and Business Services shall adopt rules to carry out the provisions of ORS 646A.820 to 646A.838. [Formerly 646A.590] 
+646A.838 Rules. The Department of Consumer and Business Services shall adopt rules to carry out the provisions of ORS 646A.820 to 646A.838. [Formerly 646A.590]
 
 ## Provenance & change history
 

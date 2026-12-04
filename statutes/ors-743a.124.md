@@ -23,7 +23,7 @@ enacted: 2014
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,23 +48,35 @@ ORS 743A.124 — Colorectal cancer screenings and laboratory tests. Chapter 743A
 
 ## Full text
 
-743A.124 Colorectal cancer screenings and laboratory tests.
+743A.124 Colorectal cancer screenings and laboratory tests. (1) A health benefit plan, as defined in ORS 743B.005, shall provide coverage for all colorectal cancer screening examinations and laboratory tests assigned either a grade of A or a grade of B by the United States Preventive Services Task Force.
 
-(1) A health benefit plan, as defined in ORS 743B.005, shall provide coverage for all colorectal cancer screening examinations and laboratory tests assigned either a grade of A or a grade of B by the United States Preventive Services Task Force.
+(2) If an insured is 50 years of age or older, an insurer may not impose cost sharing on the coverage required by subsection (1) of this section and the coverage shall include, at a minimum:
 
-(2) If an insured is 50 years of age or older, an insurer may not impose cost sharing on the coverage required by subsection
+(a)(A) Fecal occult blood tests;
 
-(1) of this section and the coverage shall include, at a minimum: (a)(A) Fecal occult blood tests; (B) Colonoscopies, including the removal of polyps during a screening procedure; or (C) Double contrast barium enemas; and (b) A colonoscopy, including the removal of polyps during the procedure, if the insured has a positive result on any fecal test assigned either a grade of A or a grade of B by the United States Preventive Services Task Force.
+(B) Colonoscopies, including the removal of polyps during a screening procedure; or
 
-(3) If an insured is at high risk for colorectal cancer, the coverage required by subsection
+(C) Double contrast barium enemas; and
 
-(1) of this section shall include colorectal cancer screening examinations and laboratory tests as recommended by the treating physician.
+(b) A colonoscopy, including the removal of polyps during the procedure, if the insured has a positive result on any fecal test assigned either a grade of A or a grade of B by the United States Preventive Services Task Force.
 
-(4) For the purposes of subsection
+(3) If an insured is at high risk for colorectal cancer, the coverage required by subsection (1) of this section shall include colorectal cancer screening examinations and laboratory tests as recommended by the treating physician.
 
-(3) of this section, an individual is at high risk for colorectal cancer if the individual has: (a) A family medical history of colorectal cancer; (b) A prior occurrence of cancer or precursor neoplastic polyps; (c) A prior occurrence of a chronic digestive disease condition such as inflammatory bowel disease, Crohn’s disease or ulcerative colitis; or (d) Other predisposing factors.
+(4) For the purposes of subsection (3) of this section, an individual is at high risk for colorectal cancer if the individual has:
 
-(5) Subsection (2)(b) of this section does not apply to a high deductible health plan described in 26 U.S.C. 223. [Formerly 743.799; 2014 c.9 §1; 2015 c.206 §1] Note: See 743A.001. Note: 743A.124 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743A or any series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(a) A family medical history of colorectal cancer;
+
+(b) A prior occurrence of cancer or precursor neoplastic polyps;
+
+(c) A prior occurrence of a chronic digestive disease condition such as inflammatory bowel disease, Crohn’s disease or ulcerative colitis; or
+
+(d) Other predisposing factors.
+
+(5) Subsection (2)(b) of this section does not apply to a high deductible health plan described in 26 U.S.C. 223. [Formerly 743.799; 2014 c.9 §1; 2015 c.206 §1]
+
+Note: See 743A.001.
+
+Note: 743A.124 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743A or any series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 60.411 — Insurance. Chapter 60 (Private Corporations), 2025 Edition.
 
 ## Full text
 
-60.411 Insurance. A corporation may purchase and maintain insurance on behalf of an individual against liability asserted against or incurred by the individual who is or was a director, officer, employee or agent of the corporation or who, while a director, officer, employee or agent of the corporation, is or was serving at the request of the corporation as a director, officer, partner, trustee, employee or agent of another foreign or domestic corporation, partnership, joint venture, trust, employee benefit plan or other enterprise. The corporation may purchase and maintain the insurance even if the corporation has no power to indemnify the individual against the same liability under ORS 60.391 or 60.394. [1987 c.52 §101] 
+60.411 Insurance. A corporation may purchase and maintain insurance on behalf of an individual against liability asserted against or incurred by the individual who is or was a director, officer, employee or agent of the corporation or who, while a director, officer, employee or agent of the corporation, is or was serving at the request of the corporation as a director, officer, partner, trustee, employee or agent of another foreign or domestic corporation, partnership, joint venture, trust, employee benefit plan or other enterprise. The corporation may purchase and maintain the insurance even if the corporation has no power to indemnify the individual against the same liability under ORS 60.391 or 60.394. [1987 c.52 §101]
 
 ## Provenance & change history
 

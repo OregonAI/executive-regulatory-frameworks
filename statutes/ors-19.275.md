@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 19.275 — Continuing jurisdiction of trial court in certain domestic relati
 
 ## Full text
 
-19.275 Continuing jurisdiction of trial court in certain domestic relations cases.
-
-(1) Any motion that requires a showing of a change of circumstances before the court may modify a judgment, including a motion to reconsider the spousal or child support provisions of a judgment pursuant to ORS 107.135, may be filed with the trial court while an appeal from the judgment is pending before an appellate court. The filing of a motion under this subsection does not affect the right of the appellant to pursue the appeal of the judgment.
+19.275 Continuing jurisdiction of trial court in certain domestic relations cases. (1) Any motion that requires a showing of a change of circumstances before the court may modify a judgment, including a motion to reconsider the spousal or child support provisions of a judgment pursuant to ORS 107.135, may be filed with the trial court while an appeal from the judgment is pending before an appellate court. The filing of a motion under this subsection does not affect the right of the appellant to pursue the appeal of the judgment.
 
 (2) The trial court in its discretion may proceed to hear and decide a motion under this section or may hold the motion in abeyance pending disposition of the appeal.
 

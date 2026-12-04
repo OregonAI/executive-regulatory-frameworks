@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 33.862 — Information that may be requested at hearing. Chapter 33 (Special
 
 (4) If the payee has minor children, whether the payee is currently obligated to pay child support under any child support order, whether the payee is current or in arrears under any child support order and the names, addresses and telephone numbers of any persons or agencies receiving child support from the payee under the order.
 
-(5) Whether the payee depends on the structured settlement payments that the payee proposes to transfer for the payee’s necessary living expenses or required medical care and treatment. [2013 c.736 §5] 
+(5) Whether the payee depends on the structured settlement payments that the payee proposes to transfer for the payee’s necessary living expenses or required medical care and treatment. [2013 c.736 §5]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,15 +53,17 @@ ORS 431A.178 — Civil penalty for violation of ORS 431A.175, other law, rule or
 
 ## Full text
 
-431A.178 Civil penalty for violation of ORS 431A.175, other law, rule or regulation governing tobacco products or inhalant delivery systems.
+431A.178 Civil penalty for violation of ORS 431A.175, other law, rule or regulation governing tobacco products or inhalant delivery systems. (1) The Oregon Health Authority may impose a civil penalty against a person that engages in the wholesale or retail sale of tobacco products or inhalant delivery systems, as those terms are defined in ORS 431A.175, if the person violates:
 
-(1) The Oregon Health Authority may impose a civil penalty against a person that engages in the wholesale or retail sale of tobacco products or inhalant delivery systems, as those terms are defined in ORS 431A.175, if the person violates: (a) ORS 431A.175 or a rule adopted under ORS 431A.175; or (b) A state law or rule or federal law or regulation that governs the wholesale or retail sale of tobacco products or inhalant delivery systems for purposes related to public health and safety.
+(a) ORS 431A.175 or a rule adopted under ORS 431A.175; or
+
+(b) A state law or rule or federal law or regulation that governs the wholesale or retail sale of tobacco products or inhalant delivery systems for purposes related to public health and safety.
 
 (2) A civil penalty imposed under this section may not be more than $5,000 per violation.
 
 (3) Amounts collected under this section shall be deposited in the General Fund.
 
-(4) If a civil penalty is imposed under this section, a civil penalty may not be imposed for the commission of the same act under ORS 431A.216 or 431A.218. [Formerly 431.845; 2021 c.586 §15] 
+(4) If a civil penalty is imposed under this section, a civil penalty may not be imposed for the commission of the same act under ORS 431A.216 or 431A.218. [Formerly 431.845; 2021 c.586 §15]
 
 ## Provenance & change history
 

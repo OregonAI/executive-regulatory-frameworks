@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 44.530 — Application of ORS 44.520. Chapter 44 (Witnesses), 2025 Edition.
 
 ## Full text
 
-44.530 Application of ORS 44.520.
-
-(1) ORS 44.520 applies regardless of whether a person has disclosed elsewhere any of the information or source thereof, or any of the related information.
+44.530 Application of ORS 44.520. (1) ORS 44.520 applies regardless of whether a person has disclosed elsewhere any of the information or source thereof, or any of the related information.
 
 (2) ORS 44.520 continues to apply in relation to any of the information, or source thereof, or any related information, even in the event of subsequent termination of a person’s connection with, employment by or engagement in any medium of communication to the public.
 
-(3) The provisions of ORS 44.520
-
-(1) do not apply with respect to the content or source of allegedly defamatory information, in civil action for defamation wherein the defendant asserts a defense based on the content or source of such information. [1973 c.22 §§4,5; 1979 c.820 §2] 
+(3) The provisions of ORS 44.520 (1) do not apply with respect to the content or source of allegedly defamatory information, in civil action for defamation wherein the defendant asserts a defense based on the content or source of such information. [1973 c.22 §§4,5; 1979 c.820 §2]
 
 ## Provenance & change history
 

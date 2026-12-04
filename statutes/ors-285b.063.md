@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 285B.063 — Annual adjustment of maximum contract amounts. Chapter 285B (Ch
 
 ## Full text
 
-285B.063 Annual adjustment of maximum contract amounts.
+285B.063 Annual adjustment of maximum contract amounts. (1) Beginning with the 2023 calendar year, the Oregon Business Development Department shall annually adjust the maximum contract amounts specified in ORS 285B.059 (1)(e) and 285B.062 by multiplying each amount by the percentage change in the monthly averaged Consumer Price Index for All Urban Consumers, West Region (All Items), as published by the Bureau of Labor Statistics of the United States Department of Labor, for the 12 consecutive months ending on the immediately preceding December 31 compared to the monthly averaged Consumer Price Index for All Urban Consumers, West Region (All Items), for the 12 consecutive months ending on December 31, 2021.
 
-(1) Beginning with the 2023 calendar year, the Oregon Business Development Department shall annually adjust the maximum contract amounts specified in ORS 285B.059 (1)(e) and 285B.062 by multiplying each amount by the percentage change in the monthly averaged Consumer Price Index for All Urban Consumers, West Region (All Items), as published by the Bureau of Labor Statistics of the United States Department of Labor, for the 12 consecutive months ending on the immediately preceding December 31 compared to the monthly averaged Consumer Price Index for All Urban Consumers, West Region (All Items), for the 12 consecutive months ending on December 31, 2021.
-
-(2) Notwithstanding subsection
-
-(1) of this section, the adjusted maximum contract amounts specified in ORS 285B.059 (1)(e) and 285B.062 may not be less than $2 million. [2021 c.19 §5] 
+(2) Notwithstanding subsection (1) of this section, the adjusted maximum contract amounts specified in ORS 285B.059 (1)(e) and 285B.062 may not be less than $2 million. [2021 c.19 §5]
 
 ## Provenance & change history
 

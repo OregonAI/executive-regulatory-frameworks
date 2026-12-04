@@ -23,7 +23,7 @@ enacted: 2008
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,11 @@ ORS 646A.720 — Prohibited acts of foreclosure consultant. Chapter 646A (Chapte
 
 646A.720 Prohibited acts of foreclosure consultant. A foreclosure consultant may not:
 
-(1) Claim, demand, charge, collect or receive any compensation from a homeowner unless the foreclosure consultant has performed in good faith under the contract: (a) Each service the foreclosure consultant contracted to perform for the homeowner; or (b) Each service to be compensated, prior to the homeowner canceling or breaching the contract.
+(1) Claim, demand, charge, collect or receive any compensation from a homeowner unless the foreclosure consultant has performed in good faith under the contract:
+
+(a) Each service the foreclosure consultant contracted to perform for the homeowner; or
+
+(b) Each service to be compensated, prior to the homeowner canceling or breaching the contract.
 
 (2) Claim, demand, charge, collect or receive interest or other compensation that exceeds nine percent per year on any services performed, any loan by the foreclosure consultant to the homeowner or any moneys paid or advanced to the homeowner under the foreclosure consulting contract.
 
@@ -68,7 +72,15 @@ ORS 646A.720 — Prohibited acts of foreclosure consultant. Chapter 646A (Chapte
 
 (9) Induce or attempt to induce any homeowner to enter into a foreclosure consulting contract that does not comply in all respects with ORS 646A.702 to 646A.720.
 
-(10) Directly or by implication make a statement or engage in conduct that is false, deceptive, misleading or likely to cause confusion or misunderstanding regarding a: (a) Foreclosure consultant service; (b) Foreclosure consulting contract; or (c) Residence in foreclosure or default. [2008 c.19 §6] (Equity Conveyances) 
+(10) Directly or by implication make a statement or engage in conduct that is false, deceptive, misleading or likely to cause confusion or misunderstanding regarding a:
+
+(a) Foreclosure consultant service;
+
+(b) Foreclosure consulting contract; or
+
+(c) Residence in foreclosure or default. [2008 c.19 §6]
+
+(Equity Conveyances)
 
 ## Provenance & change history
 

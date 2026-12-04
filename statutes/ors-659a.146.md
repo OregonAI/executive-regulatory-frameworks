@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -57,7 +57,7 @@ ORS 659A.146 — Reasonable accommodation. Chapter 659A (Chapter 659A), 2025 Edi
 
 (3) Assistance with manual labor; or
 
-(4) Modification of work schedules or job assignments. [2019 c.139 §2] 
+(4) Modification of work schedules or job assignments. [2019 c.139 §2]
 
 ## Provenance & change history
 

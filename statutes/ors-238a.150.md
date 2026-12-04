@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,9 @@ ORS 238A.150 — Retirement credit for service in uniformed services; rules. Cha
 
 ## Full text
 
-238A.150 Retirement credit for service in uniformed services; rules.
+238A.150 Retirement credit for service in uniformed services; rules. (1) Notwithstanding any other provision of ORS 238A.100 to 238A.250, an eligible employee who leaves a qualifying position for the purpose of performing service in the uniformed services, and who subsequently returns to employment with a participating public employer with reemployment rights under federal law, is entitled to accrue retirement credit, credit toward the probationary period required by ORS 238A.100 and credit toward the vesting requirements of ORS 238A.115 under rules adopted by the Public Employees Retirement Board pursuant to subsection (2) of this section.
 
-(1) Notwithstanding any other provision of ORS 238A.100 to 238A.250, an eligible employee who leaves a qualifying position for the purpose of performing service in the uniformed services, and who subsequently returns to employment with a participating public employer with reemployment rights under federal law, is entitled to accrue retirement credit, credit toward the probationary period required by ORS 238A.100 and credit toward the vesting requirements of ORS 238A.115 under rules adopted by the Public Employees Retirement Board pursuant to subsection
-
-(2) of this section.
-
-(2) The board shall adopt rules establishing benefits and service credit for any period of service in the uniformed services by an employee described in subsection
-
-(1) of this section. For the purpose of adopting rules under this subsection, the board shall consider and take into account all federal law relating to benefits and service credit for any period of service in the uniformed services, including 26 U.S.C. 414(u), as in effect on December 31, 2023. Benefits and service credit under rules adopted by the board pursuant to this subsection may not exceed benefits and service credit required under federal law for periods of service in the uniformed services. [2003 c.733 §13; 2009 c.5 §3; 2009 c.909 §3; 2010 c.82 §3; 2011 c.7 §3; 2012 c.31 §3; 2013 c.377 §3; 2014 c.52 §3; 2015 c.442 §3; 2016 c.33 §4; 2017 c.527 §4; 2018 c.101 §4; 2019 c.319 §4; 2021 c.456 §5; 2022 c.83 §5; 2023 c.171 §5; 2024 c.75 §5] 
+(2) The board shall adopt rules establishing benefits and service credit for any period of service in the uniformed services by an employee described in subsection (1) of this section. For the purpose of adopting rules under this subsection, the board shall consider and take into account all federal law relating to benefits and service credit for any period of service in the uniformed services, including 26 U.S.C. 414(u), as in effect on December 31, 2023. Benefits and service credit under rules adopted by the board pursuant to this subsection may not exceed benefits and service credit required under federal law for periods of service in the uniformed services. [2003 c.733 §13; 2009 c.5 §3; 2009 c.909 §3; 2010 c.82 §3; 2011 c.7 §3; 2012 c.31 §3; 2013 c.377 §3; 2014 c.52 §3; 2015 c.442 §3; 2016 c.33 §4; 2017 c.527 §4; 2018 c.101 §4; 2019 c.319 §4; 2021 c.456 §5; 2022 c.83 §5; 2023 c.171 §5; 2024 c.75 §5]
 
 ## Provenance & change history
 

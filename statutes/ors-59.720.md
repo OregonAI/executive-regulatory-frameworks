@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 59.720 — Application of ORS 59.710 to 59.830 to real estate contracts and 
 
 ## Full text
 
-59.720 Application of ORS 59.710 to 59.830 to real estate contracts and brokers. The provisions of ORS 59.710 to 59.830 shall not apply to any contract, agreement, sale, purchase, lease, conveyance or mortgage pertaining to real estate situated in this state, nor to the business of real estate brokers or principal real estate brokers, as defined in ORS 696.010, in so far as such business pertains to real estate located in this state. [Amended by 2001 c.300 §53] 
+59.720 Application of ORS 59.710 to 59.830 to real estate contracts and brokers. The provisions of ORS 59.710 to 59.830 shall not apply to any contract, agreement, sale, purchase, lease, conveyance or mortgage pertaining to real estate situated in this state, nor to the business of real estate brokers or principal real estate brokers, as defined in ORS 696.010, in so far as such business pertains to real estate located in this state. [Amended by 2001 c.300 §53]
 
 ## Provenance & change history
 

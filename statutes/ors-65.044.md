@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 65.044 — Incorporators. Chapter 65 (Nonprofit Corporations), 2025 Edition.
 
 ## Full text
 
-65.044 Incorporators. One or more individuals 18 years of age or older, a domestic or foreign corporation, a partnership or an association may act as incorporators of a corporation by delivering articles of incorporation to the Secretary of State for filing. [1989 c.1010 §20] 
+65.044 Incorporators. One or more individuals 18 years of age or older, a domestic or foreign corporation, a partnership or an association may act as incorporators of a corporation by delivering articles of incorporation to the Secretary of State for filing. [1989 c.1010 §20]
 
 ## Provenance & change history
 

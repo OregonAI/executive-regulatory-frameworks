@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,11 +51,23 @@ ORS 181A.440 — Training in vehicle pursuit, mental illness and airway and circ
 
 ## Full text
 
-181A.440 Training in vehicle pursuit, mental illness and airway and circulatory systems; certification in cardiopulmonary resuscitation.
+181A.440 Training in vehicle pursuit, mental illness and airway and circulatory systems; certification in cardiopulmonary resuscitation. (1) The Department of Public Safety Standards and Training shall include in the minimum training required for basic certification as a police officer under ORS 181A.490:
 
-(1) The Department of Public Safety Standards and Training shall include in the minimum training required for basic certification as a police officer under ORS 181A.490: (a) The law, theory, policies and practices related to vehicle pursuit driving and, as facilities and funding permit, vehicle pursuit training exercises. (b) At least 24 hours of training in the recognition of mental illnesses utilizing a crisis intervention training model, at least one hour of which must include training on the appropriate use of the medical health database described in ORS 181A.285. (c) At least three hours of training in airway and circulatory anatomy and physiology. (d) Certification in adult and child cardiopulmonary resuscitation.
+(a) The law, theory, policies and practices related to vehicle pursuit driving and, as facilities and funding permit, vehicle pursuit training exercises.
 
-(2) The department shall ensure that all police officers certified by the department: (a) Receive at least two hours of training in airway and circulatory anatomy and physiology in each maintenance training period; and (b) Maintain a certification in adult and child cardiopulmonary resuscitation. [Formerly 181.641; 2021 c.294 §1] Note: 181A.440 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 181A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(b) At least 24 hours of training in the recognition of mental illnesses utilizing a crisis intervention training model, at least one hour of which must include training on the appropriate use of the medical health database described in ORS 181A.285.
+
+(c) At least three hours of training in airway and circulatory anatomy and physiology.
+
+(d) Certification in adult and child cardiopulmonary resuscitation.
+
+(2) The department shall ensure that all police officers certified by the department:
+
+(a) Receive at least two hours of training in airway and circulatory anatomy and physiology in each maintenance training period; and
+
+(b) Maintain a certification in adult and child cardiopulmonary resuscitation. [Formerly 181.641; 2021 c.294 §1]
+
+Note: 181A.440 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 181A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

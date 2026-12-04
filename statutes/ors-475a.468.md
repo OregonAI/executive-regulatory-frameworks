@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,11 +49,9 @@ ORS 475A.468 — Requirement that psilocybin products comply with minimum standa
 
 ## Full text
 
-475A.468 Requirement that psilocybin products comply with minimum standards.
+475A.468 Requirement that psilocybin products comply with minimum standards. (1) A psilocybin product may not be sold or offered for sale within this state unless the psilocybin product complies with the minimum standards prescribed by the statutory laws of this state.
 
-(1) A psilocybin product may not be sold or offered for sale within this state unless the psilocybin product complies with the minimum standards prescribed by the statutory laws of this state.
-
-(2) The Oregon Health Authority may prohibit the sale of a psilocybin product by a psilocybin service center operator for a reasonable period of time for the purpose of determining whether the psilocybin product complies with the minimum standards prescribed by the statutory laws of this state. [2021 c.1 §61] 
+(2) The Oregon Health Authority may prohibit the sale of a psilocybin product by a psilocybin service center operator for a reasonable period of time for the purpose of determining whether the psilocybin product complies with the minimum standards prescribed by the statutory laws of this state. [2021 c.1 §61]
 
 ## Provenance & change history
 

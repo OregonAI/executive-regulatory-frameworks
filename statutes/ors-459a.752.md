@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 459A.752 — Inspection authority. Chapter 459A (Chapter 459A), 2025 Edition
 
 ## Full text
 
-459A.752 Inspection authority. In addition to the authority granted under ORS 459.992, inspectors and investigators employed by the Oregon Liquor and Cannabis Commission have authority to inspect any space occupied by a dealer for compliance with ORS 459A.738. [Formerly 459A.742] 
+459A.752 Inspection authority. In addition to the authority granted under ORS 459.992, inspectors and investigators employed by the Oregon Liquor and Cannabis Commission have authority to inspect any space occupied by a dealer for compliance with ORS 459A.738. [Formerly 459A.742]
 
 ## Provenance & change history
 

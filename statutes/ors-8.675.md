@@ -23,7 +23,7 @@ enacted: 1959
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 8.675 — Priority given to administration of laws relating to public assist
 
 ## Full text
 
-8.675 Priority given to administration of laws relating to public assistance and enforcement of support. In the performance of official duties, unless otherwise specifically required by law and except for criminal and juvenile proceedings, the district attorney shall give priority to the performance of those duties involving the administration of the laws relating to public assistance and reciprocal enforcement of support. [1959 c.539 §5] 
+8.675 Priority given to administration of laws relating to public assistance and enforcement of support. In the performance of official duties, unless otherwise specifically required by law and except for criminal and juvenile proceedings, the district attorney shall give priority to the performance of those duties involving the administration of the laws relating to public assistance and reciprocal enforcement of support. [1959 c.539 §5]
 
 ## Provenance & change history
 

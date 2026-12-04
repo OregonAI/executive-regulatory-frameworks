@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 54.010 — Trial jury defined. Chapter 54 (Juries), 2025 Edition.
 
 ## Full text
 
-54.010 Trial jury defined. A trial jury is a body of persons, six in number in the justice courts, sworn to try and determine a question of fact and drawn according to the mode provided for in this chapter. 
+54.010 Trial jury defined. A trial jury is a body of persons, six in number in the justice courts, sworn to try and determine a question of fact and drawn according to the mode provided for in this chapter.
 
 ## Provenance & change history
 

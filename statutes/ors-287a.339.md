@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 287A.339 — Termination payment of conduit borrower. Chapter 287A (Chapter 
 
 ## Full text
 
-287A.339 Termination payment of conduit borrower. When a public body is authorized by law to issue bonds, the public body may lend moneys derived from an issuance and sale of bonds to a conduit borrower of proceeds from outstanding, previously issued conduit revenue bonds for the purpose of paying a termination payment required to be paid by the borrower under an agreement for exchange of interest rates entered into by the borrower in relation to the outstanding conduit revenue bonds. [2009 c.538 §6] Note: 287A.339 was added to and made a part of ORS chapter 287A by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+287A.339 Termination payment of conduit borrower. When a public body is authorized by law to issue bonds, the public body may lend moneys derived from an issuance and sale of bonds to a conduit borrower of proceeds from outstanding, previously issued conduit revenue bonds for the purpose of paying a termination payment required to be paid by the borrower under an agreement for exchange of interest rates entered into by the borrower in relation to the outstanding conduit revenue bonds. [2009 c.538 §6]
+
+Note: 287A.339 was added to and made a part of ORS chapter 287A by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

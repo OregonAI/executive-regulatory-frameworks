@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 475A.710 — Oregon Psilocybin Account. Chapter 475A (Chapter 475A), 2025 Ed
 
 ## Full text
 
-475A.710 Oregon Psilocybin Account.
+475A.710 Oregon Psilocybin Account. (1) There is established the Oregon Psilocybin Account, separate and distinct from the General Fund.
 
-(1) There is established the Oregon Psilocybin Account, separate and distinct from the General Fund.
+(2) The account shall consist of moneys transferred to the account under ORS 475A.714.
 
-(2) The account shall consist of moneys transferred to the account under ORS 475A.714. (3)(a) The Department of Revenue shall certify quarterly the amount of moneys available in the Oregon Psilocybin Account. (b) The department shall transfer quarterly the moneys in the Oregon Psilocybin Account to the Psilocybin Control and Regulation Fund. [2021 c.1 §126] 
+(3)(a) The Department of Revenue shall certify quarterly the amount of moneys available in the Oregon Psilocybin Account.
+
+(b) The department shall transfer quarterly the moneys in the Oregon Psilocybin Account to the Psilocybin Control and Regulation Fund. [2021 c.1 §126]
 
 ## Provenance & change history
 

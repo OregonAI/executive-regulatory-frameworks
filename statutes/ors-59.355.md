@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 59.355 — Corporations subject to other laws. Chapter 59 (Securities Regula
 
 (1) Does not repeal any law regulating the organization of corporations in this state or the admission of any foreign corporation.
 
-(2) Is additional to any provisions regulating the organization of a corporation under the laws of this state or the admission of a foreign corporation to do business in this state. [1967 c.537 §32] 
+(2) Is additional to any provisions regulating the organization of a corporation under the laws of this state or the admission of a foreign corporation to do business in this state. [1967 c.537 §32]
 
 ## Provenance & change history
 

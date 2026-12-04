@@ -23,7 +23,7 @@ enacted: 1979
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 24.105 — Definition for ORS 24.105 to 24.125, 24.135 and 24.155 to 24.175.
 
 (1) Any judgment, decree or order of a court of the United States or of any other court which is entitled to full faith and credit in this state; and
 
-(2) Any judgment, decree or order of a tribal court of a federally recognized Indian tribe, except when another Oregon statute provides a different process to enforce a tribal judgment, decree or order, or as provided in ORS 426.180. [1979 c.577 §1; 2021 c.326 §1] 
+(2) Any judgment, decree or order of a tribal court of a federally recognized Indian tribe, except when another Oregon statute provides a different process to enforce a tribal judgment, decree or order, or as provided in ORS 426.180. [1979 c.577 §1; 2021 c.326 §1]
 
 ## Provenance & change history
 

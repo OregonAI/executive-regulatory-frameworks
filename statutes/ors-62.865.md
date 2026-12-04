@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 62.865 — Effect of repeal of prior statutes. Chapter 62 (Cooperatives), 20
 
 ## Full text
 
-62.865 Effect of repeal of prior statutes. The repeal (by section 76, chapter 716, Oregon Laws 1957) of the sections compiled in the 1953 part for ORS chapter 62 does not affect any right accrued or established, or any liability or penalty incurred, under the provisions of those sections prior to their repeal. [1957 c.716 §75] 
+62.865 Effect of repeal of prior statutes. The repeal (by section 76, chapter 716, Oregon Laws 1957) of the sections compiled in the 1953 part for ORS chapter 62 does not affect any right accrued or established, or any liability or penalty incurred, under the provisions of those sections prior to their repeal. [1957 c.716 §75]
 
 ## Provenance & change history
 

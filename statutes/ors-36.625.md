@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,15 @@ ORS 36.625 — Petition to compel or stay arbitration. Chapter 36 (Mediation and
 
 ## Full text
 
-36.625 Petition to compel or stay arbitration.
+36.625 Petition to compel or stay arbitration. (1) On petition of a person showing an agreement to arbitrate and alleging another person’s refusal to arbitrate pursuant to the agreement:
 
-(1) On petition of a person showing an agreement to arbitrate and alleging another person’s refusal to arbitrate pursuant to the agreement: (a) If the refusing party does not appear or does not oppose the petition, the court shall order the parties to arbitrate; and (b) If the refusing party opposes the petition, the court shall proceed summarily to decide the issue as provided in subsection
+(a) If the refusing party does not appear or does not oppose the petition, the court shall order the parties to arbitrate; and
 
-(8) of this section and order the parties to arbitrate unless it finds that there is no enforceable agreement to arbitrate.
+(b) If the refusing party opposes the petition, the court shall proceed summarily to decide the issue as provided in subsection (8) of this section and order the parties to arbitrate unless it finds that there is no enforceable agreement to arbitrate.
 
-(2) On petition of a person alleging that an arbitration proceeding has been initiated or threatened but that there is no agreement to arbitrate, the court shall proceed summarily to decide the issue as provided in subsection
+(2) On petition of a person alleging that an arbitration proceeding has been initiated or threatened but that there is no agreement to arbitrate, the court shall proceed summarily to decide the issue as provided in subsection (8) of this section. If the court finds that there is an enforceable agreement to arbitrate, it shall order the parties to arbitrate.
 
-(8) of this section. If the court finds that there is an enforceable agreement to arbitrate, it shall order the parties to arbitrate.
-
-(3) If the court finds that there is no enforceable agreement to arbitrate, it may not order the parties to arbitrate pursuant to subsection
-
-(1) or
-
-(2) of this section.
+(3) If the court finds that there is no enforceable agreement to arbitrate, it may not order the parties to arbitrate pursuant to subsection (1) or (2) of this section.
 
 (4) The court may not refuse to order arbitration because the claim subject to arbitration lacks merit or grounds for the claim have not been established.
 
@@ -72,7 +66,9 @@ ORS 36.625 — Petition to compel or stay arbitration. Chapter 36 (Mediation and
 
 (7) If the court orders arbitration, the court on just terms shall stay any judicial proceeding that involves a claim subject to the arbitration. If a claim subject to the arbitration is severable, the court may limit the stay to that claim.
 
-(8) A judge shall decide all issues raised under a petition filed under ORS 36.600 to 36.740 unless there is a constitutional right to jury trial on the issue. If there is a constitutional right to jury trial on an issue, the issue shall be tried to a jury upon the request of any party to the proceeding. [2003 c.598 §7] Note: See note under 36.600. 
+(8) A judge shall decide all issues raised under a petition filed under ORS 36.600 to 36.740 unless there is a constitutional right to jury trial on the issue. If there is a constitutional right to jury trial on an issue, the issue shall be tried to a jury upon the request of any party to the proceeding. [2003 c.598 §7]
+
+Note: See note under 36.600.
 
 ## Provenance & change history
 

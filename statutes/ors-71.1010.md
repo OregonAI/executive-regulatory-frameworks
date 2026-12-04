@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 71.1010 — Short titles. Chapter 71 (General Provisions for Uniform Commerc
 
 ## Full text
 
-71.1010 Short titles.
+71.1010 Short titles. (1) This chapter and ORS chapters 72, 72A, 73, 74, 74A, 75, 77, 78 and 79A and ORS 80.1010 to 80.1070 may be cited as the Uniform Commercial Code.
 
-(1) This chapter and ORS chapters 72, 72A, 73, 74, 74A, 75, 77, 78 and 79A and ORS 80.1010 to 80.1070 may be cited as the Uniform Commercial Code.
-
-(2) This chapter may be cited as Uniform Commercial Code–General Provisions. [1961 c.726 §71.1010; 1989 c.676 §79; 1991 c.83 §2; 1991 c.442 §§39,40; 2001 c.445 §129; 2009 c.181 §1; 2025 c.33 §1] 
+(2) This chapter may be cited as Uniform Commercial Code–General Provisions. [1961 c.726 §71.1010; 1989 c.676 §79; 1991 c.83 §2; 1991 c.442 §§39,40; 2001 c.445 §129; 2009 c.181 §1; 2025 c.33 §1]
 
 ## Provenance & change history
 

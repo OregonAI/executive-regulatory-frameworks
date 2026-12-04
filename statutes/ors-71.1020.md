@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 71.1020 — Scope of chapter. Chapter 71 (General Provisions for Uniform Com
 
 ## Full text
 
-71.1020 Scope of chapter. This chapter applies to a transaction to the extent that the transaction is governed by ORS chapter 72, 72A, 73, 74, 74A, 75, 77, 78 or 79A. [1961 c.726 §71.1020; 2009 c.181 §2] 
+71.1020 Scope of chapter. This chapter applies to a transaction to the extent that the transaction is governed by ORS chapter 72, 72A, 73, 74, 74A, 75, 77, 78 or 79A. [1961 c.726 §71.1020; 2009 c.181 §2]
 
 ## Provenance & change history
 

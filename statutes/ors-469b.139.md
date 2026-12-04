@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 469B.139 — Criteria for high-performance homes, renewable energy systems, 
 
 (4) For a facility using or producing renewable energy resources, standards relating to criteria required under ORS 469B.136 (2).
 
-(5) Standards, consistent with the definitions in ORS 469B.130, relating to what constitutes a single facility. [Formerly 469.197] 
+(5) Standards, consistent with the definitions in ORS 469B.130, relating to what constitutes a single facility. [Formerly 469.197]
 
 ## Provenance & change history
 

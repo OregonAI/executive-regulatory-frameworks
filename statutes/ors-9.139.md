@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,23 @@ ORS 9.139 — Powers of house of delegates. Chapter 9 (Oregon State Bar; Attorne
 
 ## Full text
 
-9.139 Powers of house of delegates.
+9.139 Powers of house of delegates. (1) The delegates at a meeting of the house of delegates may, by a vote of the majority of the delegates attending the meeting, do either of the following:
 
-(1) The delegates at a meeting of the house of delegates may, by a vote of the majority of the delegates attending the meeting, do either of the following: (a) Modify or rescind an action or decision of the board of governors. (b) Direct the board of governors as to future action.
+(a) Modify or rescind an action or decision of the board of governors.
 
-(2) The board of governors is bound by a decision of the house of delegates made in the manner prescribed by subsection
+(b) Direct the board of governors as to future action.
 
-(1) of this section.
+(2) The board of governors is bound by a decision of the house of delegates made in the manner prescribed by subsection (1) of this section.
 
-(3) The power of the house of delegates to direct, modify or rescind an action or decision of the board of governors under subsection
+(3) The power of the house of delegates to direct, modify or rescind an action or decision of the board of governors under subsection (1) of this section does not include the power:
 
-(1) of this section does not include the power: (a) To invalidate payments previously made at the direction of the board; (b) To direct, modify or rescind any assessment by the board for contributions to a professional liability fund established under ORS 9.080; or (c) To direct, modify or rescind any other action or decision by the board that is subject to control, approval or review by the Supreme Court.
+(a) To invalidate payments previously made at the direction of the board;
 
-(4) Subsection (3)(c) of this section does not affect the ability of the house of delegates to formulate disciplinary rules under ORS 9.490. [1995 c.302 §8] 
+(b) To direct, modify or rescind any assessment by the board for contributions to a professional liability fund established under ORS 9.080; or
+
+(c) To direct, modify or rescind any other action or decision by the board that is subject to control, approval or review by the Supreme Court.
+
+(4) Subsection (3)(c) of this section does not affect the ability of the house of delegates to formulate disciplinary rules under ORS 9.490. [1995 c.302 §8]
 
 ## Provenance & change history
 

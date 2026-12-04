@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,19 +52,21 @@ ORS 459A.242 — Fees. Chapter 459A (Chapter 459A), 2025 Edition.
 
 ## Full text
 
-459A.242 Fees.
+459A.242 Fees. (1) The Department of Environmental Quality shall establish the following fees for the purpose of paying the costs of administering ORS 459A.200 to 459A.266:
 
-(1) The Department of Environmental Quality shall establish the following fees for the purpose of paying the costs of administering ORS 459A.200 to 459A.266: (a) A one-time fee for reviewing a drug take-back program plan submitted under ORS 459A.209. (b) An annual fee for expenses associated with the ongoing costs of administering ORS 459A.200 to 459A.266. (c) An hourly fee for any other work that the department must do on behalf of a drug take-back program.
+(a) A one-time fee for reviewing a drug take-back program plan submitted under ORS 459A.209.
 
-(2) If a drug take-back program has more than one program operator, each program operator is subject to the fees established under subsection
+(b) An annual fee for expenses associated with the ongoing costs of administering ORS 459A.200 to 459A.266.
 
-(1) of this section.
+(c) An hourly fee for any other work that the department must do on behalf of a drug take-back program.
 
-(3) Fees established under subsection
+(2) If a drug take-back program has more than one program operator, each program operator is subject to the fees established under subsection (1) of this section.
 
-(1) of this section must be reasonably calculated to cover the costs of administering ORS 459A.200 to 459A.266.
+(3) Fees established under subsection (1) of this section must be reasonably calculated to cover the costs of administering ORS 459A.200 to 459A.266.
 
-(4) The department shall deposit fee moneys collected pursuant to this section into the Secure Drug Take-Back Account established under ORS 459A.245. [2019 c.659 §15] Note: See note under 459A.200. 
+(4) The department shall deposit fee moneys collected pursuant to this section into the Secure Drug Take-Back Account established under ORS 459A.245. [2019 c.659 §15]
+
+Note: See note under 459A.200.
 
 ## Provenance & change history
 

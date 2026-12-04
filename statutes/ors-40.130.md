@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 40.130 — Rule 310. Conflicting presumptions. Chapter 40 (Evidence Code), 2
 
 ## Full text
 
-40.130 Rule 310. Conflicting presumptions. If presumptions are conflicting, the presumption applies that is founded upon weightier considerations of policy and logic. If considerations of policy and logic are of equal weight, neither presumption applies. [1981 c.892 §19] 
+40.130 Rule 310. Conflicting presumptions. If presumptions are conflicting, the presumption applies that is founded upon weightier considerations of policy and logic. If considerations of policy and logic are of equal weight, neither presumption applies. [1981 c.892 §19]
 
 ## Provenance & change history
 

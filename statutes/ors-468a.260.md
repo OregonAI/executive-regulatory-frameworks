@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,11 @@ ORS 468A.260 — Report to Legislative Assembly. Chapter 468A (Chapter 468A), 20
 
 ## Full text
 
-468A.260 Report to Legislative Assembly. The Oregon Climate Action Commission shall submit a report to the Legislative Assembly, in the manner provided by ORS 192.245, by December 1 of each even-numbered year that describes Oregon’s progress toward achievement of the greenhouse gas emissions reduction goals established by ORS 468A.205. The report may include relevant issues and trends of significance, including trends of greenhouse gas emissions, emerging public policy and technological advances. The report also may discuss measures the state may adopt to mitigate the impacts of global warming on the environment, the economy and the residents of Oregon and to prepare for those impacts. [2007 c.907 §14; 2023 c.442 §49] Note: See note under 468A.200. (Low Carbon Fuel Standards) 
+468A.260 Report to Legislative Assembly. The Oregon Climate Action Commission shall submit a report to the Legislative Assembly, in the manner provided by ORS 192.245, by December 1 of each even-numbered year that describes Oregon’s progress toward achievement of the greenhouse gas emissions reduction goals established by ORS 468A.205. The report may include relevant issues and trends of significance, including trends of greenhouse gas emissions, emerging public policy and technological advances. The report also may discuss measures the state may adopt to mitigate the impacts of global warming on the environment, the economy and the residents of Oregon and to prepare for those impacts. [2007 c.907 §14; 2023 c.442 §49]
+
+Note: See note under 468A.200.
+
+(Low Carbon Fuel Standards)
 
 ## Provenance & change history
 

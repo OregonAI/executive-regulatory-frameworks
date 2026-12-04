@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,11 @@ ORS 65.414 — Application of ORS 65.387 to 65.411. Chapter 65 (Nonprofit Corpor
 
 ## Full text
 
-65.414 Application of ORS 65.387 to 65.411.
+65.414 Application of ORS 65.387 to 65.411. (1) The indemnification and provisions for advancement of expenses provided by ORS 65.387 to 65.411 shall not be deemed exclusive of any other rights to which directors, officers, employees or agents may be entitled under the corporation’s articles of incorporation or bylaws, any agreement, general or specific action of its board of directors, vote of members or otherwise, and shall continue as to a person who has ceased to be a director, officer, employee or agent and shall inure to the benefit of the heirs, executors and administrators of such a person. Specifically and not by way of limitation, a corporation shall have the power to make or agree to make any further indemnification, including advancement of expenses, of:
 
-(1) The indemnification and provisions for advancement of expenses provided by ORS 65.387 to 65.411 shall not be deemed exclusive of any other rights to which directors, officers, employees or agents may be entitled under the corporation’s articles of incorporation or bylaws, any agreement, general or specific action of its board of directors, vote of members or otherwise, and shall continue as to a person who has ceased to be a director, officer, employee or agent and shall inure to the benefit of the heirs, executors and administrators of such a person. Specifically and not by way of limitation, a corporation shall have the power to make or agree to make any further indemnification, including advancement of expenses, of: (a) Any director as authorized by the articles of incorporation, any bylaws approved, adopted or ratified by the members or any resolution or agreement approved, adopted or ratified, before or after such indemnification or agreement is made, by the members, provided that no such indemnification shall indemnify any director from or on account of acts or omissions for which liability could not be eliminated under ORS 65.047 (2)(c); and (b) Any officer, employee or agent who is not a director as authorized by its articles of incorporation or bylaws, general or specific action of its board of directors or agreement. Unless the articles of incorporation, or any such bylaws, agreement or resolution provide otherwise, any determination as to any further indemnity under this paragraph shall be made in accordance with ORS 65.404.
+(a) Any director as authorized by the articles of incorporation, any bylaws approved, adopted or ratified by the members or any resolution or agreement approved, adopted or ratified, before or after such indemnification or agreement is made, by the members, provided that no such indemnification shall indemnify any director from or on account of acts or omissions for which liability could not be eliminated under ORS 65.047 (2)(c); and
+
+(b) Any officer, employee or agent who is not a director as authorized by its articles of incorporation or bylaws, general or specific action of its board of directors or agreement. Unless the articles of incorporation, or any such bylaws, agreement or resolution provide otherwise, any determination as to any further indemnity under this paragraph shall be made in accordance with ORS 65.404.
 
 (2) If articles of incorporation limit indemnification or advance of expenses, any indemnification and advance of expenses are valid only to the extent consistent with the articles of incorporation.
 

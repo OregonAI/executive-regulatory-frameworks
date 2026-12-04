@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,43 @@ ORS 475C.337 — Unlawful possession by person 21 years of age or older. Chapter
 
 ## Full text
 
-475C.337 Unlawful possession by person 21 years of age or older.
+475C.337 Unlawful possession by person 21 years of age or older. (1) Except for licensees and licensee representatives acting in accordance with ORS 475C.005 to 475C.525 and any rule adopted under ORS 475C.005 to 475C.525, it is unlawful for any person 21 years of age or older to possess, knowingly or intentionally:
 
-(1) Except for licensees and licensee representatives acting in accordance with ORS 475C.005 to 475C.525 and any rule adopted under ORS 475C.005 to 475C.525, it is unlawful for any person 21 years of age or older to possess, knowingly or intentionally: (a) An amount of plants in the genus Cannabis within the plant family Cannabaceae in excess of the amount allowed under ORS 475C.305 (1). (b) More than two ounces of usable marijuana in a public place. (c) More than eight ounces of usable marijuana. (d) More than 16 ounces of cannabinoid products in solid form or cannabinoid concentrates. (e) More than 72 ounces of cannabinoid products in liquid form. (f) More than one ounce of cannabinoid extracts. (g) A cannabinoid extract that was not purchased from a marijuana retailer that holds a license issued under ORS 475C.097.
+(a) An amount of plants in the genus Cannabis within the plant family Cannabaceae in excess of the amount allowed under ORS 475C.305 (1).
 
-(2) Except as provided in subsection
+(b) More than two ounces of usable marijuana in a public place.
 
-(3) of this section, unlawful possession of a marijuana item is a Class A misdemeanor.
+(c) More than eight ounces of usable marijuana.
 
-(3) Unlawful possession of a marijuana item is: (a) A Class B violation, if the amount possessed is not more than two times the applicable maximum amount specified in subsection (1)(a) to (f) of this section. (b) A Class B misdemeanor, if the amount possessed is more than two times, but not more than four times, the applicable maximum amount specified in subsection (1)(a) to (f) of this section. (c) A Class C felony, if the amount possessed is: (A) More than 16 times the applicable maximum amount specified in subsection (1)(a), (c), (d), (e) or (f) of this section; (B) More than eight pounds of usable marijuana in a public place; or (C) More than one-quarter ounce of cannabinoid extract that was not purchased from a marijuana retailer that holds a license issued under ORS 475C.097. (d) A Class B felony, if: (A) The amount possessed is more than 32 times the applicable maximum amount specified in subsection (1)(a), (c), (d), (e) or (f) of this section; or (B) The violation is a marijuana offense involving reckless unlawful conduct under ORS 475C.353
+(d) More than 16 ounces of cannabinoid products in solid form or cannabinoid concentrates.
 
-(5) or a marijuana offense involving knowing unlawful conduct under ORS 475C.353 (6). [Formerly 475B.337; 2023 c.209 §7] 
+(e) More than 72 ounces of cannabinoid products in liquid form.
+
+(f) More than one ounce of cannabinoid extracts.
+
+(g) A cannabinoid extract that was not purchased from a marijuana retailer that holds a license issued under ORS 475C.097.
+
+(2) Except as provided in subsection (3) of this section, unlawful possession of a marijuana item is a Class A misdemeanor.
+
+(3) Unlawful possession of a marijuana item is:
+
+(a) A Class B violation, if the amount possessed is not more than two times the applicable maximum amount specified in subsection (1)(a) to (f) of this section.
+
+(b) A Class B misdemeanor, if the amount possessed is more than two times, but not more than four times, the applicable maximum amount specified in subsection (1)(a) to (f) of this section.
+
+(c) A Class C felony, if the amount possessed is:
+
+(A) More than 16 times the applicable maximum amount specified in subsection (1)(a), (c), (d), (e) or (f) of this section;
+
+(B) More than eight pounds of usable marijuana in a public place; or
+
+(C) More than one-quarter ounce of cannabinoid extract that was not purchased from a marijuana retailer that holds a license issued under ORS 475C.097.
+
+(d) A Class B felony, if:
+
+(A) The amount possessed is more than 32 times the applicable maximum amount specified in subsection (1)(a), (c), (d), (e) or (f) of this section; or
+
+(B) The violation is a marijuana offense involving reckless unlawful conduct under ORS 475C.353 (5) or a marijuana offense involving knowing unlawful conduct under ORS 475C.353 (6). [Formerly 475B.337; 2023 c.209 §7]
 
 ## Provenance & change history
 

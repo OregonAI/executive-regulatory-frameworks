@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,21 +51,27 @@ ORS 181A.995 — Penalties relating to regulation of private security; criminal 
 
 ## Full text
 
-181A.995 Penalties relating to regulation of private security; criminal and civil.
+181A.995 Penalties relating to regulation of private security; criminal and civil. (1) A person commits a:
 
-(1) A person commits a: (a) Class A misdemeanor if the person knowingly falsifies any information pertinent to an application for a license or certificate under ORS 181A.840 to 181A.918. (b) Class A violation if the person provides private security services as a private security professional without being certified to do so under ORS 181A.870 and having in the person’s possession the certificate issued under ORS 181A.870. (c) Class A violation if the person provides private security services as a private security entity without being licensed to do so under ORS 181A.900. (d) Class A violation if the person retains the services of a private security entity without first verifying through the Department of Public Safety Standards and Training’s webpage where a copy of or information pertaining to the private security entity’s license may be accessed.
+(a) Class A misdemeanor if the person knowingly falsifies any information pertinent to an application for a license or certificate under ORS 181A.840 to 181A.918.
+
+(b) Class A violation if the person provides private security services as a private security professional without being certified to do so under ORS 181A.870 and having in the person’s possession the certificate issued under ORS 181A.870.
+
+(c) Class A violation if the person provides private security services as a private security entity without being licensed to do so under ORS 181A.900.
+
+(d) Class A violation if the person retains the services of a private security entity without first verifying through the Department of Public Safety Standards and Training’s webpage where a copy of or information pertaining to the private security entity’s license may be accessed.
 
 (2) In addition to any other liability or penalty provided by law, the Board on Public Safety Standards and Training may impose a civil penalty not to exceed $1,500 for a violation of any provision of ORS 181A.840 to 181A.918 or any rule adopted by the Board on Public Safety Standards and Training or Department of Public Safety Standards and Training pursuant to ORS 181A.840 to 181A.918.
 
-(3) In addition to any civil penalty assessed by the board, if a private security entity has two or more prior violations under subsection
+(3) In addition to any civil penalty assessed by the board, if a private security entity has two or more prior violations under subsection (2) of this section, the board may impose license sanctions on the private security entity. The license sanctions:
 
-(2) of this section, the board may impose license sanctions on the private security entity. The license sanctions: (a) For a third violation may not exceed the suspension of, or refusal to reissue, a license for six months; (b) For a fourth violation may not exceed revocation of the license for three years; or (c) For a fifth or subsequent violation may provide for permanent revocation of the license.
+(a) For a third violation may not exceed the suspension of, or refusal to reissue, a license for six months;
 
-(4) Judicial review of civil penalties or license sanctions imposed under subsection
+(b) For a fourth violation may not exceed revocation of the license for three years; or
 
-(2) or
+(c) For a fifth or subsequent violation may provide for permanent revocation of the license.
 
-(3) of this section shall be as provided under ORS 183.480. [Formerly 181.991; 2021 c.618 §14] 
+(4) Judicial review of civil penalties or license sanctions imposed under subsection (2) or (3) of this section shall be as provided under ORS 183.480. [Formerly 181.991; 2021 c.618 §14]
 
 ## Provenance & change history
 

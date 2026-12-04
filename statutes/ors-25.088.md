@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 25.088 — Effect of dismissal of judicial proceeding on existing administra
 
 ## Full text
 
-25.088 Effect of dismissal of judicial proceeding on existing administrative order of support. Unless otherwise provided, a general judgment of dismissal of a judicial proceeding under ORS chapter 107, 108 or 109 for want of prosecution under ORCP 54 B(3) does not dismiss an administrative support order that was entered under ORS 25.501 to 25.556 before the date of the dismissal where the parental parties involved in the judicial proceeding are the same as those affected by the administrative order of support. [2013 c.185 §2] Note: 25.088 was added to and made a part of ORS chapter 25 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+25.088 Effect of dismissal of judicial proceeding on existing administrative order of support. Unless otherwise provided, a general judgment of dismissal of a judicial proceeding under ORS chapter 107, 108 or 109 for want of prosecution under ORCP 54 B(3) does not dismiss an administrative support order that was entered under ORS 25.501 to 25.556 before the date of the dismissal where the parental parties involved in the judicial proceeding are the same as those affected by the administrative order of support. [2013 c.185 §2]
+
+Note: 25.088 was added to and made a part of ORS chapter 25 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

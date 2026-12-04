@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 40.010 — Rule 100. Short title. Chapter 40 (Evidence Code), 2025 Edition.
 
 ## Full text
 
-40.010 Rule 100. Short title. ORS 40.010 to 40.585 and 41.415 shall be known and may be cited as the Oregon Evidence Code. [1981 c.892 §1] 
+40.010 Rule 100. Short title. ORS 40.010 to 40.585 and 41.415 shall be known and may be cited as the Oregon Evidence Code. [1981 c.892 §1]
 
 ## Provenance & change history
 

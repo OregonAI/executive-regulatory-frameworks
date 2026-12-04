@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -243,9 +243,7 @@ ORS 329A.280 — When certification required; waiver; rules. Chapter 329A (Chapt
 
 ## Full text
 
-329A.280 When certification required; waiver; rules.
-
-(1) A person may not operate a child care facility, except a facility subject to the registration requirements of ORS 329A.330, without a certification for the facility from the Department of Early Learning and Care.
+329A.280 When certification required; waiver; rules. (1) A person may not operate a child care facility, except a facility subject to the registration requirements of ORS 329A.330, without a certification for the facility from the Department of Early Learning and Care.
 
 (2) The Early Learning Council shall adopt rules for the certification of a family child care home caring for not more than 16 children. Rules may be adopted specifically for certified child care facilities operated in a single-family dwelling or other dwelling. Notwithstanding fire and other safety regulations, the rules that the council adopts for certified child care facilities shall set standards that can be met without significant architectural modification. The rules may establish reasonable requirements for landlords of tenants who operate a family child care home. In adopting the rules, the council may consider and set limits according to factors including the age of children in care, the ambulatory ability of children in care, the number of the provider’s children present, the length of time a particular child is continuously cared for and the total amount of time a particular child is cared for within a given unit of time. Rules may not take into consideration the provider’s children when establishing capacity or adult to child ratio requirements if the children are between 10 and 12 years of age, unless a child has special needs or disabilities and requires a level of care that is above normal for the child’s age. The rules must require compliance with the provisions of ORS 329A.600.
 
@@ -255,7 +253,7 @@ ORS 329A.280 — When certification required; waiver; rules. Chapter 329A (Chapt
 
 (5) A facility described in ORS 329A.250 (5)(d) may, but is not required to, apply for a certification under this section and receive a certification upon meeting certification requirements.
 
-(6) The department, upon good cause shown, may waive one or more of the certification requirements in this chapter or adopted by the council by rule if the department is satisfied that appropriate conditions or safeguards exist to protect the welfare of the children and the consumer interests of the parents of the children. [Formerly 657A.280; 2019 c.187 §4; 2021 c.369 §2; 2021 c.518 §2; 2023 c.508 §3; 2023 c.554 §17; 2023 c.594 §4; 2025 c.153 §§1,2] 
+(6) The department, upon good cause shown, may waive one or more of the certification requirements in this chapter or adopted by the council by rule if the department is satisfied that appropriate conditions or safeguards exist to protect the welfare of the children and the consumer interests of the parents of the children. [Formerly 657A.280; 2019 c.187 §4; 2021 c.369 §2; 2021 c.518 §2; 2023 c.508 §3; 2023 c.554 §17; 2023 c.594 §4; 2025 c.153 §§1,2]
 
 ## Provenance & change history
 

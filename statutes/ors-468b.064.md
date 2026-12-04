@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 468B.064 — Follow-up assessments of waters of state that exceed numeric te
 
 ## Full text
 
-468B.064 Follow-up assessments of waters of state that exceed numeric temperature criteria.
+468B.064 Follow-up assessments of waters of state that exceed numeric temperature criteria. (1) The Department of Environmental Quality may perform follow-up assessments of waters of the state that are included in the 1994-1996 list pursuant to section 303 (d) of the Federal Water Pollution Control Act, P.L. 92-500, as amended, for exceeding numeric temperature water quality criteria. The department shall give priority in performing follow-up assessments to those waters of the state listed primarily on the basis of temperature data from 1991 to 1994 and for which follow-up data are now available. The department may use follow-up data collected by a watershed council, university, soil and water conservation district or any other individual or group using data collection protocols approved by the department.
 
-(1) The Department of Environmental Quality may perform follow-up assessments of waters of the state that are included in the 1994-1996 list pursuant to section 303 (d) of the Federal Water Pollution Control Act, P.L. 92-500, as amended, for exceeding numeric temperature water quality criteria. The department shall give priority in performing follow-up assessments to those waters of the state listed primarily on the basis of temperature data from 1991 to 1994 and for which follow-up data are now available. The department may use follow-up data collected by a watershed council, university, soil and water conservation district or any other individual or group using data collection protocols approved by the department.
-
-(2) Subject to available resources, the department shall act promptly to update the list developed pursuant to section 303 (d) of the Federal Water Pollution Control Act, P.L. 92-500, as amended, when appropriate based on the follow-up assessments under subsection
-
-(1) of this section. [1997 c.770 §3] 
+(2) Subject to available resources, the department shall act promptly to update the list developed pursuant to section 303 (d) of the Federal Water Pollution Control Act, P.L. 92-500, as amended, when appropriate based on the follow-up assessments under subsection (1) of this section. [1997 c.770 §3]
 
 ## Provenance & change history
 

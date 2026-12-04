@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 70.405 — Status of plaintiff. Chapter 70 (Limited Partnerships), 2025 Edit
 
 (1) The plaintiff must have been a partner at the time of the transaction of which the plaintiff complains; or
 
-(2) The plaintiff’s status as a partner must have devolved upon the plaintiff from a person who was a partner at the time of the transaction. [1985 c.677 §58] 
+(2) The plaintiff’s status as a partner must have devolved upon the plaintiff from a person who was a partner at the time of the transaction. [1985 c.677 §58]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 36.498 — Contents of statements by claimant and respondent; amendment or s
 
 ## Full text
 
-36.498 Contents of statements by claimant and respondent; amendment or supplement.
-
-(1) Within the period of time agreed upon by the parties or determined by the arbitral tribunal, the claimant shall state the facts supporting the claim of the claimant, the points at issue, and the relief or remedy sought, and the respondent shall state the defense of the respondent in respect of these particulars, unless the parties have otherwise agreed as to the required elements of those statements.
+36.498 Contents of statements by claimant and respondent; amendment or supplement. (1) Within the period of time agreed upon by the parties or determined by the arbitral tribunal, the claimant shall state the facts supporting the claim of the claimant, the points at issue, and the relief or remedy sought, and the respondent shall state the defense of the respondent in respect of these particulars, unless the parties have otherwise agreed as to the required elements of those statements.
 
 (2) The parties may submit with their statements all documents they consider to be relevant or may add a reference to the documents or other evidence they will submit.
 
-(3) Unless otherwise agreed by the parties, either party may amend or supplement the claim or defense of the party during the course of the arbitral proceedings, unless the arbitral tribunal considers it inappropriate to allow the amendment or supplement having regard to the delay in making it. [1991 c.405 §26] 
+(3) Unless otherwise agreed by the parties, either party may amend or supplement the claim or defense of the party during the course of the arbitral proceedings, unless the arbitral tribunal considers it inappropriate to allow the amendment or supplement having regard to the delay in making it. [1991 c.405 §26]
 
 ## Provenance & change history
 

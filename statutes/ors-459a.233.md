@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 459A.233 — Costs of participation in drug take-back program. Chapter 459A 
 
 ## Full text
 
-459A.233 Costs of participation in drug take-back program. Each covered manufacturer or group of covered manufacturers must pay all costs associated with participating in a drug take-back program. A program operator or authorized collector may not impose a charge, including any charge imposed at the time that a covered drug is sold to or collected from a covered entity, against covered entities for the purpose of recouping the costs of a drug take-back program. [2019 c.659 §12] Note: See note under 459A.200. 
+459A.233 Costs of participation in drug take-back program. Each covered manufacturer or group of covered manufacturers must pay all costs associated with participating in a drug take-back program. A program operator or authorized collector may not impose a charge, including any charge imposed at the time that a covered drug is sold to or collected from a covered entity, against covered entities for the purpose of recouping the costs of a drug take-back program. [2019 c.659 §12]
+
+Note: See note under 459A.200.
 
 ## Provenance & change history
 

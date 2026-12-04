@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,15 @@ ORS 419A.300 — Reports to school districts concerning young persons on conditi
 
 ## Full text
 
-419A.300 Reports to school districts concerning young persons on conditional release. (1)(a) Once each month, the Department of Human Services shall provide to each school district a list of all young persons enrolled in a school in the school district who are on conditional release. The department shall include in the list the name and business telephone number of the caseworker assigned to each case. (b) When a young person who is on conditional release transfers from one school district to a different school district, the caseworker assigned to the case shall notify the superintendent of the school district to which the young person has transferred of the young person’s status. The caseworker shall make the notification no later than 72 hours after the caseworker knows of the transfer.
+419A.300 Reports to school districts concerning young persons on conditional release. (1)(a) Once each month, the Department of Human Services shall provide to each school district a list of all young persons enrolled in a school in the school district who are on conditional release. The department shall include in the list the name and business telephone number of the caseworker assigned to each case.
+
+(b) When a young person who is on conditional release transfers from one school district to a different school district, the caseworker assigned to the case shall notify the superintendent of the school district to which the young person has transferred of the young person’s status. The caseworker shall make the notification no later than 72 hours after the caseworker knows of the transfer.
 
 (2) Upon request by the superintendent of the school district in which a young person is enrolled or the superintendent’s designee, the department shall provide additional information, including the offense that brought the young person within the jurisdiction of the juvenile court and such other information that is subject to disclosure under ORS 419A.255 (6).
 
-(3) In addition to the general notification required by subsection
+(3) In addition to the general notification required by subsection (1) of this section, the department shall notify the superintendent or the superintendent’s designee of the specific offense and whether the act involved a firearm, delivery of a marijuana item as defined in ORS 475C.009 or delivery of a controlled substance.
 
-(1) of this section, the department shall notify the superintendent or the superintendent’s designee of the specific offense and whether the act involved a firearm, delivery of a marijuana item as defined in ORS 475C.009 or delivery of a controlled substance.
-
-(4) ORS 419A.015
-
-(4) and
-
-(5) apply to persons sending or receiving records under this section. [2005 c.843 §29; 2008 c.50 §10; 2013 c.417 §9; 2017 c.21 §53] 
+(4) ORS 419A.015 (4) and (5) apply to persons sending or receiving records under this section. [2005 c.843 §29; 2008 c.50 §10; 2013 c.417 §9; 2017 c.21 §53]
 
 ## Provenance & change history
 

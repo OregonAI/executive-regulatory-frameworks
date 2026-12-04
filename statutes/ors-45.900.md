@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 45.900 — Penalty for violation of ORS 45.135 or 45.138. Chapter 45 (Testim
 
 ## Full text
 
-45.900 Penalty for violation of ORS 45.135 or 45.138. Violation of ORS 45.135 or 45.138 is a Class B violation. [1999 c.942 §3; 1999 c.1051 §322d; 2011 c.597 §152] 
+45.900 Penalty for violation of ORS 45.135 or 45.138. Violation of ORS 45.135 or 45.138 is a Class B violation. [1999 c.942 §3; 1999 c.1051 §322d; 2011 c.597 §152]
 
 ## Provenance & change history
 

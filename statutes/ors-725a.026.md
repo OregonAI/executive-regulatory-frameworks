@@ -23,7 +23,7 @@ enacted: 2010
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,11 +50,31 @@ ORS 725A.026 — Grounds for disapproving license application. Chapter 725A (Sho
 
 ## Full text
 
-725A.026 Grounds for disapproving license application.
+725A.026 Grounds for disapproving license application. (1) The Director of the Department of Consumer and Business Services may disapprove an application submitted under ORS 725A.022 and deny a license to the applicant if a person named in the application:
 
-(1) The Director of the Department of Consumer and Business Services may disapprove an application submitted under ORS 725A.022 and deny a license to the applicant if a person named in the application: (a) Cannot meet financial obligations as the obligations mature, has liabilities that exceed assets or is in a financial condition that prevents the person from conducting business with safety to consumers; (b) Engaged in dishonest, fraudulent or illegal practices or conduct in a business or profession; (c) Failed to comply with or knowingly or repeatedly violated a provision of or a rule adopted under the Bank Act, ORS chapter 723, 725 or 726 or ORS 725A.010 to 725A.092 and 725A.990; (d) Was convicted of a crime, an essential element of which is fraud; (e) Is permanently or temporarily enjoined by a court of competent jurisdiction from engaging in or continuing a practice or conduct in connection with making payday loans, title loans or consumer loans; or (f) Is subject to an order in which: (A) The director imposed a fine or other civil penalty on the person under the Bank Act, ORS chapter 723, 725 or 726 or ORS 725A.010 to 725A.092 and 725A.990; (B) The director removed the person from an office in an entity regulated under the Bank Act, ORS chapter 723 or 725 or ORS 725A.010 to 725A.092 and 725A.990; or (C) A state or federal agency with authority over banking institutions, savings associations, credit unions or consumer finance companies, within a five-year period before the applicant submitted an application under ORS 725A.022: (i) Imposed a fine or other civil penalty on the person; or (ii) Removed the person from an office in a state banking institution, a national bank, a state or federal savings association, a state or federal credit union or a consumer finance company.
+(a) Cannot meet financial obligations as the obligations mature, has liabilities that exceed assets or is in a financial condition that prevents the person from conducting business with safety to consumers;
 
-(2) If the director denies a license to an applicant under this section, the director shall provide the applicant with a reasonable opportunity for a hearing under ORS chapter 183. [2010 c.23 §6] 
+(b) Engaged in dishonest, fraudulent or illegal practices or conduct in a business or profession;
+
+(c) Failed to comply with or knowingly or repeatedly violated a provision of or a rule adopted under the Bank Act, ORS chapter 723, 725 or 726 or ORS 725A.010 to 725A.092 and 725A.990;
+
+(d) Was convicted of a crime, an essential element of which is fraud;
+
+(e) Is permanently or temporarily enjoined by a court of competent jurisdiction from engaging in or continuing a practice or conduct in connection with making payday loans, title loans or consumer loans; or
+
+(f) Is subject to an order in which:
+
+(A) The director imposed a fine or other civil penalty on the person under the Bank Act, ORS chapter 723, 725 or 726 or ORS 725A.010 to 725A.092 and 725A.990;
+
+(B) The director removed the person from an office in an entity regulated under the Bank Act, ORS chapter 723 or 725 or ORS 725A.010 to 725A.092 and 725A.990; or
+
+(C) A state or federal agency with authority over banking institutions, savings associations, credit unions or consumer finance companies, within a five-year period before the applicant submitted an application under ORS 725A.022:
+
+(i) Imposed a fine or other civil penalty on the person; or
+
+(ii) Removed the person from an office in a state banking institution, a national bank, a state or federal savings association, a state or federal credit union or a consumer finance company.
+
+(2) If the director denies a license to an applicant under this section, the director shall provide the applicant with a reasonable opportunity for a hearing under ORS chapter 183. [2010 c.23 §6]
 
 ## Provenance & change history
 

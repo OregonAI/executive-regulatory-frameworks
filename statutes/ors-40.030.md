@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,7 @@ ORS 40.030 — Rule 104. Preliminary questions. Chapter 40 (Evidence Code), 2025
 
 ## Full text
 
-40.030 Rule 104. Preliminary questions.
-
-(1) Preliminary questions concerning the qualification of a person to be a witness, the existence of a privilege or the admissibility of evidence shall be determined by the court, subject to the provisions of subsection
-
-(2) of this section. In making its determination the court is not bound by the rules of evidence except those with respect to privileges.
+40.030 Rule 104. Preliminary questions. (1) Preliminary questions concerning the qualification of a person to be a witness, the existence of a privilege or the admissibility of evidence shall be determined by the court, subject to the provisions of subsection (2) of this section. In making its determination the court is not bound by the rules of evidence except those with respect to privileges.
 
 (2) When the relevancy of evidence depends upon the fulfillment of a condition of fact, the court shall admit it upon, or subject to, the introduction of evidence sufficient to support a finding of the fulfillment of the condition.
 
@@ -60,7 +56,7 @@ ORS 40.030 — Rule 104. Preliminary questions. Chapter 40 (Evidence Code), 2025
 
 (4) The accused does not, by testifying upon a preliminary matter, become subject to cross-examination as to other issues in the case.
 
-(5) This section does not limit the right of a party to introduce before the jury evidence relevant to weight or credibility. [1981 c.892 §5] 
+(5) This section does not limit the right of a party to introduce before the jury evidence relevant to weight or credibility. [1981 c.892 §5]
 
 ## Provenance & change history
 

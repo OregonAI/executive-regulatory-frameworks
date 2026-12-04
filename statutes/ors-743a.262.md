@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,7 +53,7 @@ ORS 743A.262 — Preventive health services; cost sharing. Chapter 743A (Chapter
 
 (1) Must provide coverage of preventive health services as prescribed by the United States Department of Health and Human Services pursuant to 42 U.S.C. 300gg-13 in rules adopted and in effect on January 1, 2023; and
 
-(2) May not impose cost-sharing requirements on an enrollee for preventive health services, except as allowed by federal law. [Formerly 743B.120; 2023 c.42 §1] 
+(2) May not impose cost-sharing requirements on an enrollee for preventive health services, except as allowed by federal law. [Formerly 743B.120; 2023 c.42 §1]
 
 ## Provenance & change history
 

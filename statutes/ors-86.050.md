@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 86.050 — Payment of taxes and other charges by mortgagee. Chapter 86 (Mort
 
 ## Full text
 
-86.050 Payment of taxes and other charges by mortgagee. Whenever a mortgagor fails to pay when due any taxes, assessments, interest on prior mortgages, insurance premiums or other charges necessary to be paid for the protection of the lien of a mortgagee, the mortgagee may pay the same, and such payments shall be added to the mortgage debt and secured by the mortgage held by the mortgagee, and shall bear interest at the same rate as specified in the mortgage. This section applies only to mortgages executed after June 3, 1929, and does not affect the right of parties to specifically contract otherwise than as provided in this section. 
+86.050 Payment of taxes and other charges by mortgagee. Whenever a mortgagor fails to pay when due any taxes, assessments, interest on prior mortgages, insurance premiums or other charges necessary to be paid for the protection of the lien of a mortgagee, the mortgagee may pay the same, and such payments shall be added to the mortgage debt and secured by the mortgage held by the mortgagee, and shall bear interest at the same rate as specified in the mortgage. This section applies only to mortgages executed after June 3, 1929, and does not affect the right of parties to specifically contract otherwise than as provided in this section.
 
 ## Provenance & change history
 

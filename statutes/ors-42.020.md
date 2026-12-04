@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 42.020 — Execution of a writing. Chapter 42 (Execution, Formalities and In
 
 ## Full text
 
-42.020 Execution of a writing. The execution of a writing is the subscribing and delivering it, with or without affixing a seal. 
+42.020 Execution of a writing. The execution of a writing is the subscribing and delivering it, with or without affixing a seal.
 
 ## Provenance & change history
 

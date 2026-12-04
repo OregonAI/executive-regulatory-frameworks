@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,23 @@ ORS 286A.003 — State policy on debt management. Chapter 286A (Chapter 286A), 2
 
 ## Full text
 
-286A.003 State policy on debt management.
+286A.003 State policy on debt management. (1) The State of Oregon recognizes that adherence to a debt management policy that provides guidelines for debt issuance is necessary to limit the long-term impact of debt on the budget of the state, to preserve the credit rating of the state and to maintain available debt capacity to meet the continuing capital investment needs of this state. Accordingly, it is the policy of the State of Oregon that, in determining the total amount of bonds to be authorized each biennium, the Legislative Assembly shall:
 
-(1) The State of Oregon recognizes that adherence to a debt management policy that provides guidelines for debt issuance is necessary to limit the long-term impact of debt on the budget of the state, to preserve the credit rating of the state and to maintain available debt capacity to meet the continuing capital investment needs of this state. Accordingly, it is the policy of the State of Oregon that, in determining the total amount of bonds to be authorized each biennium, the Legislative Assembly shall: (a) Limit the issuance of bonds to projects or programs that require a minimum amount of state funding, as determined by the Legislative Assembly each biennium, and direct that projects or programs with funding needs that are under the minimum amount be funded with current resources; and (b) Prohibit the issuance of bonds for ongoing operating expenditures of the state.
+(a) Limit the issuance of bonds to projects or programs that require a minimum amount of state funding, as determined by the Legislative Assembly each biennium, and direct that projects or programs with funding needs that are under the minimum amount be funded with current resources; and
 
-(2) This section does not require the Legislative Assembly to prohibit: (a) Borrowing for ongoing operating expenditures of the state as authorized under ORS 286A.045; (b) Borrowing to finance pension obligations under ORS 238.692 to 238.698; (c) Borrowing to finance activities related to environmental remediation; (d) The use of bond proceeds to pay for administration or management of projects or programs funded by the bond proceeds; or (e) The use of interest or investment earnings on bond proceeds for ongoing operating expenditures. [2017 c.746 §14]
+(b) Prohibit the issuance of bonds for ongoing operating expenditures of the state.
+
+(2) This section does not require the Legislative Assembly to prohibit:
+
+(a) Borrowing for ongoing operating expenditures of the state as authorized under ORS 286A.045;
+
+(b) Borrowing to finance pension obligations under ORS 238.692 to 238.698;
+
+(c) Borrowing to finance activities related to environmental remediation;
+
+(d) The use of bond proceeds to pay for administration or management of projects or programs funded by the bond proceeds; or
+
+(e) The use of interest or investment earnings on bond proceeds for ongoing operating expenditures. [2017 c.746 §14]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2012
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,9 +49,7 @@ ORS 8.105 — Submission of proposed change to legislative committee. Chapter 8 
 
 ## Full text
 
-8.105 Submission of proposed change to legislative committee.
-
-(1) Before making any change to a compensation plan, an administrative division of the judicial department must submit the proposed change to the Joint Committee on Ways and Means during the period when the Legislative Assembly is in session, or to the Emergency Board or the Joint Interim Committee on Ways and Means during the interim period between sessions.
+8.105 Submission of proposed change to legislative committee. (1) Before making any change to a compensation plan, an administrative division of the judicial department must submit the proposed change to the Joint Committee on Ways and Means during the period when the Legislative Assembly is in session, or to the Emergency Board or the Joint Interim Committee on Ways and Means during the interim period between sessions.
 
 (2) This section applies to all boards, commissions, committees and departments of the judicial department, as defined in ORS 174.113, including but not limited to the Commission on Judicial Fitness and Disability. [2012 c.107 §79; 2023 c.281 §§16,79]
 

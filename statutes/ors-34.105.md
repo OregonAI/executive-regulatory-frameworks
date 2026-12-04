@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 34.105 — Definitions for ORS 34.105 to 34.240. Chapter 34 (Writs), 2025 Ed
 
 (3) “Defendant” means the court, corporation, board, officer or person against whom relief is sought in a mandamus proceeding.
 
-(4) “Relator” means the beneficially interested party on whose relation a mandamus proceeding is brought. [1989 c.702 §2] 
+(4) “Relator” means the beneficially interested party on whose relation a mandamus proceeding is brought. [1989 c.702 §2]
 
 ## Provenance & change history
 

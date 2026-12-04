@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 77.2080 — Altered warehouse receipts. Chapter 77 (Warehouse Receipts, Bill
 
 ## Full text
 
-77.2080 Altered warehouse receipts. If a blank in a negotiable tangible warehouse receipt has been filled in without authority, a good-faith purchaser for value and without notice of the lack of authority may treat the insertion as authorized. Any other unauthorized alteration leaves any tangible or electronic warehouse receipt enforceable against the issuer according to its original tenor. [1961 c.726 §77.2080; 2009 c.181 §62] 
+77.2080 Altered warehouse receipts. If a blank in a negotiable tangible warehouse receipt has been filled in without authority, a good-faith purchaser for value and without notice of the lack of authority may treat the insertion as authorized. Any other unauthorized alteration leaves any tangible or electronic warehouse receipt enforceable against the issuer according to its original tenor. [1961 c.726 §77.2080; 2009 c.181 §62]
 
 ## Provenance & change history
 

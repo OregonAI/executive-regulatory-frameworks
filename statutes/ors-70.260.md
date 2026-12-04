@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 70.260 — Entitlements of withdrawing partner. Chapter 70 (Limited Partners
 
 ## Full text
 
-70.260 Entitlements of withdrawing partner. Except as provided in ORS 70.250 to 70.275, upon withdrawal, any withdrawing partner is entitled to receive any distribution to which the withdrawing partner is entitled under the partnership agreement. If not otherwise provided in the partnership agreement, the withdrawing partner also is entitled to receive, within a reasonable time after withdrawal, the fair value of the withdrawing partner’s interest in the limited partnership as of the date of withdrawal based upon the withdrawing partner’s right to share in distributions from the limited partnership. For purposes of this section, the fair value of the withdrawing partner’s interest in the limited partnership shall be determined by assuming that any distribution to which the withdrawing partner is otherwise entitled by reason of this section has been made. [1985 c.677 §35] 
+70.260 Entitlements of withdrawing partner. Except as provided in ORS 70.250 to 70.275, upon withdrawal, any withdrawing partner is entitled to receive any distribution to which the withdrawing partner is entitled under the partnership agreement. If not otherwise provided in the partnership agreement, the withdrawing partner also is entitled to receive, within a reasonable time after withdrawal, the fair value of the withdrawing partner’s interest in the limited partnership as of the date of withdrawal based upon the withdrawing partner’s right to share in distributions from the limited partnership. For purposes of this section, the fair value of the withdrawing partner’s interest in the limited partnership shall be determined by assuming that any distribution to which the withdrawing partner is otherwise entitled by reason of this section has been made. [1985 c.677 §35]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.050 — Apportionment among dependents after judgment. Chapter 30 (Action
 
 ## Full text
 
-30.050 Apportionment among dependents after judgment. Except when all beneficiaries otherwise agree, if the action described in ORS 30.020 is brought, and a judgment for the plaintiff is given, and there is more than one beneficiary, the amount to be distributed to each beneficiary as recovery for loss described in ORS 30.020 (2)(d) shall be apportioned by the trial court to each beneficiary in accordance with the beneficiary’s loss. [Amended by 1973 c.718 §5] 
+30.050 Apportionment among dependents after judgment. Except when all beneficiaries otherwise agree, if the action described in ORS 30.020 is brought, and a judgment for the plaintiff is given, and there is more than one beneficiary, the amount to be distributed to each beneficiary as recovery for loss described in ORS 30.020 (2)(d) shall be apportioned by the trial court to each beneficiary in accordance with the beneficiary’s loss. [Amended by 1973 c.718 §5]
 
 ## Provenance & change history
 

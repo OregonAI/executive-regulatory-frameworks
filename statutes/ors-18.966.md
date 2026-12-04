@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 18.966 — Redemption amount payable to purchaser. Chapter 18 (Judgments), 2
 
 (4) Any amounts paid by the purchaser on liens superior to the interest of the purchaser, with interest at the rate of nine percent per annum from the date of payment; and
 
-(5) Any assessments paid by the purchaser to a homeowners association under ORS 94.550 to 94.783, or to an association of unit owners under ORS chapter 100, with interest at the rate of nine percent per annum from the date of payment. [2005 c.542 §41; 2015 c.120 §1] 
+(5) Any assessments paid by the purchaser to a homeowners association under ORS 94.550 to 94.783, or to an association of unit owners under ORS chapter 100, with interest at the rate of nine percent per annum from the date of payment. [2005 c.542 §41; 2015 c.120 §1]
 
 ## Provenance & change history
 

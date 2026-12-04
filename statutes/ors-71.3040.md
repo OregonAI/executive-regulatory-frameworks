@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 71.3040 — Obligation of good faith. Chapter 71 (General Provisions for Uni
 
 ## Full text
 
-71.3040 Obligation of good faith. Every contract or duty within the Uniform Commercial Code imposes an obligation of good faith in its performance and enforcement. [2009 c.181 §17] Note: See note under 71.3010. 
+71.3040 Obligation of good faith. Every contract or duty within the Uniform Commercial Code imposes an obligation of good faith in its performance and enforcement. [2009 c.181 §17]
+
+Note: See note under 71.3010.
 
 ## Provenance & change history
 

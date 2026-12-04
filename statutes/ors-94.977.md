@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 94.977 — Registration as salesperson or broker. Chapter 94 (Real Property 
 
 ## Full text
 
-94.977 Registration as salesperson or broker.
+94.977 Registration as salesperson or broker. (1) Unless the transaction is exempt under ORS 94.962, it is unlawful for any person to act as a salesperson or membership camping contract broker in this state without first registering as a salesperson or membership camping contract broker as provided in ORS 94.980. Individuals licensed as real estate brokers or principal real estate brokers under ORS chapter 696 are exempt from registration under this section.
 
-(1) Unless the transaction is exempt under ORS 94.962, it is unlawful for any person to act as a salesperson or membership camping contract broker in this state without first registering as a salesperson or membership camping contract broker as provided in ORS 94.980. Individuals licensed as real estate brokers or principal real estate brokers under ORS chapter 696 are exempt from registration under this section.
-
-(2) A violation of this section is a Class A misdemeanor. [1985 c.639 §9; 2001 c.300 §54; 2007 c.319 §26] 
+(2) A violation of this section is a Class A misdemeanor. [1985 c.639 §9; 2001 c.300 §54; 2007 c.319 §26]
 
 ## Provenance & change history
 

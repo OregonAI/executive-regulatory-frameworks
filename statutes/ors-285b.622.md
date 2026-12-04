@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 285B.622 — Transfer of moneys from Strategic Reserve Fund. Chapter 285B (C
 
 ## Full text
 
-285B.622 Transfer of moneys from Strategic Reserve Fund.
+285B.622 Transfer of moneys from Strategic Reserve Fund. (1) The Oregon Business Development Department may transfer moneys credited to the Strategic Reserve Fund created under ORS 285B.266 to the Oregon Business Retention and Expansion Program Fund established under ORS 285B.620, to be used for the purpose of making the loans provided by the agreements entered into under ORS 285B.615, and in accordance with the provisions of ORS 285B.600 to 285B.620.
 
-(1) The Oregon Business Development Department may transfer moneys credited to the Strategic Reserve Fund created under ORS 285B.266 to the Oregon Business Retention and Expansion Program Fund established under ORS 285B.620, to be used for the purpose of making the loans provided by the agreements entered into under ORS 285B.615, and in accordance with the provisions of ORS 285B.600 to 285B.620.
+(2) Unless approved by the Joint Committee on Ways and Means or, if the Legislative Assembly is not in session, the Emergency Board, administrative expenses of the Oregon Business Development Department incurred in connection with the implementation and administration of ORS 285B.600 to 285B.620 may not be paid from funds transferred pursuant to this section. Expenses that are project-related are not considered to be administrative expenses of the department. [2013 c.572 §2]
 
-(2) Unless approved by the Joint Committee on Ways and Means or, if the Legislative Assembly is not in session, the Emergency Board, administrative expenses of the Oregon Business Development Department incurred in connection with the implementation and administration of ORS 285B.600 to 285B.620 may not be paid from funds transferred pursuant to this section. Expenses that are project-related are not considered to be administrative expenses of the department. [2013 c.572 §2] Note: 285B.622 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 285B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. OREGON INDUSTRIAL SITE READINESS PROGRAM 
+Note: 285B.622 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 285B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
+
+OREGON INDUSTRIAL SITE READINESS PROGRAM
 
 ## Provenance & change history
 

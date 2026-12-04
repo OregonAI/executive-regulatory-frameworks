@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 19.410 — Stipulated dismissals; settlement; effect of settlement on pendin
 
 ## Full text
 
-19.410 Stipulated dismissals; settlement; effect of settlement on pending appeal.
-
-(1) An appellate court may dismiss an appeal at any time if the parties to the appeal stipulate to the dismissal.
+19.410 Stipulated dismissals; settlement; effect of settlement on pending appeal. (1) An appellate court may dismiss an appeal at any time if the parties to the appeal stipulate to the dismissal.
 
 (2) Dismissal of an appeal shall operate as an affirmance of the judgment being appealed if the appellate court so directs in the order of dismissal.
 
-(3) If the parties to an appeal settle all or part of the matter on appeal, the trial court has jurisdiction to enter any orders or judgments that may be necessary to implement the settlement. If the settlement disposes of all issues on appeal, the appellate court may dismiss the appeal. If the settlement disposes of part of the issues on appeal, the appellate court may limit the scope of the appeal to the issues not disposed of by the settlement. [Formerly 19.111] (Disposition on Merits) 
+(3) If the parties to an appeal settle all or part of the matter on appeal, the trial court has jurisdiction to enter any orders or judgments that may be necessary to implement the settlement. If the settlement disposes of all issues on appeal, the appellate court may dismiss the appeal. If the settlement disposes of part of the issues on appeal, the appellate court may limit the scope of the appeal to the issues not disposed of by the settlement. [Formerly 19.111]
+
+(Disposition on Merits)
 
 ## Provenance & change history
 

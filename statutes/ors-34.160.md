@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.160 — Allowance of peremptory writ in first instance. Chapter 34 (Writs
 
 ## Full text
 
-34.160 Allowance of peremptory writ in first instance. When the right to require the performance of the act is clear, and it is apparent that no valid excuse can be given for not performing it, a peremptory mandamus shall be allowed in the first instance; in all other cases, the alternative writ shall be first issued. 
+34.160 Allowance of peremptory writ in first instance. When the right to require the performance of the act is clear, and it is apparent that no valid excuse can be given for not performing it, a peremptory mandamus shall be allowed in the first instance; in all other cases, the alternative writ shall be first issued.
 
 ## Provenance & change history
 

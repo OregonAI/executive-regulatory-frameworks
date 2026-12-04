@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 25.180 — Examination of obligor’s financial circumstances. Chapter 25 (C
 
 ## Full text
 
-25.180 Examination of obligor’s financial circumstances.
+25.180 Examination of obligor’s financial circumstances. (1) The examination shall be conducted under oath by an employee of the Department of Justice or district attorney. The employee shall inform the obligor that the obligor’s answers may be used in subsequent enforcement and possible criminal proceedings, and that the obligor has a right to be represented by an attorney at the examination. A record of the examination may be made by either stenographic or electronic means. The obligor may be examined in regard to the obligor’s income and property, and to any matter relevant to the obligor’s ability to pay support.
 
-(1) The examination shall be conducted under oath by an employee of the Department of Justice or district attorney. The employee shall inform the obligor that the obligor’s answers may be used in subsequent enforcement and possible criminal proceedings, and that the obligor has a right to be represented by an attorney at the examination. A record of the examination may be made by either stenographic or electronic means. The obligor may be examined in regard to the obligor’s income and property, and to any matter relevant to the obligor’s ability to pay support.
-
-(2) An obligee or the obligee’s attorney may examine the obligor in a proceeding conducted under this section. [Formerly 23.837; 1989 c.599 §2; 1993 c.596 §5] 
+(2) An obligee or the obligee’s attorney may examine the obligor in a proceeding conducted under this section. [Formerly 23.837; 1989 c.599 §2; 1993 c.596 §5]
 
 ## Provenance & change history
 

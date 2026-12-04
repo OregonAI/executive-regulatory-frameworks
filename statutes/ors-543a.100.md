@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 543A.100 — Final application for water right; application for water qualit
 
 ## Full text
 
-543A.100 Final application for water right; application for water quality certification. Not less than two years before the expiration of the federal license for the project, the applicant shall submit the final application to reauthorize the water right and a request for certification under ORS 468B.040 and 33 U.S.C. 1341. The application submitted under this section shall be the same as the final application submitted to the Federal Energy Regulatory Commission for the new federal license for the project. [1997 c.449 §20] 
+543A.100 Final application for water right; application for water quality certification. Not less than two years before the expiration of the federal license for the project, the applicant shall submit the final application to reauthorize the water right and a request for certification under ORS 468B.040 and 33 U.S.C. 1341. The application submitted under this section shall be the same as the final application submitted to the Federal Energy Regulatory Commission for the new federal license for the project. [1997 c.449 §20]
 
 ## Provenance & change history
 

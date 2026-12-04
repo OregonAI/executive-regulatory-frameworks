@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,27 +48,23 @@ ORS 36.650 — Disclosure by arbitrator. Chapter 36 (Mediation and Arbitration),
 
 ## Full text
 
-36.650 Disclosure by arbitrator.
+36.650 Disclosure by arbitrator. (1) Before accepting appointment, an individual who is requested to serve as an arbitrator, after making a reasonable inquiry, shall disclose to all parties to the agreement to arbitrate and arbitration proceeding and to any other arbitrators in the arbitration proceeding any known facts that a reasonable person would consider likely to affect the impartiality of the arbitrator in the arbitration proceeding, including:
 
-(1) Before accepting appointment, an individual who is requested to serve as an arbitrator, after making a reasonable inquiry, shall disclose to all parties to the agreement to arbitrate and arbitration proceeding and to any other arbitrators in the arbitration proceeding any known facts that a reasonable person would consider likely to affect the impartiality of the arbitrator in the arbitration proceeding, including: (a) A financial or personal interest in the outcome of the arbitration proceeding; and (b) An existing or past relationship with any of the parties to the agreement to arbitrate or the arbitration proceeding, their counsel or representatives, a witness or another arbitrator in the proceeding.
+(a) A financial or personal interest in the outcome of the arbitration proceeding; and
+
+(b) An existing or past relationship with any of the parties to the agreement to arbitrate or the arbitration proceeding, their counsel or representatives, a witness or another arbitrator in the proceeding.
 
 (2) An arbitrator has a continuing obligation to disclose to all parties to the agreement to arbitrate and arbitration proceeding and to any other arbitrators in the proceeding any facts that the arbitrator learns after accepting appointment that a reasonable person would consider likely to affect the impartiality of the arbitrator.
 
-(3) If an arbitrator discloses a fact required by subsection
+(3) If an arbitrator discloses a fact required by subsection (1) or (2) of this section to be disclosed and a party timely objects to the appointment or continued service of the arbitrator based upon the fact disclosed, the objection may be a ground under ORS 36.705 (1)(b) for vacating an award made by the arbitrator.
 
-(1) or
-
-(2) of this section to be disclosed and a party timely objects to the appointment or continued service of the arbitrator based upon the fact disclosed, the objection may be a ground under ORS 36.705 (1)(b) for vacating an award made by the arbitrator.
-
-(4) If the arbitrator did not disclose a fact as required by subsection
-
-(1) or
-
-(2) of this section, upon timely objection by a party, the court under ORS 36.705 (1)(b) may vacate an award.
+(4) If the arbitrator did not disclose a fact as required by subsection (1) or (2) of this section, upon timely objection by a party, the court under ORS 36.705 (1)(b) may vacate an award.
 
 (5) An arbitrator appointed as a neutral arbitrator who does not disclose a known, direct and material interest in the outcome of the arbitration proceeding or a known, existing and substantial relationship with a party, the party’s counsel or representatives, a witness or another arbitrator in the proceeding is presumed to act with evident partiality under ORS 36.705 (1)(b).
 
-(6) If the parties to an arbitration proceeding agree to the procedures of an arbitration organization or any other procedures for challenges to arbitrators before an award is made, substantial compliance with those procedures is a condition precedent to a petition to vacate an award on that ground under ORS 36.705 (1)(b). [2003 c.598 §12] Note: See note under 36.600. 
+(6) If the parties to an arbitration proceeding agree to the procedures of an arbitration organization or any other procedures for challenges to arbitrators before an award is made, substantial compliance with those procedures is a condition precedent to a petition to vacate an award on that ground under ORS 36.705 (1)(b). [2003 c.598 §12]
+
+Note: See note under 36.600.
 
 ## Provenance & change history
 

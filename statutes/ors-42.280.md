@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 42.280 — Deciphering characters and translating languages. Chapter 42 (Exe
 
 ## Full text
 
-42.280 Deciphering characters and translating languages. When the characters in which an instrument is written are difficult to be deciphered, or the language is not understood by the court, evidence of persons skilled in deciphering the characters, or who understand the language, is admissible to declare the characters or the meaning of the language. 
+42.280 Deciphering characters and translating languages. When the characters in which an instrument is written are difficult to be deciphered, or the language is not understood by the court, evidence of persons skilled in deciphering the characters, or who understand the language, is admissible to declare the characters or the meaning of the language.
 
 ## Provenance & change history
 

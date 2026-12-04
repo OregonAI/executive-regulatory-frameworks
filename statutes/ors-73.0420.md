@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 73.0420 — Conversion of instrument. Chapter 73 (Negotiable Instruments), 2
 
 ## Full text
 
-73.0420 Conversion of instrument.
+73.0420 Conversion of instrument. (1) The law applicable to conversion of personal property applies to instruments. An instrument is also converted if it is taken by transfer, other than a negotiation, from a person not entitled to enforce the instrument or a bank makes or obtains payment with respect to the instrument for a person not entitled to enforce the instrument or receive payment. An action for conversion of an instrument may not be brought by:
 
-(1) The law applicable to conversion of personal property applies to instruments. An instrument is also converted if it is taken by transfer, other than a negotiation, from a person not entitled to enforce the instrument or a bank makes or obtains payment with respect to the instrument for a person not entitled to enforce the instrument or receive payment. An action for conversion of an instrument may not be brought by: (a) The issuer or acceptor of the instrument; or (b) A payee or indorsee who did not receive delivery of the instrument either directly or through delivery to an agent or a co-payee.
+(a) The issuer or acceptor of the instrument; or
 
-(2) In an action under subsection
+(b) A payee or indorsee who did not receive delivery of the instrument either directly or through delivery to an agent or a co-payee.
 
-(1) of this section, the measure of liability is presumed to be the amount payable on the instrument, but recovery may not exceed the amount of the plaintiff’s interest in the instrument.
+(2) In an action under subsection (1) of this section, the measure of liability is presumed to be the amount payable on the instrument, but recovery may not exceed the amount of the plaintiff’s interest in the instrument.
 
 (3) A representative, other than a depositary bank, who has in good faith dealt with an instrument or its proceeds on behalf of one who was not the person entitled to enforce the instrument is not liable in conversion to that person beyond the amount of any proceeds that it has not paid out. [1993 c.545 §61]
 

@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 18.788 — Compliance records. Chapter 18 (Judgments), 2025 Edition.
 
 ## Full text
 
-18.788 Compliance records. A financial institution shall maintain records of account activity and actions taken by the financial institution in response to a garnishment that are adequate to demonstrate compliance with the requirements of ORS 18.785 for a period of not less than two years after the financial institution receives the writ of garnishment. [2011 c.733 §6; 2024 c.100 §12] 
+18.788 Compliance records. A financial institution shall maintain records of account activity and actions taken by the financial institution in response to a garnishment that are adequate to demonstrate compliance with the requirements of ORS 18.785 for a period of not less than two years after the financial institution receives the writ of garnishment. [2011 c.733 §6; 2024 c.100 §12]
 
 ## Provenance & change history
 

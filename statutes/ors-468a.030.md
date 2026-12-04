@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 468A.030 — When liability for violation not applicable. Chapter 468A (Chap
 
 ## Full text
 
-468A.030 When liability for violation not applicable. The several liabilities which may be imposed pursuant to ORS 448.305, 454.010 to 454.040, 454.205 to 454.255, 454.505 to 454.535, 454.605 to 454.755 and ORS chapters 468, 468A and 468B upon persons violating the provisions of any rule, standard or order of the Environmental Quality Commission pertaining to air pollution shall not be so construed as to include any violation which was caused by an act of God, war, strife, riot or other condition as to which any negligence or willful misconduct on the part of such person was not the proximate cause. [Formerly 449.825 and then 468.300] 
+468A.030 When liability for violation not applicable. The several liabilities which may be imposed pursuant to ORS 448.305, 454.010 to 454.040, 454.205 to 454.255, 454.505 to 454.535, 454.605 to 454.755 and ORS chapters 468, 468A and 468B upon persons violating the provisions of any rule, standard or order of the Environmental Quality Commission pertaining to air pollution shall not be so construed as to include any violation which was caused by an act of God, war, strife, riot or other condition as to which any negligence or willful misconduct on the part of such person was not the proximate cause. [Formerly 449.825 and then 468.300]
 
 ## Provenance & change history
 

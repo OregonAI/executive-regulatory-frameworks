@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 659A.004 — Short title. Chapter 659A (Chapter 659A), 2025 Edition.
 
 ## Full text
 
-659A.004 Short title. The amendments to ORS 10.030, 20.107, 30.860, 93.270, 109.035, 166.155, 166.165, 174.100, 179.750, 192.630, 240.306, 338.125, 353.100, 418.648, 418.925, 421.352, 430.550, 443.739, 458.505, 659.850, 659A.003, 659A.006, 659A.030, 659A.403, 659A.406, 659A.409, 659A.421, 659A.805, 659A.815, 659A.885, 660.139 and 744.353 by sections 1 to 31, 33 and 34, chapter 100, Oregon Laws 2007, and the repeal of ORS 236.380 by section 32, chapter 100, Oregon Laws 2007, may be cited as the Oregon Equality Act. [2007 c.100 §42; 2007 c.903 §17] 
+659A.004 Short title. The amendments to ORS 10.030, 20.107, 30.860, 93.270, 109.035, 166.155, 166.165, 174.100, 179.750, 192.630, 240.306, 338.125, 353.100, 418.648, 418.925, 421.352, 430.550, 443.739, 458.505, 659.850, 659A.003, 659A.006, 659A.030, 659A.403, 659A.406, 659A.409, 659A.421, 659A.805, 659A.815, 659A.885, 660.139 and 744.353 by sections 1 to 31, 33 and 34, chapter 100, Oregon Laws 2007, and the repeal of ORS 236.380 by section 32, chapter 100, Oregon Laws 2007, may be cited as the Oregon Equality Act. [2007 c.100 §42; 2007 c.903 §17]
 
 ## Provenance & change history
 

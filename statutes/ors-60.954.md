@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 60.954 — Reservation of power to amend or repeal. Chapter 60 (Private Corp
 
 ## Full text
 
-60.954 Reservation of power to amend or repeal. All or part of this chapter may be amended or repealed at any time and all domestic and foreign corporations subject to this chapter are governed by the amendment or repeal. [1987 c.52 §2] 
+60.954 Reservation of power to amend or repeal. All or part of this chapter may be amended or repealed at any time and all domestic and foreign corporations subject to this chapter are governed by the amendment or repeal. [1987 c.52 §2]
 
 ## Provenance & change history
 

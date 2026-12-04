@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 1.140 — Manner of addressing application or proceeding to court or judge. 
 
 ## Full text
 
-1.140 Manner of addressing application or proceeding to court or judge. An application or other proceeding addressed to a court shall be addressed to it by its style as given by statute; an application or other proceeding addressed to a judicial officer shall be addressed to the judicial officer by name, without any other title than the style of office. 
+1.140 Manner of addressing application or proceeding to court or judge. An application or other proceeding addressed to a court shall be addressed to it by its style as given by statute; an application or other proceeding addressed to a judicial officer shall be addressed to the judicial officer by name, without any other title than the style of office.
 
 ## Provenance & change history
 

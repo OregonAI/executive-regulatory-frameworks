@@ -23,7 +23,7 @@ enacted: 1974
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 92.385 — Examination; public report; waiver of examination in other state.
 
 ## Full text
 
-92.385 Examination; public report; waiver of examination in other state.
+92.385 Examination; public report; waiver of examination in other state. (1) The Real Estate Commissioner may make an examination of any subdivision or series partition subject to ORS 92.305 to 92.495 to be offered for sale or lease and may make a public report of the commissioner’s findings. If a subdivision or series partition is located within this state and if no report is made within 45 days after examination of the subdivision or series partition, the report shall be deemed waived.
 
-(1) The Real Estate Commissioner may make an examination of any subdivision or series partition subject to ORS 92.305 to 92.495 to be offered for sale or lease and may make a public report of the commissioner’s findings. If a subdivision or series partition is located within this state and if no report is made within 45 days after examination of the subdivision or series partition, the report shall be deemed waived.
-
-(2) The commissioner may waive an examination of a real estate subdivision located in another state only when that state has an existing subdivision law which provides for the examination of and a public report on the real estate subdivision and only where that state will waive examination of a real estate subdivision or series partition located within this state and will accept in lieu thereof a report prepared by the commissioner under subsection
-
-(1) of this section. [1974 c.1 §8; 1975 c.643 §6; 1983 c.570 §15] 
+(2) The commissioner may waive an examination of a real estate subdivision located in another state only when that state has an existing subdivision law which provides for the examination of and a public report on the real estate subdivision and only where that state will waive examination of a real estate subdivision or series partition located within this state and will accept in lieu thereof a report prepared by the commissioner under subsection (1) of this section. [1974 c.1 §8; 1975 c.643 §6; 1983 c.570 §15]
 
 ## Provenance & change history
 

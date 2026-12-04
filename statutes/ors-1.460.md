@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 1.460 — Judge not to participate in proceedings involving self except in d
 
 ## Full text
 
-1.460 Judge not to participate in proceedings involving self except in defense. A judge who is a member of the Commission on Judicial Fitness and Disability or of the Supreme Court or who acts as a master under ORS 1.420 or 1.425 shall not participate in any proceedings involving the conduct or alleged disability of the judge except in the defense of the judge. [1967 c.294 §9; 1987 c.520 §8] 
+1.460 Judge not to participate in proceedings involving self except in defense. A judge who is a member of the Commission on Judicial Fitness and Disability or of the Supreme Court or who acts as a master under ORS 1.420 or 1.425 shall not participate in any proceedings involving the conduct or alleged disability of the judge except in the defense of the judge. [1967 c.294 §9; 1987 c.520 §8]
 
 ## Provenance & change history
 

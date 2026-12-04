@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 71.3070 — Prima facie evidence by third-party documents. Chapter 71 (Gener
 
 ## Full text
 
-71.3070 Prima facie evidence by third-party documents. A document in due form purporting to be a bill of lading, policy or certificate of insurance, official weigher’s or inspector’s certificate, consular invoice or any other document authorized or required by the contract to be issued by a third party is prima facie evidence of the document’s own authenticity and genuineness and of the facts stated in the document by the third party. [2009 c.181 §20] Note: See note under 71.3010. 
+71.3070 Prima facie evidence by third-party documents. A document in due form purporting to be a bill of lading, policy or certificate of insurance, official weigher’s or inspector’s certificate, consular invoice or any other document authorized or required by the contract to be issued by a third party is prima facie evidence of the document’s own authenticity and genuineness and of the facts stated in the document by the third party. [2009 c.181 §20]
+
+Note: See note under 71.3010.
 
 ## Provenance & change history
 

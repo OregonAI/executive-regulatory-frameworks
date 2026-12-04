@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 659A.157 — Determining family member by reason of affinity. Chapter 659A (
 
 ## Full text
 
-659A.157 Determining family member by reason of affinity. In order to determine whether an individual qualifies as a family member by reason of affinity, as that term is used in ORS 659A.150, consideration shall be given to whether there exists a significant personal bond attributable to factors, established by the Commissioner of the Bureau of Labor and Industries by rule, that, when examined in total, resemble a family relationship. [2023 c.203 §4] 
+659A.157 Determining family member by reason of affinity. In order to determine whether an individual qualifies as a family member by reason of affinity, as that term is used in ORS 659A.150, consideration shall be given to whether there exists a significant personal bond attributable to factors, established by the Commissioner of the Bureau of Labor and Industries by rule, that, when examined in total, resemble a family relationship. [2023 c.203 §4]
 
 ## Provenance & change history
 

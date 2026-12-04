@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 72A.1090 — Option to accelerate at will. Chapter 72A (Leases), 2025 Editio
 
 ## Full text
 
-72A.1090 Option to accelerate at will. A term providing that one party or the party’s successor in interest may accelerate payment or performance or require collateral or additional collateral “at will” or “when the party purports to be insecure” or in words of similar import must be construed to mean that the party has power to do so only if the party in good faith believes that the prospect of payment or performance is impaired. [1989 c.676 §9] 
+72A.1090 Option to accelerate at will. A term providing that one party or the party’s successor in interest may accelerate payment or performance or require collateral or additional collateral “at will” or “when the party purports to be insecure” or in words of similar import must be construed to mean that the party has power to do so only if the party in good faith believes that the prospect of payment or performance is impaired. [1989 c.676 §9]
 
 ## Provenance & change history
 

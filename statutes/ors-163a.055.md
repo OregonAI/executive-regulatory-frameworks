@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 163A.055 — Notice required when offender moves to another state. Chapter 1
 
 ## Full text
 
-163A.055 Notice required when offender moves to another state. When the Department of State Police learns that a person required to report under ORS 163A.010, 163A.015, 163A.020 or 163A.025 is moving to another state, the department shall notify the appropriate criminal justice agency of that state of that fact. The department is not responsible for registering and tracking a person once the person has moved from this state. [Formerly 181.816] 
+163A.055 Notice required when offender moves to another state. When the Department of State Police learns that a person required to report under ORS 163A.010, 163A.015, 163A.020 or 163A.025 is moving to another state, the department shall notify the appropriate criminal justice agency of that state of that fact. The department is not responsible for registering and tracking a person once the person has moved from this state. [Formerly 181.816]
 
 ## Provenance & change history
 

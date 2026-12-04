@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 36.150 — Additional funding. Chapter 36 (Mediation and Arbitration), 2025 
 
 ## Full text
 
-36.150 Additional funding. Portland State University, on behalf of the Mark O. Hatfield School of Government and the University of Oregon, on behalf of the University of Oregon School of Law, may accept and expend moneys from any public or private source, including the federal government, made available for the purpose of encouraging, promoting or establishing dispute resolution programs in Oregon or to facilitate and assist the schools in carrying out the responsibilities of the schools under ORS 36.100 to 36.238 and 183.502. All moneys received by the University of Oregon and Portland State University under this section shall be deposited in the Dispute Resolution Account. [1989 c.718 §11; 2003 c.791 §15; 2005 c.817 §4b; 2009 c.762 §43; 2013 c.768 §104] 
+36.150 Additional funding. Portland State University, on behalf of the Mark O. Hatfield School of Government and the University of Oregon, on behalf of the University of Oregon School of Law, may accept and expend moneys from any public or private source, including the federal government, made available for the purpose of encouraging, promoting or establishing dispute resolution programs in Oregon or to facilitate and assist the schools in carrying out the responsibilities of the schools under ORS 36.100 to 36.238 and 183.502. All moneys received by the University of Oregon and Portland State University under this section shall be deposited in the Dispute Resolution Account. [1989 c.718 §11; 2003 c.791 §15; 2005 c.817 §4b; 2009 c.762 §43; 2013 c.768 §104]
 
 ## Provenance & change history
 

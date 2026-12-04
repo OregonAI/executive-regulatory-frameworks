@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 93.530 — Execution, acknowledgment and recordation of assignments of sheri
 
 ## Full text
 
-93.530 Execution, acknowledgment and recordation of assignments of sheriffs’ certificates of sale. All assignments of sheriffs’ certificates of sale of real property on execution or mortgage foreclosure shall be executed and acknowledged and recorded in the same manner as deeds of real property. RECORDATION AND ITS EFFECTS 
+93.530 Execution, acknowledgment and recordation of assignments of sheriffs’ certificates of sale. All assignments of sheriffs’ certificates of sale of real property on execution or mortgage foreclosure shall be executed and acknowledged and recorded in the same manner as deeds of real property.
+
+RECORDATION AND ITS EFFECTS
 
 ## Provenance & change history
 

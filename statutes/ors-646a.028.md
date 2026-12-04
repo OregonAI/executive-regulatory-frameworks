@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,11 @@ ORS 646A.028 — Amount of civil penalty. Chapter 646A (Chapter 646A), 2025 Edit
 
 ## Full text
 
-646A.028 Amount of civil penalty. In addition to any other penalty provided by law, a manufacturer that sells or offers for sale a cosmetic in violation of ORS 646A.009 incurs a civil penalty of not more than $5,000 for the first day of the violation and not more than $1,000 for each day that the violation continues. [2023 c.536 §7] SALES (Health Spas) 
+646A.028 Amount of civil penalty. In addition to any other penalty provided by law, a manufacturer that sells or offers for sale a cosmetic in violation of ORS 646A.009 incurs a civil penalty of not more than $5,000 for the first day of the violation and not more than $1,000 for each day that the violation continues. [2023 c.536 §7]
+
+SALES
+
+(Health Spas)
 
 ## Provenance & change history
 

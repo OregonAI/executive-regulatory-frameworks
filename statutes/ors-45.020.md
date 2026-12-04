@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 45.020 — Affidavit described. Chapter 45 (Testimony Generally), 2025 Editi
 
 ## Full text
 
-45.020 Affidavit described. An affidavit is a written declaration under oath, made without notice to the adverse party. 
+45.020 Affidavit described. An affidavit is a written declaration under oath, made without notice to the adverse party.
 
 ## Provenance & change history
 

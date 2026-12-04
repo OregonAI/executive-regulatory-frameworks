@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 41.530 — Evidence of representations as to third persons. Chapter 41 (Evid
 
 ## Full text
 
-41.530 Evidence of representations as to third persons. No evidence is admissible to charge a person upon a representation as to the credit, skill or character of a third person, unless the representation, or some memorandum thereof, be in writing, and either subscribed by or in the handwriting of the party to be charged. 
+41.530 Evidence of representations as to third persons. No evidence is admissible to charge a person upon a representation as to the credit, skill or character of a third person, unless the representation, or some memorandum thereof, be in writing, and either subscribed by or in the handwriting of the party to be charged.
 
 ## Provenance & change history
 

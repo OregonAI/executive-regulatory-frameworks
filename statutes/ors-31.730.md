@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 31.730 — Standards for award of punitive damages; required review of award
 
 ## Full text
 
-31.730 Standards for award of punitive damages; required review of award by court; additional reduction of award for remedial measures.
-
-(1) Punitive damages are not recoverable in a civil action unless it is proven by clear and convincing evidence that the party against whom punitive damages are sought has acted with malice or has shown a reckless and outrageous indifference to a highly unreasonable risk of harm and has acted with a conscious indifference to the health, safety and welfare of others.
+31.730 Standards for award of punitive damages; required review of award by court; additional reduction of award for remedial measures. (1) Punitive damages are not recoverable in a civil action unless it is proven by clear and convincing evidence that the party against whom punitive damages are sought has acted with malice or has shown a reckless and outrageous indifference to a highly unreasonable risk of harm and has acted with a conscious indifference to the health, safety and welfare of others.
 
 (2) If an award of punitive damages is made by a jury, the court shall review the award to determine whether the award is within the range of damages that a rational juror would be entitled to award based on the record as a whole, viewing the statutory and common-law factors that allow an award of punitive damages for the specific type of claim at issue in the proceeding.
 
-(3) In addition to any reduction that may be made under subsection
-
-(2) of this section, upon the motion of a defendant the court may reduce the amount of any judgment requiring the payment of punitive damages entered against the defendant if the defendant establishes that the defendant has taken remedial measures that are reasonable under the circumstances to prevent reoccurrence of the conduct that gave rise to the claim for punitive damages. In reducing awards of punitive damages under the provisions of this subsection, the court shall consider the amount of any previous judgment for punitive damages entered against the same defendant for the same conduct giving rise to a claim for punitive damages. [Formerly 18.537] 
+(3) In addition to any reduction that may be made under subsection (2) of this section, upon the motion of a defendant the court may reduce the amount of any judgment requiring the payment of punitive damages entered against the defendant if the defendant establishes that the defendant has taken remedial measures that are reasonable under the circumstances to prevent reoccurrence of the conduct that gave rise to the claim for punitive damages. In reducing awards of punitive damages under the provisions of this subsection, the court shall consider the amount of any previous judgment for punitive damages entered against the same defendant for the same conduct giving rise to a claim for punitive damages. [Formerly 18.537]
 
 ## Provenance & change history
 

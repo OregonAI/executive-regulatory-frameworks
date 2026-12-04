@@ -23,7 +23,7 @@ enacted: 2022
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 12.200 — Suspension by war as to noncitizen. Chapter 12 (Limitations of Ac
 
 ## Full text
 
-12.200 Suspension by war as to noncitizen. When a person is a noncitizen and a subject or citizen of a country at war with the United States, the time of the continuance of the war shall not be a part of the period limited for the commencement of the action. [Amended by 2022 c.97 §3] 
+12.200 Suspension by war as to noncitizen. When a person is a noncitizen and a subject or citizen of a country at war with the United States, the time of the continuance of the war shall not be a part of the period limited for the commencement of the action. [Amended by 2022 c.97 §3]
 
 ## Provenance & change history
 

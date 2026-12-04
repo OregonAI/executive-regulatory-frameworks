@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 285B.610 — Revocation of certificate. Chapter 285B (Chapter 285B), 2025 Ed
 
 ## Full text
 
-285B.610 Revocation of certificate.
+285B.610 Revocation of certificate. (1) The Oregon Business Development Department may revoke a certificate issued under ORS 285B.605 if the department finds that:
 
-(1) The Oregon Business Development Department may revoke a certificate issued under ORS 285B.605 if the department finds that: (a) The certificate was obtained by fraud or misrepresentation; or (b) The certified employer fails to meet the requirements of ORS 285B.605.
+(a) The certificate was obtained by fraud or misrepresentation; or
 
-(2) If the certificate is revoked pursuant to subsection
+(b) The certified employer fails to meet the requirements of ORS 285B.605.
 
-(1) of this section, the department shall proceed to recoup any loan moneys disbursed to the employer pursuant to ORS 285B.615. [2011 c.549 §5] Note: See note under 285B.600. 
+(2) If the certificate is revoked pursuant to subsection (1) of this section, the department shall proceed to recoup any loan moneys disbursed to the employer pursuant to ORS 285B.615. [2011 c.549 §5]
+
+Note: See note under 285B.600.
 
 ## Provenance & change history
 

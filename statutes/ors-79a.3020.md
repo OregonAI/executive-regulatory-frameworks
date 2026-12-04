@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 79A.3020 — UCC 9-302. Law governing perfection and priority of agricultura
 
 ## Full text
 
-79A.3020 UCC 9-302. Law governing perfection and priority of agricultural liens. While farm products are located in a jurisdiction, the local law of that jurisdiction governs perfection, the effect of perfection or nonperfection and the priority of an agricultural lien on the farm products. [Formerly 79.0302] 
+79A.3020 UCC 9-302. Law governing perfection and priority of agricultural liens. While farm products are located in a jurisdiction, the local law of that jurisdiction governs perfection, the effect of perfection or nonperfection and the priority of an agricultural lien on the farm products. [Formerly 79.0302]
 
 ## Provenance & change history
 

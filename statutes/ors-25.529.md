@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,29 +50,27 @@ ORS 25.529 — Filing order with court; order effective as circuit court judgmen
 
 ## Full text
 
-25.529 Filing order with court; order effective as circuit court judgment.
+25.529 Filing order with court; order effective as circuit court judgment. (1) The documents required to be filed for purposes of subsection (2) of this section include all the following:
 
-(1) The documents required to be filed for purposes of subsection
+(a) A true copy of any order entered, filed or registered by the administrator or administrative law judge pursuant to ORS 25.501 to 25.556 or ORS chapter 110.
 
-(2) of this section include all the following: (a) A true copy of any order entered, filed or registered by the administrator or administrative law judge pursuant to ORS 25.501 to 25.556 or ORS chapter 110. (b) A true copy of the return of service, if applicable. (c) A separate statement containing the information required to be contained in a judgment under ORS 18.042 (2).
+(b) A true copy of the return of service, if applicable.
 
-(2) The documents described under subsection
+(c) A separate statement containing the information required to be contained in a judgment under ORS 18.042 (2).
 
-(1) of this section shall be filed in the office of the clerk of the circuit court in the county in which either the parent or the dependent child resides or in the county where the court order was entered if the administrative order is an order modifying a court order. Upon receipt of the documents, the clerk shall enter the order in the register of the circuit court, shall note in the register that the order creates a lien and shall make the notations required by ORS 18.075 in the judgment lien record maintained under ORS 18.075.
+(2) The documents described under subsection (1) of this section shall be filed in the office of the clerk of the circuit court in the county in which either the parent or the dependent child resides or in the county where the court order was entered if the administrative order is an order modifying a court order. Upon receipt of the documents, the clerk shall enter the order in the register of the circuit court, shall note in the register that the order creates a lien and shall make the notations required by ORS 18.075 in the judgment lien record maintained under ORS 18.075.
 
-(3) Upon entry in the register under subsection
+(3) Upon entry in the register under subsection (2) of this section, the order shall have all the force, effect and attributes of a judgment of the circuit court, including but not limited to:
 
-(2) of this section, the order shall have all the force, effect and attributes of a judgment of the circuit court, including but not limited to: (a) Creation of a judgment lien under ORS chapter 18; and (b) Ability to be enforced by contempt proceedings and pursuant to ORS 18.252 to 18.993.
+(a) Creation of a judgment lien under ORS chapter 18; and
 
-(4) Notwithstanding subsections
+(b) Ability to be enforced by contempt proceedings and pursuant to ORS 18.252 to 18.993.
 
-(2) and
-
-(3) of this section, the entry in the register of an order of the administrator or administrative law judge does not preclude any subsequent proceeding or remedy available under ORS 25.501 to 25.556.
+(4) Notwithstanding subsections (2) and (3) of this section, the entry in the register of an order of the administrator or administrative law judge does not preclude any subsequent proceeding or remedy available under ORS 25.501 to 25.556.
 
 (5) An order filed under this section that modifies a previously filed order or a previously entered judgment may contain provisions that were included in the order or judgment.
 
-(6) A court or administrative order of another state may be filed, or if appropriate, registered, pursuant to this section for the purposes of ORS chapter 110. Notwithstanding any other provision of ORS 25.501 to 25.556, an order of another state registered pursuant to ORS 110.605 to 110.611 may not be modified unless the requirements of ORS 110.626 to 110.637 are met. [Formerly 416.440] 
+(6) A court or administrative order of another state may be filed, or if appropriate, registered, pursuant to this section for the purposes of ORS chapter 110. Notwithstanding any other provision of ORS 25.501 to 25.556, an order of another state registered pursuant to ORS 110.605 to 110.611 may not be modified unless the requirements of ORS 110.626 to 110.637 are met. [Formerly 416.440]
 
 ## Provenance & change history
 

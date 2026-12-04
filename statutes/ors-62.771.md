@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 62.771 — Revocation of election to be governed as employee cooperative. Ch
 
 ## Full text
 
-62.771 Revocation of election to be governed as employee cooperative. An employee cooperative may revoke its election under ORS 62.765 to 62.792 by a vote of two-thirds of the members and through amendment to its articles of incorporation filed in accordance with this chapter. [1987 c.677 §14] 
+62.771 Revocation of election to be governed as employee cooperative. An employee cooperative may revoke its election under ORS 62.765 to 62.792 by a vote of two-thirds of the members and through amendment to its articles of incorporation filed in accordance with this chapter. [1987 c.677 §14]
 
 ## Provenance & change history
 

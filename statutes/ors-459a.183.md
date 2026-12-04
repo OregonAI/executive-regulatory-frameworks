@@ -23,7 +23,7 @@ enacted: 2022
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 459A.183 — Mattress Stewardship Fund. Chapter 459A (Chapter 459A), 2025 Ed
 
 ## Full text
 
-459A.183 Mattress Stewardship Fund. The Mattress Stewardship Fund is established, separate and distinct from the General Fund. All moneys in the Mattress Stewardship Fund are continuously appropriated to the Department of Environmental Quality and may be used only to pay the costs of administering, implementing and enforcing ORS 459A.150 to 459A.189. [2022 c.102 §12] Note: See note under 459A.150. 
+459A.183 Mattress Stewardship Fund. The Mattress Stewardship Fund is established, separate and distinct from the General Fund. All moneys in the Mattress Stewardship Fund are continuously appropriated to the Department of Environmental Quality and may be used only to pay the costs of administering, implementing and enforcing ORS 459A.150 to 459A.189. [2022 c.102 §12]
+
+Note: See note under 459A.150.
 
 ## Provenance & change history
 

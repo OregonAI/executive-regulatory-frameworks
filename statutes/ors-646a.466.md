@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 646A.466 — Replacement or refund after attempt to repair. Chapter 646A (Ch
 
 (2) In the case of a lease, refund to the dealer and to any other holder of a perfected security interest, as their interest may appear, the current value of the lease and refund to the consumer the amount that the consumer paid under the lease plus any collateral costs, less a reasonable allowance for use; or
 
-(3) Provide a conforming replacement. [Formerly 646.488] 
+(3) Provide a conforming replacement. [Formerly 646.488]
 
 ## Provenance & change history
 

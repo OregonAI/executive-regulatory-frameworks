@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 91.130 — Eviction of purchaser or seller of property; notice required. Cha
 
 ## Full text
 
-91.130 Eviction of purchaser or seller of property; notice required. A dwelling unit purchaser or seller described in ORS 90.110
-
-(2) may only be evicted pursuant to ORS 105.100 to 105.168 after at least 24 hours’ written notice of the termination of the occupancy or a notice period set forth in a written agreement of sale, whichever is longer. This section does not create the relationship of landlord and tenant between the seller and purchaser. [2001 c.596 §2] 
+91.130 Eviction of purchaser or seller of property; notice required. A dwelling unit purchaser or seller described in ORS 90.110 (2) may only be evicted pursuant to ORS 105.100 to 105.168 after at least 24 hours’ written notice of the termination of the occupancy or a notice period set forth in a written agreement of sale, whichever is longer. This section does not create the relationship of landlord and tenant between the seller and purchaser. [2001 c.596 §2]
 
 ## Provenance & change history
 

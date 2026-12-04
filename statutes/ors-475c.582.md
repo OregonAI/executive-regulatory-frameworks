@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 475C.582 — Authority of State Department of Agriculture, Oregon Liquor and
 
 ## Full text
 
-475C.582 Authority of State Department of Agriculture, Oregon Liquor and Cannabis Commission for certain violations of ORS 475C.540 to 475C.586.
+475C.582 Authority of State Department of Agriculture, Oregon Liquor and Cannabis Commission for certain violations of ORS 475C.540 to 475C.586. (1) If a person violates a provision of ORS 475C.540 to 475C.586 or a rule adopted under ORS 475C.540 to 475C.586 with regard to an industrial hemp-derived vapor item:
 
-(1) If a person violates a provision of ORS 475C.540 to 475C.586 or a rule adopted under ORS 475C.540 to 475C.586 with regard to an industrial hemp-derived vapor item: (a) The State Department of Agriculture may impose disciplinary action described in ORS 571.285 and impose a civil penalty under ORS 571.348 if the person is a grower or handler licensed under ORS 571.281. (b) The Oregon Liquor and Cannabis Commission may impose a civil penalty under ORS 475C.644 if the person is not a grower or handler licensed under ORS 571.281.
+(a) The State Department of Agriculture may impose disciplinary action described in ORS 571.285 and impose a civil penalty under ORS 571.348 if the person is a grower or handler licensed under ORS 571.281.
 
-(2) The commission and the department may adopt rules to carry out this section. [2021 c.646 §7; 2025 c.2 §32] 
+(b) The Oregon Liquor and Cannabis Commission may impose a civil penalty under ORS 475C.644 if the person is not a grower or handler licensed under ORS 571.281.
+
+(2) The commission and the department may adopt rules to carry out this section. [2021 c.646 §7; 2025 c.2 §32]
 
 ## Provenance & change history
 

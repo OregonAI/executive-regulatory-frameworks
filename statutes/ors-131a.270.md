@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 131A.270 — Consolidation of actions. Chapter 131A (Civil Forfeiture), 2025
 
 ## Full text
 
-131A.270 Consolidation of actions.
+131A.270 Consolidation of actions. (1) A forfeiture action may be consolidated with any other action that relates to the same property or parties on motion by any party in the forfeiture action.
 
-(1) A forfeiture action may be consolidated with any other action that relates to the same property or parties on motion by any party in the forfeiture action.
+(2) Upon motion by the state or other public body, or any criminal defendant who is also a claimant, a forfeiture action under this section may be consolidated for trial or other resolution with any related criminal proceeding. Trial or other resolution of the forfeiture action shall immediately follow the resolution of the related criminal proceeding, shall be part of the other proceeding and shall be heard by the same trier of fact. Any objection by the defendant to the consolidation, or any motion by the defendant to sever the related criminal case from the forfeiture action, constitutes a waiver of double jeopardy as to the related criminal action and the forfeiture action. [2009 c.78 §35]
 
-(2) Upon motion by the state or other public body, or any criminal defendant who is also a claimant, a forfeiture action under this section may be consolidated for trial or other resolution with any related criminal proceeding. Trial or other resolution of the forfeiture action shall immediately follow the resolution of the related criminal proceeding, shall be part of the other proceeding and shall be heard by the same trier of fact. Any objection by the defendant to the consolidation, or any motion by the defendant to sever the related criminal case from the forfeiture action, constitutes a waiver of double jeopardy as to the related criminal action and the forfeiture action. [2009 c.78 §35] (Special Motion for Release of Property) 
+(Special Motion for Release of Property)
 
 ## Provenance & change history
 

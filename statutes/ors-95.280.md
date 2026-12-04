@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 95.280 — Extinguishment of claim for relief. Chapter 95 (Uniform Voidable 
 
 (2) Under ORS 95.230 (1)(b) or 95.240 (1), within four years after the transfer was made or the obligation was incurred; or
 
-(3) Under ORS 95.240 (2), within one year after the transfer was made or the obligation was incurred. [1985 c.664 §9; 2023 c.83 §12] 
+(3) Under ORS 95.240 (2), within one year after the transfer was made or the obligation was incurred. [1985 c.664 §9; 2023 c.83 §12]
 
 ## Provenance & change history
 

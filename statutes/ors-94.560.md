@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -62,7 +62,9 @@ ORS 94.560 — Legislative findings. Chapter 94 (Real Property Development), 202
 
 (6) It is essential that the Legislative Assembly establish basic statutory requirements for disclosure to first and subsequent buyers, for the organization of the homeowners association, and for a process by which administrative responsibility for the planned community is transferred from the developer to the association of individual owners.
 
-(7) ORS 94.550 to 94.783 are intended to make developers, their legal counsel and homeowners in Oregon homeowners associations the beneficiaries of experience accumulated under Oregon’s condominium law and gathered from members of existing Oregon homeowners associations and associations in parts of the country where the record of experience is longer than that in Oregon. [1981 c.782 §3a] (Creation of Planned Community) 
+(7) ORS 94.550 to 94.783 are intended to make developers, their legal counsel and homeowners in Oregon homeowners associations the beneficiaries of experience accumulated under Oregon’s condominium law and gathered from members of existing Oregon homeowners associations and associations in parts of the country where the record of experience is longer than that in Oregon. [1981 c.782 §3a]
+
+(Creation of Planned Community)
 
 ## Provenance & change history
 

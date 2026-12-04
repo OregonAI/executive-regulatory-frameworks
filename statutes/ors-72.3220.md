@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 72.3220 — Delivery “ex-ship”. Chapter 72 (Sales), 2025 Edition.
 
 ## Full text
 
-72.3220 Delivery “ex-ship.”
+72.3220 Delivery “ex-ship.” (1) Unless otherwise agreed a term for delivery of goods “ex-ship” (which means from the carrying vessel) or in equivalent language is not restricted to a particular ship and requires delivery from a ship which has reached a place at the named port of destination where goods of the kind are usually discharged.
 
-(1) Unless otherwise agreed a term for delivery of goods “ex-ship” (which means from the carrying vessel) or in equivalent language is not restricted to a particular ship and requires delivery from a ship which has reached a place at the named port of destination where goods of the kind are usually discharged.
+(2) Under such a term unless otherwise agreed:
 
-(2) Under such a term unless otherwise agreed: (a) The seller must discharge all liens arising out of the carriage and furnish the buyer with a direction which puts the carrier under a duty to deliver the goods; and (b) The risk of loss does not pass to the buyer until the goods leave the ship’s tackle or are otherwise properly unloaded. [1961 c.726 §72.3220] 
+(a) The seller must discharge all liens arising out of the carriage and furnish the buyer with a direction which puts the carrier under a duty to deliver the goods; and
+
+(b) The risk of loss does not pass to the buyer until the goods leave the ship’s tackle or are otherwise properly unloaded. [1961 c.726 §72.3220]
 
 ## Provenance & change history
 

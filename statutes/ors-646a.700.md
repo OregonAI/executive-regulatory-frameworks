@@ -23,7 +23,7 @@ enacted: 2008
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 646A.700 — Short title. Chapter 646A (Chapter 646A), 2025 Edition.
 
 ## Full text
 
-646A.700 Short title. ORS 646A.702 to 646A.720 and 646A.725 to 646A.750 may be cited as the Mortgage Rescue Fraud Protection Act. [2008 c.19 §1] 
+646A.700 Short title. ORS 646A.702 to 646A.720 and 646A.725 to 646A.750 may be cited as the Mortgage Rescue Fraud Protection Act. [2008 c.19 §1]
 
 ## Provenance & change history
 

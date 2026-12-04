@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.135 — Investment in bank service corporation. Chapter 708A (Chapter 7
 
 ## Full text
 
-708A.135 Investment in bank service corporation. An Oregon commercial bank may invest not more than 10 percent of its capital in a bank service corporation. An Oregon commercial bank shall not invest more than five percent of its total assets in a bank service corporation. [1997 c.631 §122] 
+708A.135 Investment in bank service corporation. An Oregon commercial bank may invest not more than 10 percent of its capital in a bank service corporation. An Oregon commercial bank shall not invest more than five percent of its total assets in a bank service corporation. [1997 c.631 §122]
 
 ## Provenance & change history
 

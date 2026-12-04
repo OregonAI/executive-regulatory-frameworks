@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 63.955 — Interstate application. Chapter 63 (Limited Liability Companies),
 
 ## Full text
 
-63.955 Interstate application. A limited liability company organized and existing under this chapter may conduct its business, carry on its operations and have and exercise the powers granted by this chapter in any state, territory, district or possession of the United States, or in any foreign country. [1993 c.173 §104] 
+63.955 Interstate application. A limited liability company organized and existing under this chapter may conduct its business, carry on its operations and have and exercise the powers granted by this chapter in any state, territory, district or possession of the United States, or in any foreign country. [1993 c.173 §104]
 
 ## Provenance & change history
 

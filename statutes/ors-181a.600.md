@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 181A.600 — Limitation on accreditation of training programs. Chapter 181A 
 
 ## Full text
 
-181A.600 Limitation on accreditation of training programs.
+181A.600 Limitation on accreditation of training programs. (1) Notwithstanding ORS 181A.410 (1)(g) and 181A.590 (3), the Department of Public Safety Standards and Training may not accredit any public safety personnel training program provided by a public safety agency or any educational program as equivalent to the minimum training required for basic certification as a police officer under ORS 181A.490.
 
-(1) Notwithstanding ORS 181A.410 (1)(g) and 181A.590 (3), the Department of Public Safety Standards and Training may not accredit any public safety personnel training program provided by a public safety agency or any educational program as equivalent to the minimum training required for basic certification as a police officer under ORS 181A.490.
+(2) Subsection (1) of this section does not apply to Department of State Police training programs or the Oregon Police Corps training program.
 
-(2) Subsection
-
-(1) of this section does not apply to Department of State Police training programs or the Oregon Police Corps training program.
-
-(3) As used in this section, “Oregon Police Corps training program” means the residential, basic law enforcement training program that is required of Oregon participants in the scholarship program administered by the United States Department of Justice that is designed to address violent crime by helping state and local law enforcement agencies increase the number of officers with advanced education and training assigned to community patrol. [Formerly 181.657] 
+(3) As used in this section, “Oregon Police Corps training program” means the residential, basic law enforcement training program that is required of Oregon participants in the scholarship program administered by the United States Department of Justice that is designed to address violent crime by helping state and local law enforcement agencies increase the number of officers with advanced education and training assigned to community patrol. [Formerly 181.657]
 
 ## Provenance & change history
 

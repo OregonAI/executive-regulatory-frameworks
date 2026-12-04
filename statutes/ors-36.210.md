@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,13 +51,13 @@ ORS 36.210 — Liability of mediators and programs. Chapter 36 (Mediation and Ar
 
 ## Full text
 
-36.210 Liability of mediators and programs.
-
-(1) Mediators, mediation programs and dispute resolution programs are not civilly liable for any act or omission done or made while engaged in efforts to assist or facilitate a mediation or in providing other dispute resolution services, unless the act or omission was made or done in bad faith, with malicious intent or in a manner exhibiting a willful, wanton disregard of the rights, safety or property of another.
+36.210 Liability of mediators and programs. (1) Mediators, mediation programs and dispute resolution programs are not civilly liable for any act or omission done or made while engaged in efforts to assist or facilitate a mediation or in providing other dispute resolution services, unless the act or omission was made or done in bad faith, with malicious intent or in a manner exhibiting a willful, wanton disregard of the rights, safety or property of another.
 
 (2) Mediators, mediation programs and dispute resolution programs are not civilly liable for the disclosure of a confidential mediation communication unless the disclosure was made in bad faith, with malicious intent or in a manner exhibiting a willful, wanton disregard of the rights, safety or property of another.
 
-(3) The limitations on liability provided by this section apply to the officers, directors, employees and agents of mediation programs and dispute resolution programs. [1989 c.718 §24; 1995 c.678 §2; 1997 c.670 §12; 2001 c.72 §1; 2003 c.791 §§22,22a] (Confidentiality of Mediation Communications and Agreements) 
+(3) The limitations on liability provided by this section apply to the officers, directors, employees and agents of mediation programs and dispute resolution programs. [1989 c.718 §24; 1995 c.678 §2; 1997 c.670 §12; 2001 c.72 §1; 2003 c.791 §§22,22a]
+
+(Confidentiality of Mediation Communications and Agreements)
 
 ## Provenance & change history
 

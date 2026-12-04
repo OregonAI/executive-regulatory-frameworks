@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,7 +60,9 @@ ORS 94.975 — False practices prohibited. Chapter 94 (Real Property Development
 
 (5) Issue, circulate or publish any advertising matter or make any written representation, unless the name of the person issuing, circulating or publishing the matter or making the representation is clearly indicated; or
 
-(6) Make any statement or representation, or issue, circulate or publish any advertising matter containing any statement that the membership camping contract has been in any way approved or indorsed by the Real Estate Commissioner. [1991 c.377 §2] Note: 94.975 and 94.976 were added to and made a part of 94.953 to 94.989 by legislative action but were not added to any other series. See Preface to Oregon Revised Statutes for further explanation. 
+(6) Make any statement or representation, or issue, circulate or publish any advertising matter containing any statement that the membership camping contract has been in any way approved or indorsed by the Real Estate Commissioner. [1991 c.377 §2]
+
+Note: 94.975 and 94.976 were added to and made a part of 94.953 to 94.989 by legislative action but were not added to any other series. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

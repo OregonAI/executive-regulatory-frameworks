@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,9 @@ ORS 74A.2040 — Refund of payment and duty of customer to report with respect t
 
 ## Full text
 
-74A.2040 Refund of payment and duty of customer to report with respect to unauthorized payment order.
+74A.2040 Refund of payment and duty of customer to report with respect to unauthorized payment order. (1) If a receiving bank accepts a payment order issued in the name of its customer as sender which is not authorized and not effective as the order of the customer under ORS 74A.2020 or not enforceable, in whole or in part, against the customer under ORS 74A.2030, the bank shall refund any payment of the payment order received from the customer to the extent the bank is not entitled to enforce payment and shall pay interest on the refundable amount calculated from the date the bank received payment to the date of the refund. However, the customer is not entitled to interest from the bank on the amount to be refunded if the customer fails to exercise ordinary care to determine that the order was not authorized by the customer and to notify the bank of the relevant facts within a reasonable time not exceeding 90 days after the date the customer received notification from the bank that the order was accepted or that the customer’s account was debited with respect to the order. The bank is not entitled to any recovery from the customer on account of a failure by the customer to give notification as stated in this section.
 
-(1) If a receiving bank accepts a payment order issued in the name of its customer as sender which is not authorized and not effective as the order of the customer under ORS 74A.2020 or not enforceable, in whole or in part, against the customer under ORS 74A.2030, the bank shall refund any payment of the payment order received from the customer to the extent the bank is not entitled to enforce payment and shall pay interest on the refundable amount calculated from the date the bank received payment to the date of the refund. However, the customer is not entitled to interest from the bank on the amount to be refunded if the customer fails to exercise ordinary care to determine that the order was not authorized by the customer and to notify the bank of the relevant facts within a reasonable time not exceeding 90 days after the date the customer received notification from the bank that the order was accepted or that the customer’s account was debited with respect to the order. The bank is not entitled to any recovery from the customer on account of a failure by the customer to give notification as stated in this section.
-
-(2) Reasonable time under subsection
-
-(1) of this section may be fixed by agreement as stated in ORS 71.3020 (2), but the obligation of a receiving bank to refund payment as stated in subsection
-
-(1) of this section may not otherwise be varied by agreement. [1991 c.442 §12; 2009 c.181 §48] 
+(2) Reasonable time under subsection (1) of this section may be fixed by agreement as stated in ORS 71.3020 (2), but the obligation of a receiving bank to refund payment as stated in subsection (1) of this section may not otherwise be varied by agreement. [1991 c.442 §12; 2009 c.181 §48]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 657B.005 — Legislative findings. Chapter 657B (Family and Medical Leave In
 
 (1) Employees experience a variety of caregiving obligations that interfere with work time.
 
-(2) It is in the public interest to create a family and medical leave insurance program to provide to employees and certain other individuals compensated time off from work to care for and bond with a child during the first year after the child’s birth or arrival through adoption or foster care, to provide care for a family member who has a serious health condition or to recover from an employee’s or an individual’s own serious health condition. [2019 c.700 §1] 
+(2) It is in the public interest to create a family and medical leave insurance program to provide to employees and certain other individuals compensated time off from work to care for and bond with a child during the first year after the child’s birth or arrival through adoption or foster care, to provide care for a family member who has a serious health condition or to recover from an employee’s or an individual’s own serious health condition. [2019 c.700 §1]
 
 ## Provenance & change history
 

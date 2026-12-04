@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,17 @@ ORS 475C.379 — Unlawful production of marijuana. Chapter 475C (Chapter 475C), 
 
 ## Full text
 
-475C.379 Unlawful production of marijuana.
+475C.379 Unlawful production of marijuana. (1) A person commits the crime of unlawful production of marijuana if the person produces marijuana or industrial hemp:
 
-(1) A person commits the crime of unlawful production of marijuana if the person produces marijuana or industrial hemp: (a) At a location that is not confirmed by the Oregon Health Authority, the Oregon Liquor and Cannabis Commission or the State Department of Agriculture to be the location of an industrial hemp operation registered or licensed under ORS 571.281, a premises for which a license was issued under ORS 475C.085 or a marijuana grow site registered under ORS 475C.792; and (b) In an amount that is not allowed by state law.
+(a) At a location that is not confirmed by the Oregon Health Authority, the Oregon Liquor and Cannabis Commission or the State Department of Agriculture to be the location of an industrial hemp operation registered or licensed under ORS 571.281, a premises for which a license was issued under ORS 475C.085 or a marijuana grow site registered under ORS 475C.792; and
+
+(b) In an amount that is not allowed by state law.
 
 (2) Unlawful production of marijuana is a Class A misdemeanor.
 
-(3) Marijuana or industrial hemp that is unlawfully produced, as described in subsection
+(3) Marijuana or industrial hemp that is unlawfully produced, as described in subsection (1) of this section, is considered contraband and may be destroyed by a law enforcement agency. [2021 c.542 §41]
 
-(1) of this section, is considered contraband and may be destroyed by a law enforcement agency. [2021 c.542 §41] (Defenses, Protection and Setting Aside of Conviction) 
+(Defenses, Protection and Setting Aside of Conviction)
 
 ## Provenance & change history
 

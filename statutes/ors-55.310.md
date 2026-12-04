@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 55.310 — Stay of proceedings without undertaking. Chapter 55 (Appeals), 20
 
 ## Full text
 
-55.310 Stay of proceedings without undertaking. If the judgment from which the appeal is taken is in favor of the appellant, the proceedings on the judgment are stayed by the filing of the notice of appeal and the undertaking for the costs of the appeal. [2025 c.268 §26] 
+55.310 Stay of proceedings without undertaking. If the judgment from which the appeal is taken is in favor of the appellant, the proceedings on the judgment are stayed by the filing of the notice of appeal and the undertaking for the costs of the appeal. [2025 c.268 §26]
 
 ## Provenance & change history
 

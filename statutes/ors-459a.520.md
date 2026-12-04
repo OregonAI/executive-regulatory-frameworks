@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,19 +49,25 @@ ORS 459A.520 — Minimum recycled content for directories. Chapter 459A (Chapter
 
 ## Full text
 
-459A.520 Minimum recycled content for directories.
+459A.520 Minimum recycled content for directories. (1) Every directory publisher shall ensure that directories distributed in Oregon:
 
-(1) Every directory publisher shall ensure that directories distributed in Oregon: (a) Have a minimum recycled content of at least 25 percent by weight, with no less than 15 percent of the total weight consisting of post-consumer waste, if: (A) The recycled-content paper is available on the market; and (B) The recycled-content paper is of the same quality as paper made from virgin material; (b) Use bindings that do not impede recycling; and (c) Use inks that do not impede recycling.
+(a) Have a minimum recycled content of at least 25 percent by weight, with no less than 15 percent of the total weight consisting of post-consumer waste, if:
+
+(A) The recycled-content paper is available on the market; and
+
+(B) The recycled-content paper is of the same quality as paper made from virgin material;
+
+(b) Use bindings that do not impede recycling; and
+
+(c) Use inks that do not impede recycling.
 
 (2) For each local jurisdiction where directories are distributed, directory publishers will cooperate with local government agencies to ensure that recycling opportunities exist for directories at the time the directories are distributed provided markets exist for the directories.
 
-(3) The Department of Environmental Quality shall develop a report format and survey directory publishers in Oregon on an annual basis to determine whether the publishers are meeting the requirements under subsections
+(3) The Department of Environmental Quality shall develop a report format and survey directory publishers in Oregon on an annual basis to determine whether the publishers are meeting the requirements under subsections (1) and (2) of this section.
 
-(1) and
+(4) As used in this section, “directory” means a telephone directory that weighs one pound or more for a local jurisdiction in Oregon distributed in this state. [1991 c.385 §33; 2005 c.22 §336]
 
-(2) of this section.
-
-(4) As used in this section, “directory” means a telephone directory that weighs one pound or more for a local jurisdiction in Oregon distributed in this state. [1991 c.385 §33; 2005 c.22 §336] (Glass) 
+(Glass)
 
 ## Provenance & change history
 

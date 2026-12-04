@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,39 @@ ORS 708A.650 — Banking days; holidays. Chapter 708A (Chapter 708A), 2025 Editi
 
 ## Full text
 
-708A.650 Banking days; holidays.
+708A.650 Banking days; holidays. (1) As used in this section:
 
-(1) As used in this section: (a) “Bank” means any banking institution, out-of-state state bank, out-of-state federal bank, national bank or extranational institution that engages in banking business in this state. (b) “Banking day” means any day that is not an optional bank holiday. (c) “Emergency” means any condition or occurrence that may interfere with conducting normal business operations at one or more of a bank’s offices, or that poses an imminent or existing threat to the safety or security of persons or property. (d) “Open for conducting banking business” means the office or offices of a bank are open to the public for carrying on substantially all business functions of the bank. (e) “Optional bank holiday” means: (A) Each Saturday and Sunday. (B) New Year’s Day on January 1. (C) Martin Luther King, Jr.’s birthday on the third Monday in January. (D) Presidents Day on the third Monday in February. (E) Memorial Day on the last Monday in May. (F) Independence Day on July 4. (G) Labor Day on the first Monday in September. (H) Columbus Day on the second Monday in October. (I) Veterans Day on November 11. (J) Thanksgiving Day on the fourth Thursday in November. (K) Christmas Day on December 25.
+(a) “Bank” means any banking institution, out-of-state state bank, out-of-state federal bank, national bank or extranational institution that engages in banking business in this state.
+
+(b) “Banking day” means any day that is not an optional bank holiday.
+
+(c) “Emergency” means any condition or occurrence that may interfere with conducting normal business operations at one or more of a bank’s offices, or that poses an imminent or existing threat to the safety or security of persons or property.
+
+(d) “Open for conducting banking business” means the office or offices of a bank are open to the public for carrying on substantially all business functions of the bank.
+
+(e) “Optional bank holiday” means:
+
+(A) Each Saturday and Sunday.
+
+(B) New Year’s Day on January 1.
+
+(C) Martin Luther King, Jr.’s birthday on the third Monday in January.
+
+(D) Presidents Day on the third Monday in February.
+
+(E) Memorial Day on the last Monday in May.
+
+(F) Independence Day on July 4.
+
+(G) Labor Day on the first Monday in September.
+
+(H) Columbus Day on the second Monday in October.
+
+(I) Veterans Day on November 11.
+
+(J) Thanksgiving Day on the fourth Thursday in November.
+
+(K) Christmas Day on December 25.
 
 (2) A bank may observe an optional bank holiday, other than a Saturday, that falls on a Saturday on the Saturday or on the preceding Friday. A bank may observe an optional bank holiday, other than a Sunday, that falls on a Sunday on the Sunday or on the succeeding Monday.
 
@@ -66,7 +96,7 @@ ORS 708A.650 — Banking days; holidays. Chapter 708A (Chapter 708A), 2025 Editi
 
 (8) The principal officers of a bank may close the principal office or any branch of the bank on any day designated, by proclamation of the President of the United States or the Governor of this state, as a day of mourning, rejoicing, or other special observance.
 
-(9) If an obligation that is payable at, by or through a bank falls due on a day on which the bank remains closed under this section, the obligation is due and payable on the next banking day on which the bank is open. Any act authorized, required or permitted to be performed at, by or with respect to any bank on a day on which the bank remains closed may be performed on the next banking day on which the bank is open, without liability or a loss of rights of any kind as a result of the closing. [1997 c.631 §1c; 1999 c.59 §218; 2015 c.244 §73] 
+(9) If an obligation that is payable at, by or through a bank falls due on a day on which the bank remains closed under this section, the obligation is due and payable on the next banking day on which the bank is open. Any act authorized, required or permitted to be performed at, by or with respect to any bank on a day on which the bank remains closed may be performed on the next banking day on which the bank is open, without liability or a loss of rights of any kind as a result of the closing. [1997 c.631 §1c; 1999 c.59 §218; 2015 c.244 §73]
 
 ## Provenance & change history
 

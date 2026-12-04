@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 63.011 — Effective time and date of document. Chapter 63 (Limited Liabilit
 
 ## Full text
 
-63.011 Effective time and date of document.
+63.011 Effective time and date of document. (1) Except as provided in subsection (2) of this section and ORS 63.014 (3), a document accepted for filing is effective on the date it is filed by the Secretary of State and at the time, if any, specified in the document as its effective time or at 12:01 a.m. on that date if no effective time is specified.
 
-(1) Except as provided in subsection
-
-(2) of this section and ORS 63.014 (3), a document accepted for filing is effective on the date it is filed by the Secretary of State and at the time, if any, specified in the document as its effective time or at 12:01 a.m. on that date if no effective time is specified.
-
-(2) If a document specifies a delayed effective time and date, the document becomes effective at the time and date specified. If a document specifies a delayed effective date but no time, the document becomes effective at 12:01 a.m. on that date. A delayed effective date for a document may not be later than the 90th day after the date it is filed. [1993 c.173 §5] 
+(2) If a document specifies a delayed effective time and date, the document becomes effective at the time and date specified. If a document specifies a delayed effective date but no time, the document becomes effective at 12:01 a.m. on that date. A delayed effective date for a document may not be later than the 90th day after the date it is filed. [1993 c.173 §5]
 
 ## Provenance & change history
 

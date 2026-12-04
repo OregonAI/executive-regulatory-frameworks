@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 279C.829 — Agreement with other state to pay less than prevailing rate of 
 
 ## Full text
 
-279C.829 Agreement with other state to pay less than prevailing rate of wage. Notwithstanding any other provision of law, a contracting agency may not enter into an agreement with another state or a political subdivision or agency of another state in which the contracting agency agrees that a contractor or subcontractor may pay less than the prevailing rate of wage determined in accordance with ORS 279C.815 under the terms of a contract for public works to which the contracting agency is a party or of which the contracting agency is a beneficiary. [2009 c.322 §2] 
+279C.829 Agreement with other state to pay less than prevailing rate of wage. Notwithstanding any other provision of law, a contracting agency may not enter into an agreement with another state or a political subdivision or agency of another state in which the contracting agency agrees that a contractor or subcontractor may pay less than the prevailing rate of wage determined in accordance with ORS 279C.815 under the terms of a contract for public works to which the contracting agency is a party or of which the contracting agency is a beneficiary. [2009 c.322 §2]
 
 ## Provenance & change history
 

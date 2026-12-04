@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,13 @@ ORS 72A.2080 — Modification, rescission and waiver. Chapter 72A (Leases), 2025
 
 ## Full text
 
-72A.2080 Modification, rescission and waiver.
-
-(1) An agreement modifying a lease contract needs no consideration to be binding.
+72A.2080 Modification, rescission and waiver. (1) An agreement modifying a lease contract needs no consideration to be binding.
 
 (2) A signed lease agreement that excludes modification or rescission except by a signed record may not be otherwise modified or rescinded, but, except as between merchants, such a requirement on a form supplied by a merchant must be separately signed by the other party.
 
-(3) Although an attempt at modification or rescission does not satisfy the requirements of subsection
+(3) Although an attempt at modification or rescission does not satisfy the requirements of subsection (2) of this section, it may operate as a waiver.
 
-(2) of this section, it may operate as a waiver.
-
-(4) A party who has made a waiver affecting an executory portion of a lease contract may retract the waiver by reasonable notification received by the other party that strict performance will be required of any term waived, unless the retraction would be unjust in view of a material change of position in reliance on the waiver. [1989 c.676 §17; 2025 c.33 §21] 
+(4) A party who has made a waiver affecting an executory portion of a lease contract may retract the waiver by reasonable notification received by the other party that strict performance will be required of any term waived, unless the retraction would be unjust in view of a material change of position in reliance on the waiver. [1989 c.676 §17; 2025 c.33 §21]
 
 ## Provenance & change history
 

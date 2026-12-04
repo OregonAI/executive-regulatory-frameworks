@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 94.690 — Terms of insurance under ORS 94.680. Chapter 94 (Real Property De
 
 ## Full text
 
-94.690 Terms of insurance under ORS 94.680. The board of directors of a homeowners association shall obtain, if reasonably available, terms in insurance policies under ORS 94.680 which provide a waiver of subrogation by the insurer as to any claims against the board of directors of the association, any owner or any guest of an owner. [1981 c.782 §56; 1999 c.677 §24] 
+94.690 Terms of insurance under ORS 94.680. The board of directors of a homeowners association shall obtain, if reasonably available, terms in insurance policies under ORS 94.680 which provide a waiver of subrogation by the insurer as to any claims against the board of directors of the association, any owner or any guest of an owner. [1981 c.782 §56; 1999 c.677 §24]
 
 ## Provenance & change history
 

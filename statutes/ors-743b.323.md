@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,15 @@ ORS 743B.323 — Separate notice to policyholder required before cancellation of
 
 ## Full text
 
-743B.323 Separate notice to policyholder required before cancellation of individual or group health insurance policy for nonpayment of premium; rules.
+743B.323 Separate notice to policyholder required before cancellation of individual or group health insurance policy for nonpayment of premium; rules. (1) Before a health insurer selling an individual policy or group health benefit plan may cancel a policy for nonpayment of premium, the insurer must mail a separate notice to the policyholder informing the policyholder that the premium was not received and that the policy will be terminated as of the premium due date if the premium is not received by the end of the applicable grace period required by ORS 743.417 and 743B.320.
 
-(1) Before a health insurer selling an individual policy or group health benefit plan may cancel a policy for nonpayment of premium, the insurer must mail a separate notice to the policyholder informing the policyholder that the premium was not received and that the policy will be terminated as of the premium due date if the premium is not received by the end of the applicable grace period required by ORS 743.417 and 743B.320.
+(2) The notice described in subsection (1) of this section shall be in writing and mailed by first class mail to the last-known address of the policyholder at least:
 
-(2) The notice described in subsection
+(a) Ten days prior to the end of the grace period specified in ORS 743.417 (1)(a) and 743B.320; or
 
-(1) of this section shall be in writing and mailed by first class mail to the last-known address of the policyholder at least: (a) Ten days prior to the end of the grace period specified in ORS 743.417 (1)(a) and 743B.320; or (b) Fifteen days prior to the end of the grace period specified in ORS 743.417 (1)(b).
+(b) Fifteen days prior to the end of the grace period specified in ORS 743.417 (1)(b).
 
-(3) The Department of Consumer and Business Services may prescribe by rule the information that must be contained in the notice required by subsection
-
-(1) of this section. [Formerly 743.565; 2021 c.205 §11] 
+(3) The Department of Consumer and Business Services may prescribe by rule the information that must be contained in the notice required by subsection (1) of this section. [Formerly 743.565; 2021 c.205 §11]
 
 ## Provenance & change history
 

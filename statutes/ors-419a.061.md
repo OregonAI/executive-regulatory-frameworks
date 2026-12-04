@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,7 +51,7 @@ ORS 419A.061 — Inspection of detention facilities. Chapter 419A (Chapter 419A)
 
 ## Full text
 
-419A.061 Inspection of detention facilities. Inspection of juvenile detention facilities, including jails or lockups, and enforcement of the juvenile detention standards contained in ORS 419A.059 or otherwise established by statute, must be conducted in the same manner as provided in ORS 169.070 and 169.080. [1993 c.33 §13; 2003 c.396 §14] 
+419A.061 Inspection of detention facilities. Inspection of juvenile detention facilities, including jails or lockups, and enforcement of the juvenile detention standards contained in ORS 419A.059 or otherwise established by statute, must be conducted in the same manner as provided in ORS 169.070 and 169.080. [1993 c.33 §13; 2003 c.396 §14]
 
 ## Provenance & change history
 

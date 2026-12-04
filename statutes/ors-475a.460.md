@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,15 +49,11 @@ ORS 475A.460 — Prohibition against employing persons under 21 years of age. Ch
 
 ## Full text
 
-475A.460 Prohibition against employing persons under 21 years of age.
-
-(1) A licensee may not employ a person under 21 years of age at a premises for which a license has been issued under ORS 475A.210 to 475A.722.
+475A.460 Prohibition against employing persons under 21 years of age. (1) A licensee may not employ a person under 21 years of age at a premises for which a license has been issued under ORS 475A.210 to 475A.722.
 
 (2) During an inspection of a premises for which a license has been issued under ORS 475A.210 to 475A.722, the Oregon Health Authority may require proof that a person performing work at the premises is 21 years of age or older. If the person does not provide the authority with acceptable proof of age upon request, the authority may require the person to immediately cease any activity and leave the premises until the authority receives acceptable proof of age. This subsection does not apply to a person temporarily at the premises to make a service, maintenance or repair call or for other purposes independent of the premises operations.
 
-(3) If a person performing work has not provided proof of age requested by the authority under subsection
-
-(2) of this section, the authority may request that the licensee provide proof that the person is 21 years of age or older. Failure of the licensee to respond to a request made under this subsection by providing acceptable proof of age for a person is prima facie evidence that the licensee has allowed the person to perform work at the premises for which a license has been issued under ORS 475A.210 to 475A.722 in violation of the minimum age requirement. [2021 c.1 §59] 
+(3) If a person performing work has not provided proof of age requested by the authority under subsection (2) of this section, the authority may request that the licensee provide proof that the person is 21 years of age or older. Failure of the licensee to respond to a request made under this subsection by providing acceptable proof of age for a person is prima facie evidence that the licensee has allowed the person to perform work at the premises for which a license has been issued under ORS 475A.210 to 475A.722 in violation of the minimum age requirement. [2021 c.1 §59]
 
 ## Provenance & change history
 

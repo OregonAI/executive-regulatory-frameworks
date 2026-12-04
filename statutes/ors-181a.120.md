@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 181A.120 — Commanding assistance of citizens. Chapter 181A (State Police; 
 
 ## Full text
 
-181A.120 Commanding assistance of citizens. All members of the state police may direct and command the assistance of any able-bodied citizen of the United States to aid, when necessary, to maintain law and order. When so called, any person shall, during the time the assistance of the person is required, be considered a member of the state police and subject to ORS 181A.010 to 181A.350. [Formerly 181.190] 
+181A.120 Commanding assistance of citizens. All members of the state police may direct and command the assistance of any able-bodied citizen of the United States to aid, when necessary, to maintain law and order. When so called, any person shall, during the time the assistance of the person is required, be considered a member of the state police and subject to ORS 181A.010 to 181A.350. [Formerly 181.190]
 
 ## Provenance & change history
 

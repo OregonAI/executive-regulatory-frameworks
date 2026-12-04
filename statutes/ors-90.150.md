@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 90.150 — Service or delivery of actual notice. Chapter 90 (Residential Lan
 
 (3) Other written notice under ORS 90.155. If the notice is mailed, the notice shall be considered served three days after the date the notice was mailed.
 
-(4) Any other method reasonably calculated to achieve actual receipt of notice, as agreed to and described in a written rental agreement. [1995 c.559 §3; 1997 c.577 §5; 1999 c.603 §9; 2003 c.14 §33; 2023 c.296 §2] 
+(4) Any other method reasonably calculated to achieve actual receipt of notice, as agreed to and described in a written rental agreement. [1995 c.559 §3; 1997 c.577 §5; 1999 c.603 §9; 2003 c.14 §33; 2023 c.296 §2]
 
 ## Provenance & change history
 

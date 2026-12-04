@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 131A.405 — Liability of seizing agencies, forfeiting agencies and forfeitu
 
 ## Full text
 
-131A.405 Liability of seizing agencies, forfeiting agencies and forfeiture counsel.
+131A.405 Liability of seizing agencies, forfeiting agencies and forfeiture counsel. (1) Seizing agencies, forfeiting agencies and forfeiture counsel are not civilly or criminally liable for any acts in seizing or forfeiting property under the provisions of this chapter if there was reasonable suspicion that the property was subject to seizure or forfeiture. An order directing seizure issued under ORS 131A.060 shall constitute a finding of reasonable suspicion that the property was subject to forfeiture. The immunity provided by this section extends to all officers, employees and agents of seizing agencies, forfeiting agencies and forfeiture counsel.
 
-(1) Seizing agencies, forfeiting agencies and forfeiture counsel are not civilly or criminally liable for any acts in seizing or forfeiting property under the provisions of this chapter if there was reasonable suspicion that the property was subject to seizure or forfeiture. An order directing seizure issued under ORS 131A.060 shall constitute a finding of reasonable suspicion that the property was subject to forfeiture. The immunity provided by this section extends to all officers, employees and agents of seizing agencies, forfeiting agencies and forfeiture counsel.
-
-(2) Nothing in this section affects any liability that may be imposed under the provisions of section 10 (14), Article XV of the Oregon Constitution. [2009 c.78 §47] 
+(2) Nothing in this section affects any liability that may be imposed under the provisions of section 10 (14), Article XV of the Oregon Constitution. [2009 c.78 §47]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 79A.5220 — UCC 9-522. Maintenance and destruction of records. Chapter 79A 
 
 ## Full text
 
-79A.5220 UCC 9-522. Maintenance and destruction of records.
+79A.5220 UCC 9-522. Maintenance and destruction of records. (1) The filing office shall maintain a record of the information provided in a filed financing statement for at least one year after the effectiveness of the financing statement has lapsed under ORS 79A.5150 with respect to all secured parties of record. The record must be retrievable by using the name of the debtor and by using the file number assigned to the initial financing statement to which the record relates.
 
-(1) The filing office shall maintain a record of the information provided in a filed financing statement for at least one year after the effectiveness of the financing statement has lapsed under ORS 79A.5150 with respect to all secured parties of record. The record must be retrievable by using the name of the debtor and by using the file number assigned to the initial financing statement to which the record relates.
-
-(2) Except to the extent that a statute governing disposition of public records provides otherwise, the filing office immediately may destroy any written record evidencing a financing statement. However, if the filing office destroys a written record, it shall maintain another record of the financing statement which complies with subsection
-
-(1) of this section. [Formerly 79.0522] 
+(2) Except to the extent that a statute governing disposition of public records provides otherwise, the filing office immediately may destroy any written record evidencing a financing statement. However, if the filing office destroys a written record, it shall maintain another record of the financing statement which complies with subsection (1) of this section. [Formerly 79.0522]
 
 ## Provenance & change history
 

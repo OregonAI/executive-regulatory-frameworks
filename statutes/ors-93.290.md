@@ -23,7 +23,7 @@ enacted: 1955
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 93.290 — Risk of loss after contract to sell realty has been executed. Cha
 
 (1) If, when neither the legal title nor the possession of the subject matter of the contract has been transferred, all or a material part thereof is destroyed without fault of the purchaser or is taken by eminent domain, the vendor cannot enforce the contract, and the purchaser is entitled to recover any portion of the price that the purchaser has paid;
 
-(2) If, when either the legal title or the possession of the subject matter of the contract has been transferred, all or any part thereof is destroyed without fault of the vendor or is taken by eminent domain, the purchaser is not thereby relieved from a duty to pay the price, nor is the purchaser entitled to recover any portion thereof that the purchaser has paid. [1955 c.144 §1] 
+(2) If, when either the legal title or the possession of the subject matter of the contract has been transferred, all or any part thereof is destroyed without fault of the vendor or is taken by eminent domain, the purchaser is not thereby relieved from a duty to pay the price, nor is the purchaser entitled to recover any portion thereof that the purchaser has paid. [1955 c.144 §1]
 
 ## Provenance & change history
 

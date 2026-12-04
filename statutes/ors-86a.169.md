@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 86A.169 — Disclosure required before closing mortgage loan or mortgage ban
 
 ## Full text
 
-86A.169 Disclosure required before closing mortgage loan or mortgage banking loan. Prior to the closing of any mortgage loan or any mortgage banking loan, the mortgage banker or mortgage broker shall supply the borrower with a disclosure as required by the real estate lending provisions of 15 U.S.C. 1601 et seq. and Regulation Z, 12 C.F.R. Part 226. [Formerly 59.955] 
+86A.169 Disclosure required before closing mortgage loan or mortgage banking loan. Prior to the closing of any mortgage loan or any mortgage banking loan, the mortgage banker or mortgage broker shall supply the borrower with a disclosure as required by the real estate lending provisions of 15 U.S.C. 1601 et seq. and Regulation Z, 12 C.F.R. Part 226. [Formerly 59.955]
 
 ## Provenance & change history
 

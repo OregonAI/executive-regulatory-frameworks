@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.838 — Element of malice in certain defamation claims. Chapter 30 (Actio
 
 ## Full text
 
-30.838 Element of malice in certain defamation claims. In a claim for defamation against an individual who makes a communication regarding an incident of sexual assault committed against the individual, in addition to the other elements required to prove a claim of defamation, it is an element of the claim that the individual made the communication with malice. [2025 c.275 §1] 
+30.838 Element of malice in certain defamation claims. In a claim for defamation against an individual who makes a communication regarding an incident of sexual assault committed against the individual, in addition to the other elements required to prove a claim of defamation, it is an element of the claim that the individual made the communication with malice. [2025 c.275 §1]
 
 ## Provenance & change history
 

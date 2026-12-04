@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 659A.130 — Conditions that do not constitute impairment. Chapter 659A (Cha
 
 (2) Compulsive gambling, kleptomania or pyromania.
 
-(3) Psychoactive substance use disorders resulting from current illegal use of drugs. [Formerly 659.446; 2007 c.70 §294; 2009 c.508 §10; 2019 c.71 §2; 2021 c.367 §36] 
+(3) Psychoactive substance use disorders resulting from current illegal use of drugs. [Formerly 659.446; 2007 c.70 §294; 2009 c.508 §10; 2019 c.71 §2; 2021 c.367 §36]
 
 ## Provenance & change history
 

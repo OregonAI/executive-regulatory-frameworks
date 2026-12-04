@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -62,7 +62,9 @@ ORS 285B.635 — Legislative findings. Chapter 285B (Chapter 285B), 2025 Edition
 
 (3) There is a shortage of market-ready regionally significant industrial sites in this state and limited financial tools and developers available to facilitate the development of regionally significant industrial sites in this state.
 
-(4) Financial assistance is required to facilitate the determination of necessary actions, costs and development-related constraints involved in ensuring the availability of a competitive supply of market-ready regionally significant industrial sites suitable for industrial use and development in this state. [2013 c.764 §1] Note: 285B.635 to 285B.642 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 285B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(4) Financial assistance is required to facilitate the determination of necessary actions, costs and development-related constraints involved in ensuring the availability of a competitive supply of market-ready regionally significant industrial sites suitable for industrial use and development in this state. [2013 c.764 §1]
+
+Note: 285B.635 to 285B.642 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 285B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

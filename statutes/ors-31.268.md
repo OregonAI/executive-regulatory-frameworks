@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,27 @@ ORS 31.268 — Mediation. Chapter 31 (Tort Actions), 2025 Edition.
 
 ## Full text
 
-31.268 Mediation.
-
-(1) If a discussion under ORS 31.264 does not result in the resolution of an adverse health care incident, the patient and the health care facility or health care provider who files or is named in a notice of adverse health care incident filed under ORS 31.262 Act may enter into mediation.
+31.268 Mediation. (1) If a discussion under ORS 31.264 does not result in the resolution of an adverse health care incident, the patient and the health care facility or health care provider who files or is named in a notice of adverse health care incident filed under ORS 31.262 Act may enter into mediation.
 
 (2) The Oregon Patient Safety Commission shall develop and maintain a panel of qualified individuals to serve as mediators. The parties, by mutual agreement, may choose any mediator from within or outside the panel.
 
 (3) The parties shall bear the cost of mediation equally unless otherwise mutually agreed.
 
-(4) Other persons that may participate in the mediation include, but are not limited to: (a) Members of the patient’s family, at the discretion of the patient; (b) Attorneys for the patient, the health care facility and the health care provider; (c) Professional liability insurance carriers; (d) Risk management personnel; and (e) Any lien holder with an interest in the dispute.
+(4) Other persons that may participate in the mediation include, but are not limited to:
+
+(a) Members of the patient’s family, at the discretion of the patient;
+
+(b) Attorneys for the patient, the health care facility and the health care provider;
+
+(c) Professional liability insurance carriers;
+
+(d) Risk management personnel; and
+
+(e) Any lien holder with an interest in the dispute.
 
 (5) If a health care facility or health care provider makes an offer of compensation as part of a mediation under this section, the facility or provider shall advise the patient of the patient’s right to seek legal advice before accepting the offer.
 
-(6) Mediation under this section is subject to ORS 36.210, 36.220, 36.222, 36.224, 36.226, 36.232, 36.234, 36.236 and 36.238. [2013 c.5 §5] 
+(6) Mediation under this section is subject to ORS 36.210, 36.220, 36.222, 36.224, 36.226, 36.232, 36.234, 36.236 and 36.238. [2013 c.5 §5]
 
 ## Provenance & change history
 

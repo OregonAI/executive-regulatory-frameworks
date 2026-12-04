@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 60.464 — Bylaw increasing quorum or voting requirement for shareholders. C
 
 ## Full text
 
-60.464 Bylaw increasing quorum or voting requirement for shareholders.
+60.464 Bylaw increasing quorum or voting requirement for shareholders. (1) If expressly authorized by the articles of incorporation, the shareholders may adopt or amend a bylaw that fixes a greater quorum or voting requirement for shareholders, or voting groups of shareholders, than is required by this chapter. The adoption or amendment of a bylaw that adds, changes or deletes a greater quorum or voting requirement for shareholders must meet the same quorum requirement and be adopted by the same vote and voting groups required to take action under the quorum and voting requirement then in effect or the quorum and voting requirement proposed to be adopted, whichever is greater.
 
-(1) If expressly authorized by the articles of incorporation, the shareholders may adopt or amend a bylaw that fixes a greater quorum or voting requirement for shareholders, or voting groups of shareholders, than is required by this chapter. The adoption or amendment of a bylaw that adds, changes or deletes a greater quorum or voting requirement for shareholders must meet the same quorum requirement and be adopted by the same vote and voting groups required to take action under the quorum and voting requirement then in effect or the quorum and voting requirement proposed to be adopted, whichever is greater.
-
-(2) A bylaw that fixes a greater quorum or voting requirement for shareholders under subsection
-
-(1) of this section may not be adopted, amended or repealed by the board of directors. [1987 c.52 §113] 
+(2) A bylaw that fixes a greater quorum or voting requirement for shareholders under subsection (1) of this section may not be adopted, amended or repealed by the board of directors. [1987 c.52 §113]
 
 ## Provenance & change history
 

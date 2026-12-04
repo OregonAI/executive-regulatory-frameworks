@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 71.1050 — Severability. Chapter 71 (General Provisions for Uniform Commerc
 
 ## Full text
 
-71.1050 Severability. If any provision or clause of the Uniform Commercial Code or application to any person or circumstance is held invalid, the invalidity does not affect other provisions or applications of the Uniform Commercial Code that can be given effect without the invalid provision or application, and to this end the provisions of the Uniform Commercial Code are severable. [1961 c.726 §71.1050; 1973 c.504 §1; 1989 c.676 §80; 1991 c.83 §3; 1995 c.328 §66; 1997 c.150 §3; 2001 c.445 §130; 2009 c.181 §4] 
+71.1050 Severability. If any provision or clause of the Uniform Commercial Code or application to any person or circumstance is held invalid, the invalidity does not affect other provisions or applications of the Uniform Commercial Code that can be given effect without the invalid provision or application, and to this end the provisions of the Uniform Commercial Code are severable. [1961 c.726 §71.1050; 1973 c.504 §1; 1989 c.676 §80; 1991 c.83 §3; 1995 c.328 §66; 1997 c.150 §3; 2001 c.445 §130; 2009 c.181 §4]
 
 ## Provenance & change history
 

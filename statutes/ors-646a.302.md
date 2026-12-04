@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 646A.302 — Application of ORS 646A.300 to 646A.322 to successor in interes
 
 ## Full text
 
-646A.302 Application of ORS 646A.300 to 646A.322 to successor in interest or assignee of supplier. The obligations of a supplier under ORS 646A.300 to 646A.322 apply to the supplier’s successor in interest or assignee. A successor in interest includes a purchaser of assets or shares, a surviving corporation or other entity resulting from a merger or liquidation, a receiver and a trustee of the original supplier. [Formerly 646.419] 
+646A.302 Application of ORS 646A.300 to 646A.322 to successor in interest or assignee of supplier. The obligations of a supplier under ORS 646A.300 to 646A.322 apply to the supplier’s successor in interest or assignee. A successor in interest includes a purchaser of assets or shares, a surviving corporation or other entity resulting from a merger or liquidation, a receiver and a trustee of the original supplier. [Formerly 646.419]
 
 ## Provenance & change history
 

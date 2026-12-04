@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 743B.254 — Required statements regarding external reviews. Chapter 743B (C
 
 (2) A statement that an enrollee applying for external review by an independent review organization may be required to authorize the release of any medical records necessary to conduct the external review; and
 
-(3) A statement that if the insurer does not follow a decision of an independent review organization, the enrollee has the right to sue the insurer. [Formerly 743.859; 2021 c.205 §9] 
+(3) A statement that if the insurer does not follow a decision of an independent review organization, the enrollee has the right to sue the insurer. [Formerly 743.859; 2021 c.205 §9]
 
 ## Provenance & change history
 

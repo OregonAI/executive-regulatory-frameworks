@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 543A.065 — Changes to expiration date of water right for existing project.
 
 ## Full text
 
-543A.065 Changes to expiration date of water right for existing project.
+543A.065 Changes to expiration date of water right for existing project. (1) Notwithstanding the expiration date set forth in a water right for an existing federally licensed project, upon the request of the holder of the water right, the Water Resources Department may:
 
-(1) Notwithstanding the expiration date set forth in a water right for an existing federally licensed project, upon the request of the holder of the water right, the Water Resources Department may: (a) Extend the expiration date of the water right, for a period of up to 15 years, to correspond to the expiration date of the federal license for the project; or (b) Process an application for reauthorization of the water right prior to the actual expiration date of the water right in order to correspond with the expiration of the federal license for the project.
+(a) Extend the expiration date of the water right, for a period of up to 15 years, to correspond to the expiration date of the federal license for the project; or
 
-(2) For a project with a water right that expires more than 15 years before the expiration date of the federal license for the project, the Hydroelectric Application Review Team shall evaluate the project under the process and standards established in ORS 543A.005 to 543A.025 and 543A.060 to 543A.410 for a state project. A reauthorized water right for such a project may be for a term concurrent with the federal license. [1997 c.449 §13] 
+(b) Process an application for reauthorization of the water right prior to the actual expiration date of the water right in order to correspond with the expiration of the federal license for the project.
+
+(2) For a project with a water right that expires more than 15 years before the expiration date of the federal license for the project, the Hydroelectric Application Review Team shall evaluate the project under the process and standards established in ORS 543A.005 to 543A.025 and 543A.060 to 543A.410 for a state project. A reauthorized water right for such a project may be for a term concurrent with the federal license. [1997 c.449 §13]
 
 ## Provenance & change history
 

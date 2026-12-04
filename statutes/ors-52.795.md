@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 52.795 — Formal pleadings unnecessary; issuance of attachment, garnishment
 
 ## Full text
 
-52.795 Formal pleadings unnecessary; issuance of attachment, garnishment or execution; costs of execution taxable. No formal pleading, other than the claim and notice, shall be necessary. The hearing and disposition of all actions shall be informal, the sole object being to dispense justice between the litigants promptly. No attachment, garnishment or execution shall issue from the small claims department on any claim except as provided in ORS 52.750 to 52.830. A prevailing party’s costs in securing and service of such execution shall be taxed against the other party and recoverable as part of the judgment. [Formerly 55.080] 
+52.795 Formal pleadings unnecessary; issuance of attachment, garnishment or execution; costs of execution taxable. No formal pleading, other than the claim and notice, shall be necessary. The hearing and disposition of all actions shall be informal, the sole object being to dispense justice between the litigants promptly. No attachment, garnishment or execution shall issue from the small claims department on any claim except as provided in ORS 52.750 to 52.830. A prevailing party’s costs in securing and service of such execution shall be taxed against the other party and recoverable as part of the judgment. [Formerly 55.080]
 
 ## Provenance & change history
 

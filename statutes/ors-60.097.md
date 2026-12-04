@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 60.097 — Reserved name. Chapter 60 (Private Corporations), 2025 Edition.
 
 ## Full text
 
-60.097 Reserved name.
-
-(1) A person may apply to the Secretary of State to reserve a corporate name. The application must set forth the name and address of the applicant and the name the applicant intends to reserve.
+60.097 Reserved name. (1) A person may apply to the Secretary of State to reserve a corporate name. The application must set forth the name and address of the applicant and the name the applicant intends to reserve.
 
 (2) If the Secretary of State finds that the corporate name applied for conforms to ORS 60.094, the Secretary of State shall reserve the name for the applicant for a 120-day period.
 
-(3) A person may transfer the reservation of a corporate name to another person by delivering to the Secretary of State a notice of the transfer signed by the person for whom the name was reserved and specifying the name and address of the transferee. [1987 c.52 §27; 2017 c.55 §5] 
+(3) A person may transfer the reservation of a corporate name to another person by delivering to the Secretary of State a notice of the transfer signed by the person for whom the name was reserved and specifying the name and address of the transferee. [1987 c.52 §27; 2017 c.55 §5]
 
 ## Provenance & change history
 

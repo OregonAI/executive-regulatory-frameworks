@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 59.575 — Nontestamentary transfer on death. Chapter 59 (Securities Regulat
 
 ## Full text
 
-59.575 Nontestamentary transfer on death.
+59.575 Nontestamentary transfer on death. (1) A transfer on death resulting from a registration in beneficiary form is effective by reason of the contract regarding the registration between the owner and the registering entity and ORS 59.535 to 59.585, and is not testamentary.
 
-(1) A transfer on death resulting from a registration in beneficiary form is effective by reason of the contract regarding the registration between the owner and the registering entity and ORS 59.535 to 59.585, and is not testamentary.
-
-(2) ORS 59.535 to 59.585 do not limit the rights of creditors of security owners against beneficiaries and other transferees under other laws of this state. [1991 c.306 §9] 
+(2) ORS 59.535 to 59.585 do not limit the rights of creditors of security owners against beneficiaries and other transferees under other laws of this state. [1991 c.306 §9]
 
 ## Provenance & change history
 

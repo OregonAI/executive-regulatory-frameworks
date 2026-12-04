@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 74.3020 — Payor bank’s responsibility for late return of item; defenses 
 
 ## Full text
 
-74.3020 Payor bank’s responsibility for late return of item; defenses to liability of payor bank.
+74.3020 Payor bank’s responsibility for late return of item; defenses to liability of payor bank. (1) Pursuant to ORS 74.2070 (1), if an item is presented to and received by a payor bank, the bank is accountable for the amount of:
 
-(1) Pursuant to ORS 74.2070 (1), if an item is presented to and received by a payor bank, the bank is accountable for the amount of: (a) A demand item, other than a documentary draft, whether properly payable or not, if the bank, in any case in which it is not also the depositary bank, retains the item beyond midnight of the banking day of receipt without settling for it or, whether or not it is also the depositary bank, does not pay or return the item or send notice of dishonor until after its midnight deadline; or (b) Any other properly payable item unless within the time allowed for acceptance or payment of that item the bank either accepts or pays the item or returns it and accompanying documents.
+(a) A demand item, other than a documentary draft, whether properly payable or not, if the bank, in any case in which it is not also the depositary bank, retains the item beyond midnight of the banking day of receipt without settling for it or, whether or not it is also the depositary bank, does not pay or return the item or send notice of dishonor until after its midnight deadline; or
 
-(2) The liability of a payor bank to pay an item pursuant to subsection
+(b) Any other properly payable item unless within the time allowed for acceptance or payment of that item the bank either accepts or pays the item or returns it and accompanying documents.
 
-(1) of this section is subject to defenses based on breach of a presentment warranty under ORS 74.2080 or proof that the person seeking enforcement of the liability presented or transferred the item for the purpose of defrauding the payor bank. [1961 c.726 §74.3020; 1993 c.545 §102] 
+(2) The liability of a payor bank to pay an item pursuant to subsection (1) of this section is subject to defenses based on breach of a presentment warranty under ORS 74.2080 or proof that the person seeking enforcement of the liability presented or transferred the item for the purpose of defrauding the payor bank. [1961 c.726 §74.3020; 1993 c.545 §102]
 
 ## Provenance & change history
 

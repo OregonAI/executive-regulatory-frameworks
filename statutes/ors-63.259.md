@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 63.259 — Rights of judgment creditor against member. Chapter 63 (Limited L
 
 ## Full text
 
-63.259 Rights of judgment creditor against member. On application to a court of competent jurisdiction by any judgment creditor of a member, the court may charge the membership interest of the member with payment of the unsatisfied amount of the judgment with interest. To the extent so charged, the judgment creditor has only the rights of an assignee of the membership interest. This chapter shall not deprive any member of the benefit of any exemption laws applicable to the member’s membership interest. [1993 c.173 §52] 
+63.259 Rights of judgment creditor against member. On application to a court of competent jurisdiction by any judgment creditor of a member, the court may charge the membership interest of the member with payment of the unsatisfied amount of the judgment with interest. To the extent so charged, the judgment creditor has only the rights of an assignee of the membership interest. This chapter shall not deprive any member of the benefit of any exemption laws applicable to the member’s membership interest. [1993 c.173 §52]
 
 ## Provenance & change history
 

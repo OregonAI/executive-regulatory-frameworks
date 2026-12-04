@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 287A.474 — Warrants and checks more than two years old; report by fiscal o
 
 ## Full text
 
-287A.474 Warrants and checks more than two years old; report by fiscal officer; claim by owner.
+287A.474 Warrants and checks more than two years old; report by fiscal officer; claim by owner. (1) The county fiscal officer shall prepare a report of all warrants and checks issued more than two years prior to July 1 of that year that have not been paid, pursuant to ORS 98.352.
 
-(1) The county fiscal officer shall prepare a report of all warrants and checks issued more than two years prior to July 1 of that year that have not been paid, pursuant to ORS 98.352.
-
-(2) The lawful owner of any warrant or check included in any list referred to in subsection
-
-(1) of this section, not presented to the county treasurer for payment and not paid, thereafter may file a claim with the State Treasurer in the manner provided by ORS 98.392 and 98.396. [Formerly 287.454; 2019 c.678 §60] 
+(2) The lawful owner of any warrant or check included in any list referred to in subsection (1) of this section, not presented to the county treasurer for payment and not paid, thereafter may file a claim with the State Treasurer in the manner provided by ORS 98.392 and 98.396. [Formerly 287.454; 2019 c.678 §60]
 
 ## Provenance & change history
 

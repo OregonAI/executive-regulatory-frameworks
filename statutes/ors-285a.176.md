@@ -23,7 +23,7 @@ enacted: 2022
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,19 @@ ORS 285A.176 — Geospatial data; proprietary information; rules. Chapter 285A (
 
 ## Full text
 
-285A.176 Geospatial data; proprietary information; rules.
+285A.176 Geospatial data; proprietary information; rules. (1) The Oregon Broadband Office shall collect geospatial data, including data that is reported to the Federal Communications Commission, and other data as necessary from Internet service providers and entities with broadband infrastructure in this state for the purpose of assisting the state in confirming the allocation of funds to the state under the Infrastructure Investment and Jobs Act (P.L. 117-58) and determining eligibility for grants and loans issued by the office.
 
-(1) The Oregon Broadband Office shall collect geospatial data, including data that is reported to the Federal Communications Commission, and other data as necessary from Internet service providers and entities with broadband infrastructure in this state for the purpose of assisting the state in confirming the allocation of funds to the state under the Infrastructure Investment and Jobs Act (P.L. 117-58) and determining eligibility for grants and loans issued by the office.
+(2) The collected information must be in a form that can be viewed, edited and mapped.
 
-(2) The collected information must be in a form that can be viewed, edited and mapped. (3)(a) The office may collect proprietary information subject to a nondisclosure agreement. (b) Proprietary information subject to a nondisclosure agreement that is collected by the office under this section is exempt from public disclosure under ORS 192.355.
+(3)(a) The office may collect proprietary information subject to a nondisclosure agreement.
 
-(4) The Oregon Business Development Department may prescribe rules for the office to implement the provisions of this section. [2022 c.60 §4] Note: See note under 285A.172. (Oregon Business Development Department Financial Assistance) 
+(b) Proprietary information subject to a nondisclosure agreement that is collected by the office under this section is exempt from public disclosure under ORS 192.355.
+
+(4) The Oregon Business Development Department may prescribe rules for the office to implement the provisions of this section. [2022 c.60 §4]
+
+Note: See note under 285A.172.
+
+(Oregon Business Development Department Financial Assistance)
 
 ## Provenance & change history
 

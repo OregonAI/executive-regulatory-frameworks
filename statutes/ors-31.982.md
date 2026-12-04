@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 31.982 — Action for criminal conversation abolished. Chapter 31 (Tort Acti
 
 ## Full text
 
-31.982 Action for criminal conversation abolished. There shall be no civil cause of action for criminal conversation. [Formerly 30.850] 
+31.982 Action for criminal conversation abolished. There shall be no civil cause of action for criminal conversation. [Formerly 30.850]
 
 ## Provenance & change history
 

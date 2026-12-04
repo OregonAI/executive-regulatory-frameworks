@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,15 @@ ORS 79A.3066 — UCC 9-306B. Law governing perfection and priority of security i
 
 ## Full text
 
-79A.3066 UCC 9-306B. Law governing perfection and priority of security interests in controllable accounts, controllable electronic records and controllable payment intangibles.
+79A.3066 UCC 9-306B. Law governing perfection and priority of security interests in controllable accounts, controllable electronic records and controllable payment intangibles. (1) Except as provided in subsection (2) of this section, the local law of the controllable electronic record’s jurisdiction specified in ORS 80.1070 (3) and (4) governs perfection, the effect of perfection or nonperfection and the priority of a security interest in a controllable electronic record and a security interest in a controllable account or controllable payment intangible evidenced by the controllable electronic record.
 
-(1) Except as provided in subsection
+(2) The local law of the jurisdiction in which the debtor is located governs:
 
-(2) of this section, the local law of the controllable electronic record’s jurisdiction specified in ORS 80.1070
+(a) Perfection of a security interest in a controllable account, controllable electronic record or controllable payment intangible by filing; and
 
-(3) and
+(b) Automatic perfection of a security interest in a controllable payment intangible created by a sale of the controllable payment intangible. [2025 c.33 §60]
 
-(4) governs perfection, the effect of perfection or nonperfection and the priority of a security interest in a controllable electronic record and a security interest in a controllable account or controllable payment intangible evidenced by the controllable electronic record.
-
-(2) The local law of the jurisdiction in which the debtor is located governs: (a) Perfection of a security interest in a controllable account, controllable electronic record or controllable payment intangible by filing; and (b) Automatic perfection of a security interest in a controllable payment intangible created by a sale of the controllable payment intangible. [2025 c.33 §60] Note: See note under 79A.3063. 
+Note: See note under 79A.3063.
 
 ## Provenance & change history
 

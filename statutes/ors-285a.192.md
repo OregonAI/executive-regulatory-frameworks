@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 285A.192 — Oregon Coalition Brownfields Cleanup Fund; sources; uses. Chapt
 
 ## Full text
 
-285A.192 Oregon Coalition Brownfields Cleanup Fund; sources; uses.
+285A.192 Oregon Coalition Brownfields Cleanup Fund; sources; uses. (1) There is established in the State Treasury, separate and distinct from the General Fund, a revolving fund known as the Oregon Coalition Brownfields Cleanup Fund. Interest earned by the Oregon Coalition Brownfields Cleanup Fund shall be credited to the fund. All moneys in the Oregon Coalition Brownfields Cleanup Fund are continuously appropriated to the Oregon Business Development Department for the purposes of ORS 285A.190.
 
-(1) There is established in the State Treasury, separate and distinct from the General Fund, a revolving fund known as the Oregon Coalition Brownfields Cleanup Fund. Interest earned by the Oregon Coalition Brownfields Cleanup Fund shall be credited to the fund. All moneys in the Oregon Coalition Brownfields Cleanup Fund are continuously appropriated to the Oregon Business Development Department for the purposes of ORS 285A.190.
+(2) The Oregon Coalition Brownfields Cleanup Fund shall consist of all moneys credited to the fund, including but not limited to:
 
-(2) The Oregon Coalition Brownfields Cleanup Fund shall consist of all moneys credited to the fund, including but not limited to: (a) Moneys received from the federal government, other state agencies or local governments; (b) Moneys appropriated or transferred to the fund by the Legislative Assembly or the Oregon Business Development Commission; and (c) Repayment of financial assistance, including interest earnings, provided by moneys from the fund. [2005 c.81 §4; 2009 c.830 §23] Note: See note under 285A.190. 
+(a) Moneys received from the federal government, other state agencies or local governments;
+
+(b) Moneys appropriated or transferred to the fund by the Legislative Assembly or the Oregon Business Development Commission; and
+
+(c) Repayment of financial assistance, including interest earnings, provided by moneys from the fund. [2005 c.81 §4; 2009 c.830 §23]
+
+Note: See note under 285A.190.
 
 ## Provenance & change history
 

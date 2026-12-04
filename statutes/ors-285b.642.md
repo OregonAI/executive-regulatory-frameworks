@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,9 @@ ORS 285B.642 — Findings in furtherance of economic development. Chapter 285B (
 
 ## Full text
 
-285B.642 Findings in furtherance of economic development. The Legislative Assembly finds that the implementation and administration of the Oregon Industrial Site Readiness Assessment Program under ORS 285B.635 to 285B.640 will further economic development by facilitating the development of regionally significant industrial sites that are market-ready in this state. [2013 c.764 §5] Note: See note under 285B.635. 
+285B.642 Findings in furtherance of economic development. The Legislative Assembly finds that the implementation and administration of the Oregon Industrial Site Readiness Assessment Program under ORS 285B.635 to 285B.640 will further economic development by facilitating the development of regionally significant industrial sites that are market-ready in this state. [2013 c.764 §5]
+
+Note: See note under 285B.635.
 
 ## Provenance & change history
 

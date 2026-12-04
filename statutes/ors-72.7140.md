@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 72.7140 — Buyer’s damages for breach in regard to accepted goods. Chapte
 
 ## Full text
 
-72.7140 Buyer’s damages for breach in regard to accepted goods.
-
-(1) Where the buyer has accepted goods and given notification as provided in ORS 72.6070
-
-(3) the buyer may recover as damages for any nonconformity of tender the loss resulting in the ordinary course of events from the seller’s breach as determined in any manner which is reasonable.
+72.7140 Buyer’s damages for breach in regard to accepted goods. (1) Where the buyer has accepted goods and given notification as provided in ORS 72.6070 (3) the buyer may recover as damages for any nonconformity of tender the loss resulting in the ordinary course of events from the seller’s breach as determined in any manner which is reasonable.
 
 (2) The measure of damages for breach of warranty is the difference at the time and place of acceptance between the value of the goods accepted and the value they would have had if they had been as warranted, unless special circumstances show proximate damages of a different amount.
 
-(3) In a proper case any incidental and consequential damages under ORS 72.7150 may also be recovered. [1961 c.726 §72.7140] 
+(3) In a proper case any incidental and consequential damages under ORS 72.7150 may also be recovered. [1961 c.726 §72.7140]
 
 ## Provenance & change history
 

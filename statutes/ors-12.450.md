@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 12.450 — When limitation period of another state not applicable. Chapter 1
 
 ## Full text
 
-12.450 When limitation period of another state not applicable. If the court determines that the limitation period of another state applicable under ORS 12.430 and 12.440 is substantially different from the limitation period of this state and has not afforded a fair opportunity to sue upon, or imposes an unfair burden in defending against the claim, the limitation period of this state applies. [1987 c.536 §4] Note: See note under 12.410. 
+12.450 When limitation period of another state not applicable. If the court determines that the limitation period of another state applicable under ORS 12.430 and 12.440 is substantially different from the limitation period of this state and has not afforded a fair opportunity to sue upon, or imposes an unfair burden in defending against the claim, the limitation period of this state applies. [1987 c.536 §4]
+
+Note: See note under 12.410.
 
 ## Provenance & change history
 

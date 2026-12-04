@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 475A.658 — Definitions for ORS 475A.658 to 475A.714. Chapter 475A (Chapter
 
 (1) “Retail sale” means any transfer, exchange, gift or barter of a psilocybin product by any person to a client.
 
-(2) “Retail sales price” means the price paid for a psilocybin product, excluding tax, to a psilocybin service center operator by or on behalf of a client. [2021 c.1 §113] 
+(2) “Retail sales price” means the price paid for a psilocybin product, excluding tax, to a psilocybin service center operator by or on behalf of a client. [2021 c.1 §113]
 
 ## Provenance & change history
 

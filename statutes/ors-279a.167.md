@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,15 +50,17 @@ ORS 279A.167 — Certification program for training in pay equity provisions of 
 
 ## Full text
 
-279A.167 Certification program for training in pay equity provisions of state law; rules.
+279A.167 Certification program for training in pay equity provisions of state law; rules. (1) The Oregon Department of Administrative Services shall establish a program to certify that a person that intends to submit a bid or proposal for a public contract understands the prohibition set forth in ORS 652.220 and in other laws or rules that prohibit discrimination in compensation or wage payments. The program must include, but is not limited to, all of these elements:
 
-(1) The Oregon Department of Administrative Services shall establish a program to certify that a person that intends to submit a bid or proposal for a public contract understands the prohibition set forth in ORS 652.220 and in other laws or rules that prohibit discrimination in compensation or wage payments. The program must include, but is not limited to, all of these elements: (a) A curriculum for training prospective bidders and proposers in complying with the prohibition described in this subsection. The curriculum must include hypothetical situations, case studies and other examples that show conduct that would violate the prohibition and other conduct that would constitute correct and best practices. (b) Criteria for assessing whether prospective bidders and proposers understand the prohibition and can successfully apply best practices to a hypothetical situation that involves discrimination in compensation or wage payments. (c) Standards for successful completion of the curriculum and assessment that will result in the department issuing the certificate.
+(a) A curriculum for training prospective bidders and proposers in complying with the prohibition described in this subsection. The curriculum must include hypothetical situations, case studies and other examples that show conduct that would violate the prohibition and other conduct that would constitute correct and best practices.
 
-(2) The department may conduct the training and assessment for the program described in subsection
+(b) Criteria for assessing whether prospective bidders and proposers understand the prohibition and can successfully apply best practices to a hypothetical situation that involves discrimination in compensation or wage payments.
 
-(1) of this section or may enter into an interagency agreement with the Bureau of Labor and Industries or a contract with a private entity to conduct the training and assessment.
+(c) Standards for successful completion of the curriculum and assessment that will result in the department issuing the certificate.
 
-(3) The department may by rule specify a period of time during which a certificate the department issues under this section is valid and may adopt other rules that are necessary to implement the provisions of this section. [2015 c.454 §2] INTERGOVERNMENTAL RELATIONS (Generally) 
+(2) The department may conduct the training and assessment for the program described in subsection (1) of this section or may enter into an interagency agreement with the Bureau of Labor and Industries or a contract with a private entity to conduct the training and assessment.
+
+(3) The department may by rule specify a period of time during which a certificate the department issues under this section is valid and may adopt other rules that are necessary to implement the provisions of this section. [2015 c.454 §2]
 
 ## Provenance & change history
 
