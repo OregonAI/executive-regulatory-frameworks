@@ -23,7 +23,7 @@ import yaml
 from html_to_text import html_to_text
 from ingest_lib import ORS_CONVERSION_NOTES, fetch
 from repo_lib import (REPO_ROOT, SNAPSHOT_DIR, content_hash, hash_snapshot,
-                      normalize_ws, ors_print_kind, snapshot_slice, snapshot_slice_paragraphs,
+                      normalize_ws, ors_paragraphs, ors_print_kind, snapshot_slice, snapshot_slice_paragraphs,
                       snapshot_text, ws_only, lost_notes)
 
 CATALOG = REPO_ROOT / "_meta/catalog/ors.yml"
@@ -272,6 +272,10 @@ def ingest_chapter(ch, cat_chapter, from_snapshots=False, report=None):
     sha = hash_snapshot(snap_id, "html")
     raw_txt = (SNAPSHOT_DIR / f"{snap_id}.txt").read_text(encoding="utf-8", errors="replace")
     ch_title = cat_chapter["title"]
+    if not any(lead for _, lead in ors_paragraphs(raw_txt)):
+        raise RuntimeError(f"{snap_id}: no paragraph of the chapter text opens with five no-break "
+                           "spaces, which is how the slicer tells a section from a table row; "
+                           "the text conversion changed. No document or catalog row of this chapter was touched.")
     rep = report if report is not None else {}
     for k in ("rewritten", "unchanged", "held", "problems", "extended", "trimmed"):
         rep.setdefault(k, [])
@@ -941,6 +945,35 @@ def _proof_a_trailing_part_heading_is_not_the_sections_text(ck):
        and "WILDFLOWERS" not in sl)
 
 
+def _proof_a_chapter_text_without_the_page_structure_stops_the_ingest(ck):
+    """The slicer reads the page's structure: a body paragraph opens with five no-break spaces.
+    A chapter text that lost them (a changed html_to_text, #450) has no section to find, and
+    the ingest would have written a refusal note on every row saying that 'no paragraph of the
+    chapter page opens with' the number, which is false of the page and true only of the text
+    (review F11). It stops with an error naming the chapter instead, and writes nothing."""
+    import shutil
+    tmp_snap = Path(tempfile.mkdtemp(prefix="ingest-ors-snap-"))
+    shutil.copy(SNAPSHOT_DIR / "ors-chapter-12.html", tmp_snap)
+    raw = (SNAPSHOT_DIR / "ors-chapter-12.txt").read_text(encoding="utf-8", errors="replace")
+    (tmp_snap / "ors-chapter-12.txt").write_text(raw.replace("\xa0", " "), encoding="utf-8")
+    row = {"number": "12.010", "title": "Application of chapter", "status": "not_ingested"}
+    orig = globals()["SNAPSHOT_DIR"]
+
+    def run(tmp):
+        globals()["SNAPSHOT_DIR"] = tmp_snap
+        try:
+            ingest_chapter("12", {"url": "https://example.invalid/12", "title": "t", "sections": [row]})
+            return None
+        except RuntimeError as e:
+            return str(e)
+        finally:
+            globals()["SNAPSHOT_DIR"] = orig
+    msg = _with_out(run)
+    ck("a chapter text with no no-break-space lead stops the ingest with an error naming the chapter",
+       msg is not None and "ors-chapter-12" in msg and "no-break" in msg)
+    ck("...and the row is not refused with a note about the page", row["status"] == "not_ingested" and "note" not in row)
+
+
 def _proof_the_acts_own_section_label_is_not_part_of_the_catchline(ck):
     """The Death with Dignity Act (ORS 127.800 to 127.897) prints each catchline after the Act's
     own section label ('127.800 §1.01. Definitions.', '127.805 §2.01. Who may initiate ...'),
@@ -1100,6 +1133,7 @@ def _selftest() -> int:
     _proof_a_stub_and_a_closing_rule_end_a_section(ck)
     _proof_the_page_structure_ends_a_section(ck)
     _proof_a_bills_deletion_bracket_is_not_a_stub(ck)
+    _proof_a_chapter_text_without_the_page_structure_stops_the_ingest(ck)
     _proof_a_trailing_part_heading_is_not_the_sections_text(ck)
     _proof_the_acts_own_section_label_is_not_part_of_the_catchline(ck)
     _proof_a_refusal_note_says_what_the_page_prints(ck)
