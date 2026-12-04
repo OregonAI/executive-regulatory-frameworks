@@ -3,7 +3,7 @@ schema_version: 1
 corpus: "executive-regulatory-frameworks"
 jurisdiction: "oregon"
 id: ors-468b.203
-title: "Applicability of"
+title: "Applicability of 468B.200 to 468B.230"
 doc_type: statute
 citation: "ORS 468B.203"
 authority_level: statute
@@ -40,11 +40,11 @@ tags: ["ors", "chapter-468b"]
 > published copy of the Oregon Revised Statutes. Verify against the official source:
 > <https://www.oregonlegislature.gov/bills_laws/ors/ors468B.html> (retrieved 2026-07-20, 2025 Edition).
 
-# Applicability of (ORS 468B.203)
+# Applicability of 468B.200 to 468B.230 (ORS 468B.203)
 
 ## At a glance
 
-ORS 468B.203 — Applicability of. Chapter 468B (Chapter 468B), 2025 Edition.
+ORS 468B.203 — Applicability of 468B.200 to 468B.230. Chapter 468B (Chapter 468B), 2025 Edition.
 
 ## Full text
 

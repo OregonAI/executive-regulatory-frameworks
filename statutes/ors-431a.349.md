@@ -3,7 +3,7 @@ schema_version: 1
 corpus: "executive-regulatory-frameworks"
 jurisdiction: "oregon"
 id: ors-431a.349
-title: "Civil penalty for violation of ORS 431A.340 or"
+title: "Civil penalty for violation of ORS 431A.340 or 431A.345; rules; statements of compliance"
 doc_type: statute
 citation: "ORS 431A.349"
 authority_level: statute
@@ -40,11 +40,11 @@ tags: ["ors", "chapter-431a"]
 > published copy of the Oregon Revised Statutes. Verify against the official source:
 > <https://www.oregonlegislature.gov/bills_laws/ors/ors431A.html> (retrieved 2026-07-20, 2025 Edition).
 
-# Civil penalty for violation of ORS 431A.340 or (ORS 431A.349)
+# Civil penalty for violation of ORS 431A.340 or 431A.345; rules; statements of compliance (ORS 431A.349)
 
 ## At a glance
 
-ORS 431A.349 — Civil penalty for violation of ORS 431A.340 or. Chapter 431A (Chapter 431A), 2025 Edition.
+ORS 431A.349 — Civil penalty for violation of ORS 431A.340 or 431A.345; rules; statements of compliance. Chapter 431A (Chapter 431A), 2025 Edition.
 
 ## Full text
 

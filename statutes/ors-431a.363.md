@@ -3,7 +3,7 @@ schema_version: 1
 corpus: "executive-regulatory-frameworks"
 jurisdiction: "oregon"
 id: ors-431a.363
-title: "Civil penalty for violation of ORS 431A.355 or"
+title: "Civil penalty for violation of ORS 431A.355 or 431A.358; hearing"
 doc_type: statute
 citation: "ORS 431A.363"
 authority_level: statute
@@ -45,11 +45,11 @@ tags: ["ors", "chapter-431a"]
 > published copy of the Oregon Revised Statutes. Verify against the official source:
 > <https://www.oregonlegislature.gov/bills_laws/ors/ors431A.html> (retrieved 2026-07-20, 2025 Edition).
 
-# Civil penalty for violation of ORS 431A.355 or (ORS 431A.363)
+# Civil penalty for violation of ORS 431A.355 or 431A.358; hearing (ORS 431A.363)
 
 ## At a glance
 
-ORS 431A.363 — Civil penalty for violation of ORS 431A.355 or. Chapter 431A (Chapter 431A), 2025 Edition.
+ORS 431A.363 — Civil penalty for violation of ORS 431A.355 or 431A.358; hearing. Chapter 431A (Chapter 431A), 2025 Edition.
 
 ## Full text
 

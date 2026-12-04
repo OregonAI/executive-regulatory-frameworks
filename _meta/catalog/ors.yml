@@ -292,11 +292,11 @@ chapters:
     status: ingested
     path: statutes/ors-1.430.md
   - number: '1.440'
-    title: Status of records of proceedings under ORS 1.420 or
+    title: Status of records of proceedings under ORS 1.420 or 1.425
     status: ingested
     path: statutes/ors-1.440.md
   - number: '1.450'
-    title: Status of testimony in proceedings under ORS 1.420 or
+    title: Status of testimony in proceedings under ORS 1.420 or 1.425
     status: ingested
     path: statutes/ors-1.450.md
   - number: '1.460'
@@ -9986,7 +9986,7 @@ chapters:
     status: ingested
     path: statutes/ors-136.685.md
   - number: '136.695'
-    title: Evidence obtained in violation of ORS 136.675 or
+    title: Evidence obtained in violation of ORS 136.675 or 136.685 inadmissible
     status: ingested
     path: statutes/ors-136.695.md
   - number: '136.760'
@@ -14225,7 +14225,7 @@ chapters:
     path: statutes/ors-164.845.md
   - number: '164.855'
     title: Seizure of trees or special forest products cut or transported in violation of ORS 164.813
-      or
+      or 164.825
     status: ingested
     path: statutes/ors-164.855.md
   - number: '164.857'
@@ -14738,7 +14738,7 @@ chapters:
     status: ingested
     path: statutes/ors-166.260.md
   - number: '166.262'
-    title: Limitation on peace officer’s authority to arrest for violating ORS 166.250 or
+    title: Limitation on peace officer’s authority to arrest for violating ORS 166.250 or 166.370
     status: ingested
     path: statutes/ors-166.262.md
   - number: '166.263'
@@ -15991,13 +15991,12 @@ chapters:
     status: ingested
     path: statutes/ors-171.305.md
   - number: '171.315'
-    title: Distribution of ORS 171.325 Certified copy of statute or rule of civil procedure published
-      in Oregon Revised Statutes; form; fee
+    title: Distribution of ORS
     status: ingested
     path: statutes/ors-171.315.md
   - number: '171.325'
     title: Certified copy of statute or rule of civil procedure published in Oregon Revised Statutes;
-      form; fee RECORDS
+      form; fee
     status: ingested
     path: statutes/ors-171.325.md
   - number: '171.405'
@@ -20559,7 +20558,7 @@ chapters:
     status: ingested
     path: statutes/ors-184.906.md
   - number: '184.911'
-    title: Definitions for
+    title: Definitions for 184.911 to 184.925
     status: ingested
     path: statutes/ors-184.911.md
   - number: '184.916'
@@ -33838,7 +33837,7 @@ chapters:
     status: ingested
     path: statutes/ors-254.095.md
   - number: '254.098'
-    title: Expenses for change in information filed under ORS 254.085 or
+    title: Expenses for change in information filed under ORS 254.085 or 254.095
     status: ingested
     path: statutes/ors-254.098.md
   - number: '254.103'
@@ -46777,7 +46776,7 @@ chapters:
     status: ingested
     path: statutes/ors-307.150.md
   - number: '307.155'
-    title: When land exempt under ORS 97.660, 307.140 or
+    title: When land exempt under ORS 97.660, 307.140 or 307.150 taxable; lien
     status: ingested
     path: statutes/ors-307.155.md
   - number: '307.158'
@@ -49868,7 +49867,7 @@ chapters:
     status: ingested
     path: statutes/ors-312.290.md
   - number: '312.300'
-    title: Effect of irregularities and omissions on sales made pursuant to ORS 312.270 or
+    title: Effect of irregularities and omissions on sales made pursuant to ORS 312.270 or 312.290
     status: ingested
     path: statutes/ors-312.300.md
   - number: '312.310'
@@ -50642,9 +50641,7 @@ chapters:
     status: ingested
     path: statutes/ors-315.063.md
   - number: '315.068'
-    title: Claim of right income repayment adjustments (Temporary provisions relating to personal income
-      tax credit allowed based on payment of pass-through business alternative income tax are compiled
-      as notes following
+    title: Claim of right income repayment adjustments
     status: ingested
     path: statutes/ors-315.068.md
   - number: '315.104'
@@ -64935,7 +64932,7 @@ chapters:
     status: ingested
     path: statutes/ors-374.430.md
   - number: '374.990'
-    title: Penalty for violation of ORS 374.305 or rule adopted under ORS 374.309 or
+    title: Penalty for violation of ORS 374.305 or rule adopted under ORS 374.309 or 374.310
     status: ingested
     path: statutes/ors-374.990.md
 - chapter: '376'
@@ -69508,7 +69505,7 @@ chapters:
     status: ingested
     path: statutes/ors-409.010.md
   - number: '409.025'
-    title: Definitions for
+    title: Definitions for 409.025 and 409.027
     status: ingested
     path: statutes/ors-409.025.md
   - number: '409.027'
@@ -71364,7 +71361,7 @@ chapters:
     status: ingested
     path: statutes/ors-414.135.md
   - number: '414.145'
-    title: Implementation of ORS 414.115, 414.125 or
+    title: Implementation of ORS 414.115, 414.125 or 414.135
     status: ingested
     path: statutes/ors-414.145.md
   - number: '414.150'
@@ -72017,7 +72014,7 @@ chapters:
     status: ingested
     path: statutes/ors-415.057.md
   - number: '415.061'
-    title: Definitions for
+    title: Definitions for 415.061 to 415.067
     status: ingested
     path: statutes/ors-415.061.md
   - number: '415.062'
@@ -72985,7 +72982,7 @@ chapters:
     status: ingested
     path: statutes/ors-418.345.md
   - number: '418.351'
-    title: Definitions for
+    title: Definitions for 418.351 to 418.357
     status: ingested
     path: statutes/ors-418.351.md
   - number: '418.353'
@@ -78290,7 +78287,7 @@ chapters:
     status: ingested
     path: statutes/ors-431a.273.md
   - number: 431A.275
-    title: Civil penalty for violation of ORS 431A.258, 431A.260 or
+    title: Civil penalty for violation of ORS 431A.258, 431A.260 or 431A.263
     status: ingested
     path: statutes/ors-431a.275.md
   - number: 431A.278
@@ -78318,7 +78315,7 @@ chapters:
     status: ingested
     path: statutes/ors-431a.345.md
   - number: 431A.349
-    title: Civil penalty for violation of ORS 431A.340 or
+    title: Civil penalty for violation of ORS 431A.340 or 431A.345; rules; statements of compliance
     status: ingested
     path: statutes/ors-431a.349.md
   - number: 431A.350
@@ -78342,7 +78339,7 @@ chapters:
     status: ingested
     path: statutes/ors-431a.360.md
   - number: 431A.363
-    title: Civil penalty for violation of ORS 431A.355 or
+    title: Civil penalty for violation of ORS 431A.355 or 431A.358; hearing
     status: ingested
     path: statutes/ors-431a.363.md
   - number: 431A.365
@@ -79424,7 +79421,7 @@ chapters:
     status: ingested
     path: statutes/ors-435.130.md
   - number: '435.190'
-    title: Definitions for
+    title: Definitions for 435.190 to 435.245
     status: ingested
     path: statutes/ors-435.190.md
   - number: '435.205'
@@ -80665,7 +80662,7 @@ chapters:
     status: ingested
     path: statutes/ors-441.991.md
   - number: '441.992'
-    title: Civil penalty for violation of ORS 441.048 or
+    title: Civil penalty for violation of ORS 441.048 or 441.049
     status: ingested
     path: statutes/ors-441.992.md
   - number: '441.993'
@@ -81855,7 +81852,7 @@ chapters:
     status: ingested
     path: statutes/ors-446.260.md
   - number: '446.271'
-    title: Civil penalty for violation of ORS 446.003 to 446.200 or
+    title: Civil penalty for violation of ORS 446.003 to 446.200 or 446.225 to 446.285 or related rules
     status: ingested
     path: statutes/ors-446.271.md
   - number: '446.280'
@@ -82691,7 +82688,7 @@ chapters:
     status: ingested
     path: statutes/ors-45.400.md
   - number: '45.900'
-    title: Penalty for violation of ORS 45.135 or
+    title: Penalty for violation of ORS 45.135 or 45.138
     status: ingested
     path: statutes/ors-45.900.md
 - chapter: '450'
@@ -88012,7 +88009,8 @@ chapters:
     status: ingested
     path: statutes/ors-462.062.md
   - number: '462.065'
-    title: Security for association receiving payments under ORS 462.057 or
+    title: Security for association receiving payments under ORS 462.057 or 462.062; fee charged by association
+      receiving payments under ORS 462.140
     status: ingested
     path: statutes/ors-462.065.md
   - number: '462.067'
@@ -91184,7 +91182,7 @@ chapters:
     status: ingested
     path: statutes/ors-468b.200.md
   - number: 468B.203
-    title: Applicability of
+    title: Applicability of 468B.200 to 468B.230
     status: ingested
     path: statutes/ors-468b.203.md
   - number: 468B.205
@@ -95338,7 +95336,7 @@ chapters:
     status: ingested
     path: statutes/ors-475c.245.md
   - number: 475C.249
-    title: Purpose of license issued under ORS 475C.005 to 475C.525 or
+    title: Purpose of license issued under ORS 475C.005 to 475C.525 or 475C.548
     status: ingested
     path: statutes/ors-475c.249.md
   - number: 475C.253
@@ -98291,8 +98289,7 @@ chapters:
     status: ingested
     path: statutes/ors-496.252.md
   - number: '496.254'
-    title: Oregon Conservation and Recreation Advisory Committee PRIVATE FOREST ACCORD MITIGATION (Temporary
-      provisions relating to the Private Forest Accord are compiled as notes preceding
+    title: Oregon Conservation and Recreation Advisory Committee
     status: ingested
     path: statutes/ors-496.254.md
   - number: '496.257'
@@ -103885,7 +103882,8 @@ chapters:
     status: ingested
     path: statutes/ors-537.595.md
   - number: '537.605'
-    title: Registration of right to appropriate ground water claimed under ORS 537.585 or
+    title: Registration of right to appropriate ground water claimed under ORS 537.585 or 537.595; registration
+      statement
     status: ingested
     path: statutes/ors-537.605.md
   - number: '537.610'
@@ -104103,7 +104101,7 @@ chapters:
     status: ingested
     path: statutes/ors-537.791.md
   - number: '537.793'
-    title: Effect of failure to comply with ORS 537.789 or
+    title: Effect of failure to comply with ORS 537.789 or 537.791
     status: ingested
     path: statutes/ors-537.793.md
   - number: '537.795'
@@ -114785,7 +114783,7 @@ chapters:
     status: ingested
     path: statutes/ors-616.350.md
   - number: '616.355'
-    title: Enforcement procedure for violation of ORS 616.341, 616.345 or
+    title: Enforcement procedure for violation of ORS 616.341, 616.345 or 616.350
     status: ingested
     path: statutes/ors-616.355.md
   - number: '616.360'
@@ -116490,7 +116488,7 @@ chapters:
     status: ingested
     path: statutes/ors-624.570.md
   - number: '624.610'
-    title: Application of ORS 624.010 to 624.121 or
+    title: Application of ORS 624.010 to 624.121 or 624.310 to 624.430 to certain food service
     status: ingested
     path: statutes/ors-624.610.md
   - number: '624.630'
@@ -119008,7 +119006,7 @@ chapters:
     status: ingested
     path: statutes/ors-646a.286.md
   - number: 646A.288
-    title: Presumptions in cause of action brought under ORS 646A.284 or
+    title: Presumptions in cause of action brought under ORS 646A.284 or 646A.286
     status: ingested
     path: statutes/ors-646a.288.md
   - number: 646A.290
@@ -120944,7 +120942,7 @@ chapters:
     status: ingested
     path: statutes/ors-650.165.md
   - number: '650.167'
-    title: Violation of ORS 650.140 or
+    title: Violation of ORS 650.140 or 650.150 as irreparable injury
     status: ingested
     path: statutes/ors-650.167.md
   - number: '650.170'
@@ -123810,7 +123808,7 @@ chapters:
     status: ingested
     path: statutes/ors-657.530.md
   - number: '657.535'
-    title: Liens under ORS 657.525 or
+    title: Liens under ORS 657.525 or 657.530; priority; filing statement of lien; foreclosure
     status: ingested
     path: statutes/ors-657.535.md
   - number: '657.540'
@@ -126300,7 +126298,7 @@ chapters:
     status: ingested
     path: statutes/ors-67.040.md
   - number: '67.042'
-    title: Effect of partnership agreement; non- waivable provisions
+    title: Effect of partnership agreement; nonwaivable provisions
     status: not_sliceable
     note: 'catalog title does not match this section''s own printed catchline at the anchor point; not
       ingested (verify the catalog title against the source before re-running). Catalog title: ''Effect
@@ -126487,7 +126485,7 @@ chapters:
     status: ingested
     path: statutes/ors-67.365.md
   - number: '67.600'
-    title: Eligibility for registration as limited liability partnership; required vote
+    title: Eligibility for registration as a limited liability partnership; required vote
     status: not_sliceable
     note: 'catalog title does not match this section''s own printed catchline at the anchor point; not
       ingested (verify the catalog title against the source before re-running). Catalog title: ''Eligibility
@@ -127125,7 +127123,7 @@ chapters:
     status: ingested
     path: statutes/ors-671.760.md
   - number: '671.990'
-    title: Penalties for violations of ORS 671.010 to 671.220 or
+    title: Penalties for violations of ORS 671.010 to 671.220 or 671.530
     status: ingested
     path: statutes/ors-671.990.md
   - number: '671.992'
@@ -127890,7 +127888,7 @@ chapters:
     status: ingested
     path: statutes/ors-675.070.md
   - number: '675.075'
-    title: Confidentiality of information obtained under ORS 675.070 or
+    title: Confidentiality of information obtained under ORS 675.070 or 675.085
     status: ingested
     path: statutes/ors-675.075.md
   - number: '675.085'
@@ -129814,7 +129812,7 @@ chapters:
     status: ingested
     path: statutes/ors-679.730.md
   - number: '679.991'
-    title: Penalties for violations of ORS 679.020, 679.025, 679.170 or
+    title: Penalties for violations of ORS 679.020, 679.025, 679.170 or 679.176
     status: ingested
     path: statutes/ors-679.991.md
   - number: '679.994'
@@ -132271,7 +132269,7 @@ chapters:
     status: ingested
     path: statutes/ors-693.992.md
   - number: '693.994'
-    title: Civil penalty for violations of ORS 447.065 or
+    title: Civil penalty for violations of ORS 447.065 or 693.111
     status: ingested
     path: statutes/ors-693.994.md
 - chapter: '694'
@@ -132838,11 +132836,11 @@ chapters:
     status: ingested
     path: statutes/ors-696.990.md
   - number: '696.995'
-    title: Civil penalties for violation of ORS 696.603, 696.606 or
+    title: Civil penalties for violation of ORS 696.603, 696.606 or 696.612
     status: ingested
     path: statutes/ors-696.995.md
   - number: '696.997'
-    title: Penalties for violation of ORS 696.653, 696.662 or
+    title: Penalties for violation of ORS 696.653, 696.662 or 696.665
     status: ingested
     path: statutes/ors-696.997.md
 - chapter: '697'
@@ -134818,7 +134816,7 @@ chapters:
     status: ingested
     path: statutes/ors-707.010.md
   - number: '707.020'
-    title: Violation of ORS 707.005 or
+    title: Violation of ORS 707.005 or 707.010; investigation; injunction
     status: ingested
     path: statutes/ors-707.020.md
   - number: '707.025'
@@ -140470,7 +140468,7 @@ chapters:
     path: statutes/ors-733.320.md
   - number: '733.322'
     title: Calculation of reserves for plans for which minimum reserves cannot be determined under ORS
-      733.312, 733.314 or
+      733.312, 733.314 or 733.320; rules
     status: ingested
     path: statutes/ors-733.322.md
   - number: '733.325'
@@ -147405,7 +147403,7 @@ chapters:
     status: ingested
     path: statutes/ors-759.056.md
   - number: '759.058'
-    title: Commission action on petition under ORS 759.052, 759.054 or
+    title: Commission action on petition under ORS 759.052, 759.054 or 759.056
     status: ingested
     path: statutes/ors-759.058.md
   - number: '759.060'
@@ -153726,7 +153724,7 @@ chapters:
     status: ingested
     path: statutes/ors-811.705.md
   - number: '811.706'
-    title: Money damages resulting from violation of ORS 811.700 or
+    title: Money damages resulting from violation of ORS 811.700 or 811.705
     status: ingested
     path: statutes/ors-811.706.md
   - number: '811.707'
@@ -155252,7 +155250,7 @@ chapters:
     status: ingested
     path: statutes/ors-82.020.md
   - number: '82.025'
-    title: Exemptions from application of ORS 82.010 (3) and (4) and
+    title: Exemptions from application of ORS 82.010 (3) and (4) and 82.020
     status: ingested
     path: statutes/ors-82.025.md
   - number: '82.150'
@@ -155530,7 +155528,7 @@ chapters:
     status: ingested
     path: statutes/ors-821.203.md
   - number: '821.204'
-    title: Issuance of citation for violation of ORS 821.202 or
+    title: Issuance of citation for violation of ORS 821.202 or 821.203
     status: ingested
     path: statutes/ors-821.204.md
   - number: '821.210'
@@ -160954,7 +160952,7 @@ chapters:
     status: ingested
     path: statutes/ors-90.710.md
   - number: '90.720'
-    title: Action to enjoin violation of ORS 90.750 or
+    title: Action to enjoin violation of ORS 90.750 or 90.755
     status: ingested
     path: statutes/ors-90.720.md
   - number: '90.725'

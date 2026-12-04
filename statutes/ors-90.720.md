@@ -3,7 +3,7 @@ schema_version: 1
 corpus: "executive-regulatory-frameworks"
 jurisdiction: "oregon"
 id: ors-90.720
-title: "Action to enjoin violation of ORS 90.750 or"
+title: "Action to enjoin violation of ORS 90.750 or 90.755"
 doc_type: statute
 citation: "ORS 90.720"
 authority_level: statute
@@ -40,11 +40,11 @@ tags: ["ors", "chapter-90"]
 > published copy of the Oregon Revised Statutes. Verify against the official source:
 > <https://www.oregonlegislature.gov/bills_laws/ors/ors090.html> (retrieved 2026-07-26, 2025 Edition).
 
-# Action to enjoin violation of ORS 90.750 or (ORS 90.720)
+# Action to enjoin violation of ORS 90.750 or 90.755 (ORS 90.720)
 
 ## At a glance
 
-ORS 90.720 — Action to enjoin violation of ORS 90.750 or. Chapter 90 (Residential Landlord and Tenant), 2025 Edition.
+ORS 90.720 — Action to enjoin violation of ORS 90.750 or 90.755. Chapter 90 (Residential Landlord and Tenant), 2025 Edition.
 
 ## Full text
 

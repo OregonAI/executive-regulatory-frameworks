@@ -3,7 +3,7 @@ schema_version: 1
 corpus: "executive-regulatory-frameworks"
 jurisdiction: "oregon"
 id: ors-1.450
-title: "Status of testimony in proceedings under ORS 1.420 or"
+title: "Status of testimony in proceedings under ORS 1.420 or 1.425"
 doc_type: statute
 citation: "ORS 1.450"
 authority_level: statute
@@ -40,11 +40,11 @@ tags: ["ors", "chapter-1"]
 > published copy of the Oregon Revised Statutes. Verify against the official source:
 > <https://www.oregonlegislature.gov/bills_laws/ors/ors001.html> (retrieved 2026-07-26, 2025 Edition).
 
-# Status of testimony in proceedings under ORS 1.420 or (ORS 1.450)
+# Status of testimony in proceedings under ORS 1.420 or 1.425 (ORS 1.450)
 
 ## At a glance
 
-ORS 1.450 — Status of testimony in proceedings under ORS 1.420 or. Chapter 1 (Courts and Judicial Officers Generally), 2025 Edition.
+ORS 1.450 — Status of testimony in proceedings under ORS 1.420 or 1.425. Chapter 1 (Courts and Judicial Officers Generally), 2025 Edition.
 
 ## Full text
 
