@@ -18,6 +18,8 @@ snapshot_id: ors-chapter-459a
 effective_date: null
 last_reviewed: null
 source_version: "2025 Edition"
+last_amended: 2023
+enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
@@ -27,7 +29,9 @@ verified_by: ""
 maintainer: "@morficflux"
 relationships:
   implements: []
-  implemented_by: []
+  implemented_by:
+    - deq-imd-7070215
+    - oar-340-098-0230
   references_external: []
   related: []
   supersedes: []

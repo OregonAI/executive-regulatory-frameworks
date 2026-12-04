@@ -18,6 +18,8 @@ snapshot_id: ors-chapter-285c
 effective_date: null
 last_reviewed: null
 source_version: "2025 Edition"
+last_amended: 2007
+enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
@@ -27,7 +29,8 @@ verified_by: ""
 maintainer: "@morficflux"
 relationships:
   implements: []
-  implemented_by: []
+  implemented_by:
+    - oar-123-635-0000
   references_external: []
   related: []
   supersedes: []

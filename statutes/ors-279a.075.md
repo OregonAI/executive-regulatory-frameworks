@@ -18,6 +18,8 @@ snapshot_id: ors-chapter-279a
 effective_date: null
 last_reviewed: null
 source_version: "2025 Edition"
+last_amended: 2015
+enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
@@ -27,7 +29,17 @@ verified_by: ""
 maintainer: "@morficflux"
 relationships:
   implements: []
-  implemented_by: []
+  implemented_by:
+    - das-107-011-050_pr
+    - doc-30-3-3
+    - oar-125-246-0165
+    - oar-125-246-0170
+    - oar-125-247-0185
+    - oar-259-007-0030
+    - oar-291-159-0020
+    - oar-291-159-0030
+    - oar-414-070-0010
+    - oar-414-070-0410
   references_external: []
   related: []
   supersedes: []
