@@ -909,12 +909,33 @@ def _ors_page(raw_text: str):
 def ors_paragraphs(raw_text: str) -> list:
     """The publisher's paragraphs of an ORS chapter snapshot: [(text, lead)], `text` with its
     whitespace collapsed, `lead` True for a body paragraph (five no-break spaces before it).
-    `" ".join(text)` is `ws_only(raw_text)`, so nothing is added or dropped."""
+
+    A paragraph STARTS where the page starts one: at a body paragraph (the lead), or after a
+    line of its own holding only a no-break space, which is how the page separates a heading,
+    a table-of-contents entry, a stub or a note. A chunk that follows a plain blank line and
+    neither opens a body paragraph nor follows that spacer is the rest of the paragraph before
+    it, broken by the page's source layout ('exceptions;' / blank line / 'penalty'; a table of
+    contents entry split over two lines), and is joined to it with a space -- unless that
+    paragraph is complete, which is to say it ends in a history bracket: a part heading is
+    printed after the bracket with a plain blank line and no spacer ('[1987 c.5 §2]' / blank
+    line / 'FREIGHT ADVISORY COMMITTEE'). `" ".join(text)` is `ws_only(raw_text)`, so nothing is
+    added or dropped."""
     out = []
-    for p in _ORS_PARA_SPLIT_RE.split(raw_text):
-        q = ws_only(p)
-        if q:
-            out.append((q, bool(_ORS_LEAD_RE.match(p))))
+    spacer = True
+    for chunk in re.split(r"(\n[ \xa0\t\r]*\n)", raw_text):
+        if _ORS_PARA_SPLIT_RE.fullmatch(chunk):
+            spacer = spacer or "\xa0" in chunk
+            continue
+        q = ws_only(chunk)
+        if not q:
+            spacer = spacer or "\xa0" in chunk
+            continue
+        lead = bool(_ORS_LEAD_RE.match(chunk))
+        if out and not lead and not spacer and not out[-1][0].endswith("]"):
+            out[-1] = (out[-1][0] + " " + q, out[-1][1])
+        else:
+            out.append((q, lead))
+        spacer = False
     return out
 
 
