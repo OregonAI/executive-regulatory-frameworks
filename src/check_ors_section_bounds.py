@@ -31,6 +31,7 @@ is not there).
 """
 import re
 import sys
+import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -133,7 +134,7 @@ def findings(doc_id: str, full_text: str, section_ids, titles=None) -> list[str]
 # this module's own, as the document patterns above are: it does not call the slicer.
 # (310.206 prints its number alone on a line, and its catchline on the next.)
 PAGE_HEADING_RE = re.compile(
-    rf"(?:^|\n)[ \t]*\xa0{{5}}[ \t]*({NUM})(?=[ \t\xa0\r\n])[ \t\xa0\r]*\n?[ \t\xa0\r]*([^\s\[a-z][^\n]*)")
+    rf"(?:^|\n)[ \t]*\xa0{{5}}[ \t]*({NUM})(?=[ \t\xa0\r\n])[ \t\xa0\r]*\n?[ \t\xa0\r]*(?!\((?:Original|Reassigned)\))([^\s\[a-z][^\n]*)")
 ACT_LABEL_RE = re.compile(r"^§\s*\d+\.\d+\.\s")
 
 
@@ -242,6 +243,16 @@ def _selftest() -> int:
     ck("a bill's deleted text ('184.665. [ (1) Old. ]', a bracket that opens on a space) is not a stub",
        not findings("ors-9.100", "9.100 Real. [1990 c.1]\n\n9.150. [ (1) Old text. ]\n\n(2) New.", ids)
        and not findings("ors-9.100", "9.100 Real. [1990 c.1] 9.150 [ Old text. ]", ids))
+    with tempfile.TemporaryDirectory() as d2:
+        (Path(d2) / "_meta" / "snapshots").mkdir(parents=True)
+        lead = " \xa0\xa0\xa0\xa0\xa0 "
+        (Path(d2) / "_meta" / "snapshots" / "ors-chapter-9.txt").write_text(
+            f"\n\n{lead}9.100 Real. Body.\n\n{lead}9.110 (Original) [Amended by 1975 c.2]\n\n"
+            f"{lead}9.120 (Reassigned) [Renumbered]\n\n{lead}9.130\nSecond line catchline. B.\n\n"
+            f"{lead}9.140 [Repealed by 1991 c.2]\n", encoding="utf-8")
+        ck("a chapter page's in-force headings: a stub, even with '(Original)', is not one; a catchline "
+           "on the line after its number is",
+           sorted(page_headings(Path(d2))) == ["9.100", "9.130"])
     ck("a heading that opens a paragraph is found without any title to confirm it",
        any("heading of 9.200" in f for f in findings(
            "ors-9.100", "9.100 Real. [1990 c.1]\n\n9.200 Other. More.", ids, {"9.200": "Different words"})))
@@ -259,7 +270,6 @@ def _selftest() -> int:
        not findings("ors-9.100", "9.100 Real. [1] " + "_" * 78, ids))
     # The gate over a throwaway tree: it fails on a planted violation and on an unreadable
     # document, and passes on a clean one.
-    import tempfile
     with tempfile.TemporaryDirectory() as d:
         root = Path(d)
         (root / "statutes").mkdir()
