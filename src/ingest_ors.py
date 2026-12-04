@@ -986,9 +986,15 @@ def _proof_the_offline_mode_rederives_a_document_and_never_loses_text(ck):
     def chapter_of(sec):
         return next(c for c in cat["chapters"] if any(r["number"] == sec for r in c["sections"]))
 
-    def run(tmp, secs):
+    def run(tmp, secs, overrun=None):
+        """Copies of the real documents; `overrun={sec: other}` appends section `other`'s slice
+        to `sec`'s Full text first, the shape the documents had before they were regenerated."""
         for sec in secs:
-            shutil.copy(repo_docs / f"ors-{sec.lower()}.md", tmp)
+            text = (repo_docs / f"ors-{sec.lower()}.md").read_text(encoding="utf-8")
+            if overrun and sec in overrun:
+                m = _FT_BLOCK_RE.search(text)
+                text = text[:m.end(2)] + " " + _real_slice(overrun[sec]) + text[m.end(2):]
+            (tmp / f"ors-{sec.lower()}.md").write_text(text, encoding="utf-8")
         ch = chapter_of(secs[0])
         rows = [dict(r) for r in ch["sections"] if r["number"] in secs]
         report = {}
@@ -996,11 +1002,11 @@ def _proof_the_offline_mode_rederives_a_document_and_never_loses_text(ck):
                        True, report)
         return report, {sec: (tmp / f"ors-{sec.lower()}.md").read_text(encoding="utf-8") for sec in secs}, \
             {sec: (repo_docs / f"ors-{sec.lower()}.md").read_text(encoding="utf-8") for sec in secs}
-    # 1. a document that ran into the next section is trimmed to its own text (127.892, 403.110)
-    report, new, old = _with_out(lambda t: run(t, ["403.110"]))
+    # 1. a document that ran into the next section is trimmed to its own text (403.110 + 403.115)
+    report, new, old = _with_out(lambda t: run(t, ["403.110"], {"403.110": "403.115"}))
     ft = lambda text: text.split("## Full text\n\n", 1)[1].split("\n\n## ", 1)[0]  # noqa: E731
-    ck("403.110 is re-derived: it no longer holds 403.115", "403.115" in ft(old["403.110"])
-       and "403.115" not in ft(new["403.110"]) and "403.110" in report["rewritten"][0].replace("ors-", ""))
+    ck("403.110 is re-derived: it no longer holds 403.115", "403.115" not in ft(new["403.110"])
+       and ft(new["403.110"]) == ft(old["403.110"]) and report["trimmed"] == ["ors-403.110"])
     ck("only the Full text and conversion_notes changed (title, ids, dates, hash untouched)",
        [l for l in old["403.110"].splitlines() if l.startswith(("title:", "id:", "retrieved:", "source_sha256:"))]
        == [l for l in new["403.110"].splitlines() if l.startswith(("title:", "id:", "retrieved:", "source_sha256:"))]
