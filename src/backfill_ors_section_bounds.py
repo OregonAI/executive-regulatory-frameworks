@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""One-off backfill for the two snapshot_slice() boundaries fixed in repo_lib.py: a repealed or
+"""SUPERSEDED by `python3 src/ingest_ors.py --from-snapshots`, which re-derives every document
+from its committed snapshot (and keeps the publisher's paragraphs, #463). Only `lost_notes`
+and this module's --selftest remain live.
+
+One-off backfill for the two snapshot_slice() boundaries fixed in repo_lib.py: a repealed or
 renumbered section's bracket stub ('171.020 [Repealed by ...]') ends the section before it
 (#446), and the chapter page's closing rule of underscores is not section text (#449).
 
@@ -25,21 +29,7 @@ from repo_lib import REPO_ROOT, snapshot_slice  # noqa: E402
 FT_BLOCK_RE = re.compile(r"(## Full text\n\n)(.*?)(\n\n## Provenance)", re.S)
 
 
-NOTE_RE = re.compile(r"Note(?: \d)?: ")
-
-
-def lost_notes(removed: str, others: dict) -> list:
-    """Legislative Counsel 'Note:' texts inside `removed` that appear in no other document
-    (`others` maps a name to its flattened text). Trimming a section whose overrun carries
-    such a note would delete verbatim session-law text from the corpus, so the backfill
-    refuses it. A note is identified by its first 70 characters."""
-    flat = re.sub(r"\s+", " ", removed)
-    out = []
-    for m in NOTE_RE.finditer(flat):
-        frag = flat[m.end():m.end() + 70]
-        if not any(frag in t for t in others.values()):
-            out.append(frag)
-    return out
+from repo_lib import NOTE_RE, lost_notes  # noqa: E402,F401  (moved to repo_lib: ingest_ors reuses it)
 
 
 def _selftest():
@@ -59,6 +49,9 @@ def _selftest():
 def main():
     if "--selftest" in sys.argv:
         sys.exit(_selftest())
+    sys.exit("superseded by `python3 src/ingest_ors.py --from-snapshots`: the paragraphs of an ORS "
+             "document follow the publisher's now (#463) and this script would write the old "
+             "'break before every (n)' paragraphing back")
     check = "--check" in sys.argv
     paths = sorted((REPO_ROOT / "statutes").glob("ors-*.md"))
     ids = {p.stem[4:].upper() for p in paths}

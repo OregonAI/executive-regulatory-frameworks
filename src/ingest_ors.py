@@ -2,6 +2,7 @@
 """Whole-chapter ORS ingestion pipeline (full-text-first, HC-1 safe).
 
   python3 src/ingest_ors.py 183 [184 ...]
+  python3 src/ingest_ors.py --from-snapshots [chapter ...]   OFFLINE: re-derive from committed snapshots
 
 Per chapter: fetch the chapter HTML -> snapshot ors-chapter-<ch>.html/.txt ->
 for every section in _meta/catalog/ors.yml: slice its text via
@@ -20,9 +21,10 @@ from pathlib import Path
 import yaml
 
 from html_to_text import html_to_text
-from ingest_lib import fetch, flow_to_lines
+from ingest_lib import ORS_CONVERSION_NOTES, fetch
 from repo_lib import (REPO_ROOT, SNAPSHOT_DIR, content_hash, hash_snapshot,
-                      normalize_ws, snapshot_slice, snapshot_text)
+                      normalize_ws, ors_print_kind, snapshot_slice, snapshot_slice_paragraphs,
+                      snapshot_text, ws_only, lost_notes)
 
 CATALOG = REPO_ROOT / "_meta/catalog/ors.yml"
 GROUP = REPO_ROOT / "_meta/sources/ors.yml"
@@ -60,29 +62,32 @@ def _words(s: str) -> list[str]:
 _CATCHLINE_WINDOW = 600
 
 
+# The Death with Dignity Act prints its own section label before each catchline.
+_ACT_LABEL_RE = re.compile(r"\s*§\s*\d+\.\d+\.\s")
+
+
 def _catchline_words(slice_text: str, sec: str) -> list[str]:
     body = slice_text[len(sec):len(sec) + _CATCHLINE_WINDOW]
+    label = _ACT_LABEL_RE.match(body)
+    if label:
+        body = body[label.end():]
     m = _CATCHLINE_END_RE.search(body)
     return _words(body[:m.start()] if m else body)
 
 
-# The floor below which a slice used to be refused outright as "no section body found". It is
-# a floor on how much a slice must hold to be more than a table-of-contents row, not a claim
-# that a real section is never shorter: 24.335 and 587.010 are one sentence each.
-_MIN_BODY_CHARS = 120
-
-
 def has_body(slice_text: str, sec: str) -> bool:
-    """True when the slice is a section and not a bare TOC row. A slice of at least
-    `_MIN_BODY_CHARS` is taken as one, as it always was. A shorter one must show what a
-    printed section shows and a TOC row does not: ORS's own catchline terminator after the
-    number, then text after it. A number alone, a catchline with no period, and a catchline
-    with nothing following it all stay refused."""
-    if len(slice_text) >= _MIN_BODY_CHARS:
-        return True
+    """True when the slice is a section and not a bare heading. The slicer already starts a
+    slice at a body paragraph that opens with this section's number (`snapshot_slice`), so
+    the one thing left to refuse is a heading with nothing under it: ORS's own catchline
+    terminator after the number, then text after it. LENGTH IS NOT EVIDENCE. This once took
+    any slice of 120 characters or more as a section and refused every shorter one ('Short
+    title.' sections, #448) and a long run of words was accepted with no catchline at all."""
     if not slice_text.startswith(sec):
         return False
     rest = slice_text[len(sec):]
+    label = _ACT_LABEL_RE.match(rest)
+    if label:
+        rest = rest[label.end():]
     m = _CATCHLINE_END_RE.search(rest)
     return bool(m and rest[m.end():].strip())
 
@@ -156,8 +161,12 @@ def anchor_ok(slice_text: str, sec: str, title: str) -> bool:
 # status one writer, the Oregon Bulletin, which does not publish statutes -- a section's
 # repeal is recorded in `_meta/catalog/ors-disposition.yml` from the chapter's own brackets.
 # The `status: current` in the template below is this pipeline's, not that one's.
-def doc_body(sec, title, ch, ch_title, snap_id, sha, url, slice_text):
-    ft = flow_to_lines(slice_text)
+def doc_body(sec, title, ch, ch_title, snap_id, sha, url, slice_text, retrieved=None):
+    """`slice_text` is `snapshot_slice_paragraphs`' text: the publisher's paragraphs, a blank
+    line between them. `retrieved` is the date the chapter snapshot was fetched (default
+    today, for a document made from a page fetched today)."""
+    ft = slice_text
+    retrieved = retrieved or TODAY
     # The three platform fields must lead the frontmatter and match every other document in
     # the corpus; they were added by the multi-corpus work after this template was written,
     # so docs generated here silently lacked them.
@@ -175,7 +184,7 @@ agency: statewide
 legal_authority: []
 source_url: "{url}"
 source_format: html
-retrieved: "{TODAY}"
+retrieved: "{retrieved}"
 source_sha256: "{sha}"
 snapshot_id: {snap_id}
 effective_date: null
@@ -184,7 +193,7 @@ source_version: "{EDITION}"
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "{ORS_CONVERSION_NOTES}"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -199,7 +208,7 @@ tags: ["ors", "chapter-{ch.lower()}"]
 
 > **NON-AUTHORITATIVE — AI-friendly reference only.** The official ORS text is the printed
 > published copy of the Oregon Revised Statutes. Verify against the official source:
-> <{url}> (retrieved {TODAY}, {EDITION}).
+> <{url}> (retrieved {retrieved}, {EDITION}).
 
 # {title} (ORS {sec})
 
@@ -213,24 +222,63 @@ ORS {sec} — {title}. Chapter {ch} ({ch_title}), {EDITION}.
 
 ## Provenance & change history
 
-- Source: <{url}> · retrieved {TODAY} · sha256 `{sha}`
+- Source: <{url}> · retrieved {retrieved} · sha256 `{sha}`
   (chapter snapshot `_meta/snapshots/{snap_id}.html`)
 - See [CHANGELOG](./CHANGELOG.md).
 """
 
 
-def ingest_chapter(ch, cat_chapter):
+_FT_BLOCK_RE = re.compile(r"(## Full text\n\n)(.*?)(\n\n## )", re.S)
+_CONVERSION_NOTES_RE = re.compile(r"^conversion_notes: .*(?:\n[ \t]+\S.*)*$", re.M)
+
+
+def _no_section_note(kind: str, sl: str) -> str:
+    """Why a row is withheld, in words that are TRUE of that row (#448). The page prints
+    either a section in force under the number (then the slice was empty of text), a stub, or
+    nothing that opens with the number."""
+    if kind == "stub":
+        return ("the chapter page prints this number only as the bracket stub of a repealed or "
+                "renumbered section; no section in force is printed under it; not ingested")
+    if kind == "heading":
+        return ("the chapter page prints a heading for this number but no text after its "
+                "catchline; not ingested")
+    return ("no section in force and no repealed-section stub is printed under this number: no "
+            "paragraph of the chapter page opens with it, so it occurs only in the table of "
+            "contents or inside other text; not ingested")
+
+
+def ingest_chapter(ch, cat_chapter, from_snapshots=False, report=None):
+    """One chapter's sections: new documents for sections the page prints in force, and the
+    catalog row of every section it does not.
+
+    `from_snapshots=True` is the OFFLINE mode: nothing is fetched (a chapter whose snapshot
+    is not committed is an error), the snapshot's own retrieval date is the new document's
+    `retrieved`, and every EXISTING document is re-derived from its snapshot -- its
+    `## Full text` and `conversion_notes` replaced, nothing else touched. An existing document
+    is never deleted and never blanked: a slice that is empty, or neither the old text, a
+    truncation of it nor an extension of it, is reported in `report['problems']` and the
+    document is left as it is; a trim that would remove a Legislative Counsel note found in
+    no other document of the chapter is reported in `report['held']` and not applied."""
     ch_l = ch.lower()
     snap_id = f"ors-chapter-{ch_l}"
     url = cat_chapter["url"]
     html_path = SNAPSHOT_DIR / f"{snap_id}.html"
     if not html_path.exists():
+        if from_snapshots:
+            raise RuntimeError(f"{snap_id}: no committed snapshot; --from-snapshots never fetches")
         raw = fetch(url)
         html_path.write_bytes(raw)
         (SNAPSHOT_DIR / f"{snap_id}.txt").write_text(snapshot_text(raw), encoding="utf-8")
     sha = hash_snapshot(snap_id, "html")
     raw_txt = (SNAPSHOT_DIR / f"{snap_id}.txt").read_text(encoding="utf-8", errors="replace")
     ch_title = cat_chapter["title"]
+    rep = report if report is not None else {}
+    for k in ("rewritten", "unchanged", "held", "problems", "extended", "trimmed"):
+        rep.setdefault(k, [])
+    retrieved = None
+    if from_snapshots:
+        group = yaml.safe_load(GROUP.read_text())
+        retrieved = next(g["last_checked"] for g in group["sources"] if g["id"] == snap_id)
 
     def refuse(s, note):
         """The one shape a section takes when it is withheld rather than published:
@@ -242,18 +290,62 @@ def ingest_chapter(ch, cat_chapter):
         s["note"] = note
         s.pop("path", None)
 
-    made = skipped = kept = 0
+    # Pass 1: every section's slice, so the notes a trim would drop can be looked for in the
+    # NEW text of the other sections of the chapter.
+    plan = []
     for s in cat_chapter["sections"]:
-        sec, title = s["number"], s["title"]
+        sec = s["number"]
         doc_id = f"ors-{sec.lower()}"
+        sl = snapshot_slice(doc_id, snap_id, raw_txt)
+        plan.append((s, sec, doc_id, sl))
+    new_flat = {doc_id: sl for _, _, doc_id, sl in plan if sl}
+
+    made = skipped = kept = 0
+    for s, sec, doc_id, sl in plan:
+        title = s["title"]
         out = OUT / f"{doc_id}.md"
-        if s.get("status") == "ingested" and out.exists():
+        exists = s.get("status") == "ingested" and out.exists()
+        if exists and not from_snapshots:
             kept += 1
             continue
-        sl = snapshot_slice(doc_id, snap_id, raw_txt)
+        if exists:
+            kept += 1
+            old_text = out.read_text(encoding="utf-8")
+            m = _FT_BLOCK_RE.search(old_text)
+            if not m or not sl.startswith(sec) or not has_body(sl, sec):
+                rep["problems"].append((doc_id, "the section's slice is empty or has no body, or the "
+                                                "document has no '## Full text' block; left as it is"))
+                continue
+            old_flat = ws_only(m.group(2))
+            if old_flat == sl:
+                kind = "same"
+            elif old_flat.startswith(sl):
+                kind = "trimmed"
+                lost = lost_notes(old_flat[len(sl):],
+                                  {k: v for k, v in new_flat.items() if k != doc_id})
+                if lost:
+                    rep["held"].append((doc_id, lost[0]))
+                    continue
+            elif sl.startswith(old_flat):
+                kind = "extended"
+            else:
+                rep["problems"].append((doc_id, "the new slice is neither the old text, a truncation "
+                                                "of it nor an extension of it; left as it is"))
+                continue
+            new_ft = snapshot_slice_paragraphs(doc_id, snap_id, raw_txt)
+            new_text = old_text[:m.start(2)] + new_ft + old_text[m.end(2):]
+            new_text = _CONVERSION_NOTES_RE.sub(
+                lambda _m: f'conversion_notes: "{ORS_CONVERSION_NOTES}"', new_text, count=1)
+            if new_text == old_text:
+                rep["unchanged"].append(doc_id)
+                continue
+            out.write_text(new_text, encoding="utf-8")
+            rep["rewritten"].append(doc_id)
+            if kind != "same":
+                rep[kind].append(doc_id)
+            continue
         if not has_body(sl, sec):
-            refuse(s, "no section body found in the chapter text (likely renumbered/"
-                      "repealed or a TOC cross-reference artifact); not ingested")
+            refuse(s, _no_section_note(ors_print_kind(sec, raw_txt), sl))
             skipped += 1
             continue
         if not anchor_ok(sl, sec, title):
@@ -272,7 +364,8 @@ def ingest_chapter(ch, cat_chapter):
                       f"anchor: {found!r}.")
             skipped += 1
             continue
-        out.write_text(doc_body(sec, title, ch, ch_title, snap_id, sha, url, sl))
+        out.write_text(doc_body(sec, title, ch, ch_title, snap_id, sha, url,
+                                snapshot_slice_paragraphs(doc_id, snap_id, raw_txt), retrieved))
         s["status"] = "ingested"
         s["path"] = f"statutes/{doc_id}.md"
         s.pop("note", None)
@@ -281,28 +374,36 @@ def ingest_chapter(ch, cat_chapter):
 
 
 def main():
-    chapters = sys.argv[1:]
-    if not chapters:
-        print("usage: ingest_ors.py <chapter> [<chapter> ...]")
-        sys.exit(2)
+    args = sys.argv[1:]
+    from_snapshots = "--from-snapshots" in args
+    chapters = [a for a in args if not a.startswith("--")]
     cat = yaml.safe_load(CATALOG.read_text())
     by_num = {c["chapter"]: c for c in cat["chapters"]}
+    if from_snapshots and not chapters:
+        chapters = [c["chapter"] for c in cat["chapters"]]
+    if not chapters:
+        print("usage: ingest_ors.py [--from-snapshots] <chapter> [<chapter> ...]\n"
+              "       --from-snapshots: offline; every chapter when none is named")
+        sys.exit(2)
     group = yaml.safe_load(GROUP.read_text())
     gsrc = {s["id"]: s for s in group["sources"]}
+    report = {}
 
     for ch in chapters:
         if ch not in by_num:
             print(f"{ch}: not in catalog")
             continue
-        made, skipped, kept, sha, url = ingest_chapter(ch, by_num[ch])
+        made, skipped, kept, sha, url = ingest_chapter(ch, by_num[ch], from_snapshots, report)
         print(f"chapter {ch}: made {made}, skipped(not_sliceable) {skipped}, kept {kept}")
         snap_id = f"ors-chapter-{ch.lower()}"
-        gsrc[snap_id] = {"id": snap_id, "url": url, "sha256": sha,
-                         "last_checked": TODAY,
-                         "notes": f"ORS chapter {ch} ({by_num[ch]['title']}), {EDITION}"}
+        if not from_snapshots:
+            gsrc[snap_id] = {"id": snap_id, "url": url, "sha256": sha,
+                             "last_checked": TODAY,
+                             "notes": f"ORS chapter {ch} ({by_num[ch]['title']}), {EDITION}"}
 
-    group["sources"] = sorted(gsrc.values(), key=lambda s: s["id"])
-    GROUP.write_text(yaml.safe_dump(group, sort_keys=False, allow_unicode=True, width=110))
+    if not from_snapshots:
+        group["sources"] = sorted(gsrc.values(), key=lambda s: s["id"])
+        GROUP.write_text(yaml.safe_dump(group, sort_keys=False, allow_unicode=True, width=110))
     CATALOG.write_text(yaml.safe_dump(cat, sort_keys=False, allow_unicode=True, width=100))
 
     # regenerate statutes/_index.md from the catalog
@@ -319,9 +420,21 @@ def main():
         lines.append(f"| {c['chapter']} | {c['title']} | {n} | {i} |")
     lines += [f"| **all** | | **{tot[0]}** | **{tot[1]}** |", "",
               "Per-section numbers/titles/paths: [`_meta/catalog/ors.yml`](../_meta/catalog/ors.yml).",
-              "Sections marked `not_sliceable` there have no body text in the chapter HTML",
-              "(renumbered/repealed or catalog noise) and are intentionally not ingested.", ""]
+              "Sections marked `not_sliceable` there are not ingested; each row's `note` says what",
+              "the chapter page prints under that number (a repealed-section stub, nothing at all,",
+              "or a title that disagrees with the printed catchline).", ""]
     (OUT / "_index.md").write_text("\n".join(lines))
+    if from_snapshots:
+        print(f"re-derived from the committed snapshots: rewritten {len(report['rewritten'])}, "
+              f"already current {len(report['unchanged'])} (of which text extended "
+              f"{len(report['extended'])}, trimmed {len(report['trimmed'])}), held for a "
+              f"note found nowhere else {len(report['held'])}, problems {len(report['problems'])}")
+        for doc_id, why in report["held"]:
+            print(f"HELD {doc_id}: trimming would delete a note found in no other document: {why!r}")
+        for doc_id, why in report["problems"]:
+            print(f"PROBLEM {doc_id}: {why}")
+        if report["problems"]:
+            sys.exit(1)
 
 
 def _catalog_titles() -> dict[str, str]:
@@ -552,8 +665,14 @@ def _proof_a_short_complete_section_is_not_mistaken_for_no_body(ck):
        not has_body("24.335 Short title. ", "24.335"))
     ck("a bare number has no body", not has_body("24.335", "24.335"))
     ck("empty slice has no body", not has_body("", "24.335"))
-    ck("a long slice keeps the old verdict (has body)",
+    ck("a long slice with a catchline and text has a body",
        has_body("1.001 Title. " + "word " * 40, "1.001"))
+    ck("length alone is no evidence: a long run of words with no catchline terminator is not a body",
+       not has_body("1.001 Title " + "word " * 40, "1.001"))
+    for sec, ch in (("279A.005", "279a"), ("100.010", "100"), ("110.500", "110"), ("133.410", "133"),
+                    ("181A.970", "181a")):
+        sl = _real_slice(sec)
+        ck(f"{sec}: the whole short-title section ({len(sl)} chars) has a body", 0 < len(sl) < 250 and has_body(sl, sec))
 
 
 def _proof_a_cross_reference_is_not_a_section_start(ck):
@@ -576,13 +695,13 @@ def _proof_a_cross_reference_is_not_a_section_start(ck):
            sl.startswith(f"{sec} {title.split(';')[0]}"))
         ck(f"{sec}: the slice passes the anchor check", anchor_ok(sl, sec, title))
     from repo_lib import snapshot_slice as ss
-    only_cite = "see ORS 9.100 Something else. [1] and nothing more"
-    ck("a number cited and never printed as a heading keeps the old answer",
-       ss("ors-9.100", "ors-chapter-9", only_cite).startswith("9.100 Something"))
-    ck("a heading before a citation wins over the later citation",
+    only_cite = _page("9.050 Other. See ORS 9.100 Something else. [1] and nothing more")
+    ck("a number cited and never printed as a heading has no slice at all",
+       ss("ors-9.100", "ors-chapter-9", only_cite) == "")
+    ck("a later section that cites this one does not move the start",
        ss("ors-9.100", "ors-chapter-9",
-          "9.100 Real title. Body. [1990 c.1] 9.200 Other. See ORS 9.100 Cited here.")
-       .startswith("9.100 Real title."))
+          _page("9.100 Real title. Body. [1990 c.1]", "9.200 Other. See ORS 9.100 Cited here."))
+       == "9.100 Real title. Body. [1990 c.1]")
 
 
 def _proof_a_section_ends_at_the_next_one_in_any_width_chapter(ck):
@@ -602,12 +721,12 @@ def _proof_a_section_ends_at_the_next_one_in_any_width_chapter(ck):
         ck(f"{sec}: the slice stops before {nxt_heading.strip()}", nxt_heading not in sl)
     from repo_lib import snapshot_slice as ss
     ck("a citation range inside a catchline does not end the section",
-       "24.400" in ss("ors-24.350", "ors-chapter-24",
-                      "24.350 Definitions for ORS 24.350 to 24.400. As used in ORS 24.350 to "
-                      "24.400: (1) x. [1991 c.1] 24.360 Next. Body."))
+       "24.400: (1) x." in ss("ors-24.350", "ors-chapter-24",
+                              _page("24.350 Definitions for ORS 24.350 to 24.400. As used in "
+                                    "ORS 24.350 to 24.400: (1) x. [1991 c.1]", "24.360 Next. Body.")))
     ck("a lowercase word after a number is not a heading",
        "may be cited" in ss("ors-24.330", "ors-chapter-24",
-                            "24.330 Sev. Body. See 24.335 may be cited. [1] 24.335 Short. X"))
+                            _page("24.330 Sev. Body. See 24.335 may be cited. [1]", "24.335 Short. X")))
 
 
 def _proof_an_anchor_refusal_records_what_it_found(ck):
@@ -659,24 +778,254 @@ def _proof_a_stub_and_a_closing_rule_end_a_section(ck):
     ck("1.860 does not end in the closing rule", "____" not in sl)
     ck("1.860 keeps its own history bracket", sl.rstrip().endswith("[2012 c.107 §86]"))
     rule = "_" * 15
+    sl9 = lambda *paras: ss("ors-9.100", "ors-chapter-9", _page(*paras))  # noqa: E731
     ck("a range stub is a boundary",
-       ss("ors-9.100", "ors-chapter-9", "9.100 Real. Body. [1990 c.1] 9.110 to 9.130 [Repealed by 1991 c.2]"
-          " 9.140 Next. Body.") .rstrip().endswith("[1990 c.1]"))
+       sl9("9.100 Real. Body. [1990 c.1]", "9.110 to 9.130 [Repealed by 1991 c.2]",
+           "9.140 Next. Body.") == "9.100 Real. Body. [1990 c.1]")
     ck("a comma list stub is a boundary",
-       ss("ors-9.100", "ors-chapter-9", "9.100 Real. Body. [1990 c.1] 9.110, 9.120 [Repealed by 1991 c.2]"
-          " 9.140 Next. Body.").rstrip().endswith("[1990 c.1]"))
-    ck("a cited stub ('see ORS 9.110 [Repealed') is not a boundary",
-       "Repealed" in ss("ors-9.100", "ors-chapter-9",
-                        "9.100 Real. See ORS 9.110 [Repealed by 1991 c.2] for more. [1990 c.1]"))
+       sl9("9.100 Real. Body. [1990 c.1]", "9.110, 9.120 [Repealed by 1991 c.2]",
+           "9.140 Next. Body.") == "9.100 Real. Body. [1990 c.1]")
+    ck("a stub with a period after the number is a boundary",
+       sl9("9.100 Real. Body. [1990 c.1]", "9.110. [Renumbered 9.120 in 2017]") == "9.100 Real. Body. [1990 c.1]")
+    ck("a stub with a '(Original)' qualifier is a boundary",
+       sl9("9.100 Real. Body. [1990 c.1]", "9.110 (Original) [Amended by 1975 c.2]")
+       == "9.100 Real. Body. [1990 c.1]")
+    ck("a stub that is not at the start of a paragraph ('see ORS 9.110 [Repealed') is not a boundary",
+       "Repealed" in sl9("9.100 Real. See ORS 9.110 [Repealed by 1991 c.2] for more. [1990 c.1]"))
     ck("a rule of underscores inside a section (a form) stays",
-       "_" * 78 in ss("ors-9.100", "ors-chapter-9",
-                      "9.100 Real. Form: " + "_" * 78 + " I swear. [1990 c.1] " + rule))
+       "_" * 78 in sl9("9.100 Real. Form: " + "_" * 78 + " I swear. [1990 c.1] " + rule))
     ck("the closing rule after the bracket is dropped",
-       ss("ors-9.100", "ors-chapter-9", "9.100 Real. Body. [1990 c.1] " + rule + " Chapter 9").rstrip()
-       .endswith("[1990 c.1]"))
+       sl9("9.100 Real. Body. [1990 c.1]", "~" + rule, "~Chapter 9") == "9.100 Real. Body. [1990 c.1]")
     ck("a rule after a Legislative Counsel note is page furniture too (the note stays)",
-       ss("ors-9.100", "ors-chapter-9", "9.100 Real. Body. [1990 c.1] Note: See x. " + rule)
-       .rstrip().endswith("See x."))
+       sl9("9.100 Real. Body. [1990 c.1]", "Note: See x.", "~" + rule) .endswith("Note: See x."))
+    ck("a part heading right after the history bracket ends the section",
+       sl9("9.100 Real. Body. [1990 c.1]", "~TREATMENT OF PRISONERS", "9.110 Next. B")
+       == "9.100 Real. Body. [1990 c.1]")
+    ck("a word in capitals after a bracket that is not a history bracket does not",
+       "TO COMPLY WITH ORS" in sl9("9.100 Real. Form:", "AMENDMENT OF [DECLARATION/BYLAWS]",
+                                    "~TO COMPLY WITH ORS 9.100", "Signed. [1990 c.1]"))
+    ck("a table row that opens with a section number, with no lead, is not a heading",
+       "9.200 RESIDENT SENIOR" in sl9("9.100 Real. Fees:", "~9.200 RESIDENT SENIOR $5", "[1990 c.1]"))
+    ck("'CHAPTERS 9 TO 11 [Reserved for expansion]' is furniture, not section text",
+       sl9("9.100 Real. Body. [1990 c.1]", "~CHAPTERS 9 TO 11 [Reserved for expansion]")
+       == "9.100 Real. Body. [1990 c.1]")
+    ck("the amended text printed with a period after its number stays inside the section",
+       "9.100. (1) Later." in sl9("9.100 Real. Body. [1990 c.1]", "9.100. (1) Later. [1991 c.2]"))
+    ck("the section is printed twice: the slice is the LAST print (the text set forth)",
+       sl9("9.100 [Repealed by 1991 c.2]", "9.100 Real. Set forth. [1990 c.1]")
+       == "9.100 Real. Set forth. [1990 c.1]")
+
+
+def _page(*paragraphs: str) -> str:
+    """A chapter snapshot's text as the page prints it, for a synthetic case: each paragraph
+    opens with five no-break spaces (a body paragraph); one that starts with '~' has no lead
+    (a part heading, a table cell). Blank lines between, as in the committed snapshots."""
+    return "\n\n \xa0 \n\n".join(
+        p[1:] if p.startswith("~") else " \xa0\xa0\xa0\xa0\xa0 " + p for p in paragraphs)
+
+
+def _real_slice(sec: str) -> str:
+    """The slice of a real section out of its committed chapter snapshot (no network)."""
+    ch = re.match(r"\d+[A-Z]?", sec).group(0).lower()
+    raw = (SNAPSHOT_DIR / f"ors-chapter-{ch}.txt").read_text(encoding="utf-8", errors="replace")
+    return snapshot_slice(f"ors-{sec.lower()}", f"ors-chapter-{ch}", raw)
+
+
+def _proof_the_page_structure_ends_a_section(ck):
+    """#446/#448: a section's text ends where the page's own structure says the next
+    section (or a repealed-section stub) begins. The page prints every body paragraph after
+    five no-break spaces and every section or stub as a paragraph that opens with its number;
+    the old slicer looked for 'number, space, capital letter' and so missed a catchline that
+    opens with a section sign or a digit, a stub with '(Original)', and a table row that
+    merely starts with a number. Every case below is a real section of a committed chapter
+    snapshot, hand-checked against the paragraph the page prints."""
+    sl = _real_slice("127.892")
+    ck("127.892 stops before 127.895 (a catchline that opens with a section sign)",
+       "127.895" not in sl and sl.rstrip().endswith("[1999 c.423 §5a] (Severability) (Section 5)"))
+    sl = _real_slice("127.895")
+    ck("127.895 starts at its own heading and holds its own text",
+       sl.startswith("127.895 §5.01. Severability.") and "127.897 Form" not in sl
+       and "§6.01" not in sl.replace("[1995 c.3 §5.01]", "") and len(sl) > 100)
+    sl = _real_slice("403.110")
+    ck("403.110 stops before 403.115 (a catchline that opens with a digit)",
+       "403.115" not in sl and sl.rstrip().endswith("2021 c.617 §6]"))
+    ck("403.115 has its own slice", _real_slice("403.115").startswith("403.115 9-1-1 as primary"))
+    ck("310.204 stops before 310.206", "310.206" not in _real_slice("310.204"))
+    ck("310.206 has its own slice", _real_slice("310.206").startswith("310.206 "))
+    sl = _real_slice("407.087")
+    ck("407.087 stops before the stubs '407.090 (Original) [' and '407.090 (Reassigned) ['",
+       "407.090 (Original)" not in sl and "407.090 (Reassigned) [" not in sl
+       and sl.rstrip().endswith("[Formerly 407.090 (Reassigned); 2019 c.223 §4]"))
+    sl = _real_slice("497.032")
+    ck("497.032 is anchored at its heading, not at a fee-table row that cites its number",
+       sl.startswith("497.032 Duplicate licenses, tags and permits; fees."))
+    sl = _real_slice("497.061")
+    ck("497.061 keeps its whole fee table (a statutory-reference column is not a heading)",
+       len(sl) > 3000 and "497.102 RESIDENT SENIOR" in sl)
+    sl = _real_slice("93.271")
+    ck("93.271 keeps its printed form (a bracketed word in capitals is not a part heading)",
+       "AMENDMENT OF [DECLARATION/BYLAWS] TO COMPLY WITH ORS" in sl and len(sl) > 2500)
+    sl = _real_slice("540.545")
+    ck("540.545 stops before the stub '540.550. [Renumbered 540.589 in 2017]'",
+       "540.550" not in sl and sl.rstrip().endswith("[Formerly 540.540; 1991 c.957 §8]"))
+    sl = _real_slice("742.508")
+    ck("742.508 keeps its own note although the note cites '742.508 and 742.510 [formerly'",
+       "Note: 742.508 and 742.510 [formerly 743.796 and 743.797] were added" in sl
+       and "742.510 Property damage" not in sl)
+    sl = _real_slice("105.124")
+    ck("105.124 keeps its printed notice table (a row '90.405 or 90.427 (2).' is not a heading)",
+       "90.405 or 90.427 (2)." in sl and len(sl) > 3000)
+    sl = _real_slice("459A.754")
+    ck("459A.754 ends at its bracket: the part heading after a stray ']' is not its text",
+       sl.rstrip().endswith("[Formerly 459A.744]"))
+    sl = _real_slice("838.075")
+    ck("838.075 does not end in 'CHAPTERS 839 et seq. [Reserved for expansion]'",
+       "Reserved for expansion" not in sl)
+    sl = _real_slice("5.125")
+    ck("5.125 does not end in the rule and 'CHAPTER 6 [Reserved for expansion]'",
+       "Reserved for expansion" not in sl and "____" not in sl)
+    sl = _real_slice("279C.800")
+    ck("279C.800 keeps the publisher's misnumbered '279C.805.' print inside its own note",
+       "279C.805. As used in ORS 279C.800 to 279C.870" in sl)
+
+
+def _proof_the_acts_own_section_label_is_not_part_of_the_catchline(ck):
+    """The Death with Dignity Act (ORS 127.800 to 127.897) prints each catchline after the Act's
+    own section label ('127.800 §1.01. Definitions.', '127.805 §2.01. Who may initiate ...'),
+    which the table of contents leaves out. The anchor check compared the catalog title with
+    the words up to the FIRST period, which is the label's, found no words, and refused all
+    twenty sections (#448). The label is not part of the catchline; the words after it are."""
+    titles = _catalog_titles()
+    for sec in ("127.800", "127.805", "127.810", "127.885", "127.895", "127.897"):
+        sl = _real_slice(sec)
+        ck(f"{sec}: starts at its heading and the catalog title {titles[sec]!r} anchors to the "
+           "printed catchline after the Act's label", sl.startswith(sec + " §") and anchor_ok(sl, sec, titles[sec]))
+    ck("a label that is not a section sign is part of the catchline",
+       _catchline_words("9.100 Rule 601. General rule", "9.100") == ["rule"])
+
+
+def _with_out(fn):
+    """Run `fn(tmpdir)` with `OUT` pointed at a throwaway directory (the real `statutes/` tree
+    is never written by a proof), and restore it."""
+    tmpdir = Path(tempfile.mkdtemp(prefix="ingest-ors-selftest-"))
+    orig_out = globals()["OUT"]
+    globals()["OUT"] = tmpdir
+    try:
+        return fn(tmpdir)
+    finally:
+        globals()["OUT"] = orig_out
+
+
+def _real_row(sec: str) -> dict:
+    cat = yaml.safe_load(CATALOG.read_text())
+    return next(dict(s) for c in cat["chapters"] for s in c["sections"] if s["number"] == sec)
+
+
+def _proof_a_refusal_note_says_what_the_page_prints(ck):
+    """#448: a refused row's note was 'likely renumbered/repealed' for every refusal, including
+    sections the page prints in force. A note must be TRUE of its row. Real rows of the
+    catalog, real chapter snapshots, no network."""
+    def run(tmp):
+        out = {}
+        for sec, ch, title in (("237.007", "237", "and amending"), ("569.150", "569", "and"),
+                               ("127.800", "127", "Definitions")):
+            row = {"number": sec, "title": title, "status": "not_ingested"}
+            cat_chapter = {"url": f"https://www.oregonlegislature.gov/bills_laws/ors/ors{ch.zfill(3)}.html",
+                           "title": "t", "sections": [row]}
+            ingest_chapter(ch, cat_chapter)
+            out[sec] = row
+        return out
+    rows = _with_out(run)
+    ck("237.007 (printed only as a repealed-section stub) says so, and not 'likely'",
+       rows["237.007"]["status"] == "not_sliceable" and "stub" in rows["237.007"]["note"]
+       and "likely" not in rows["237.007"]["note"])
+    ck("569.150 (named only inside another paragraph) says no paragraph opens with it",
+       rows["569.150"]["status"] == "not_sliceable" and "no section in force" in rows["569.150"]["note"]
+       and "likely" not in rows["569.150"]["note"])
+    ck("127.800 (a section in force with the Act's label) is published, not refused",
+       rows["127.800"]["status"] == "ingested" and "note" not in rows["127.800"])
+
+
+def _proof_a_document_keeps_the_publishers_paragraphs(ck):
+    """#463: the ingest broke a blank line before EVERY '(n) ' it met, so a cross-reference
+    ('described in subsection (3) of this section') started a false subsection, and the real
+    paragraphs the publisher prints for (a) and (b) were folded into one. The snapshot keeps
+    the publisher's paragraphs; the document follows them. ORS 327.372, real snapshot."""
+    def run(tmp):
+        row = {"number": "327.372", "title": "Funding for activities related to science, technology, "
+               "engineering and mathematics education and to career and technical education; report",
+               "status": "not_ingested"}
+        ingest_chapter("327", {"url": "https://www.oregonlegislature.gov/bills_laws/ors/ors327.html",
+                               "title": "t", "sections": [row]})
+        return (tmp / "ors-327.372.md").read_text(encoding="utf-8")
+    text = _with_out(run)
+    ft = text.split("## Full text\n\n", 1)[1].split("\n\n## Provenance", 1)[0]
+    ck("a cross-reference is not split: 'subsection (3) of this section' is on one line",
+       "described in subsection (3) of this section." in ft and "subsection\n" not in ft)
+    ck("(a) and (b) of subsection (2) are the paragraphs the page prints",
+       "\n\n(a) Forty percent" in ft and "\n\n(b) Sixty percent" in ft)
+    ck("the page prints '(1)' inside the heading's own paragraph, so no break is invented there",
+       ft.startswith("327.372 Funding for activities") and "\n\n(1) Activities" not in ft
+       and "\n\n(2) The Department of Education" in ft)
+    ck("only whitespace differs from the slice", re.sub(r"\s+", " ", ft) == _real_slice("327.372"))
+    ck("the conversion note no longer claims breaks at subsection markers",
+       "subsection markers" not in text and "publisher" in text)
+
+
+def _proof_the_offline_mode_rederives_a_document_and_never_loses_text(ck):
+    """`--from-snapshots` (#446, #463): an existing document is re-derived from its committed
+    snapshot, with nothing fetched. Copies of REAL documents in a throwaway tree."""
+    import shutil
+    repo_docs = REPO_ROOT / "statutes"
+    cat = yaml.safe_load(CATALOG.read_text())
+
+    def chapter_of(sec):
+        return next(c for c in cat["chapters"] if any(r["number"] == sec for r in c["sections"]))
+
+    def run(tmp, secs):
+        for sec in secs:
+            shutil.copy(repo_docs / f"ors-{sec.lower()}.md", tmp)
+        ch = chapter_of(secs[0])
+        rows = [dict(r) for r in ch["sections"] if r["number"] in secs]
+        report = {}
+        ingest_chapter(ch["chapter"], {"url": ch["url"], "title": ch["title"], "sections": rows},
+                       True, report)
+        return report, {sec: (tmp / f"ors-{sec.lower()}.md").read_text(encoding="utf-8") for sec in secs}, \
+            {sec: (repo_docs / f"ors-{sec.lower()}.md").read_text(encoding="utf-8") for sec in secs}
+    # 1. a document that ran into the next section is trimmed to its own text (127.892, 403.110)
+    report, new, old = _with_out(lambda t: run(t, ["403.110"]))
+    ft = lambda text: text.split("## Full text\n\n", 1)[1].split("\n\n## ", 1)[0]  # noqa: E731
+    ck("403.110 is re-derived: it no longer holds 403.115", "403.115" in ft(old["403.110"])
+       and "403.115" not in ft(new["403.110"]) and "403.110" in report["rewritten"][0].replace("ors-", ""))
+    ck("only the Full text and conversion_notes changed (title, ids, dates, hash untouched)",
+       [l for l in old["403.110"].splitlines() if l.startswith(("title:", "id:", "retrieved:", "source_sha256:"))]
+       == [l for l in new["403.110"].splitlines() if l.startswith(("title:", "id:", "retrieved:", "source_sha256:"))]
+       and "paragraph breaks are the publisher's own" in new["403.110"])
+    # 2. a trim that would drop a note found in no other document is held, not applied (339.005)
+    report, new, old = _with_out(lambda t: run(t, ["339.005"]))
+    ck("339.005 would lose a Legislative Counsel note found nowhere else: held, document unchanged",
+       [h[0] for h in report["held"]] == ["ors-339.005"] and new["339.005"] == old["339.005"])
+    # 3. a document whose text is neither the new slice, a truncation of it nor an extension
+    #    of it is reported and left as it is, never blanked or overwritten
+    def edited(tmp):
+        text = (repo_docs / "ors-403.110.md").read_text(encoding="utf-8")
+        text = text.replace("A provider", "Some provider", 1)
+        (tmp / "ors-403.110.md").write_text(text, encoding="utf-8")
+        ch = chapter_of("403.110")
+        rep = {}
+        ingest_chapter(ch["chapter"], {"url": ch["url"], "title": ch["title"], "sections": [
+            dict(r) for r in ch["sections"] if r["number"] == "403.110"]}, True, rep)
+        return rep, text, (tmp / "ors-403.110.md").read_text(encoding="utf-8")
+    rep, before, after = _with_out(edited)
+    ck("a document that is not a prefix, extension or copy of its slice is a problem and untouched",
+       [p[0] for p in rep["problems"]] == ["ors-403.110"] and before == after)
+    # 4. nothing is fetched: a chapter with no committed snapshot is an error
+    try:
+        ingest_chapter("99999", {"url": "https://example.invalid/x", "title": "t", "sections": []}, True, {})
+        raised = False
+    except RuntimeError:
+        raised = True
+    ck("--from-snapshots never fetches: a chapter with no committed snapshot raises", raised)
 
 
 def _selftest() -> int:
@@ -691,6 +1040,11 @@ def _selftest() -> int:
     _proof_a_section_ends_at_the_next_one_in_any_width_chapter(ck)
     _proof_an_anchor_refusal_records_what_it_found(ck)
     _proof_a_stub_and_a_closing_rule_end_a_section(ck)
+    _proof_the_page_structure_ends_a_section(ck)
+    _proof_the_acts_own_section_label_is_not_part_of_the_catchline(ck)
+    _proof_a_refusal_note_says_what_the_page_prints(ck)
+    _proof_a_document_keeps_the_publishers_paragraphs(ck)
+    _proof_the_offline_mode_rederives_a_document_and_never_loses_text(ck)
     return ck.report("ingest-ors selftest")
 
 

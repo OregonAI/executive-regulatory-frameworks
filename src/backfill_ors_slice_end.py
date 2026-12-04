@@ -41,6 +41,9 @@ def classify(old_ft: str, new_ft: str) -> str:
 
 
 def main():
+    sys.exit("superseded by `python3 src/ingest_ors.py --from-snapshots`: the paragraphs of an ORS "
+             "document follow the publisher's now (#463) and this script would write the old "
+             "'break before every (n)' paragraphing back")
     check = "--check" in sys.argv
     counts = {"bled": 0, "cut": 0, "heading-only": 0, "other": 0}
     cache = {}

@@ -93,6 +93,13 @@ def clean_pdf_text(raw: str, agency: str | None = None):
     return "\n".join(res).strip("\n"), (notes or "no page furniture detected")
 
 
+# What a regenerated ORS section's frontmatter says about how its text was made (#463). One
+# declaration: the generator, the offline regenerator and the refresh path all write it.
+ORS_CONVERSION_NOTES = ("sliced the section's text out of the shared chapter snapshot; the "
+                        "paragraph breaks are the publisher's own, one blank line between "
+                        "paragraphs (whitespace-only)")
+
+
 def flow_to_lines(norm_text: str) -> str:
     """Break a whitespace-collapsed slice at subsection markers (whitespace-only change)."""
     t = re.sub(r" (?=\(\d{1,2}\) )", "\n\n", norm_text)
@@ -163,6 +170,10 @@ def build_fulltext(fm: dict) -> tuple:
     raw = txt_path.read_text(encoding="utf-8", errors="replace")
     if len(normalize_ws(raw)) < 200:
         return None, None
+    if doc_id.startswith("ors-") and snap_id.startswith("ors-chapter-"):
+        from repo_lib import snapshot_slice_paragraphs
+        sl = snapshot_slice_paragraphs(doc_id, snap_id, raw)
+        return (sl, ORS_CONVERSION_NOTES) if sl else (None, None)
     sl = snapshot_slice(doc_id, snap_id, raw)
     if doc_id.startswith(("ors-", "oar-")):
         return flow_to_lines(sl), ("sliced the document's own text out of the shared snapshot; "

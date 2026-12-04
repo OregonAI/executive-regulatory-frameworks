@@ -97,7 +97,7 @@ def check(root: Path = REPO_ROOT) -> int:
     if bad or unreadable or stale:
         print(f"FAILED: {len(bad)} of {len(paths)} ORS section documents run past their own "
               f"section, {len(unreadable)} could not be read, {len(stale)} stale held entries -- run: "
-              "python3 src/backfill_ors_section_bounds.py")
+              "python3 src/ingest_ors.py --from-snapshots")
         return 1
     print(f"OK: none of {len(paths)} ORS section documents contains another section's heading "
           f"or stub, or ends in the closing rule ({len(held_seen)} held: their overrun carries a "
