@@ -357,7 +357,9 @@ def ingest_chapter(ch, cat_chapter, from_snapshots=False, report=None, check_onl
                     dup = sorted((k for k, v in new_flat.items()
                                   if k != doc_id and len(v) > 40 and v in tail),
                                  key=lambda k: (len(k), k))
-                    held_note = ORS_CONVERSION_NOTES + (
+                    kept_note = _CONVERSION_NOTES_RE.search(old_text).group(0)[len('conversion_notes: "'):-1]
+                    kept_note = kept_note.split(" HELD:")[0]
+                    held_note = kept_note + (
                         " HELD: the text after this section's own, up to the next section of the "
                         "chapter, is still here because it holds a Legislative Counsel note found "
                         "in no other document"
@@ -1328,6 +1330,8 @@ def _proof_the_offline_mode_rederives_a_document_and_never_loses_text(ck):
     note = re.search(r'^conversion_notes: "(.*)"$', new["127.765"], re.M).group(1)
     ck("127.765 stays held with its text unchanged", "ors-127.765" in [h[0] for h in report["held"]]
        and ft(new["127.765"]) == ft(old["127.765"]))
+    ck("...and it does not claim the publisher's paragraphing for the old text it keeps",
+       "publisher" not in note and "subsection markers" in note)
     ck("its conversion_notes say it is held, and name the sections it duplicates",
        "HELD" in note and "ORS 127.800" in note and "ORS 127.890" in note and "ORS 127.892" not in note
        and "found in no other document" in note)

@@ -48,11 +48,12 @@ PARA_HEADING_RE = re.compile(rf"(?:\A|\n\n)({NUM}) [^\sa-z]")
 # bracket ('407.090 (Original) [Amended ...]', #446). With a period after the number
 # ('540.550. [Renumbered ...]') it is a stub only where it opens a paragraph: inside a
 # paragraph the same shape ends a sentence that cites a section before the history bracket
-# ('... 42 C.F.R. 483.156. [1993 c.759 §16]').
+# ('... 42 C.F.R. 483.156. [1993 c.759 §16]'). The bracket of a stub opens on its text: the one a
+# chapter page prints around an enrolled bill's deleted text opens on a space ('184.665. [ (1) ...').
 STUB_RE = re.compile(
-    rf"(?<![\w.])({NUM})(?:(?:,| to| and|, and) {NUM})*(?: \((?:Original|Reassigned)\))? \[")
+    rf"(?<![\w.])({NUM})(?:(?:,| to| and|, and) {NUM})*(?: \((?:Original|Reassigned)\))? \[(?!\s)")
 PARA_STUB_RE = re.compile(
-    rf"(?:\A|\n\n)({NUM})(?:(?:,| to| and|, and) {NUM})*\.?(?: \((?:Original|Reassigned)\))? \[")
+    rf"(?:\A|\n\n)({NUM})(?:(?:,| to| and|, and) {NUM})*\.?(?: \((?:Original|Reassigned)\))? \[(?!\s)")
 FURNITURE_END_RE = re.compile(r"\[Reserved for expansion\]\s*$")
 CITE_BEFORE_RE = re.compile(r"(?:\bORS|\band|\bto|\bor|\bsections?|,|\d)\s*$", re.I)
 # Documents whose overrun carries a Legislative Counsel 'Note:' that exists in no other
@@ -238,6 +239,9 @@ def _selftest() -> int:
            "ors-9.100", "9.100 Real. [1990 c.1]\n\n9.150. [Renumbered 9.160 in 2017]", ids)))
     ck("...but not inside a paragraph, where '483.156. [1993 c.759 §16]' ends a sentence",
        not findings("ors-9.100", "9.100 Real. See 42 C.F.R. 9.150. [1990 c.1]", ids))
+    ck("a bill's deleted text ('184.665. [ (1) Old. ]', a bracket that opens on a space) is not a stub",
+       not findings("ors-9.100", "9.100 Real. [1990 c.1]\n\n9.150. [ (1) Old text. ]\n\n(2) New.", ids)
+       and not findings("ors-9.100", "9.100 Real. [1990 c.1] 9.150 [ Old text. ]", ids))
     ck("a heading that opens a paragraph is found without any title to confirm it",
        any("heading of 9.200" in f for f in findings(
            "ors-9.100", "9.100 Real. [1990 c.1]\n\n9.200 Other. More.", ids, {"9.200": "Different words"})))
