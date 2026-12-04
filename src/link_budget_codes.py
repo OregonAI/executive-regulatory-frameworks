@@ -1597,8 +1597,40 @@ def _proof_the_scan_finds_the_body_an_acronym_is_paired_with() -> int:
     return bad
 
 
+def _proof_the_current_statutory_names_resolve_to_the_registry_row_that_kept_the_old_name() -> int:
+    """#466. Four registry rows still carry the OAR-chapter title of a body whose current
+    statute (2025 ORS, in this corpus) establishes it under another name: ORS 326.430(1)(a)
+    "The Department of Early Learning and Care is established.", ORS 476.020(1) "The Department
+    of the State Fire Marshal is established.", ORS 401.052(1) "The Oregon Department of
+    Emergency Management is established.", ORS 151.213(1) "The Oregon Public Defense Commission
+    is established in the executive branch of state government." The mirrored statute text does
+    not say the new body IS the old one, so those rows keep their name and carry the current
+    name as an alias; this proof pins that each statutory name still resolves to its row,
+    read from the committed registry, so a refresh or an alias edit cannot drop one."""
+    want = {
+        "Department of Early Learning and Care":
+            "oregon-department-of-education-early-learning-division",
+        "Department of the State Fire Marshal":
+            "department-of-state-police-office-of-state-fire-marshal",
+        "State Fire Marshal": "department-of-state-police-office-of-state-fire-marshal",
+        "Oregon Department of Emergency Management":
+            "oregon-military-department-office-of-emergency-management",
+        "Oregon Public Defense Commission": "office-of-public-defense-services",
+    }
+    orgs = catalog_agencies.load()["organizations"]
+    bad = 0
+    for name, slug in want.items():
+        got, _basis = catalog_agencies.resolve(name, orgs)
+        if got != slug:
+            print(f"FAIL current-statutory-name-resolves: {name!r} -> {got!r}, want {slug!r}",
+                  file=sys.stderr)
+            bad += 1
+    return bad
+
+
 def selftest() -> int:
-    bad = _proof_an_acronym_alias_needs_a_quotation_that_pairs_it_with_the_name()
+    bad = _proof_the_current_statutory_names_resolve_to_the_registry_row_that_kept_the_old_name()
+    bad += _proof_an_acronym_alias_needs_a_quotation_that_pairs_it_with_the_name()
     bad += _proof_an_acronym_the_corpus_pairs_with_another_body_is_not_an_alias()
     bad += _proof_a_promoted_name_keeps_the_old_title_findable_and_no_alias_repeats_the_name()
     bad += _proof_the_scan_finds_the_body_an_acronym_is_paired_with()
@@ -1608,7 +1640,7 @@ def selftest() -> int:
     if bad:
         print(f"{bad} proof(s) did not hold", file=sys.stderr)
         return 1
-    print("7 proofs held: _absent_entry() dates the observation's own date (never "
+    print("8 proofs held: the current statutory names of four reorganized bodies resolve to their rows (#466); _absent_entry() dates the observation's own date (never "
           "today()/manual) and refuses a name the observation already lists; main() "
           "refuses to add anything when no observation is recorded at all; audit() "
           "refuses a MANUAL_ENTRIES body whose row holds an OAR chapter; "
