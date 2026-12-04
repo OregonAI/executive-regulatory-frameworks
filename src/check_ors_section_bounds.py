@@ -107,10 +107,34 @@ def findings(doc_id: str, full_text: str, section_ids, titles=None) -> list[str]
     return out
 
 
+# A section in force as a chapter page prints it: a body paragraph (five no-break spaces before
+# it) that opens with the section's number and then a catchline. A stub ('171.020 [Repealed')
+# opens with a bracket and a table row has no lead, so neither matches. This is a pattern of
+# this module's own, as the document patterns above are: it does not call the slicer.
+# (310.206 prints its number alone on a line, and its catchline on the next.)
+PAGE_HEADING_RE = re.compile(
+    rf"(?:^|\n)[ \t]*\xa0{{5}}[ \t]*({NUM})(?=[ \t\xa0\r\n])[ \t\xa0\r]*\n?[ \t\xa0\r]*([^\s\[a-z][^\n]*)")
+ACT_LABEL_RE = re.compile(r"^§\s*\d+\.\d+\.\s")
+
+
+def page_headings(root: Path) -> dict:
+    """{section number: its printed catchline} for every section in force that a committed
+    chapter snapshot prints, whether or not the section has a document. A section is as much
+    another section as one that was published (#446: the overrun into 127.895, 403.115,
+    310.206 and 430.624 was an overrun before those sections had documents of their own)."""
+    out = {}
+    for f in sorted((root / "_meta" / "snapshots").glob("ors-chapter-*.txt")):
+        raw = f.read_text(encoding="utf-8", errors="replace")
+        for m in PAGE_HEADING_RE.finditer(raw):
+            out[m.group(1).upper()] = ACT_LABEL_RE.sub("", " ".join(m.group(2).split()))
+    return out
+
+
 def check(root: Path = REPO_ROOT) -> int:
     paths = sorted((root / "statutes").glob("ors-*.md"))
-    ids = {p.stem[4:].upper() for p in paths}
-    titles = {}
+    page = page_headings(root)
+    ids = {p.stem[4:].upper() for p in paths} | set(page)
+    titles = dict(page)
     for p in paths:
         tm = re.search(r'^title: "(.*)"$', p.read_text(encoding="utf-8"), re.M)
         if tm:
@@ -231,6 +255,31 @@ def _selftest() -> int:
         ck("a held entry that is no longer flagged fails the gate", check(root) == 1)
         (root / "_meta" / HELD_FILE).write_text("ors-9.999\n")
         ck("a held entry with no document fails the gate", check(root) == 1)
+        # An overrun into a section that has NO document of its own is still an overrun: the
+        # chapter page prints the heading, whether or not anyone published the section (#446
+        # named 127.892, 403.110, 310.204 and 430.620 before the sections they ran into had
+        # documents; #448 published them). Fixtures built from the real snapshot text.
+        import shutil
+        from repo_lib import ors_section_paragraphs
+        snaps = REPO_ROOT / "_meta" / "snapshots"
+        (root / "_meta" / "snapshots").mkdir(parents=True, exist_ok=True)
+        (root / "_meta" / HELD_FILE).unlink()
+        for p in (root / "statutes").glob("ors-*.md"):
+            p.unlink()
+        for own, foreign, ch in (("127.892", ("127.895", "127.897"), "127"),
+                                 ("403.110", ("403.115",), "403"),
+                                 ("310.204", ("310.206", "310.208"), "310"),
+                                 ("430.620", ("430.624",), "430")):
+            shutil.copy(snaps / f"ors-chapter-{ch}.txt", root / "_meta" / "snapshots")
+            raw = (snaps / f"ors-chapter-{ch}.txt").read_text(encoding="utf-8", errors="replace")
+            overrun = "\n\n".join("\n\n".join(ors_section_paragraphs(x, raw)) for x in (own,) + foreign)
+            doc(own, overrun)
+            ck(f"{own} that runs into {', '.join(foreign)} (no document of their own) fails the gate",
+               check(root) == 1)
+            (root / "statutes" / f"ors-{own}.md").unlink()
+            doc(own, "\n\n".join(ors_section_paragraphs(own, raw)))
+            ck(f"{own} cut at its own bracket passes", check(root) == 0)
+            (root / "statutes" / f"ors-{own}.md").unlink()
     return ck.report("check-ors-section-bounds selftest")
 
 
