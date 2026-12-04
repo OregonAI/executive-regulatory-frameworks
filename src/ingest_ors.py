@@ -13,6 +13,7 @@ catalog (renumbered/repealed/TOC-noise entries) — nothing is ever fabricated.
 Also updates the catalog, the ors source group, statutes/_index.md, and prints
 a terse per-chapter summary."""
 import re
+from collections import Counter
 import sys
 import tempfile
 from datetime import date
@@ -247,12 +248,36 @@ def _no_section_note(kind: str, sl: str) -> str:
             "contents or inside other text; not ingested")
 
 
+_SIBLING_CACHE: dict = {}
+
+
+def sibling_retrieved(snap_id: str, sha: str):
+    """The `retrieved` date the existing documents sliced from this chapter snapshot (same
+    file, same hash) carry: the most common one, the earliest on a tie. None when no document
+    of the snapshot exists. `_meta/sources/ors.yml`'s `last_checked` is a drift check's date,
+    not the date the snapshot was fetched, and is not used."""
+    if OUT not in _SIBLING_CACHE:
+        by = {}
+        for p in OUT.glob("ors-*.md"):
+            head = p.read_text(encoding="utf-8")[:3000]
+            m = re.search(r'^snapshot_id: (\S+)$', head, re.M)
+            r = re.search(r'^retrieved: "([^"]*)"$', head, re.M)
+            h = re.search(r'^source_sha256: "([^"]*)"$', head, re.M)
+            if m and r and h:
+                by.setdefault((m.group(1), h.group(1)), Counter())[r.group(1)] += 1
+        _SIBLING_CACHE[OUT] = by
+    counts = _SIBLING_CACHE[OUT].get((snap_id, sha))
+    if not counts:
+        return None
+    return sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))[0][0]
+
+
 def ingest_chapter(ch, cat_chapter, from_snapshots=False, report=None):
     """One chapter's sections: new documents for sections the page prints in force, and the
     catalog row of every section it does not.
 
     `from_snapshots=True` is the OFFLINE mode: nothing is fetched (a chapter whose snapshot
-    is not committed is an error), the snapshot's own retrieval date is the new document's
+    is not committed is an error), the date its sibling documents carry (`sibling_retrieved`) is the new document's
     `retrieved`, and every EXISTING document is re-derived from its snapshot -- its
     `## Full text` and `conversion_notes` replaced, nothing else touched. An existing document
     is never deleted and never blanked: a slice that is empty, or neither the old text, a
@@ -279,10 +304,7 @@ def ingest_chapter(ch, cat_chapter, from_snapshots=False, report=None):
     rep = report if report is not None else {}
     for k in ("rewritten", "unchanged", "held", "problems", "extended", "trimmed"):
         rep.setdefault(k, [])
-    retrieved = None
-    if from_snapshots:
-        group = yaml.safe_load(GROUP.read_text())
-        retrieved = next((g["last_checked"] for g in group["sources"] if g["id"] == snap_id), None)
+    retrieved = sibling_retrieved(snap_id, sha) if from_snapshots else None
 
     def refuse(s, note):
         """The one shape a section takes when it is withheld rather than published:
@@ -369,8 +391,8 @@ def ingest_chapter(ch, cat_chapter, from_snapshots=False, report=None):
             skipped += 1
             continue
         if from_snapshots and not retrieved:
-            raise RuntimeError(f"{snap_id}: no retrieval date recorded in _meta/sources/ors.yml; "
-                               f"a new document would have to invent one")
+            raise RuntimeError(f"{snap_id}: no document of this snapshot records a retrieval date "
+                               f"to copy; a new document would have to invent one")
         out.write_text(doc_body(sec, title, ch, ch_title, snap_id, sha, url,
                                 snapshot_slice_paragraphs(doc_id, snap_id, raw_txt), retrieved))
         s["status"] = "ingested"
@@ -974,6 +996,40 @@ def _proof_a_chapter_text_without_the_page_structure_stops_the_ingest(ck):
     ck("...and the row is not refused with a note about the page", row["status"] == "not_ingested" and "note" not in row)
 
 
+def _proof_a_new_document_carries_its_siblings_retrieval_date(ck):
+    """A new document sliced from a chapter snapshot says when THAT snapshot was fetched. Its
+    siblings, sliced from the same file with the same hash, already say so; `ors.yml`'s
+    `last_checked` is the date of a drift check, not of a fetch, and was written into 128 new
+    documents the snapshot (committed 2026-07-20) does not support (review F2). Throwaway
+    documents of a real chapter; the real row of 12.010 is the one made."""
+    sha = hash_snapshot("ors-chapter-12", "html")
+
+    def sibling(n, date, snap="ors-chapter-12", h=sha):
+        return (f'---\nid: ors-12.{n}\nretrieved: "{date}"\nsource_sha256: "{h}"\n'
+                f'snapshot_id: {snap}\n---\n\n## Full text\n\nx\n\n## Provenance\n')
+
+    def made(tmp, siblings):
+        for n, date, snap, h in siblings:
+            (tmp / f"ors-12.{n}.md").write_text(sibling(n, date, snap, h), encoding="utf-8")
+        row = {"number": "12.010", "title": "Time of commencing actions", "status": "not_ingested"}
+        report = {}
+        try:
+            ingest_chapter("12", {"url": "https://www.oregonlegislature.gov/bills_laws/ors/ors012.html",
+                                  "title": "t", "sections": [row]}, True, report)
+        except RuntimeError as e:
+            return str(e)
+        return (tmp / "ors-12.010.md").read_text(encoding="utf-8")
+    text = _with_out(lambda t: made(t, [("901", "2026-07-20", "ors-chapter-12", sha),
+                                        ("902", "2026-07-20", "ors-chapter-12", sha),
+                                        ("903", "2026-07-26", "ors-chapter-12", sha),
+                                        ("904", "2026-01-01", "ors-chapter-13", sha)]))
+    ck("the new document says what most of its siblings say, not the drift check's date",
+       'retrieved: "2026-07-20"' in text and "retrieved 2026-07-20" in text and "2026-07-26" not in text)
+    err = _with_out(lambda t: made(t, [("904", "2026-01-01", "ors-chapter-13", sha)]))
+    ck("with no sibling from the same snapshot there is no date to copy: it stops and says so",
+       "retrieval date" in err and "ors-chapter-12" in err)
+
+
 def _proof_the_acts_own_section_label_is_not_part_of_the_catchline(ck):
     """The Death with Dignity Act (ORS 127.800 to 127.897) prints each catchline after the Act's
     own section label ('127.800 §1.01. Definitions.', '127.805 §2.01. Who may initiate ...'),
@@ -1133,6 +1189,7 @@ def _selftest() -> int:
     _proof_a_stub_and_a_closing_rule_end_a_section(ck)
     _proof_the_page_structure_ends_a_section(ck)
     _proof_a_bills_deletion_bracket_is_not_a_stub(ck)
+    _proof_a_new_document_carries_its_siblings_retrieval_date(ck)
     _proof_a_chapter_text_without_the_page_structure_stops_the_ingest(ck)
     _proof_a_trailing_part_heading_is_not_the_sections_text(ck)
     _proof_the_acts_own_section_label_is_not_part_of_the_catchline(ck)
