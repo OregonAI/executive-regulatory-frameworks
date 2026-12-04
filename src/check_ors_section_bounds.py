@@ -67,7 +67,9 @@ def _title_start(title: str) -> str:
     return " ".join(re.sub(r"[“”]", '"', title).split()[:2])
 
 
-def findings(doc_id: str, full_text: str, section_ids, titles=None) -> list[str]:
+def found(doc_id: str, full_text: str, section_ids, titles=None) -> set:
+    """The overruns of one document as tokens: 'heading:N', 'stub:N', 'rule', 'furniture'. A
+    held document tolerates the tokens recorded for it and no others."""
     """What is wrong with one document's text. `section_ids` is the set of section numbers
     (upper case, as in 'ors-36.110' -> '36.110') that have a document of their own. `titles`
     ({section: title}, optional) confirms an INLINE heading: a number inside a paragraph counts
@@ -76,7 +78,7 @@ def findings(doc_id: str, full_text: str, section_ids, titles=None) -> list[str]
     needs no confirmation."""
     own = doc_id.replace("ors-", "").upper()
     flat = re.sub(r"\s+", " ", full_text.replace("\xa0", " ")).strip()
-    out = []
+    out = set()
 
     def cited(m):
         return bool(CITE_BEFORE_RE.search(flat[max(0, m.start() - 12):m.start()]))
@@ -91,20 +93,37 @@ def findings(doc_id: str, full_text: str, section_ids, titles=None) -> list[str]
              if m.group(1) != own and m.group(1) in section_ids and not cited(m) and confirmed(m)}
     heads |= {m.group(1) for m in PARA_HEADING_RE.finditer(full_text.replace("\xa0", " "))
               if m.group(1) != own and m.group(1) in section_ids}
-    heads = sorted(heads)
-    if heads:
-        out.append("contains the heading of " + ", ".join(heads[:3]))
+    out |= {"heading:" + h for h in heads}
     stubs = {m.group(1) for m in STUB_RE.finditer(flat) if m.group(1) != own and not cited(m)}
     stubs |= {m.group(1) for m in PARA_STUB_RE.finditer(full_text.replace("\xa0", " "))
               if m.group(1) != own}
-    stubs = sorted(stubs)
-    if stubs:
-        out.append("contains the repealed/renumbered stub of " + ", ".join(stubs[:3]))
+    out |= {"stub:" + st for st in stubs}
     if END_RULE_RE.search(flat):
-        out.append("ends in the chapter page's closing rule")
+        out.add("rule")
     if FURNITURE_END_RE.search(flat):
+        out.add("furniture")
+    return out
+
+
+def describe(tokens) -> list[str]:
+    """`found`'s tokens as the sentences the gate prints."""
+    def ids(kind):
+        return sorted(t[len(kind) + 1:] for t in tokens if t.startswith(kind + ":"))
+    out = []
+    if ids("heading"):
+        out.append("contains the heading of " + ", ".join(ids("heading")[:3]))
+    if ids("stub"):
+        out.append("contains the repealed/renumbered stub of " + ", ".join(ids("stub")[:3]))
+    if "rule" in tokens:
+        out.append("ends in the chapter page's closing rule")
+    if "furniture" in tokens:
         out.append("ends in page furniture ('[Reserved for expansion]')")
     return out
+
+
+def findings(doc_id: str, full_text: str, section_ids, titles=None) -> list[str]:
+    """What is wrong with one document's text, as sentences (see `found`)."""
+    return describe(found(doc_id, full_text, section_ids, titles))
 
 
 # A section in force as a chapter page prints it: a body paragraph (five no-break spaces before
@@ -141,23 +160,33 @@ def check(root: Path = REPO_ROOT) -> int:
             titles[p.stem[4:].upper()] = tm.group(1)
     bad, unreadable, held_seen = [], [], set()
     hf = root / "_meta" / HELD_FILE
-    held = {ln.strip() for ln in hf.read_text(encoding="utf-8").splitlines()
-            if ln.strip() and not ln.startswith("#")} if hf.exists() else set()
+    # 'ors-N.NNN token token ...': the overrun recorded when the document was held. A held
+    # document tolerates those tokens and no others (review F3).
+    held = {}
+    if hf.exists():
+        for ln in hf.read_text(encoding="utf-8").splitlines():
+            if ln.strip() and not ln.startswith("#"):
+                name, *toks = ln.split()
+                held[name] = set(toks)
     for p in paths:
         m = FT_RE.search(p.read_text(encoding="utf-8"))
         if not m:
             unreadable.append(p.name)
             continue
-        f = findings(p.stem, m.group(1), ids, titles)
-        if f and p.stem in held:
+        tokens = found(p.stem, m.group(1), ids, titles)
+        if tokens and p.stem in held:
             held_seen.add(p.stem)
-        elif f:
-            bad.append((p.name, f))
+            new = tokens - held[p.stem]
+            if new:
+                bad.append((p.name, ["held, and now also: " + "; ".join(describe(new))
+                                     + " (beyond what _meta/" + HELD_FILE + " records for it)"]))
+        elif tokens:
+            bad.append((p.name, describe(tokens)))
     for name, f in bad[:25]:
         print(f"FAIL {name}: " + "; ".join(f))
     for name in unreadable[:25]:
         print(f"UNREADABLE {name}: no '## Full text' block found; not checked")
-    stale = sorted(held - held_seen)
+    stale = sorted(set(held) - held_seen)
     for h in stale[:25]:
         print(f"STALE {h}: listed in _meta/{HELD_FILE} but not flagged (or no document); remove it")
     if bad or unreadable or stale:
@@ -249,8 +278,20 @@ def _selftest() -> int:
         doc("9.100", "9.100 Real. [1990 c.1] 9.150 [Repealed by 1991 c.2] Note: kept.")
         ck("an overrun fails the gate when not held", check(root) == 1)
         (root / "_meta").mkdir(exist_ok=True)
-        (root / "_meta" / HELD_FILE).write_text("# why\nors-9.100\n")
+        (root / "_meta" / HELD_FILE).write_text("# why\nors-9.100 stub:9.150\n")
         ck("a held overrun does not fail the gate", check(root) == 0)
+        # ... but only the overrun that was recorded when it was held: a held document that
+        # now also holds another section's heading, or a new stub, fails (review F3).
+        doc("9.200", "9.200 Other. Body. [1990 c.2]")
+        doc("9.100", "9.100 Real. [1990 c.1] 9.150 [Repealed by 1991 c.2] Note: kept.\n\n9.200 Other. Body. [1990 c.2]")
+        ck("a held document that gains another section's heading fails the gate", check(root) == 1)
+        doc("9.100", "9.100 Real. [1990 c.1] 9.150 [Repealed by 1991 c.2] 9.160 [Repealed by 1991 c.3] Note: kept.")
+        ck("a held document that gains another stub fails the gate", check(root) == 1)
+        (root / "_meta" / HELD_FILE).write_text("# why\nors-9.100\n")
+        doc("9.100", "9.100 Real. [1990 c.1] 9.150 [Repealed by 1991 c.2] Note: kept.")
+        ck("a held entry that records nothing tolerates nothing", check(root) == 1)
+        (root / "_meta" / HELD_FILE).write_text("# why\nors-9.100 stub:9.150\n")
+        (root / "statutes" / "ors-9.200.md").unlink()
         doc("9.100", "9.100 Real. Body. [1990 c.1]")
         ck("a held entry that is no longer flagged fails the gate", check(root) == 1)
         (root / "_meta" / HELD_FILE).write_text("ors-9.999\n")

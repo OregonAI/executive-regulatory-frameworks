@@ -302,7 +302,7 @@ def ingest_chapter(ch, cat_chapter, from_snapshots=False, report=None):
                            "spaces, which is how the slicer tells a section from a table row; "
                            "the text conversion changed. No document or catalog row of this chapter was touched.")
     rep = report if report is not None else {}
-    for k in ("rewritten", "unchanged", "held", "problems", "extended", "trimmed"):
+    for k in ("rewritten", "unchanged", "held", "held_noted", "problems", "extended", "trimmed"):
         rep.setdefault(k, [])
     retrieved = sibling_retrieved(snap_id, sha) if from_snapshots else None
 
@@ -351,6 +351,25 @@ def ingest_chapter(ch, cat_chapter, from_snapshots=False, report=None):
                                   {k: v for k, v in new_flat.items() if k != doc_id})
                 if lost:
                     rep["held"].append((doc_id, lost[0]))
+                    # The text stays, but the document says what it still holds: the sections
+                    # that are published separately now (a held document duplicates them).
+                    tail = old_flat[len(sl):]
+                    dup = sorted((k for k, v in new_flat.items()
+                                  if k != doc_id and len(v) > 40 and v in tail),
+                                 key=lambda k: (len(k), k))
+                    held_note = ORS_CONVERSION_NOTES + (
+                        " HELD: the text after this section's own, up to the next section of the "
+                        "chapter, is still here because it holds a Legislative Counsel note found "
+                        "in no other document"
+                        + (("; it also holds, and so duplicates, the text of "
+                            + ", ".join("ORS " + k.replace("ors-", "") for k in dup)
+                            + ", which are published as documents of their own") if dup else "")
+                        + ".")
+                    held_text = _CONVERSION_NOTES_RE.sub(
+                        lambda _m: f'conversion_notes: "{held_note}"', old_text, count=1)
+                    if held_text != old_text:
+                        out.write_text(held_text, encoding="utf-8")
+                        rep["held_noted"].append(doc_id)
                     continue
             elif sl.startswith(old_flat):
                 kind = "extended"
@@ -1150,8 +1169,30 @@ def _proof_the_offline_mode_rederives_a_document_and_never_loses_text(ck):
        and "paragraph breaks are the publisher's own" in new["403.110"])
     # 2. a trim that would drop a note found in no other document is held, not applied (339.005)
     report, new, old = _with_out(lambda t: run(t, ["339.005"]))
-    ck("339.005 would lose a Legislative Counsel note found nowhere else: held, document unchanged",
-       [h[0] for h in report["held"]] == ["ors-339.005"] and new["339.005"] == old["339.005"])
+    ck("339.005 would lose a Legislative Counsel note found nowhere else: held, its text unchanged",
+       [h[0] for h in report["held"]] == ["ors-339.005"] and ft(new["339.005"]) == ft(old["339.005"]))
+    # 2b. a held document still holds sections that are published separately: it says so in its
+    #     conversion_notes, naming them, and keeps its text (127.765 runs through 127.800-127.890)
+    def whole_chapter(tmp):
+        """127.765's real document and EVERY row of chapter 127 (the other sections are made)."""
+        ch = chapter_of("127.765")
+        (tmp / "ors-127.765.md").write_text((repo_docs / "ors-127.765.md").read_text(encoding="utf-8"),
+                                            encoding="utf-8")
+        rep = {}
+        ingest_chapter(ch["chapter"], {"url": ch["url"], "title": ch["title"],
+                                       "sections": [dict(r) for r in ch["sections"]]}, True, rep)
+        return rep, {"127.765": (tmp / "ors-127.765.md").read_text(encoding="utf-8")}, \
+            {"127.765": (repo_docs / "ors-127.765.md").read_text(encoding="utf-8")}
+    report, new, old = _with_out(whole_chapter)
+    note = re.search(r'^conversion_notes: "(.*)"$', new["127.765"], re.M).group(1)
+    ck("127.765 stays held with its text unchanged", "ors-127.765" in [h[0] for h in report["held"]]
+       and ft(new["127.765"]) == ft(old["127.765"]))
+    ck("its conversion_notes say it is held, and name the sections it duplicates",
+       "HELD" in note and "ORS 127.800" in note and "ORS 127.890" in note and "ORS 127.892" not in note
+       and "found in no other document" in note)
+    ck("a document that is not held carries the ordinary conversion note",
+       "HELD" not in re.search(r'^conversion_notes: "(.*)"$', _with_out(
+           lambda t: run(t, ["403.110"])[1]["403.110"]), re.M).group(1))
     # 3. a document whose text is neither the new slice, a truncation of it nor an extension
     #    of it is reported and left as it is, never blanked or overwritten
     def edited(tmp):
