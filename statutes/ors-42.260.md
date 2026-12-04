@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 42.260 — Ambiguous terms. Chapter 42 (Execution, Formalities and Interpret
 
 ## Full text
 
-42.260 Ambiguous terms. When the terms of an agreement have been intended in a different sense by the parties, that sense is to prevail, against either party, in which the party supposed the other understood it. When different constructions of a provision are otherwise equally proper, that construction is to be taken which is most favorable to the party in whose favor the provision was made. 
+42.260 Ambiguous terms. When the terms of an agreement have been intended in a different sense by the parties, that sense is to prevail, against either party, in which the party supposed the other understood it. When different constructions of a provision are otherwise equally proper, that construction is to be taken which is most favorable to the party in whose favor the provision was made.
 
 ## Provenance & change history
 

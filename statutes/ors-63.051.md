@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 63.051 — Organization. Chapter 63 (Limited Liability Companies), 2025 Edit
 
 ## Full text
 
-63.051 Organization.
+63.051 Organization. (1) Unless a delayed effective date is specified in the articles of organization, the limited liability company’s existence begins when the articles of organization are filed by the Secretary of State.
 
-(1) Unless a delayed effective date is specified in the articles of organization, the limited liability company’s existence begins when the articles of organization are filed by the Secretary of State.
-
-(2) The Secretary of State’s filing of the articles of organization is conclusive proof that all conditions precedent to organization were satisfied except in a proceeding by the state to cancel or revoke the organization or involuntarily dissolve the limited liability company. [1993 c.173 §16] 
+(2) The Secretary of State’s filing of the articles of organization is conclusive proof that all conditions precedent to organization were satisfied except in a proceeding by the state to cancel or revoke the organization or involuntarily dissolve the limited liability company. [1993 c.173 §16]
 
 ## Provenance & change history
 

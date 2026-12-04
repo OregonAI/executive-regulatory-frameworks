@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,23 @@ ORS 308A.095 — Elective appointment of county board of review for advice on in
 
 ## Full text
 
-308A.095 Elective appointment of county board of review for advice on income-approach factors.
+308A.095 Elective appointment of county board of review for advice on income-approach factors. (1) Income-approach factors being utilized by a county assessor in arriving at the values for farm use of farmland determined under ORS 308A.092 may be submitted by the county assessor to a county board of review appointed at the request of the county assessor for the purpose of advising the county assessor as to whether the factors are proper under ORS 308A.092.
 
-(1) Income-approach factors being utilized by a county assessor in arriving at the values for farm use of farmland determined under ORS 308A.092 may be submitted by the county assessor to a county board of review appointed at the request of the county assessor for the purpose of advising the county assessor as to whether the factors are proper under ORS 308A.092.
+(2) A county board of review shall consist of:
 
-(2) A county board of review shall consist of: (a) Two members appointed by the county court sitting for the transaction of county business, board of county commissioners or other county governing body of the county. (b) Two members appointed by the county assessor. (c) One member appointed by the four members appointed as provided in paragraphs (a) and (b) of this subsection, who shall serve for a term of one year. (3)(a) Each member of a county board of review appointed under subsection (2)(a) and (b) of this section shall serve for a term of two years. (b) Notwithstanding paragraph (a) of this subsection, a member appointed under subsection (2)(a) or (b) of this section to fill a vacancy occurring prior to the expiration of a predecessor’s term may not be appointed for a term longer than the remainder of the predecessor’s term.
+(a) Two members appointed by the county court sitting for the transaction of county business, board of county commissioners or other county governing body of the county.
+
+(b) Two members appointed by the county assessor.
+
+(c) One member appointed by the four members appointed as provided in paragraphs (a) and (b) of this subsection, who shall serve for a term of one year.
+
+(3)(a) Each member of a county board of review appointed under subsection (2)(a) and (b) of this section shall serve for a term of two years.
+
+(b) Notwithstanding paragraph (a) of this subsection, a member appointed under subsection (2)(a) or (b) of this section to fill a vacancy occurring prior to the expiration of a predecessor’s term may not be appointed for a term longer than the remainder of the predecessor’s term.
 
 (4) Members of a county board of review must be persons knowledgeable and experienced in farmland values.
 
-(5) Members of a county board of review shall be reimbursed by the county for their actual and necessary expenses incurred in the performance of their functions as members. [Formerly 308.350; 2011 c.193 §1] 
+(5) Members of a county board of review shall be reimbursed by the county for their actual and necessary expenses incurred in the performance of their functions as members. [Formerly 308.350; 2011 c.193 §1]
 
 ## Provenance & change history
 

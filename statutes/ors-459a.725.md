@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,17 +50,17 @@ ORS 459A.725 — Certification of containers as reusable by more than one manufa
 
 ## Full text
 
-459A.725 Certification of containers as reusable by more than one manufacturer; rules.
+459A.725 Certification of containers as reusable by more than one manufacturer; rules. (1) To promote the use in this state of reusable beverage containers of uniform design, and to facilitate the return of containers to manufacturers for reuse as a beverage container, the Oregon Liquor and Cannabis Commission may certify beverage containers which satisfy the requirements of this section.
 
-(1) To promote the use in this state of reusable beverage containers of uniform design, and to facilitate the return of containers to manufacturers for reuse as a beverage container, the Oregon Liquor and Cannabis Commission may certify beverage containers which satisfy the requirements of this section.
+(2) A beverage container may be certified if:
 
-(2) A beverage container may be certified if: (a) It is reusable as a beverage container by more than one manufacturer in the ordinary course of business; and (b) More than one manufacturer will in the ordinary course of business accept the beverage container for reuse as a beverage container and pay the refund value of the container.
+(a) It is reusable as a beverage container by more than one manufacturer in the ordinary course of business; and
 
-(3) The commission may by rule establish appropriate liquid capacities and shapes for beverage containers to be certified or decertified in accordance with the purposes set forth in subsection
+(b) More than one manufacturer will in the ordinary course of business accept the beverage container for reuse as a beverage container and pay the refund value of the container.
 
-(1) of this section.
+(3) The commission may by rule establish appropriate liquid capacities and shapes for beverage containers to be certified or decertified in accordance with the purposes set forth in subsection (1) of this section.
 
-(4) A beverage container shall not be certified under this section if by reason of its shape or design, or by reason of words or symbols permanently inscribed thereon, whether by engraving, embossing, painting or other permanent method, it is reusable as a beverage container in the ordinary course of business only by a manufacturer of a beverage sold under a specific brand name. [Formerly 459.860; 2021 c.351 §29] 
+(4) A beverage container shall not be certified under this section if by reason of its shape or design, or by reason of words or symbols permanently inscribed thereon, whether by engraving, embossing, painting or other permanent method, it is reusable as a beverage container in the ordinary course of business only by a manufacturer of a beverage sold under a specific brand name. [Formerly 459.860; 2021 c.351 §29]
 
 ## Provenance & change history
 

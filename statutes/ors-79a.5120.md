@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 79A.5120 — UCC 9-512. Amendment of financing statement. Chapter 79A (Secur
 
 ## Full text
 
-79A.5120 UCC 9-512. Amendment of financing statement.
+79A.5120 UCC 9-512. Amendment of financing statement. (1) Subject to ORS 79A.5090, a person may add or delete collateral covered by, continue or terminate the effectiveness of, or, subject to subsection (5) of this section, otherwise amend the information provided in, a financing statement by filing an amendment that:
 
-(1) Subject to ORS 79A.5090, a person may add or delete collateral covered by, continue or terminate the effectiveness of, or, subject to subsection
+(a) Identifies, by its file number, the initial financing statement to which the amendment relates; and
 
-(5) of this section, otherwise amend the information provided in, a financing statement by filing an amendment that: (a) Identifies, by its file number, the initial financing statement to which the amendment relates; and (b) If the amendment relates to an initial financing statement filed or recorded in a filing office described in ORS 79A.5010 (1)(a), provides the information specified in ORS 79A.5020 (2).
+(b) If the amendment relates to an initial financing statement filed or recorded in a filing office described in ORS 79A.5010 (1)(a), provides the information specified in ORS 79A.5020 (2).
 
 (2) Except as otherwise provided in ORS 79A.5150, the filing of an amendment does not extend the period of effectiveness of the financing statement.
 
@@ -60,7 +60,11 @@ ORS 79A.5120 — UCC 9-512. Amendment of financing statement. Chapter 79A (Secur
 
 (4) A financing statement that is amended by an amendment that adds a debtor is effective as to the added debtor only from the date of the filing of the amendment.
 
-(5) An amendment is ineffective to the extent it: (a) Purports to delete all debtors and fails to provide the name of a debtor to be covered by the financing statement; or (b) Purports to delete all secured parties of record and fails to provide the name of a new secured party of record. [Formerly 79.0512] 
+(5) An amendment is ineffective to the extent it:
+
+(a) Purports to delete all debtors and fails to provide the name of a debtor to be covered by the financing statement; or
+
+(b) Purports to delete all secured parties of record and fails to provide the name of a new secured party of record. [Formerly 79.0512]
 
 ## Provenance & change history
 

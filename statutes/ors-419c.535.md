@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 419C.535 — Appointed counsel; representation of state in contested hearing
 
 ## Full text
 
-419C.535 Appointed counsel; representation of state in contested hearings before Psychiatric Security Review Board.
-
-(1) The Psychiatric Security Review Board shall appoint suitable counsel to represent a young person about whom a hearing under ORS 419C.532 is being held. Counsel appointed must be an attorney who satisfies the minimum standards established by the Oregon Public Defense Commission under ORS 151.216. The executive director of the commission shall determine and allow fair compensation for counsel appointed under this subsection and the reasonable expenses of the young person in respect to the hearing. Compensation payable to appointed counsel may not be less than the applicable compensation level established under ORS 151.216. The executive director shall pay compensation and expenses allowed from funds available for that purpose.
+419C.535 Appointed counsel; representation of state in contested hearings before Psychiatric Security Review Board. (1) The Psychiatric Security Review Board shall appoint suitable counsel to represent a young person about whom a hearing under ORS 419C.532 is being held. Counsel appointed must be an attorney who satisfies the minimum standards established by the Oregon Public Defense Commission under ORS 151.216. The executive director of the commission shall determine and allow fair compensation for counsel appointed under this subsection and the reasonable expenses of the young person in respect to the hearing. Compensation payable to appointed counsel may not be less than the applicable compensation level established under ORS 151.216. The executive director shall pay compensation and expenses allowed from funds available for that purpose.
 
 (2) The board may not order the young person, parent or guardian of the estate to pay any part of the administrative costs of appointing counsel for the young person or to pay for the costs of legal and other services that are related to the provision of appointed counsel.
 
-(3) The Attorney General may represent the state at contested hearings before the board unless the district attorney of the county in which the young person was adjudicated elects to represent the state. The district attorney of the county in which the young person was adjudicated shall cooperate with the Attorney General in securing the material necessary for presenting a contested hearing before the board. If the district attorney elects to represent the state, the district attorney shall give timely written notice to the Attorney General, the board and the attorney representing the young person. [2005 c.843 §15; 2012 c.107 §48; 2021 c.597 §19; 2023 c.281 §70; 2025 c.56 §7] 
+(3) The Attorney General may represent the state at contested hearings before the board unless the district attorney of the county in which the young person was adjudicated elects to represent the state. The district attorney of the county in which the young person was adjudicated shall cooperate with the Attorney General in securing the material necessary for presenting a contested hearing before the board. If the district attorney elects to represent the state, the district attorney shall give timely written notice to the Attorney General, the board and the attorney representing the young person. [2005 c.843 §15; 2012 c.107 §48; 2021 c.597 §19; 2023 c.281 §70; 2025 c.56 §7]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1955
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,7 @@ ORS 14.260 — Affidavit and motion for change of judge; time for making; limit 
 
 ## Full text
 
-14.260 Affidavit and motion for change of judge; time for making; limit of two changes of judge; procedure when judge denied assignment to docket; rules.
-
-(1) Any party to or any attorney appearing in any cause, matter or proceeding in a circuit court may establish the belief described in ORS 14.250 by motion supported by affidavit that the party or attorney believes that the party or attorney cannot have a fair and impartial trial or hearing before the judge, and that it is made in good faith and not for the purpose of delay. Except as provided in subsection
-
-(7) of this section, no specific grounds for the belief need be alleged. The motion shall be allowed unless the judge moved against, or the presiding judge for the judicial district, challenges the good faith of the affiant and sets forth the basis of the challenge. In the event of a challenge, a hearing shall be held before a disinterested judge. The burden of proof is on the challenging judge to establish that the motion was made in bad faith or for the purposes of delay.
+14.260 Affidavit and motion for change of judge; time for making; limit of two changes of judge; procedure when judge denied assignment to docket; rules. (1) Any party to or any attorney appearing in any cause, matter or proceeding in a circuit court may establish the belief described in ORS 14.250 by motion supported by affidavit that the party or attorney believes that the party or attorney cannot have a fair and impartial trial or hearing before the judge, and that it is made in good faith and not for the purpose of delay. Except as provided in subsection (7) of this section, no specific grounds for the belief need be alleged. The motion shall be allowed unless the judge moved against, or the presiding judge for the judicial district, challenges the good faith of the affiant and sets forth the basis of the challenge. In the event of a challenge, a hearing shall be held before a disinterested judge. The burden of proof is on the challenging judge to establish that the motion was made in bad faith or for the purposes of delay.
 
 (2) The affidavit shall be filed with the motion at any time prior to final determination of the cause, matter or proceedings in uncontested cases, and in contested cases before or within five days after the cause, matter or proceeding is at issue upon a question of fact or within 10 days after the assignment, appointment and qualification or election and assumption of office of another judge to preside over the cause, matter or proceeding.
 
@@ -62,13 +58,23 @@ ORS 14.260 — Affidavit and motion for change of judge; time for making; limit 
 
 (5) In judicial districts having a population of 100,000 or more, but less than 200,000, the affidavit and motion for change of judge shall be made at the time and in the manner prescribed in ORS 14.270 unless the circuit court makes local rules under ORS 3.220 adopting the procedure described in this section.
 
-(6) A party or attorney may not make more than two applications in any cause, matter or proceeding under this section. (7)(a) If a party, attorney, law firm, district attorney’s office, defense consortium or public defender’s office files a motion or series of motions under subsection
+(6) A party or attorney may not make more than two applications in any cause, matter or proceeding under this section.
 
-(1) of this section or ORS 14.270 against an elected judge that effectively denies the judge assignment to a criminal or juvenile delinquency docket in any county within the judge’s judicial district, the judge moved against may request a hearing before a disinterested judge. For a hearing under this subsection, the disinterested judge may not be from the same judicial district as the judge moved against. The party, attorney, law firm, district attorney’s office, defense consortium or public defender’s office may file a supplemental affidavit providing specific grounds for a reasonable good faith belief that the judge lacks fairness or impartiality. (b) The disinterested judge shall make an objective inquiry as to: (A) Whether the motion or series of motions effectively denies the judge assignment to a criminal or juvenile delinquency docket in any county within the judge’s judicial district; and (B) Whether there is a reasonable good faith belief that the judge lacks fairness or impartiality. The burden of proof under this subparagraph is on the party, attorney, law firm, district attorney’s office, defense consortium or public defender’s office filing the motion under subsection
+(7)(a) If a party, attorney, law firm, district attorney’s office, defense consortium or public defender’s office files a motion or series of motions under subsection (1) of this section or ORS 14.270 against an elected judge that effectively denies the judge assignment to a criminal or juvenile delinquency docket in any county within the judge’s judicial district, the judge moved against may request a hearing before a disinterested judge. For a hearing under this subsection, the disinterested judge may not be from the same judicial district as the judge moved against. The party, attorney, law firm, district attorney’s office, defense consortium or public defender’s office may file a supplemental affidavit providing specific grounds for a reasonable good faith belief that the judge lacks fairness or impartiality.
 
-(1) of this section or ORS 14.270. (c) If the inquiry establishes that the motion or series of motions does not effectively deny the judge assignment to a criminal or juvenile delinquency docket, the motion shall be decided under subsection
+(b) The disinterested judge shall make an objective inquiry as to:
 
-(1) of this section. (d) If the inquiry establishes that the motion or series of motions effectively denies the judge assignment to a criminal or juvenile delinquency docket and establishes a reasonable good faith belief that the judge lacks fairness or impartiality, the motion shall be granted. (e) If the inquiry establishes that the motion or series of motions effectively denies the judge assignment to a criminal or juvenile delinquency docket and does not establish a reasonable good faith belief that the judge lacks fairness or impartiality, the motion shall be denied. (f) The Chief Justice may issue rules to implement this subsection. [1955 c.408 §1(2); 1959 c.667 §1; 1981 c.215 §6; 1987 c.338 §2; 1995 c.781 §29; 2015 c.272 §1; 2023 c.289 §1] 
+(A) Whether the motion or series of motions effectively denies the judge assignment to a criminal or juvenile delinquency docket in any county within the judge’s judicial district; and
+
+(B) Whether there is a reasonable good faith belief that the judge lacks fairness or impartiality. The burden of proof under this subparagraph is on the party, attorney, law firm, district attorney’s office, defense consortium or public defender’s office filing the motion under subsection (1) of this section or ORS 14.270.
+
+(c) If the inquiry establishes that the motion or series of motions does not effectively deny the judge assignment to a criminal or juvenile delinquency docket, the motion shall be decided under subsection (1) of this section.
+
+(d) If the inquiry establishes that the motion or series of motions effectively denies the judge assignment to a criminal or juvenile delinquency docket and establishes a reasonable good faith belief that the judge lacks fairness or impartiality, the motion shall be granted.
+
+(e) If the inquiry establishes that the motion or series of motions effectively denies the judge assignment to a criminal or juvenile delinquency docket and does not establish a reasonable good faith belief that the judge lacks fairness or impartiality, the motion shall be denied.
+
+(f) The Chief Justice may issue rules to implement this subsection. [1955 c.408 §1(2); 1959 c.667 §1; 1981 c.215 §6; 1987 c.338 §2; 1995 c.781 §29; 2015 c.272 §1; 2023 c.289 §1]
 
 ## Provenance & change history
 

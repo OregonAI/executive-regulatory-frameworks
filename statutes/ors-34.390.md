@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.390 — Order for arrest of person having custody. Chapter 34 (Writs), 20
 
 ## Full text
 
-34.390 Order for arrest of person having custody. When the proof mentioned in ORS 34.380 is also sufficient to justify an arrest of the person having the party in custody, as for a criminal offense committed in the taking or detaining of such party, the warrant may also contain an order for the arrest of such person for such offense. 
+34.390 Order for arrest of person having custody. When the proof mentioned in ORS 34.380 is also sufficient to justify an arrest of the person having the party in custody, as for a criminal offense committed in the taking or detaining of such party, the warrant may also contain an order for the arrest of such person for such offense.
 
 ## Provenance & change history
 

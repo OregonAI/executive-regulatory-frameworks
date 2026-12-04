@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 87.603 — Definitions for ORS 87.603 to 87.633. Chapter 87 (Statutory Liens
 
 (2) “Ambulance services” includes the transportation of an individual who is ill or injured or who has a disability in an ambulance and the administration of medical or emergency care, if necessary, while the individual is being transported.
 
-(3) “Governmental unit” means the state, any county, city or other municipal corporation or any department, board or other agency of any of them. [1983 c.821 §2; 1985 c.16 §446; 2007 c.70 §19] 
+(3) “Governmental unit” means the state, any county, city or other municipal corporation or any department, board or other agency of any of them. [1983 c.821 §2; 1985 c.16 §446; 2007 c.70 §19]
 
 ## Provenance & change history
 

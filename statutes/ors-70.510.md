@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 70.510 — Action on plan of conversion. Chapter 70 (Limited Partnerships), 
 
 ## Full text
 
-70.510 Action on plan of conversion.
+70.510 Action on plan of conversion. (1) A plan of conversion shall be approved as follows:
 
-(1) A plan of conversion shall be approved as follows: (a) In the case of a limited partnership, by all the partners, unless a lesser vote is provided for in the certificate of limited partnership or, in the case of a foreign limited partnership, by the law of the jurisdiction in which the limited partnership is organized. (b) In the case of a business entity other than a limited partnership, as provided by the statutes governing that business entity.
+(a) In the case of a limited partnership, by all the partners, unless a lesser vote is provided for in the certificate of limited partnership or, in the case of a foreign limited partnership, by the law of the jurisdiction in which the limited partnership is organized.
 
-(2) After a plan of conversion is approved, and at any time before articles of conversion are filed, the planned conversion may be abandoned, subject to any contractual rights: (a) By a limited partnership, without further action by the limited partners, in accordance with the procedure set forth in the plan of conversion or, if none is set forth, in the manner determined by the general partners. (b) By a party to the conversion that is not a limited partnership, in accordance with the procedure set forth in the plan of conversion or, if none is set forth, in the manner permitted by the statutes governing that business entity. [1999 c.362 §58] 
+(b) In the case of a business entity other than a limited partnership, as provided by the statutes governing that business entity.
+
+(2) After a plan of conversion is approved, and at any time before articles of conversion are filed, the planned conversion may be abandoned, subject to any contractual rights:
+
+(a) By a limited partnership, without further action by the limited partners, in accordance with the procedure set forth in the plan of conversion or, if none is set forth, in the manner determined by the general partners.
+
+(b) By a party to the conversion that is not a limited partnership, in accordance with the procedure set forth in the plan of conversion or, if none is set forth, in the manner permitted by the statutes governing that business entity. [1999 c.362 §58]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 12.120 — Action on escape; action for defamation. Chapter 12 (Limitations 
 
 ## Full text
 
-12.120 Action on escape; action for defamation.
+12.120 Action on escape; action for defamation. (1) An action against a sheriff or other officer for the escape of a prisoner arrested or imprisoned on civil process; or
 
-(1) An action against a sheriff or other officer for the escape of a prisoner arrested or imprisoned on civil process; or
+(2) An action for libel or slander
 
-(2) An action for libel or slander shall be commenced within one year. [Amended by 1957 c.374 §2] 
+shall be commenced within one year. [Amended by 1957 c.374 §2]
 
 ## Provenance & change history
 

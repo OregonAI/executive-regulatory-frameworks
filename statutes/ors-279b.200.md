@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,11 +54,7 @@ ORS 279B.200 — Definitions for ORS 279B.200 to 279B.240. Chapter 279B (Public 
 
 (2) “Brand name specification” means a specification limited to one or more products, brand names, makes, manufacturer’s names, catalog numbers or similar identifying characteristics.
 
-(3) “Specification” means any description of the physical or functional characteristics of, or of the nature of, goods or services to be procured by a contracting agency. “Specification” may include a description of any requirement for inspecting, testing or preparing goods or services for delivery. When a solicitation required or authorized by ORS 279B.050
-
-(4) or
-
-(5) to be conducted under ORS 279B.055 or 279B.060 calls in whole or in part for the performance of personal services as designated under ORS 279A.055, “specification” also includes any description of the characteristics or nature of the personal services. [2003 c.794 §72; 2007 c.764 §9] 
+(3) “Specification” means any description of the physical or functional characteristics of, or of the nature of, goods or services to be procured by a contracting agency. “Specification” may include a description of any requirement for inspecting, testing or preparing goods or services for delivery. When a solicitation required or authorized by ORS 279B.050 (4) or (5) to be conducted under ORS 279B.055 or 279B.060 calls in whole or in part for the performance of personal services as designated under ORS 279A.055, “specification” also includes any description of the characteristics or nature of the personal services. [2003 c.794 §72; 2007 c.764 §9]
 
 ## Provenance & change history
 

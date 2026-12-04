@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 659A.177 — Special rules for teachers. Chapter 659A (Chapter 659A), 2025 E
 
 ## Full text
 
-659A.177 Special rules for teachers.
+659A.177 Special rules for teachers. (1) Notwithstanding any other provision of ORS 659A.150 to 659A.186, if a teacher commences a period of family leave for the purpose specified in ORS 659A.159 (1)(b) during the three-week period before the end of the term, and the duration of the leave is greater than five working days, the employer of the teacher may require that the employee continue on family leave until the end of the term.
 
-(1) Notwithstanding any other provision of ORS 659A.150 to 659A.186, if a teacher commences a period of family leave for the purpose specified in ORS 659A.159 (1)(b) during the three-week period before the end of the term, and the duration of the leave is greater than five working days, the employer of the teacher may require that the employee continue on family leave until the end of the term.
-
-(2) The provisions of this section apply only to an employee who is employed principally in an instructional capacity by a public kindergarten, elementary school, secondary school or education service district. [Formerly 659.488; 2013 c.384 §5; 2024 c.20 §18] 
+(2) The provisions of this section apply only to an employee who is employed principally in an instructional capacity by a public kindergarten, elementary school, secondary school or education service district. [Formerly 659.488; 2013 c.384 §5; 2024 c.20 §18]
 
 ## Provenance & change history
 

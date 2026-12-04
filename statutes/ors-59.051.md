@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 59.051 — Statutory references to federal law. Chapter 59 (Securities Regul
 
 ## Full text
 
-59.051 Statutory references to federal law. References in ORS 59.005 to 59.505, 59.991 and 59.995 to federal statutes or federal regulations shall be construed to refer to those statutes or regulations as they are in effect on April 19, 1999. [1999 c.53 §8] 
+59.051 Statutory references to federal law. References in ORS 59.005 to 59.505, 59.991 and 59.995 to federal statutes or federal regulations shall be construed to refer to those statutes or regulations as they are in effect on April 19, 1999. [1999 c.53 §8]
 
 ## Provenance & change history
 

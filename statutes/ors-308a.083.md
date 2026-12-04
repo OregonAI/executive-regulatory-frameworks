@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 308A.083 — Potential additional tax liability. Chapter 308A (Chapter 308A)
 
 ## Full text
 
-308A.083 Potential additional tax liability. In the case of exclusive farm use zone farmland that qualifies for special assessment under ORS 308A.062 or nonexclusive farm use zone farmland that qualifies for special assessment under ORS 308A.068, the county assessor shall enter on the assessment and tax roll the notation “potential additional tax liability” until the land is disqualified under ORS 308A.113, 308A.116 or 308A.117. [1999 c.314 §12; 2025 c.533 §6] 
+308A.083 Potential additional tax liability. In the case of exclusive farm use zone farmland that qualifies for special assessment under ORS 308A.062 or nonexclusive farm use zone farmland that qualifies for special assessment under ORS 308A.068, the county assessor shall enter on the assessment and tax roll the notation “potential additional tax liability” until the land is disqualified under ORS 308A.113, 308A.116 or 308A.117. [1999 c.314 §12; 2025 c.533 §6]
 
 ## Provenance & change history
 

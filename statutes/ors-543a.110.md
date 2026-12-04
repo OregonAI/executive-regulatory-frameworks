@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,11 +49,9 @@ ORS 543A.110 — Water quality certification. Chapter 543A (Chapter 543A), 2025 
 
 ## Full text
 
-543A.110 Water quality certification.
+543A.110 Water quality certification. (1) Upon completion of the public comment period for proposed recommendations under ORS 543A.105 (1)(d), the Department of Environmental Quality shall evaluate the request for water quality certification submitted under ORS 543A.100 in accordance with ORS 468B.040 and rules adopted under ORS 468B.040. The Director of the Department of Environmental Quality shall act in accordance with the proposed recommendations submitted by the Hydroelectric Application Review Team under ORS 543A.105 (1)(d) unless the director finds, based upon public comment or new information, that the project would not comply with water quality standards adopted by the Environmental Quality Commission or would not be consistent with other appropriate requirements of state law. If the director’s proposed decision is not in accordance with the proposed recommendations submitted by the team under ORS 543A.105 (1)(d), the director shall seek a recommendation from the team before issuing a final decision on water quality certification. The director shall consider any further recommendation from the team, and issue a final certification decision to the applicant and to the team.
 
-(1) Upon completion of the public comment period for proposed recommendations under ORS 543A.105 (1)(d), the Department of Environmental Quality shall evaluate the request for water quality certification submitted under ORS 543A.100 in accordance with ORS 468B.040 and rules adopted under ORS 468B.040. The Director of the Department of Environmental Quality shall act in accordance with the proposed recommendations submitted by the Hydroelectric Application Review Team under ORS 543A.105 (1)(d) unless the director finds, based upon public comment or new information, that the project would not comply with water quality standards adopted by the Environmental Quality Commission or would not be consistent with other appropriate requirements of state law. If the director’s proposed decision is not in accordance with the proposed recommendations submitted by the team under ORS 543A.105 (1)(d), the director shall seek a recommendation from the team before issuing a final decision on water quality certification. The director shall consider any further recommendation from the team, and issue a final certification decision to the applicant and to the team.
-
-(2) As used in this section, “director” means the Director of the Department of Environmental Quality. [1997 c.449 §21a; 2001 c.369 §5] 
+(2) As used in this section, “director” means the Director of the Department of Environmental Quality. [1997 c.449 §21a; 2001 c.369 §5]
 
 ## Provenance & change history
 

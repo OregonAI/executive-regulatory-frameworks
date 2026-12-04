@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,33 @@ ORS 90.414 — Acts not constituting waiver of termination of tenancy. Chapter 9
 
 ## Full text
 
-90.414 Acts not constituting waiver of termination of tenancy.
+90.414 Acts not constituting waiver of termination of tenancy. (1) If a notice of termination has been given by the landlord or the tenant, the following do not waive the right of the landlord to terminate on the notice and do not reinstate the tenancy:
 
-(1) If a notice of termination has been given by the landlord or the tenant, the following do not waive the right of the landlord to terminate on the notice and do not reinstate the tenancy: (a) Except when the notice is a nonpayment of rent termination notice under ORS 90.394, the acceptance of rent if: (A) The rent is prorated to the termination date specified in the notice; or (B) The landlord refunds at least the unused balance of the rent prorated for the period beyond the termination date within 10 days after receiving the rent payment. (b) Except if the termination is for cause under ORS 90.392, 90.398, 90.405, 90.630 or 90.632, the acceptance of rent for a rental period that extends beyond the termination date in the notice, if the landlord refunds at least the unused balance of the rent for the period beyond the termination date within 10 days after the end of the remedy or correction period described in the applicable notice. (c) If the termination is for cause under ORS 90.392, 90.398, 90.405, 90.630 or 90.632 and proceedings have commenced under ORS 105.100 to 105.168 to recover possession of the premises based on the termination: (A) The acceptance of rent for a period beyond the expiration of the notice of termination during which the tenant remains in possession if: (i) The landlord notifies the tenant in writing in, or after the service of, the notice of termination for cause that the acceptance of rent while an action for possession is pending will not waive the right to terminate under the notice; and (ii) The rent does not cover a period that extends beyond the date the rent payment is accepted. (B) Service of a nonpayment of rent termination notice under ORS 90.394.
+(a) Except when the notice is a nonpayment of rent termination notice under ORS 90.394, the acceptance of rent if:
 
-(2) The following do not waive the right of the landlord to terminate on a notice of termination given by the landlord or the tenant and do not reinstate a tenancy: (a) The acceptance of a last month’s rent deposit collected at the beginning of the tenancy, whether or not the deposit covers a period beyond a termination date. (b) The acceptance of rent distributed under a court order releasing money that was paid into the court as provided under ORS 90.370 (1). (c) The acceptance of rent paid for a rent obligation not yet due and paid more than one rental period in advance. [2007 c.906 §28; 2023 c.296 §7] 
+(A) The rent is prorated to the termination date specified in the notice; or
+
+(B) The landlord refunds at least the unused balance of the rent prorated for the period beyond the termination date within 10 days after receiving the rent payment.
+
+(b) Except if the termination is for cause under ORS 90.392, 90.398, 90.405, 90.630 or 90.632, the acceptance of rent for a rental period that extends beyond the termination date in the notice, if the landlord refunds at least the unused balance of the rent for the period beyond the termination date within 10 days after the end of the remedy or correction period described in the applicable notice.
+
+(c) If the termination is for cause under ORS 90.392, 90.398, 90.405, 90.630 or 90.632 and proceedings have commenced under ORS 105.100 to 105.168 to recover possession of the premises based on the termination:
+
+(A) The acceptance of rent for a period beyond the expiration of the notice of termination during which the tenant remains in possession if:
+
+(i) The landlord notifies the tenant in writing in, or after the service of, the notice of termination for cause that the acceptance of rent while an action for possession is pending will not waive the right to terminate under the notice; and
+
+(ii) The rent does not cover a period that extends beyond the date the rent payment is accepted.
+
+(B) Service of a nonpayment of rent termination notice under ORS 90.394.
+
+(2) The following do not waive the right of the landlord to terminate on a notice of termination given by the landlord or the tenant and do not reinstate a tenancy:
+
+(a) The acceptance of a last month’s rent deposit collected at the beginning of the tenancy, whether or not the deposit covers a period beyond a termination date.
+
+(b) The acceptance of rent distributed under a court order releasing money that was paid into the court as provided under ORS 90.370 (1).
+
+(c) The acceptance of rent paid for a rent obligation not yet due and paid more than one rental period in advance. [2007 c.906 §28; 2023 c.296 §7]
 
 ## Provenance & change history
 

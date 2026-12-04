@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,13 @@ ORS 9.695 — Status of files or work premises of licensee; inadmissibility of e
 
 ## Full text
 
-9.695 Status of files or work premises of licensee; inadmissibility of evidence subject to search or seizure.
+9.695 Status of files or work premises of licensee; inadmissibility of evidence subject to search or seizure. (1) Notwithstanding ORS 133.535, the files, papers, effects or work premises of a licensee relating to the provision of legal service by the licensee shall not be subject to search or seizure by any law enforcement officer, either by search warrant or otherwise.
 
-(1) Notwithstanding ORS 133.535, the files, papers, effects or work premises of a licensee relating to the provision of legal service by the licensee shall not be subject to search or seizure by any law enforcement officer, either by search warrant or otherwise.
-
-(2) The provisions of subsection
-
-(1) of this section do not apply where there is probable cause to believe that the licensee has committed, is committing or is about to commit a crime.
+(2) The provisions of subsection (1) of this section do not apply where there is probable cause to believe that the licensee has committed, is committing or is about to commit a crime.
 
 (3) As used in this section, “licensee” means a licensee or associate licensee of the Oregon State Bar or a person licensed to practice law in any court of this state or any court of record of the United States or of any state, territory or other jurisdiction of the United States.
 
-(4) Evidence or the fruits thereof obtained in violation of this section shall be inadmissible in any criminal or civil action or proceeding, except for an action or suit brought for violation of this section or the rights protected thereby. [1981 c.908 §1; 2023 c.72 §19; 2025 c.32 §48] 
+(4) Evidence or the fruits thereof obtained in violation of this section shall be inadmissible in any criminal or civil action or proceeding, except for an action or suit brought for violation of this section or the rights protected thereby. [1981 c.908 §1; 2023 c.72 §19; 2025 c.32 §48]
 
 ## Provenance & change history
 

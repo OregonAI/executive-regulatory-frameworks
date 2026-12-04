@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 31.155 — Exempt actions; substantive law not affected. Chapter 31 (Tort Ac
 
 ## Full text
 
-31.155 Exempt actions; substantive law not affected.
+31.155 Exempt actions; substantive law not affected. (1) ORS 31.150 and 31.152 do not apply to an action brought by the Attorney General, a district attorney, a county counsel or a city attorney acting in an official capacity.
 
-(1) ORS 31.150 and 31.152 do not apply to an action brought by the Attorney General, a district attorney, a county counsel or a city attorney acting in an official capacity.
-
-(2) ORS 31.150 and 31.152 create a procedure for seeking dismissal of claims described in ORS 31.150
-
-(2) and do not affect the substantive law governing those claims. [Formerly 30.146]
+(2) ORS 31.150 and 31.152 create a procedure for seeking dismissal of claims described in ORS 31.150 (2) and do not affect the substantive law governing those claims. [Formerly 30.146]
 
 ## Provenance & change history
 

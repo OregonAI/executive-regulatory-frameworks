@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,13 +51,11 @@ ORS 475C.245 — Other prohibitions. Chapter 475C (Chapter 475C), 2025 Edition.
 
 ## Full text
 
-475C.245 Other prohibitions.
-
-(1) A person may not make false representations or statements to the Oregon Liquor and Cannabis Commission in order to induce or prevent action by the commission.
+475C.245 Other prohibitions. (1) A person may not make false representations or statements to the Oregon Liquor and Cannabis Commission in order to induce or prevent action by the commission.
 
 (2) A licensee may not maintain a noisy, lewd, disorderly or insanitary establishment or supply impure or otherwise deleterious marijuana items.
 
-(3) A licensee may not misrepresent to a customer or to the public any marijuana items. [Formerly 475B.246] 
+(3) A licensee may not misrepresent to a customer or to the public any marijuana items. [Formerly 475B.246]
 
 ## Provenance & change history
 

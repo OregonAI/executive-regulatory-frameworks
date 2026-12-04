@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,11 @@ ORS 475C.385 — Effect of crime under federal law or law of another state. Chap
 
 ## Full text
 
-475C.385 Effect of crime under federal law or law of another state. If a crime described in ORS 475C.005 to 475C.525 is a crime under federal law or the law of another state, a conviction or acquittal under federal law or the law of another state for the same act is a bar to prosecution in this state. [Formerly 475B.389] Note: Section 127, chapter 21, Oregon Laws 2017, provides: Sec. 127. Sections 3 to 7, 9, 9a, 11, 12, 14 and 17 to 20 of this 2017 Act, the amendments to statutes by sections 1, 15 and 22 to 125 of this 2017 Act and the repeal of statutes and session laws by section 126 of this 2017 Act apply to conduct occurring on and after the effective date of this 2017 Act [April 21, 2017]. [2017 c.21 §127] 
+475C.385 Effect of crime under federal law or law of another state. If a crime described in ORS 475C.005 to 475C.525 is a crime under federal law or the law of another state, a conviction or acquittal under federal law or the law of another state for the same act is a bar to prosecution in this state. [Formerly 475B.389]
+
+Note: Section 127, chapter 21, Oregon Laws 2017, provides:
+
+Sec. 127. Sections 3 to 7, 9, 9a, 11, 12, 14 and 17 to 20 of this 2017 Act, the amendments to statutes by sections 1, 15 and 22 to 125 of this 2017 Act and the repeal of statutes and session laws by section 126 of this 2017 Act apply to conduct occurring on and after the effective date of this 2017 Act [April 21, 2017]. [2017 c.21 §127]
 
 ## Provenance & change history
 

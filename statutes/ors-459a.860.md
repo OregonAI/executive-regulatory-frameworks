@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -80,7 +80,7 @@ ORS 459A.860 — Legislative findings. Chapter 459A (Chapter 459A), 2025 Edition
 
 (3) It is necessary to adopt a policy that will minimize such unintended consequences across the entire life cycle of products and that will require producers of packaging and printed paper sold or distributed in Oregon to help finance the management of, and ensure an environmentally sound stewardship program for, their products.
 
-(4) It is the State of Oregon’s policy to prioritize practices that prevent and reduce the negative environmental, social, economic and health impacts of production, consumption and end-of-use management of products and packaging across their life cycle, and that it is the obligation of producers to share in the responsibility to reduce those impacts. [2021 c.681 §1] 
+(4) It is the State of Oregon’s policy to prioritize practices that prevent and reduce the negative environmental, social, economic and health impacts of production, consumption and end-of-use management of products and packaging across their life cycle, and that it is the obligation of producers to share in the responsibility to reduce those impacts. [2021 c.681 §1]
 
 ## Provenance & change history
 

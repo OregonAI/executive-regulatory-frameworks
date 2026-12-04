@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,11 +58,15 @@ ORS 276A.550 — Definitions. Chapter 276A (Information Technology), 2025 Editio
 
 (4) “Public body” has the meaning given that term in ORS 174.109.
 
-(5) “Regional government” means: (a) A metropolitan service district formed under ORS chapter 268. (b) An intergovernmental entity created by an intergovernmental agreement under ORS 190.010.
+(5) “Regional government” means:
+
+(a) A metropolitan service district formed under ORS chapter 268.
+
+(b) An intergovernmental entity created by an intergovernmental agreement under ORS 190.010.
 
 (6) “School district” has the meaning given that term in ORS 330.003.
 
-(7) “Special district” means a district as defined in ORS 198.010. [2023 c.489 §1] 
+(7) “Special district” means a district as defined in ORS 198.010. [2023 c.489 §1]
 
 ## Provenance & change history
 

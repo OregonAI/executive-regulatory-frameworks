@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 419A.128 — State Citizen Review Board Operating Account. Chapter 419A (Cha
 
 ## Full text
 
-419A.128 State Citizen Review Board Operating Account.
-
-(1) There is created a State Citizen Review Board Operating Account in the General Fund which is continuously appropriated to the State Court Administrator to pay the expenses incurred under ORS 419A.090 to 419A.128, 419B.470, 419B.473 and 419B.476. Such expenses shall be paid only from funds specifically appropriated for the purposes of ORS 419A.090 to 419A.128, 419B.470, 419B.473 and 419B.476 and no other moneys appropriated to the State Court Administrator shall be used for these purposes.
+419A.128 State Citizen Review Board Operating Account. (1) There is created a State Citizen Review Board Operating Account in the General Fund which is continuously appropriated to the State Court Administrator to pay the expenses incurred under ORS 419A.090 to 419A.128, 419B.470, 419B.473 and 419B.476. Such expenses shall be paid only from funds specifically appropriated for the purposes of ORS 419A.090 to 419A.128, 419B.470, 419B.473 and 419B.476 and no other moneys appropriated to the State Court Administrator shall be used for these purposes.
 
 (2) The State Court Administrator may accept funds and assistance from public and private sources for carrying out the purposes of ORS 419A.090 to 419A.128, 419B.470, 419B.473 and 419B.476 and may agree to conditions on the funds and assistance that are not inconsistent with ORS 419A.090 to 419A.128, 419B.470, 419B.473 and 419B.476. Such funds shall be credited to the State Citizen Review Board Operating Account. [1993 c.33 §42; 2003 c.442 §9]
 

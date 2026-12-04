@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 97.994 — Penalties for ORS 97.931, 97.933, 97.941 and 97.943. Chapter 97 (
 
 ## Full text
 
-97.994 Penalties for ORS 97.931, 97.933, 97.941 and 97.943. Violation of any of the provisions of ORS 97.931, 97.933, 97.941 or 97.943 is punishable as a Class A misdemeanor. [Formerly 128.991; 2003 c.362 §9] 
+97.994 Penalties for ORS 97.931, 97.933, 97.941 and 97.943. Violation of any of the provisions of ORS 97.931, 97.933, 97.941 or 97.943 is punishable as a Class A misdemeanor. [Formerly 128.991; 2003 c.362 §9]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 72.8090 — Form of express warranty; designation of service and repair faci
 
 ## Full text
 
-72.8090 Form of express warranty; designation of service and repair facilities.
+72.8090 Form of express warranty; designation of service and repair facilities. (1) Each manufacturer, distributor or retailer who makes an express warranty with respect to a consumer good shall set the warranty forth fully in readily understood language and shall clearly identify the party making the warranty.
 
-(1) Each manufacturer, distributor or retailer who makes an express warranty with respect to a consumer good shall set the warranty forth fully in readily understood language and shall clearly identify the party making the warranty.
+(2) Each manufacturer, distributor or retailer who makes an express warranty and maintains a service and repair facility within this state pursuant to ORS 72.8100 shall:
 
-(2) Each manufacturer, distributor or retailer who makes an express warranty and maintains a service and repair facility within this state pursuant to ORS 72.8100 shall: (a) At the time of sale provide the buyer with the name and address of all such service and repair facilities; (b) At the time of sale provide the buyer with the name, address and telephone number of a service and repair facility central directory within this state, or the toll-free telephone number of a service and repair facility central directory outside this state. It shall be the duty of the central directory, upon inquiry, to provide the name and address of the authorized service and repair facility nearest the buyer; or (c) Maintain at the premises of the retail seller a current listing of authorized service and repair facilities within this state or retail sellers within this state to whom the consumer good may be returned for service and repair. [1973 c.413 §9] Note: See note under 72.8010. 
+(a) At the time of sale provide the buyer with the name and address of all such service and repair facilities;
+
+(b) At the time of sale provide the buyer with the name, address and telephone number of a service and repair facility central directory within this state, or the toll-free telephone number of a service and repair facility central directory outside this state. It shall be the duty of the central directory, upon inquiry, to provide the name and address of the authorized service and repair facility nearest the buyer; or
+
+(c) Maintain at the premises of the retail seller a current listing of authorized service and repair facilities within this state or retail sellers within this state to whom the consumer good may be returned for service and repair. [1973 c.413 §9]
+
+Note: See note under 72.8010.
 
 ## Provenance & change history
 

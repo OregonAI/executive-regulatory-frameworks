@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 25.421 — Procedure if withholder does not withhold support. Chapter 25 (Ch
 
 ## Full text
 
-25.421 Procedure if withholder does not withhold support. If for any reason a withholder does not withhold support in any month, the withholder shall explain the reason for not withholding. The withholder shall send the explanation for not withholding to the person or entity to whom the withholder sends payments and shall send the explanation on the date that the withholder would normally send a payment. If the withholder does not send a payment because the obligor is no longer employed by the withholder, the withholder may include in the explanation the name and address of the obligor’s new employer, if known. A withholder is not liable to the obligor for disclosure of this information. [Formerly 25.357] 
+25.421 Procedure if withholder does not withhold support. If for any reason a withholder does not withhold support in any month, the withholder shall explain the reason for not withholding. The withholder shall send the explanation for not withholding to the person or entity to whom the withholder sends payments and shall send the explanation on the date that the withholder would normally send a payment. If the withholder does not send a payment because the obligor is no longer employed by the withholder, the withholder may include in the explanation the name and address of the obligor’s new employer, if known. A withholder is not liable to the obligor for disclosure of this information. [Formerly 25.357]
 
 ## Provenance & change history
 

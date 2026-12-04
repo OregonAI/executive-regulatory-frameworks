@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 90.750 — Right to assemble or canvass in facility; limitations. Chapter 90
 
 (4) This section is not intended to require a landlord to permit any person to solicit money, except that a tenants’ association member, whether or not a tenant of the facility, may personally collect delinquent dues owed by an existing member of a tenants’ association.
 
-(5) This section is not intended to require a landlord to permit any person to disregard a tenant’s request not to be canvassed. [Formerly 91.920; 1991 c.844 §17; 1997 c.303 §2] 
+(5) This section is not intended to require a landlord to permit any person to disregard a tenant’s request not to be canvassed. [Formerly 91.920; 1991 c.844 §17; 1997 c.303 §2]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 646A.212 — “Credit card” defined. Chapter 646A (Chapter 646A), 2025 Ed
 
 ## Full text
 
-646A.212 “Credit card” defined. As used in ORS 646A.210 and 646A.214, “credit card” has the meaning given that term under the federal Consumer Credit Protection Act (P.L. 90-321, 82 Stat. 146, 15 U.S.C. 1602). [Formerly 646.893] 
+646A.212 “Credit card” defined. As used in ORS 646A.210 and 646A.214, “credit card” has the meaning given that term under the federal Consumer Credit Protection Act (P.L. 90-321, 82 Stat. 146, 15 U.S.C. 1602). [Formerly 646.893]
 
 ## Provenance & change history
 

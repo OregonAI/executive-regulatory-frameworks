@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 459A.600 — “Compost” defined. Chapter 459A (Chapter 459A), 2025 Editio
 
 ## Full text
 
-459A.600 “Compost” defined. As used in ORS 459A.605 to 459A.620, “compost” means the product resulting from the controlled biological decomposition of organic wastes that are source separated from the municipal solid waste stream. [1991 c.385 §19] 
+459A.600 “Compost” defined. As used in ORS 459A.605 to 459A.620, “compost” means the product resulting from the controlled biological decomposition of organic wastes that are source separated from the municipal solid waste stream. [1991 c.385 §19]
 
 ## Provenance & change history
 

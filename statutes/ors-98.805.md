@@ -23,7 +23,7 @@ enacted: 1979
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -73,17 +73,25 @@ ORS 98.805 — Definitions for ORS 98.810 to 98.818, 98.830 and 98.840. Chapter 
 
 98.805 Definitions for ORS 98.810 to 98.818, 98.830 and 98.840. As used in this section and ORS 98.810 to 98.818, 98.830 and 98.840:
 
-(1) “Owner of a parking facility” means: (a) The owner, lessee or person in lawful possession of a private parking facility; or (b) Any officer or agency of this state with authority to control or operate a parking facility.
+(1) “Owner of a parking facility” means:
+
+(a) The owner, lessee or person in lawful possession of a private parking facility; or
+
+(b) Any officer or agency of this state with authority to control or operate a parking facility.
 
 (2) “Owner of proscribed property” means the owner, lessee or person in lawful possession of proscribed property.
 
 (3) “Parking facility” means any property used for vehicle parking.
 
-(4) “Proscribed property” means any part of private property: (a) Where a reasonable person would conclude that parking is not normally permitted at all or where a land use regulation prohibits parking; or (b) That is used primarily for parking at a dwelling unit. As used in this paragraph, “dwelling unit” means a single-family residential dwelling or a duplex.
+(4) “Proscribed property” means any part of private property:
+
+(a) Where a reasonable person would conclude that parking is not normally permitted at all or where a land use regulation prohibits parking; or
+
+(b) That is used primarily for parking at a dwelling unit. As used in this paragraph, “dwelling unit” means a single-family residential dwelling or a duplex.
 
 (5) “Tower” means a person issued a towing business certificate under ORS 822.205.
 
-(6) “Vehicle” has the meaning given that term in ORS 801.590. [1979 c.100 §2; 1981 c.861 §23; 1983 c.436 §2; 2007 c.538 §9; 2017 c.480 §1] 
+(6) “Vehicle” has the meaning given that term in ORS 801.590. [1979 c.100 §2; 1981 c.861 §23; 1983 c.436 §2; 2007 c.538 §9; 2017 c.480 §1]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 45.292 — Certification required for use of title or designation “certifi
 
 ## Full text
 
-45.292 Certification required for use of title or designation “certified court interpreter” or “court certified interpreter.”
+45.292 Certification required for use of title or designation “certified court interpreter” or “court certified interpreter.” (1) Except as provided in this section, a person may not assume or use the title or designation “certified court interpreter” or “court certified interpreter,” or any other title, designation, words, letters, abbreviation, sign or device tending to indicate that the person is certified for the purposes of providing interpreter services under ORS 45.272 to 45.297.
 
-(1) Except as provided in this section, a person may not assume or use the title or designation “certified court interpreter” or “court certified interpreter,” or any other title, designation, words, letters, abbreviation, sign or device tending to indicate that the person is certified for the purposes of providing interpreter services under ORS 45.272 to 45.297.
+(2) Subsection (1) of this section does not apply to any person who:
 
-(2) Subsection
+(a) Is certified under the program established under ORS 45.291;
 
-(1) of this section does not apply to any person who: (a) Is certified under the program established under ORS 45.291; (b) Is certified as an interpreter by the federal courts; or (c) Is certified as an interpreter in another state that has a certification program that is equivalent to the program established under ORS 45.291. [1999 c.1041 §8] 
+(b) Is certified as an interpreter by the federal courts; or
+
+(c) Is certified as an interpreter in another state that has a certification program that is equivalent to the program established under ORS 45.291. [1999 c.1041 §8]
 
 ## Provenance & change history
 

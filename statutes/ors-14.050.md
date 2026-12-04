@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 14.050 — Actions that are to be brought where cause arose. Chapter 14 (Jur
 
 (1) For the recovery of a penalty or forfeiture imposed by statute, except that when it is imposed for an offense committed on a lake, river or other stream of water, situated in two or more counties, the action may be commenced and tried in any county bordering on such lake, river or stream, and opposite the place where the offense was committed;
 
-(2) Against a public officer or person specially appointed to execute the duties of the public officer for an act done by the officer or person in virtue of the office of the public officer; or against a person who, by the command of the public officer, or in aid of the public officer, shall do anything touching the duties of such officer. 
+(2) Against a public officer or person specially appointed to execute the duties of the public officer for an act done by the officer or person in virtue of the office of the public officer; or against a person who, by the command of the public officer, or in aid of the public officer, shall do anything touching the duties of such officer.
 
 ## Provenance & change history
 

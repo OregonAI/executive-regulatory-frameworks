@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -111,11 +111,17 @@ ORS 329A.260 — Minimum standards for child care facilities; rules. Chapter 329
 
 ## Full text
 
-329A.260 Minimum standards for child care facilities; rules.
+329A.260 Minimum standards for child care facilities; rules. (1) After consultation with appropriate agencies and interested persons, the Early Learning Council by rule shall establish minimum standards for child care facilities and the operation thereof and for the administration of ORS 329A.030 and 329A.250 to 329A.450.
 
-(1) After consultation with appropriate agencies and interested persons, the Early Learning Council by rule shall establish minimum standards for child care facilities and the operation thereof and for the administration of ORS 329A.030 and 329A.250 to 329A.450.
+(2) In establishing minimum standards of health and safety, the council shall consult with the Oregon Health Authority and the State Fire Marshal and shall give consideration to their recommendations and to all basic requirements for the protection of the children to receive child care, including the criteria prescribed in ORS 329A.290, and may adopt rules applicable to different categories of child care facilities, considering:
 
-(2) In establishing minimum standards of health and safety, the council shall consult with the Oregon Health Authority and the State Fire Marshal and shall give consideration to their recommendations and to all basic requirements for the protection of the children to receive child care, including the criteria prescribed in ORS 329A.290, and may adopt rules applicable to different categories of child care facilities, considering: (a) The numbers and ages of the children to receive care in the child care facility. (b) The number, experience and training of the staff of the child care facility. (c) The types and qualities of equipment and other factors in the physical plant of the child care facility. (d) Any other factor affecting the care provided in the child care facility. [Formerly 657A.260] 
+(a) The numbers and ages of the children to receive care in the child care facility.
+
+(b) The number, experience and training of the staff of the child care facility.
+
+(c) The types and qualities of equipment and other factors in the physical plant of the child care facility.
+
+(d) Any other factor affecting the care provided in the child care facility. [Formerly 657A.260]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 286A.836 — Loan agreements for Article XI-F(1) bonds. Chapter 286A (Chapte
 
 (3) Terms and conditions obligating the public university to maintain any federal tax benefits related to the Article XI-F(1) bonds and to execute and deliver any required tax certificates or agreements in connection with any federal tax benefits related to the Article XI-F(1) bonds; and
 
-(4) Terms and conditions indemnifying the State of Oregon against regulatory or bondholder liability due to the action or inaction of the public university related to the Article XI-F(1) bonds. [2015 c.828 §4; 2016 c.66 §10] 
+(4) Terms and conditions indemnifying the State of Oregon against regulatory or bondholder liability due to the action or inaction of the public university related to the Article XI-F(1) bonds. [2015 c.828 §4; 2016 c.66 §10]
 
 ## Provenance & change history
 

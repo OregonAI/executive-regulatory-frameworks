@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 92.105 — Time limit for final action by city or county on tentative plan. 
 
 ## Full text
 
-92.105 Time limit for final action by city or county on tentative plan. The governing body of a city or county or its designate is subject to the provisions of ORS 215.427 or 227.178 in taking final action on an application for approval of a tentative plan for a subdivision or partition located within an acknowledged urban growth boundary. [1981 c.884 §2; 1983 c.827 §51; 1989 c.772 §16] 
+92.105 Time limit for final action by city or county on tentative plan. The governing body of a city or county or its designate is subject to the provisions of ORS 215.427 or 227.178 in taking final action on an application for approval of a tentative plan for a subdivision or partition located within an acknowledged urban growth boundary. [1981 c.884 §2; 1983 c.827 §51; 1989 c.772 §16]
 
 ## Provenance & change history
 

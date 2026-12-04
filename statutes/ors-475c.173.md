@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475C.173 — Authority to establish merit-based criteria for licensure or re
 
 ## Full text
 
-475C.173 Authority to establish merit-based criteria for licensure or renewal of licensure. In adopting rules related to industry best practices under ORS 475C.065, 475C.085, 475C.093 and 475C.097, the Oregon Liquor and Cannabis Commission may establish merit-based criteria for licensure or renewal of licensure, including, but not limited to, possession of a developed business plan, access to sufficient capital, offering living wages and benefits to employees, provision of training and apprenticeship, provision of community benefits, implementation of best environmental practices and implementation of consumer safety practices. [Formerly 475B.173] 
+475C.173 Authority to establish merit-based criteria for licensure or renewal of licensure. In adopting rules related to industry best practices under ORS 475C.065, 475C.085, 475C.093 and 475C.097, the Oregon Liquor and Cannabis Commission may establish merit-based criteria for licensure or renewal of licensure, including, but not limited to, possession of a developed business plan, access to sufficient capital, offering living wages and benefits to employees, provision of training and apprenticeship, provision of community benefits, implementation of best environmental practices and implementation of consumer safety practices. [Formerly 475B.173]
 
 ## Provenance & change history
 

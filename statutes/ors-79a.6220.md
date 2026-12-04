@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 79A.6220 — UCC 9-622. Effect of acceptance of collateral. Chapter 79A (Sec
 
 ## Full text
 
-79A.6220 UCC 9-622. Effect of acceptance of collateral.
+79A.6220 UCC 9-622. Effect of acceptance of collateral. (1) A secured party’s acceptance of collateral in full or partial satisfaction of the obligation it secures:
 
-(1) A secured party’s acceptance of collateral in full or partial satisfaction of the obligation it secures: (a) Discharges the obligation to the extent consented to by the debtor; (b) Transfers to the secured party all of a debtor’s rights in the collateral; (c) Discharges the security interest or agricultural lien that is the subject of the debtor’s consent and any subordinate security interest or other subordinate lien; and (d) Terminates any other subordinate interest.
+(a) Discharges the obligation to the extent consented to by the debtor;
 
-(2) A subordinate interest is discharged or terminated under subsection
+(b) Transfers to the secured party all of a debtor’s rights in the collateral;
 
-(1) of this section, even if the secured party fails to comply with this chapter. [Formerly 79.0622] 
+(c) Discharges the security interest or agricultural lien that is the subject of the debtor’s consent and any subordinate security interest or other subordinate lien; and
+
+(d) Terminates any other subordinate interest.
+
+(2) A subordinate interest is discharged or terminated under subsection (1) of this section, even if the secured party fails to comply with this chapter. [Formerly 79.0622]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1979
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.355 — Appointment of counsel; compensation and costs. Chapter 34 (Writs
 
 ## Full text
 
-34.355 Appointment of counsel; compensation and costs. If counsel is appointed by a court to represent, in an initial proceeding by habeas corpus or on appeal as provided in ORS 34.710, a person who is imprisoned or otherwise restrained of liberty by virtue of a charge or conviction of crime and who is determined to be financially eligible for appointed counsel at state expense, the executive director of the Oregon Public Defense Commission shall determine compensation for counsel and costs and expenses of the person in the proceeding or on appeal. Compensation for counsel and expenses of the person in an initial proceeding or in a circuit court on appeal shall be determined and paid as provided in ORS 135.055. Compensation for counsel and costs and expenses of the person on appeal to the Court of Appeals or on review by the Supreme Court shall be determined and paid as provided in ORS 138.500. The compensation and expenses so allowed in an initial proceeding in a county court shall be paid by the county in which the person was charged or convicted of crime. [1979 c.867 §17; 1981 s.s. c.3 §128; 1985 c.502 §21; 2001 c.962 §64; 2023 c.281 §17] 
+34.355 Appointment of counsel; compensation and costs. If counsel is appointed by a court to represent, in an initial proceeding by habeas corpus or on appeal as provided in ORS 34.710, a person who is imprisoned or otherwise restrained of liberty by virtue of a charge or conviction of crime and who is determined to be financially eligible for appointed counsel at state expense, the executive director of the Oregon Public Defense Commission shall determine compensation for counsel and costs and expenses of the person in the proceeding or on appeal. Compensation for counsel and expenses of the person in an initial proceeding or in a circuit court on appeal shall be determined and paid as provided in ORS 135.055. Compensation for counsel and costs and expenses of the person on appeal to the Court of Appeals or on review by the Supreme Court shall be determined and paid as provided in ORS 138.500. The compensation and expenses so allowed in an initial proceeding in a county court shall be paid by the county in which the person was charged or convicted of crime. [1979 c.867 §17; 1981 s.s. c.3 §128; 1985 c.502 §21; 2001 c.962 §64; 2023 c.281 §17]
 
 ## Provenance & change history
 

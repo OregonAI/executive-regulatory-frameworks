@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475C.201 — Authority to delegate certain duties, functions and powers. Cha
 
 ## Full text
 
-475C.201 Authority to delegate certain duties, functions and powers. Except for the power to adopt rules, the Oregon Liquor and Cannabis Commission may delegate to the administrator appointed under ORS 471.720 any of the commission’s functions, duties and powers as prescribed by ORS 475C.005 to 475C.525, 475C.540 to 475C.586, 475C.600 to 475C.648, 475C.770 to 475C.919 and 475C.950 or any other law of the state related to the regulation of marijuana items. [Formerly 475B.201] 
+475C.201 Authority to delegate certain duties, functions and powers. Except for the power to adopt rules, the Oregon Liquor and Cannabis Commission may delegate to the administrator appointed under ORS 471.720 any of the commission’s functions, duties and powers as prescribed by ORS 475C.005 to 475C.525, 475C.540 to 475C.586, 475C.600 to 475C.648, 475C.770 to 475C.919 and 475C.950 or any other law of the state related to the regulation of marijuana items. [Formerly 475B.201]
 
 ## Provenance & change history
 

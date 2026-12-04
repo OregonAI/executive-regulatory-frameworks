@@ -23,7 +23,7 @@ enacted: 1969
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 58.115 — Corporate name. Chapter 58 (Professional Corporations), 2025 Edit
 
 ## Full text
 
-58.115 Corporate name. The corporate name of a professional corporation shall comply with the rules and regulations of the regulatory board or boards or standards of professional conduct of the profession practiced through the corporation. The corporate name need not comply with ORS 60.094 (1), but shall contain the words “professional corporation” or the abbreviations “P.C.” or “Prof. Corp.” [1969 c.592 §13; 1985 c.728 §102; 1987 c.94 §17; 1993 c.235 §4; 1997 c.774 §6] 
+58.115 Corporate name. The corporate name of a professional corporation shall comply with the rules and regulations of the regulatory board or boards or standards of professional conduct of the profession practiced through the corporation. The corporate name need not comply with ORS 60.094 (1), but shall contain the words “professional corporation” or the abbreviations “P.C.” or “Prof. Corp.” [1969 c.592 §13; 1985 c.728 §102; 1987 c.94 §17; 1993 c.235 §4; 1997 c.774 §6]
 
 ## Provenance & change history
 

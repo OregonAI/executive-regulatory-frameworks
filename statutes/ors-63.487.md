@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 63.487 — Action on plan of merger. Chapter 63 (Limited Liability Companies
 
 ## Full text
 
-63.487 Action on plan of merger.
+63.487 Action on plan of merger. (1) A plan of merger shall be approved by each business entity that is a party to the merger, as follows:
 
-(1) A plan of merger shall be approved by each business entity that is a party to the merger, as follows: (a) In the case of a limited liability company, by a majority vote of its members, or by a greater vote if required by its articles of organization or any operating agreement. (b) In the case of a business entity other than a limited liability company, as provided by the statutes governing that business entity.
+(a) In the case of a limited liability company, by a majority vote of its members, or by a greater vote if required by its articles of organization or any operating agreement.
 
-(2) After a merger is authorized, and at any time before articles of merger are filed, the planned merger may be abandoned, subject to any contractual rights: (a) By the limited liability company, without further action by the members, in accordance with the procedure set forth in the plan of merger or, if none is set forth, in the manner determined by the managers. (b) By a party to the merger that is not a limited liability company, in accordance with the procedure set forth in the plan of merger or, if none is set forth, in the manner permitted by the statutes governing that business entity. [1993 c.173 §91; 1999 c.362 §37] 
+(b) In the case of a business entity other than a limited liability company, as provided by the statutes governing that business entity.
+
+(2) After a merger is authorized, and at any time before articles of merger are filed, the planned merger may be abandoned, subject to any contractual rights:
+
+(a) By the limited liability company, without further action by the members, in accordance with the procedure set forth in the plan of merger or, if none is set forth, in the manner determined by the managers.
+
+(b) By a party to the merger that is not a limited liability company, in accordance with the procedure set forth in the plan of merger or, if none is set forth, in the manner permitted by the statutes governing that business entity. [1993 c.173 §91; 1999 c.362 §37]
 
 ## Provenance & change history
 

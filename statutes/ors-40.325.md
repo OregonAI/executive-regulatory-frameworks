@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 40.325 — Rule 604. Interpreters. Chapter 40 (Evidence Code), 2025 Edition.
 
 ## Full text
 
-40.325 Rule 604. Interpreters. Except as provided in ORS 45.275 (7), an interpreter is subject to the provisions of the Oregon Evidence Code relating to qualification as an expert and the administration of an oath or affirmation that the interpreter will make a true and impartial interpretation of the proceedings in an understandable manner using the interpreter’s best skills and judgment in accordance with the standards and ethics of the interpreter profession. [1981 c.892 §47; 1981 s.s. c.3 §138; 1989 c.224 §7; 1991 c.750 §7; 2001 c.242 §4; 2005 c.385 §3; 2015 c.155 §5] 
+40.325 Rule 604. Interpreters. Except as provided in ORS 45.275 (7), an interpreter is subject to the provisions of the Oregon Evidence Code relating to qualification as an expert and the administration of an oath or affirmation that the interpreter will make a true and impartial interpretation of the proceedings in an understandable manner using the interpreter’s best skills and judgment in accordance with the standards and ethics of the interpreter profession. [1981 c.892 §47; 1981 s.s. c.3 §138; 1989 c.224 §7; 1991 c.750 §7; 2001 c.242 §4; 2005 c.385 §3; 2015 c.155 §5]
 
 ## Provenance & change history
 

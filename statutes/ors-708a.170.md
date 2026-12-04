@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.170 — Securities powers. Chapter 708A (Chapter 708A), 2025 Edition.
 
 ## Full text
 
-708A.170 Securities powers. An institution may, with the approval of the Director of the Department of Consumer and Business Services, purchase, sell, issue, underwrite and deal in securities to the same extent national banks may do so. [1997 c.631 §129] 
+708A.170 Securities powers. An institution may, with the approval of the Director of the Department of Consumer and Business Services, purchase, sell, issue, underwrite and deal in securities to the same extent national banks may do so. [1997 c.631 §129]
 
 ## Provenance & change history
 

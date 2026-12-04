@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -57,9 +57,13 @@ ORS 543A.305 — Conversion of hydroelectric water right to in-stream water righ
 
 ## Full text
 
-543A.305 Conversion of hydroelectric water right to in-stream water right; exceptions.
+543A.305 Conversion of hydroelectric water right to in-stream water right; exceptions. (1) As used in this section:
 
-(1) As used in this section: (a) “Holder” has the meaning given that term in ORS 543.075. (b) “In-stream water right” has the meaning given that term in ORS 537.332. (c) “Reauthorize” has the meaning given that term in ORS 543.075.
+(a) “Holder” has the meaning given that term in ORS 543.075.
+
+(b) “In-stream water right” has the meaning given that term in ORS 537.332.
+
+(c) “Reauthorize” has the meaning given that term in ORS 543.075.
 
 (2) An in-stream water right shall be subject to the limitations of ORS 537.350 and shall be maintained in perpetuity, in trust for the people of the State of Oregon. The priority date of the in-stream water right shall be the same as that of the converted hydroelectric water right. The location of the in-stream water right shall be the same as the point of diversion identified in the hydroelectric water right.
 
@@ -71,9 +75,11 @@ ORS 543A.305 — Conversion of hydroelectric water right to in-stream water righ
 
 (6) If hydroelectric production is not the sole beneficial use authorized by a water right, this section shall apply only to conversion of that portion of the water right used exclusively for hydroelectric purposes.
 
-(7) This section shall not apply if the holder, at any time prior to conversion under subsection
+(7) This section shall not apply if the holder, at any time prior to conversion under subsection (3) of this section, transfers the hydroelectric water right under ORS 540.520 and 540.530, except that if a time-limited hydroelectric water right is transferred under ORS 540.520 and 540.530, the provisions of this section shall apply at the time of expiration of the time-limited water right. [1999 c.873 §2]
 
-(3) of this section, transfers the hydroelectric water right under ORS 540.520 and 540.530, except that if a time-limited hydroelectric water right is transferred under ORS 540.520 and 540.530, the provisions of this section shall apply at the time of expiration of the time-limited water right. [1999 c.873 §2] Note: 543A.305 was added to and made a part of 543A.005 to 543A.410 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. HYDROELECTRIC APPLICATION REVIEW TEAM 
+Note: 543A.305 was added to and made a part of 543A.005 to 543A.410 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
+
+HYDROELECTRIC APPLICATION REVIEW TEAM
 
 ## Provenance & change history
 

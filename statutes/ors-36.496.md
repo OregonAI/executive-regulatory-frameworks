@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 36.496 — Language used in proceedings. Chapter 36 (Mediation and Arbitrati
 
 ## Full text
 
-36.496 Language used in proceedings.
+36.496 Language used in proceedings. (1) The parties are free to agree on the language or languages to be used in the arbitral proceedings. If the parties do not agree, the arbitral tribunal shall determine the language or languages to be used in the proceedings. Unless otherwise specified therein, this agreement or determination shall apply to any written statement by a party, any hearing and any award, decision or other communication by the arbitral tribunal.
 
-(1) The parties are free to agree on the language or languages to be used in the arbitral proceedings. If the parties do not agree, the arbitral tribunal shall determine the language or languages to be used in the proceedings. Unless otherwise specified therein, this agreement or determination shall apply to any written statement by a party, any hearing and any award, decision or other communication by the arbitral tribunal.
-
-(2) The arbitral tribunal may order that any documentary evidence shall be accompanied by a translation into the language or languages agreed upon by the parties or determined by the arbitral tribunal. [1991 c.405 §25] 
+(2) The arbitral tribunal may order that any documentary evidence shall be accompanied by a translation into the language or languages agreed upon by the parties or determined by the arbitral tribunal. [1991 c.405 §25]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 53.245 — Money judgments; enforcement. Chapter 53 (Criminal Actions), 2025
 
 ## Full text
 
-53.245 Money judgments; enforcement. Money judgments rendered by the court may be enforced in the manner provided by ORS 52.600. [Formerly 156.230] 
+53.245 Money judgments; enforcement. Money judgments rendered by the court may be enforced in the manner provided by ORS 52.600. [Formerly 156.230]
 
 ## Provenance & change history
 

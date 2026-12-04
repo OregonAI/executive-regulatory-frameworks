@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 99.030 — Procedure when five or more claimants. Chapter 99 (Property Remov
 
 ## Full text
 
-99.030 Procedure when five or more claimants. When five or more persons claim property as provided in ORS 99.010, they shall give notice to all interested of the time and place of such arbitration. Upon hearing all the facts and circumstances in the case, the arbitrators shall award to each claimant such a portion of the property as the arbitrators deem reasonable and just. 
+99.030 Procedure when five or more claimants. When five or more persons claim property as provided in ORS 99.010, they shall give notice to all interested of the time and place of such arbitration. Upon hearing all the facts and circumstances in the case, the arbitrators shall award to each claimant such a portion of the property as the arbitrators deem reasonable and just.
 
 ## Provenance & change history
 

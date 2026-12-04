@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 45.294 — Court Interpreter and Shorthand Reporter Certification Account; s
 
 ## Full text
 
-45.294 Court Interpreter and Shorthand Reporter Certification Account; sources; uses.
+45.294 Court Interpreter and Shorthand Reporter Certification Account; sources; uses. (1) The Court Interpreter and Shorthand Reporter Certification Account is established as an account in the General Fund of the State Treasury. All moneys received by the State Court Administrator from fees imposed under ORS 8.445 and 45.291 shall be paid into the State Treasury and credited to the account. All moneys in the account are appropriated continuously to the State Court Administrator to carry out the provisions of ORS 8.415 to 8.455 and 45.291.
 
-(1) The Court Interpreter and Shorthand Reporter Certification Account is established as an account in the General Fund of the State Treasury. All moneys received by the State Court Administrator from fees imposed under ORS 8.445 and 45.291 shall be paid into the State Treasury and credited to the account. All moneys in the account are appropriated continuously to the State Court Administrator to carry out the provisions of ORS 8.415 to 8.455 and 45.291.
-
-(2) The State Court Administrator may apply for and receive funds or grants from federal, state and private sources to be credited to the Court Interpreter and Shorthand Reporter Certification Account and used for the purposes specified in ORS 8.415 to 8.455 and 45.291. [1993 c.687 §4; 1995 c.386 §7] 
+(2) The State Court Administrator may apply for and receive funds or grants from federal, state and private sources to be credited to the Court Interpreter and Shorthand Reporter Certification Account and used for the purposes specified in ORS 8.415 to 8.455 and 45.291. [1993 c.687 §4; 1995 c.386 §7]
 
 ## Provenance & change history
 

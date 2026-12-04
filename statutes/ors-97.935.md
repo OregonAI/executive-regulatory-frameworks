@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -59,13 +59,31 @@ ORS 97.935 — Registration of master trustees; annual reports; rules; annual au
 
 ## Full text
 
-97.935 Registration of master trustees; annual reports; rules; annual audits; fees.
+97.935 Registration of master trustees; annual reports; rules; annual audits; fees. (1) An entity may not operate as a master trustee unless the entity is registered with the Director of the Department of Consumer and Business Services. The director shall:
 
-(1) An entity may not operate as a master trustee unless the entity is registered with the Director of the Department of Consumer and Business Services. The director shall: (a) Establish procedures for registering master trustees under this section. (b) Establish standards for master trustees. (c) Set registration and renewal fees. (d) Establish standards for rules of conduct of master trustees. (2)(a) A master trustee shall file an annual report with the director on forms prescribed by the director by rule. The annual report must contain any information reasonably considered necessary by the director, including but not limited to: (A) A disclosure of changes in trust deposits; and (B) A list of all certified providers for which the master trustee holds funds and the total amount of funds held for each certified provider. (b) The director may take appropriate action under ORS 97.948 and 97.949 if a master trustee fails to file the annual report or the report contains any material discrepancy. (c) The director may relieve a master trustee of the duty to file the annual report upon a determination that the master trustee has performed all obligations under the trust agreement with each certified provider, or that the master trustee’s obligations have been lawfully assumed by another master trustee or have been discharged or canceled.
+(a) Establish procedures for registering master trustees under this section.
+
+(b) Establish standards for master trustees.
+
+(c) Set registration and renewal fees.
+
+(d) Establish standards for rules of conduct of master trustees.
+
+(2)(a) A master trustee shall file an annual report with the director on forms prescribed by the director by rule. The annual report must contain any information reasonably considered necessary by the director, including but not limited to:
+
+(A) A disclosure of changes in trust deposits; and
+
+(B) A list of all certified providers for which the master trustee holds funds and the total amount of funds held for each certified provider.
+
+(b) The director may take appropriate action under ORS 97.948 and 97.949 if a master trustee fails to file the annual report or the report contains any material discrepancy.
+
+(c) The director may relieve a master trustee of the duty to file the annual report upon a determination that the master trustee has performed all obligations under the trust agreement with each certified provider, or that the master trustee’s obligations have been lawfully assumed by another master trustee or have been discharged or canceled.
 
 (3) The director may conduct an annual audit of a master trustee. The director shall prescribe the form of audits under this section by rule.
 
-(4) A master trustee who is audited under this section shall pay all expenses and costs incurred by the director in conducting the audit. [2001 c.796 §2; 2003 c.362 §4; 2007 c.661 §16; 2012 c.7 §5] Note: See note under 97.923. 
+(4) A master trustee who is audited under this section shall pay all expenses and costs incurred by the director in conducting the audit. [2001 c.796 §2; 2003 c.362 §4; 2007 c.661 §16; 2012 c.7 §5]
+
+Note: See note under 97.923.
 
 ## Provenance & change history
 

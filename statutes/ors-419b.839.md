@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,23 +48,27 @@ ORS 419B.839 — Required and discretionary summons. Chapter 419B (Chapter 419B)
 
 ## Full text
 
-419B.839 Required and discretionary summons.
+419B.839 Required and discretionary summons. (1) Summons in proceedings to establish jurisdiction under ORS 419B.100 must be served on:
 
-(1) Summons in proceedings to establish jurisdiction under ORS 419B.100 must be served on: (a) The parents of the child without regard to who has legal or physical custody of the child; (b) The legal guardian of the child; (c) An alleged genetic parent of the child who satisfies the criteria set out in ORS 419B.875 (1)(a)(C), except as provided in subsection
+(a) The parents of the child without regard to who has legal or physical custody of the child;
 
-(4) of this section; (d) An alleged genetic parent of the child if notice of the initiation of parentage proceedings was on file with the Center for Health Statistics of the Oregon Health Authority prior to the initiation of the juvenile court proceedings, except as provided in subsection
+(b) The legal guardian of the child;
 
-(4) of this section; (e) The person who has physical custody of the child, if the child is not in the physical custody of a parent; and (f) The child, if the child is 12 years of age or older.
+(c) An alleged genetic parent of the child who satisfies the criteria set out in ORS 419B.875 (1)(a)(C), except as provided in subsection (4) of this section;
+
+(d) An alleged genetic parent of the child if notice of the initiation of parentage proceedings was on file with the Center for Health Statistics of the Oregon Health Authority prior to the initiation of the juvenile court proceedings, except as provided in subsection (4) of this section;
+
+(e) The person who has physical custody of the child, if the child is not in the physical custody of a parent; and
+
+(f) The child, if the child is 12 years of age or older.
 
 (2) If it appears to the court that the welfare of the child or of the public requires that the child immediately be taken into custody, the court may indorse an order on the summons directing the officer serving it to take the child into custody.
 
 (3) Summons may be issued requiring the appearance of any person whose presence the court deems necessary.
 
-(4) Summons under subsection
+(4) Summons under subsection (1) of this section is not required to be given to an alleged genetic parent whom a court of competent jurisdiction has found not to be the child’s legal parent or who has filed a petition for adjudication of parentage that was dismissed if no appeal from the judgment or order is pending.
 
-(1) of this section is not required to be given to an alleged genetic parent whom a court of competent jurisdiction has found not to be the child’s legal parent or who has filed a petition for adjudication of parentage that was dismissed if no appeal from the judgment or order is pending.
-
-(5) If a guardian ad litem has been appointed for a parent under ORS 419B.231, a copy of a summons served on the parent under this section must be provided to the guardian ad litem. [2001 c.622 §13; 2003 c.205 §9; 2005 c.160 §3; 2005 c.450 §6; 2009 c.595 §365; 2017 c.651 §43; 2025 c.592 §144] 
+(5) If a guardian ad litem has been appointed for a parent under ORS 419B.231, a copy of a summons served on the parent under this section must be provided to the guardian ad litem. [2001 c.622 §13; 2003 c.205 §9; 2005 c.160 §3; 2005 c.450 §6; 2009 c.595 §365; 2017 c.651 §43; 2025 c.592 §144]
 
 ## Provenance & change history
 

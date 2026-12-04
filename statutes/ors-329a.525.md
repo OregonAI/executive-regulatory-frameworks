@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -55,13 +55,21 @@ ORS 329A.525 — Standards and processes for international early childhood profe
 
 ## Full text
 
-329A.525 Standards and processes for international early childhood professionals; rules.
-
-(1) As used in this section, “international early childhood professional” is an individual who has received professional training in early learning and care, or a college or university degree related to early learning and care, outside of the United States.
+329A.525 Standards and processes for international early childhood professionals; rules. (1) As used in this section, “international early childhood professional” is an individual who has received professional training in early learning and care, or a college or university degree related to early learning and care, outside of the United States.
 
 (2) The Department of Early Learning and Care shall adopt standards and processes to reduce barriers that impede an international early childhood professional from entering the early learning workforce in Oregon.
 
-(3) At a minimum, the standards and processes must: (a) Simplify and eliminate administrative inefficiencies that exist within the early learning system in Oregon; (b) Identify a method to determine minimum qualifications for an international early childhood professional to participate in the early learning workforce in Oregon; and (c) Establish minimum qualifications for an international early childhood professional to participate in the early learning workforce in Oregon, including requirements related to professional training and academic credentials. [2023 c.308 §1] Note: 329A.525 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 329A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. EARLY CHILDHOOD SUSPENSION AND EXPULSION PREVENTION 
+(3) At a minimum, the standards and processes must:
+
+(a) Simplify and eliminate administrative inefficiencies that exist within the early learning system in Oregon;
+
+(b) Identify a method to determine minimum qualifications for an international early childhood professional to participate in the early learning workforce in Oregon; and
+
+(c) Establish minimum qualifications for an international early childhood professional to participate in the early learning workforce in Oregon, including requirements related to professional training and academic credentials. [2023 c.308 §1]
+
+Note: 329A.525 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 329A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
+
+EARLY CHILDHOOD SUSPENSION AND EXPULSION PREVENTION
 
 ## Provenance & change history
 

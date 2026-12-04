@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,15 @@ ORS 72.3120 — Warranty of title and against infringement; buyer’s obligation
 
 ## Full text
 
-72.3120 Warranty of title and against infringement; buyer’s obligation against infringement.
+72.3120 Warranty of title and against infringement; buyer’s obligation against infringement. (1) Subject to subsection (2) of this section there is in a contract for sale a warranty by the seller that:
 
-(1) Subject to subsection
+(a) The title conveyed shall be good, and its transfer rightful; and
 
-(2) of this section there is in a contract for sale a warranty by the seller that: (a) The title conveyed shall be good, and its transfer rightful; and (b) The goods shall be delivered free from any security interest or other lien or encumbrance of which the buyer at the time of contracting has no knowledge.
+(b) The goods shall be delivered free from any security interest or other lien or encumbrance of which the buyer at the time of contracting has no knowledge.
 
-(2) A warranty under subsection
+(2) A warranty under subsection (1) of this section will be excluded or modified only by specific language or by circumstances which give the buyer reason to know that the person selling does not claim title or that the person is purporting to sell only such right or title as the person or a third person may have.
 
-(1) of this section will be excluded or modified only by specific language or by circumstances which give the buyer reason to know that the person selling does not claim title or that the person is purporting to sell only such right or title as the person or a third person may have.
-
-(3) Unless otherwise agreed a seller who is a merchant regularly dealing in goods of the kind warrants that the goods shall be delivered free of the rightful claim of any third person by way of infringement or the like, but a buyer who furnishes specifications to the seller must hold the seller harmless against any such claim which arises out of compliance with the specifications. [1961 c.726 §72.3120] 
+(3) Unless otherwise agreed a seller who is a merchant regularly dealing in goods of the kind warrants that the goods shall be delivered free of the rightful claim of any third person by way of infringement or the like, but a buyer who furnishes specifications to the seller must hold the seller harmless against any such claim which arises out of compliance with the specifications. [1961 c.726 §72.3120]
 
 ## Provenance & change history
 

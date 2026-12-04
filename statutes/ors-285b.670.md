@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,33 @@ ORS 285B.670 — Annual report to legislature by Oregon Business Development Dep
 
 ## Full text
 
-285B.670 Annual report to legislature by Oregon Business Development Department.
+285B.670 Annual report to legislature by Oregon Business Development Department. (1) Not later than September 15 of each year, the Oregon Business Development Department shall provide a brief report, in the manner required under ORS 192.245, to the interim committees of the Legislative Assembly related to economic development, that describes the activities that Oregon’s Economic Development Districts engaged in for the previous 12-month period under ORS 285B.651 to 285B.676 and the results of those activities.
 
-(1) Not later than September 15 of each year, the Oregon Business Development Department shall provide a brief report, in the manner required under ORS 192.245, to the interim committees of the Legislative Assembly related to economic development, that describes the activities that Oregon’s Economic Development Districts engaged in for the previous 12-month period under ORS 285B.651 to 285B.676 and the results of those activities.
+(2) At a minimum, the report required under this section shall identify:
 
-(2) At a minimum, the report required under this section shall identify: (a) The rural jurisdictions that requested assistance funded by the district association; (b) The rural jurisdictions that received such assistance; (c) The populations served by the rural jurisdictions that requested assistance funded by the district association; (d) The populations served by the rural jurisdictions that received such assistance; (e) The number of funding opportunities, and the dollar amount of private and public funds, separately stated, that the rural jurisdictions applied for with assistance funded by the district association; (f) The number of funding opportunities from which the rural jurisdictions received funding with such assistance, and the dollar amount of private and public funding so received, separately stated; (g) The multiplier effects of grants and other forms of funding received by the rural jurisdictions with assistance funded by the district association; (h) The expected effect of grants and other forms of funding received by the rural jurisdictions with assistance funded by the district association on the timing of the commencement and completion of projects; (i) The number of jobs created by rural jurisdictions that received assistance under ORS 285B.651 to 285B.676; (j) The return on investment of moneys distributed to member districts under ORS 285B.655; and (k) Any other information the department considers important to include in the report. [2021 c.614 §5] Note: See note under 285B.651. 
+(a) The rural jurisdictions that requested assistance funded by the district association;
+
+(b) The rural jurisdictions that received such assistance;
+
+(c) The populations served by the rural jurisdictions that requested assistance funded by the district association;
+
+(d) The populations served by the rural jurisdictions that received such assistance;
+
+(e) The number of funding opportunities, and the dollar amount of private and public funds, separately stated, that the rural jurisdictions applied for with assistance funded by the district association;
+
+(f) The number of funding opportunities from which the rural jurisdictions received funding with such assistance, and the dollar amount of private and public funding so received, separately stated;
+
+(g) The multiplier effects of grants and other forms of funding received by the rural jurisdictions with assistance funded by the district association;
+
+(h) The expected effect of grants and other forms of funding received by the rural jurisdictions with assistance funded by the district association on the timing of the commencement and completion of projects;
+
+(i) The number of jobs created by rural jurisdictions that received assistance under ORS 285B.651 to 285B.676;
+
+(j) The return on investment of moneys distributed to member districts under ORS 285B.655; and
+
+(k) Any other information the department considers important to include in the report. [2021 c.614 §5]
+
+Note: See note under 285B.651.
 
 ## Provenance & change history
 

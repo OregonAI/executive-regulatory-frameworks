@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 1.196 — Agreement for reciprocal offsets. Chapter 1 (Courts and Judicial O
 
 (1) Federal tax refunds of debtors, to be offset against liquidated and delinquent accounts of those debtors resulting from unpaid financial obligations imposed by state courts; and
 
-(2) Overpayments to state courts, to be offset against federal tax obligations. [2009 c.791 §2] 
+(2) Overpayments to state courts, to be offset against federal tax obligations. [2009 c.791 §2]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 98.991 — Penalties relating to unclaimed property. Chapter 98 (Lost, Uncla
 
 ## Full text
 
-98.991 Penalties relating to unclaimed property.
+98.991 Penalties relating to unclaimed property. (1) Any person who willfully fails to render any report or perform other duties required under this Act is guilty of a misdemeanor.
 
-(1) Any person who willfully fails to render any report or perform other duties required under this Act is guilty of a misdemeanor.
+(2) Any person who willfully refuses to pay or deliver unclaimed property to the State Treasurer as required under this Act is guilty of a misdemeanor. [1957 c.670 §36; 1993 c.694 §22; 2019 c.678 §29]
 
-(2) Any person who willfully refuses to pay or deliver unclaimed property to the State Treasurer as required under this Act is guilty of a misdemeanor. [1957 c.670 §36; 1993 c.694 §22; 2019 c.678 §29] Note: See note under 98.432. 
+Note: See note under 98.432.
 
 ## Provenance & change history
 

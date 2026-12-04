@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 59.760 — Reporting false sale of securities with intent to deceive. Chapte
 
 ## Full text
 
-59.760 Reporting false sale of securities with intent to deceive. No person shall, with intent to deceive, report or publish, or cause to be reported or published as a purchase or sale of stocks or bonds, any transaction whereby no actual change of ownership or interest is effected. 
+59.760 Reporting false sale of securities with intent to deceive. No person shall, with intent to deceive, report or publish, or cause to be reported or published as a purchase or sale of stocks or bonds, any transaction whereby no actual change of ownership or interest is effected.
 
 ## Provenance & change history
 

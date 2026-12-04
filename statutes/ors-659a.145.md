@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -64,11 +64,29 @@ ORS 659A.145 — Discrimination against individual with disability in real prope
 
 ## Full text
 
-659A.145 Discrimination against individual with disability in real property transactions prohibited; advertising discriminatory preference prohibited; allowance for reasonable modification; assisting discriminatory practices prohibited.
+659A.145 Discrimination against individual with disability in real property transactions prohibited; advertising discriminatory preference prohibited; allowance for reasonable modification; assisting discriminatory practices prohibited. (1) As used in this section:
 
-(1) As used in this section: (a) “Dwelling” has the meaning given that term in ORS 659A.421. (b) “Purchaser” has the meaning given that term in ORS 659A.421.
+(a) “Dwelling” has the meaning given that term in ORS 659A.421.
 
-(2) A person may not discriminate because of a disability of a purchaser, a disability of an individual residing in or intending to reside in a dwelling after it is sold, rented or made available or a disability of any individual associated with a purchaser by doing any of the following: (a) Refusing to sell, lease, rent or otherwise make available any real property to a purchaser. (b) Expelling a purchaser. (c) Making any distinction or restriction against a purchaser in the price, terms, conditions or privileges relating to the sale, rental, lease or occupancy of real property or the furnishing of any facilities or services in connection with the real property. (d) Attempting to discourage the sale, rental or lease of any real property. (e) Representing that a dwelling is not available for inspection, sale, rental or lease when the dwelling is in fact available for inspection, sale, rental or lease. (f) Refusing to permit, at the expense of the individual with a disability, reasonable modifications of existing premises occupied or to be occupied by the individual if the modifications may be necessary to afford the individual full enjoyment of the premises. However, in the case of a rental, the landlord may, when it is reasonable to do so, condition permission for a reasonable modification on the renter agreeing to restore the interior of the premises to the condition that existed before the modification, reasonable wear and tear excepted. (g) Refusing to make reasonable accommodations in rules, policies, practices or services when the accommodations may be necessary to afford the individual with a disability equal opportunity to use and enjoy a dwelling. (h) Failing to design and construct a covered multifamily dwelling as required by the Fair Housing Act (42 U.S.C. 3601 et seq.).
+(b) “Purchaser” has the meaning given that term in ORS 659A.421.
+
+(2) A person may not discriminate because of a disability of a purchaser, a disability of an individual residing in or intending to reside in a dwelling after it is sold, rented or made available or a disability of any individual associated with a purchaser by doing any of the following:
+
+(a) Refusing to sell, lease, rent or otherwise make available any real property to a purchaser.
+
+(b) Expelling a purchaser.
+
+(c) Making any distinction or restriction against a purchaser in the price, terms, conditions or privileges relating to the sale, rental, lease or occupancy of real property or the furnishing of any facilities or services in connection with the real property.
+
+(d) Attempting to discourage the sale, rental or lease of any real property.
+
+(e) Representing that a dwelling is not available for inspection, sale, rental or lease when the dwelling is in fact available for inspection, sale, rental or lease.
+
+(f) Refusing to permit, at the expense of the individual with a disability, reasonable modifications of existing premises occupied or to be occupied by the individual if the modifications may be necessary to afford the individual full enjoyment of the premises. However, in the case of a rental, the landlord may, when it is reasonable to do so, condition permission for a reasonable modification on the renter agreeing to restore the interior of the premises to the condition that existed before the modification, reasonable wear and tear excepted.
+
+(g) Refusing to make reasonable accommodations in rules, policies, practices or services when the accommodations may be necessary to afford the individual with a disability equal opportunity to use and enjoy a dwelling.
+
+(h) Failing to design and construct a covered multifamily dwelling as required by the Fair Housing Act (42 U.S.C. 3601 et seq.).
 
 (3) A person may not publish, circulate, issue or display or cause to be published, circulated, issued or displayed any communication, notice, advertisement, or sign of any kind relating to the sale, rental or leasing of real property that indicates any preference, limitation, specification or discrimination against an individual on the basis of disability.
 

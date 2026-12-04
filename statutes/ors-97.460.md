@@ -23,7 +23,7 @@ enacted: 1965
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,15 @@ ORS 97.460 — Requirements for establishment of cemetery or burial park. Chapte
 
 ## Full text
 
-97.460 Requirements for establishment of cemetery or burial park.
+97.460 Requirements for establishment of cemetery or burial park. (1) A person may not lay out, open up or use any property for cemetery or burial park purposes unless the person:
 
-(1) A person may not lay out, open up or use any property for cemetery or burial park purposes unless the person: (a) Is the owner of the property; (b) Has the written consent of the planning commission of the county or city having jurisdiction under ORS 92.042 or, if there is no such commission in such county or city, the governing body of such county or city; (c) Agrees to maintain records of the disposition of human remains on the property as required by the planning commission or governing body of the county or city having jurisdiction under ORS 92.042; and (d) Agrees to disclose the disposition of human remains upon sale of the property. Failure to disclose the disposition of human remains does not invalidate the sale of the property.
+(a) Is the owner of the property;
+
+(b) Has the written consent of the planning commission of the county or city having jurisdiction under ORS 92.042 or, if there is no such commission in such county or city, the governing body of such county or city;
+
+(c) Agrees to maintain records of the disposition of human remains on the property as required by the planning commission or governing body of the county or city having jurisdiction under ORS 92.042; and
+
+(d) Agrees to disclose the disposition of human remains upon sale of the property. Failure to disclose the disposition of human remains does not invalidate the sale of the property.
 
 (2) A planning commission of a county or city or, if there is no planning commission in a county or city, the governing body of the county or city, shall provide to the State Mortuary and Cemetery Board a list of the requirements for laying out, opening up or using property in the county or city for cemetery or burial park purposes. [Formerly 64.060; 1965 c.396 §3; 2009 c.709 §9]
 

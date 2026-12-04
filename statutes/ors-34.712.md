@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.712 — Summary affirmation of judgment on appeal. Chapter 34 (Writs), 20
 
 ## Full text
 
-34.712 Summary affirmation of judgment on appeal. In reviewing the judgment of any court under ORS 34.310 to 34.730, the Court of Appeals, on its own motion or on the motion of the defendant, may summarily affirm, without oral argument, the judgment after submission of the appellant’s brief and without submission of the defendant’s brief if the court finds that no substantial question of law is presented by the appeal. Notwithstanding ORS 2.570, the Chief Judge of the Court of Appeals may deny or, if the plaintiff does not oppose the motion, grant a defendant’s motion for summary affirmation. A dismissal of appeal under this section constitutes a decision upon the merits of the appeal. [1995 c.294 §3; 1999 c.114 §7] 
+34.712 Summary affirmation of judgment on appeal. In reviewing the judgment of any court under ORS 34.310 to 34.730, the Court of Appeals, on its own motion or on the motion of the defendant, may summarily affirm, without oral argument, the judgment after submission of the appellant’s brief and without submission of the defendant’s brief if the court finds that no substantial question of law is presented by the appeal. Notwithstanding ORS 2.570, the Chief Judge of the Court of Appeals may deny or, if the plaintiff does not oppose the motion, grant a defendant’s motion for summary affirmation. A dismissal of appeal under this section constitutes a decision upon the merits of the appeal. [1995 c.294 §3; 1999 c.114 §7]
 
 ## Provenance & change history
 

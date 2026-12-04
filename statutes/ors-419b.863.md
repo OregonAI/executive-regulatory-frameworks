@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 419B.863 — Pleadings; captions. Chapter 419B (Chapter 419B), 2025 Edition.
 
 ## Full text
 
-419B.863 Pleadings; captions.
+419B.863 Pleadings; captions. (1) Every petition, answer, motion or other paper must contain a caption setting forth the name of the court, the title of the action and the register number of the case.
 
-(1) Every petition, answer, motion or other paper must contain a caption setting forth the name of the court, the title of the action and the register number of the case.
-
-(2) When a party does not know the name of another party and alleges that lack of knowledge in a petition, answer, motion or other paper, the other party may be designated by any name. When the other party’s true name is discovered, the process and all petitions, answers, motions, other papers and proceedings in the case may be amended by substituting the true name. [2001 c.622 §19] 
+(2) When a party does not know the name of another party and alleges that lack of knowledge in a petition, answer, motion or other paper, the other party may be designated by any name. When the other party’s true name is discovered, the process and all petitions, answers, motions, other papers and proceedings in the case may be amended by substituting the true name. [2001 c.622 §19]
 
 ## Provenance & change history
 

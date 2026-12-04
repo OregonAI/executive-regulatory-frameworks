@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 77.2010 — Person that may issue a warehouse receipt; storage under bond. C
 
 ## Full text
 
-77.2010 Person that may issue a warehouse receipt; storage under bond.
+77.2010 Person that may issue a warehouse receipt; storage under bond. (1) A warehouse receipt may be issued by any warehouse.
 
-(1) A warehouse receipt may be issued by any warehouse.
-
-(2) If goods, including distilled spirits and agricultural commodities, are stored under a statute requiring a bond against withdrawal or a license for the issuance of receipts in the nature of warehouse receipts, a receipt issued for the goods is deemed to be a warehouse receipt even if issued by a person that is the owner of the goods and is not a warehouse. [1961 c.726 §77.2010; 2009 c.181 §55] 
+(2) If goods, including distilled spirits and agricultural commodities, are stored under a statute requiring a bond against withdrawal or a license for the issuance of receipts in the nature of warehouse receipts, a receipt issued for the goods is deemed to be a warehouse receipt even if issued by a person that is the owner of the goods and is not a warehouse. [1961 c.726 §77.2010; 2009 c.181 §55]
 
 ## Provenance & change history
 

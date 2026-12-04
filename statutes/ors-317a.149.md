@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -57,7 +57,7 @@ ORS 317A.149 — Applicability of other provisions of tax law. Chapter 317A (Cha
 
 (1) The provisions of ORS chapters 305 and 314 as to the audit and examination of returns, periods of limitation, determination of and notices of deficiencies, assessments, collections, liens, delinquencies, claims for refund and refunds, conferences, appeals to the Oregon Tax Court, stays of collection pending appeal, confidentiality of returns and the penalties relative thereto, and the procedures relating thereto, apply to the determinations of taxes, penalties and interest under ORS 317A.100 to 317A.158.
 
-(2) Any term that is not defined in ORS 317A.100 shall have the meaning given that term for the purposes of ORS chapter 305, 314, 316 or 317. [2019 c.122 §74] 
+(2) Any term that is not defined in ORS 317A.100 shall have the meaning given that term for the purposes of ORS chapter 305, 314, 316 or 317. [2019 c.122 §74]
 
 ## Provenance & change history
 

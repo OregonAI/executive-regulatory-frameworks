@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 708A.450 — Certified checks. Chapter 708A (Chapter 708A), 2025 Edition.
 
 ## Full text
 
-708A.450 Certified checks.
+708A.450 Certified checks. (1) An Oregon commercial bank shall certify a check only if the amount of the check actually stands to the credit of the drawer in collected funds on the books of the Oregon commercial bank.
 
-(1) An Oregon commercial bank shall certify a check only if the amount of the check actually stands to the credit of the drawer in collected funds on the books of the Oregon commercial bank.
-
-(2) The amount of any certified check shall be immediately charged to the drawer’s account. [1997 c.631 §171] 
+(2) The amount of any certified check shall be immediately charged to the drawer’s account. [1997 c.631 §171]
 
 ## Provenance & change history
 

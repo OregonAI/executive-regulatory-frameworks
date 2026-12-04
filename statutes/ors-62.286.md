@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,15 @@ ORS 62.286 — Loans to or guarantees for directors. Chapter 62 (Cooperatives), 
 
 ## Full text
 
-62.286 Loans to or guarantees for directors.
+62.286 Loans to or guarantees for directors. (1) Except as provided by subsection (3) of this section, a cooperative may not lend money to or guarantee the obligation of a director of the cooperative unless:
 
-(1) Except as provided by subsection
+(a) The particular loan or guarantee is approved by a majority of the votes of all the members excluding the votes of any member who is a benefited director; or
 
-(3) of this section, a cooperative may not lend money to or guarantee the obligation of a director of the cooperative unless: (a) The particular loan or guarantee is approved by a majority of the votes of all the members excluding the votes of any member who is a benefited director; or (b) The cooperative’s board of directors determines that the loan or guarantee benefits the cooperative and either approves the specific loan or guarantee or a general plan authorizing the loans and guarantees.
+(b) The cooperative’s board of directors determines that the loan or guarantee benefits the cooperative and either approves the specific loan or guarantee or a general plan authorizing the loans and guarantees.
 
 (2) The fact that a loan or guarantee is made in violation of this section does not affect the borrower’s liability on the loan.
 
-(3) This section does not apply to loans and guarantees authorized by statute regulating any special class of cooperatives. [1995 c.195 §10] 
+(3) This section does not apply to loans and guarantees authorized by statute regulating any special class of cooperatives. [1995 c.195 §10]
 
 ## Provenance & change history
 

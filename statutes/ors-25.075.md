@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 25.075 — Cooperative agreements with Indian tribes or tribal organizations
 
 ## Full text
 
-25.075 Cooperative agreements with Indian tribes or tribal organizations.
+25.075 Cooperative agreements with Indian tribes or tribal organizations. (1) Notwithstanding the provisions of ORS 25.080, the Department of Justice may enter into cooperative agreements with Indian tribes or tribal organizations within the borders of this state, if the Indian tribe or tribal organization demonstrates that the tribe or organization has an established tribal court system or a Court of Indian Offenses with the authority to:
 
-(1) Notwithstanding the provisions of ORS 25.080, the Department of Justice may enter into cooperative agreements with Indian tribes or tribal organizations within the borders of this state, if the Indian tribe or tribal organization demonstrates that the tribe or organization has an established tribal court system or a Court of Indian Offenses with the authority to: (a) Establish parentage; (b) Establish, modify and enforce support orders; and (c) Enter support orders in accordance with child support guidelines established by the tribe or organization.
+(a) Establish parentage;
 
-(2) The agreements must provide for the cooperative delivery of child support services and for the forwarding of all child support collections pursuant to the functions performed by the tribe or organization to the department, or conversely, by the department to the tribe or organization, which shall distribute the child support collections in accordance with the agreement. [1997 c.746 §131; 1999 c.735 §5; 2003 c.73 §19; 2017 c.651 §9; 2025 c.99 §8] Note: 25.075 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 25 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(b) Establish, modify and enforce support orders; and
+
+(c) Enter support orders in accordance with child support guidelines established by the tribe or organization.
+
+(2) The agreements must provide for the cooperative delivery of child support services and for the forwarding of all child support collections pursuant to the functions performed by the tribe or organization to the department, or conversely, by the department to the tribe or organization, which shall distribute the child support collections in accordance with the agreement. [1997 c.746 §131; 1999 c.735 §5; 2003 c.73 §19; 2017 c.651 §9; 2025 c.99 §8]
+
+Note: 25.075 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 25 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,9 +51,7 @@ ORS 279A.225 — Protests and disputes. Chapter 279A (Public Contracting - Gener
 
 ## Full text
 
-279A.225 Protests and disputes.
-
-(1) A protest regarding the procurement process, the contents of solicitation documents or the award or proposed award of an original contract may be directed only to the administering contracting agency. The protest must be in accordance with the provisions of ORS 279B.400 to 279B.425.
+279A.225 Protests and disputes. (1) A protest regarding the procurement process, the contents of solicitation documents or the award or proposed award of an original contract may be directed only to the administering contracting agency. The protest must be in accordance with the provisions of ORS 279B.400 to 279B.425.
 
 (2) A protest regarding the use of a cooperative procurement by a purchasing contracting agency after the execution of an original contract may be directed only to the purchasing contracting agency. The protest must be in accordance with the provisions of ORS 279B.400 to 279B.425 and is limited in scope to the purchasing contracting agency’s authority to enter into a cooperative procurement contract.
 

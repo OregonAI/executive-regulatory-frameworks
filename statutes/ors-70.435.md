@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 70.435 — Notice of administrative inactivation; effect of inactivation on 
 
 ## Full text
 
-70.435 Notice of administrative inactivation; effect of inactivation on authority of registered agent.
-
-(1) If the Secretary of State determines that one or more grounds exist under ORS 70.430 for inactivating a certificate of limited partnership or the registration of a foreign limited partnership, the Secretary of State shall give the limited partnership notice of that determination.
+70.435 Notice of administrative inactivation; effect of inactivation on authority of registered agent. (1) If the Secretary of State determines that one or more grounds exist under ORS 70.430 for inactivating a certificate of limited partnership or the registration of a foreign limited partnership, the Secretary of State shall give the limited partnership notice of that determination.
 
 (2) If the limited partnership, within 45 days after the notice is given, does not correct each ground for inactivation or demonstrate to the satisfaction of the Secretary of State that each ground determined by the Secretary of State does not exist, the Secretary of State shall inactivate the certificate of limited partnership or the registration of a foreign limited partnership.
 
 (3) The administrative inactivation of a certificate of domestic limited partnership does not terminate the authority of its registered agent.
 
-(4) The administrative inactivation of the registration of a foreign limited partnership terminates the authority of the registered agent of the foreign limited partnership. [1993 c.190 §14; 2001 c.315 §38] 
+(4) The administrative inactivation of the registration of a foreign limited partnership terminates the authority of the registered agent of the foreign limited partnership. [1993 c.190 §14; 2001 c.315 §38]
 
 ## Provenance & change history
 

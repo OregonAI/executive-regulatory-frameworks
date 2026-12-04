@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 65.784 — Report to members and other persons of indemnification. Chapter 6
 
 (1) The members with or before the notice of the next meeting of members; and
 
-(2) Any person having the right to designate or appoint the director no later than 90 days after the first indemnification or advance. [1989 c.1010 §169; 1991 c.231 §13] 
+(2) Any person having the right to designate or appoint the director no later than 90 days after the first indemnification or advance. [1989 c.1010 §169; 1991 c.231 §13]
 
 ## Provenance & change history
 

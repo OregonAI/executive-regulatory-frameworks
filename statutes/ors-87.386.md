@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 87.386 — Costs and attorney fees in foreclosure. Chapter 87 (Statutory Lie
 
 ## Full text
 
-87.386 Costs and attorney fees in foreclosure.
+87.386 Costs and attorney fees in foreclosure. (1) In suits to foreclose a lien created by ORS 87.352 to 87.362, the court, upon entering judgment for the lien claimant, shall allow as part of the lien all moneys paid for the filing or recording of the lien as provided in ORS 87.910.
 
-(1) In suits to foreclose a lien created by ORS 87.352 to 87.362, the court, upon entering judgment for the lien claimant, shall allow as part of the lien all moneys paid for the filing or recording of the lien as provided in ORS 87.910.
-
-(2) In suits to foreclose a lien created by ORS 87.352 to 87.362, the court shall allow reasonable attorney fees at trial and on appeal to the prevailing party. [1975 c.648 §50; 1981 c.897 §23; 1981 c.898 §46] 
+(2) In suits to foreclose a lien created by ORS 87.352 to 87.362, the court shall allow reasonable attorney fees at trial and on appeal to the prevailing party. [1975 c.648 §50; 1981 c.897 §23; 1981 c.898 §46]
 
 ## Provenance & change history
 

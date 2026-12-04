@@ -23,7 +23,7 @@ enacted: 1959
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.370 — Service of summons on Attorney General; content. Chapter 30 (Acti
 
 ## Full text
 
-30.370 Service of summons on Attorney General; content. In any suit, action or proceeding commenced under the provisions of ORS 30.360 to which the state is made a party, service of summons upon the state shall be made upon the Attorney General. In addition to other required content, any summons served pursuant to this section shall state the state agency involved in the suit, action or proceeding. [Amended by 1959 c.586 §2; 1979 c.284 §65] 
+30.370 Service of summons on Attorney General; content. In any suit, action or proceeding commenced under the provisions of ORS 30.360 to which the state is made a party, service of summons upon the state shall be made upon the Attorney General. In addition to other required content, any summons served pursuant to this section shall state the state agency involved in the suit, action or proceeding. [Amended by 1959 c.586 §2; 1979 c.284 §65]
 
 ## Provenance & change history
 

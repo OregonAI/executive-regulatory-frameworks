@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 72.3080 — Absence of specified place for delivery. Chapter 72 (Sales), 202
 
 (2) In a contract for sale of identified goods which to the knowledge of the parties at the time of contracting are in some other place, that place is the place for their delivery; and
 
-(3) Documents of title may be delivered through customary banking channels. [1961 c.726 §72.3080] 
+(3) Documents of title may be delivered through customary banking channels. [1961 c.726 §72.3080]
 
 ## Provenance & change history
 

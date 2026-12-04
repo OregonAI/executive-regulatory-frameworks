@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 94.848 — How managing entity of developer terminated. Chapter 94 (Real Pro
 
 (3) A regular accounting at least annually by the developer to the association, trust or owners as to all matters affecting the timeshare property; and
 
-(4) Immediate termination of the developer as managing entity by the association, trust or owners and assumption of management functions by an association or trust in the case of abandonment or substantial breakdown of management services for the timeshare plan. [1983 c.530 §10] 
+(4) Immediate termination of the developer as managing entity by the association, trust or owners and assumption of management functions by an association or trust in the case of abandonment or substantial breakdown of management services for the timeshare plan. [1983 c.530 §10]
 
 ## Provenance & change history
 

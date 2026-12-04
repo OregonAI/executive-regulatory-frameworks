@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,11 +54,19 @@ ORS 646A.829 — Written disclosure requirements. Chapter 646A (Chapter 646A), 2
 
 (2) That issuance of portable electronics insurance coverage is not required for the customer to purchase or lease portable electronics;
 
-(3) The material terms of coverage, including but not limited to: (a) The identity of and contact information for the insurer or the supervising entity that issued the insurance policy to the vendor policyholder; (b) The amount of any applicable deductible and how the deductible is required to be paid when a claim is made; (c) The benefits of coverage; and (d) Whether the covered portable electronics will be repaired or replaced with a similar make and model, with a new or reconditioned device, accessory or part, or with a device, accessory or part from other than the original manufacturer;
+(3) The material terms of coverage, including but not limited to:
+
+(a) The identity of and contact information for the insurer or the supervising entity that issued the insurance policy to the vendor policyholder;
+
+(b) The amount of any applicable deductible and how the deductible is required to be paid when a claim is made;
+
+(c) The benefits of coverage; and
+
+(d) Whether the covered portable electronics will be repaired or replaced with a similar make and model, with a new or reconditioned device, accessory or part, or with a device, accessory or part from other than the original manufacturer;
 
 (4) The process and requirements for returning portable electronics, and any fees that will apply in the event the enrolled customer does not comply with the process and requirements; and
 
-(5) That the enrolled customer may cancel the portable electronics insurance coverage at any time and that the person paying the premium shall receive a refund of the unused portion of any amount that has been paid for coverage. A reasonable administrative fee may be charged in an amount not to exceed 10 percent of the refund due. [Formerly 646A.582] 
+(5) That the enrolled customer may cancel the portable electronics insurance coverage at any time and that the person paying the premium shall receive a refund of the unused portion of any amount that has been paid for coverage. A reasonable administrative fee may be charged in an amount not to exceed 10 percent of the refund due. [Formerly 646A.582]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,7 +60,7 @@ ORS 5.125 — County court fees. Chapter 5 (County Courts (Judicial Functions)),
 
 (5) Preparing clerk’s certificate of satisfaction of judgment, $3.75.
 
-(6) For any service not enumerated in this section, the fees provided or established under ORS 205.320. [Formerly 21.375; 2003 c.576 §166; 2025 c.256 §11] _______________ CHAPTER 6 [Reserved for expansion]
+(6) For any service not enumerated in this section, the fees provided or established under ORS 205.320. [Formerly 21.375; 2003 c.576 §166; 2025 c.256 §11]
 
 ## Provenance & change history
 

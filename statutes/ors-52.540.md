@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 52.540 — Payment of disbursements for change of venue; subpoenaed witnesse
 
 ## Full text
 
-52.540 Payment of disbursements for change of venue; subpoenaed witnesses.
+52.540 Payment of disbursements for change of venue; subpoenaed witnesses. (1) The disbursements of the change of venue shall be paid by the party applying therefor, and not taxed as a part of the costs in the case.
 
-(1) The disbursements of the change of venue shall be paid by the party applying therefor, and not taxed as a part of the costs in the case.
-
-(2) It shall not be necessary to issue new subpoenas to witnesses, but the witnesses shall appear before the justice before whom the cause has been transferred without the issue of any other notice than the allowance of the motion for the change of venue. 
+(2) It shall not be necessary to issue new subpoenas to witnesses, but the witnesses shall appear before the justice before whom the cause has been transferred without the issue of any other notice than the allowance of the motion for the change of venue.
 
 ## Provenance & change history
 

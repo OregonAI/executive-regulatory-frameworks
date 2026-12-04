@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 21.690 — Waived fees; recovery. Chapter 21 (State Court Fees), 2025 Editio
 
 ## Full text
 
-21.690 Waived fees; recovery.
+21.690 Waived fees; recovery. (1) If the fees and court costs of a person have been waived under ORS 21.680 to 21.698 and the person prevails in the action or proceeding for which fees and court costs were waived, the court may include in the judgment a money award, payable by any party who is liable to the person receiving the waiver for costs and disbursements in the action or proceeding, in an amount equal to the waived fees and court costs. The money award shall be in favor of the state in courts other than justice courts and county courts. In justice courts and county courts, the money award shall be in favor of the county in which the justice court or county court is located. The judgment debtor must pay the money award amount to the court administrator.
 
-(1) If the fees and court costs of a person have been waived under ORS 21.680 to 21.698 and the person prevails in the action or proceeding for which fees and court costs were waived, the court may include in the judgment a money award, payable by any party who is liable to the person receiving the waiver for costs and disbursements in the action or proceeding, in an amount equal to the waived fees and court costs. The money award shall be in favor of the state in courts other than justice courts and county courts. In justice courts and county courts, the money award shall be in favor of the county in which the justice court or county court is located. The judgment debtor must pay the money award amount to the court administrator.
-
-(2) The state is liable for the payment of fees and court costs waived by a court only if a money award as described in subsection
-
-(1) of this section is entered against the state. [2007 c.493 §4] 
+(2) The state is liable for the payment of fees and court costs waived by a court only if a money award as described in subsection (1) of this section is entered against the state. [2007 c.493 §4]
 
 ## Provenance & change history
 

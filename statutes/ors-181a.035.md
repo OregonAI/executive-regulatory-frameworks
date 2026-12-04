@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 181A.035 — Appointment of Deputy Superintendent of State Police. Chapter 1
 
 ## Full text
 
-181A.035 Appointment of Deputy Superintendent of State Police.
+181A.035 Appointment of Deputy Superintendent of State Police. (1) The Superintendent of State Police may, with the approval of the Governor as to person and salary, appoint a Deputy Superintendent of State Police.
 
-(1) The Superintendent of State Police may, with the approval of the Governor as to person and salary, appoint a Deputy Superintendent of State Police.
-
-(2) The deputy superintendent must have served as a captain or in higher rank in the Oregon State Police not less than one year prior to appointment as deputy superintendent. [Formerly 181.220] 
+(2) The deputy superintendent must have served as a captain or in higher rank in the Oregon State Police not less than one year prior to appointment as deputy superintendent. [Formerly 181.220]
 
 ## Provenance & change history
 

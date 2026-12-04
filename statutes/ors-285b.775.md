@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,25 @@ ORS 285B.775 — Annual report by Oregon Business Development Department to legi
 
 ## Full text
 
-285B.775 Annual report by Oregon Business Development Department to legislature.
+285B.775 Annual report by Oregon Business Development Department to legislature. (1) On or before September 15 of each year, the Oregon Business Development Department shall submit, in the manner provided in ORS 192.245, to the interim legislative committees related to economic development, a report containing the following information about the loan program developed and implemented under ORS 285B.764 to 285B.775:
 
-(1) On or before September 15 of each year, the Oregon Business Development Department shall submit, in the manner provided in ORS 192.245, to the interim legislative committees related to economic development, a report containing the following information about the loan program developed and implemented under ORS 285B.764 to 285B.775: (a) The number of loans made; (b) The amounts of the loans made; (c) Demographic information about the eligible businesses that received loans that is voluntarily given to the department; (d) The number of referrals from technical assistance providers under ORS 285B.771; (e) The number of loan applications that were rejected and the reasons for the rejections; (f) Demographic information about the eligible businesses whose applications were rejected that is voluntarily given to the department; and (g) Any other information the department considers significant in evaluating the loan program.
+(a) The number of loans made;
 
-(2) The report may include information from periodic reports provided to the department by technical assistance providers under ORS 285B.771 (4)(b). [2021 c.676 §15] Note: See note under 285B.764. 
+(b) The amounts of the loans made;
+
+(c) Demographic information about the eligible businesses that received loans that is voluntarily given to the department;
+
+(d) The number of referrals from technical assistance providers under ORS 285B.771;
+
+(e) The number of loan applications that were rejected and the reasons for the rejections;
+
+(f) Demographic information about the eligible businesses whose applications were rejected that is voluntarily given to the department; and
+
+(g) Any other information the department considers significant in evaluating the loan program.
+
+(2) The report may include information from periodic reports provided to the department by technical assistance providers under ORS 285B.771 (4)(b). [2021 c.676 §15]
+
+Note: See note under 285B.764.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 646A.402 — Availability of remedy. Chapter 646A (Chapter 646A), 2025 Editi
 
 (2) The consumer reports each nonconformity to the manufacturer, the manufacturer’s agent or the manufacturer’s authorized dealer, for the purpose of repair or correction, during the two-year period following the date of original delivery of the motor vehicle to the consumer or during the period ending on the date on which the mileage on the motor vehicle reaches 24,000 miles, whichever period ends first; and
 
-(3) The manufacturer has received direct written notification from or on behalf of the consumer and has had an opportunity to correct the alleged defect. “Notification” under this subsection includes, but is not limited to, a request by the consumer for an informal dispute settlement procedure under ORS 646A.408. [Formerly 646.325; 2009 c.448 §2] 
+(3) The manufacturer has received direct written notification from or on behalf of the consumer and has had an opportunity to correct the alleged defect. “Notification” under this subsection includes, but is not limited to, a request by the consumer for an informal dispute settlement procedure under ORS 646A.408. [Formerly 646.325; 2009 c.448 §2]
 
 ## Provenance & change history
 

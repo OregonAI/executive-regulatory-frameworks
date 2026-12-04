@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -73,7 +73,7 @@ ORS 420A.105 — Rules. Chapter 420A (Chapter 420A), 2025 Edition.
 
 (1) Procedures by which adjudicated youths may apply for transfers from one level of custody to another; and
 
-(2) Rules applicable to parole of adjudicated youths. [1995 c.422 §15; 2021 c.489 §144] 
+(2) Rules applicable to parole of adjudicated youths. [1995 c.422 §15; 2021 c.489 §144]
 
 ## Provenance & change history
 

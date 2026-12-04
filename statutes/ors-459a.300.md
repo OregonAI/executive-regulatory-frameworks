@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,9 @@ ORS 459A.300 — Legislative findings. Chapter 459A (Chapter 459A), 2025 Edition
 
 (2) The development and availability of a statewide system that conveniently serves both urban and rural areas of Oregon for the collection, transportation and recycling of electronic devices is in the best interest of the state; and
 
-(3) A statewide collection, transportation and recycling system should be financed by the manufacturers of those electronic devices. [2007 c.302 §1] Note: 459A.300 to 459A.365 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 459A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(3) A statewide collection, transportation and recycling system should be financed by the manufacturers of those electronic devices. [2007 c.302 §1]
+
+Note: 459A.300 to 459A.365 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 459A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

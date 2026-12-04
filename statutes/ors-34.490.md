@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.490 — Duty to obey writ. Chapter 34 (Writs), 2025 Edition.
 
 ## Full text
 
-34.490 Duty to obey writ. It is the duty of every sheriff or other officer upon whom a writ of habeas corpus is served, whether such writ is directed to the sheriff or officer or not, upon payment or tender of the fees allowed by law, and the delivery or tender of the undertaking described in ORS 34.440, to obey and return the writ according to the exigency thereof; and it is the duty of every other person upon whom the writ is served, having the custody of the person for whose benefit it is issued, to obey and return it in like manner, without requiring the payment of any fees, unless the payment of such fees has been required by the court or judge allowing such writ. 
+34.490 Duty to obey writ. It is the duty of every sheriff or other officer upon whom a writ of habeas corpus is served, whether such writ is directed to the sheriff or officer or not, upon payment or tender of the fees allowed by law, and the delivery or tender of the undertaking described in ORS 34.440, to obey and return the writ according to the exigency thereof; and it is the duty of every other person upon whom the writ is served, having the custody of the person for whose benefit it is issued, to obey and return it in like manner, without requiring the payment of any fees, unless the payment of such fees has been required by the court or judge allowing such writ.
 
 ## Provenance & change history
 

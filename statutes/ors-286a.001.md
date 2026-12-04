@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,13 +50,25 @@ ORS 286A.001 — Definitions for ORS chapter 286A. Chapter 286A (Chapter 286A), 
 
 286A.001 Definitions for ORS chapter 286A. As used in this chapter:
 
-(1) “Agreement for exchange of interest rates” means a contract, or an option or forward commitment to enter into a contract, for the exchange of interest rates that provides for: (a) Payments based on levels of or changes in interest rates; or (b) Provisions to hedge payment, rate, spread or similar exposure including, but not limited to, an interest rate floor or cap or an option, put or call.
+(1) “Agreement for exchange of interest rates” means a contract, or an option or forward commitment to enter into a contract, for the exchange of interest rates that provides for:
 
-(2) “Bond”: (a) Means a contractual undertaking or instrument of the State of Oregon to repay borrowed moneys. (b) Does not mean a financing agreement, as defined in ORS 283.085, if the principal amount of the agreement is $100,000 or less, or a credit enhancement device.
+(a) Payments based on levels of or changes in interest rates; or
+
+(b) Provisions to hedge payment, rate, spread or similar exposure including, but not limited to, an interest rate floor or cap or an option, put or call.
+
+(2) “Bond”:
+
+(a) Means a contractual undertaking or instrument of the State of Oregon to repay borrowed moneys.
+
+(b) Does not mean a financing agreement, as defined in ORS 283.085, if the principal amount of the agreement is $100,000 or less, or a credit enhancement device.
 
 (3) “Counterparty” means an entity with whom the State of Oregon enters into an agreement for exchange of interest rates.
 
-(4) “Credit enhancement device”: (a) Means a letter of credit, line of credit, standby bond purchase agreement, bond insurance policy, reserve surety bond or other device or facility used to enhance the creditworthiness, liquidity or marketability of bonds or agreements for the exchange of interest rates; and (b) Does not mean a bond.
+(4) “Credit enhancement device”:
+
+(a) Means a letter of credit, line of credit, standby bond purchase agreement, bond insurance policy, reserve surety bond or other device or facility used to enhance the creditworthiness, liquidity or marketability of bonds or agreements for the exchange of interest rates; and
+
+(b) Does not mean a bond.
 
 (5) “Credit enhancement device fee” means a payment required to be made to the provider of a credit enhancement device securing a bond or securing an agreement for the exchange of interest rates.
 
@@ -74,9 +86,25 @@ ORS 286A.001 — Definitions for ORS chapter 286A. Chapter 286A (Chapter 286A), 
 
 (12) “Revenue bond” means a bond of the State of Oregon that is not a general obligation bond.
 
-(13) “State agency”: (a) Includes a statewide elected officer, board, commission, department, division, authority or other entity, without regard to the designation given to the entity, that is within state government, as defined in ORS 174.111; and (b) Does not include: (A) A statewide elected judge; (B) The State Treasurer; (C) A local government, as defined in ORS 174.116; (D) The Oregon Health and Science University; (E) A special government body, as defined in ORS 174.117, except to the extent a special government body must be considered a state agency in order to achieve the purposes of Article XI-K of the Oregon Constitution; or (F) A semi-independent state agency listed in ORS 182.454, 377.835 or 674.305, or any other state agency denominated by statute as a semi-independent state agency.
+(13) “State agency”:
 
-(14) “Termination payment” means the amount payable under an agreement for exchange of interest rates by one party to another party as a result of the termination, in whole or part, of the agreement prior to the expiration of the stated term. [2007 c.783 §2; 2009 c.537 §7] 
+(a) Includes a statewide elected officer, board, commission, department, division, authority or other entity, without regard to the designation given to the entity, that is within state government, as defined in ORS 174.111; and
+
+(b) Does not include:
+
+(A) A statewide elected judge;
+
+(B) The State Treasurer;
+
+(C) A local government, as defined in ORS 174.116;
+
+(D) The Oregon Health and Science University;
+
+(E) A special government body, as defined in ORS 174.117, except to the extent a special government body must be considered a state agency in order to achieve the purposes of Article XI-K of the Oregon Constitution; or
+
+(F) A semi-independent state agency listed in ORS 182.454, 377.835 or 674.305, or any other state agency denominated by statute as a semi-independent state agency.
+
+(14) “Termination payment” means the amount payable under an agreement for exchange of interest rates by one party to another party as a result of the termination, in whole or part, of the agreement prior to the expiration of the stated term. [2007 c.783 §2; 2009 c.537 §7]
 
 ## Provenance & change history
 

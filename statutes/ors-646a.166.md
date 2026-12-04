@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 646A.166 — Refusal to continue or suspension or revocation of registration
 
 (1) The obligor has intentionally engaged in a pattern or practice of failing to comply with any lawful order of the director relating to a prior violation of ORS 646A.158 (3)(c).
 
-(2) The obligor fails to meet or maintain the financial stability requirements set forth in ORS 646A.154. [Formerly 646.279] 
+(2) The obligor fails to meet or maintain the financial stability requirements set forth in ORS 646A.154. [Formerly 646.279]
 
 ## Provenance & change history
 

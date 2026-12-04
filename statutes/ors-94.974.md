@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 94.974 — Written disclosures required; procedures; inspection of records. 
 
 ## Full text
 
-94.974 Written disclosures required; procedures; inspection of records.
+94.974 Written disclosures required; procedures; inspection of records. (1) Except in a transaction exempt under ORS 94.962, any person who sells a membership camping contract shall provide the prospective purchaser with those written disclosures required under ORS 94.959. Disclosures shall be substantially accurate and complete and made to a prospective purchaser before the prospective purchaser signs a membership camping contract or gives any consideration for the purchase of such contract. The person shall take a receipt from the prospective purchaser upon delivery of the disclosures. Each receipt shall be kept on file by the membership camping operator within this state subject to inspection by the Real Estate Commissioner or the commissioner’s authorized representative for a period of three years from the date the receipt is taken.
 
-(1) Except in a transaction exempt under ORS 94.962, any person who sells a membership camping contract shall provide the prospective purchaser with those written disclosures required under ORS 94.959. Disclosures shall be substantially accurate and complete and made to a prospective purchaser before the prospective purchaser signs a membership camping contract or gives any consideration for the purchase of such contract. The person shall take a receipt from the prospective purchaser upon delivery of the disclosures. Each receipt shall be kept on file by the membership camping operator within this state subject to inspection by the Real Estate Commissioner or the commissioner’s authorized representative for a period of three years from the date the receipt is taken.
-
-(2) Records of the sale of membership camping contracts shall be subject to inspection by the commissioner or the commissioner’s authorized representative. Any list identifying campground members obtained by the commissioner or the commissioner’s authorized representative shall be exempt from disclosure, as trade secrets, to any person, public body or state agency, under ORS 192.345. [1985 c.639 §8; 1991 c.377 §10] 
+(2) Records of the sale of membership camping contracts shall be subject to inspection by the commissioner or the commissioner’s authorized representative. Any list identifying campground members obtained by the commissioner or the commissioner’s authorized representative shall be exempt from disclosure, as trade secrets, to any person, public body or state agency, under ORS 192.345. [1985 c.639 §8; 1991 c.377 §10]
 
 ## Provenance & change history
 

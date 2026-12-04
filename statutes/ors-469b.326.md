@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,45 @@ ORS 469B.326 — Application for preliminary certification; eligibility; content
 
 ## Full text
 
-469B.326 Application for preliminary certification; eligibility; contents; fees; certification to remain valid for three years; rules.
+469B.326 Application for preliminary certification; eligibility; contents; fees; certification to remain valid for three years; rules. (1) Prior to the acquisition or performance of a transportation project, a person may apply to the State Department of Energy for preliminary certification for the project under ORS 469B.329 if:
 
-(1) Prior to the acquisition or performance of a transportation project, a person may apply to the State Department of Energy for preliminary certification for the project under ORS 469B.329 if: (a) The project complies with the standards adopted by the Director of the State Department of Energy; and (b) The applicant will be the owner, contract purchaser or lessee of the project at the time of acquisition or performance of the project.
+(a) The project complies with the standards adopted by the Director of the State Department of Energy; and
 
-(2) An application for preliminary certification shall be made in writing on a form prepared by the department and shall contain: (a) A statement that the applicant plans to acquire or perform a project that substantially reduces the consumption of purchased petroleum energy. (b) A detailed description of the project and its operation and information showing that the project will operate as represented in the application and remain in operation for at least five years, unless the director by rule specifies another period of operation. (c) Information on the amount by which consumption of purchased petroleum energy by the applicant will be reduced, and, if applicable, information about the expected level of project performance. (d) The anticipated total project cost. (e) Information on the number and types of jobs, directly connected to the allowance of the credit, that will be: (A) Created by the project; and (B) Sustained throughout the acquisition and performance of the project. (f) Information demonstrating that the project will comply with applicable state and local laws and regulations and obtain required licenses and permits. (g) Any other information the director considers necessary to determine whether the project is in accordance with the provisions of ORS 469B.320 to 469B.347, and any applicable rules or standards adopted by the director.
+(b) The applicant will be the owner, contract purchaser or lessee of the project at the time of acquisition or performance of the project.
+
+(2) An application for preliminary certification shall be made in writing on a form prepared by the department and shall contain:
+
+(a) A statement that the applicant plans to acquire or perform a project that substantially reduces the consumption of purchased petroleum energy.
+
+(b) A detailed description of the project and its operation and information showing that the project will operate as represented in the application and remain in operation for at least five years, unless the director by rule specifies another period of operation.
+
+(c) Information on the amount by which consumption of purchased petroleum energy by the applicant will be reduced, and, if applicable, information about the expected level of project performance.
+
+(d) The anticipated total project cost.
+
+(e) Information on the number and types of jobs, directly connected to the allowance of the credit, that will be:
+
+(A) Created by the project; and
+
+(B) Sustained throughout the acquisition and performance of the project.
+
+(f) Information demonstrating that the project will comply with applicable state and local laws and regulations and obtain required licenses and permits.
+
+(g) Any other information the director considers necessary to determine whether the project is in accordance with the provisions of ORS 469B.320 to 469B.347, and any applicable rules or standards adopted by the director.
 
 (3) An application for preliminary certification shall be accompanied by a fee established under ORS 469B.335. The director may refund all or a portion of the fee if the application for certification is rejected.
 
-(4) The director may allow an applicant to file the application for preliminary certification after the start of acquisition or performance of the project if the director finds that: (a) Filing the application before the start of acquisition or performance is inappropriate because special circumstances render filing earlier unreasonable; and (b) The project would otherwise qualify for certification under ORS 469B.320 to 469B.347.
+(4) The director may allow an applicant to file the application for preliminary certification after the start of acquisition or performance of the project if the director finds that:
 
-(5) A preliminary certification shall remain valid for a period of three calendar years after the date on which the preliminary certification is issued by the director, after which the certification becomes invalid even if: (a) The applicant is awaiting identification of a pass-through partner; or (b) The preliminary certification has been amended. [2011 c.730 §58; 2012 c.45 §8] 
+(a) Filing the application before the start of acquisition or performance is inappropriate because special circumstances render filing earlier unreasonable; and
+
+(b) The project would otherwise qualify for certification under ORS 469B.320 to 469B.347.
+
+(5) A preliminary certification shall remain valid for a period of three calendar years after the date on which the preliminary certification is issued by the director, after which the certification becomes invalid even if:
+
+(a) The applicant is awaiting identification of a pass-through partner; or
+
+(b) The preliminary certification has been amended. [2011 c.730 §58; 2012 c.45 §8]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 73.0109 — Payable to bearer or to order. Chapter 73 (Negotiable Instrument
 
 ## Full text
 
-73.0109 Payable to bearer or to order.
+73.0109 Payable to bearer or to order. (1) A promise or order is payable to bearer if it:
 
-(1) A promise or order is payable to bearer if it: (a) States that it is payable to bearer or to the order of bearer or otherwise indicates that the person in possession of the promise or order is entitled to payment; (b) Does not state a payee; or (c) States that it is payable to or to the order of cash or otherwise indicates that it is not payable to an identified person.
+(a) States that it is payable to bearer or to the order of bearer or otherwise indicates that the person in possession of the promise or order is entitled to payment;
+
+(b) Does not state a payee; or
+
+(c) States that it is payable to or to the order of cash or otherwise indicates that it is not payable to an identified person.
 
 (2) A promise or order that is not payable to bearer is payable to order if it is payable to the order of an identified person or to an identified person or order. A promise order that is payable to order is payable to the identified person.
 
-(3) An instrument payable to bearer may become payable to an identified person if it is specially indorsed pursuant to ORS 73.0205 (1). An instrument payable to an identified person may become payable to bearer if it is indorsed in blank pursuant to ORS 73.0205 (2). [1993 c.545 §12] 
+(3) An instrument payable to bearer may become payable to an identified person if it is specially indorsed pursuant to ORS 73.0205 (1). An instrument payable to an identified person may become payable to bearer if it is indorsed in blank pursuant to ORS 73.0205 (2). [1993 c.545 §12]
 
 ## Provenance & change history
 

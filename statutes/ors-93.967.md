@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,7 +60,9 @@ ORS 93.967 — URPTDA 12. Effect of transfer on death deed during transferor’s
 
 (5) Create a legal or equitable interest in favor of the designated beneficiary; or
 
-(6) Subject the property to claims or process of a secured, unsecured or future creditor of the designated beneficiary. [2011 c.212 §12; 2013 c.688 §9] Note: See note under 93.948. 
+(6) Subject the property to claims or process of a secured, unsecured or future creditor of the designated beneficiary. [2011 c.212 §12; 2013 c.688 §9]
+
+Note: See note under 93.948.
 
 ## Provenance & change history
 

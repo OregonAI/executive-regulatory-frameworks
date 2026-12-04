@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.727 — Service of order of custodianship. Chapter 9 (Oregon State Bar; At
 
 ## Full text
 
-9.727 Service of order of custodianship. The Oregon State Bar or an attorney appointed as custodian of a law practice under ORS 9.725 shall serve a copy of an order appointing the custodian on the affected licensee or any person assisting in the suspension or termination of the affected licensee’s practice. The bar or appointed attorney shall serve the copy of the order by regular mail to the last-known address of the affected licensee in the records of the bar or to a duly appointed fiduciary at the address provided in an official filing. The affected licensee or assisting person may, within 10 days of the service, request a hearing to challenge the order. After the hearing, the court may vacate or modify the custodianship order as the court finds appropriate. [2015 c.6 §9; 2021 c.497 §5; 2023 c.72 §25; 2025 c.32 §52] 
+9.727 Service of order of custodianship. The Oregon State Bar or an attorney appointed as custodian of a law practice under ORS 9.725 shall serve a copy of an order appointing the custodian on the affected licensee or any person assisting in the suspension or termination of the affected licensee’s practice. The bar or appointed attorney shall serve the copy of the order by regular mail to the last-known address of the affected licensee in the records of the bar or to a duly appointed fiduciary at the address provided in an official filing. The affected licensee or assisting person may, within 10 days of the service, request a hearing to challenge the order. After the hearing, the court may vacate or modify the custodianship order as the court finds appropriate. [2015 c.6 §9; 2021 c.497 §5; 2023 c.72 §25; 2025 c.32 §52]
 
 ## Provenance & change history
 

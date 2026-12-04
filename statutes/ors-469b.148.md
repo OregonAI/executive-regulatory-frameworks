@@ -23,7 +23,7 @@ enacted: 2012
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,13 @@ ORS 469B.148 — Transferability of facility tax credit; effect on taxes reporte
 
 ## Full text
 
-469B.148 Transferability of facility tax credit; effect on taxes reported by public utility; rules.
-
-(1) The owner of a facility may transfer a tax credit for the facility in exchange for a cash payment equal to the present value of the potential tax credit, as determined at the time of the application for preliminary certification.
+469B.148 Transferability of facility tax credit; effect on taxes reported by public utility; rules. (1) The owner of a facility may transfer a tax credit for the facility in exchange for a cash payment equal to the present value of the potential tax credit, as determined at the time of the application for preliminary certification.
 
 (2) The State Department of Energy shall establish by rule a formula to be employed in the determination of prices of credits transferred under this section. In establishing the formula the department shall incorporate inflation projections and market real rate of return.
 
-(3) The department shall recalculate credit transfer prices quarterly, employing the formula established under subsection
+(3) The department shall recalculate credit transfer prices quarterly, employing the formula established under subsection (2) of this section.
 
-(2) of this section.
-
-(4) Notwithstanding any other provision of law, a tax credit transferred pursuant to this section does not decrease the amount of taxes required to be reported by a public utility. [Formerly 469.206; 2012 c.45 §23a] 
+(4) Notwithstanding any other provision of law, a tax credit transferred pursuant to this section does not decrease the amount of taxes required to be reported by a public utility. [Formerly 469.206; 2012 c.45 §23a]
 
 ## Provenance & change history
 

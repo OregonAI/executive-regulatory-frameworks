@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 181A.918 — Injunction against using services of unlicensed private securit
 
 ## Full text
 
-181A.918 Injunction against using services of unlicensed private security entity; attorney fees; damages. The Department of Public Safety Standards and Training, or any other person, may bring an action in circuit court to enjoin any person from using the services of an unlicensed private security entity or to enjoin any person acting as a private security entity in violation of ORS 181A.840 to 181A.918, or rules promulgated pursuant thereto, from committing future violations. The court may award to the prevailing party costs and disbursements and a reasonable attorney fee. In addition, the amount of damages recoverable from a person acting as a private security entity in violation of ORS 181A.840 to 181A.918 is actual damages or $2,000, whichever amount is greater. [2021 c.618 §12] 
+181A.918 Injunction against using services of unlicensed private security entity; attorney fees; damages. The Department of Public Safety Standards and Training, or any other person, may bring an action in circuit court to enjoin any person from using the services of an unlicensed private security entity or to enjoin any person acting as a private security entity in violation of ORS 181A.840 to 181A.918, or rules promulgated pursuant thereto, from committing future violations. The court may award to the prevailing party costs and disbursements and a reasonable attorney fee. In addition, the amount of damages recoverable from a person acting as a private security entity in violation of ORS 181A.840 to 181A.918 is actual damages or $2,000, whichever amount is greater. [2021 c.618 §12]
 
 ## Provenance & change history
 

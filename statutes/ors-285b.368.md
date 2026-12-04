@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,7 +60,7 @@ ORS 285B.368 — Powers and rights of bondholders. Chapter 285B (Chapter 285B), 
 
 (5) Foreclose any mortgage or lien given under the authority of ORS 285B.320 to 285B.371 and cause the property standing as security to be sold under any proceedings permitted by law or equity; and
 
-(6) Exercise any right or remedy conferred by ORS 285B.320 to 285B.371 without exhausting and without regard to any other right or remedy conferred by ORS 285B.320 to 285B.371 or any other law of this state, none of which rights and remedies is intended to be exclusive of any other, and each is cumulative and in addition to every other right and remedy. [Formerly 285.390; 1999 c.509 §39] 
+(6) Exercise any right or remedy conferred by ORS 285B.320 to 285B.371 without exhausting and without regard to any other right or remedy conferred by ORS 285B.320 to 285B.371 or any other law of this state, none of which rights and remedies is intended to be exclusive of any other, and each is cumulative and in addition to every other right and remedy. [Formerly 285.390; 1999 c.509 §39]
 
 ## Provenance & change history
 

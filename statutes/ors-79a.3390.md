@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 79A.3390 — UCC 9-339. Priority subject to subordination. Chapter 79A (Secu
 
 ## Full text
 
-79A.3390 UCC 9-339. Priority subject to subordination. This chapter does not preclude subordination by agreement by a person entitled to priority. [Formerly 79.0339] (Rights of Bank) 
+79A.3390 UCC 9-339. Priority subject to subordination. This chapter does not preclude subordination by agreement by a person entitled to priority. [Formerly 79.0339]
+
+(Rights of Bank)
 
 ## Provenance & change history
 

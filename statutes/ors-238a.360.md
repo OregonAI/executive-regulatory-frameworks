@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 238A.360 — Rollover contributions; rules. Chapter 238A (Chapter 238A), 202
 
 ## Full text
 
-238A.360 Rollover contributions; rules.
+238A.360 Rollover contributions; rules. (1) The Public Employees Retirement Board may accept rollover contributions from a member of the individual account program or from an eligible retirement plan from which the member is entitled to an eligible rollover distribution. The board may accept rollover contributions under this section only if the amounts contributed qualify as eligible rollover distributions under the federal income tax laws governing tax-qualified retirement plans and, if the rollover contribution is made by the member, the contribution is paid to the individual account program within the time limits established by the federal income tax laws governing tax-qualified retirement plans.
 
-(1) The Public Employees Retirement Board may accept rollover contributions from a member of the individual account program or from an eligible retirement plan from which the member is entitled to an eligible rollover distribution. The board may accept rollover contributions under this section only if the amounts contributed qualify as eligible rollover distributions under the federal income tax laws governing tax-qualified retirement plans and, if the rollover contribution is made by the member, the contribution is paid to the individual account program within the time limits established by the federal income tax laws governing tax-qualified retirement plans.
+(2) The board shall adopt rules and establish procedures for determining whether to accept a rollover contribution under this section and shall require such documentation as may be necessary to ensure that the receipt of a rollover contribution does not jeopardize the status of the individual account program as a tax-qualified governmental plan. [2003 c.733 §38]
 
-(2) The board shall adopt rules and establish procedures for determining whether to accept a rollover contribution under this section and shall require such documentation as may be necessary to ensure that the receipt of a rollover contribution does not jeopardize the status of the individual account program as a tax-qualified governmental plan. [2003 c.733 §38] (Limitation on Contributions) 
+(Limitation on Contributions)
 
 ## Provenance & change history
 

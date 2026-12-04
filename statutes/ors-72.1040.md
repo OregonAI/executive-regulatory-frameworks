@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 72.1040 — Definitions: “merchant”; “financing agency”; “between 
 
 ## Full text
 
-72.1040 Definitions: “merchant”; “financing agency”; “between merchants.”
-
-(1) “Merchant” means a person who deals in goods of the kind or otherwise by occupation purports to have knowledge or skill peculiar to the practices or goods involved in the transaction or to whom such knowledge or skill may be attributed by employment of an agent or broker or other intermediary who by occupation purports to have such knowledge or skill.
+72.1040 Definitions: “merchant”; “financing agency”; “between merchants.” (1) “Merchant” means a person who deals in goods of the kind or otherwise by occupation purports to have knowledge or skill peculiar to the practices or goods involved in the transaction or to whom such knowledge or skill may be attributed by employment of an agent or broker or other intermediary who by occupation purports to have such knowledge or skill.
 
 (2) “Financing agency” means a bank, finance company or other person who in the ordinary course of business makes advances against goods or documents of title or who by arrangement with either the seller or the buyer intervenes in ordinary course to make or collect payment due or claimed under the contract for sale, as by purchasing or paying the seller’s draft or making advances against it or by merely taking it for collection whether or not documents of title accompany or are associated with the draft. “Financing agency” includes also a bank or other person who similarly intervenes between persons who are in the position of seller and buyer in respect to the goods.
 
-(3) “Between merchants” means in any transaction with respect to which both parties are chargeable with the knowledge or skill of merchants. [1961 c.726 §72.1040; 1987 c.158 §15; 2009 c.181 §25] 
+(3) “Between merchants” means in any transaction with respect to which both parties are chargeable with the knowledge or skill of merchants. [1961 c.726 §72.1040; 1987 c.158 §15; 2009 c.181 §25]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -81,13 +81,19 @@ ORS 285B.799 — Biennial report by Oregon Business Development Department to le
 
 (7) The cities and counties in which qualified borrowers use the qualified loan proceeds; and
 
-(8) Any other information the department considers necessary or useful to include in the report. [2021 c.676 §7] Note: See note under 285B.780. Note: Section 9, chapter 676, Oregon Laws 2021, provides: Sec. 9. Program evaluation by legislature; recommendations.
+(8) Any other information the department considers necessary or useful to include in the report. [2021 c.676 §7]
 
-(1) Not later than September 15, 2029, the interim committees of the Legislative Assembly related to economic development shall evaluate the effectiveness of the lenders’ loan loss reserve account program established under sections 1 to 7 of this 2021 Act [285B.780 to 285B.799] and develop recommendations for legislation, including appropriations.
+Note: See note under 285B.780.
 
-(2) In making the evaluation under subsection
+Note: Section 9, chapter 676, Oregon Laws 2021, provides:
 
-(1) of this section, the interim committees shall: (a) Consult with the Oregon Business Development Department and with lenders that have entered into written agreements with the department under section 4 of this 2021 Act [285B.791] and made qualified loans and with any other persons the interim committees consider necessary or useful; and (b) Consider the biennial reports submitted by the department under section 7 of this 2021 Act [285B.799] and any other information the interim committees consider necessary or useful. [2021 c.676 §9] 
+Sec. 9. Program evaluation by legislature; recommendations. (1) Not later than September 15, 2029, the interim committees of the Legislative Assembly related to economic development shall evaluate the effectiveness of the lenders’ loan loss reserve account program established under sections 1 to 7 of this 2021 Act [285B.780 to 285B.799] and develop recommendations for legislation, including appropriations.
+
+(2) In making the evaluation under subsection (1) of this section, the interim committees shall:
+
+(a) Consult with the Oregon Business Development Department and with lenders that have entered into written agreements with the department under section 4 of this 2021 Act [285B.791] and made qualified loans and with any other persons the interim committees consider necessary or useful; and
+
+(b) Consider the biennial reports submitted by the department under section 7 of this 2021 Act [285B.799] and any other information the interim committees consider necessary or useful. [2021 c.676 §9]
 
 ## Provenance & change history
 

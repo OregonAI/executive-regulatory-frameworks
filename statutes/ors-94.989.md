@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 94.989 — Interpretation of membership camping contracts; application of Un
 
 ## Full text
 
-94.989 Interpretation of membership camping contracts; application of Unlawful Trade Practices Act.
-
-(1) Membership camping contracts, campgrounds and facilities are not subdivisions or series partitions under ORS chapter 92, are not condominiums under ORS chapter 100, are not timeshare properties under ORS chapter 94, and are not securities under ORS 59.005 to 59.505, 59.710 to 59.830, 59.991 and 59.995.
+94.989 Interpretation of membership camping contracts; application of Unlawful Trade Practices Act. (1) Membership camping contracts, campgrounds and facilities are not subdivisions or series partitions under ORS chapter 92, are not condominiums under ORS chapter 100, are not timeshare properties under ORS chapter 94, and are not securities under ORS 59.005 to 59.505, 59.710 to 59.830, 59.991 and 59.995.
 
 (2) Membership camping contracts covered by ORS 94.925 to 94.983 are retail installment contracts under ORS 83.010 to 83.190.
 
-(3) The Attorney General shall protect the rights of purchasers through the application of ORS 336.184 and 646.605 to 646.652. [1985 c.639 §12] 
+(3) The Attorney General shall protect the rights of purchasers through the application of ORS 336.184 and 646.605 to 646.652. [1985 c.639 §12]
 
 ## Provenance & change history
 

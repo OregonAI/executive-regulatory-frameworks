@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 30.145 — Void provisions relating to waivers in construction agreements. C
 
 ## Full text
 
-30.145 Void provisions relating to waivers in construction agreements.
-
-(1) Except as provided in this section, a provision in a construction agreement is void to the extent that the provision requires a party or the party’s surety or insurer to waive a right of subrogation, indemnity or contribution for amounts paid by reason of death or bodily injury, or damage to property, caused in whole or in part by the negligence of another person.
+30.145 Void provisions relating to waivers in construction agreements. (1) Except as provided in this section, a provision in a construction agreement is void to the extent that the provision requires a party or the party’s surety or insurer to waive a right of subrogation, indemnity or contribution for amounts paid by reason of death or bodily injury, or damage to property, caused in whole or in part by the negligence of another person.
 
 (2) This section does not apply to a provision for waiver of subrogation, indemnity or contribution in an insurance policy issued pursuant to ORS 737.602 or to a provision for waiver of subrogation, indemnity or contribution that applies to proceeds of a property insurance policy.
 
@@ -60,7 +58,7 @@ ORS 30.145 — Void provisions relating to waivers in construction agreements. C
 
 (5) This section does not apply to a provision for waiver of subrogation, indemnity or contribution in a construction agreement in which one of the parties is a railroad as defined in ORS 824.200.
 
-(6) As used in this section, “construction agreement” has the meaning given that term in ORS 30.140. [2011 c.518 §1] 
+(6) As used in this section, “construction agreement” has the meaning given that term in ORS 30.140. [2011 c.518 §1]
 
 ## Provenance & change history
 

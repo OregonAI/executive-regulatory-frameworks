@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 743A.180 — Tourette Syndrome. Chapter 743A (Chapter 743A), 2025 Edition.
 
 ## Full text
 
-743A.180 Tourette Syndrome. For purpose of coverage by group health insurers, health care service contractors and health maintenance organizations, reimbursement for treatment of Tourette Syndrome shall be made on the basis of the diagnosis and treatment modality employed. [Formerly 743.717] Note: See 743A.001. 
+743A.180 Tourette Syndrome. For purpose of coverage by group health insurers, health care service contractors and health maintenance organizations, reimbursement for treatment of Tourette Syndrome shall be made on the basis of the diagnosis and treatment modality employed. [Formerly 743.717]
+
+Note: See 743A.001.
 
 ## Provenance & change history
 

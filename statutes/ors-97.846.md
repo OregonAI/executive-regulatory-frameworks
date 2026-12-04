@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 97.846 — Agreements for care. Chapter 97 (Rights and Duties Relating to Ce
 
 ## Full text
 
-97.846 Agreements for care.
+97.846 Agreements for care. (1) Upon payment of the purchase price, including the amount fixed as a proportionate contribution for endowed care, there may be included in the deed of conveyance, or by separate instrument, an agreement to care, in accordance with the plan adopted, for the cemetery and its appurtenances to the proportionate extent the income received by the cemetery authority from the contribution permits.
 
-(1) Upon payment of the purchase price, including the amount fixed as a proportionate contribution for endowed care, there may be included in the deed of conveyance, or by separate instrument, an agreement to care, in accordance with the plan adopted, for the cemetery and its appurtenances to the proportionate extent the income received by the cemetery authority from the contribution permits.
-
-(2) Upon the application of an owner of any plot, and upon the payment by the owner of the amount fixed as a reasonable and proportionate contribution for endowed care, a cemetery authority may enter into an agreement with the owner for the care of the plot of the owner and its appurtenances. [Formerly 97.860] 
+(2) Upon the application of an owner of any plot, and upon the payment by the owner of the amount fixed as a reasonable and proportionate contribution for endowed care, a cemetery authority may enter into an agreement with the owner for the care of the plot of the owner and its appurtenances. [Formerly 97.860]
 
 ## Provenance & change history
 

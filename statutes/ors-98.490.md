@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 98.490 — Effect of written agreement between molder and customer. Chapter 
 
 ## Full text
 
-98.490 Effect of written agreement between molder and customer. ORS 98.470 to 98.490 apply except as otherwise provided by written agreement between any molder and the molder’s customer. [1981 c.333 §5] 
+98.490 Effect of written agreement between molder and customer. ORS 98.470 to 98.490 apply except as otherwise provided by written agreement between any molder and the molder’s customer. [1981 c.333 §5]
 
 ## Provenance & change history
 

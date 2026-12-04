@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -78,7 +78,7 @@ ORS 469B.112 — Ineligible devices; rules. Chapter 469B (Chapter 469B), 2025 Ed
 
 (14) A category one alternative energy device, if the equipment or other property that comprises the category one alternative energy device is also the basis for an allowed credit for a category two alternative energy device under ORS 316.116; or
 
-(15) Any other device identified by the State Department of Energy. The department may adopt rules defining standards for eligible and ineligible devices under this section. [Formerly 469.172; 2015 c.701 §31] 
+(15) Any other device identified by the State Department of Energy. The department may adopt rules defining standards for eligible and ineligible devices under this section. [Formerly 469.172; 2015 c.701 §31]
 
 ## Provenance & change history
 

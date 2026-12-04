@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.130 — Public carriers by aircraft and prospective aircraft purchasers. 
 
 ## Full text
 
-30.130 Public carriers by aircraft and prospective aircraft purchasers. ORS 30.115 shall not relieve a public carrier by aircraft, or any owner or operator of aircraft while the same is being demonstrated to a prospective purchaser, of responsibility for any injuries sustained by a passenger. LIABILITY OF CERTAIN PERSONS PROVIDING MOTOR VEHICLES 
+30.130 Public carriers by aircraft and prospective aircraft purchasers. ORS 30.115 shall not relieve a public carrier by aircraft, or any owner or operator of aircraft while the same is being demonstrated to a prospective purchaser, of responsibility for any injuries sustained by a passenger.
 
 ## Provenance & change history
 

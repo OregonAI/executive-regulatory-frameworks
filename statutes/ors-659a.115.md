@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 659A.115 — Qualification for position. Chapter 659A (Chapter 659A), 2025 E
 
 ## Full text
 
-659A.115 Qualification for position. For the purposes of ORS 659A.112, an individual is qualified for a position if the individual, with or without reasonable accommodation, can perform the essential functions of the position. For the purpose of determining the essential functions of the position, due consideration shall be given to the employer’s determination as to the essential functions of a position. If an employer has prepared a written description before advertising or interviewing applicants for a job, the position description shall be considered evidence of the essential functions of the job. [Formerly 659.437; 2007 c.70 §292; 2009 c.508 §7] 
+659A.115 Qualification for position. For the purposes of ORS 659A.112, an individual is qualified for a position if the individual, with or without reasonable accommodation, can perform the essential functions of the position. For the purpose of determining the essential functions of the position, due consideration shall be given to the employer’s determination as to the essential functions of a position. If an employer has prepared a written description before advertising or interviewing applicants for a job, the position description shall be considered evidence of the essential functions of the job. [Formerly 659.437; 2007 c.70 §292; 2009 c.508 §7]
 
 ## Provenance & change history
 

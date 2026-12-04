@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,15 @@ ORS 15.320 — Specific types of contracts governed by Oregon law. Chapter 15 (C
 
 (2) A contract for construction work to be performed primarily in Oregon.
 
-(3) A contract of employment for services to be rendered primarily in Oregon by a resident of Oregon. (4)(a) A consumer contract, if: (A) The consumer is a resident of Oregon at the time of contracting; and (B) The consumer’s assent to the contract is obtained in Oregon, or the consumer is induced to enter into the contract in substantial measure by an invitation or advertisement in Oregon. (b) For the purposes of this subsection, a consumer contract is a contract for the supply of goods or services that are designed primarily for personal, familial or household use. [Formerly 81.105] 
+(3) A contract of employment for services to be rendered primarily in Oregon by a resident of Oregon.
+
+(4)(a) A consumer contract, if:
+
+(A) The consumer is a resident of Oregon at the time of contracting; and
+
+(B) The consumer’s assent to the contract is obtained in Oregon, or the consumer is induced to enter into the contract in substantial measure by an invitation or advertisement in Oregon.
+
+(b) For the purposes of this subsection, a consumer contract is a contract for the supply of goods or services that are designed primarily for personal, familial or household use. [Formerly 81.105]
 
 ## Provenance & change history
 

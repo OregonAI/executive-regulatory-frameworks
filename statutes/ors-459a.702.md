@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,15 +51,21 @@ ORS 459A.702 — Applicability of ORS 459A.700 to 459A.754. Chapter 459A (Chapte
 
 459A.702 Applicability of ORS 459A.700 to 459A.754. ORS 459A.700 to 459A.754 apply to:
 
-(1) Any individual, separate, sealed glass, metal or plastic bottle or can, except for a carton, foil pouch, drink box or metal container that requires a tool to be opened, that contains any one of the following beverages, intended for human consumption and in a quantity less than or equal to three liters: (a) Water or flavored water; (b) Beer or another malt beverage; (c) Mineral water, soda water or a similar carbonated soft drink; (d) Kombucha; or (e) Hard seltzer.
+(1) Any individual, separate, sealed glass, metal or plastic bottle or can, except for a carton, foil pouch, drink box or metal container that requires a tool to be opened, that contains any one of the following beverages, intended for human consumption and in a quantity less than or equal to three liters:
+
+(a) Water or flavored water;
+
+(b) Beer or another malt beverage;
+
+(c) Mineral water, soda water or a similar carbonated soft drink;
+
+(d) Kombucha; or
+
+(e) Hard seltzer.
 
 (2) Wine in a can.
 
-(3) Any beverage other than those specified in subsections
-
-(1) and
-
-(2) of this section that is intended for human consumption and is in a quantity more than or equal to four fluid ounces and less than or equal to one and one-half liters, except distilled liquor, wine in a container other than a can, dairy or plant-based milks, infant formula and any other exemptions set forth in rule by the Oregon Liquor and Cannabis Commission. [2011 c.277 §2; 2019 c.366 §2; 2021 c.351 §24; 2022 c.80 §8] 
+(3) Any beverage other than those specified in subsections (1) and (2) of this section that is intended for human consumption and is in a quantity more than or equal to four fluid ounces and less than or equal to one and one-half liters, except distilled liquor, wine in a container other than a can, dairy or plant-based milks, infant formula and any other exemptions set forth in rule by the Oregon Liquor and Cannabis Commission. [2011 c.277 §2; 2019 c.366 §2; 2021 c.351 §24; 2022 c.80 §8]
 
 ## Provenance & change history
 

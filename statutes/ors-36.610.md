@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,29 +48,23 @@ ORS 36.610 — Effect of agreement to arbitrate; nonwaivable provisions. Chapter
 
 ## Full text
 
-36.610 Effect of agreement to arbitrate; nonwaivable provisions.
+36.610 Effect of agreement to arbitrate; nonwaivable provisions. (1) Except as otherwise provided in this section, a party to an agreement to arbitrate or to an arbitration proceeding may waive, or the parties may vary the effect of, the requirements of ORS 36.600 to 36.740 to the extent permitted by law.
 
-(1) Except as otherwise provided in this section, a party to an agreement to arbitrate or to an arbitration proceeding may waive, or the parties may vary the effect of, the requirements of ORS 36.600 to 36.740 to the extent permitted by law.
+(2) Before a controversy arises that is subject to an agreement to arbitrate, a party to the agreement may not:
 
-(2) Before a controversy arises that is subject to an agreement to arbitrate, a party to the agreement may not: (a) Waive or agree to vary the effect of the requirements of this section or ORS 36.615, 36.620 (1), 36.630, 36.675
+(a) Waive or agree to vary the effect of the requirements of this section or ORS 36.615, 36.620 (1), 36.630, 36.675 (1) or (2), 36.720 or 36.730;
 
-(1) or (2), 36.720 or 36.730; (b) Agree to unreasonably restrict the right under ORS 36.635 to notice of the initiation of an arbitration proceeding; (c) Agree to unreasonably restrict the right under ORS 36.650 to disclosure of any facts by a neutral arbitrator; or (d) Waive the right under ORS 36.670 of a party to an agreement to arbitrate to be represented by a lawyer at any proceeding or hearing under ORS 36.600 to 36.740, but an employer and a labor organization may waive the right to representation by a lawyer in a labor arbitration.
+(b) Agree to unreasonably restrict the right under ORS 36.635 to notice of the initiation of an arbitration proceeding;
 
-(3) A party to an agreement to arbitrate or arbitration proceeding may not waive, or the parties may not vary the effect of, the requirements of this section or ORS 36.625, 36.660, 36.680, 36.690
+(c) Agree to unreasonably restrict the right under ORS 36.650 to disclosure of any facts by a neutral arbitrator; or
 
-(4) or (5), 36.700, 36.705, 36.710, 36.715
+(d) Waive the right under ORS 36.670 of a party to an agreement to arbitrate to be represented by a lawyer at any proceeding or hearing under ORS 36.600 to 36.740, but an employer and a labor organization may waive the right to representation by a lawyer in a labor arbitration.
 
-(1) or (2), 36.735 or 36.740 or section 3
+(3) A party to an agreement to arbitrate or arbitration proceeding may not waive, or the parties may not vary the effect of, the requirements of this section or ORS 36.625, 36.660, 36.680, 36.690 (4) or (5), 36.700, 36.705, 36.710, 36.715 (1) or (2), 36.735 or 36.740 or section 3 (1) or (3) or 31, chapter 598, Oregon Laws 2003.
 
-(1) or
+(4) Subsections (2) and (3) of this section do not apply to agreements to arbitrate entered into by two or more insurers, as defined by ORS 731.106, or self-insured persons for the purpose of arbitration of disputes arising out of the provision of insurance. [2003 c.598 §4; 2011 c.595 §118]
 
-(3) or 31, chapter 598, Oregon Laws 2003.
-
-(4) Subsections
-
-(2) and
-
-(3) of this section do not apply to agreements to arbitrate entered into by two or more insurers, as defined by ORS 731.106, or self-insured persons for the purpose of arbitration of disputes arising out of the provision of insurance. [2003 c.598 §4; 2011 c.595 §118] Note: See note under 36.600. 
+Note: See note under 36.600.
 
 ## Provenance & change history
 

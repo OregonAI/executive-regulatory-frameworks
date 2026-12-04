@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 74A.3040 — Duty of sender to report erroneously executed payment order. Ch
 
 ## Full text
 
-74A.3040 Duty of sender to report erroneously executed payment order. If the sender of a payment order that is erroneously executed as stated in ORS 74A.3030 receives notification from the receiving bank that the order was executed or that the sender’s account was debited with respect to the order, the sender has a duty to exercise ordinary care to determine, on the basis of information available to the sender, that the order was erroneously executed and to notify the bank of the relevant facts within a reasonable time not exceeding 90 days after the notification from the bank was received by the sender. If the sender fails to perform that duty, that bank is not obliged to pay interest on any amount refundable to the sender under ORS 74A.4020
-
-(4) for the period before the bank learns of the execution error. The bank is not entitled to any recovery from the sender on account of a failure by the sender to perform the duty stated in this section. [1991 c.442 §24] 
+74A.3040 Duty of sender to report erroneously executed payment order. If the sender of a payment order that is erroneously executed as stated in ORS 74A.3030 receives notification from the receiving bank that the order was executed or that the sender’s account was debited with respect to the order, the sender has a duty to exercise ordinary care to determine, on the basis of information available to the sender, that the order was erroneously executed and to notify the bank of the relevant facts within a reasonable time not exceeding 90 days after the notification from the bank was received by the sender. If the sender fails to perform that duty, that bank is not obliged to pay interest on any amount refundable to the sender under ORS 74A.4020 (4) for the period before the bank learns of the execution error. The bank is not entitled to any recovery from the sender on account of a failure by the sender to perform the duty stated in this section. [1991 c.442 §24]
 
 ## Provenance & change history
 

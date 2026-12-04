@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 60.344 — Notice of meeting. Chapter 60 (Private Corporations), 2025 Editio
 
 ## Full text
 
-60.344 Notice of meeting.
+60.344 Notice of meeting. (1) Unless the articles of incorporation or bylaws provide otherwise, regular meetings of the board of directors may be held without notice of the date, time, place or purpose of the meeting.
 
-(1) Unless the articles of incorporation or bylaws provide otherwise, regular meetings of the board of directors may be held without notice of the date, time, place or purpose of the meeting.
-
-(2) Unless the articles of incorporation or bylaws provide for a longer or shorter period, special meetings of the board of directors must be preceded by at least two days’ notice of the date, time and place of the meeting. The notice need not describe the purpose of the special meeting unless required by the articles of incorporation or bylaws. [1987 c.52 §81] 
+(2) Unless the articles of incorporation or bylaws provide for a longer or shorter period, special meetings of the board of directors must be preceded by at least two days’ notice of the date, time and place of the meeting. The notice need not describe the purpose of the special meeting unless required by the articles of incorporation or bylaws. [1987 c.52 §81]
 
 ## Provenance & change history
 

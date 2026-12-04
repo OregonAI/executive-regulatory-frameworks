@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 25.243 — Grievance procedure; rules. Chapter 25 (Child Support Services), 
 
 ## Full text
 
-25.243 Grievance procedure; rules. In addition to any other hearing rights authorized by law, an applicant for services provided under ORS 25.080 and any party to a child support order for which services are provided under ORS 25.080 may file a grievance with the Department of Justice concerning any service provided under ORS 25.080. The department shall adopt rules establishing a process for handling grievances under this section. The process must provide that grievances not involving a public child support agency in another state be addressed no later than 90 days after the grievance is submitted to the department. [1995 c.608 §45; 2003 c.73 §23] 
+25.243 Grievance procedure; rules. In addition to any other hearing rights authorized by law, an applicant for services provided under ORS 25.080 and any party to a child support order for which services are provided under ORS 25.080 may file a grievance with the Department of Justice concerning any service provided under ORS 25.080. The department shall adopt rules establishing a process for handling grievances under this section. The process must provide that grievances not involving a public child support agency in another state be addressed no later than 90 days after the grievance is submitted to the department. [1995 c.608 §45; 2003 c.73 §23]
 
 ## Provenance & change history
 

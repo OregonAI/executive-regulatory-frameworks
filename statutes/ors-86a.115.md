@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -65,7 +65,15 @@ ORS 86A.115 — Grounds for denying, suspending, conditioning or revoking licens
 
 (3) Willfully or repeatedly violated or failed to comply with a provision of ORS 86A.095 to 86A.198 or a rule or order of the director.
 
-(4) Failed, in conducting business as a mortgage banker or mortgage broker, to comply with the provisions of: (a) The Truth in Lending Act, 15 U.S.C. 1601 et seq. and Regulation Z, 12 C.F.R. part 226, as in effect on October 1, 2009; (b) The Real Estate Settlement Procedures Act, 12 U.S.C. 2601 et seq. and Regulation X, 24 C.F.R. part 3500, as in effect on January 1, 2010; (c) The Equal Credit Opportunity Act, 15 U.S.C. 1691 et seq. and Regulation B, 12 C.F.R. 202.9, 202.11, 202.12 and 202.14, as in effect on July 30, 2009; or (d) 12 U.S.C. 5101 et seq. and regulations adopted under 12 U.S.C. 5101 et seq.
+(4) Failed, in conducting business as a mortgage banker or mortgage broker, to comply with the provisions of:
+
+(a) The Truth in Lending Act, 15 U.S.C. 1601 et seq. and Regulation Z, 12 C.F.R. part 226, as in effect on October 1, 2009;
+
+(b) The Real Estate Settlement Procedures Act, 12 U.S.C. 2601 et seq. and Regulation X, 24 C.F.R. part 3500, as in effect on January 1, 2010;
+
+(c) The Equal Credit Opportunity Act, 15 U.S.C. 1691 et seq. and Regulation B, 12 C.F.R. 202.9, 202.11, 202.12 and 202.14, as in effect on July 30, 2009; or
+
+(d) 12 U.S.C. 5101 et seq. and regulations adopted under 12 U.S.C. 5101 et seq.
 
 (5) Was convicted of a misdemeanor, an essential element of which is fraud, or of a felony.
 
@@ -79,9 +87,7 @@ ORS 86A.115 — Grounds for denying, suspending, conditioning or revoking licens
 
 (10) Is subject to a United States Postal Service fraud order that is currently effective and was issued within the last five years.
 
-(11) Does not have the experience required by ORS 86A.106
-
-(2) or (3).
+(11) Does not have the experience required by ORS 86A.106 (2) or (3).
 
 (12) Failed to comply with the requirements of ORS 86A.112 to make and keep records prescribed by rule or order of the director, to produce such records required by the director or to file any financial reports or other information the director by rule or order may require.
 
@@ -97,7 +103,7 @@ ORS 86A.115 — Grounds for denying, suspending, conditioning or revoking licens
 
 (18) Willfully or repeatedly employed individuals as mortgage loan originators who do not meet the training, education or continuing education requirements for mortgage loan originators.
 
-(19) Failed to notify the director of the termination of a mortgage loan originator for failure to comply with state or federal laws, regulations or rules. [Formerly 59.865] 
+(19) Failed to notify the director of the termination of a mortgage loan originator for failure to comply with state or federal laws, regulations or rules. [Formerly 59.865]
 
 ## Provenance & change history
 

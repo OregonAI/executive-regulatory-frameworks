@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 67.255 — Dissociated partner’s power to bind and liability to partnershi
 
 ## Full text
 
-67.255 Dissociated partner’s power to bind and liability to partnership.
+67.255 Dissociated partner’s power to bind and liability to partnership. (1) If a partner dissociates without resulting in a dissolution and winding up of the partnership business, the partnership, including a converted or surviving business entity under ORS 67.340 to 67.365, is bound by an act of the dissociated partner only if:
 
-(1) If a partner dissociates without resulting in a dissolution and winding up of the partnership business, the partnership, including a converted or surviving business entity under ORS 67.340 to 67.365, is bound by an act of the dissociated partner only if: (a) The act occurs within six months after the date of dissociation; (b) The act would have bound the partnership under ORS 67.090 before dissociation; (c) At the time of entering into the transaction, the other party reasonably believed that the dissociated partner was then a partner and did not have notice of the partner’s dissociation; and (d) At the time of entering into the transaction, the dissociation had not been advertised in a newspaper of general circulation in the place, or in each place if more than one, at which the partnership business is regularly carried on.
+(a) The act occurs within six months after the date of dissociation;
 
-(2) A dissociated partner is liable to the partnership for any damage caused to the partnership arising from an obligation incurred by the dissociated partner after dissociation for which the partnership is liable under subsection
+(b) The act would have bound the partnership under ORS 67.090 before dissociation;
 
-(1) of this section. [1997 c.775 §31; 1999 c.362 §51] 
+(c) At the time of entering into the transaction, the other party reasonably believed that the dissociated partner was then a partner and did not have notice of the partner’s dissociation; and
+
+(d) At the time of entering into the transaction, the dissociation had not been advertised in a newspaper of general circulation in the place, or in each place if more than one, at which the partnership business is regularly carried on.
+
+(2) A dissociated partner is liable to the partnership for any damage caused to the partnership arising from an obligation incurred by the dissociated partner after dissociation for which the partnership is liable under subsection (1) of this section. [1997 c.775 §31; 1999 c.362 §51]
 
 ## Provenance & change history
 

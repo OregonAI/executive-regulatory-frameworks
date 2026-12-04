@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,9 @@ ORS 475C.830 — Exception to registration requirement. Chapter 475C (Chapter 47
 
 ## Full text
 
-475C.830 Exception to registration requirement. ORS 475C.815 does not apply to a registry identification cardholder or a person who has been designated as a primary caregiver under ORS 475C.789 who processes a medical cannabinoid product or a cannabinoid concentrate for a registry identification cardholder. [Formerly 475B.855] (Ownership of Premises used for Marijuana Grow Site, Marijuana Processing Site) 
+475C.830 Exception to registration requirement. ORS 475C.815 does not apply to a registry identification cardholder or a person who has been designated as a primary caregiver under ORS 475C.789 who processes a medical cannabinoid product or a cannabinoid concentrate for a registry identification cardholder. [Formerly 475B.855]
+
+(Ownership of Premises used for Marijuana Grow Site, Marijuana Processing Site)
 
 ## Provenance & change history
 

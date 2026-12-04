@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 431A.214 — Suspense account for fee money transfers. Chapter 431A (Chapter
 
 ## Full text
 
-431A.214 Suspense account for fee money transfers.
-
-(1) Amounts collected by the Department of Revenue pursuant to agreements entered into under ORS 431A.212 shall be paid to the State Treasurer to be held in a suspense account established under ORS 293.445.
+431A.214 Suspense account for fee money transfers. (1) Amounts collected by the Department of Revenue pursuant to agreements entered into under ORS 431A.212 shall be paid to the State Treasurer to be held in a suspense account established under ORS 293.445.
 
 (2) From moneys held in the suspense account, the department shall make transfers to the Oregon Health Authority and local public health authorities as required by ORS 431A.212.
 
-(3) Amounts necessary to make transfers as described in subsection
-
-(2) of this section are continuously appropriated to the department from the suspense account. [2021 c.586 §14] 
+(3) Amounts necessary to make transfers as described in subsection (2) of this section are continuously appropriated to the department from the suspense account. [2021 c.586 §14]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 81.233 — Approved unique identifiers. Chapter 81 (Tender and Receipts; Cho
 
 ## Full text
 
-81.233 Approved unique identifiers.
+81.233 Approved unique identifiers. (1) The Secretary of State shall devise a method or system to provide approved unique identifiers for persons filing documents under ORS 81.230 to 81.263.
 
-(1) The Secretary of State shall devise a method or system to provide approved unique identifiers for persons filing documents under ORS 81.230 to 81.263.
-
-(2) If necessary under federal law, the Secretary of State shall seek approval of the method or system devised under subsection
-
-(1) of this section from the Secretary of the United States Department of Agriculture. [Formerly 80.101] 
+(2) If necessary under federal law, the Secretary of State shall seek approval of the method or system devised under subsection (1) of this section from the Secretary of the United States Department of Agriculture. [Formerly 80.101]
 
 ## Provenance & change history
 

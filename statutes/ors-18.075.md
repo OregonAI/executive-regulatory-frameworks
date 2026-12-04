@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,41 @@ ORS 18.075 — Entry of judgments in circuit courts generally. Chapter 18 (Judgm
 
 ## Full text
 
-18.075 Entry of judgments in circuit courts generally.
+18.075 Entry of judgments in circuit courts generally. (1) A judgment is entered in circuit court when a court administrator notes in the register that a judgment document has been filed with the court administrator.
 
-(1) A judgment is entered in circuit court when a court administrator notes in the register that a judgment document has been filed with the court administrator.
+(2) Subject to ORS 18.058 (2), when a judge files a judgment document with the court administrator, the court administrator shall note in the register:
 
-(2) Subject to ORS 18.058 (2), when a judge files a judgment document with the court administrator, the court administrator shall note in the register: (a) That the judgment document has been filed and the day, hour and minute that the judgment is entered. (b) Whether the judgment is a limited judgment, a general judgment or a supplemental judgment. (c) Whether the judgment includes a money award. (d) Whether the judgment creates a judgment lien under ORS 18.150.
+(a) That the judgment document has been filed and the day, hour and minute that the judgment is entered.
 
-(3) If the court administrator notes in the register that a judgment creates a judgment lien, the court administrator shall note in a judgment lien record maintained by the court administrator: (a) The name of all judgment debtors. (b) The name of all judgment creditors. (c) The amount of the money award. (d) Whether the money award includes a support award or an award of restitution.
+(b) Whether the judgment is a limited judgment, a general judgment or a supplemental judgment.
 
-(4) If the court administrator makes a notation of judgment in the judgment lien record, the court administrator shall thereafter also note in the judgment lien record: (a) The date on which any appeal is filed. (b) Whether a supersedeas undertaking, as defined in ORS 19.005, is filed. (c) The date of any decision on appeal. (d) Any execution issued by the court and the return on any execution. (e) Any satisfaction of the judgment, when entered. (f) Other such information as may be deemed necessary by court order or court rule.
+(c) Whether the judgment includes a money award.
+
+(d) Whether the judgment creates a judgment lien under ORS 18.150.
+
+(3) If the court administrator notes in the register that a judgment creates a judgment lien, the court administrator shall note in a judgment lien record maintained by the court administrator:
+
+(a) The name of all judgment debtors.
+
+(b) The name of all judgment creditors.
+
+(c) The amount of the money award.
+
+(d) Whether the money award includes a support award or an award of restitution.
+
+(4) If the court administrator makes a notation of judgment in the judgment lien record, the court administrator shall thereafter also note in the judgment lien record:
+
+(a) The date on which any appeal is filed.
+
+(b) Whether a supersedeas undertaking, as defined in ORS 19.005, is filed.
+
+(c) The date of any decision on appeal.
+
+(d) Any execution issued by the court and the return on any execution.
+
+(e) Any satisfaction of the judgment, when entered.
+
+(f) Other such information as may be deemed necessary by court order or court rule.
 
 (5) The court administrator shall enter a judgment in the register within 24 hours after the judgment document is filed with court administrator, excluding Saturdays and legal holidays. If the court administrator is not able to enter the judgment within the time prescribed in this subsection, or fails to do so, the court administrator shall enter the judgment as soon as practicable thereafter.
 
@@ -68,11 +94,11 @@ ORS 18.075 — Entry of judgments in circuit courts generally. Chapter 18 (Judgm
 
 (9) The State Court Administrator shall ensure that the register and the judgment lien record be established and maintained in a uniform manner in the circuit courts.
 
-(10) References in Oregon Revised Statutes to docketing of a judgment are equivalent to entry of a judgment as described in subsection
+(10) References in Oregon Revised Statutes to docketing of a judgment are equivalent to entry of a judgment as described in subsection (1) of this section.
 
-(1) of this section.
+(11) This section does not apply to justice courts, municipal courts or county courts performing judicial functions. [2003 c.576 §9; 2005 c.568 §15; 2005 c.618 §2; 2007 c.339 §2; 2011 c.398 §1]
 
-(11) This section does not apply to justice courts, municipal courts or county courts performing judicial functions. [2003 c.576 §9; 2005 c.568 §15; 2005 c.618 §2; 2007 c.339 §2; 2011 c.398 §1] Note: See note under 18.048. 
+Note: See note under 18.048.
 
 ## Provenance & change history
 

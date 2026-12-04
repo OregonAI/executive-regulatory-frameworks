@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -67,7 +67,7 @@ ORS 285B.032 — Findings. Chapter 285B (Chapter 285B), 2025 Edition.
 
 (4) Public assistance is necessary to overcome development-related constraints and to incentivize industrial land development in this state.
 
-(5) The purpose of ORS 285B.032 to 285B.046 is to provide financial assistance to project sponsors for development and planning projects related to industrial land development, in an amount determined on a case-by-case basis by the Oregon Business Development Department. [2025 c.566 §2] 
+(5) The purpose of ORS 285B.032 to 285B.046 is to provide financial assistance to project sponsors for development and planning projects related to industrial land development, in an amount determined on a case-by-case basis by the Oregon Business Development Department. [2025 c.566 §2]
 
 ## Provenance & change history
 

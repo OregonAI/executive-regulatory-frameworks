@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 468A.145 — Contract for commission to retain authority under ORS 468A.135.
 
 ## Full text
 
-468A.145 Contract for commission to retain authority under ORS 468A.135. A regional authority may contract with the Environmental Quality Commission for the commission to retain all or part of the authority that would otherwise be granted to the regional authority under ORS 468A.135, subject to terms of the contract. [Formerly 449.863 and then 468.545] 
+468A.145 Contract for commission to retain authority under ORS 468A.135. A regional authority may contract with the Environmental Quality Commission for the commission to retain all or part of the authority that would otherwise be granted to the regional authority under ORS 468A.135, subject to terms of the contract. [Formerly 449.863 and then 468.545]
 
 ## Provenance & change history
 

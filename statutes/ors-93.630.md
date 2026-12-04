@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 93.630 — Index to record of deeds, mortgages and other real property inter
 
 ## Full text
 
-93.630 Index to record of deeds, mortgages and other real property interests. The county clerk shall also keep a proper direct index and a proper indirect index to the record of deeds, mortgages and all other real property interests required or permitted by law to be recorded, in which the county clerk shall enter, alphabetically, the name of every party to each instrument recorded by the county clerk, with a reference to where it is recorded. [Amended by 1987 c.586 §22; 1999 c.654 §11] 
+93.630 Index to record of deeds, mortgages and other real property interests. The county clerk shall also keep a proper direct index and a proper indirect index to the record of deeds, mortgages and all other real property interests required or permitted by law to be recorded, in which the county clerk shall enter, alphabetically, the name of every party to each instrument recorded by the county clerk, with a reference to where it is recorded. [Amended by 1987 c.586 §22; 1999 c.654 §11]
 
 ## Provenance & change history
 

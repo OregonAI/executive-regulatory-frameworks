@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 25.646 — Disclosure of financial records of customers by financial institu
 
 ## Full text
 
-25.646 Disclosure of financial records of customers by financial institutions; liability.
+25.646 Disclosure of financial records of customers by financial institutions; liability. (1) Upon request of the administrator and the receipt of the certification required under subsection (2) of this section, a financial institution shall provide financial records of a customer or claimant.
 
-(1) Upon request of the administrator and the receipt of the certification required under subsection
+(2) In requesting information under subsection (1) of this section, the administrator shall provide the name and Social Security number of the person whose financial records are sought and shall state with reasonable specificity the financial records requested. The administrator shall provide to the financial institution a signed document in a form established by the Department of Justice certifying that:
 
-(2) of this section, a financial institution shall provide financial records of a customer or claimant.
+(a) The person whose financial records are sought is a party to a proceeding to establish, modify or enforce the child support obligation of the person; and
 
-(2) In requesting information under subsection
-
-(1) of this section, the administrator shall provide the name and Social Security number of the person whose financial records are sought and shall state with reasonable specificity the financial records requested. The administrator shall provide to the financial institution a signed document in a form established by the Department of Justice certifying that: (a) The person whose financial records are sought is a party to a proceeding to establish, modify or enforce the child support obligation of the person; and (b) The administrator has authorization from the person for release of the financial records, has given the person written notice of its request for financial records or will give the notice within five days after the financial institution responds to the request.
+(b) The administrator has authorization from the person for release of the financial records, has given the person written notice of its request for financial records or will give the notice within five days after the financial institution responds to the request.
 
 (3) The administrator shall reimburse a financial institution supplying financial records under this section for actual costs incurred.
 
@@ -66,7 +64,15 @@ ORS 25.646 — Disclosure of financial records of customers by financial institu
 
 (6) The administrator shall provide a reasonable time to the financial institution for responding to a request for financial records.
 
-(7) The administrator shall seek financial records under this section only: (a) With respect to a person who is a party to a proceeding to establish, modify or enforce the child support obligation of the person; or (b) According to the provisions of ORS 25.083. [1997 c.746 §122; 1999 c.930 §4; 2001 c.455 §13; 2009 c.80 §4; 2017 c.486 §3] Note: See note under 25.640. CONSUMER REPORTING AGENCIES 
+(7) The administrator shall seek financial records under this section only:
+
+(a) With respect to a person who is a party to a proceeding to establish, modify or enforce the child support obligation of the person; or
+
+(b) According to the provisions of ORS 25.083. [1997 c.746 §122; 1999 c.930 §4; 2001 c.455 §13; 2009 c.80 §4; 2017 c.486 §3]
+
+Note: See note under 25.640.
+
+CONSUMER REPORTING AGENCIES
 
 ## Provenance & change history
 

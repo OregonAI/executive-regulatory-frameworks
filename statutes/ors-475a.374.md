@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,13 +51,21 @@ ORS 475A.374 — Oregon Health Authority collection, publication of certain data
 
 ## Full text
 
-475A.374 Oregon Health Authority collection, publication of certain data; rules.
+475A.374 Oregon Health Authority collection, publication of certain data; rules. (1) The Oregon Health Authority shall collect and compile data on:
 
-(1) The Oregon Health Authority shall collect and compile data on: (a) The total number of licenses issued under ORS 475A.290, 475A.305, 475A.325 and 475A.594, compiled by each license type; (b) The total number of applications submitted for licenses issued under ORS 475A.290, 475A.305, 475A.325 and 475A.594 and the reasons for any denials of licensure; (c) The race, ethnicity, preferred spoken and written languages, sexual orientation and gender identity of each applicant and each licensee; and (d) The total number of disciplinary actions taken by the authority against licensees, compiled by license type and action taken.
+(a) The total number of licenses issued under ORS 475A.290, 475A.305, 475A.325 and 475A.594, compiled by each license type;
+
+(b) The total number of applications submitted for licenses issued under ORS 475A.290, 475A.305, 475A.325 and 475A.594 and the reasons for any denials of licensure;
+
+(c) The race, ethnicity, preferred spoken and written languages, sexual orientation and gender identity of each applicant and each licensee; and
+
+(d) The total number of disciplinary actions taken by the authority against licensees, compiled by license type and action taken.
 
 (2) The authority shall aggregate and annually make publicly available the data described in subsection (1)(a) to (c) of this section.
 
-(3) The authority may adopt rules to carry out this section. [2023 c.150 §3] (Powers and Duties of Oregon Health Authority with Respect to Licensees) 
+(3) The authority may adopt rules to carry out this section. [2023 c.150 §3]
+
+(Powers and Duties of Oregon Health Authority with Respect to Licensees)
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 88.040 — Foreclosure suit during and after action for debt. Chapter 88 (Fo
 
 ## Full text
 
-88.040 Foreclosure suit during and after action for debt. During the pendency of an action for the recovery of a debt secured by any lien mentioned in ORS 88.010, a suit cannot be maintained for the foreclosure of the lien, nor thereafter, unless judgment is given in such action that the plaintiff recover the debt or some part thereof, and an execution thereon against the property of the defendant is returned unsatisfied in whole or in part. 
+88.040 Foreclosure suit during and after action for debt. During the pendency of an action for the recovery of a debt secured by any lien mentioned in ORS 88.010, a suit cannot be maintained for the foreclosure of the lien, nor thereafter, unless judgment is given in such action that the plaintiff recover the debt or some part thereof, and an execution thereon against the property of the defendant is returned unsatisfied in whole or in part.
 
 ## Provenance & change history
 

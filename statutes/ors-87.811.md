@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 87.811 — Certification of tax lien notices. Chapter 87 (Statutory Liens), 
 
 ## Full text
 
-87.811 Certification of tax lien notices. Certification of notices of liens, certificates, or other notices affecting federal liens by the Secretary of the Treasury of the United States or the delegate of the secretary, or by any official or entity of the United States responsible for filing or certifying of notice of any other lien, entitles them to be filed and no other attestation, certification or acknowledgment is necessary. [1967 c.445 §3; 1981 c.852 §3] 
+87.811 Certification of tax lien notices. Certification of notices of liens, certificates, or other notices affecting federal liens by the Secretary of the Treasury of the United States or the delegate of the secretary, or by any official or entity of the United States responsible for filing or certifying of notice of any other lien, entitles them to be filed and no other attestation, certification or acknowledgment is necessary. [1967 c.445 §3; 1981 c.852 §3]
 
 ## Provenance & change history
 

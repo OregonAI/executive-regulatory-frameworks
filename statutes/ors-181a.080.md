@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,29 @@ ORS 181A.080 — Powers and duties of department and its members. Chapter 181A (
 
 ## Full text
 
-181A.080 Powers and duties of department and its members.
+181A.080 Powers and duties of department and its members. (1) The Department of State Police and the members of the Oregon State Police are charged with the enforcement of:
 
-(1) The Department of State Police and the members of the Oregon State Police are charged with the enforcement of: (a) All criminal laws; and (b) All laws applicable to highways and the operation of vehicles on highways.
+(a) All criminal laws; and
 
-(2) Each member of the state police is authorized and empowered to: (a) Prevent crime. (b) Pursue and apprehend offenders and obtain legal evidence necessary to ensure the conviction of the offenders in the courts. (c) Institute criminal proceedings. (d) Execute any lawful warrant or order of arrest issued against any person or persons for any violation of the law. (e) Make arrests without warrant for violations of law in the manner provided in ORS 133.310. (f) Give first aid to the injured.
+(b) All laws applicable to highways and the operation of vehicles on highways.
+
+(2) Each member of the state police is authorized and empowered to:
+
+(a) Prevent crime.
+
+(b) Pursue and apprehend offenders and obtain legal evidence necessary to ensure the conviction of the offenders in the courts.
+
+(c) Institute criminal proceedings.
+
+(d) Execute any lawful warrant or order of arrest issued against any person or persons for any violation of the law.
+
+(e) Make arrests without warrant for violations of law in the manner provided in ORS 133.310.
+
+(f) Give first aid to the injured.
 
 (3) Each member of the state police has the same general powers and authority as those conferred by law upon sheriffs, police officers, constables and peace officers. A member of the state police may be appointed as a medical-legal death investigator.
 
-(4) The members of the state police are subject to the call of the Governor and are empowered to cooperate with any other instrumentality or authority of this state, or any political subdivision, in detecting crime, apprehending criminals and preserving law and order throughout this state, but the state police may not be used as a posse except when ordered by the Governor. [Formerly 181.030; 2017 c.151 §23] 
+(4) The members of the state police are subject to the call of the Governor and are empowered to cooperate with any other instrumentality or authority of this state, or any political subdivision, in detecting crime, apprehending criminals and preserving law and order throughout this state, but the state police may not be used as a posse except when ordered by the Governor. [Formerly 181.030; 2017 c.151 §23]
 
 ## Provenance & change history
 

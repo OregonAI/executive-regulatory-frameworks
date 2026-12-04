@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 78.1110 — Clearing corporation rules. Chapter 78 (Investment Securities), 
 
 ## Full text
 
-78.1110 Clearing corporation rules. A rule adopted by a clearing corporation governing rights and obligations of the clearing corporation and its participants in the clearing corporation is effective even if the rule conflicts with chapter 328, Oregon Laws 1995, and affects another party who does not consent to the rule. [1995 c.328 §11] Note: Legislative Counsel has substituted “chapter 328, Oregon Laws 1995,” for the words “this 1995 Act” in section 11, chapter 328, Oregon Laws 1995, compiled as 78.1110. Specific ORS references have not been substituted pursuant to 173.160. These sections may be determined by referring to the 1995 Comparative Section Table located in Volume 22 of ORS. 
+78.1110 Clearing corporation rules. A rule adopted by a clearing corporation governing rights and obligations of the clearing corporation and its participants in the clearing corporation is effective even if the rule conflicts with chapter 328, Oregon Laws 1995, and affects another party who does not consent to the rule. [1995 c.328 §11]
+
+Note: Legislative Counsel has substituted “chapter 328, Oregon Laws 1995,” for the words “this 1995 Act” in section 11, chapter 328, Oregon Laws 1995, compiled as 78.1110. Specific ORS references have not been substituted pursuant to 173.160. These sections may be determined by referring to the 1995 Comparative Section Table located in Volume 22 of ORS.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -55,7 +55,7 @@ ORS 285A.669 — Application for project money. Chapter 285A (Chapter 285A), 202
 
 ## Full text
 
-285A.669 Application for project money. Any Oregon port district may file with the Oregon Infrastructure Finance Authority an application to borrow money from the Oregon Port Revolving Fund for a project as provided in ORS 285A.666 to 285A.732. The application shall be filed in such a manner and contain or be accompanied by such information as the authority may prescribe. [Formerly 285.873; 2001 c.883 §9; 2009 c.830 §38] 
+285A.669 Application for project money. Any Oregon port district may file with the Oregon Infrastructure Finance Authority an application to borrow money from the Oregon Port Revolving Fund for a project as provided in ORS 285A.666 to 285A.732. The application shall be filed in such a manner and contain or be accompanied by such information as the authority may prescribe. [Formerly 285.873; 2001 c.883 §9; 2009 c.830 §38]
 
 ## Provenance & change history
 

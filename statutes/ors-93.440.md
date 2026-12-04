@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 93.440 — Proof of execution by subscribing witness. Chapter 93 (Conveyanci
 
 ## Full text
 
-93.440 Proof of execution by subscribing witness. Proof of the execution of any conveyance may be made before any officer authorized to take acknowledgments of deeds, and shall be made by a subscribing witness thereto, who shall state the place of residence of the witness, and that the witness knew the person described in and who executed the conveyance. Such proof shall not be taken unless the officer is personally acquainted with the subscribing witness, or has satisfactory evidence that the witness is the same person who was a subscribing witness to the instrument. 
+93.440 Proof of execution by subscribing witness. Proof of the execution of any conveyance may be made before any officer authorized to take acknowledgments of deeds, and shall be made by a subscribing witness thereto, who shall state the place of residence of the witness, and that the witness knew the person described in and who executed the conveyance. Such proof shall not be taken unless the officer is personally acquainted with the subscribing witness, or has satisfactory evidence that the witness is the same person who was a subscribing witness to the instrument.
 
 ## Provenance & change history
 

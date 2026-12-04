@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 329A.750 — Department of Early Learning and Care responsible for administe
 
 ## Full text
 
-329A.750 Department of Early Learning and Care responsible for administering federal funds.
-
-(1) The Department of Early Learning and Care shall be responsible, as designated by the Governor, for administering funds received by the State of Oregon pursuant to the federal Child Care and Development Block Grant Act of 2014, the Child Care and Development Fund and other federal child care funds and grants received by the State of Oregon.
+329A.750 Department of Early Learning and Care responsible for administering federal funds. (1) The Department of Early Learning and Care shall be responsible, as designated by the Governor, for administering funds received by the State of Oregon pursuant to the federal Child Care and Development Block Grant Act of 2014, the Child Care and Development Fund and other federal child care funds and grants received by the State of Oregon.
 
 (2) Through the legislative budgeting process, the Legislative Assembly shall identify the portions of the funds received by the State of Oregon pursuant to the federal Child Care and Development Block Grant Act of 2014 to be spent to provide quality child care, to provide child care subsidies and for administrative expenditures. The department shall administer the funds according to the portions identified by the Legislative Assembly.
 
-(3) The department shall submit an annual report to the Legislative Fiscal Office regarding the expenditures of the funds received by the State of Oregon pursuant to the federal Child Care and Development Block Grant Act of 2014 and the most recent estimate of the balance of the funds. [2021 c.631 §13] Note: 329A.750 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 329A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. PENALTIES 
+(3) The department shall submit an annual report to the Legislative Fiscal Office regarding the expenditures of the funds received by the State of Oregon pursuant to the federal Child Care and Development Block Grant Act of 2014 and the most recent estimate of the balance of the funds. [2021 c.631 §13]
+
+Note: 329A.750 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 329A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
+
+PENALTIES
 
 ## Provenance & change history
 

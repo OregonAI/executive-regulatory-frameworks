@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,11 +54,9 @@ ORS 72.5040 — Shipment by seller. Chapter 72 (Sales), 2025 Edition.
 
 (2) Obtain and promptly deliver or tender in due form any document necessary to enable the buyer to obtain possession of the goods or otherwise required by the agreement or by usage of trade; and
 
-(3) Promptly notify the buyer of the shipment. Failure to notify the buyer under subsection
+(3) Promptly notify the buyer of the shipment.
 
-(3) of this section or to make a proper contract under subsection
-
-(1) of this section is a ground for rejection only if material delay or loss ensues. [1961 c.726 §72.5040] 
+Failure to notify the buyer under subsection (3) of this section or to make a proper contract under subsection (1) of this section is a ground for rejection only if material delay or loss ensues. [1961 c.726 §72.5040]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 459A.947 — Producer Responsibility Fund. Chapter 459A (Chapter 459A), 2025
 
 ## Full text
 
-459A.947 Producer Responsibility Fund. The Producer Responsibility Fund is established, separate and distinct from the General Fund. The Producer Responsibility Fund consists of moneys deposited into the fund under ORS 459A.938 and moneys transferred or appropriated to the fund by the Legislative Assembly. All moneys in the Producer Responsibility Fund are continuously appropriated to the Department of Environmental Quality and may be used only to pay the costs of administering, implementing and enforcing ORS 459A.860 to 459A.975. [2021 c.681 §34] 
+459A.947 Producer Responsibility Fund. The Producer Responsibility Fund is established, separate and distinct from the General Fund. The Producer Responsibility Fund consists of moneys deposited into the fund under ORS 459A.938 and moneys transferred or appropriated to the fund by the Legislative Assembly. All moneys in the Producer Responsibility Fund are continuously appropriated to the Department of Environmental Quality and may be used only to pay the costs of administering, implementing and enforcing ORS 459A.860 to 459A.975. [2021 c.681 §34]
 
 ## Provenance & change history
 

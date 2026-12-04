@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,15 +49,13 @@ ORS 431A.900 — Civil penalty for violation of ORS 431A.855 to 431A.900. Chapte
 
 ## Full text
 
-431A.900 Civil penalty for violation of ORS 431A.855 to 431A.900.
-
-(1) In addition to any other penalty provided by law, the Attorney General may impose a civil penalty not to exceed $10,000 for each violation of ORS 431A.860, 431A.865 or 431A.870. Each improper release of information from the prescription monitoring program in violation of ORS 431A.865 is a separate violation.
+431A.900 Civil penalty for violation of ORS 431A.855 to 431A.900. (1) In addition to any other penalty provided by law, the Attorney General may impose a civil penalty not to exceed $10,000 for each violation of ORS 431A.860, 431A.865 or 431A.870. Each improper release of information from the prescription monitoring program in violation of ORS 431A.865 is a separate violation.
 
 (2) Civil penalties under this section shall be imposed as provided in ORS 183.745.
 
 (3) The Department of Justice may adopt rules as required to carry out the provisions of this section.
 
-(4) Penalties recovered under this section shall be paid into the State Treasury and credited to the General Fund. [Formerly 431.992] 
+(4) Penalties recovered under this section shall be paid into the State Treasury and credited to the General Fund. [Formerly 431.992]
 
 ## Provenance & change history
 

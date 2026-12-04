@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 646A.200 — Definitions for ORS 646A.202 and 646A.204. Chapter 646A (Chapte
 
 (1) “Credit card” has the meaning given that term in ORS 646A.212.
 
-(2) “Debit card” has the meaning given “debit instrument” in 15 U.S.C. 1693n. [Formerly 646.886] 
+(2) “Debit card” has the meaning given “debit instrument” in 15 U.S.C. 1693n. [Formerly 646.886]
 
 ## Provenance & change history
 

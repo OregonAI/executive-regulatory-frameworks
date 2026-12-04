@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.780 — Exchange of legal publications. Chapter 9 (Oregon State Bar; Attor
 
 ## Full text
 
-9.780 Exchange of legal publications. The State Court Administrator may send, free of charge, one copy of the codes, session laws and Supreme Court, Court of Appeals and Oregon Tax Court reports of this state as the same may be published, to each state and foreign country that exchanges, free of charge, its codes, session laws and equivalent reports with this state. All legal books and publications received in exchange by the state shall be added to the collection of the State of Oregon Law Library. [Amended by 1985 c.308 §3; 2001 c.779 §6] 
+9.780 Exchange of legal publications. The State Court Administrator may send, free of charge, one copy of the codes, session laws and Supreme Court, Court of Appeals and Oregon Tax Court reports of this state as the same may be published, to each state and foreign country that exchanges, free of charge, its codes, session laws and equivalent reports with this state. All legal books and publications received in exchange by the state shall be added to the collection of the State of Oregon Law Library. [Amended by 1985 c.308 §3; 2001 c.779 §6]
 
 ## Provenance & change history
 

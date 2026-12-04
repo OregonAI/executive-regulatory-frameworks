@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -61,7 +61,7 @@ ORS 419C.486 — Consideration of recommendations of committing court; case plan
 
 (2) Incorporates the perspective of the adjudicated youth and the family; and
 
-(3) Is integrated with the efforts of other agencies responsible for providing services to the adjudicated youth or the family. [1993 c.33 §240; 1995 c.770 §2; 2003 c.396 §121; 2005 c.159 §1; 2021 c.489 §84] 
+(3) Is integrated with the efforts of other agencies responsible for providing services to the adjudicated youth or the family. [1993 c.33 §240; 1995 c.770 §2; 2003 c.396 §121; 2005 c.159 §1; 2021 c.489 §84]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2020
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -72,11 +72,11 @@ ORS 419B.657 — Reports to Legislative Assembly. Chapter 419B (Chapter 419B), 2
 
 (11) The efforts the Department of Human Services and the Judicial Department have taken to ensure compliance with the provisions of ORS 419B.600 to 419B.654 and the amendments to statutes by sections 24 to 60, chapter 14, Oregon Laws 2020 (first special session), in dependency proceedings.
 
-(12) The number of ICWA compliance reports, as defined in ORS 109.266, in which the department reported the petitioner’s documentation was insufficient for the court to make a finding regarding whether the petitioner complied with the inquiry or notice requirements under ORS 419B.636
+(12) The number of ICWA compliance reports, as defined in ORS 109.266, in which the department reported the petitioner’s documentation was insufficient for the court to make a finding regarding whether the petitioner complied with the inquiry or notice requirements under ORS 419B.636 (2) or 419B.639 (2).
 
-(2) or 419B.639 (2).
+(13) The total number and the ratio of all ICWA compliance reports that indicated there was a reason to know that the child was an Indian child. [2020 s.s.1 c.14 §61; 2021 c.398 §79]
 
-(13) The total number and the ratio of all ICWA compliance reports that indicated there was a reason to know that the child was an Indian child. [2020 s.s.1 c.14 §61; 2021 c.398 §79] Note: See note under 419B.600. 
+Note: See note under 419B.600.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 88.060 — Enforcement of judgment. Chapter 88 (Foreclosure of Mortgages and
 
 ## Full text
 
-88.060 Enforcement of judgment.
-
-(1) A judgment of foreclosure and sale may be enforced by execution as provided in this section.
+88.060 Enforcement of judgment. (1) A judgment of foreclosure and sale may be enforced by execution as provided in this section.
 
 (2) If a judgment of foreclosure and sale is given, an execution may issue against the property adjudged to be sold. If the judgment is in favor of the plaintiff only, the execution may issue as in ordinary cases, but if the judgment is in favor of different persons not united in interest, the execution shall issue upon the joint request of the persons or upon the order of the court or judge on the motion of the persons.
 
-(3) If the judgment includes a money award against the defendants or any one of the defendants in person, and the net sale proceeds of the property upon which the lien is foreclosed are insufficient to satisfy the money award as to the sum remaining unsatisfied, the judgment may be enforced by execution as in ordinary cases. If the judgment is in favor of different persons not united in interest, the judgment is a separate judgment as to the persons and may be enforced accordingly. [Amended by 2003 c.576 §348; 2015 c.291 §5] 
+(3) If the judgment includes a money award against the defendants or any one of the defendants in person, and the net sale proceeds of the property upon which the lien is foreclosed are insufficient to satisfy the money award as to the sum remaining unsatisfied, the judgment may be enforced by execution as in ordinary cases. If the judgment is in favor of different persons not united in interest, the judgment is a separate judgment as to the persons and may be enforced accordingly. [Amended by 2003 c.576 §348; 2015 c.291 §5]
 
 ## Provenance & change history
 

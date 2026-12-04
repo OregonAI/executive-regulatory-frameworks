@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475C.413 — Authority of law enforcement to enforce ORS 475C.005 to 475C.52
 
 ## Full text
 
-475C.413 Authority of law enforcement to enforce ORS 475C.005 to 475C.525. The law enforcement officers of this state may enforce ORS 475C.005 to 475C.525 and assist the Oregon Liquor and Cannabis Commission in detecting violations of ORS 475C.005 to 475C.525 and apprehending offenders. A law enforcement officer who has notice, knowledge or reasonable ground of suspicion of a violation of ORS 475C.005 to 475C.525 shall immediately notify the district attorney who has jurisdiction over the violation and furnish the district attorney who has jurisdiction over the violation with names and addresses of any witnesses to the violation or other information related to the violation. [Formerly 475B.429] 
+475C.413 Authority of law enforcement to enforce ORS 475C.005 to 475C.525. The law enforcement officers of this state may enforce ORS 475C.005 to 475C.525 and assist the Oregon Liquor and Cannabis Commission in detecting violations of ORS 475C.005 to 475C.525 and apprehending offenders. A law enforcement officer who has notice, knowledge or reasonable ground of suspicion of a violation of ORS 475C.005 to 475C.525 shall immediately notify the district attorney who has jurisdiction over the violation and furnish the district attorney who has jurisdiction over the violation with names and addresses of any witnesses to the violation or other information related to the violation. [Formerly 475B.429]
 
 ## Provenance & change history
 

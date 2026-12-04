@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 659A.228 — Discrimination for reporting violation of election laws prohibi
 
 ## Full text
 
-659A.228 Discrimination for reporting violation of election laws prohibited.
+659A.228 Discrimination for reporting violation of election laws prohibited. (1) In addition to the conduct prohibited in ORS 659A.199, it is an unlawful employment practice for a person to discriminate or retaliate against another person with respect to hire or tenure, compensation or other terms, conditions or privileges of employment for the reason that the person has in good faith reported information that the person believes is evidence of a violation of a state or federal election law, rule or regulation.
 
-(1) In addition to the conduct prohibited in ORS 659A.199, it is an unlawful employment practice for a person to discriminate or retaliate against another person with respect to hire or tenure, compensation or other terms, conditions or privileges of employment for the reason that the person has in good faith reported information that the person believes is evidence of a violation of a state or federal election law, rule or regulation.
+(2) This section applies only to a person who pays money or offers other valuable consideration for obtaining signatures of electors on a state initiative, referendum or recall petition or on a prospective petition for a state measure to be initiated. [2013 c.519 §7]
 
-(2) This section applies only to a person who pays money or offers other valuable consideration for obtaining signatures of electors on a state initiative, referendum or recall petition or on a prospective petition for a state measure to be initiated. [2013 c.519 §7] (Initiating or Aiding Administrative, Criminal or Civil Proceeding) 
+(Initiating or Aiding Administrative, Criminal or Civil Proceeding)
 
 ## Provenance & change history
 

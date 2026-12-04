@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 70.600 — Construction to promote uniformity. Chapter 70 (Limited Partnersh
 
 ## Full text
 
-70.600 Construction to promote uniformity. This chapter shall be so applied and construed to carry out its general purpose of making the law with respect to limited partnerships uniform among states enacting this chapter. [Formerly 70.450] 
+70.600 Construction to promote uniformity. This chapter shall be so applied and construed to carry out its general purpose of making the law with respect to limited partnerships uniform among states enacting this chapter. [Formerly 70.450]
 
 ## Provenance & change history
 

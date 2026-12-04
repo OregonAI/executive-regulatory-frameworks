@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,9 @@ ORS 97.153 — Diagnostic or therapeutic radioisotopes in body. Chapter 97 (Righ
 
 ## Full text
 
-97.153 Diagnostic or therapeutic radioisotopes in body. Notwithstanding section 14, chapter 653, Oregon Laws 1991, or ORS 469.525, diagnostic or therapeutic radioisotopes remaining inside the uncremated or unreduced body of a deceased person may be buried, entombed or otherwise disposed of in a cemetery or other lawful place for the burial, entombment or other disposal of the uncremated or unreduced body of the deceased person even though the body contains low-level radioactive waste as defined under 42 U.S.C. 2021(b) as of January 1, 1995, by-product material as defined under 42 U.S.C. 2014 as of January 1, 1995, or special nuclear material exempted by the United States Nuclear Regulatory Commission as of January 1, 1995, under authority of 42 U.S.C. 2077(d). [1995 c.252 §1; 2021 c.296 §6] Note: 97.153 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 97 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+97.153 Diagnostic or therapeutic radioisotopes in body. Notwithstanding section 14, chapter 653, Oregon Laws 1991, or ORS 469.525, diagnostic or therapeutic radioisotopes remaining inside the uncremated or unreduced body of a deceased person may be buried, entombed or otherwise disposed of in a cemetery or other lawful place for the burial, entombment or other disposal of the uncremated or unreduced body of the deceased person even though the body contains low-level radioactive waste as defined under 42 U.S.C. 2021(b) as of January 1, 1995, by-product material as defined under 42 U.S.C. 2014 as of January 1, 1995, or special nuclear material exempted by the United States Nuclear Regulatory Commission as of January 1, 1995, under authority of 42 U.S.C. 2077(d). [1995 c.252 §1; 2021 c.296 §6]
+
+Note: 97.153 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 97 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

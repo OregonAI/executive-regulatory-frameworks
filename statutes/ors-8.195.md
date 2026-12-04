@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 8.195 — Appointment of trial court administrators; removal. Chapter 8 (Cou
 
 ## Full text
 
-8.195 Appointment of trial court administrators; removal.
+8.195 Appointment of trial court administrators; removal. (1) Subject to applicable provisions of a personnel plan established by the Chief Justice of the Supreme Court, a person to serve as trial court administrator for:
 
-(1) Subject to applicable provisions of a personnel plan established by the Chief Justice of the Supreme Court, a person to serve as trial court administrator for: (a) One judicial district shall be appointed by the presiding judge for the judicial district, with the approval of a majority of the circuit court judges in the district. (b) The circuit court in a judicial district shall be appointed by the presiding judge for the judicial district, with the approval of a majority of the circuit court judges. (c) Two or more adjoining judicial districts shall be appointed by the presiding judges for the judicial districts, with the approval of a majority of the circuit court judges in the districts.
+(a) One judicial district shall be appointed by the presiding judge for the judicial district, with the approval of a majority of the circuit court judges in the district.
 
-(2) A trial court administrator may be removed from the office by the appointing presiding judge as provided in a personnel plan established by the Chief Justice of the Supreme Court. [1981 s.s. c.3 §9; 1995 c.658 §18; 1995 c.781 §18] 
+(b) The circuit court in a judicial district shall be appointed by the presiding judge for the judicial district, with the approval of a majority of the circuit court judges.
+
+(c) Two or more adjoining judicial districts shall be appointed by the presiding judges for the judicial districts, with the approval of a majority of the circuit court judges in the districts.
+
+(2) A trial court administrator may be removed from the office by the appointing presiding judge as provided in a personnel plan established by the Chief Justice of the Supreme Court. [1981 s.s. c.3 §9; 1995 c.658 §18; 1995 c.781 §18]
 
 ## Provenance & change history
 

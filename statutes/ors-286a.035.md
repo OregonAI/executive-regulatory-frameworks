@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,25 +49,35 @@ ORS 286A.035 — Bond budget authorization. Chapter 286A (Chapter 286A), 2025 Ed
 
 ## Full text
 
-286A.035 Bond budget authorization.
-
-(1) Each related agency shall report the plans of the related agency for the issuance of bonds during the next biennium. The related agency shall submit the related agency’s report to the Governor by a date determined by the Governor and shall include in the report a description of bonds that the related agency intends to retire or defease during the next biennium.
+286A.035 Bond budget authorization. (1) Each related agency shall report the plans of the related agency for the issuance of bonds during the next biennium. The related agency shall submit the related agency’s report to the Governor by a date determined by the Governor and shall include in the report a description of bonds that the related agency intends to retire or defease during the next biennium.
 
 (2) On or before a date determined by the Governor, the State Treasurer shall advise the Governor on the prudent maximum amount of bonds to be issued for each bond program. The State Treasurer shall consider available economic and financial data in preparing advice to be given to the Governor.
 
-(3) As part of the Governor’s budget described in ORS 291.216, the Governor shall: (a) Consider the prudent maximum amounts advised by the State Treasurer pursuant to subsection
+(3) As part of the Governor’s budget described in ORS 291.216, the Governor shall:
 
-(2) of this section to determine the Governor’s total recommended amount; and (b) Recommend to the Legislative Assembly the total amount of bonds the State Treasurer may issue for each bond program for a biennium.
+(a) Consider the prudent maximum amounts advised by the State Treasurer pursuant to subsection (2) of this section to determine the Governor’s total recommended amount; and
 
-(4) The Legislative Assembly shall determine the amount of bonds the State Treasurer may issue for each state agency for a biennium. Except as provided in subsection
+(b) Recommend to the Legislative Assembly the total amount of bonds the State Treasurer may issue for each bond program for a biennium.
 
-(5) of this section, if the Legislative Assembly fails to make the determination described in this subsection by the first day of the biennium, the unused portion of the authorization the Legislative Assembly made for the preceding biennium is deemed to carry forward for the current biennium at the amount authorized for the preceding biennium until the earlier of: (a) The date on which legislation authorizing the amount of bonds for the current biennium is enacted; or (b) The date on which the Legislative Assembly adjourns sine die.
+(4) The Legislative Assembly shall determine the amount of bonds the State Treasurer may issue for each state agency for a biennium. Except as provided in subsection (5) of this section, if the Legislative Assembly fails to make the determination described in this subsection by the first day of the biennium, the unused portion of the authorization the Legislative Assembly made for the preceding biennium is deemed to carry forward for the current biennium at the amount authorized for the preceding biennium until the earlier of:
+
+(a) The date on which legislation authorizing the amount of bonds for the current biennium is enacted; or
+
+(b) The date on which the Legislative Assembly adjourns sine die.
 
 (5) The unused portion of the amount of pass-through revenue bonds authorized for issuance in the preceding biennium is deemed to carry forward for the current biennium until the date on which legislation authorizing the amount of pass-through revenue bonds for the current biennium is enacted.
 
-(6) The amount of bonds that may be issued under bond programs may be modified by the Governor. However, the Governor may not modify the amount of bonds that may be issued under bond programs in a way that would cause the maximum amount established by the Legislative Assembly for a category of bond programs to be exceeded if the Legislative Assembly: (a) Has categorized the bonds that may be issued under bond programs as general obligation, direct revenue and pass-through revenue bonds; and (b) Assigned a maximum amount to each category.
+(6) The amount of bonds that may be issued under bond programs may be modified by the Governor. However, the Governor may not modify the amount of bonds that may be issued under bond programs in a way that would cause the maximum amount established by the Legislative Assembly for a category of bond programs to be exceeded if the Legislative Assembly:
 
-(7) This section applies to bonds: (a) Unless the bonds are expressly exempted from the requirements of this section. (b) Except refunding bonds. [2007 c.783 §9; 2013 c.766 §1; 2015 c.767 §8; 2015 c.828 §28; 2016 c.117 §47; 2023 c.174 §1; 2023 c.237 §1] 
+(a) Has categorized the bonds that may be issued under bond programs as general obligation, direct revenue and pass-through revenue bonds; and
+
+(b) Assigned a maximum amount to each category.
+
+(7) This section applies to bonds:
+
+(a) Unless the bonds are expressly exempted from the requirements of this section.
+
+(b) Except refunding bonds. [2007 c.783 §9; 2013 c.766 §1; 2015 c.767 §8; 2015 c.828 §28; 2016 c.117 §47; 2023 c.174 §1; 2023 c.237 §1]
 
 ## Provenance & change history
 

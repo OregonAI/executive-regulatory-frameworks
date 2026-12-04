@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 12.115 — Action for negligent injury to person or property. Chapter 12 (Li
 
 ## Full text
 
-12.115 Action for negligent injury to person or property.
+12.115 Action for negligent injury to person or property. (1) In no event shall any action for negligent injury to person or property of another be commenced more than 10 years from the date of the act or omission complained of.
 
-(1) In no event shall any action for negligent injury to person or property of another be commenced more than 10 years from the date of the act or omission complained of.
-
-(2) Nothing in this section shall be construed to extend any period of limitation otherwise established by law, including but not limited to the limitations established by ORS 12.110. [1967 c.406 §2] 
+(2) Nothing in this section shall be construed to extend any period of limitation otherwise established by law, including but not limited to the limitations established by ORS 12.110. [1967 c.406 §2]
 
 ## Provenance & change history
 

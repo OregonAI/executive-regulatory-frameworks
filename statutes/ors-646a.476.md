@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,17 @@ ORS 646A.476 — Civil action for damages; attorney fees; limitation on actions.
 
 ## Full text
 
-646A.476 Civil action for damages; attorney fees; limitation on actions.
+646A.476 Civil action for damages; attorney fees; limitation on actions. (1) In addition to pursuing any other remedy, a consumer may bring a private cause of action to recover damages caused by a violation of any provision of ORS 646A.460 to 646A.476. The court shall award a consumer who prevails in such an action pecuniary loss and noneconomic damages, together with costs, disbursements, reasonable attorney fees and any equitable relief that the court determines is appropriate. Pecuniary loss caused by a violation of ORS 646A.460 to 646A.476 shall include collateral costs, beginning at the time of the violation, whether or not the consumer acquired the rights provided by ORS 646A.466. If a consumer has submitted a dispute arising under ORS 646A.460 to 646A.476 to a dispute resolution procedure as described in ORS 646A.472, the consumer may not bring a private cause of action under this section relating to that dispute until a decision resulting from the dispute resolution procedure has been issued or until the consumer has withdrawn the dispute from the dispute resolution procedure.
 
-(1) In addition to pursuing any other remedy, a consumer may bring a private cause of action to recover damages caused by a violation of any provision of ORS 646A.460 to 646A.476. The court shall award a consumer who prevails in such an action pecuniary loss and noneconomic damages, together with costs, disbursements, reasonable attorney fees and any equitable relief that the court determines is appropriate. Pecuniary loss caused by a violation of ORS 646A.460 to 646A.476 shall include collateral costs, beginning at the time of the violation, whether or not the consumer acquired the rights provided by ORS 646A.466. If a consumer has submitted a dispute arising under ORS 646A.460 to 646A.476 to a dispute resolution procedure as described in ORS 646A.472, the consumer may not bring a private cause of action under this section relating to that dispute until a decision resulting from the dispute resolution procedure has been issued or until the consumer has withdrawn the dispute from the dispute resolution procedure.
+(2) If a consumer appeals to a court from a decision resulting from the dispute resolution procedure described in ORS 646A.472 because the consumer was not granted one of the remedies by ORS 646A.460 to 646A.476, and the consumer is granted one of the remedies by the court, the consumer shall be awarded:
 
-(2) If a consumer appeals to a court from a decision resulting from the dispute resolution procedure described in ORS 646A.472 because the consumer was not granted one of the remedies by ORS 646A.460 to 646A.476, and the consumer is granted one of the remedies by the court, the consumer shall be awarded: (a) Up to three times the amount of any damages awarded if the court finds that the party opposing the consumer did not act in good faith in the dispute resolution procedure; (b) Reasonable attorney fees; and (c) Any fees incurred in the dispute resolution procedure and any judicial action.
+(a) Up to three times the amount of any damages awarded if the court finds that the party opposing the consumer did not act in good faith in the dispute resolution procedure;
 
-(3) If the party opposing the consumer is the prevailing party in an action brought under subsection
+(b) Reasonable attorney fees; and
 
-(1) or
+(c) Any fees incurred in the dispute resolution procedure and any judicial action.
 
-(2) of this section, the party opposing the consumer shall be entitled to reasonable attorney fees if the court finds the action to have been frivolous.
+(3) If the party opposing the consumer is the prevailing party in an action brought under subsection (1) or (2) of this section, the party opposing the consumer shall be entitled to reasonable attorney fees if the court finds the action to have been frivolous.
 
 (4) Any action brought under this section shall be commenced during the period beginning one year after the date the assistive device was originally delivered to the consumer and ending two years later. [Formerly 646.498]
 

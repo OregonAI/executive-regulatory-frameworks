@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 419B.896 — Subpoena for production of books, papers, documents and other t
 
 (1) Quash or modify the subpoena if it is unreasonable and oppressive; or
 
-(2) Condition denial of the motion upon the advancement by the person in whose behalf the subpoena is issued of the reasonable cost of producing the books, papers, documents or other tangible things. [2001 c.622 §26; 2003 c.14 §228] 
+(2) Condition denial of the motion upon the advancement by the person in whose behalf the subpoena is issued of the reasonable cost of producing the books, papers, documents or other tangible things. [2001 c.622 §26; 2003 c.14 §228]
 
 ## Provenance & change history
 

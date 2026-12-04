@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 543A.145 — Water right certificate. Chapter 543A (Chapter 543A), 2025 Edit
 
 (4) If for a federally licensed project, include a provision allowing the Water Resources Department to amend conditions or limitations on the water right after the Federal Energy Regulatory Commission issues the federal license for the project; and
 
-(5) Include conditions allowing the department to reopen the certificate on a clear showing of a significant threat to the public health or safety or the environment that was not identified and addressed during the most recent project authorization proceeding, and that requires modification of the certificate. [1997 c.449 §29] 
+(5) Include conditions allowing the department to reopen the certificate on a clear showing of a significant threat to the public health or safety or the environment that was not identified and addressed during the most recent project authorization proceeding, and that requires modification of the certificate. [1997 c.449 §29]
 
 ## Provenance & change history
 

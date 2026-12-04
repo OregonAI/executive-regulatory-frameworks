@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 286A.110 — Agreements for exchange of interest rates. Chapter 286A (Chapte
 
 ## Full text
 
-286A.110 Agreements for exchange of interest rates.
+286A.110 Agreements for exchange of interest rates. (1) A related agency with the approval of the State Treasurer, or the State Treasurer on behalf of a related agency, may enter into agreements for exchange of interest rates with counterparties. Agreements for exchange of interest rates may be made to manage payment, interest rate, spread or similar exposure undertaken in connection with a related bond upon a determination by the related agency, or by the State Treasurer on behalf of the related agency, that the agreement benefits the State of Oregon.
 
-(1) A related agency with the approval of the State Treasurer, or the State Treasurer on behalf of a related agency, may enter into agreements for exchange of interest rates with counterparties. Agreements for exchange of interest rates may be made to manage payment, interest rate, spread or similar exposure undertaken in connection with a related bond upon a determination by the related agency, or by the State Treasurer on behalf of the related agency, that the agreement benefits the State of Oregon.
+(2) Subject to covenants applicable to a related bond and the limitations of this section, payments required under an agreement for the exchange of interest rates by the related agency, or the State Treasurer on behalf of the related agency, may:
 
-(2) Subject to covenants applicable to a related bond and the limitations of this section, payments required under an agreement for the exchange of interest rates by the related agency, or the State Treasurer on behalf of the related agency, may: (a) Be treated as interest payments on the related bond; (b) Be made from revenues or other moneys that are pledged or otherwise committed to pay the related bond; and (c) Rank in an order of priority of payment relative to the payment of the related bond as the related agency, or the State Treasurer on behalf of the related agency, determines.
+(a) Be treated as interest payments on the related bond;
+
+(b) Be made from revenues or other moneys that are pledged or otherwise committed to pay the related bond; and
+
+(c) Rank in an order of priority of payment relative to the payment of the related bond as the related agency, or the State Treasurer on behalf of the related agency, determines.
 
 (3) In connection with entering into an agreement under this section, a related agency, or the State Treasurer on behalf of the related agency, may enter into a credit enhancement device for an agreement for exchange of interest rates.
 
@@ -60,7 +64,11 @@ ORS 286A.110 — Agreements for exchange of interest rates. Chapter 286A (Chapte
 
 (5) With the approval of the State Treasurer, a related agency may use moneys derived from the issuance and sale of bonds to pay termination payments due under an agreement entered into under this section.
 
-(6) A related agency, with the approval of the State Treasurer, may: (a) Create reserves to pay amounts due under an agreement for exchange of interest rates; and (b) Fund the reserves with moneys derived from the issuance and sale of bonds or from revenues or other moneys described in subsection (2)(b) of this section. [2007 c.783 §10] 
+(6) A related agency, with the approval of the State Treasurer, may:
+
+(a) Create reserves to pay amounts due under an agreement for exchange of interest rates; and
+
+(b) Fund the reserves with moneys derived from the issuance and sale of bonds or from revenues or other moneys described in subsection (2)(b) of this section. [2007 c.783 §10]
 
 ## Provenance & change history
 

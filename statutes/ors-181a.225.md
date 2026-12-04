@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,17 +49,33 @@ ORS 181A.225 — Reporting of crime statistics. Chapter 181A (State Police; Publ
 
 ## Full text
 
-181A.225 Reporting of crime statistics.
+181A.225 Reporting of crime statistics. (1) All law enforcement agencies shall report to the Department of State Police statistics concerning crimes:
 
-(1) All law enforcement agencies shall report to the Department of State Police statistics concerning crimes: (a) As directed by the department, for purposes of the Uniform Crime Reporting System of the Federal Bureau of Investigation. (b) As otherwise directed by the Governor concerning general criminal categories of criminal activities but not individual criminal records. (c) Motivated by prejudice based on the perceived race, color, religion, national origin, sexual orientation, disability or gender identity of the victim. (d) And other incidents arising out of domestic disturbances under ORS 133.055
+(a) As directed by the department, for purposes of the Uniform Crime Reporting System of the Federal Bureau of Investigation.
 
-(2) and 133.310 (3).
+(b) As otherwise directed by the Governor concerning general criminal categories of criminal activities but not individual criminal records.
 
-(2) The department shall prepare: (a) Quarterly and annual reports for the use of agencies reporting under subsection
+(c) Motivated by prejudice based on the perceived race, color, religion, national origin, sexual orientation, disability or gender identity of the victim.
 
-(1) of this section, and others having an interest therein; (b) An annual public report of the statistics on the incidence of crime motivated by prejudice based on the perceived race, color, religion, national origin, sexual orientation, disability or gender identity of the victim; (c) Quarterly and annual reports of the statistics on the incidence of crimes and incidents of domestic disturbances; and (d) Special reports as directed by the Governor. (3)(a) The department shall report to the Oregon Criminal Justice Commission, continually and at least quarterly, all primary data collected pursuant to subsection
+(d) And other incidents arising out of domestic disturbances under ORS 133.055 (2) and 133.310 (3).
 
-(1) of this section. (b) The data reported to, and maintained by, the commission under this subsection: (A) Shall be used only for statistical purposes and not for any other purpose. (B) Is exempt from public disclosure if the data directly identifies any individual involved in a bias crime. [Formerly 181.550; 2019 c.553 §3] 
+(2) The department shall prepare:
+
+(a) Quarterly and annual reports for the use of agencies reporting under subsection (1) of this section, and others having an interest therein;
+
+(b) An annual public report of the statistics on the incidence of crime motivated by prejudice based on the perceived race, color, religion, national origin, sexual orientation, disability or gender identity of the victim;
+
+(c) Quarterly and annual reports of the statistics on the incidence of crimes and incidents of domestic disturbances; and
+
+(d) Special reports as directed by the Governor.
+
+(3)(a) The department shall report to the Oregon Criminal Justice Commission, continually and at least quarterly, all primary data collected pursuant to subsection (1) of this section.
+
+(b) The data reported to, and maintained by, the commission under this subsection:
+
+(A) Shall be used only for statistical purposes and not for any other purpose.
+
+(B) Is exempt from public disclosure if the data directly identifies any individual involved in a bias crime. [Formerly 181.550; 2019 c.553 §3]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,19 @@ ORS 419A.096 — Duties of Judicial Department in administering boards. Chapter 
 
 ## Full text
 
-419A.096 Duties of Judicial Department in administering boards.
+419A.096 Duties of Judicial Department in administering boards. (1) Subject to the availability of funds, the Judicial Department, in accordance with the direction of the Supreme Court of the State of Oregon, shall:
 
-(1) Subject to the availability of funds, the Judicial Department, in accordance with the direction of the Supreme Court of the State of Oregon, shall: (a) Establish and approve policies and procedures for the operation of local citizen review boards; (b) Approve and cause to have conducted training programs for local citizen review board members; (c) Provide consultation services on request to local citizen review boards; (d) Establish reporting procedures to be followed by the local citizen review boards to provide data for the evaluation of ORS 419A.090 to 419A.128, 419B.470, 419B.473, 419B.476, 419B.500 and 419B.502; and (e) Employ staff and provide for support services for the local citizen review boards.
+(a) Establish and approve policies and procedures for the operation of local citizen review boards;
 
-(2) The Supreme Court shall establish requirements and procedures necessary for compliance with subsection
+(b) Approve and cause to have conducted training programs for local citizen review board members;
 
-(1) of this section and shall direct the State Court Administrator to carry out duties prescribed by the Supreme Court relating to the administration of the local citizen review board program established under this section and ORS 419A.090, 419A.092, 419A.094 and 419A.098. [1993 c.33 §21] 
+(c) Provide consultation services on request to local citizen review boards;
+
+(d) Establish reporting procedures to be followed by the local citizen review boards to provide data for the evaluation of ORS 419A.090 to 419A.128, 419B.470, 419B.473, 419B.476, 419B.500 and 419B.502; and
+
+(e) Employ staff and provide for support services for the local citizen review boards.
+
+(2) The Supreme Court shall establish requirements and procedures necessary for compliance with subsection (1) of this section and shall direct the State Court Administrator to carry out duties prescribed by the Supreme Court relating to the administration of the local citizen review board program established under this section and ORS 419A.090, 419A.092, 419A.094 and 419A.098. [1993 c.33 §21]
 
 ## Provenance & change history
 

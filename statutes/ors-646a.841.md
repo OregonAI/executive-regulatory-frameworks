@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,11 @@ ORS 646A.841 — Enforcement. Chapter 646A (Trade Regulation), 2025 Edition.
 
 (1) Suspend or revoke the person’s limited license issued under ORS 646A.823;
 
-(2) Modify the terms of the person’s limited license issued under ORS 646A.823 to limit: (a) The locations at which a vendor policyholder may issue, sell or offer for sale portable electronics insurance coverage; or (b) The ability of employees, agents or authorized representatives of the vendor policyholder to issue, sell or offer for sale portable electronics insurance coverage; and
+(2) Modify the terms of the person’s limited license issued under ORS 646A.823 to limit:
+
+(a) The locations at which a vendor policyholder may issue, sell or offer for sale portable electronics insurance coverage; or
+
+(b) The ability of employees, agents or authorized representatives of the vendor policyholder to issue, sell or offer for sale portable electronics insurance coverage; and
 
 (3) Impose a civil penalty in the manner provided in ORS 183.745 not to exceed $1,000 per violation or $10,000 for multiple violations. [Formerly 646A.592]
 

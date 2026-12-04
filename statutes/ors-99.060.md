@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 99.060 — Effect of failure to remove logs from another’s land. Chapter 9
 
 ## Full text
 
-99.060 Effect of failure to remove logs from another’s land. If any person fails to remove and reclaim logs, timber or any part of a fallen tree within one year after it is cast upon private property as provided in ORS 99.050, it is deemed abandoned and the title thereto vests in the person entitled to the possession of the land upon which the same is found. 
+99.060 Effect of failure to remove logs from another’s land. If any person fails to remove and reclaim logs, timber or any part of a fallen tree within one year after it is cast upon private property as provided in ORS 99.050, it is deemed abandoned and the title thereto vests in the person entitled to the possession of the land upon which the same is found.
 
 ## Provenance & change history
 

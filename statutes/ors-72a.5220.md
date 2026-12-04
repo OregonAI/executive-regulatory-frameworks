@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 72A.5220 — Lessee’s right to goods on lessor’s insolvency. Chapter 72A
 
 ## Full text
 
-72A.5220 Lessee’s right to goods on lessor’s insolvency.
+72A.5220 Lessee’s right to goods on lessor’s insolvency. (1) Subject to subsection (2) of this section and even though the goods have not been shipped, a lessee who has paid a part or all of the rent and security for goods identified to a lease contract as provided in ORS 72A.2170 on making and keeping good a tender of any unpaid portion of the rent and security due under the lease contract may recover the goods identified from the lessor if the lessor becomes insolvent within 10 days after receipt of the first installment of rent and security.
 
-(1) Subject to subsection
-
-(2) of this section and even though the goods have not been shipped, a lessee who has paid a part or all of the rent and security for goods identified to a lease contract as provided in ORS 72A.2170 on making and keeping good a tender of any unpaid portion of the rent and security due under the lease contract may recover the goods identified from the lessor if the lessor becomes insolvent within 10 days after receipt of the first installment of rent and security.
-
-(2) A lessee acquires the right to recover goods identified to a lease contract only if they conform to the lease contract. [1989 c.676 §69] 
+(2) A lessee acquires the right to recover goods identified to a lease contract only if they conform to the lease contract. [1989 c.676 §69]
 
 ## Provenance & change history
 

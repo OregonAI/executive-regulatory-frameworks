@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -63,7 +63,7 @@ ORS 36.105 — Declaration of purpose of ORS 36.100 to 36.238. Chapter 36 (Media
 
 (6) Foster the development or expansion of integrated, flexible and diverse state agency programs that involve state and local agencies and the public and that provide for use of alternative means of dispute resolution pursuant to ORS 183.502; and
 
-(7) Foster efforts to integrate community, judicial and state agency dispute resolution programs. [1989 c.718 §2; 1997 c.706 §3; 2003 c.791 §10] 
+(7) Foster efforts to integrate community, judicial and state agency dispute resolution programs. [1989 c.718 §2; 1997 c.706 §3; 2003 c.791 §10]
 
 ## Provenance & change history
 

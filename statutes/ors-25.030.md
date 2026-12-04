@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,9 @@ ORS 25.030 — When payment payable to bank account or escrow agent. Chapter 25 
 
 ## Full text
 
-25.030 When payment payable to bank account or escrow agent.
+25.030 When payment payable to bank account or escrow agent. (1) Support orders in respect of obligees not subject to ORS 25.020 may provide for payment under the order to a checking or savings account or by electronic transfer to an account maintained by an escrow agent, licensed under ORS 696.511, for distribution to the obligee, if the obligor and obligee have so elected or if the court in its discretion believes that payment to a checking or savings account or payment by electronic transfer to an account maintained by a licensed escrow agent will be in the best interest of the parties.
 
-(1) Support orders in respect of obligees not subject to ORS 25.020 may provide for payment under the order to a checking or savings account or by electronic transfer to an account maintained by an escrow agent, licensed under ORS 696.511, for distribution to the obligee, if the obligor and obligee have so elected or if the court in its discretion believes that payment to a checking or savings account or payment by electronic transfer to an account maintained by a licensed escrow agent will be in the best interest of the parties.
-
-(2) Subsection
-
-(1) of this section applies only if an election has been made as provided in ORS 25.130. [Formerly 23.767; 1989 c.976 §36; 1991 c.230 §32; 1997 c.872 §4; 1999 c.80 §78; 2003 c.210 §1] 
+(2) Subsection (1) of this section applies only if an election has been made as provided in ORS 25.130. [Formerly 23.767; 1989 c.976 §36; 1991 c.230 §32; 1997 c.872 §4; 1999 c.80 §78; 2003 c.210 §1]
 
 ## Provenance & change history
 

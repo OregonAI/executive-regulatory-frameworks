@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475C.710 — Authority to retain portion of tax to pay expenses incurred. Ch
 
 ## Full text
 
-475C.710 Authority to retain portion of tax to pay expenses incurred. For the purpose of compensating marijuana retailers for expenses incurred in collecting the tax imposed under ORS 475C.674, each marijuana retailer is permitted to deduct and retain two percent of the amount of taxes that are collected by the marijuana retailer from all retail sales of marijuana items conducted by the marijuana retailer. [Formerly 475B.745] 
+475C.710 Authority to retain portion of tax to pay expenses incurred. For the purpose of compensating marijuana retailers for expenses incurred in collecting the tax imposed under ORS 475C.674, each marijuana retailer is permitted to deduct and retain two percent of the amount of taxes that are collected by the marijuana retailer from all retail sales of marijuana items conducted by the marijuana retailer. [Formerly 475B.745]
 
 ## Provenance & change history
 

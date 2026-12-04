@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,17 +50,39 @@ ORS 475C.229 — Prohibition against importing or exporting marijuana items. Cha
 
 ## Full text
 
-475C.229 Prohibition against importing or exporting marijuana items.
+475C.229 Prohibition against importing or exporting marijuana items. (1) For purposes of this section:
 
-(1) For purposes of this section: (a) “Export” includes placing a marijuana item in any mode of transportation for hire, such as luggage, mail or parcel delivery, even if the transportation of the marijuana item is intercepted prior to the marijuana item leaving this state. (b) “Marijuana item” includes an industrial hemp commodity or product that exceeds the greater of: (A) A concentration of 0.3 percent total delta-9-tetrahydrocannabinol; or (B) The concentration of total delta-9-tetrahydrocannabinol allowed under federal law.
+(a) “Export” includes placing a marijuana item in any mode of transportation for hire, such as luggage, mail or parcel delivery, even if the transportation of the marijuana item is intercepted prior to the marijuana item leaving this state.
+
+(b) “Marijuana item” includes an industrial hemp commodity or product that exceeds the greater of:
+
+(A) A concentration of 0.3 percent total delta-9-tetrahydrocannabinol; or
+
+(B) The concentration of total delta-9-tetrahydrocannabinol allowed under federal law.
 
 (2) A person may not import marijuana items into this state or export marijuana items from this state.
 
-(3) A violation of this section is a Class B violation, except: (a) As provided in subsection
+(3) A violation of this section is a Class B violation, except:
 
-(4) of this section; or (b) If the item is industrial hemp and does not exceed a total delta-9-tetrahydrocannabinol concentration of one percent.
+(a) As provided in subsection (4) of this section; or
 
-(4) A violation of this section is a: (a) Class A misdemeanor, if the importation or exportation: (A) Is not for consideration and the person holds a license issued under ORS 475C.065, 475C.085, 475C.093 or 475C.097; or (B) Concerns an amount of marijuana items that exceeds the applicable maximum amount specified in ORS 475C.337 (1)(a) to (f). (b) Class C felony, if the importation or exportation: (A) Is for consideration and the person holds a license issued under ORS 475C.065, 475C.085, 475C.093 or 475C.097; (B) Concerns an amount of marijuana items that exceeds 16 times the applicable maximum amount specified in ORS 475C.337 (1)(a) to (f); or (C) Concerns a cannabinoid extract that was not purchased from a marijuana retailer that holds a license issued under ORS 475C.097. [Formerly 475B.227] 
+(b) If the item is industrial hemp and does not exceed a total delta-9-tetrahydrocannabinol concentration of one percent.
+
+(4) A violation of this section is a:
+
+(a) Class A misdemeanor, if the importation or exportation:
+
+(A) Is not for consideration and the person holds a license issued under ORS 475C.065, 475C.085, 475C.093 or 475C.097; or
+
+(B) Concerns an amount of marijuana items that exceeds the applicable maximum amount specified in ORS 475C.337 (1)(a) to (f).
+
+(b) Class C felony, if the importation or exportation:
+
+(A) Is for consideration and the person holds a license issued under ORS 475C.065, 475C.085, 475C.093 or 475C.097;
+
+(B) Concerns an amount of marijuana items that exceeds 16 times the applicable maximum amount specified in ORS 475C.337 (1)(a) to (f); or
+
+(C) Concerns a cannabinoid extract that was not purchased from a marijuana retailer that holds a license issued under ORS 475C.097. [Formerly 475B.227]
 
 ## Provenance & change history
 

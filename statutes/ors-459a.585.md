@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,9 @@ ORS 459A.585 — Enforcement powers of commission. Chapter 459A (Chapter 459A), 
 
 ## Full text
 
-459A.585 Enforcement powers of commission. The Environmental Quality Commission shall have the power to enforce compliance with or restrain violation of ORS 459A.580 or any rule adopted under ORS 459A.575 in the same manner provided for enforcement proceedings under ORS chapters 468, 468A and 468B. [Formerly 468.868] Note: See note under 459A.552. 
+459A.585 Enforcement powers of commission. The Environmental Quality Commission shall have the power to enforce compliance with or restrain violation of ORS 459A.580 or any rule adopted under ORS 459A.575 in the same manner provided for enforcement proceedings under ORS chapters 468, 468A and 468B. [Formerly 468.868]
+
+Note: See note under 459A.552.
 
 ## Provenance & change history
 

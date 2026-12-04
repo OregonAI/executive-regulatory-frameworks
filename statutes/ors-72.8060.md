@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 72.8060 — Express warranty. Chapter 72 (Sales), 2025 Edition.
 
 ## Full text
 
-72.8060 Express warranty.
-
-(1) A written statement arising out of a sale to the consumer of a consumer good pursuant to which statement the manufacturer, distributor or retailer undertakes to preserve or maintain the utility or performance of the consumer good or provide compensation if there is a failure in utility or performance of the consumer good is an express warranty.
+72.8060 Express warranty. (1) A written statement arising out of a sale to the consumer of a consumer good pursuant to which statement the manufacturer, distributor or retailer undertakes to preserve or maintain the utility or performance of the consumer good or provide compensation if there is a failure in utility or performance of the consumer good is an express warranty.
 
 (2) A retailer, distributor or manufacturer expressly warrants that the whole of goods sold conforms to any sample or model of the goods sold.
 
@@ -58,7 +56,9 @@ ORS 72.8060 — Express warranty. Chapter 72 (Sales), 2025 Edition.
 
 (4) Mere affirmation of the value of goods or a statement purporting to be merely an opinion or commendation of goods does not create a warranty.
 
-(5) Statements or representations such as expressions of general policy concerning customer satisfaction which are not subject to any limitation do not create an express warranty. [1973 c.413 §2] Note: See note under 72.8010. 
+(5) Statements or representations such as expressions of general policy concerning customer satisfaction which are not subject to any limitation do not create an express warranty. [1973 c.413 §2]
+
+Note: See note under 72.8010.
 
 ## Provenance & change history
 

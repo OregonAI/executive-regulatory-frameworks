@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 657B.023 — Determining family member by reason of affinity. Chapter 657B (
 
 ## Full text
 
-657B.023 Determining family member by reason of affinity. In order to determine whether an individual qualifies as a family member by reason of affinity, as that term is used in ORS 657B.010, consideration shall be given to whether there exists a significant personal bond attributed to factors, established by the Director of the Employment Department by rule, that, when examined in total, resemble a family relationship. [2023 c.203 §10] 
+657B.023 Determining family member by reason of affinity. In order to determine whether an individual qualifies as a family member by reason of affinity, as that term is used in ORS 657B.010, consideration shall be given to whether there exists a significant personal bond attributed to factors, established by the Director of the Employment Department by rule, that, when examined in total, resemble a family relationship. [2023 c.203 §10]
 
 ## Provenance & change history
 

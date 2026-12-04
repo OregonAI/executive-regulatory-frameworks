@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 70.190 — Rights and powers of general partner as general and limited partn
 
 ## Full text
 
-70.190 Rights and powers of general partner as general and limited partner. A general partner of a limited partnership may make contributions to the partnership and share in the profits and losses of and in distributions from the limited partnership as a general partner. A general partner also may make contributions to and share in the profits, losses and distributions as a limited partner. A person who is both a general partner and a limited partner has the rights and powers and is subject to the restrictions and liabilities of a general partner and, except as provided in the partnership agreement, also has the powers and is subject to the restrictions of a limited partner to the extent of the person’s participation in the partnership as a limited partner. [1985 c.677 §26] 
+70.190 Rights and powers of general partner as general and limited partner. A general partner of a limited partnership may make contributions to the partnership and share in the profits and losses of and in distributions from the limited partnership as a general partner. A general partner also may make contributions to and share in the profits, losses and distributions as a limited partner. A person who is both a general partner and a limited partner has the rights and powers and is subject to the restrictions and liabilities of a general partner and, except as provided in the partnership agreement, also has the powers and is subject to the restrictions of a limited partner to the extent of the person’s participation in the partnership as a limited partner. [1985 c.677 §26]
 
 ## Provenance & change history
 

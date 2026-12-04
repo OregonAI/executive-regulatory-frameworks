@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -64,15 +64,13 @@ ORS 285B.115 — Loss reserve accounts; policies; rules; moneys as property of s
 
 ## Full text
 
-285B.115 Loss reserve accounts; policies; rules; moneys as property of state.
-
-(1) The Oregon Business Development Department shall establish a loss reserve account for each financial institution with which the department makes a contract under ORS 285B.113.
+285B.115 Loss reserve accounts; policies; rules; moneys as property of state. (1) The Oregon Business Development Department shall establish a loss reserve account for each financial institution with which the department makes a contract under ORS 285B.113.
 
 (2) The loss reserve account for a financial institution shall consist of moneys paid as fees by borrowers and the financial institution under ORS 285B.117 and moneys transferred to the account from the Capital Access Fund under ORS 285B.117.
 
 (3) Notwithstanding ORS chapter 293 or 295, the department may establish and maintain loss reserve accounts with any financial institution under such policies as the department may adopt. The department may establish rules to encourage financial institutions to participate in the capital access program.
 
-(4) All moneys in a loss reserve account established under ORS 285B.109 to 285B.119 are the property of the State of Oregon. [Formerly 285B.135] 
+(4) All moneys in a loss reserve account established under ORS 285B.109 to 285B.119 are the property of the State of Oregon. [Formerly 285B.135]
 
 ## Provenance & change history
 

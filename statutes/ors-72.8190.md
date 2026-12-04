@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 72.8190 — Status of remedies under ORS 72.8010 to 72.8200; effect of uncon
 
 ## Full text
 
-72.8190 Status of remedies under ORS 72.8010 to 72.8200; effect of unconstitutionality. The remedies provided by ORS 72.8010 to 72.8200 are cumulative and shall not be construed as restricting any remedy otherwise available including the remedies provided by ORS chapter 72. If any provision of ORS 72.8010 to 72.8200 or application thereof to any person or circumstance is held unconstitutional, such invalidity shall not affect other provisions or applications of ORS 72.8010 to 72.8200 which can be given effect without the invalid provision or application, and to this end the provisions of ORS 72.8010 to 72.8200 are severable. [1973 c.413 §17] Note: See note under 72.8010. 
+72.8190 Status of remedies under ORS 72.8010 to 72.8200; effect of unconstitutionality. The remedies provided by ORS 72.8010 to 72.8200 are cumulative and shall not be construed as restricting any remedy otherwise available including the remedies provided by ORS chapter 72. If any provision of ORS 72.8010 to 72.8200 or application thereof to any person or circumstance is held unconstitutional, such invalidity shall not affect other provisions or applications of ORS 72.8010 to 72.8200 which can be given effect without the invalid provision or application, and to this end the provisions of ORS 72.8010 to 72.8200 are severable. [1973 c.413 §17]
+
+Note: See note under 72.8010.
 
 ## Provenance & change history
 

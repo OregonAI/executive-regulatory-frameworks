@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 646A.376 — Enforcement; civil penalty. Chapter 646A (Chapter 646A), 2025 E
 
 ## Full text
 
-646A.376 Enforcement; civil penalty. Violation of ORS 646A.372 or 646A.374 is an unlawful trade practice that is subject to investigation under ORS 646.618 and is subject to enforcement under ORS 646.632. Notwithstanding the provisions of ORS 646.642, a civil penalty imposed for a violation of ORS 646A.372 or 646A.374 may not exceed $5,000. [2007 c.823 §4; 2015 c.561 §3] WARRANTY REGULATION AND ENFORCEMENT (Enforcement of Express Warranties on New Motor Vehicles) 
+646A.376 Enforcement; civil penalty. Violation of ORS 646A.372 or 646A.374 is an unlawful trade practice that is subject to investigation under ORS 646.618 and is subject to enforcement under ORS 646.632. Notwithstanding the provisions of ORS 646.642, a civil penalty imposed for a violation of ORS 646A.372 or 646A.374 may not exceed $5,000. [2007 c.823 §4; 2015 c.561 §3]
 
 ## Provenance & change history
 

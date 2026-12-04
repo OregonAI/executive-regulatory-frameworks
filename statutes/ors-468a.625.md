@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,9 +50,25 @@ ORS 468A.625 — Definitions for ORS 468A.630 to 468A.645. Chapter 468A (Chapter
 
 468A.625 Definitions for ORS 468A.630 to 468A.645. As used in ORS 468A.630 to 468A.645:
 
-(1) “Chlorofluorocarbons” includes: (a) CFC-11 (trichlorofluoromethane); (b) CFC-12 (dichlorodifluoromethane); (c) CFC-113 (trichlorotrifluoroethane); (d) CFC-114 (dichlorotetrafluoroethane); and (e) CFC-115 ((mono)chloropentafluoro-ethane).
+(1) “Chlorofluorocarbons” includes:
 
-(2) “Halon” includes: (a) Halon-1211 (bromochlorodifluoro-ethane); (b) Halon-1301 (bromotrifluoroethane); and (c) Halon-2402 (dibromotetrafluoro-ethane). [Formerly 468.612] 
+(a) CFC-11 (trichlorofluoromethane);
+
+(b) CFC-12 (dichlorodifluoromethane);
+
+(c) CFC-113 (trichlorotrifluoroethane);
+
+(d) CFC-114 (dichlorotetrafluoroethane); and
+
+(e) CFC-115 ((mono)chloropentafluoro-ethane).
+
+(2) “Halon” includes:
+
+(a) Halon-1211 (bromochlorodifluoro-ethane);
+
+(b) Halon-1301 (bromotrifluoroethane); and
+
+(c) Halon-2402 (dibromotetrafluoro-ethane). [Formerly 468.612]
 
 ## Provenance & change history
 

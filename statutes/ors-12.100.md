@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 12.100 — Action on official act or penalty. Chapter 12 (Limitations of Act
 
 ## Full text
 
-12.100 Action on official act or penalty.
+12.100 Action on official act or penalty. (1) An action against a sheriff or constable upon a liability incurred by the doing of an act in an official capacity and in virtue of the office of the sheriff or constable; or by the omission of an official duty, including the nonpayment of money collected upon an execution, but not including an action for an escape, shall be commenced within three years.
 
-(1) An action against a sheriff or constable upon a liability incurred by the doing of an act in an official capacity and in virtue of the office of the sheriff or constable; or by the omission of an official duty, including the nonpayment of money collected upon an execution, but not including an action for an escape, shall be commenced within three years.
-
-(2) An action upon a statute for penalty or forfeiture, where the action is given to the party aggrieved, or to such party and the state, excepting those actions mentioned in ORS 12.110, shall be commenced within three years. [Amended by 1957 c.374 §4; 1965 c.221 §10] 
+(2) An action upon a statute for penalty or forfeiture, where the action is given to the party aggrieved, or to such party and the state, excepting those actions mentioned in ORS 12.110, shall be commenced within three years. [Amended by 1957 c.374 §4; 1965 c.221 §10]
 
 ## Provenance & change history
 

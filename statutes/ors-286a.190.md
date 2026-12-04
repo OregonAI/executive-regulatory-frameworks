@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 286A.190 — Disclosure of bond ownership. Chapter 286A (Chapter 286A), 2025
 
 ## Full text
 
-286A.190 Disclosure of bond ownership. The records of bond ownership are not public records for purposes of ORS 192.311 to 192.478 or other law governing the disclosure of information. [2007 c.783 §25] 
+286A.190 Disclosure of bond ownership. The records of bond ownership are not public records for purposes of ORS 192.311 to 192.478 or other law governing the disclosure of information. [2007 c.783 §25]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1979
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.670 — Replication following return; hearing. Chapter 34 (Writs), 2025 E
 
 ## Full text
 
-34.670 Replication following return; hearing. The plaintiff in the proceeding, on the return of the writ, may, by replication, signed as in an action, controvert any of the material facts set forth in the return, or the plaintiff may allege therein any fact to show, either that imprisonment or restraint of the plaintiff is unlawful, or that the plaintiff is entitled to discharge. Thereupon the court or judge shall proceed in a summary way to hear such evidence as may be produced in support of or against the imprisonment or restraint, and to dispose of the party as the law and justice of the case may require. [Amended by 1979 c.284 §73; 2005 c.22 §28] 
+34.670 Replication following return; hearing. The plaintiff in the proceeding, on the return of the writ, may, by replication, signed as in an action, controvert any of the material facts set forth in the return, or the plaintiff may allege therein any fact to show, either that imprisonment or restraint of the plaintiff is unlawful, or that the plaintiff is entitled to discharge. Thereupon the court or judge shall proceed in a summary way to hear such evidence as may be produced in support of or against the imprisonment or restraint, and to dispose of the party as the law and justice of the case may require. [Amended by 1979 c.284 §73; 2005 c.22 §28]
 
 ## Provenance & change history
 

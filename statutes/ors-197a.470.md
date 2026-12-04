@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -67,27 +67,43 @@ ORS 197A.470 — Final action on affordable housing application; affordable hous
 
 ## Full text
 
-197A.470 Final action on affordable housing application; affordable housing developed by religious corporation.
+197A.470 Final action on affordable housing application; affordable housing developed by religious corporation. (1) As used in this section:
 
-(1) As used in this section: (a) “Affordable housing” means housing that is affordable to households with incomes equal to or less than 60 percent of the median family income for the county in which the development is built or for the state, whichever is greater, that is subject to an affordable housing covenant, as provided in ORS 456.270 to 456.295, that maintains the affordability for a period of not less than 60 years from the date of the certificate of occupancy. (b) “Multiunit housing” means a building in which three or more residential units each have space for eating, living and sleeping and permanent provisions for cooking and sanitation.
+(a) “Affordable housing” means housing that is affordable to households with incomes equal to or less than 60 percent of the median family income for the county in which the development is built or for the state, whichever is greater, that is subject to an affordable housing covenant, as provided in ORS 456.270 to 456.295, that maintains the affordability for a period of not less than 60 years from the date of the certificate of occupancy.
 
-(2) A city with a population greater than 5,000 or a county with a population greater than 25,000 shall take final action on an application qualifying under subsection
+(b) “Multiunit housing” means a building in which three or more residential units each have space for eating, living and sleeping and permanent provisions for cooking and sanitation.
 
-(3) of this section within 100 days after the application is deemed complete as provided in ORS 215.427 or 227.178.
+(2) A city with a population greater than 5,000 or a county with a population greater than 25,000 shall take final action on an application qualifying under subsection (3) of this section within 100 days after the application is deemed complete as provided in ORS 215.427 or 227.178.
 
-(3) An application qualifies for final action within the timeline described in subsection
+(3) An application qualifies for final action within the timeline described in subsection (2) of this section if:
 
-(2) of this section if: (a) The application is submitted to the city or the county under ORS 215.416 or 227.175; (b) The application is for development of multiunit housing containing five or more residential units within the urban growth boundary; and (c) At least 50 percent of the residential units included in the development will be sold or rented as affordable housing.
+(a) The application is submitted to the city or the county under ORS 215.416 or 227.175;
 
-(4) A city or a county shall take final action within the time allowed under ORS 215.427 or 227.178 on any application that does not qualify for review and decision under subsection
+(b) The application is for development of multiunit housing containing five or more residential units within the urban growth boundary; and
 
-(3) of this section, including resolution of all appeals under ORS 215.422 or 227.180, as provided by ORS 215.427 and 215.435 or by ORS 227.178 and 227.181.
+(c) At least 50 percent of the residential units included in the development will be sold or rented as affordable housing.
 
-(5) With respect to property within an urban growth boundary owned by a nonprofit corporation organized as a religious corporation, a local government: (a) May apply only restrictions or conditions of approval to the development of affordable housing that are, notwithstanding ORS 197A.400
+(4) A city or a county shall take final action within the time allowed under ORS 215.427 or 227.178 on any application that does not qualify for review and decision under subsection (3) of this section, including resolution of all appeals under ORS 215.422 or 227.180, as provided by ORS 215.427 and 215.435 or by ORS 227.178 and 227.181.
 
-(2) or statewide land use planning goals relating to protections for historic areas: (A) Clear and objective as described in ORS 197A.400 (1); or (B) Discretionary standards related to health, safety, habitability or infrastructure. (b) Shall approve the development of affordable housing on property not zoned for housing if: (A) The property is not zoned for industrial uses; and (B) The property is contiguous to property zoned to allow residential uses.
+(5) With respect to property within an urban growth boundary owned by a nonprofit corporation organized as a religious corporation, a local government:
 
-(6) Affordable housing allowed under subsection (5)(b) of this section may be subject only to the restrictions applicable to the contiguously zoned residential property as limited by subsection (5)(a) of this section and without requiring that the property be rezoned for residential uses. If there is more than one contiguous residential property, the zoning of the property with the greatest density applies. [Formerly 197.311; 2025 c.38 §28; 2025 c.476 §38] Note: 197A.470 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 197A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. SOUTHWEST CORRIDOR MAX LIGHT RAIL PROJECT 
+(a) May apply only restrictions or conditions of approval to the development of affordable housing that are, notwithstanding ORS 197A.400 (2) or statewide land use planning goals relating to protections for historic areas:
+
+(A) Clear and objective as described in ORS 197A.400 (1); or
+
+(B) Discretionary standards related to health, safety, habitability or infrastructure.
+
+(b) Shall approve the development of affordable housing on property not zoned for housing if:
+
+(A) The property is not zoned for industrial uses; and
+
+(B) The property is contiguous to property zoned to allow residential uses.
+
+(6) Affordable housing allowed under subsection (5)(b) of this section may be subject only to the restrictions applicable to the contiguously zoned residential property as limited by subsection (5)(a) of this section and without requiring that the property be rezoned for residential uses. If there is more than one contiguous residential property, the zoning of the property with the greatest density applies. [Formerly 197.311; 2025 c.38 §28; 2025 c.476 §38]
+
+Note: 197A.470 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 197A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
+
+SOUTHWEST CORRIDOR MAX LIGHT RAIL PROJECT
 
 ## Provenance & change history
 

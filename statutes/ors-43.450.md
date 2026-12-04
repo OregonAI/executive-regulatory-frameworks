@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 43.450 — Official records and files of United States Army, Navy, Air Force
 
 ## Full text
 
-43.450 Official records and files of United States Army, Navy, Air Force, Marine Corps, Coast Guard and Space Force. Relevant official records and files of the Departments of the Army, Navy, Air Force, Marine Corps, Coast Guard and Space Force of the United States shall be accorded prima facie probative value in evidence before any court or agency in which there is an issue of fact as to the death or disappearance of any person while serving in or with the Armed Forces of the United States. [Amended by 2025 c.453 §1] 
+43.450 Official records and files of United States Army, Navy, Air Force, Marine Corps, Coast Guard and Space Force. Relevant official records and files of the Departments of the Army, Navy, Air Force, Marine Corps, Coast Guard and Space Force of the United States shall be accorded prima facie probative value in evidence before any court or agency in which there is an issue of fact as to the death or disappearance of any person while serving in or with the Armed Forces of the United States. [Amended by 2025 c.453 §1]
 
 ## Provenance & change history
 

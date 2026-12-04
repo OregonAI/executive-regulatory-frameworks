@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,11 @@ ORS 197A.521 — Failure to meet timeline. Chapter 197A (Chapter 197A), 2025 Edi
 
 ## Full text
 
-197A.521 Failure to meet timeline. An action taken by the Land Conservation and Development Commission, the Metro Council, the Land Use Board of Appeals or the Supreme Court under ORS 197A.500 to 197A.521 is not invalid due to a failure to meet a timeline established under ORS 197A.500 to 197A.521. [2017 c.714 §12] Note: See note under 197A.500. HOUSING ACCOUNTABILITY AND PRODUCTION OFFICE 
+197A.521 Failure to meet timeline. An action taken by the Land Conservation and Development Commission, the Metro Council, the Land Use Board of Appeals or the Supreme Court under ORS 197A.500 to 197A.521 is not invalid due to a failure to meet a timeline established under ORS 197A.500 to 197A.521. [2017 c.714 §12]
+
+Note: See note under 197A.500.
+
+HOUSING ACCOUNTABILITY AND PRODUCTION OFFICE
 
 ## Provenance & change history
 

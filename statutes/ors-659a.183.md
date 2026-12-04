@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 659A.183 — Denying family leave to eligible employee prohibited; retaliati
 
 (1) Deny family leave to which an eligible employee is entitled under ORS 659A.150 to 659A.186; or
 
-(2) Retaliate or in any way discriminate against an individual with respect to hire or tenure or any other term or condition of employment because the individual has inquired about the provisions of ORS 659A.150 to 659A.186, submitted a request for family leave or invoked any provision of ORS 659A.150 to 659A.186. [Formerly 659.492; 2007 c.777 §2] 
+(2) Retaliate or in any way discriminate against an individual with respect to hire or tenure or any other term or condition of employment because the individual has inquired about the provisions of ORS 659A.150 to 659A.186, submitted a request for family leave or invoked any provision of ORS 659A.150 to 659A.186. [Formerly 659.492; 2007 c.777 §2]
 
 ## Provenance & change history
 

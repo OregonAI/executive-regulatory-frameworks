@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 74.1070 — Separate office of bank for computing time for actions, notices 
 
 ## Full text
 
-74.1070 Separate office of bank for computing time for actions, notices and orders. A bank or separate office of a bank is a separate bank for the purpose of computing the time within which and determining the place at or to which action may be taken or notices or orders must be given under this chapter and ORS chapter 73. [1961 c.726 §74.1070; 1993 c.545 §78] 
+74.1070 Separate office of bank for computing time for actions, notices and orders. A bank or separate office of a bank is a separate bank for the purpose of computing the time within which and determining the place at or to which action may be taken or notices or orders must be given under this chapter and ORS chapter 73. [1961 c.726 §74.1070; 1993 c.545 §78]
 
 ## Provenance & change history
 

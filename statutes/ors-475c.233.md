@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,11 +50,9 @@ ORS 475C.233 — Prohibition against obfuscating mark or label or using mark or 
 
 ## Full text
 
-475C.233 Prohibition against obfuscating mark or label or using mark or label to deceive.
+475C.233 Prohibition against obfuscating mark or label or using mark or label to deceive. (1) A licensee may not use or allow the use of a mark or label on the container of a marijuana item that is kept for sale if the mark or label does not precisely and clearly indicate the nature of the container’s contents or if the mark or label in any way might deceive a customer about the nature, composition, quantity, age or quality of the container’s contents.
 
-(1) A licensee may not use or allow the use of a mark or label on the container of a marijuana item that is kept for sale if the mark or label does not precisely and clearly indicate the nature of the container’s contents or if the mark or label in any way might deceive a customer about the nature, composition, quantity, age or quality of the container’s contents.
-
-(2) The Oregon Liquor and Cannabis Commission may prohibit a licensee from selling any brand of marijuana item that in the commission’s judgment is deceptively branded or labeled or contains injurious or adulterated ingredients. [Formerly 475B.232] 
+(2) The Oregon Liquor and Cannabis Commission may prohibit a licensee from selling any brand of marijuana item that in the commission’s judgment is deceptively branded or labeled or contains injurious or adulterated ingredients. [Formerly 475B.232]
 
 ## Provenance & change history
 

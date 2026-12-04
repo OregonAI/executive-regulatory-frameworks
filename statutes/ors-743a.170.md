@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 743A.170 — Tobacco use cessation programs. Chapter 743A (Chapter 743A), 20
 
 ## Full text
 
-743A.170 Tobacco use cessation programs.
-
-(1) A health benefit plan as defined in ORS 743B.005 must provide payment, coverage or reimbursement of at least $500 for a tobacco use cessation program for a person enrolled in the plan who is 15 years of age or older.
+743A.170 Tobacco use cessation programs. (1) A health benefit plan as defined in ORS 743B.005 must provide payment, coverage or reimbursement of at least $500 for a tobacco use cessation program for a person enrolled in the plan who is 15 years of age or older.
 
 (2) As used in this section, “tobacco use cessation program” means a program recommended by a physician that follows the United States Public Health Service guidelines for tobacco use cessation. “Tobacco use cessation program” includes education and medical treatment components designed to assist a person in ceasing the use of tobacco products.
 
-(3) This section is exempt from ORS 743A.001. [2009 c.503 §2] Note: 743A.170 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743A or any series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(3) This section is exempt from ORS 743A.001. [2009 c.503 §2]
+
+Note: 743A.170 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743A or any series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 31.560 — Advance payment for death or personal injury not admission of lia
 
 ## Full text
 
-31.560 Advance payment for death or personal injury not admission of liability; when advance payment made.
+31.560 Advance payment for death or personal injury not admission of liability; when advance payment made. (1) Advance payment made for damages arising from the death or injury of a person is not an admission of liability for the death or injury by the person making the payment unless the parties to the payment agree to the contrary in writing.
 
-(1) Advance payment made for damages arising from the death or injury of a person is not an admission of liability for the death or injury by the person making the payment unless the parties to the payment agree to the contrary in writing.
+(2) For the purpose of subsection (1) of this section, advance payment is made when payment is made with or to:
 
-(2) For the purpose of subsection
+(a) The injured person;
 
-(1) of this section, advance payment is made when payment is made with or to: (a) The injured person; (b) A person acting on behalf of the injured person with the consent of the injured person; or (c) Any other person entitled to recover damages on account of the injury or death of the injured or deceased person. [Formerly 18.520] 
+(b) A person acting on behalf of the injured person with the consent of the injured person; or
+
+(c) Any other person entitled to recover damages on account of the injury or death of the injured or deceased person. [Formerly 18.520]
 
 ## Provenance & change history
 

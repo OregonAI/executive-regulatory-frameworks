@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,9 +49,21 @@ ORS 657B.250 — Portability of benefits and retention of eligibility status bet
 
 ## Full text
 
-657B.250 Portability of benefits and retention of eligibility status between jobs.
+657B.250 Portability of benefits and retention of eligibility status between jobs. (1) An employee who is a covered individual under the program established under ORS 657B.340 retains such status until the employee qualifies for coverage under a plan approved under ORS 657B.210.
 
-(1) An employee who is a covered individual under the program established under ORS 657B.340 retains such status until the employee qualifies for coverage under a plan approved under ORS 657B.210. (2)(a) An employee who has ceased to be covered by a plan approved under ORS 657B.210, is, if otherwise eligible, automatically qualified to receive family and medical leave insurance benefits under the program established under ORS 657B.340. (b) Notwithstanding ORS 657B.210 (3), an employee who was eligible for benefits under a plan approved under ORS 657B.210 is automatically eligible for benefits under a plan that is offered by a new employer and that has been approved under ORS 657B.210. (c) For purposes of this subsection, an employee has ceased to be covered by an approved plan if: (A) The employee takes family leave, medical leave or safe leave after the employee has separated from employment with an employer that offered a plan approved under ORS 657B.210; (B) The employer has withdrawn from the plan as provided under ORS 657B.240; (C) The Director of the Employment Department has terminated the plan under ORS 657B.220; or (D) The director finds that the employer is insolvent or has discontinued doing business in this state. [2019 c.700 §47] 
+(2)(a) An employee who has ceased to be covered by a plan approved under ORS 657B.210, is, if otherwise eligible, automatically qualified to receive family and medical leave insurance benefits under the program established under ORS 657B.340.
+
+(b) Notwithstanding ORS 657B.210 (3), an employee who was eligible for benefits under a plan approved under ORS 657B.210 is automatically eligible for benefits under a plan that is offered by a new employer and that has been approved under ORS 657B.210.
+
+(c) For purposes of this subsection, an employee has ceased to be covered by an approved plan if:
+
+(A) The employee takes family leave, medical leave or safe leave after the employee has separated from employment with an employer that offered a plan approved under ORS 657B.210;
+
+(B) The employer has withdrawn from the plan as provided under ORS 657B.240;
+
+(C) The Director of the Employment Department has terminated the plan under ORS 657B.220; or
+
+(D) The director finds that the employer is insolvent or has discontinued doing business in this state. [2019 c.700 §47]
 
 ## Provenance & change history
 

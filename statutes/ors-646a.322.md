@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,29 @@ ORS 646A.322 — Remedies; arbitration; cause of action; attorney fees; injuncti
 
 ## Full text
 
-646A.322 Remedies; arbitration; cause of action; attorney fees; injunctive relief. (1)(a) A party to a retailer agreement that is aggrieved by the conduct of another party to the agreement under ORS 646A.310, 646A.312, 646A.314, 646A.316, 646A.318 or 646A.320 may seek arbitration of the issues under ORS 36.600 to 36.740. Unless the parties agree to different arbitration rules, the arbitration must be conducted pursuant to the commercial arbitration rules of the American Arbitration Association. If the parties agree, the arbitration is the parties’ only remedy and the findings and conclusions of the arbitrator or panel of arbitrators are binding upon the parties. (b) The arbitrator or arbitrators may award the prevailing party: (A) The costs of witness fees and other fees in the case; (B) Reasonable attorney fees; and (C) Injunctive relief against unlawful termination, cancellation, nonrenewal or change in competitive circumstances.
+646A.322 Remedies; arbitration; cause of action; attorney fees; injunctive relief. (1)(a) A party to a retailer agreement that is aggrieved by the conduct of another party to the agreement under ORS 646A.310, 646A.312, 646A.314, 646A.316, 646A.318 or 646A.320 may seek arbitration of the issues under ORS 36.600 to 36.740. Unless the parties agree to different arbitration rules, the arbitration must be conducted pursuant to the commercial arbitration rules of the American Arbitration Association. If the parties agree, the arbitration is the parties’ only remedy and the findings and conclusions of the arbitrator or panel of arbitrators are binding upon the parties.
 
-(2) Notwithstanding subsection
+(b) The arbitrator or arbitrators may award the prevailing party:
 
-(1) of this section, a retailer has a civil cause of action in circuit court against a supplier for damages sustained by the retailer as a consequence of the supplier’s violation of ORS 646A.310, 646A.312, 646A.314, 646A.316, 646A.318 or 646A.320, together with: (a) The actual costs of the action; (b) Reasonable attorney fees; and (c) Injunctive relief against unlawful termination, cancellation, nonrenewal or change in competitive circumstances.
+(A) The costs of witness fees and other fees in the case;
+
+(B) Reasonable attorney fees; and
+
+(C) Injunctive relief against unlawful termination, cancellation, nonrenewal or change in competitive circumstances.
+
+(2) Notwithstanding subsection (1) of this section, a retailer has a civil cause of action in circuit court against a supplier for damages sustained by the retailer as a consequence of the supplier’s violation of ORS 646A.310, 646A.312, 646A.314, 646A.316, 646A.318 or 646A.320, together with:
+
+(a) The actual costs of the action;
+
+(b) Reasonable attorney fees; and
+
+(c) Injunctive relief against unlawful termination, cancellation, nonrenewal or change in competitive circumstances.
 
 (3) A supplier bears the burden of proving that a retailer’s area of responsibility or trade area does not afford sufficient sales potential to reasonably support the retailer. The supplier’s proof must be in writing.
 
-(4) The remedies set forth in this section are not exclusive and are in addition to any other remedies permitted by law, unless the parties have chosen binding arbitration under subsection
+(4) The remedies set forth in this section are not exclusive and are in addition to any other remedies permitted by law, unless the parties have chosen binding arbitration under subsection (1) of this section. [Formerly 646.459; 2015 c.563 §3]
 
-(1) of this section. [Formerly 646.459; 2015 c.563 §3] (Repurchase of Motor Vehicles) 
+(Repurchase of Motor Vehicles)
 
 ## Provenance & change history
 

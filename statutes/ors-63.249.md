@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -62,7 +62,7 @@ ORS 63.249 — Assignment of membership interest; effect of assignment. Chapter 
 
 (6) Any otherwise permissible assignment of a membership interest shall be effective as to and binding on the limited liability company only after reasonable notice of and proof of the assignment have been provided to the managers of the limited liability company.
 
-(7) The pledge of, or granting of a security interest, lien, or other encumbrance in or against all or any portion of the membership interest of a member is not an assignment of the member’s interest. [1993 c.173 §50; 1997 c.646 §5] 
+(7) The pledge of, or granting of a security interest, lien, or other encumbrance in or against all or any portion of the membership interest of a member is not an assignment of the member’s interest. [1993 c.173 §50; 1997 c.646 §5]
 
 ## Provenance & change history
 

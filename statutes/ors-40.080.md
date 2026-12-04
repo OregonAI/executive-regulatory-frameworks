@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 40.080 — Rule 201(f). Time of taking notice. Chapter 40 (Evidence Code), 2
 
 ## Full text
 
-40.080 Rule 201(f). Time of taking notice. Judicial notice may be taken at any stage of the proceeding. [1981 c.892 §11] 
+40.080 Rule 201(f). Time of taking notice. Judicial notice may be taken at any stage of the proceeding. [1981 c.892 §11]
 
 ## Provenance & change history
 

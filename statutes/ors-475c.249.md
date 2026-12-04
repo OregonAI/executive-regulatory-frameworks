@@ -3,7 +3,7 @@ schema_version: 1
 corpus: "executive-regulatory-frameworks"
 jurisdiction: "oregon"
 id: ors-475c.249
-title: "Purpose of license issued under ORS 475C.005 to 475C.525 or"
+title: "Purpose of license issued under ORS 475C.005 to 475C.525 or 475C.548"
 doc_type: statute
 citation: "ORS 475C.249"
 authority_level: statute
@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -40,11 +40,11 @@ tags: ["ors", "chapter-475c"]
 > published copy of the Oregon Revised Statutes. Verify against the official source:
 > <https://www.oregonlegislature.gov/bills_laws/ors/ors475C.html> (retrieved 2026-07-20, 2025 Edition).
 
-# Purpose of license issued under ORS 475C.005 to 475C.525 or (ORS 475C.249)
+# Purpose of license issued under ORS 475C.005 to 475C.525 or 475C.548 (ORS 475C.249)
 
 ## At a glance
 
-ORS 475C.249 — Purpose of license issued under ORS 475C.005 to 475C.525 or. Chapter 475C (Chapter 475C), 2025 Edition.
+ORS 475C.249 — Purpose of license issued under ORS 475C.005 to 475C.525 or 475C.548. Chapter 475C (Chapter 475C), 2025 Edition.
 
 ## Full text
 
@@ -52,7 +52,7 @@ ORS 475C.249 — Purpose of license issued under ORS 475C.005 to 475C.525 or. Ch
 
 (1) Is issued for both adult use purposes and medical use purposes; and
 
-(2) Serves the purpose of exempting the person that holds the license from the criminal laws of this state for possession, delivery or manufacture of marijuana items, provided that the person complies with all state laws and rules applicable to licensees. [Formerly 475B.251; 2023 c.519 §15] 
+(2) Serves the purpose of exempting the person that holds the license from the criminal laws of this state for possession, delivery or manufacture of marijuana items, provided that the person complies with all state laws and rules applicable to licensees. [Formerly 475B.251; 2023 c.519 §15]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,11 @@ ORS 459A.630 — Motor vehicle mercury light switches. Chapter 459A (Chapter 459
 
 ## Full text
 
-459A.630 Motor vehicle mercury light switches. The Department of Environmental Quality shall coordinate with and encourage entities such as associations representing motor vehicle repair shops to offer to the public the replacement and recycling of motor vehicle mercury light switches. The department shall make available to the public information concerning services to replace and recycle motor vehicle mercury light switches. [2001 c.924 §10] Note: 459A.630 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 459A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. (Plastics) 
+459A.630 Motor vehicle mercury light switches. The Department of Environmental Quality shall coordinate with and encourage entities such as associations representing motor vehicle repair shops to offer to the public the replacement and recycling of motor vehicle mercury light switches. The department shall make available to the public information concerning services to replace and recycle motor vehicle mercury light switches. [2001 c.924 §10]
+
+Note: 459A.630 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 459A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
+
+(Plastics)
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1969
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.090 — Appropriation and disbursement of funds. Chapter 9 (Oregon State B
 
 ## Full text
 
-9.090 Appropriation and disbursement of funds. The board may make appropriations and disbursements from the funds of the bar and pay all necessary expenses. [Amended by 1969 c.314 §5; 1979 c.252 §17] 
+9.090 Appropriation and disbursement of funds. The board may make appropriations and disbursements from the funds of the bar and pay all necessary expenses. [Amended by 1969 c.314 §5; 1979 c.252 §17]
 
 ## Provenance & change history
 

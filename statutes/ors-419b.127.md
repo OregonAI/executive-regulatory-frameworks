@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 419B.127 — Transfer to court of county of child or ward’s residence. Cha
 
 ## Full text
 
-419B.127 Transfer to court of county of child or ward’s residence.
+419B.127 Transfer to court of county of child or ward’s residence. (1) A court, on its own motion or on the motion of a party made at any time prior to disposition, shall transfer a proceeding to the court of the county where a child resides if the proceeding was initiated in a court of a county other than the county where the child resides.
 
-(1) A court, on its own motion or on the motion of a party made at any time prior to disposition, shall transfer a proceeding to the court of the county where a child resides if the proceeding was initiated in a court of a county other than the county where the child resides.
+(2) A court, on its own motion or on the motion of a party made at any time during the proceeding, may transfer a proceeding to the court of the county where a child or ward resides if:
 
-(2) A court, on its own motion or on the motion of a party made at any time during the proceeding, may transfer a proceeding to the court of the county where a child or ward resides if: (a) The residence of the child or ward changes during the proceeding; or (b) The ward has been adjudicated to be within the jurisdiction of the court under ORS 419B.100 (1)(b) or (c) and other proceedings involving the ward are pending in the county of the ward’s residence.
+(a) The residence of the child or ward changes during the proceeding; or
 
-(3) The clerk of a court transferring a proceeding under this section shall notify the court to which the proceeding is transferred. [1993 c.33 §57; 2003 c.396 §37; 2017 c.252 §17] 
+(b) The ward has been adjudicated to be within the jurisdiction of the court under ORS 419B.100 (1)(b) or (c) and other proceedings involving the ward are pending in the county of the ward’s residence.
+
+(3) The clerk of a court transferring a proceeding under this section shall notify the court to which the proceeding is transferred. [1993 c.33 §57; 2003 c.396 §37; 2017 c.252 §17]
 
 ## Provenance & change history
 

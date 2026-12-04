@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,17 @@ ORS 78.5040 — Duty of securities intermediary to maintain financial asset. Cha
 
 ## Full text
 
-78.5040 Duty of securities intermediary to maintain financial asset.
+78.5040 Duty of securities intermediary to maintain financial asset. (1) A securities intermediary shall promptly obtain and thereafter maintain a financial asset in a quantity corresponding to the aggregate of all security entitlements it has established in favor of its entitlement holders with respect to that financial asset. The securities intermediary may maintain those financial assets directly or through one or more other securities intermediaries.
 
-(1) A securities intermediary shall promptly obtain and thereafter maintain a financial asset in a quantity corresponding to the aggregate of all security entitlements it has established in favor of its entitlement holders with respect to that financial asset. The securities intermediary may maintain those financial assets directly or through one or more other securities intermediaries.
+(2) Except to the extent otherwise agreed by its entitlement holder, a securities intermediary may not grant any security interests in a financial asset it is obligated to maintain pursuant to subsection (1) of this section.
 
-(2) Except to the extent otherwise agreed by its entitlement holder, a securities intermediary may not grant any security interests in a financial asset it is obligated to maintain pursuant to subsection
+(3) A securities intermediary satisfies the duty in subsection (1) of this section if:
 
-(1) of this section.
+(a) The securities intermediary acts with respect to the duty as agreed upon by the entitlement holder and the securities intermediary; or
 
-(3) A securities intermediary satisfies the duty in subsection
+(b) In the absence of agreement, the securities intermediary exercises due care in accordance with reasonable commercial standards to obtain and maintain the financial asset.
 
-(1) of this section if: (a) The securities intermediary acts with respect to the duty as agreed upon by the entitlement holder and the securities intermediary; or (b) In the absence of agreement, the securities intermediary exercises due care in accordance with reasonable commercial standards to obtain and maintain the financial asset.
-
-(4) This section does not apply to a clearing corporation that is itself the obligor of an option or similar obligation to which its entitlement holders have security entitlements. [1995 c.328 §44] 
+(4) This section does not apply to a clearing corporation that is itself the obligor of an option or similar obligation to which its entitlement holders have security entitlements. [1995 c.328 §44]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 97.420 — Effect of failure to object. Chapter 97 (Rights and Duties Relati
 
 ## Full text
 
-97.420 Effect of failure to object. Any owner of such cemetery as is mentioned in ORS 97.360 (2), or of any lot therein, or any relative or heir of any deceased person buried in such cemetery who fails to appear and file written objection to any proposed replat, alteration or vacation, authorized by ORS 97.360 (2), shall be deemed to have consented to the proposed change and shall be forever barred from claiming any right to use and have open for traffic or passageway any streets, alleys, driveways or parks vacated, or any right, title or interest therein, except as provided in ORS 97.360
-
-(2) and 97.370 to 97.410. 
+97.420 Effect of failure to object. Any owner of such cemetery as is mentioned in ORS 97.360 (2), or of any lot therein, or any relative or heir of any deceased person buried in such cemetery who fails to appear and file written objection to any proposed replat, alteration or vacation, authorized by ORS 97.360 (2), shall be deemed to have consented to the proposed change and shall be forever barred from claiming any right to use and have open for traffic or passageway any streets, alleys, driveways or parks vacated, or any right, title or interest therein, except as provided in ORS 97.360 (2) and 97.370 to 97.410.
 
 ## Provenance & change history
 

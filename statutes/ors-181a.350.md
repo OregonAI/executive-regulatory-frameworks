@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,7 @@ ORS 181A.350 — Eligibility of towing business to be placed on department list;
 
 ## Full text
 
-181A.350 Eligibility of towing business to be placed on department list; rules. The Superintendent of State Police may make rules governing the eligibility of towing businesses to be placed and remain on any list of such businesses used by the Department of State Police when it requests towing services on behalf of any person. [Formerly 181.440] PUBLIC SAFETY STANDARDS AND TRAINING (Definitions) 
+181A.350 Eligibility of towing business to be placed on department list; rules. The Superintendent of State Police may make rules governing the eligibility of towing businesses to be placed and remain on any list of such businesses used by the Department of State Police when it requests towing services on behalf of any person. [Formerly 181.440]
 
 ## Provenance & change history
 

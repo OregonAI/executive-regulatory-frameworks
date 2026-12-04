@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,13 +50,11 @@ ORS 98.396 — Determination of claim; payment; reimbursement. Chapter 98 (Lost,
 
 ## Full text
 
-98.396 Determination of claim; payment; reimbursement.
-
-(1) The State Treasurer shall consider any claim filed under ORS 98.392 and may hold a hearing and receive evidence concerning the claim. If a hearing is held, the State Treasurer shall prepare findings and a decision in writing on each claim filed, stating the substance of any evidence heard by the State Treasurer and the reasons for the decision. A decision is a public record.
+98.396 Determination of claim; payment; reimbursement. (1) The State Treasurer shall consider any claim filed under ORS 98.392 and may hold a hearing and receive evidence concerning the claim. If a hearing is held, the State Treasurer shall prepare findings and a decision in writing on each claim filed, stating the substance of any evidence heard by the State Treasurer and the reasons for the decision. A decision is a public record.
 
 (2) If the claim allowed is for property deposited in the Unclaimed Property and Estates Fund, the State Treasurer shall return the property or make payment of the proceeds of the sale of the property to the claimant.
 
-(3) If the claim allowed is for funds deposited in the General Fund, the State Treasurer shall pay the claim from the fund against which the check or order represented in the claim was issued. [1957 c.670 §22; 1983 c.716 §19; 1989 c.183 §3; 1993 c.694 §18; 2019 c.678 §23; 2021 c.424 §12] 
+(3) If the claim allowed is for funds deposited in the General Fund, the State Treasurer shall pay the claim from the fund against which the check or order represented in the claim was issued. [1957 c.670 §22; 1983 c.716 §19; 1989 c.183 §3; 1993 c.694 §18; 2019 c.678 §23; 2021 c.424 §12]
 
 ## Provenance & change history
 

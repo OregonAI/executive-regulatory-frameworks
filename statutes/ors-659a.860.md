@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,17 +52,11 @@ ORS 659A.860 — Settlement agreements and orders. Chapter 659A (Chapter 659A), 
 
 ## Full text
 
-659A.860 Settlement agreements and orders.
-
-(1) The terms and conditions of any order issued by the Commissioner of the Bureau of Labor and Industries under this chapter, and of any settlement agreement entered into by a respondent under this chapter and signed by a representative of the commissioner, are binding on the agents and successors in interest of the respondent.
+659A.860 Settlement agreements and orders. (1) The terms and conditions of any order issued by the Commissioner of the Bureau of Labor and Industries under this chapter, and of any settlement agreement entered into by a respondent under this chapter and signed by a representative of the commissioner, are binding on the agents and successors in interest of the respondent.
 
 (2) The commissioner may relax any terms or conditions of a settlement agreement or of a cease and desist order issued by the commissioner under this chapter, if the performance of those terms and conditions would cause undue hardship on the respondent or another person and those terms and conditions are not essential to protecting the complainant’s rights.
 
-(3) Any person aggrieved by the violation of the terms and conditions of a cease and desist order, or of any settlement agreement signed by a representative of the commissioner, whether by a respondent or by any agent or successor in interest of the respondent, may bring a civil action in the manner provided by ORS 659A.885
-
-(3) and recover the same relief as provided by ORS 659A.885
-
-(3) for unlawful practices. [2001 c.621 §10] 
+(3) Any person aggrieved by the violation of the terms and conditions of a cease and desist order, or of any settlement agreement signed by a representative of the commissioner, whether by a respondent or by any agent or successor in interest of the respondent, may bring a civil action in the manner provided by ORS 659A.885 (3) and recover the same relief as provided by ORS 659A.885 (3) for unlawful practices. [2001 c.621 §10]
 
 ## Provenance & change history
 

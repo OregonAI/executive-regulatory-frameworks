@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,17 +52,29 @@ ORS 420A.130 — Reentry support and services; rules. Chapter 420A (Chapter 420A
 
 ## Full text
 
-420A.130 Reentry support and services; rules.
+420A.130 Reentry support and services; rules. (1) As used in this section:
 
-(1) As used in this section: (a) “Reentry support and services” has the meaning given that term in ORS 423.110. (b) “Sentence” includes a period of incarceration, any period of transitional leave, work release or program of conditional or supervised release authorized by law and any period of post-prison supervision. (c) “Youth correction facility” has the meaning given that term in ORS 420.005.
+(a) “Reentry support and services” has the meaning given that term in ORS 423.110.
 
-(2) The Oregon Youth Authority may provide reentry support and services for offenders who, having been committed to the legal and physical custody of the Department of Corrections and thereafter transferred to the physical custody of the authority under ORS 137.124 and 420.011, are released from a youth correction facility: (a) On any form of transitional leave, work release or program of conditional or supervised release authorized by law; or (b) On post-prison supervision.
+(b) “Sentence” includes a period of incarceration, any period of transitional leave, work release or program of conditional or supervised release authorized by law and any period of post-prison supervision.
 
-(3) The authority may provide the reentry support and services to an offender described in subsection
+(c) “Youth correction facility” has the meaning given that term in ORS 420.005.
 
-(2) of this section until the earlier of the following dates: (a) The date on which the offender attains 25 years of age; or (b) The date on which the offender completes the sentence for the offense for which the offender was transferred to the physical custody of the authority under ORS 137.124 and 420.011.
+(2) The Oregon Youth Authority may provide reentry support and services for offenders who, having been committed to the legal and physical custody of the Department of Corrections and thereafter transferred to the physical custody of the authority under ORS 137.124 and 420.011, are released from a youth correction facility:
 
-(4) The authority, in collaboration with county community corrections agencies and the Department of Corrections, shall adopt rules to carry out the provisions of this section. [2017 c.79 §1] Note: 420A.130 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 420A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(a) On any form of transitional leave, work release or program of conditional or supervised release authorized by law; or
+
+(b) On post-prison supervision.
+
+(3) The authority may provide the reentry support and services to an offender described in subsection (2) of this section until the earlier of the following dates:
+
+(a) The date on which the offender attains 25 years of age; or
+
+(b) The date on which the offender completes the sentence for the offense for which the offender was transferred to the physical custody of the authority under ORS 137.124 and 420.011.
+
+(4) The authority, in collaboration with county community corrections agencies and the Department of Corrections, shall adopt rules to carry out the provisions of this section. [2017 c.79 §1]
+
+Note: 420A.130 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 420A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

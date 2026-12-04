@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 646A.232 — Effect of compliance with federal law. Chapter 646A (Chapter 64
 
 ## Full text
 
-646A.232 Effect of compliance with federal law. A person who is in compliance with the requirements of the Fair Credit and Charge Card Disclosure Act, (Public Law 100-583), shall also be considered in compliance with the requirements of ORS 646A.220 and 646A.222. [Formerly 646.901] (Extension of Credit) 
+646A.232 Effect of compliance with federal law. A person who is in compliance with the requirements of the Fair Credit and Charge Card Disclosure Act, (Public Law 100-583), shall also be considered in compliance with the requirements of ORS 646A.220 and 646A.222. [Formerly 646.901]
+
+(Extension of Credit)
 
 ## Provenance & change history
 

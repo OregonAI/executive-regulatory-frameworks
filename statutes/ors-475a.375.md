@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,19 @@ ORS 475A.375 — Powers and duties relating to psilocybin service facilitators. 
 
 475A.375 Powers and duties relating to psilocybin service facilitators. The Oregon Health Authority shall:
 
-(1) Determine the qualifications, training, education and fitness of applicants for licenses to facilitate psilocybin services, giving particular consideration to: (a) Facilitation skills that are affirming, nonjudgmental, and nondirective; (b) Support skills for clients during an administration session, including specialized skills for: (A) Client safety; and (B) Clients who may have a mental health condition; (c) The environment in which psilocybin services should occur; and (d) Social and cultural considerations;
+(1) Determine the qualifications, training, education and fitness of applicants for licenses to facilitate psilocybin services, giving particular consideration to:
+
+(a) Facilitation skills that are affirming, nonjudgmental, and nondirective;
+
+(b) Support skills for clients during an administration session, including specialized skills for:
+
+(A) Client safety; and
+
+(B) Clients who may have a mental health condition;
+
+(c) The environment in which psilocybin services should occur; and
+
+(d) Social and cultural considerations;
 
 (2) Formulate a code of professional conduct for psilocybin service facilitators, giving particular consideration to a code of ethics;
 
@@ -60,7 +72,7 @@ ORS 475A.375 — Powers and duties relating to psilocybin service facilitators. 
 
 (5) Provide for waivers of examinations as appropriate; and
 
-(6) Appoint representatives to conduct or supervise examinations of applicants for licenses to facilitate psilocybin services. [2021 c.1 §40] 
+(6) Appoint representatives to conduct or supervise examinations of applicants for licenses to facilitate psilocybin services. [2021 c.1 §40]
 
 ## Provenance & change history
 

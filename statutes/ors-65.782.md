@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,9 @@ ORS 65.782 — Limitations on use of membership list. Chapter 65 (Nonprofit Corp
 
 (2) Used for any commercial purpose; or
 
-(3) Sold or purchased by any person. [1989 c.1010 §168; 2019 c.174 §109] (Reports) 
+(3) Sold or purchased by any person. [1989 c.1010 §168; 2019 c.174 §109]
+
+(Reports)
 
 ## Provenance & change history
 

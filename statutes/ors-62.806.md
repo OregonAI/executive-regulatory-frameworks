@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 62.806 — Election as nonprofit cooperative. Chapter 62 (Cooperatives), 202
 
 ## Full text
 
-62.806 Election as nonprofit cooperative.
+62.806 Election as nonprofit cooperative. (1) A cooperative organized under this chapter may elect to become a manufactured dwelling park nonprofit cooperative by stating that election in the articles of incorporation.
 
-(1) A cooperative organized under this chapter may elect to become a manufactured dwelling park nonprofit cooperative by stating that election in the articles of incorporation.
-
-(2) A cooperative may not revoke an election made under subsection
-
-(1) of this section. A manufactured dwelling park nonprofit cooperative may dissolve as provided in this chapter. [2007 c.607 §4] 
+(2) A cooperative may not revoke an election made under subsection (1) of this section. A manufactured dwelling park nonprofit cooperative may dissolve as provided in this chapter. [2007 c.607 §4]
 
 ## Provenance & change history
 

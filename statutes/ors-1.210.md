@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 1.210 — Judicial officer defined. Chapter 1 (Courts and Judicial Officers 
 
 ## Full text
 
-1.210 Judicial officer defined. A judicial officer is a person authorized to act as a judge in a court of justice. 
+1.210 Judicial officer defined. A judicial officer is a person authorized to act as a judge in a court of justice.
 
 ## Provenance & change history
 

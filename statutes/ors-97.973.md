@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 97.973 — Coordination of procurement and use of anatomical gifts. Chapter 
 
 ## Full text
 
-97.973 Coordination of procurement and use of anatomical gifts. Each hospital in this state shall enter into agreements or affiliations with procurement organizations for coordination of procurement and use of anatomical gifts. [2007 c.681 §14] Note: See note under 97.951. 
+97.973 Coordination of procurement and use of anatomical gifts. Each hospital in this state shall enter into agreements or affiliations with procurement organizations for coordination of procurement and use of anatomical gifts. [2007 c.681 §14]
+
+Note: See note under 97.951.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 419A.100 — Confidentiality of information; penalty. Chapter 419A (Chapter 
 
 ## Full text
 
-419A.100 Confidentiality of information; penalty.
-
-(1) Before beginning to serve on a local citizen review board, each member shall swear or affirm to the court that the member shall keep confidential the information reviewed by the board and its actions and recommendations in individual cases.
+419A.100 Confidentiality of information; penalty. (1) Before beginning to serve on a local citizen review board, each member shall swear or affirm to the court that the member shall keep confidential the information reviewed by the board and its actions and recommendations in individual cases.
 
 (2) The members and staff of a local citizen review board are not subject to subpoena to appear in court to testify regarding information reviewed by the board or actions taken or recommendations made by the board in individual cases.
 
-(3) A member of a local citizen review board who violates the duty imposed by subsection
-
-(1) of this section commits a Class A violation. [1993 c.33 §27; 1993 c.412 §3; 1999 c.1051 §179] 
+(3) A member of a local citizen review board who violates the duty imposed by subsection (1) of this section commits a Class A violation. [1993 c.33 §27; 1993 c.412 §3; 1999 c.1051 §179]
 
 ## Provenance & change history
 

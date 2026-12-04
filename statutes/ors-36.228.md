@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -86,13 +86,11 @@ ORS 36.228 — Mediations in which two or more public bodies are parties. Chapte
 
 ## Full text
 
-36.228 Mediations in which two or more public bodies are parties.
-
-(1) Notwithstanding any other provision of ORS 36.220 to 36.238, if the only parties to a mediation are public bodies, mediation communications and mediation agreements in the mediation are not confidential except to the extent those communications or agreements are exempt from disclosure under ORS 192.311 to 192.478. Mediation of workplace interpersonal disputes between employees of a public body is not subject to this subsection.
+36.228 Mediations in which two or more public bodies are parties. (1) Notwithstanding any other provision of ORS 36.220 to 36.238, if the only parties to a mediation are public bodies, mediation communications and mediation agreements in the mediation are not confidential except to the extent those communications or agreements are exempt from disclosure under ORS 192.311 to 192.478. Mediation of workplace interpersonal disputes between employees of a public body is not subject to this subsection.
 
 (2) Notwithstanding any other provision of ORS 36.220 to 36.238, if two or more public bodies are parties to a mediation in which a private person is also a party, mediation communications in the mediation are not confidential if the laws, rules or policies governing confidentiality of mediation communications for at least one of the public bodies provide that mediation communications in the mediation are not confidential.
 
-(3) Notwithstanding any other provision of ORS 36.220 to 36.238, if two or more public bodies are parties to a mediation in which a private person is also a party, mediation agreements in the mediation are not confidential if the laws, rules or policies governing confidentiality of mediation agreements for at least one of the public bodies provide that mediation agreements in the mediation are not confidential. [1997 c.670 §4a; 2007 c.12 §1] 
+(3) Notwithstanding any other provision of ORS 36.220 to 36.238, if two or more public bodies are parties to a mediation in which a private person is also a party, mediation agreements in the mediation are not confidential if the laws, rules or policies governing confidentiality of mediation agreements for at least one of the public bodies provide that mediation agreements in the mediation are not confidential. [1997 c.670 §4a; 2007 c.12 §1]
 
 ## Provenance & change history
 

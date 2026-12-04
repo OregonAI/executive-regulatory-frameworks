@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 276A.250 — Definitions. Chapter 276A (Information Technology), 2025 Editio
 
 ## Full text
 
-276A.250 Definitions. As used in ORS 276A.250 to 276A.262, “state agency” means any officer, board, commission, department, division or institution of state government, as defined in ORS 174.111. [Formerly 184.480] 
+276A.250 Definitions. As used in ORS 276A.250 to 276A.262, “state agency” means any officer, board, commission, department, division or institution of state government, as defined in ORS 174.111. [Formerly 184.480]
 
 ## Provenance & change history
 

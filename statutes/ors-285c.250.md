@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -66,13 +66,15 @@ ORS 285C.250 — Redesignation or designation of new zone following zone termina
 
 ## Full text
 
-285C.250 Redesignation or designation of new zone following zone termination. (1)(a) Within a reasonable period of time prior to the termination of an enterprise zone under ORS 285C.245, the sponsors of the enterprise zone may redesignate the enterprise zone in accordance with ORS 285C.065 and 285C.074, except that the redesignation shall take effect no sooner than the date of termination. (b) The sponsor of an enterprise zone terminated under ORS 285C.245
+285C.250 Redesignation or designation of new zone following zone termination. (1)(a) Within a reasonable period of time prior to the termination of an enterprise zone under ORS 285C.245, the sponsors of the enterprise zone may redesignate the enterprise zone in accordance with ORS 285C.065 and 285C.074, except that the redesignation shall take effect no sooner than the date of termination.
 
-(2) or
+(b) The sponsor of an enterprise zone terminated under ORS 285C.245 (2) or (3) is not eligible to redesignate an enterprise zone or designate a new enterprise zone for a period not to exceed 10 years after the zone is terminated.
 
-(3) is not eligible to redesignate an enterprise zone or designate a new enterprise zone for a period not to exceed 10 years after the zone is terminated. (c) Paragraph (b) of this subsection does not apply to a county government if the terminated zone was also jointly sponsored by one or more cities or ports.
+(c) Paragraph (b) of this subsection does not apply to a county government if the terminated zone was also jointly sponsored by one or more cities or ports.
 
-(2) Enterprise zones redesignated under this section are subject to ORS 285C.245. [Formerly 285B.689; 2005 c.94 §10; 2005 c.704 §12; 2009 c.33 §5; 2012 c.71 §3; 2015 c.648 §24; 2023 c.298 §34] (Sunset Date) 
+(2) Enterprise zones redesignated under this section are subject to ORS 285C.245. [Formerly 285B.689; 2005 c.94 §10; 2005 c.704 §12; 2009 c.33 §5; 2012 c.71 §3; 2015 c.648 §24; 2023 c.298 §34]
+
+(Sunset Date)
 
 ## Provenance & change history
 

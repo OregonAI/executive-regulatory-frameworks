@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419C.340 — Authority to waive youth to adult court. Chapter 419C (Chapter 
 
 ## Full text
 
-419C.340 Authority to waive youth to adult court. In the circumstances set forth in ORS 419C.349, 419C.352, 419C.364, 419C.367 and 419C.370, the court may waive the youth to the appropriate court handling criminal actions, or to municipal court. [1993 c.33 §211; 1993 c.546 §76] 
+419C.340 Authority to waive youth to adult court. In the circumstances set forth in ORS 419C.349, 419C.352, 419C.364, 419C.367 and 419C.370, the court may waive the youth to the appropriate court handling criminal actions, or to municipal court. [1993 c.33 §211; 1993 c.546 §76]
 
 ## Provenance & change history
 

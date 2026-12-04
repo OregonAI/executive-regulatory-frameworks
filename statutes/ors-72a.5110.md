@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 72A.5110 — Merchant lessee’s duties as to rightfully rejected goods. Cha
 
 ## Full text
 
-72A.5110 Merchant lessee’s duties as to rightfully rejected goods.
-
-(1) Subject to any security interest of a lessee under ORS 72A.5080, if a lessor or a supplier has no agent or place of business at the market of rejection, a merchant lessee, after rejection of goods in possession or control of the merchant lessee, shall follow any reasonable instructions received from the lessor or the supplier with respect to the goods. In the absence of those instructions, a merchant lessee shall make reasonable efforts to sell, lease or otherwise dispose of the goods for the lessor’s account if they threaten to decline in value speedily. Instructions are not reasonable if on demand indemnity for expenses is not forthcoming.
+72A.5110 Merchant lessee’s duties as to rightfully rejected goods. (1) Subject to any security interest of a lessee under ORS 72A.5080, if a lessor or a supplier has no agent or place of business at the market of rejection, a merchant lessee, after rejection of goods in possession or control of the merchant lessee, shall follow any reasonable instructions received from the lessor or the supplier with respect to the goods. In the absence of those instructions, a merchant lessee shall make reasonable efforts to sell, lease or otherwise dispose of the goods for the lessor’s account if they threaten to decline in value speedily. Instructions are not reasonable if on demand indemnity for expenses is not forthcoming.
 
 (2) If a merchant lessee or any other lessee disposes of goods, the lessee is entitled to reimbursement either from the lessor or the supplier or out of the proceeds for reasonable expenses of caring for and disposing of the goods and, if the expenses include no disposition commission, to such commission as is usual in the trade, or if there is none, to a reasonable sum not exceeding 10 percent of the gross proceeds.
 
 (3) In complying with this section or ORS 72A.5120, the lessee is held only to good faith. Good faith conduct as described in this section is neither acceptance or conversion nor the basis of an action for damages.
 
-(4) A purchaser who purchases in good faith from a lessee pursuant to this section or ORS 72A.5120 takes the goods free of any rights of the lessor and the supplier even though the lessee fails to comply with one or more of the requirements of this chapter. [1989 c.676 §58] 
+(4) A purchaser who purchases in good faith from a lessee pursuant to this section or ORS 72A.5120 takes the goods free of any rights of the lessor and the supplier even though the lessee fails to comply with one or more of the requirements of this chapter. [1989 c.676 §58]
 
 ## Provenance & change history
 

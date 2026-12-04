@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 308A.365 — Duration of exemption; change in use; withdrawal at request of 
 
 ## Full text
 
-308A.365 Duration of exemption; change in use; withdrawal at request of owner.
+308A.365 Duration of exemption; change in use; withdrawal at request of owner. (1) When land has once been designated as riparian under ORS 308A.350 to 308A.383, it shall remain under that designation and it shall not be applied to any use other than those specifically included in the management plan or consistent with the intent of ORS 308A.350 to 308A.383 unless withdrawn from designation as provided in subsection (2) of this section.
 
-(1) When land has once been designated as riparian under ORS 308A.350 to 308A.383, it shall remain under that designation and it shall not be applied to any use other than those specifically included in the management plan or consistent with the intent of ORS 308A.350 to 308A.383 unless withdrawn from designation as provided in subsection
-
-(2) of this section.
-
-(2) During any year after designation, notice of request for withdrawal may be given by the owner to the county assessor or assessors of the county or counties in which the land is situated. The county assessor or assessors, as the case may be, shall withdraw such land from designation as riparian and shall immediately give written notice of the withdrawal to the State Department of Fish and Wildlife. [Formerly 308.797] 
+(2) During any year after designation, notice of request for withdrawal may be given by the owner to the county assessor or assessors of the county or counties in which the land is situated. The county assessor or assessors, as the case may be, shall withdraw such land from designation as riparian and shall immediately give written notice of the withdrawal to the State Department of Fish and Wildlife. [Formerly 308.797]
 
 ## Provenance & change history
 

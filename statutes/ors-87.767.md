@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,9 @@ ORS 87.767 — Form of notice; public record; fee. Chapter 87 (Statutory Liens),
 
 ## Full text
 
-87.767 Form of notice; public record; fee.
+87.767 Form of notice; public record; fee. (1) Notices filed with the Secretary of State under ORS 87.750 to 87.777 must be in a form prescribed by the Secretary of State. The Secretary of State shall include the notice of lien that is filed under ORS 87.762 (2) in the index maintained by the secretary for filing financing statements pursuant to ORS chapter 79A. The Secretary of State shall maintain the notices as public records for a period of time established by the secretary.
 
-(1) Notices filed with the Secretary of State under ORS 87.750 to 87.777 must be in a form prescribed by the Secretary of State. The Secretary of State shall include the notice of lien that is filed under ORS 87.762
-
-(2) in the index maintained by the secretary for filing financing statements pursuant to ORS chapter 79A. The Secretary of State shall maintain the notices as public records for a period of time established by the secretary.
-
-(2) The Secretary of State shall establish fees pursuant to ORS 177.130 for filing notices and requests for copies of notices. Fees established pursuant to this subsection are nonrefundable. [1981 c.446 §5; 1999 c.464 §4; 2001 c.301 §20] 
+(2) The Secretary of State shall establish fees pursuant to ORS 177.130 for filing notices and requests for copies of notices. Fees established pursuant to this subsection are nonrefundable. [1981 c.446 §5; 1999 c.464 §4; 2001 c.301 §20]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.421 — Contents of writ. Chapter 34 (Writs), 2025 Edition.
 
 ## Full text
 
-34.421 Contents of writ. The writ shall require the defendant to file a return, at a specified time and place, that states the time and cause of plaintiff’s imprisonment or restraint. The writ shall not command the defendant to produce the plaintiff before the court or judge issuing the writ, unless the court, in its discretion, so orders. The court shall consider an allegation of lack of authority, brought only under ORS 34.360, as a factor weighing in favor of requiring the defendant to produce the plaintiff at the time of the return. [1991 c.884 §2 (enacted in lieu of 34.420)] 
+34.421 Contents of writ. The writ shall require the defendant to file a return, at a specified time and place, that states the time and cause of plaintiff’s imprisonment or restraint. The writ shall not command the defendant to produce the plaintiff before the court or judge issuing the writ, unless the court, in its discretion, so orders. The court shall consider an allegation of lack of authority, brought only under ORS 34.360, as a factor weighing in favor of requiring the defendant to produce the plaintiff at the time of the return. [1991 c.884 §2 (enacted in lieu of 34.420)]
 
 ## Provenance & change history
 

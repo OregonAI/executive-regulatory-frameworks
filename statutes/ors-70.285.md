@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 70.285 — Partnership as personal property. Chapter 70 (Limited Partnership
 
 ## Full text
 
-70.285 Partnership as personal property. A partnership interest is personal property. [1985 c.677 §40] 
+70.285 Partnership as personal property. A partnership interest is personal property. [1985 c.677 §40]
 
 ## Provenance & change history
 

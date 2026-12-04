@@ -23,7 +23,7 @@ enacted: 1971
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 83.750 — Rights and duties of buyer upon cancellation of sale or revocatio
 
 ## Full text
 
-83.750 Rights and duties of buyer upon cancellation of sale or revocation of offer to purchase.
-
-(1) Except as provided by ORS 83.740 (3), within a reasonable time after a home solicitation sale has been canceled or an offer to purchase revoked, the buyer must tender to the seller upon demand any goods delivered by the seller pursuant to the sale, but the buyer is not obliged to tender at any place other than the residence of the buyer. If the seller fails to demand possession of goods within a reasonable time after cancellation or revocation, the goods become the property of the buyer without obligation to pay for them. For the purpose of this subsection, 20 days is presumed to be a reasonable time.
+83.750 Rights and duties of buyer upon cancellation of sale or revocation of offer to purchase. (1) Except as provided by ORS 83.740 (3), within a reasonable time after a home solicitation sale has been canceled or an offer to purchase revoked, the buyer must tender to the seller upon demand any goods delivered by the seller pursuant to the sale, but the buyer is not obliged to tender at any place other than the residence of the buyer. If the seller fails to demand possession of goods within a reasonable time after cancellation or revocation, the goods become the property of the buyer without obligation to pay for them. For the purpose of this subsection, 20 days is presumed to be a reasonable time.
 
 (2) The buyer has a duty to take reasonable care of the goods in the possession of the buyer before cancellation or revocation and for a reasonable time thereafter, during which time the goods are otherwise at the seller’s risk.
 
-(3) If the seller has performed any services pursuant to a home solicitation sale prior to its cancellation, the seller is entitled to no compensation. [1971 c.744 §21(5); 1977 c.170 §4] 
+(3) If the seller has performed any services pursuant to a home solicitation sale prior to its cancellation, the seller is entitled to no compensation. [1971 c.744 §21(5); 1977 c.170 §4]
 
 ## Provenance & change history
 

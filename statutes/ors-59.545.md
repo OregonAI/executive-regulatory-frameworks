@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 59.545 — Registration in beneficiary form; applicable law. Chapter 59 (Sec
 
 ## Full text
 
-59.545 Registration in beneficiary form; applicable law. A security may be registered in beneficiary form if the form is authorized by this or a similar statute of the state of organization of the issuer or registering entity, the location of the registering entity’s principal office, the office of its transfer agent or its office making the registration, or by this or a similar statute of the law of the state listed as the owner’s address at the time of registration. A registration governed by the law of a jurisdiction in which this or similar legislation is not in force or was not in force when a registration in beneficiary form was made is nevertheless presumed to be valid and authorized as a matter of contract law. [1991 c.306 §3] 
+59.545 Registration in beneficiary form; applicable law. A security may be registered in beneficiary form if the form is authorized by this or a similar statute of the state of organization of the issuer or registering entity, the location of the registering entity’s principal office, the office of its transfer agent or its office making the registration, or by this or a similar statute of the law of the state listed as the owner’s address at the time of registration. A registration governed by the law of a jurisdiction in which this or similar legislation is not in force or was not in force when a registration in beneficiary form was made is nevertheless presumed to be valid and authorized as a matter of contract law. [1991 c.306 §3]
 
 ## Provenance & change history
 

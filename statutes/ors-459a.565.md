@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 459A.565 — Used oil to be collected and recycled. Chapter 459A (Chapter 45
 
 ## Full text
 
-459A.565 Used oil to be collected and recycled. The Legislative Assembly declares that used oil shall be collected and recycled to the maximum extent possible, by means which are economically feasible and environmentally sound, in order to conserve irreplaceable petroleum resources, preserve and enhance the quality of natural and human environments, and protect public health and welfare. [Formerly 468.856] Note: See note under 459A.552. 
+459A.565 Used oil to be collected and recycled. The Legislative Assembly declares that used oil shall be collected and recycled to the maximum extent possible, by means which are economically feasible and environmentally sound, in order to conserve irreplaceable petroleum resources, preserve and enhance the quality of natural and human environments, and protect public health and welfare. [Formerly 468.856]
+
+Note: See note under 459A.552.
 
 ## Provenance & change history
 

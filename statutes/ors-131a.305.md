@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 131A.305 — Judgment forfeiting property; judgment for forfeiting agency. C
 
 ## Full text
 
-131A.305 Judgment forfeiting property; judgment for forfeiting agency.
-
-(1) If a judgment forfeiting property is entered, and the judgment finds against all claimants who have filed a responsive pleading or affidavit under ORS 131A.235 or 131A.240, title to the forfeited property passes to the forfeiting agency free of any interest or encumbrance in favor of a person who has been given notice of the proceedings.
+131A.305 Judgment forfeiting property; judgment for forfeiting agency. (1) If a judgment forfeiting property is entered, and the judgment finds against all claimants who have filed a responsive pleading or affidavit under ORS 131A.235 or 131A.240, title to the forfeited property passes to the forfeiting agency free of any interest or encumbrance in favor of a person who has been given notice of the proceedings.
 
 (2) If the court has determined that the property should be forfeited and has not foreclosed the interests of any party in the property, the seizing agency shall pay all costs and expenses relating to towing and storage of the property and shall cause to be discharged any possessory chattel liens on the property arising under ORS 87.152 to 87.162 that have attached to the property since the seizure, and the court shall enter a judgment forfeiting the property to the forfeiting agency, subject to the interests of any claimants for whom judgment was entered. If the property is a motor vehicle with a hidden compartment, the interests of any claimants or financial institutions shall be reduced on a pro rata basis by the cost of disabling the hidden compartment.
 
-(3) If a judgment forfeiting property is entered, all valid interests in the property that are not foreclosed or otherwise extinguished under the judgment remain in effect. [2009 c.78 §38; 2009 c.874 §13] 
+(3) If a judgment forfeiting property is entered, all valid interests in the property that are not foreclosed or otherwise extinguished under the judgment remain in effect. [2009 c.78 §38; 2009 c.874 §13]
 
 ## Provenance & change history
 

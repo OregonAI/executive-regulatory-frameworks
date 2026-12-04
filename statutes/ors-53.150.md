@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 53.150 — Criminal procedure statutes govern generally. Chapter 53 (Crimina
 
 ## Full text
 
-53.150 Criminal procedure statutes govern generally. A criminal action in a justice court is commenced and proceeded in to final determination, and the judgment therein enforced, in the manner provided in the criminal procedure statutes, except as otherwise specifically provided by statute. [Formerly 156.010] 
+53.150 Criminal procedure statutes govern generally. A criminal action in a justice court is commenced and proceeded in to final determination, and the judgment therein enforced, in the manner provided in the criminal procedure statutes, except as otherwise specifically provided by statute. [Formerly 156.010]
 
 ## Provenance & change history
 

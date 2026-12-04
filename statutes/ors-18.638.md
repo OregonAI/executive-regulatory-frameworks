@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 18.638 — Writs issued by court administrators generally. Chapter 18 (Judgm
 
 ## Full text
 
-18.638 Writs issued by court administrators generally.
-
-(1) Unless there are grounds for denying issuance of a writ of garnishment under ORS 18.640, the court administrator shall issue writs of garnishment upon proper application and payment of all required fees. A writ of garnishment issued by the court administrator must be signed by the creditor. The signature constitutes a certificate by the person under ORCP 17 and is subject to the sanctions provided by ORCP 17.
+18.638 Writs issued by court administrators generally. (1) Unless there are grounds for denying issuance of a writ of garnishment under ORS 18.640, the court administrator shall issue writs of garnishment upon proper application and payment of all required fees. A writ of garnishment issued by the court administrator must be signed by the creditor. The signature constitutes a certificate by the person under ORCP 17 and is subject to the sanctions provided by ORCP 17.
 
 (2) The court administrator may not fill in or complete a writ of garnishment on behalf of a creditor.
 
-(3) The court administrator is not responsible for verifying the amounts set forth in a writ issued by the court administrator and is not liable for errors in the writ made by the creditor. [2001 c.249 §13; 2003 c.576 §51] 
+(3) The court administrator is not responsible for verifying the amounts set forth in a writ issued by the court administrator and is not liable for errors in the writ made by the creditor. [2001 c.249 §13; 2003 c.576 §51]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,41 +50,35 @@ ORS 475C.211 — Samples of certain marijuana items; limitations; rules. Chapter
 
 ## Full text
 
-475C.211 Samples of certain marijuana items; limitations; rules.
+475C.211 Samples of certain marijuana items; limitations; rules. (1) A marijuana producer that holds a license issued under ORS 475C.065, a marijuana processor that holds a license issued under ORS 475C.085, a marijuana wholesaler that holds a license issued under ORS 475C.093 and a marijuana retailer that holds a license issued under ORS 475C.097 may provide to the holder of a permit issued under ORS 475C.273 who performs work for or on behalf of the marijuana producer, marijuana processor, marijuana wholesaler or marijuana retailer samples of at least:
 
-(1) A marijuana producer that holds a license issued under ORS 475C.065, a marijuana processor that holds a license issued under ORS 475C.085, a marijuana wholesaler that holds a license issued under ORS 475C.093 and a marijuana retailer that holds a license issued under ORS 475C.097 may provide to the holder of a permit issued under ORS 475C.273 who performs work for or on behalf of the marijuana producer, marijuana processor, marijuana wholesaler or marijuana retailer samples of at least: (a) One gram of usable marijuana per harvest lot per strain per month; (b) One gram of cannabinoid concentrates per production batch; (c) One gram of cannabinoid extracts per production batch; and (d) One unit of packaged cannabinoid products per production batch. (2)(a) A licensee described in subsection
+(a) One gram of usable marijuana per harvest lot per strain per month;
 
-(1) of this section may provide samples in the amounts described in subsection
+(b) One gram of cannabinoid concentrates per production batch;
 
-(1) of this section to any other licensee described in subsection
+(c) One gram of cannabinoid extracts per production batch; and
 
-(1) of this section for the purpose of the receiving licensee providing the samples to holders of permits issued under ORS 475C.273 who perform work for or on behalf of the receiving licensee. A licensee that provides samples to another licensee under this subsection may provide samples in an amount proportional to the number of permit holders to whom the receiving licensee will provide the samples. (b) A licensee described in subsection
+(d) One unit of packaged cannabinoid products per production batch.
 
-(1) of this section may: (A) Receive from any other licensee described in subsection
+(2)(a) A licensee described in subsection (1) of this section may provide samples in the amounts described in subsection (1) of this section to any other licensee described in subsection (1) of this section for the purpose of the receiving licensee providing the samples to holders of permits issued under ORS 475C.273 who perform work for or on behalf of the receiving licensee. A licensee that provides samples to another licensee under this subsection may provide samples in an amount proportional to the number of permit holders to whom the receiving licensee will provide the samples.
 
-(1) of this section samples in the proportional amounts described in paragraph (a) of this subsection for the purpose of providing the samples to the holders of permits issued under ORS 475C.273 who perform work for or on behalf of the receiving licensee; and (B) Provide samples received under this subsection to the holders of permits issued under ORS 475C.273 who perform work for or on behalf of the receiving licensee.
+(b) A licensee described in subsection (1) of this section may:
 
-(3) The holder of a permit issued under ORS 475C.273 described in subsection
+(A) Receive from any other licensee described in subsection (1) of this section samples in the proportional amounts described in paragraph (a) of this subsection for the purpose of providing the samples to the holders of permits issued under ORS 475C.273 who perform work for or on behalf of the receiving licensee; and
 
-(1) or
+(B) Provide samples received under this subsection to the holders of permits issued under ORS 475C.273 who perform work for or on behalf of the receiving licensee.
 
-(2) of this section may receive from a licensee described in subsection
+(3) The holder of a permit issued under ORS 475C.273 described in subsection (1) or (2) of this section may receive from a licensee described in subsection (1) of this section or a receiving licensee described in subsection (2) of this section the items described in subsection (1) of this section.
 
-(1) of this section or a receiving licensee described in subsection
+(4) Nothing in this section allows the holder of a permit issued under ORS 475C.273 to possess the items described in subsection (1) of this section in excess of the amounts described in ORS 475C.337.
 
-(2) of this section the items described in subsection
+(5) The Oregon Liquor and Cannabis Commission may adopt rules to carry out this section, including rules to:
 
-(1) of this section.
+(a) Require tracking of samples provided and received under this section. The rules regarding tracking of samples may not impose requirements that are more restrictive than requirements for tracking samples provided to consumers.
 
-(4) Nothing in this section allows the holder of a permit issued under ORS 475C.273 to possess the items described in subsection
+(b) Ensure the samples described in this section are not provided to consumers.
 
-(1) of this section in excess of the amounts described in ORS 475C.337.
-
-(5) The Oregon Liquor and Cannabis Commission may adopt rules to carry out this section, including rules to: (a) Require tracking of samples provided and received under this section. The rules regarding tracking of samples may not impose requirements that are more restrictive than requirements for tracking samples provided to consumers. (b) Ensure the samples described in this section are not provided to consumers. (c) Allow a marijuana wholesaler that holds a license issued under ORS 475C.093 to provide at least the amount of samples described in subsection
-
-(1) of this section to any other licensee described in subsection
-
-(1) of this section per originating licensee, as that term is defined by the commission. [2025 c.225 §4] 
+(c) Allow a marijuana wholesaler that holds a license issued under ORS 475C.093 to provide at least the amount of samples described in subsection (1) of this section to any other licensee described in subsection (1) of this section per originating licensee, as that term is defined by the commission. [2025 c.225 §4]
 
 ## Provenance & change history
 

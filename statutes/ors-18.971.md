@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 18.971 — Objection to redemption notice. Chapter 18 (Judgments), 2025 Edit
 
 ## Full text
 
-18.971 Objection to redemption notice.
+18.971 Objection to redemption notice. (1) A certificate holder may object to a redemption notice if the certificate holder asserts that the claimant is not eligible to redeem. An objection under this section must be filed with the court administrator, filed with the sheriff and mailed by first class mail to the claimant before the payment date specified in the notice.
 
-(1) A certificate holder may object to a redemption notice if the certificate holder asserts that the claimant is not eligible to redeem. An objection under this section must be filed with the court administrator, filed with the sheriff and mailed by first class mail to the claimant before the payment date specified in the notice.
-
-(2) The filing of an objection under this section does not affect the requirement of payment of the redemption amount specified in the redemption notice under ORS 18.975. [2005 c.542 §44b] 
+(2) The filing of an objection under this section does not affect the requirement of payment of the redemption amount specified in the redemption notice under ORS 18.975. [2005 c.542 §44b]
 
 ## Provenance & change history
 

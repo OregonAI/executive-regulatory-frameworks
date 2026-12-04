@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,19 @@ ORS 743A.335 — Human immunodeficiency virus. Chapter 743A (Chapter 743A), 2025
 
 ## Full text
 
-743A.335 Human immunodeficiency virus.
+743A.335 Human immunodeficiency virus. (1) An insurer that offers a health benefit plan, as defined in ORS 743B.005, that reimburses the cost of counseling, prevention services or screening for sexually transmitted infections, shall provide coverage for:
 
-(1) An insurer that offers a health benefit plan, as defined in ORS 743B.005, that reimburses the cost of counseling, prevention services or screening for sexually transmitted infections, shall provide coverage for: (a) Drugs that have been approved by the United States Food and Drug Administration for the prevention of human immunodeficiency virus; (b) Services necessary for the commencement or continuation of human immunodeficiency virus prevention drugs described in this section, including but not limited to office visits, testing, vaccinations and monitoring services; and (c) Drugs that have been approved by the United States Food and Drug Administration for the treatment of human immunodeficiency virus.
+(a) Drugs that have been approved by the United States Food and Drug Administration for the prevention of human immunodeficiency virus;
+
+(b) Services necessary for the commencement or continuation of human immunodeficiency virus prevention drugs described in this section, including but not limited to office visits, testing, vaccinations and monitoring services; and
+
+(c) Drugs that have been approved by the United States Food and Drug Administration for the treatment of human immunodeficiency virus.
 
 (2) The coverage under subsection (1)(a) and (b) of this section must be provided without cost-sharing, coinsurance or deductibles applicable to the services.
 
-(3) This section is exempt from ORS 743A.001. [2025 c.480 §2] Note: 743A.335 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743A or any series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(3) This section is exempt from ORS 743A.001. [2025 c.480 §2]
+
+Note: 743A.335 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743A or any series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 197A.205 — Housing and Community Services Department review of certain loc
 
 ## Full text
 
-197A.205 Housing and Community Services Department review of certain local housing measures.
+197A.205 Housing and Community Services Department review of certain local housing measures. (1) Upon request of the Department of Land Conservation and Development, the Housing and Community Services Department shall review the inventory and analysis of housing, and measures taken to address the housing need, required of certain local governments under ORS 197A.270, 197A.280, 197A.335 or 197A.350. The review shall address the likely effect of measures and housing production strategies developed by a local government on the adequacy of the supply of buildable land and measures to address needed housing.
 
-(1) Upon request of the Department of Land Conservation and Development, the Housing and Community Services Department shall review the inventory and analysis of housing, and measures taken to address the housing need, required of certain local governments under ORS 197A.270, 197A.280, 197A.335 or 197A.350. The review shall address the likely effect of measures and housing production strategies developed by a local government on the adequacy of the supply of buildable land and measures to address needed housing.
-
-(2) The Land Conservation and Development Commission and the Director of the Department of Land Conservation and Development shall consider the review and any recommendations of the Housing and Community Services Department when determining whether a local government has complied with the statewide land use planning goals and the requirements of ORS 197A.270, 197A.280, 197A.335 or 197A.350. [Formerly 197.637] 
+(2) The Land Conservation and Development Commission and the Director of the Department of Land Conservation and Development shall consider the review and any recommendations of the Housing and Community Services Department when determining whether a local government has complied with the statewide land use planning goals and the requirements of ORS 197A.270, 197A.280, 197A.335 or 197A.350. [Formerly 197.637]
 
 ## Provenance & change history
 

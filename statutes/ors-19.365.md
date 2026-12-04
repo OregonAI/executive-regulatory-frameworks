@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 19.365 — Preparation and transmission of record generally. Chapter 19 (App
 
 ## Full text
 
-19.365 Preparation and transmission of record generally.
-
-(1) The record of the case must be prepared and transmitted to the court to which the appeal is made in the manner provided in this chapter.
+19.365 Preparation and transmission of record generally. (1) The record of the case must be prepared and transmitted to the court to which the appeal is made in the manner provided in this chapter.
 
 (2) The record on appeal consists of those parts of the trial court file, exhibits and record of oral proceedings in the trial court that are designated under ORS 19.250. The record of oral proceedings is the transcript prepared under ORS 19.370, an agreed narrative statement prepared under ORS 19.380 or the audio record if the appellate court has waived preparation of a transcript under ORS 19.385.
 
@@ -60,7 +58,7 @@ ORS 19.365 — Preparation and transmission of record generally. Chapter 19 (App
 
 (5) If the record on appeal is not sufficient to allow the appellate court to review an assignment of error, the appellate court may decline to review the assignment of error and may dismiss the appeal if there are no other assignments of error that may be reviewed.
 
-(6) Except as provided by rules of the appellate court, the State Court Administrator shall return the trial court file and the exhibits to the trial court administrator upon issuance of the appellate judgment disposing of the appeal. [Formerly 19.065; 2013 c.685 §5] 
+(6) Except as provided by rules of the appellate court, the State Court Administrator shall return the trial court file and the exhibits to the trial court administrator upon issuance of the appellate judgment disposing of the appeal. [Formerly 19.065; 2013 c.685 §5]
 
 ## Provenance & change history
 

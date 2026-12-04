@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 52.830 — Separate docket for small claims department. Chapter 52 (Civil Ac
 
 ## Full text
 
-52.830 Separate docket for small claims department. Each justice of the peace shall keep a separate docket for the small claims department of the court of the justice of the peace, in which the justice of the peace shall make a permanent record of all proceedings, orders and judgments had and made in the small claims department. [Formerly 55.140] 
+52.830 Separate docket for small claims department. Each justice of the peace shall keep a separate docket for the small claims department of the court of the justice of the peace, in which the justice of the peace shall make a permanent record of all proceedings, orders and judgments had and made in the small claims department. [Formerly 55.140]
 
 ## Provenance & change history
 

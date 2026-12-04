@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 60.137 — Issued and outstanding shares. Chapter 60 (Private Corporations),
 
 ## Full text
 
-60.137 Issued and outstanding shares.
+60.137 Issued and outstanding shares. (1) A corporation may issue the number of shares of each class or series authorized by the articles of incorporation. Shares that are issued are outstanding shares until they are reacquired, redeemed, converted or canceled.
 
-(1) A corporation may issue the number of shares of each class or series authorized by the articles of incorporation. Shares that are issued are outstanding shares until they are reacquired, redeemed, converted or canceled.
+(2) The reacquisition, redemption or conversion of outstanding shares is subject to the limitations of subsection (3) of this section and ORS 60.177 and 60.181.
 
-(2) The reacquisition, redemption or conversion of outstanding shares is subject to the limitations of subsection
-
-(3) of this section and ORS 60.177 and 60.181.
-
-(3) At all times that shares of the corporation are outstanding, one or more shares that together have unlimited voting rights and one or more shares that together are entitled to receive the net assets of the corporation upon dissolution must be outstanding. [1987 c.52 §35] 
+(3) At all times that shares of the corporation are outstanding, one or more shares that together have unlimited voting rights and one or more shares that together are entitled to receive the net assets of the corporation upon dissolution must be outstanding. [1987 c.52 §35]
 
 ## Provenance & change history
 

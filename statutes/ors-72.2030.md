@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 72.2030 — Seals inoperative. Chapter 72 (Sales), 2025 Edition.
 
 ## Full text
 
-72.2030 Seals inoperative. The affixing of a seal to a record evidencing a contract for sale or an offer to buy or sell goods does not render the record a sealed instrument and the law with respect to sealed instruments does not apply to such a contract or offer. [1961 c.726 §72.2030; 2025 c.33 §11] 
+72.2030 Seals inoperative. The affixing of a seal to a record evidencing a contract for sale or an offer to buy or sell goods does not render the record a sealed instrument and the law with respect to sealed instruments does not apply to such a contract or offer. [1961 c.726 §72.2030; 2025 c.33 §11]
 
 ## Provenance & change history
 

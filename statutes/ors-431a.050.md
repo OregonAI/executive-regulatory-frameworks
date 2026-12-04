@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,7 +51,9 @@ ORS 431A.050 — Oregon Health Authority to develop comprehensive emergency medi
 
 ## Full text
 
-431A.050 Oregon Health Authority to develop comprehensive emergency medical services and trauma system. In cooperation with representatives of the emergency medical services professions, the Oregon Health Authority shall develop a comprehensive emergency medical services and trauma system. The authority shall report progress on the system to the Legislative Assembly. [Formerly 431.575] Note: 431A.050 is repealed January 1, 2027. See sections 43 and 44, chapter 32, Oregon Laws 2024. 
+431A.050 Oregon Health Authority to develop comprehensive emergency medical services and trauma system. In cooperation with representatives of the emergency medical services professions, the Oregon Health Authority shall develop a comprehensive emergency medical services and trauma system. The authority shall report progress on the system to the Legislative Assembly. [Formerly 431.575]
+
+Note: 431A.050 is repealed January 1, 2027. See sections 43 and 44, chapter 32, Oregon Laws 2024.
 
 ## Provenance & change history
 

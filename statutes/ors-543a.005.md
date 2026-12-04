@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -64,7 +64,7 @@ ORS 543A.005 — Definitions. Chapter 543A (Chapter 543A), 2025 Edition.
 
 (7) “Team” means a Hydroelectric Application Review Team established pursuant to ORS 543A.035, 543A.075 or 543A.300.
 
-(8) “Water right” includes the use of water for hydroelectric purposes pursuant to a license issued under ORS 543.260. [1997 c.449 §1] 
+(8) “Water right” includes the use of water for hydroelectric purposes pursuant to a license issued under ORS 543.260. [1997 c.449 §1]
 
 ## Provenance & change history
 

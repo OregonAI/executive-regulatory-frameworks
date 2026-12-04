@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 3.265 — Limits on transfer of juvenile jurisdiction. Chapter 3 (Circuit Co
 
 ## Full text
 
-3.265 Limits on transfer of juvenile jurisdiction.
+3.265 Limits on transfer of juvenile jurisdiction. (1) Notwithstanding ORS 3.260, no transfer of jurisdiction required by ORS 3.260 (1) shall occur in the following counties until the county court approves such transfer either as of July 1, 1968, or thereafter:
 
-(1) Notwithstanding ORS 3.260, no transfer of jurisdiction required by ORS 3.260
+(a) Gilliam, Sherman, Wheeler, Harney or Morrow County.
 
-(1) shall occur in the following counties until the county court approves such transfer either as of July 1, 1968, or thereafter: (a) Gilliam, Sherman, Wheeler, Harney or Morrow County. (b) Any county that as of July 1, 1968, has a population of less than 11,000 and in which the judge of the circuit court does not reside.
+(b) Any county that as of July 1, 1968, has a population of less than 11,000 and in which the judge of the circuit court does not reside.
 
-(2) Notwithstanding the limitation on transfer of juvenile jurisdiction in subsection
-
-(1) of this section, the circuit court in the judicial district shall exercise exclusive and original judicial jurisdiction, authority, powers, functions and duties in all proceedings under ORS 419B.500 to 419B.508 filed after October 3, 1989. [1967 c.534 §3a; 1989 c.531 §1; 1993 c.33 §272; 1995 c.658 §13] 
+(2) Notwithstanding the limitation on transfer of juvenile jurisdiction in subsection (1) of this section, the circuit court in the judicial district shall exercise exclusive and original judicial jurisdiction, authority, powers, functions and duties in all proceedings under ORS 419B.500 to 419B.508 filed after October 3, 1989. [1967 c.534 §3a; 1989 c.531 §1; 1993 c.33 §272; 1995 c.658 §13]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,11 +50,9 @@ ORS 308A.462 — Dwellings. Chapter 308A (Chapter 308A), 2025 Edition.
 
 308A.462 Dwellings. Subject to the terms of the applicable conservation easement, new and existing dwellings may be allowed on a lot or parcel subject to conservation easement special assessment as follows:
 
-(1) Lawfully existing dwellings, pursuant to ORS 215.130
+(1) Lawfully existing dwellings, pursuant to ORS 215.130 (5) to (11), may remain.
 
-(5) to (11), may remain.
-
-(2) For a lot or parcel without an existing dwelling, dwellings may be allowed if each dwelling for which the landowner seeks approval complies with all applicable requirements under the county’s acknowledged zoning ordinance. [2007 c.809 §6] 
+(2) For a lot or parcel without an existing dwelling, dwellings may be allowed if each dwelling for which the landowner seeks approval complies with all applicable requirements under the county’s acknowledged zoning ordinance. [2007 c.809 §6]
 
 ## Provenance & change history
 

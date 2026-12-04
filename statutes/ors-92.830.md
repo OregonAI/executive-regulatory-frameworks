@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,7 +60,9 @@ ORS 92.830 — Definitions for ORS 92.830 to 92.845. Chapter 92 (Subdivisions an
 
 (5) “Person” has the meaning given that term in ORS 92.305.
 
-(6) “Tenant” means a person who owns and occupies as a residence a manufactured dwelling or mobile home on a rented space in a manufactured dwelling park or mobile home park. [2001 c.711 §1; 2003 c.474 §5; 2011 c.503 §12] Note: 92.830 to 92.845 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 92 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(6) “Tenant” means a person who owns and occupies as a residence a manufactured dwelling or mobile home on a rented space in a manufactured dwelling park or mobile home park. [2001 c.711 §1; 2003 c.474 §5; 2011 c.503 §12]
+
+Note: 92.830 to 92.845 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 92 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

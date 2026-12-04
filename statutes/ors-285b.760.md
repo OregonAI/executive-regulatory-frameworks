@@ -23,7 +23,7 @@ enacted: 2022
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,9 +50,25 @@ ORS 285B.760 — Definitions for ORS 285B.760 to 285B.763. Chapter 285B (Chapter
 
 285B.760 Definitions for ORS 285B.760 to 285B.763. As used in ORS 285B.760 to 285B.763:
 
-(1) “Culturally responsive services” means services provided by an organization: (a) Whose founding mission and goals are aligned with the culture of the individuals, families, businesses and communities receiving the services; and (b) That demonstrates intimate knowledge of the lived experience of the individuals, families, businesses and communities receiving the services.
+(1) “Culturally responsive services” means services provided by an organization:
 
-(2) “Economic equity risk factor” means: (a) Experience of discrimination because of race or ethnicity; (b) English language proficiency; (c) Citizenship status; (d) Socioeconomic status; or (e) Residence or operation in a rural location. [2022 c.103 §1] Note: 285B.760 to 285B.763 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 285B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(a) Whose founding mission and goals are aligned with the culture of the individuals, families, businesses and communities receiving the services; and
+
+(b) That demonstrates intimate knowledge of the lived experience of the individuals, families, businesses and communities receiving the services.
+
+(2) “Economic equity risk factor” means:
+
+(a) Experience of discrimination because of race or ethnicity;
+
+(b) English language proficiency;
+
+(c) Citizenship status;
+
+(d) Socioeconomic status; or
+
+(e) Residence or operation in a rural location. [2022 c.103 §1]
+
+Note: 285B.760 to 285B.763 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 285B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

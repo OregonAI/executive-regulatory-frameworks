@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -81,7 +81,7 @@ ORS 420A.014 — Enumeration of duties not exclusive. Chapter 420A (Chapter 420A
 
 ## Full text
 
-420A.014 Enumeration of duties not exclusive. The enumeration of duties, functions and powers in ORS 420A.010 is not intended to be exclusive nor limit the duties, functions and powers imposed on or vested in the Oregon Youth Authority by other statutes. [1995 c.422 §3] 
+420A.014 Enumeration of duties not exclusive. The enumeration of duties, functions and powers in ORS 420A.010 is not intended to be exclusive nor limit the duties, functions and powers imposed on or vested in the Oregon Youth Authority by other statutes. [1995 c.422 §3]
 
 ## Provenance & change history
 

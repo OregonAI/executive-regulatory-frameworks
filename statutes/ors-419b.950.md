@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,9 @@ ORS 419B.950 — Educational program regarding federal and state adoption and ch
 
 (2) Conduct seminars for judges who hear dependency cases under ORS chapter 419B.
 
-(3) Identify family law resources in the public and private sectors to administer continuing legal education on current adoption and child welfare laws. [1997 c.593 §1] Note: 419B.950 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 419B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(3) Identify family law resources in the public and private sectors to administer continuing legal education on current adoption and child welfare laws. [1997 c.593 §1]
+
+Note: 419B.950 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 419B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

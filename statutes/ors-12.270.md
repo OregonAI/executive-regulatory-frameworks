@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -78,7 +78,9 @@ ORS 12.270 — Conclusive presumption of validity of governmental subdivision bo
 
 (14) Formations and boundary alterations under ORS 547.005 to 547.060 and 547.250 to 547.260.
 
-(15) Formations and organizations under ORS chapter 551. [1975 c.326 §2; 1991 c.167 §1; 1999 c.452 §29; 2003 c.226 §20; 2005 c.209 §1] Note: 12.270 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 12 by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(15) Formations and organizations under ORS chapter 551. [1975 c.326 §2; 1991 c.167 §1; 1999 c.452 §29; 2003 c.226 §20; 2005 c.209 §1]
+
+Note: 12.270 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 12 by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

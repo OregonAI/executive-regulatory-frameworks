@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,13 @@ ORS 65.331 — Removal of designated or appointed directors. Chapter 65 (Nonprof
 
 ## Full text
 
-65.331 Removal of designated or appointed directors.
+65.331 Removal of designated or appointed directors. (1) A designated director may be removed by an amendment to the articles of incorporation or bylaws that deletes or changes the designation.
 
-(1) A designated director may be removed by an amendment to the articles of incorporation or bylaws that deletes or changes the designation. (2)(a) Except as otherwise provided in the articles of incorporation or bylaws, an appointed director may be removed with or without cause by the person that appointed the director or by the board of directors. (b) The person that removes the appointed director shall give written notice of the removal to the appointed director and, if the person that removes the appointed director is the person that appointed the director, to either the presiding officer of the board or the corporation’s president or secretary. (c) Removal of an appointed director is effective when the notice is effective under ORS 65.034 unless the notice specifies a future effective date. [1989 c.1010 §78; 2019 c.174 §57] 
+(2)(a) Except as otherwise provided in the articles of incorporation or bylaws, an appointed director may be removed with or without cause by the person that appointed the director or by the board of directors.
+
+(b) The person that removes the appointed director shall give written notice of the removal to the appointed director and, if the person that removes the appointed director is the person that appointed the director, to either the presiding officer of the board or the corporation’s president or secretary.
+
+(c) Removal of an appointed director is effective when the notice is effective under ORS 65.034 unless the notice specifies a future effective date. [1989 c.1010 §78; 2019 c.174 §57]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,9 @@ ORS 92.027 — Deed reference to creation of unit of land. Chapter 92 (Subdivisi
 
 (2) A reference to or exhibit of the final land use decision that approved the subdivision or partition if a subdivision plat or partition plat is not required by law; or
 
-(3) A reference to or exhibit of a final judgment or other document that evidences a lien foreclosure or a foreclosure of a recorded contract for the sale of the real property. [2007 c.866 §3] Note: 92.027 was added to and made a part of 92.010 to 92.192 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(3) A reference to or exhibit of a final judgment or other document that evidences a lien foreclosure or a foreclosure of a recorded contract for the sale of the real property. [2007 c.866 §3]
+
+Note: 92.027 was added to and made a part of 92.010 to 92.192 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

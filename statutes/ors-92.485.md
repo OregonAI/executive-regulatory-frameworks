@@ -23,7 +23,7 @@ enacted: 1974
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 92.485 — Waiver of legal rights void. Chapter 92 (Subdivisions and Partiti
 
 ## Full text
 
-92.485 Waiver of legal rights void. Any condition, stipulation or provision in any sales contract or lease, or in any other legal document, binding any purchaser or lessee to waive any legal rights under ORS 92.305 to 92.495 against the subdivider, series partitioner or developer shall be deemed to be contrary to public policy and void. [1974 c.1 §18; 1975 c.643 §13; 1983 c.570 §27] (Enforcement) 
+92.485 Waiver of legal rights void. Any condition, stipulation or provision in any sales contract or lease, or in any other legal document, binding any purchaser or lessee to waive any legal rights under ORS 92.305 to 92.495 against the subdivider, series partitioner or developer shall be deemed to be contrary to public policy and void. [1974 c.1 §18; 1975 c.643 §13; 1983 c.570 §27]
+
+(Enforcement)
 
 ## Provenance & change history
 

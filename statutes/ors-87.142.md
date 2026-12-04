@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -74,7 +74,13 @@ ORS 87.142 — Definitions for ORS 87.142 to 87.490 and 87.910. Chapter 87 (Stat
 
 (12) “Nursery stock” means fruit trees, fruit-tree stock, nut trees, grapevines, fruit bushes, rose bushes, rose stock, forest and ornamental trees, and shrubs both deciduous and evergreen, florists’ stock and cuttings, scions and seedlings of fruit or ornamental trees and shrubs, and all other fruit-bearing plants and parts thereof and plant products for propagation or planting.
 
-(13) “Owner” includes: (a) A person who has title to a chattel or real property; (b) A person who is in possession of a chattel or real property under an agreement for the purchase thereof, whether the title thereto is in the person or the vendor of the person; or (c) A person who is in lawful possession of a chattel or real property.
+(13) “Owner” includes:
+
+(a) A person who has title to a chattel or real property;
+
+(b) A person who is in possession of a chattel or real property under an agreement for the purchase thereof, whether the title thereto is in the person or the vendor of the person; or
+
+(c) A person who is in lawful possession of a chattel or real property.
 
 (14) “Person” includes individuals, corporations, associations, firms, partnerships and joint stock companies.
 
@@ -82,7 +88,7 @@ ORS 87.142 — Definitions for ORS 87.142 to 87.490 and 87.910. Chapter 87 (Stat
 
 (16) “Timbers” means sawlogs, spars, piles, felled logs and other wood growth that has been cut or separated from land.
 
-(17) “Wood products” includes lumber, slabwood, plywood and other wood products produced from timbers. The term does not include paper or products made from paper. [1975 c.648 §1; 1999 c.940 §1; 2001 c.301 §5; 2009 c.181 §104; 2025 c.33 §101] 
+(17) “Wood products” includes lumber, slabwood, plywood and other wood products produced from timbers. The term does not include paper or products made from paper. [1975 c.648 §1; 1999 c.940 §1; 2001 c.301 §5; 2009 c.181 §104; 2025 c.33 §101]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 72.5060 — Rights of financing agency. Chapter 72 (Sales), 2025 Edition.
 
 ## Full text
 
-72.5060 Rights of financing agency.
+72.5060 Rights of financing agency. (1) A financing agency by paying or purchasing for value a draft which relates to a shipment of goods acquires to the extent of the payment or purchase and in addition to its own rights under the draft and any document of title securing it any rights of the shipper in the goods including the right to stop delivery and the shipper’s right to have the draft honored by the buyer.
 
-(1) A financing agency by paying or purchasing for value a draft which relates to a shipment of goods acquires to the extent of the payment or purchase and in addition to its own rights under the draft and any document of title securing it any rights of the shipper in the goods including the right to stop delivery and the shipper’s right to have the draft honored by the buyer.
-
-(2) The right to reimbursement of a financing agency which has in good faith honored or purchased the draft under commitment to or authority from the buyer is not impaired by subsequent discovery of defects with reference to any relevant document which was apparently regular. [1961 c.726 §72.5060; 2009 c.181 §32] 
+(2) The right to reimbursement of a financing agency which has in good faith honored or purchased the draft under commitment to or authority from the buyer is not impaired by subsequent discovery of defects with reference to any relevant document which was apparently regular. [1961 c.726 §72.5060; 2009 c.181 §32]
 
 ## Provenance & change history
 

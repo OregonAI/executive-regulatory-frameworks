@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,11 @@ ORS 94.953 — Definitions for ORS 94.953 to 94.989. Chapter 94 (Real Property D
 
 (2) “Campground” means real property owned or operated by a membership camping operator which is available for camping by purchasers of membership camping contracts.
 
-(3) “Camping site” means a space: (a) Designed and promoted for the purpose of locating a trailer, tent, tent trailer, recreational vehicle, pickup camper or other similar device used for camping; and (b) With no permanent dwelling on it.
+(3) “Camping site” means a space:
+
+(a) Designed and promoted for the purpose of locating a trailer, tent, tent trailer, recreational vehicle, pickup camper or other similar device used for camping; and
+
+(b) With no permanent dwelling on it.
 
 (4) “Commissioner” means the Real Estate Commissioner.
 
@@ -64,7 +68,11 @@ ORS 94.953 — Definitions for ORS 94.953 to 94.989. Chapter 94 (Real Property D
 
 (7) “Membership camping contract broker” means a person who resells a membership camping contract to a new purchaser on behalf of the prior purchaser, but does not include a membership camping operator or its agents.
 
-(8) “Membership camping operator” means any person, other than an entity that is tax exempt under section 501(c)(3) of the Internal Revenue Code of 1954, as amended, that solicits membership camping contracts paid for by a fee or periodic payments and has as one purpose camping or outdoor recreation, including use of camping sites primarily by purchasers. “Membership camping operator” does not include: (a) Mobile home and manufactured dwelling parks or camping or recreational vehicle parks which are open to the general public and do not solicit purchases of membership camping contracts, but rather contain only camping sites rented for per use fee; or (b) Any person who engages in the business of arranging and selling reciprocal programs and who does not own campgrounds and facilities.
+(8) “Membership camping operator” means any person, other than an entity that is tax exempt under section 501(c)(3) of the Internal Revenue Code of 1954, as amended, that solicits membership camping contracts paid for by a fee or periodic payments and has as one purpose camping or outdoor recreation, including use of camping sites primarily by purchasers. “Membership camping operator” does not include:
+
+(a) Mobile home and manufactured dwelling parks or camping or recreational vehicle parks which are open to the general public and do not solicit purchases of membership camping contracts, but rather contain only camping sites rented for per use fee; or
+
+(b) Any person who engages in the business of arranging and selling reciprocal programs and who does not own campgrounds and facilities.
 
 (9) “Offer” means any solicitation reasonably designed to result in the entering into of a membership camping contract.
 
@@ -72,7 +80,7 @@ ORS 94.953 — Definitions for ORS 94.953 to 94.989. Chapter 94 (Real Property D
 
 (11) “Sale” or “sell” means entering into, or other disposition of, a membership camping contract for value; however, the term “value” does not include a fee to offset the reasonable costs of transfer of a membership camping contract.
 
-(12) “Salesperson” means any individual, other than a membership camping operator, who offers to sell or sells membership camping contracts by making a direct sales presentation to prospective purchasers, but does not include individuals engaged in the referral of persons without making any representations about the camping program or a direct sales presentation to prospective purchasers. “Salesperson” does not include a campground manager who is authorized in writing to act on behalf of a membership camping operator in the operation of a campground and in the supervision of campground employees and salespersons and who does not offer to sell or sell membership camping contracts by making a direct sales presentation to prospective purchasers. [1985 c.639 §1; 1991 c.377 §6] 
+(12) “Salesperson” means any individual, other than a membership camping operator, who offers to sell or sells membership camping contracts by making a direct sales presentation to prospective purchasers, but does not include individuals engaged in the referral of persons without making any representations about the camping program or a direct sales presentation to prospective purchasers. “Salesperson” does not include a campground manager who is authorized in writing to act on behalf of a membership camping operator in the operation of a campground and in the supervision of campground employees and salespersons and who does not offer to sell or sell membership camping contracts by making a direct sales presentation to prospective purchasers. [1985 c.639 §1; 1991 c.377 §6]
 
 ## Provenance & change history
 

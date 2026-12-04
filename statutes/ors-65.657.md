@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 65.657 — Appeal from denial of reinstatement. Chapter 65 (Nonprofit Corpor
 
 ## Full text
 
-65.657 Appeal from denial of reinstatement.
+65.657 Appeal from denial of reinstatement. (1) If the Secretary of State denies a corporation’s application for reinstatement following administrative dissolution, the Secretary of State shall give written notice to the corporation that explains the reason or reasons for denial.
 
-(1) If the Secretary of State denies a corporation’s application for reinstatement following administrative dissolution, the Secretary of State shall give written notice to the corporation that explains the reason or reasons for denial.
+(2) Such denial of reinstatement shall be reviewable pursuant to ORS 183.484 and shall not constitute a contested case order. [1989 c.1010 §141]
 
-(2) Such denial of reinstatement shall be reviewable pursuant to ORS 183.484 and shall not constitute a contested case order. [1989 c.1010 §141] (Judicial Dissolution) 
+(Judicial Dissolution)
 
 ## Provenance & change history
 

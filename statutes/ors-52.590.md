@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 52.590 — Judgment may not determine or affect title to real property. Chap
 
 ## Full text
 
-52.590 Judgment may not determine or affect title to real property. Although the title to real property may be controverted or questioned in an action in a justice court, the judgment in the action shall in no way affect or determine the title as between the parties, or otherwise. (Enforcement and Setoff of Judgments; Executions) 
+52.590 Judgment may not determine or affect title to real property. Although the title to real property may be controverted or questioned in an action in a justice court, the judgment in the action shall in no way affect or determine the title as between the parties, or otherwise.
+
+(Enforcement and Setoff of Judgments; Executions)
 
 ## Provenance & change history
 

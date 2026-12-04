@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 646A.124 — General disclosure requirements. Chapter 646A (Chapter 646A), 2
 
 ## Full text
 
-646A.124 General disclosure requirements.
-
-(1) The lessor shall disclose to the consumer the information required by ORS 646A.126. In a transaction involving more than one lessor, only one lessor need make the disclosures, but all lessors shall be bound by the disclosures.
+646A.124 General disclosure requirements. (1) The lessor shall disclose to the consumer the information required by ORS 646A.126. In a transaction involving more than one lessor, only one lessor need make the disclosures, but all lessors shall be bound by the disclosures.
 
 (2) The disclosures shall be made at or before consummation of the lease-purchase agreement.
 
@@ -58,7 +56,7 @@ ORS 646A.124 — General disclosure requirements. Chapter 646A (Chapter 646A), 2
 
 (4) If a disclosure becomes inaccurate as the result of any act, occurrence or agreement by the consumer after delivery of the required disclosures, the resulting inaccuracy is not a violation of ORS 646A.120 to 646A.134.
 
-(5) If any portion of the transaction is conducted in any language other than English, the disclosures required under ORS 646A.120 to 646A.134 shall be in the language other than English. This subsection does not apply if any portion of the transaction is conducted through an interpreter supplied by the lessee. [Formerly 646.249] 
+(5) If any portion of the transaction is conducted in any language other than English, the disclosures required under ORS 646A.120 to 646A.134 shall be in the language other than English. This subsection does not apply if any portion of the transaction is conducted through an interpreter supplied by the lessee. [Formerly 646.249]
 
 ## Provenance & change history
 

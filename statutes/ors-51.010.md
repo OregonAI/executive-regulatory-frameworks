@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 51.010 — Justice court defined; no terms of court; court always open for b
 
 ## Full text
 
-51.010 Justice court defined; no terms of court; court always open for business. A justice court is a court held by a justice of the peace within the justice of the peace district for which the justice of the peace may be chosen. There are no particular terms of such court, but the same is always open for the transaction of business, according to the mode of proceeding prescribed for it. 
+51.010 Justice court defined; no terms of court; court always open for business. A justice court is a court held by a justice of the peace within the justice of the peace district for which the justice of the peace may be chosen. There are no particular terms of such court, but the same is always open for the transaction of business, according to the mode of proceeding prescribed for it.
 
 ## Provenance & change history
 

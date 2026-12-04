@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 659A.153 — Covered employers. Chapter 659A (Chapter 659A), 2025 Edition.
 
 ## Full text
 
-659A.153 Covered employers.
+659A.153 Covered employers. (1) The requirements of ORS 659A.150 to 659A.186 apply only to employers who employ 25 or more persons in the State of Oregon for each working day during each of 20 or more calendar workweeks in the year in which the leave is to be taken or in the year immediately preceding the year in which the leave is to be taken.
 
-(1) The requirements of ORS 659A.150 to 659A.186 apply only to employers who employ 25 or more persons in the State of Oregon for each working day during each of 20 or more calendar workweeks in the year in which the leave is to be taken or in the year immediately preceding the year in which the leave is to be taken.
-
-(2) The requirements of ORS 659A.150 to 659A.186 do not apply to any employer who offers to an eligible employee a nondiscriminatory cafeteria plan, as defined by section 125 of the Internal Revenue Code of 1986, providing, as one of its options, employee leave at least as generous as the leave required by ORS 659A.150 to 659A.186. [Formerly 659.472] 
+(2) The requirements of ORS 659A.150 to 659A.186 do not apply to any employer who offers to an eligible employee a nondiscriminatory cafeteria plan, as defined by section 125 of the Internal Revenue Code of 1986, providing, as one of its options, employee leave at least as generous as the leave required by ORS 659A.150 to 659A.186. [Formerly 659.472]
 
 ## Provenance & change history
 

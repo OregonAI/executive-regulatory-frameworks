@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 36.504 — Appointment of experts. Chapter 36 (Mediation and Arbitration), 2
 
 ## Full text
 
-36.504 Appointment of experts.
+36.504 Appointment of experts. (1) Unless otherwise agreed by the parties, the arbitral tribunal may appoint one or more experts to report to it on specific issues to be determined by the arbitral tribunal and require a party to give the expert any relevant information or to produce, or to provide access to, any relevant documents, goods or other property for the expert’s inspection.
 
-(1) Unless otherwise agreed by the parties, the arbitral tribunal may appoint one or more experts to report to it on specific issues to be determined by the arbitral tribunal and require a party to give the expert any relevant information or to produce, or to provide access to, any relevant documents, goods or other property for the expert’s inspection.
-
-(2) Unless otherwise agreed by the parties, if a party so requests or if the arbitral tribunal considers it necessary, the expert shall, after delivery of the expert’s written or oral report, participate in an oral hearing where the parties have the opportunity to question the expert and to present expert witnesses on the points at issue. [1991 c.405 §29; 1993 c.244 §7] 
+(2) Unless otherwise agreed by the parties, if a party so requests or if the arbitral tribunal considers it necessary, the expert shall, after delivery of the expert’s written or oral report, participate in an oral hearing where the parties have the opportunity to question the expert and to present expert witnesses on the points at issue. [1991 c.405 §29; 1993 c.244 §7]
 
 ## Provenance & change history
 

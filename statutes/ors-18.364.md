@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 18.364 — Prohibition on demanding firearms. Chapter 18 (Judgments), 2025 E
 
 ## Full text
 
-18.364 Prohibition on demanding firearms. No officer, civil or military, or other person, shall take from or demand of the owner any firearms mentioned in ORS 18.362, except where the services of the owner are also required to keep the peace or defend the state. [Formerly 23.210] 
+18.364 Prohibition on demanding firearms. No officer, civil or military, or other person, shall take from or demand of the owner any firearms mentioned in ORS 18.362, except where the services of the owner are also required to keep the peace or defend the state. [Formerly 23.210]
 
 ## Provenance & change history
 

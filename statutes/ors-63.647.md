@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,15 +54,13 @@ ORS 63.647 — Grounds for administrative dissolution. Chapter 63 (Limited Liabi
 
 (2) The limited liability company does not deliver the limited liability company’s annual report to the Secretary of State when due;
 
-(3) The limited liability company fails to comply with an order from the Secretary of State under ORS 63.032
-
-(1) or is the subject of a recommendation for dissolution from the Director of the Department of Revenue under ORS 63.032 (3);
+(3) The limited liability company fails to comply with an order from the Secretary of State under ORS 63.032 (1) or is the subject of a recommendation for dissolution from the Director of the Department of Revenue under ORS 63.032 (3);
 
 (4) The limited liability company is without a registered agent or registered office in this state;
 
 (5) The limited liability company does not notify the Secretary of State that the limited liability company’s registered agent or registered office has changed, that the registered agent has resigned or that the registered office has been discontinued; or
 
-(6) The limited liability company’s period of duration stated in the articles of organization expires. [1993 c.173 §62; 2017 c.705 §23] 
+(6) The limited liability company’s period of duration stated in the articles of organization expires. [1993 c.173 §62; 2017 c.705 §23]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2022
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,23 @@ ORS 468B.525 — Seismic Risk Mitigation Fund. Chapter 468B (Chapter 468B), 2025
 
 ## Full text
 
-468B.525 Seismic Risk Mitigation Fund.
+468B.525 Seismic Risk Mitigation Fund. (1) The Seismic Risk Mitigation Fund is established in the State Treasury, separate and distinct from the General Fund. Interest earned by the Seismic Risk Mitigation Fund shall be credited to the fund.
 
-(1) The Seismic Risk Mitigation Fund is established in the State Treasury, separate and distinct from the General Fund. Interest earned by the Seismic Risk Mitigation Fund shall be credited to the fund.
+(2) Moneys in the Seismic Risk Mitigation Fund shall consist of:
 
-(2) Moneys in the Seismic Risk Mitigation Fund shall consist of: (a) Money appropriated to the fund by the Legislative Assembly; (b) Fees deposited in the fund under ORS 468B.513; (c) Moneys transferred to the fund from the federal or state government; or (d) Gifts, grants and donations received from any source.
+(a) Money appropriated to the fund by the Legislative Assembly;
 
-(3) All moneys in the Seismic Risk Mitigation Fund are continuously appropriated to the Department of Environmental Quality for the purposes of: (a) Reviewing seismic risk mitigation implementation plans submitted under ORS 468B.513 and seismic risk assessments submitted under ORS 468B.510; and (b) Providing grants or other financial assistance to owners or operators of bulk oils or liquid fuels terminals under ORS 468B.513 (2)(k). [2022 c.99 §6]
+(b) Fees deposited in the fund under ORS 468B.513;
+
+(c) Moneys transferred to the fund from the federal or state government; or
+
+(d) Gifts, grants and donations received from any source.
+
+(3) All moneys in the Seismic Risk Mitigation Fund are continuously appropriated to the Department of Environmental Quality for the purposes of:
+
+(a) Reviewing seismic risk mitigation implementation plans submitted under ORS 468B.513 and seismic risk assessments submitted under ORS 468B.510; and
+
+(b) Providing grants or other financial assistance to owners or operators of bulk oils or liquid fuels terminals under ORS 468B.513 (2)(k). [2022 c.99 §6]
 
 ## Provenance & change history
 

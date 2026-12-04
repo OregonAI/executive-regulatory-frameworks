@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 52.805 — Counterclaim; procedure; fee; transfer of jurisdiction. Chapter 5
 
 ## Full text
 
-52.805 Counterclaim; procedure; fee; transfer of jurisdiction.
+52.805 Counterclaim; procedure; fee; transfer of jurisdiction. (1) The defendant in an action in the small claims department may assert as a counterclaim any claim that, on the date of issuance of notice pursuant to ORS 52.770, the defendant may have against the plaintiff and that arises out of the same transaction or occurrence that is the subject matter of the claim filed by the plaintiff.
 
-(1) The defendant in an action in the small claims department may assert as a counterclaim any claim that, on the date of issuance of notice pursuant to ORS 52.770, the defendant may have against the plaintiff and that arises out of the same transaction or occurrence that is the subject matter of the claim filed by the plaintiff.
+(2) If the amount of the counterclaim asserted by the defendant exceeds $10,000, the justice of the peace shall strike the counterclaim and proceed to hear and dispose of the case as though the counterclaim had not been asserted unless the defendant files with the counterclaim a motion requesting that the case be transferred from the small claims department to a court of appropriate jurisdiction and an amount to pay the costs of the transfer. After the transfer the plaintiff’s claim will not be limited to the amount stated in the claim filed with the justice of the peace, though it must involve the same controversy.
 
-(2) If the amount of the counterclaim asserted by the defendant exceeds $10,000, the justice of the peace shall strike the counterclaim and proceed to hear and dispose of the case as though the counterclaim had not been asserted unless the defendant files with the counterclaim a motion requesting that the case be transferred from the small claims department to a court of appropriate jurisdiction and an amount to pay the costs of the transfer. After the transfer the plaintiff’s claim will not be limited to the amount stated in the claim filed with the justice of the peace, though it must involve the same controversy. (3)(a) If the amount or value of the counterclaim exceeds the jurisdictional limit of the justice court for a counterclaim and the defendant files a motion requesting transfer and an amount to pay the costs of transfer as provided in subsection
+(3)(a) If the amount or value of the counterclaim exceeds the jurisdictional limit of the justice court for a counterclaim and the defendant files a motion requesting transfer and an amount to pay the costs of transfer as provided in subsection (2) of this section, the case shall be transferred to the circuit court for the county in which the justice court is located and be governed as provided in ORS 52.320 for transfers to the circuit court. The justice court shall notify the plaintiff and defendant, by mail within 10 days following the order of transfer, of the transfer. The notice to the plaintiff shall contain a copy of the counterclaim and shall inform the plaintiff as to further pleading by the plaintiff in the court of appropriate jurisdiction.
 
-(2) of this section, the case shall be transferred to the circuit court for the county in which the justice court is located and be governed as provided in ORS 52.320 for transfers to the circuit court. The justice court shall notify the plaintiff and defendant, by mail within 10 days following the order of transfer, of the transfer. The notice to the plaintiff shall contain a copy of the counterclaim and shall inform the plaintiff as to further pleading by the plaintiff in the court of appropriate jurisdiction. (b) Upon filing the motion requesting transfer, the defendant shall pay to the court of appropriate jurisdiction an amount equal to the difference between the fee paid by the defendant as required by ORS 51.310 (1)(c) and the appearance fee for a defendant in the court of appropriate jurisdiction. [Formerly 55.095] 
+(b) Upon filing the motion requesting transfer, the defendant shall pay to the court of appropriate jurisdiction an amount equal to the difference between the fee paid by the defendant as required by ORS 51.310 (1)(c) and the appearance fee for a defendant in the court of appropriate jurisdiction. [Formerly 55.095]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,39 @@ ORS 469B.161 — Final certification; eligibility; contents of application. Chap
 
 ## Full text
 
-469B.161 Final certification; eligibility; contents of application.
+469B.161 Final certification; eligibility; contents of application. (1) A final certification may not be issued by the Director of the State Department of Energy under this section unless:
 
-(1) A final certification may not be issued by the Director of the State Department of Energy under this section unless: (a) The facility was acquired, erected, constructed or installed under a preliminary certificate of approval issued under ORS 469B.157; (b) The applicant demonstrates the ability to provide the information required by ORS 469B.145
+(a) The facility was acquired, erected, constructed or installed under a preliminary certificate of approval issued under ORS 469B.157;
 
-(2) and does not violate any condition that may be imposed as described in ORS 469B.157 (3); and (c) The facility was acquired, erected, constructed or installed in accordance with the applicable provisions of ORS 469B.130 to 469B.169 and any applicable rules or standards adopted by the director.
+(b) The applicant demonstrates the ability to provide the information required by ORS 469B.145 (2) and does not violate any condition that may be imposed as described in ORS 469B.157 (3); and
 
-(2) Any person may apply to the State Department of Energy for final certification of a facility: (a) If the department issued preliminary certification for the facility under ORS 469B.157; and (b)(A) After completion of erection, construction, installation or acquisition of the proposed facility or, if the facility is a qualified transit pass contract, after entering into the contract with a transportation provider; or (B) After transfer of the facility, as provided in ORS 315.354 (5).
+(c) The facility was acquired, erected, constructed or installed in accordance with the applicable provisions of ORS 469B.130 to 469B.169 and any applicable rules or standards adopted by the director.
 
-(3) An application for final certification shall be made in writing on a form prepared by the department and shall contain: (a) A statement that the conditions of the preliminary certification have been complied with; (b) The actual cost of the facility certified to by a certified public accountant who is not an employee of the applicant or, if the actual cost of the facility is less than $50,000, copies of receipts for purchase and installation of the facility; (c) The amount of the credit under ORS 315.354 that is to be claimed; (d) The number and type of jobs created by the operation and maintenance of the facility over the five-year period beginning with the year of preliminary certification under ORS 469B.157 and information on the benefits of the facility with regard to overall economic activity in this state; (e) Information sufficient to demonstrate that the facility will remain in operation for at least five years, unless the director by rule specifies a shorter period of operation; (f) Information sufficient to demonstrate, in the case of a research, development or demonstration facility that is not in operation, that the applicant has made reasonable efforts to make the facility operable and meet the requirements of the preliminary certificate; (g) Documentation of compliance with applicable state and local laws and regulations and licensing and permitting requirements as defined by the director; and (h) Any other information determined by the director to be necessary prior to issuance of a final certificate, including inspection of the facility by the department.
+(2) Any person may apply to the State Department of Energy for final certification of a facility:
+
+(a) If the department issued preliminary certification for the facility under ORS 469B.157; and
+
+(b)(A) After completion of erection, construction, installation or acquisition of the proposed facility or, if the facility is a qualified transit pass contract, after entering into the contract with a transportation provider; or
+
+(B) After transfer of the facility, as provided in ORS 315.354 (5).
+
+(3) An application for final certification shall be made in writing on a form prepared by the department and shall contain:
+
+(a) A statement that the conditions of the preliminary certification have been complied with;
+
+(b) The actual cost of the facility certified to by a certified public accountant who is not an employee of the applicant or, if the actual cost of the facility is less than $50,000, copies of receipts for purchase and installation of the facility;
+
+(c) The amount of the credit under ORS 315.354 that is to be claimed;
+
+(d) The number and type of jobs created by the operation and maintenance of the facility over the five-year period beginning with the year of preliminary certification under ORS 469B.157 and information on the benefits of the facility with regard to overall economic activity in this state;
+
+(e) Information sufficient to demonstrate that the facility will remain in operation for at least five years, unless the director by rule specifies a shorter period of operation;
+
+(f) Information sufficient to demonstrate, in the case of a research, development or demonstration facility that is not in operation, that the applicant has made reasonable efforts to make the facility operable and meet the requirements of the preliminary certificate;
+
+(g) Documentation of compliance with applicable state and local laws and regulations and licensing and permitting requirements as defined by the director; and
+
+(h) Any other information determined by the director to be necessary prior to issuance of a final certificate, including inspection of the facility by the department.
 
 (4) The director shall act on an application for certification before the 60th day after the filing of the application under this section. The director may issue the certificate, or certificates for efficient truck technology within a transportation facility, together with such conditions as the director determines are appropriate to promote the purposes of ORS 315.354, 469B.130 to 469B.169 and 469B.171. If the applicant is an entity subject to regulation by the Public Utility Commission, the director may consult with the commission prior to issuance of the certificate. The action of the director shall include certification of the actual cost of the facility. However, the director may not certify an amount for tax credit purposes that is more than the amount approved in the preliminary certificate issued for the facility.
 
@@ -64,7 +88,7 @@ ORS 469B.161 — Final certification; eligibility; contents of application. Chap
 
 (6) Upon approval of an application for final certification of a facility, the director shall certify the facility. Each certificate shall bear a separate serial number for each device. Where one or more devices constitute an operational unit, the director may certify the operational unit under one certificate.
 
-(7) The director may establish by rule timelines and intermediate deadlines for submission of application materials. [Formerly 469.215] 
+(7) The director may establish by rule timelines and intermediate deadlines for submission of application materials. [Formerly 469.215]
 
 ## Provenance & change history
 

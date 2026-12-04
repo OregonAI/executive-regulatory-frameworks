@@ -23,7 +23,7 @@ enacted: 1969
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 58.325 — Application to professional licensing agencies. Chapter 58 (Profe
 
 ## Full text
 
-58.325 Application to professional licensing agencies. This chapter does not restrict or limit in any manner the duties and powers of any regulatory board relating to licensing individuals rendering professional service or services or to regulating the rendering of professional service or services. [1969 c.592 §17; 1993 c.235 §19] 
+58.325 Application to professional licensing agencies. This chapter does not restrict or limit in any manner the duties and powers of any regulatory board relating to licensing individuals rendering professional service or services or to regulating the rendering of professional service or services. [1969 c.592 §17; 1993 c.235 §19]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 41.815 — Evidence of compliance with or attempt to comply with ORCP 32 I; 
 
 ## Full text
 
-41.815 Evidence of compliance with or attempt to comply with ORCP 32 I; when admissible. Attempts to comply with the provisions of ORCP 32 I by a person receiving a demand shall be construed to be an offer to compromise and shall be inadmissible as evidence. Such attempts to comply with a demand shall not be considered an admission of engaging in the act or practice alleged to be unlawful nor of the unlawfulness of that act. Evidence of compliance or attempts to comply with the provisions of ORCP 32 I may be introduced by a defendant for the purpose of establishing good faith or to show compliance with the provisions of ORCP 32 I. [Formerly 13.310; 1981 c.912 §3] 
+41.815 Evidence of compliance with or attempt to comply with ORCP 32 I; when admissible. Attempts to comply with the provisions of ORCP 32 I by a person receiving a demand shall be construed to be an offer to compromise and shall be inadmissible as evidence. Such attempts to comply with a demand shall not be considered an admission of engaging in the act or practice alleged to be unlawful nor of the unlawfulness of that act. Evidence of compliance or attempts to comply with the provisions of ORCP 32 I may be introduced by a defendant for the purpose of establishing good faith or to show compliance with the provisions of ORCP 32 I. [Formerly 13.310; 1981 c.912 §3]
 
 ## Provenance & change history
 

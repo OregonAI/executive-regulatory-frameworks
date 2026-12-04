@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 94.621 — Rights of declarant following turnover meeting. Chapter 94 (Real 
 
 ## Full text
 
-94.621 Rights of declarant following turnover meeting. If a declarant has not completed development of lots or common property in a planned community at the time of the meeting called under ORS 94.609, the declarant may continue to hold the special declarant rights, other than a right of declarant control, reserved under the declaration. [1981 c.782 §68; 1999 c.677 §12] 
+94.621 Rights of declarant following turnover meeting. If a declarant has not completed development of lots or common property in a planned community at the time of the meeting called under ORS 94.609, the declarant may continue to hold the special declarant rights, other than a right of declarant control, reserved under the declaration. [1981 c.782 §68; 1999 c.677 §12]
 
 ## Provenance & change history
 

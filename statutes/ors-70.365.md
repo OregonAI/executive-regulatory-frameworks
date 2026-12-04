@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 70.365 — Name requirements. Chapter 70 (Limited Partnerships), 2025 Editio
 
 ## Full text
 
-70.365 Name requirements. The Secretary of State shall not register a foreign limited partnership whose name does not meet the requirements of ORS 70.010 (1)(c) unless the foreign limited partnership states its name on its application as (name of limited partnership), a limited partnership of (place of registration), which shall be the “real and true name” of the limited partnership. [1985 c.677 §52; 1987 c.543 §30] 
+70.365 Name requirements. The Secretary of State shall not register a foreign limited partnership whose name does not meet the requirements of ORS 70.010 (1)(c) unless the foreign limited partnership states its name on its application as (name of limited partnership), a limited partnership of (place of registration), which shall be the “real and true name” of the limited partnership. [1985 c.677 §52; 1987 c.543 §30]
 
 ## Provenance & change history
 

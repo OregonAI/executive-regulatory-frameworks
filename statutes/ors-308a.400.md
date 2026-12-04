@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,9 +60,7 @@ ORS 308A.400 — Findings. Chapter 308A (Chapter 308A), 2025 Edition.
 
 ## Full text
 
-308A.400 Findings.
-
-(1) The Legislative Assembly finds that the State of Oregon has a rich diversity of plants, animals and other natural resources on private lands. Conservation and careful management of these resources is evident in Oregon’s working landscape and is essential to the economic and ecological health of Oregon.
+308A.400 Findings. (1) The Legislative Assembly finds that the State of Oregon has a rich diversity of plants, animals and other natural resources on private lands. Conservation and careful management of these resources is evident in Oregon’s working landscape and is essential to the economic and ecological health of Oregon.
 
 (2) The Legislative Assembly further finds that conservation of natural resources on private lands is desirable, and nonregulatory programs that encourage and enable landowners to engage voluntarily in conservation should be available to supplement regulatory and other approaches.
 
@@ -72,7 +70,9 @@ ORS 308A.400 — Findings. Chapter 308A (Chapter 308A), 2025 Edition.
 
 (5) The Legislative Assembly further finds that efforts should be made to more effectively and efficiently target conservation programs administered by federal, state and local governments.
 
-(6) The Legislative Assembly further finds that there should be a comprehensive review to identify and assess the state’s conservation needs and to coordinate the development, dissemination and implementation of a comprehensive statewide conservation strategy to define priorities and address ecological goals while enhancing economic and social conditions. [2003 c.539 §1] Note: 308A.400 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 308A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(6) The Legislative Assembly further finds that there should be a comprehensive review to identify and assess the state’s conservation needs and to coordinate the development, dissemination and implementation of a comprehensive statewide conservation strategy to define priorities and address ecological goals while enhancing economic and social conditions. [2003 c.539 §1]
+
+Note: 308A.400 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 308A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 431A.862 — Receipt of prescription monitoring information by pharmacist. C
 
 (1) A patient who is an individual to whom a prescription drug is dispensed on behalf of an animal; and
 
-(2) An animal for which a prescription drug is prescribed. [2023 c.438 §2] 
+(2) An animal for which a prescription drug is prescribed. [2023 c.438 §2]
 
 ## Provenance & change history
 

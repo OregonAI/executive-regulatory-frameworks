@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 468B.125 — Policy to reduce phosphorous pollution. Chapter 468B (Chapter 4
 
 ## Full text
 
-468B.125 Policy to reduce phosphorous pollution.
+468B.125 Policy to reduce phosphorous pollution. (1) The Legislative Assembly of the State of Oregon finds that:
 
-(1) The Legislative Assembly of the State of Oregon finds that: (a) Phosphorous loading of the waters of the state is a serious pollution problem affecting water quality in some river basins in the state. (b) Phosphate detergents contribute significant phosphorous loading to the treated waste water released to the surface waters of the state. (c) When phosphorous loading becomes a serious pollution problem, federal and state water quality standards may require advanced waste water treatment facilities at public expense, in addition to primary and secondary treatment facilities.
+(a) Phosphorous loading of the waters of the state is a serious pollution problem affecting water quality in some river basins in the state.
 
-(2) Therefore, the Legislative Assembly declares that it is a policy of this state to reduce phosphorous pollution at its source to maintain existing water quality and to enhance cost-effective waste water treatment where phosphorous pollution becomes a serious pollution problem. [1991 c.764 §2] 
+(b) Phosphate detergents contribute significant phosphorous loading to the treated waste water released to the surface waters of the state.
+
+(c) When phosphorous loading becomes a serious pollution problem, federal and state water quality standards may require advanced waste water treatment facilities at public expense, in addition to primary and secondary treatment facilities.
+
+(2) Therefore, the Legislative Assembly declares that it is a policy of this state to reduce phosphorous pollution at its source to maintain existing water quality and to enhance cost-effective waste water treatment where phosphorous pollution becomes a serious pollution problem. [1991 c.764 §2]
 
 ## Provenance & change history
 

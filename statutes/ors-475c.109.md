@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,7 @@ ORS 475C.109 — Requirement to verify person’s age; rules. Chapter 475C (Chap
 
 ## Full text
 
-475C.109 Requirement to verify person’s age; rules. The Oregon Liquor and Cannabis Commission may adopt rules establishing the circumstances under which the commission may require a marijuana retailer that holds a license issued under ORS 475C.097 to use an age verification scanner or any other equipment used to verify a person’s age for the purpose of ensuring that the marijuana retailer does not sell marijuana items to a person under 21 years of age. Information obtained under this section may not be retained after verifying a person’s age and may not be used for any purpose other than verifying a person’s age. [Formerly 475B.119] 
+475C.109 Requirement to verify person’s age; rules. The Oregon Liquor and Cannabis Commission may adopt rules establishing the circumstances under which the commission may require a marijuana retailer that holds a license issued under ORS 475C.097 to use an age verification scanner or any other equipment used to verify a person’s age for the purpose of ensuring that the marijuana retailer does not sell marijuana items to a person under 21 years of age. Information obtained under this section may not be retained after verifying a person’s age and may not be used for any purpose other than verifying a person’s age. [Formerly 475B.119]
 
 ## Provenance & change history
 

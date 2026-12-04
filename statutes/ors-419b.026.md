@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,13 +50,27 @@ ORS 419B.026 — Required findings for investigation conducted under ORS 419B.02
 
 ## Full text
 
-419B.026 Required findings for investigation conducted under ORS 419B.020.
+419B.026 Required findings for investigation conducted under ORS 419B.020. (1) An investigation conducted under ORS 419B.020 must conclude in one of the following findings:
 
-(1) An investigation conducted under ORS 419B.020 must conclude in one of the following findings: (a) That the report of child abuse is founded; (b) That the report of child abuse is unfounded; or (c) That the report of child abuse cannot be determined.
+(a) That the report of child abuse is founded;
 
-(2) All investigations conducted under ORS 419B.020 must be conducted in accordance with ORS 419B.005 to 419B.050 and result in the findings described in subsection
+(b) That the report of child abuse is unfounded; or
 
-(1) of this section until all of the following criteria have been met: (a) The child welfare workload model for the Department of Human Services is staffed at 95 percent or greater; (b) A centralized, statewide child abuse hotline has been established and in operation for at least six consecutive months; (c) The department has completed investigations within timelines mandated by law and rule at least 90 percent of the time for at least six consecutive months; (d) The department has conducted in-person contacts with children who are the subject of reports of child abuse, as mandated by law and rule, in at least 90 percent of the reports of child abuse for at least six consecutive months; and (e) The reabuse rate for children in this state is below the national average. [2017 c.740 §2] Note: 419B.026 was added to and made a part of 419B.005 to 419B.050 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(c) That the report of child abuse cannot be determined.
+
+(2) All investigations conducted under ORS 419B.020 must be conducted in accordance with ORS 419B.005 to 419B.050 and result in the findings described in subsection (1) of this section until all of the following criteria have been met:
+
+(a) The child welfare workload model for the Department of Human Services is staffed at 95 percent or greater;
+
+(b) A centralized, statewide child abuse hotline has been established and in operation for at least six consecutive months;
+
+(c) The department has completed investigations within timelines mandated by law and rule at least 90 percent of the time for at least six consecutive months;
+
+(d) The department has conducted in-person contacts with children who are the subject of reports of child abuse, as mandated by law and rule, in at least 90 percent of the reports of child abuse for at least six consecutive months; and
+
+(e) The reabuse rate for children in this state is below the national average. [2017 c.740 §2]
+
+Note: 419B.026 was added to and made a part of 419B.005 to 419B.050 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

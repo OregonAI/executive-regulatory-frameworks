@@ -23,7 +23,7 @@ enacted: 2016
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,21 +54,63 @@ ORS 163A.010 — Reporting by sex offender discharged, paroled or released from 
 
 ## Full text
 
-163A.010 Reporting by sex offender discharged, paroled or released from correctional facility or another United States jurisdiction.
+163A.010 Reporting by sex offender discharged, paroled or released from correctional facility or another United States jurisdiction. (1) The agency to which a person reports under subsection (3) of this section shall complete a sex offender registration form concerning the person when the person reports under subsection (3) of this section.
 
-(1) The agency to which a person reports under subsection
+(2) Subsection (3) of this section applies to a person who:
 
-(3) of this section shall complete a sex offender registration form concerning the person when the person reports under subsection
+(a) Is discharged, paroled or released on any form of supervised or conditional release from a jail, prison or other correctional facility or detention facility in this state at which the person was confined as a result of:
 
-(3) of this section.
+(A) Conviction of a sex crime or a crime for which the person would have to register as a sex offender under federal law; or
 
-(2) Subsection
+(B) Having been found guilty except for insanity of a sex crime;
 
-(3) of this section applies to a person who: (a) Is discharged, paroled or released on any form of supervised or conditional release from a jail, prison or other correctional facility or detention facility in this state at which the person was confined as a result of: (A) Conviction of a sex crime or a crime for which the person would have to register as a sex offender under federal law; or (B) Having been found guilty except for insanity of a sex crime; (b) Is paroled to this state under ORS 144.610 after being convicted in another United States court of a crime: (A) That would constitute a sex crime if committed in this state; or (B) For which the person would have to register as a sex offender in that court’s jurisdiction, or as required under federal law, regardless of whether the crime would constitute a sex crime in this state; or (c) Is discharged by the court under ORS 161.329 after having been found guilty except for insanity of a sex crime. (3)(a) A person described in subsection
+(b) Is paroled to this state under ORS 144.610 after being convicted in another United States court of a crime:
 
-(2) of this section shall report, in person, to the Department of State Police, a city police department or a county sheriff’s office, in the county to which the person was discharged, paroled or released or in which the person was otherwise placed: (A) Within 10 days following discharge, release on parole, post-prison supervision or other supervised or conditional release; (B) Within 10 days of a change of residence; (C) Within 10 days of a legal change of name; (D) Once each year within 10 days of the person’s birth date, regardless of whether the person changed residence; (E) Within 10 days of the first day the person works at, carries on a vocation at or attends an institution of higher education; (F) Within 10 days of a change in work, vocation or attendance status at an institution of higher education; and (G) At least 21 days prior to any intended travel outside of the United States. (b) If a person required to report under this subsection has complied with the initial reporting requirement under paragraph (a)(A) of this subsection, the person shall subsequently report, in person, in the circumstances specified in paragraph (a) of this subsection, as applicable, to the Department of State Police, a city police department or a county sheriff’s office, in the county of the person’s last reported residence. (c) Notwithstanding paragraphs (a) and (b) of this subsection, during the period of supervision or custody authorized by law, the Oregon Youth Authority may authorize an adjudicated youth committed to its supervision and custody by order of the juvenile court or a person placed in its physical custody under ORS 137.124 or any other provision of law to report to the authority regardless of the adjudicated youth’s or the person’s last reported residence. (d) In the event that a person reports to the authority under this subsection, the authority shall register the person. (e) The obligation to report under this subsection terminates if the conviction or adjudication that gave rise to the obligation is reversed or vacated or if the registrant is pardoned.
+(A) That would constitute a sex crime if committed in this state; or
 
-(4) As part of the registration and reporting requirements of this section: (a) The person required to report shall: (A) Provide the information necessary to complete the sex offender registration form and sign the form as required; and (B) Submit to the requirements described in paragraph (b) of this subsection. (b) The Department of State Police, Oregon Youth Authority, city police department or county sheriff’s office: (A) Shall photograph the person when the person initially reports under this section and each time the person reports annually under this section; (B) May photograph the person or any identifying scars, marks or tattoos located on the person when the person reports under any of the circumstances described in this section; and (C) Shall fingerprint the person if the person’s fingerprints are not included in the record file of the Department of State Police. [Formerly 181.806; 2016 c.95 §4; 2019 c.430 §11; 2021 c.489 §13] 
+(B) For which the person would have to register as a sex offender in that court’s jurisdiction, or as required under federal law, regardless of whether the crime would constitute a sex crime in this state; or
+
+(c) Is discharged by the court under ORS 161.329 after having been found guilty except for insanity of a sex crime.
+
+(3)(a) A person described in subsection (2) of this section shall report, in person, to the Department of State Police, a city police department or a county sheriff’s office, in the county to which the person was discharged, paroled or released or in which the person was otherwise placed:
+
+(A) Within 10 days following discharge, release on parole, post-prison supervision or other supervised or conditional release;
+
+(B) Within 10 days of a change of residence;
+
+(C) Within 10 days of a legal change of name;
+
+(D) Once each year within 10 days of the person’s birth date, regardless of whether the person changed residence;
+
+(E) Within 10 days of the first day the person works at, carries on a vocation at or attends an institution of higher education;
+
+(F) Within 10 days of a change in work, vocation or attendance status at an institution of higher education; and
+
+(G) At least 21 days prior to any intended travel outside of the United States.
+
+(b) If a person required to report under this subsection has complied with the initial reporting requirement under paragraph (a)(A) of this subsection, the person shall subsequently report, in person, in the circumstances specified in paragraph (a) of this subsection, as applicable, to the Department of State Police, a city police department or a county sheriff’s office, in the county of the person’s last reported residence.
+
+(c) Notwithstanding paragraphs (a) and (b) of this subsection, during the period of supervision or custody authorized by law, the Oregon Youth Authority may authorize an adjudicated youth committed to its supervision and custody by order of the juvenile court or a person placed in its physical custody under ORS 137.124 or any other provision of law to report to the authority regardless of the adjudicated youth’s or the person’s last reported residence.
+
+(d) In the event that a person reports to the authority under this subsection, the authority shall register the person.
+
+(e) The obligation to report under this subsection terminates if the conviction or adjudication that gave rise to the obligation is reversed or vacated or if the registrant is pardoned.
+
+(4) As part of the registration and reporting requirements of this section:
+
+(a) The person required to report shall:
+
+(A) Provide the information necessary to complete the sex offender registration form and sign the form as required; and
+
+(B) Submit to the requirements described in paragraph (b) of this subsection.
+
+(b) The Department of State Police, Oregon Youth Authority, city police department or county sheriff’s office:
+
+(A) Shall photograph the person when the person initially reports under this section and each time the person reports annually under this section;
+
+(B) May photograph the person or any identifying scars, marks or tattoos located on the person when the person reports under any of the circumstances described in this section; and
+
+(C) Shall fingerprint the person if the person’s fingerprints are not included in the record file of the Department of State Police. [Formerly 181.806; 2016 c.95 §4; 2019 c.430 §11; 2021 c.489 §13]
 
 ## Provenance & change history
 

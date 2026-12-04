@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.080 — Issuance and service of writ. Chapter 34 (Writs), 2025 Edition.
 
 ## Full text
 
-34.080 Issuance and service of writ. Upon the filing of the order allowing the writ, and the petition and undertaking of the plaintiff, the clerk shall issue the writ, as ordered. The writ shall be served by delivering the original, according to the direction thereof, and may be served by any person authorized to serve a summons. A certified copy of the writ shall be served by delivery to the opposite party in the suit or proceeding sought to be reviewed, at least 10 days before the return of the original writ. 
+34.080 Issuance and service of writ. Upon the filing of the order allowing the writ, and the petition and undertaking of the plaintiff, the clerk shall issue the writ, as ordered. The writ shall be served by delivering the original, according to the direction thereof, and may be served by any person authorized to serve a summons. A certified copy of the writ shall be served by delivery to the opposite party in the suit or proceeding sought to be reviewed, at least 10 days before the return of the original writ.
 
 ## Provenance & change history
 

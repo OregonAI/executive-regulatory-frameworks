@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,19 @@ ORS 63.114 — Change of registered office or registered agent. Chapter 63 (Limi
 
 ## Full text
 
-63.114 Change of registered office or registered agent.
+63.114 Change of registered office or registered agent. (1) A limited liability company may change its registered office or registered agent by delivering to the office of the Secretary of State for filing a statement of change that sets forth:
 
-(1) A limited liability company may change its registered office or registered agent by delivering to the office of the Secretary of State for filing a statement of change that sets forth: (a) The name of the limited liability company; (b) If the registered office is to be changed, the address including street and number of the new registered office; (c) If the registered agent is to be changed, the name of the new registered agent and that the new agent has consented to the appointment; and (d) That after the change or changes are made, the street addresses of its registered office and the business office of its registered agent will be identical.
+(a) The name of the limited liability company;
 
-(2) If a registered agent changes the street address of the agent’s business office, the registered agent shall change the street address of the registered office of the limited liability company for which the agent is the registered agent by notifying the limited liability company in writing of the change and signing, either manually or in facsimile, and delivering to the office of the Secretary of State a statement that complies with the requirements of subsection
+(b) If the registered office is to be changed, the address including street and number of the new registered office;
 
-(1) of this section and recites that the limited liability company has been notified of the change.
+(c) If the registered agent is to be changed, the name of the new registered agent and that the new agent has consented to the appointment; and
 
-(3) The filing of the statement by the Secretary of State shall terminate the existing registered office or agent, or both, on the effective date of the filing and establish the newly appointed registered office or agent, or both, as that of the limited liability company. [1993 c.173 §25] 
+(d) That after the change or changes are made, the street addresses of its registered office and the business office of its registered agent will be identical.
+
+(2) If a registered agent changes the street address of the agent’s business office, the registered agent shall change the street address of the registered office of the limited liability company for which the agent is the registered agent by notifying the limited liability company in writing of the change and signing, either manually or in facsimile, and delivering to the office of the Secretary of State a statement that complies with the requirements of subsection (1) of this section and recites that the limited liability company has been notified of the change.
+
+(3) The filing of the statement by the Secretary of State shall terminate the existing registered office or agent, or both, on the effective date of the filing and establish the newly appointed registered office or agent, or both, as that of the limited liability company. [1993 c.173 §25]
 
 ## Provenance & change history
 

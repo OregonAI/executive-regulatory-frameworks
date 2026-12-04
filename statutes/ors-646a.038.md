@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 646A.038 — Moneys paid prior to facility opening; disposition; priority of
 
 ## Full text
 
-646A.038 Moneys paid prior to facility opening; disposition; priority of claim; refund.
-
-(1) All moneys paid to a health spa by a buyer prior to the opening of the facility shall promptly be deposited by the health spa in a trust account, maintained by the health spa for the purpose of holding such moneys for the buyer, in a bank, savings and loan association, mutual savings bank or licensed escrow agent located in Oregon.
+646A.038 Moneys paid prior to facility opening; disposition; priority of claim; refund. (1) All moneys paid to a health spa by a buyer prior to the opening of the facility shall promptly be deposited by the health spa in a trust account, maintained by the health spa for the purpose of holding such moneys for the buyer, in a bank, savings and loan association, mutual savings bank or licensed escrow agent located in Oregon.
 
 (2) The health spa shall within seven days of the first deposit notify the office of the Attorney General, in writing, of the name, address and location of the depository and any subsequent change thereof.
 
@@ -62,7 +60,7 @@ ORS 646A.038 — Moneys paid prior to facility opening; disposition; priority of
 
 (6) After the health spa receives a notice of cancellation of the agreement or if the health spa fails to open a facility at the stated date of completion the health spa shall within 10 days give a full refund to the buyer, including the buyer’s pro rata share of any interest earned thereon.
 
-(7) All sums received by a health spa in excess of the health spa’s normal monthly dues shall be placed in escrow subject to the terms and provisions stated in this section in the event that the health spa is not fully operational or in the event that the health spa is promising future construction or improvements. [Formerly 646.681] 
+(7) All sums received by a health spa in excess of the health spa’s normal monthly dues shall be placed in escrow subject to the terms and provisions stated in this section in the event that the health spa is not fully operational or in the event that the health spa is promising future construction or improvements. [Formerly 646.681]
 
 ## Provenance & change history
 

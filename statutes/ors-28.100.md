@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 28.100 — Costs. Chapter 28 (Declaratory Judgments; Certification of Questi
 
 ## Full text
 
-28.100 Costs. In any proceeding under this chapter the court may make such award of costs as may seem equitable and just. 
+28.100 Costs. In any proceeding under this chapter the court may make such award of costs as may seem equitable and just.
 
 ## Provenance & change history
 

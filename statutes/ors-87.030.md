@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 87.030 — Effect of owner’s knowledge of improvement; notice of nonrespon
 
 ## Full text
 
-87.030 Effect of owner’s knowledge of improvement; notice of nonresponsibility.
+87.030 Effect of owner’s knowledge of improvement; notice of nonresponsibility. (1) Every improvement except an improvement made by a person other than the landowner in drilling or boring for oil or gas, constructed upon lands with the knowledge of the owner shall be deemed constructed at the instance of the owner, and the interest owned shall be subject to any lien perfected pursuant to the provisions of ORS 87.001 to 87.060 and 87.075 to 87.093, unless the owner shall, within three days after the owner obtains knowledge of the construction, give notice that the owner will not be responsible for the same by posting a notice in writing to that effect in some conspicuous place upon the land or the improvement situated thereon.
 
-(1) Every improvement except an improvement made by a person other than the landowner in drilling or boring for oil or gas, constructed upon lands with the knowledge of the owner shall be deemed constructed at the instance of the owner, and the interest owned shall be subject to any lien perfected pursuant to the provisions of ORS 87.001 to 87.060 and 87.075 to 87.093, unless the owner shall, within three days after the owner obtains knowledge of the construction, give notice that the owner will not be responsible for the same by posting a notice in writing to that effect in some conspicuous place upon the land or the improvement situated thereon.
-
-(2) Subsection
-
-(1) of this section does not apply to a lien prohibited under ORS 87.037. [Amended by 1975 c.466 §9; 1987 c.662 §5; 2007 c.648 §9] 
+(2) Subsection (1) of this section does not apply to a lien prohibited under ORS 87.037. [Amended by 1975 c.466 §9; 1987 c.662 §5; 2007 c.648 §9]
 
 ## Provenance & change history
 

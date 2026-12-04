@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 18.865 — Court administrator to issue writ. Chapter 18 (Judgments), 2025 E
 
 ## Full text
 
-18.865 Court administrator to issue writ.
+18.865 Court administrator to issue writ. (1) Except as otherwise provided by law, upon request of a judgment creditor or other prevailing party under a judgment, a court administrator shall issue a writ of execution for any judgment that includes a money award or that requires the delivery or sale of specific real or personal property. Except as provided by ORS 18.255 and 18.867, writs of execution may be issued only by the court administrator for the court in which the judgment was entered.
 
-(1) Except as otherwise provided by law, upon request of a judgment creditor or other prevailing party under a judgment, a court administrator shall issue a writ of execution for any judgment that includes a money award or that requires the delivery or sale of specific real or personal property. Except as provided by ORS 18.255 and 18.867, writs of execution may be issued only by the court administrator for the court in which the judgment was entered.
-
-(2) A court administrator may rely on the information provided by the person seeking issuance of a writ of execution and is not liable for any errors or omissions in that information. [2005 c.542 §3] 
+(2) A court administrator may rely on the information provided by the person seeking issuance of a writ of execution and is not liable for any errors or omissions in that information. [2005 c.542 §3]
 
 ## Provenance & change history
 

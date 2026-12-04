@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,9 @@ ORS 9.665 — Authority for reimbursement of client; waiver of conditions; subro
 
 ## Full text
 
-9.665 Authority for reimbursement of client; waiver of conditions; subrogation for amount paid.
+9.665 Authority for reimbursement of client; waiver of conditions; subrogation for amount paid. (1) Except as provided in this section, reimbursement from the client security fund is discretionary with the board of governors.
 
-(1) Except as provided in this section, reimbursement from the client security fund is discretionary with the board of governors.
-
-(2) The board shall not authorize payment unless the conditions of ORS 9.655
-
-(1) have been found to exist. However, the board may, in its sole discretion, waive one or more of the conditions of ORS 9.655
-
-(1) in cases of extreme hardship or special and unusual circumstances. The state bar is subrogated, in the amount that a client’s claim is reimbursed from the client security fund, to all rights and remedies of that client against the licensee whose dishonest conduct caused the loss, against the estate of the licensee or against any other person liable for the loss. [1967 c.546 §7; 1989 c.1052 §14; 1991 c.726 §7; 2003 c.14 §10; 2023 c.72 §16; 2025 c.32 §44] 
+(2) The board shall not authorize payment unless the conditions of ORS 9.655 (1) have been found to exist. However, the board may, in its sole discretion, waive one or more of the conditions of ORS 9.655 (1) in cases of extreme hardship or special and unusual circumstances. The state bar is subrogated, in the amount that a client’s claim is reimbursed from the client security fund, to all rights and remedies of that client against the licensee whose dishonest conduct caused the loss, against the estate of the licensee or against any other person liable for the loss. [1967 c.546 §7; 1989 c.1052 §14; 1991 c.726 §7; 2003 c.14 §10; 2023 c.72 §16; 2025 c.32 §44]
 
 ## Provenance & change history
 

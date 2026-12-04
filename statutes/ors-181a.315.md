@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 181A.315 — Amber Plan; rules. Chapter 181A (State Police; Public Safety St
 
 ## Full text
 
-181A.315 Amber Plan; rules.
-
-(1) The Department of State Police shall work with Oregon law enforcement agencies, the Department of Transportation, local media and broadcasters and others to fully implement a state Amber Plan.
+181A.315 Amber Plan; rules. (1) The Department of State Police shall work with Oregon law enforcement agencies, the Department of Transportation, local media and broadcasters and others to fully implement a state Amber Plan.
 
 (2) The Department of State Police shall adopt rules establishing the criteria to be applied in determining whether to issue an alert under the Amber Plan.
 
-(3) A broadcaster participating in an Amber Plan implemented under this section is immune from civil liability for any act or omission of the broadcaster in the course and scope of that participation. The immunity provided under this subsection: (a) Applies regardless of the method of transmission used by the broadcaster. (b) Does not apply to intentional misconduct or to conduct that was grossly negligent. [Formerly 181.035] Note: 181A.315 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 181A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(3) A broadcaster participating in an Amber Plan implemented under this section is immune from civil liability for any act or omission of the broadcaster in the course and scope of that participation. The immunity provided under this subsection:
+
+(a) Applies regardless of the method of transmission used by the broadcaster.
+
+(b) Does not apply to intentional misconduct or to conduct that was grossly negligent. [Formerly 181.035]
+
+Note: 181A.315 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 181A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

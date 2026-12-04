@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 181A.395 — Certain officers required to be at least 21 years of age. Chapt
 
 ## Full text
 
-181A.395 Certain officers required to be at least 21 years of age. A law enforcement unit in this state may not employ as a police officer, corrections officer, parole and probation officer or regulatory specialist, or utilize as a certified reserve officer or reserve officer, any person who has not yet attained the age of 21 years. [Formerly 181.645] 
+181A.395 Certain officers required to be at least 21 years of age. A law enforcement unit in this state may not employ as a police officer, corrections officer, parole and probation officer or regulatory specialist, or utilize as a certified reserve officer or reserve officer, any person who has not yet attained the age of 21 years. [Formerly 181.645]
 
 ## Provenance & change history
 

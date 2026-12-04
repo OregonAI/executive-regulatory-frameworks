@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 285B.458 — Grants for assistance to distressed or rural areas; minimum. Ch
 
 ## Full text
 
-285B.458 Grants for assistance to distressed or rural areas; minimum. Not less than 60 percent of the grants awarded from the Special Public Works Fund in any biennium shall be used to provide assistance to distressed or rural areas. [Formerly 285.735; 2001 c.883 §32a; 2003 c.773 §42; 2005 c.835 §14] 
+285B.458 Grants for assistance to distressed or rural areas; minimum. Not less than 60 percent of the grants awarded from the Special Public Works Fund in any biennium shall be used to provide assistance to distressed or rural areas. [Formerly 285.735; 2001 c.883 §32a; 2003 c.773 §42; 2005 c.835 §14]
 
 ## Provenance & change history
 

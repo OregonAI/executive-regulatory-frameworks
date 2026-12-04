@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 181A.135 — National Crime Prevention and Privacy Compact; rules. Chapter 1
 
 ## Full text
 
-181A.135 National Crime Prevention and Privacy Compact; rules.
-
-(1) The Legislative Assembly of the State of Oregon hereby ratifies the National Crime Prevention and Privacy Compact, 42 U.S.C. 14616, as it existed on January 1, 2005, and the compact remains in effect until legislation is enacted rescinding the compact. The Superintendent of State Police shall execute the compact.
+181A.135 National Crime Prevention and Privacy Compact; rules. (1) The Legislative Assembly of the State of Oregon hereby ratifies the National Crime Prevention and Privacy Compact, 42 U.S.C. 14616, as it existed on January 1, 2005, and the compact remains in effect until legislation is enacted rescinding the compact. The Superintendent of State Police shall execute the compact.
 
 (2) The superintendent, or the superintendent’s designee, is the state’s compact officer and shall administer and implement the compact on behalf of the state and may adopt rules as necessary for the exchange of criminal history records between the state and other states and the federal government for noncriminal justice purposes.
 
-(3) This section does not alter the duties of the superintendent regarding the dissemination of criminal history records within the state. [Formerly 181.036] Note: 181A.135 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 181A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(3) This section does not alter the duties of the superintendent regarding the dissemination of criminal history records within the state. [Formerly 181.036]
+
+Note: 181A.135 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 181A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

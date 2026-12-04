@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.620 — Inquiry into legality of certain judgments and process not permit
 
 ## Full text
 
-34.620 Inquiry into legality of certain judgments and process not permitted. No court or judge, on the return of a writ of habeas corpus, has power to inquire into the legality or justice of any order, judgment or process specified in ORS 34.330, nor into the justice, propriety or legality of any commitment for a contempt made by a court, officer or body, according to law, and charged in such commitment, as provided by law. 
+34.620 Inquiry into legality of certain judgments and process not permitted. No court or judge, on the return of a writ of habeas corpus, has power to inquire into the legality or justice of any order, judgment or process specified in ORS 34.330, nor into the justice, propriety or legality of any commitment for a contempt made by a court, officer or body, according to law, and charged in such commitment, as provided by law.
 
 ## Provenance & change history
 

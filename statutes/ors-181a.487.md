@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,21 @@ ORS 181A.487 — Mental health wellness policies for law enforcement agencies. C
 
 ## Full text
 
-181A.487 Mental health wellness policies for law enforcement agencies.
+181A.487 Mental health wellness policies for law enforcement agencies. (1) As used in this section, “law enforcement agency” means:
 
-(1) As used in this section, “law enforcement agency” means: (a) A city or municipal police department. (b) A county sheriff’s office. (c) The Oregon State Police. (d) A police department established by a university under ORS 352.121 or 353.125.
+(a) A city or municipal police department.
 
-(2) A law enforcement agency shall establish a mental health wellness policy for addressing issues related to the mental health wellness of law enforcement officers employed by the agency. [Formerly 181A.832] Note: 181A.487 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 181A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. (Certification) 
+(b) A county sheriff’s office.
+
+(c) The Oregon State Police.
+
+(d) A police department established by a university under ORS 352.121 or 353.125.
+
+(2) A law enforcement agency shall establish a mental health wellness policy for addressing issues related to the mental health wellness of law enforcement officers employed by the agency. [Formerly 181A.832]
+
+Note: 181A.487 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 181A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
+
+(Certification)
 
 ## Provenance & change history
 

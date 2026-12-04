@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 279C.805 — Policy. Chapter 279C (Public Contracting - Public Improvements)
 
 (3) To encourage training and education of workers to industry skills standards.
 
-(4) To encourage employers to use funds allocated for employee fringe benefits for the actual purchase of those benefits. [2003 c.794 §166] 
+(4) To encourage employers to use funds allocated for employee fringe benefits for the actual purchase of those benefits. [2003 c.794 §166]
 
 ## Provenance & change history
 

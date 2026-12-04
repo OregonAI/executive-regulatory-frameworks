@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 94.905 — Surety bond. Chapter 94 (Real Property Development), 2025 Edition
 
 ## Full text
 
-94.905 Surety bond. Any surety bond furnished to the Real Estate Commissioner under ORS 94.890 must be in an amount which is not less than 110 percent of the remaining principal balance of every indebtedness secured by a blanket encumbrance affecting the timeshare property. The surety bond must be issued by a surety authorized to do business in Oregon and having sufficient net worth to be acceptable to the commissioner. The bond shall provide for payment, up to the limit of the bond, of all amounts secured by the blanket encumbrance, including costs, expenses and legal fees of the lienholder, if for any reason the blanket encumbrance is enforced. The obligee of the surety bond shall be the commissioner on behalf of the timeshare owners. The bond may be reduced periodically in proportion to the reduction of the remaining principal balance of the indebtedness secured by the blanket encumbrances. Upon being furnished with a surety bond satisfying the foregoing requirements, the developer shall prepare and the commissioner shall execute and acknowledge a document in recordable form accepting the surety bond and identifying the timeshare property to which it applies. [1983 c.530 §35] (Enforcement) 
+94.905 Surety bond. Any surety bond furnished to the Real Estate Commissioner under ORS 94.890 must be in an amount which is not less than 110 percent of the remaining principal balance of every indebtedness secured by a blanket encumbrance affecting the timeshare property. The surety bond must be issued by a surety authorized to do business in Oregon and having sufficient net worth to be acceptable to the commissioner. The bond shall provide for payment, up to the limit of the bond, of all amounts secured by the blanket encumbrance, including costs, expenses and legal fees of the lienholder, if for any reason the blanket encumbrance is enforced. The obligee of the surety bond shall be the commissioner on behalf of the timeshare owners. The bond may be reduced periodically in proportion to the reduction of the remaining principal balance of the indebtedness secured by the blanket encumbrances. Upon being furnished with a surety bond satisfying the foregoing requirements, the developer shall prepare and the commissioner shall execute and acknowledge a document in recordable form accepting the surety bond and identifying the timeshare property to which it applies. [1983 c.530 §35]
+
+(Enforcement)
 
 ## Provenance & change history
 

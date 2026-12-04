@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 71.2050 — Reasonable time; seasonableness. Chapter 71 (General Provisions 
 
 ## Full text
 
-71.2050 Reasonable time; season-ableness.
+71.2050 Reasonable time; season-ableness. (1) Whether a time for taking an action required by the Uniform Commercial Code is reasonable depends on the nature, purpose and circumstances of the action.
 
-(1) Whether a time for taking an action required by the Uniform Commercial Code is reasonable depends on the nature, purpose and circumstances of the action.
-
-(2) An action is taken seasonably if it is taken at or within the time agreed or, if no time is agreed, at or within a reasonable time. [1961 c.726 §71.2050; 2009 c.181 §12] 
+(2) An action is taken seasonably if it is taken at or within the time agreed or, if no time is agreed, at or within a reasonable time. [1961 c.726 §71.2050; 2009 c.181 §12]
 
 ## Provenance & change history
 

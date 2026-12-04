@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,15 +50,13 @@ ORS 279A.020 — Organization of Public Contracting Code. Chapter 279A (Public C
 
 ## Full text
 
-279A.020 Organization of Public Contracting Code.
-
-(1) Except as otherwise provided in the Public Contracting Code, all public contracting by a contracting agency is subject to this chapter.
+279A.020 Organization of Public Contracting Code. (1) Except as otherwise provided in the Public Contracting Code, all public contracting by a contracting agency is subject to this chapter.
 
 (2) Except as provided in ORS 279C.320, public contracting involving public improvements and other construction services is subject to this chapter and ORS chapter 279C, but not ORS chapter 279B.
 
 (3) Public contracting involving architects, engineers, photogrammetrists, transportation planners, land surveyors and related services is subject to this chapter and ORS chapter 279C, but not ORS chapter 279B.
 
-(4) Except as provided in ORS 279C.320, all other public contracting is subject to this chapter and ORS chapter 279B, but not ORS chapter 279C. [2003 c.794 §4; 2005 c.103 §2; 2011 c.458 §9] 
+(4) Except as provided in ORS 279C.320, all other public contracting is subject to this chapter and ORS chapter 279B, but not ORS chapter 279C. [2003 c.794 §4; 2005 c.103 §2; 2011 c.458 §9]
 
 ## Provenance & change history
 

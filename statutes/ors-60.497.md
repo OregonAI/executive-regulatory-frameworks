@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,37 @@ ORS 60.497 — Effect of merger or share exchange. Chapter 60 (Private Corporati
 
 ## Full text
 
-60.497 Effect of merger or share exchange.
+60.497 Effect of merger or share exchange. (1) When a merger involving a corporation takes effect:
 
-(1) When a merger involving a corporation takes effect: (a) Every other business entity that is a party to the merger merges into the surviving business entity, and the separate existence of every other party ceases; (b) Title to all real estate and other property owned by each of the business entities that were parties to the merger is vested in the surviving business entity without reversion or impairment; (c) All obligations of each of the business entities that were parties to the merger, including, without limitation, contractual, tort, statutory and administrative obligations, are obligations of the surviving business entity; (d) An action or proceeding pending against each of the business entities or its owners that were parties to the merger may be continued as if the merger had not occurred, or the surviving business entity may be substituted as a party to the action or proceeding; (e) If a corporation is the surviving business entity, its articles of incorporation are amended to the extent provided in the plan of merger; (f) The shares or other ownership interests of each owner that are to be converted into ownership interests or obligations of the surviving business entity or any other business entity, or into cash or other property, are converted as provided in the plan of merger; (g) Liability of an owner for obligations of the business entity, including, without limitation, contractual, tort, statutory and administrative obligations, shall be determined: (A) As to obligations incurred prior to merger, according to the laws applicable prior to merger; and (B) As to obligations incurred after merger, according to the laws applicable after merger, except as provided in paragraph (h) of this subsection; (h) If prior to merger an owner of a business entity was a partner of a partnership or general partner of a limited partnership and was personally liable for the business entity’s obligations, and after merger is an owner normally protected from personal liability, then such owner shall continue to be personally liable for the business entity’s obligations incurred during the 12 months following merger, if the other party or parties to the transaction reasonably believed that the owner would be personally liable and had not received notice of the merger; and (i) The registration of an assumed business name of a business entity pursuant to ORS chapter 648 shall continue as the assumed business name of the surviving business entity.
+(a) Every other business entity that is a party to the merger merges into the surviving business entity, and the separate existence of every other party ceases;
 
-(2) Owners of the business entities that merged are entitled to the rights provided in the plan of merger and: (a) In the case of shareholders, the rights provided in this chapter; and (b) In the case of owners of business entities other than corporations, the rights provided in the statutes applicable to that business entity, including, without limitation, any rights to dissent, to dissociate, to withdraw, to recover for breach of any duty or obligation owed by the other owners, and to obtain an appraisal or payment for the value of an owner’s interest.
+(b) Title to all real estate and other property owned by each of the business entities that were parties to the merger is vested in the surviving business entity without reversion or impairment;
 
-(3) When a share exchange takes effect, the shares of each acquired corporation are exchanged as provided in the plan, and the former holders of the shares are entitled only to the exchange rights provided in the articles of share exchange or to their rights under this chapter. [1987 c.52 §120; 1999 c.362 §14; 2001 c.104 §19] 
+(c) All obligations of each of the business entities that were parties to the merger, including, without limitation, contractual, tort, statutory and administrative obligations, are obligations of the surviving business entity;
+
+(d) An action or proceeding pending against each of the business entities or its owners that were parties to the merger may be continued as if the merger had not occurred, or the surviving business entity may be substituted as a party to the action or proceeding;
+
+(e) If a corporation is the surviving business entity, its articles of incorporation are amended to the extent provided in the plan of merger;
+
+(f) The shares or other ownership interests of each owner that are to be converted into ownership interests or obligations of the surviving business entity or any other business entity, or into cash or other property, are converted as provided in the plan of merger;
+
+(g) Liability of an owner for obligations of the business entity, including, without limitation, contractual, tort, statutory and administrative obligations, shall be determined:
+
+(A) As to obligations incurred prior to merger, according to the laws applicable prior to merger; and
+
+(B) As to obligations incurred after merger, according to the laws applicable after merger, except as provided in paragraph (h) of this subsection;
+
+(h) If prior to merger an owner of a business entity was a partner of a partnership or general partner of a limited partnership and was personally liable for the business entity’s obligations, and after merger is an owner normally protected from personal liability, then such owner shall continue to be personally liable for the business entity’s obligations incurred during the 12 months following merger, if the other party or parties to the transaction reasonably believed that the owner would be personally liable and had not received notice of the merger; and
+
+(i) The registration of an assumed business name of a business entity pursuant to ORS chapter 648 shall continue as the assumed business name of the surviving business entity.
+
+(2) Owners of the business entities that merged are entitled to the rights provided in the plan of merger and:
+
+(a) In the case of shareholders, the rights provided in this chapter; and
+
+(b) In the case of owners of business entities other than corporations, the rights provided in the statutes applicable to that business entity, including, without limitation, any rights to dissent, to dissociate, to withdraw, to recover for breach of any duty or obligation owed by the other owners, and to obtain an appraisal or payment for the value of an owner’s interest.
+
+(3) When a share exchange takes effect, the shares of each acquired corporation are exchanged as provided in the plan, and the former holders of the shares are entitled only to the exchange rights provided in the articles of share exchange or to their rights under this chapter. [1987 c.52 §120; 1999 c.362 §14; 2001 c.104 §19]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,11 +52,9 @@ ORS 279A.205 — Cooperative procurements authorized. Chapter 279A (Public Contr
 
 ## Full text
 
-279A.205 Cooperative procurements authorized.
+279A.205 Cooperative procurements authorized. (1) A contracting agency may participate in, sponsor, conduct or administer a joint cooperative procurement for the procurement of any goods, services or public improvements.
 
-(1) A contracting agency may participate in, sponsor, conduct or administer a joint cooperative procurement for the procurement of any goods, services or public improvements.
-
-(2) A contracting agency may participate in, sponsor, conduct or administer a permissive or interstate cooperative procurement for the procurement of any goods or services, but not public improvements. [2003 c.794 §26; 2005 c.103 §6] 
+(2) A contracting agency may participate in, sponsor, conduct or administer a permissive or interstate cooperative procurement for the procurement of any goods or services, but not public improvements. [2003 c.794 §26; 2005 c.103 §6]
 
 ## Provenance & change history
 

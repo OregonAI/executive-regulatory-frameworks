@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 40.570 — Rule 1005. Public records. Chapter 40 (Evidence Code), 2025 Editi
 
 ## Full text
 
-40.570 Rule 1005. Public records. The contents of an official record or of a document authorized to be recorded or filed and actually recorded or filed, including data compilations in any form, if otherwise admissible, may be proved by copy, certified as correct in accordance with ORS 40.510 or testified to be correct by a witness who has compared it with the original. If such a copy cannot be obtained by the exercise of reasonable diligence, then other evidence of the contents may be given. [1981 c.892 §75; 1983 c.433 §3] 
+40.570 Rule 1005. Public records. The contents of an official record or of a document authorized to be recorded or filed and actually recorded or filed, including data compilations in any form, if otherwise admissible, may be proved by copy, certified as correct in accordance with ORS 40.510 or testified to be correct by a witness who has compared it with the original. If such a copy cannot be obtained by the exercise of reasonable diligence, then other evidence of the contents may be given. [1981 c.892 §75; 1983 c.433 §3]
 
 ## Provenance & change history
 

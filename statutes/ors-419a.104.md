@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419A.104 — Report on children and wards in substitute care. Chapter 419A (
 
 ## Full text
 
-419A.104 Report on children and wards in substitute care. Within seven working days after the first of each month, the Department of Human Services shall send to the citizen review board state administrative office the federally required report listing all children and wards in substitute care. The report must include the dates of placement and the dates by which a review must be conducted. [1993 c.412 §5 (enacted in lieu of 1993 c.33 §29); 2003 c.396 §18] 
+419A.104 Report on children and wards in substitute care. Within seven working days after the first of each month, the Department of Human Services shall send to the citizen review board state administrative office the federally required report listing all children and wards in substitute care. The report must include the dates of placement and the dates by which a review must be conducted. [1993 c.412 §5 (enacted in lieu of 1993 c.33 §29); 2003 c.396 §18]
 
 ## Provenance & change history
 

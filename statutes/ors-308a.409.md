@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,23 @@ ORS 308A.409 — Wildlife habitat conservation and management plans; rules. Chap
 
 ## Full text
 
-308A.409 Wildlife habitat conservation and management plans; rules.
+308A.409 Wildlife habitat conservation and management plans; rules. (1) The State Fish and Wildlife Commission shall adopt rules specifying the form and content of a wildlife habitat conservation and management plan that is sufficient for land that is subject to the plan to be specially assessed under ORS 308A.403 to 308A.430.
 
-(1) The State Fish and Wildlife Commission shall adopt rules specifying the form and content of a wildlife habitat conservation and management plan that is sufficient for land that is subject to the plan to be specially assessed under ORS 308A.403 to 308A.430.
+(2) The rules adopted pursuant to subsection (1) of this section shall:
 
-(2) The rules adopted pursuant to subsection
+(a) Specify the conservation and management practices that are appropriate to preserve and enhance wildlife common to the diverse regions of this state; and
 
-(1) of this section shall: (a) Specify the conservation and management practices that are appropriate to preserve and enhance wildlife common to the diverse regions of this state; and (b) Specify that wildlife habitat conservation and management plans may include those efforts that improve water quality, protect and restore fish and wildlife habitats, recover threatened or endangered species, enhance streamflows and maintain or restore long-term ecological health, diversity and productivity on a broad geographic scale.
+(b) Specify that wildlife habitat conservation and management plans may include those efforts that improve water quality, protect and restore fish and wildlife habitats, recover threatened or endangered species, enhance streamflows and maintain or restore long-term ecological health, diversity and productivity on a broad geographic scale.
 
-(3) Under rules adopted pursuant to subsection
+(3) Under rules adopted pursuant to subsection (1) of this section, the commission shall allow:
 
-(1) of this section, the commission shall allow: (a) Accepted agricultural and forestry practices as an integral part of the wildlife habitat conservation and management practices specified in an approved plan; and (b) The lease or sale of in-stream water rights as an integral part of the wildlife habitat conservation and management practices specified in an approved plan.
+(a) Accepted agricultural and forestry practices as an integral part of the wildlife habitat conservation and management practices specified in an approved plan; and
+
+(b) The lease or sale of in-stream water rights as an integral part of the wildlife habitat conservation and management practices specified in an approved plan.
 
 (4) The commission may adopt rules that require the owner of land subject to an approved wildlife habitat conservation and management plan to provide documentation of compliance with the plan.
 
-(5) The commission shall periodically review rules adopted pursuant to this section and revise the rules when the commission considers revision necessary or appropriate. [2003 c.539 §5; 2023 c.409 §1] 
+(5) The commission shall periodically review rules adopted pursuant to this section and revise the rules when the commission considers revision necessary or appropriate. [2003 c.539 §5; 2023 c.409 §1]
 
 ## Provenance & change history
 

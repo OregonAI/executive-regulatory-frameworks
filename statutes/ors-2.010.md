@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 2.010 — Number of judges of Supreme Court. Chapter 2 (Supreme Court; Court
 
 ## Full text
 
-2.010 Number of judges of Supreme Court. The Supreme Court shall consist of seven judges. 
+2.010 Number of judges of Supreme Court. The Supreme Court shall consist of seven judges.
 
 ## Provenance & change history
 

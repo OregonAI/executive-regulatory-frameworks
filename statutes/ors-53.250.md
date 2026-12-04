@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 53.250 — Judgment entry or certified copy as evidence. Chapter 53 (Crimina
 
 ## Full text
 
-53.250 Judgment entry or certified copy as evidence. An entry of judgment or a certified copy of the judgment is conclusive evidence of the facts stated therein. [Formerly 156.240] 
+53.250 Judgment entry or certified copy as evidence. An entry of judgment or a certified copy of the judgment is conclusive evidence of the facts stated therein. [Formerly 156.240]
 
 ## Provenance & change history
 

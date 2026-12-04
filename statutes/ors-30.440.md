@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.440 — Judgment by collusion not a bar. Chapter 30 (Actions and Suits in
 
 ## Full text
 
-30.440 Judgment by collusion not a bar. A recovery of a judgment for a penalty or forfeiture by collusion between the plaintiff and defendant, with intent to save the defendant, wholly or partially, from the consequences contemplated by law, in case where the penalty or forfeiture is given wholly or partly to the person who prosecutes, shall not bar the recovery of the same by another person. 
+30.440 Judgment by collusion not a bar. A recovery of a judgment for a penalty or forfeiture by collusion between the plaintiff and defendant, with intent to save the defendant, wholly or partially, from the consequences contemplated by law, in case where the penalty or forfeiture is given wholly or partly to the person who prosecutes, shall not bar the recovery of the same by another person.
 
 ## Provenance & change history
 

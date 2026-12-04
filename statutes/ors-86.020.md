@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 86.020 — Covenant to pay money not implied. Chapter 86 (Mortgages; Trust D
 
 ## Full text
 
-86.020 Covenant to pay money not implied. No mortgage shall be construed as implying a covenant for the payment of the sum thereby secured. When there is no express covenant for such payment contained in the mortgage, and no bond or other separate instrument to secure such payment shall have been given, the remedies of the mortgagee shall be confined to the lands mentioned in the mortgage. 
+86.020 Covenant to pay money not implied. No mortgage shall be construed as implying a covenant for the payment of the sum thereby secured. When there is no express covenant for such payment contained in the mortgage, and no bond or other separate instrument to secure such payment shall have been given, the remedies of the mortgagee shall be confined to the lands mentioned in the mortgage.
 
 ## Provenance & change history
 

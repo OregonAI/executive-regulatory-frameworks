@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 3.255 — Policy and intent. Chapter 3 (Circuit Courts Generally), 2025 Edit
 
 (1) Notwithstanding concurrent jurisdiction, that family and family-related matters before the courts be concentrated in a single judicial jurisdiction, the circuit court.
 
-(2) The judges of the circuit court need adequate court services to assist them in exercising jurisdiction over the family and family-related matters. [1967 c.534 §2] 
+(2) The judges of the circuit court need adequate court services to assist them in exercising jurisdiction over the family and family-related matters. [1967 c.534 §2]
 
 ## Provenance & change history
 

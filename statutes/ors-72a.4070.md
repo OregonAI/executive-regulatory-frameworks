@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,17 @@ ORS 72A.4070 — Irrevocable promises; finance leases. Chapter 72A (Leases), 202
 
 ## Full text
 
-72A.4070 Irrevocable promises; finance leases.
+72A.4070 Irrevocable promises; finance leases. (1) In the case of a finance lease that is not a consumer lease the lessee’s promises under the lease contract become irrevocable and independent upon the lessee’s acceptance of the goods.
 
-(1) In the case of a finance lease that is not a consumer lease the lessee’s promises under the lease contract become irrevocable and independent upon the lessee’s acceptance of the goods.
+(2) A promise that has become irrevocable and independent under subsection (1) of this section:
 
-(2) A promise that has become irrevocable and independent under subsection
+(a) Is effective and enforceable between the parties, and by or against third parties including assignees of the parties; and
 
-(1) of this section: (a) Is effective and enforceable between the parties, and by or against third parties including assignees of the parties; and (b) Is not subject to cancellation, termination, modification, repudiation, excuse or substitution without the consent of the party to whom the promise runs.
+(b) Is not subject to cancellation, termination, modification, repudiation, excuse or substitution without the consent of the party to whom the promise runs.
 
-(3) This section shall not affect the validity under any other law of a covenant in any lease contract making the lessee’s promises irrevocable and independent upon the lessee’s acceptance of the goods. [1989 c.676 §47] DEFAULT 
+(3) This section shall not affect the validity under any other law of a covenant in any lease contract making the lessee’s promises irrevocable and independent upon the lessee’s acceptance of the goods. [1989 c.676 §47]
+
+DEFAULT
 
 ## Provenance & change history
 

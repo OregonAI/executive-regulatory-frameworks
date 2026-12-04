@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 59.145 — Effect of notice filing, registration or license. Chapter 59 (Sec
 
 ## Full text
 
-59.145 Effect of notice filing, registration or license.
+59.145 Effect of notice filing, registration or license. (1) Neither the fact that a notice filing or an application for registration or a license under the Oregon Securities Law has been filed nor the fact that a person is effectively licensed or a security is effectively registered constitutes a finding by the Director of the Department of Consumer and Business Services that any document filed under the Oregon Securities Law is true, complete and not misleading. Neither such fact nor the fact that an exemption or exception is available for a security or a transaction means that the director has passed in any way upon the merits or qualifications of, or recommended or given approval to, any person, security or transaction.
 
-(1) Neither the fact that a notice filing or an application for registration or a license under the Oregon Securities Law has been filed nor the fact that a person is effectively licensed or a security is effectively registered constitutes a finding by the Director of the Department of Consumer and Business Services that any document filed under the Oregon Securities Law is true, complete and not misleading. Neither such fact nor the fact that an exemption or exception is available for a security or a transaction means that the director has passed in any way upon the merits or qualifications of, or recommended or given approval to, any person, security or transaction.
-
-(2) It is unlawful to make, or cause to be made, to a prospective purchaser, customer or client a representation inconsistent with subsection
-
-(1) of this section. [1967 c.537 §15; 1989 c.197 §6; 1997 c.772 §13] 
+(2) It is unlawful to make, or cause to be made, to a prospective purchaser, customer or client a representation inconsistent with subsection (1) of this section. [1967 c.537 §15; 1989 c.197 §6; 1997 c.772 §13]
 
 ## Provenance & change history
 

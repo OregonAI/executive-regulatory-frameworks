@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,7 +60,7 @@ ORS 646A.120 — Definitions for ORS 646A.120 to 646A.134. Chapter 646A (Chapter
 
 (5) “Lease-purchase agreement” means an agreement for the use of personal property by an individual for personal, family or household purposes, for an initial period of four months or less, that is automatically renewable with each payment after the initial period, but does not obligate or require the consumer to continue leasing or using the property beyond the initial period, and that permits the consumer to become the owner of the property.
 
-(6) “Lessor” means a person who regularly provides the use of property through lease-purchase agreements and to whom lease payments are initially payable on the face of the lease-purchase agreement. [Formerly 646.245] 
+(6) “Lessor” means a person who regularly provides the use of property through lease-purchase agreements and to whom lease payments are initially payable on the face of the lease-purchase agreement. [Formerly 646.245]
 
 ## Provenance & change history
 

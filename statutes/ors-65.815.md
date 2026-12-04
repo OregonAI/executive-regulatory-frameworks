@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 65.815 — Rules. Chapter 65 (Nonprofit Corporations), 2025 Edition.
 
 ## Full text
 
-65.815 Rules. The Attorney General may adopt such rules as are necessary to carry out the provisions of ORS 65.800 to 65.815. The Attorney General shall have the authority to ensure compliance with commitments that inure to the public interest. [1997 c.291 §9] 
+65.815 Rules. The Attorney General may adopt such rules as are necessary to carry out the provisions of ORS 65.800 to 65.815. The Attorney General shall have the authority to ensure compliance with commitments that inure to the public interest. [1997 c.291 §9]
 
 ## Provenance & change history
 

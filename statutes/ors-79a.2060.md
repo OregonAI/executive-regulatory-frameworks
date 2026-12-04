@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,27 @@ ORS 79A.2060 — UCC 9-206. Security interest arising in purchase or delivery of
 
 ## Full text
 
-79A.2060 UCC 9-206. Security interest arising in purchase or delivery of financial asset.
+79A.2060 UCC 9-206. Security interest arising in purchase or delivery of financial asset. (1) A security interest in favor of a securities intermediary attaches to a person’s security entitlement if:
 
-(1) A security interest in favor of a securities intermediary attaches to a person’s security entitlement if: (a) The person buys a financial asset through the securities intermediary in a transaction in which the person is obligated to pay the purchase price to the securities intermediary at the time of the purchase; and (b) The securities intermediary credits the financial asset to the buyer’s securities account before the buyer pays the securities intermediary.
+(a) The person buys a financial asset through the securities intermediary in a transaction in which the person is obligated to pay the purchase price to the securities intermediary at the time of the purchase; and
 
-(2) The security interest described in subsection
+(b) The securities intermediary credits the financial asset to the buyer’s securities account before the buyer pays the securities intermediary.
 
-(1) of this section secures the person’s obligation to pay for the financial asset.
+(2) The security interest described in subsection (1) of this section secures the person’s obligation to pay for the financial asset.
 
-(3) A security interest in favor of a person that delivers a certificated security or other financial asset represented by a writing attaches to the security or other financial asset if: (a) The security or other financial asset: (A) In the ordinary course of business is transferred by delivery with any necessary indorsement or assignment; and (B) Is delivered under an agreement between persons in the business of dealing with such securities or financial assets; and (b) The agreement calls for delivery against payment.
+(3) A security interest in favor of a person that delivers a certificated security or other financial asset represented by a writing attaches to the security or other financial asset if:
 
-(4) The security interest described in subsection
+(a) The security or other financial asset:
 
-(3) of this section secures the obligation to make payment for the delivery. [Formerly 79.0206] (Rights and Duties) 
+(A) In the ordinary course of business is transferred by delivery with any necessary indorsement or assignment; and
+
+(B) Is delivered under an agreement between persons in the business of dealing with such securities or financial assets; and
+
+(b) The agreement calls for delivery against payment.
+
+(4) The security interest described in subsection (3) of this section secures the obligation to make payment for the delivery. [Formerly 79.0206]
+
+(Rights and Duties)
 
 ## Provenance & change history
 

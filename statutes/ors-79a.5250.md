@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,21 @@ ORS 79A.5250 — UCC 9-525. Fees; rules. Chapter 79A (Secured Transactions), 202
 
 ## Full text
 
-79A.5250 UCC 9-525. Fees; rules.
+79A.5250 UCC 9-525. Fees; rules. (1) Except as otherwise provided in subsection (4) of this section, the nonrefundable fee for filing and indexing a record under ORS 79A.5010 to 79A.5280 may not exceed $15.
 
-(1) Except as otherwise provided in subsection
+(2) The number of names required to be indexed does not affect the amount of the fee in subsection (1) of this section.
 
-(4) of this section, the nonrefundable fee for filing and indexing a record under ORS 79A.5010 to 79A.5280 may not exceed $15.
+(3) The nonrefundable fee for responding to a request for information from the filing office, including for communicating whether there is on file any financing statement naming a particular debtor, may not exceed:
 
-(2) The number of names required to be indexed does not affect the amount of the fee in subsection
+(a) $10 for each distinct debtor name to be searched;
 
-(1) of this section.
+(b) $5 for copies of Uniform Commercial Code documents relating to each distinct debtor name to be searched, in addition to the fee in paragraph (a) of this subsection; and
 
-(3) The nonrefundable fee for responding to a request for information from the filing office, including for communicating whether there is on file any financing statement naming a particular debtor, may not exceed: (a) $10 for each distinct debtor name to be searched; (b) $5 for copies of Uniform Commercial Code documents relating to each distinct debtor name to be searched, in addition to the fee in paragraph (a) of this subsection; and (c) $5 for each request by document number for copies of Uniform Commercial Code documents.
+(c) $5 for each request by document number for copies of Uniform Commercial Code documents.
 
 (4) This section does not require a fee with respect to a record filed or recorded in the filing office described in ORS 79A.5010 (1)(a). However, the recording and satisfaction fees that otherwise would be applicable to the record apply.
 
-(5) The Secretary of State shall adopt rules prescribing fees for providing summaries and compilations that are not debtor specific and for providing copies of records, as described in ORS 79A.5230 (6), that are not debtor specific. [Formerly 79.0525] 
+(5) The Secretary of State shall adopt rules prescribing fees for providing summaries and compilations that are not debtor specific and for providing copies of records, as described in ORS 79A.5230 (6), that are not debtor specific. [Formerly 79.0525]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 329A.410 — When search warrant required; procedure. Chapter 329A (Chapter 
 
 ## Full text
 
-329A.410 When search warrant required; procedure.
-
-(1) In the event that any authorized representative of the Department of Early Learning and Care, Oregon Health Authority or other agency is denied access to any premises for the purpose of making an inspection in the administration of ORS 181A.200, 329A.030 and 329A.250 to 329A.450, the representative shall not inspect the premises without a search warrant.
+329A.410 When search warrant required; procedure. (1) In the event that any authorized representative of the Department of Early Learning and Care, Oregon Health Authority or other agency is denied access to any premises for the purpose of making an inspection in the administration of ORS 181A.200, 329A.030 and 329A.250 to 329A.450, the representative shall not inspect the premises without a search warrant.
 
 (2) Application for a search warrant to inspect the premises shall be made to any magistrate authorized to issue a warrant of arrest. The application must be supported by an affidavit filed with the magistrate showing probable cause for the inspection by stating the purpose and extent of the proposed inspection, the statutes and rules which provide the basis for inspection, whether it is a routine or periodic inspection, an on-site review or an investigation instituted by complaint and other specific or general information concerning the premises.
 
-(3) If the magistrate is satisfied that there is probable cause to believe that the grounds of the application exist, the magistrate shall issue the search warrant specifying the purpose and extent of the inspection, on-site review or investigation of the premises covered by the warrant. [Formerly 657A.410; 2023 c.554 §32] 
+(3) If the magistrate is satisfied that there is probable cause to believe that the grounds of the application exist, the magistrate shall issue the search warrant specifying the purpose and extent of the inspection, on-site review or investigation of the premises covered by the warrant. [Formerly 657A.410; 2023 c.554 §32]
 
 ## Provenance & change history
 

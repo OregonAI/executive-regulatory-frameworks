@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,9 @@ ORS 657B.420 — Appeals of decisions under equivalent employer plan; rules. Cha
 
 ## Full text
 
-657B.420 Appeals of decisions under equivalent employer plan; rules. The Director of the Employment Department shall establish by rule a method to resolve disputes between employers and employees concerning coverage and benefits provided under a plan approved under ORS 657B.210 that may, as appropriate, employ the appeals process established under ORS 657B.410 to provide employers and employees an opportunity to obtain review of a determination by the director. [2019 c.700 §32; 2023 c.292 §10] Note: See note under 657B.410. 
+657B.420 Appeals of decisions under equivalent employer plan; rules. The Director of the Employment Department shall establish by rule a method to resolve disputes between employers and employees concerning coverage and benefits provided under a plan approved under ORS 657B.210 that may, as appropriate, employ the appeals process established under ORS 657B.410 to provide employers and employees an opportunity to obtain review of a determination by the director. [2019 c.700 §32; 2023 c.292 §10]
+
+Note: See note under 657B.410.
 
 ## Provenance & change history
 

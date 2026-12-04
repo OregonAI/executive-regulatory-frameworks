@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 72.7130 — Buyer’s damages for nondelivery or repudiation. Chapter 72 (Sa
 
 ## Full text
 
-72.7130 Buyer’s damages for nondelivery or repudiation.
+72.7130 Buyer’s damages for nondelivery or repudiation. (1) Subject to the provisions of ORS 72.7230 with respect to proof of market price, the measure of damages for nondelivery or repudiation by the seller is the difference between the market price at the time when the buyer learned of the breach and the contract price together with any incidental and consequential damages provided in ORS 72.7150, but less expenses saved in consequence of the seller’s breach.
 
-(1) Subject to the provisions of ORS 72.7230 with respect to proof of market price, the measure of damages for nondelivery or repudiation by the seller is the difference between the market price at the time when the buyer learned of the breach and the contract price together with any incidental and consequential damages provided in ORS 72.7150, but less expenses saved in consequence of the seller’s breach.
-
-(2) Market price is to be determined as of the place for tender or, in case of rejection after arrival or revocation of acceptance, as of the place of arrival. [1961 c.726 §72.7130] 
+(2) Market price is to be determined as of the place for tender or, in case of rejection after arrival or revocation of acceptance, as of the place of arrival. [1961 c.726 §72.7130]
 
 ## Provenance & change history
 

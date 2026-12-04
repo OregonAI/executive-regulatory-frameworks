@@ -23,7 +23,7 @@ enacted: 2008
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,9 +56,7 @@ ORS 646A.705 — Persons that are not foreclosure consultants. Chapter 646A (Cha
 
 (3) A person doing business under authority of an Oregon or federal law regulating banks, trust companies, savings and loan associations, credit unions or insurance companies, or as a licensee under ORS chapter 725, if performing business services within the scope of that authority or license.
 
-(4) A subsidiary, affiliate or agent of a person described in subsection
-
-(3) of this section, if performing business services within the scope of the person’s authority or license as the person’s subsidiary, affiliate or agent.
+(4) A subsidiary, affiliate or agent of a person described in subsection (3) of this section, if performing business services within the scope of the person’s authority or license as the person’s subsidiary, affiliate or agent.
 
 (5) The judgment creditor of a homeowner, if the creditor’s claim accrued before a notice of sale was sent to the creditor under ORS 86.764.
 
@@ -68,13 +66,19 @@ ORS 646A.705 — Persons that are not foreclosure consultants. Chapter 646A (Cha
 
 (8) A real estate licensee under ORS 696.022 or an escrow agent licensed under ORS 696.511, if acting within the scope of that license.
 
-(9) A tax-exempt organization that offers counseling or advice to homeowners in foreclosure, if the organization: (a) Is not directly or indirectly related to for-profit lenders or foreclosure purchasers; (b) Does not contract to provide services to or receive services from for-profit lenders or foreclosure purchasers; and (c) Has provided counseling or advice to homeowners for five years or more.
+(9) A tax-exempt organization that offers counseling or advice to homeowners in foreclosure, if the organization:
+
+(a) Is not directly or indirectly related to for-profit lenders or foreclosure purchasers;
+
+(b) Does not contract to provide services to or receive services from for-profit lenders or foreclosure purchasers; and
+
+(c) Has provided counseling or advice to homeowners for five years or more.
 
 (10) A creditors’ committee, trustee or debtor in possession participating in a proceeding under the jurisdiction of the United States Bankruptcy Court.
 
 (11) Any person whose employment with regard to a residential real property matter under the jurisdiction of the United States Bankruptcy Court is approved by order of the bankruptcy court.
 
-(12) A person that is a member of the homeowner’s family or is owned or controlled by a member of the homeowner’s family. [2008 c.19 §3; 2011 c.9 §83] 
+(12) A person that is a member of the homeowner’s family or is owned or controlled by a member of the homeowner’s family. [2008 c.19 §3; 2011 c.9 §83]
 
 ## Provenance & change history
 

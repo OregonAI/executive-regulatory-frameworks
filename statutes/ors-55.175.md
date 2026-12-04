@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,13 @@ ORS 55.175 — Filing fee; fee waiver or deferral. Chapter 55 (Appeals), 2025 Ed
 
 ## Full text
 
-55.175 Filing fee; fee waiver or deferral. (1)(a) On appeal from a justice court to the circuit court in a civil action, or in an action involving only the commission of a violation, the parties are subject to the circuit court fees described in ORS 21.135 or 21.160 when filing a notice of appeal or other first appearance in the appellate proceeding. (b) The appellant shall either tender payment of the circuit court filing fee to the justice court, or file an application to waive or defer the filing fee with the justice court. The appellant may use the application described in ORS 21.685. (c) The justice court shall transmit the filing fee or application to waive or defer the filing fee to the circuit court of the county in which the justice court is located at the time that the justice court submits the case record as required by ORS 55.185. The circuit court shall rule upon the application, and may waive or defer payment of the filing fee required by ORS 21.135 or 21.160 for the reason and in the manner provided in ORS 21.680 to 21.698.
+55.175 Filing fee; fee waiver or deferral. (1)(a) On appeal from a justice court to the circuit court in a civil action, or in an action involving only the commission of a violation, the parties are subject to the circuit court fees described in ORS 21.135 or 21.160 when filing a notice of appeal or other first appearance in the appellate proceeding.
 
-(2) When the state or any political subdivision of the state, or an officer, employee or agent thereof, appearing in a representative or other official capacity, is a party on appeal from a justice court, payment of the filing fee required by ORS 21.135 or 21.160 is subject to ORS 20.140. [2025 c.268 §10a] 
+(b) The appellant shall either tender payment of the circuit court filing fee to the justice court, or file an application to waive or defer the filing fee with the justice court. The appellant may use the application described in ORS 21.685.
+
+(c) The justice court shall transmit the filing fee or application to waive or defer the filing fee to the circuit court of the county in which the justice court is located at the time that the justice court submits the case record as required by ORS 55.185. The circuit court shall rule upon the application, and may waive or defer payment of the filing fee required by ORS 21.135 or 21.160 for the reason and in the manner provided in ORS 21.680 to 21.698.
+
+(2) When the state or any political subdivision of the state, or an officer, employee or agent thereof, appearing in a representative or other official capacity, is a party on appeal from a justice court, payment of the filing fee required by ORS 21.135 or 21.160 is subject to ORS 20.140. [2025 c.268 §10a]
 
 ## Provenance & change history
 

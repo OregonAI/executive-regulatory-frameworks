@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 40.315 — Rule 602. Lack of personal knowledge. Chapter 40 (Evidence Code),
 
 ## Full text
 
-40.315 Rule 602. Lack of personal knowledge. Subject to the provisions of ORS 40.415, a witness may not testify to a matter unless evidence is introduced sufficient to support a finding that the witness has personal knowledge of the matter. Evidence to prove personal knowledge may, but need not, consist of the testimony of the witness. [1981 c.892 §44] 
+40.315 Rule 602. Lack of personal knowledge. Subject to the provisions of ORS 40.415, a witness may not testify to a matter unless evidence is introduced sufficient to support a finding that the witness has personal knowledge of the matter. Evidence to prove personal knowledge may, but need not, consist of the testimony of the witness. [1981 c.892 §44]
 
 ## Provenance & change history
 

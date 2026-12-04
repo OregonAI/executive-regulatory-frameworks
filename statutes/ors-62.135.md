@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 62.135 — Bylaws. Chapter 62 (Cooperatives), 2025 Edition.
 
 ## Full text
 
-62.135 Bylaws. The initial bylaws of a cooperative shall be adopted by its board of directors. Power to alter, amend or repeal the bylaws or adopt new bylaws is vested in the members of the cooperative. Bylaws may contain any provisions for the regulation and management of the affairs of the cooperative not inconsistent with law or the articles. [1957 c.716 §8] 
+62.135 Bylaws. The initial bylaws of a cooperative shall be adopted by its board of directors. Power to alter, amend or repeal the bylaws or adopt new bylaws is vested in the members of the cooperative. Bylaws may contain any provisions for the regulation and management of the affairs of the cooperative not inconsistent with law or the articles. [1957 c.716 §8]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1969
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 58.225 — Annual reports. Chapter 58 (Professional Corporations), 2025 Edit
 
 ## Full text
 
-58.225 Annual reports. The annual report of a domestic or foreign professional corporation shall meet the requirements of the Oregon Business Corporation Act. [1969 c.592 §23; 1985 c.764 §6; 1987 c.94 §25; 1993 c.235 §14; 1995 c.215 §4; 1997 c.774 §9] 
+58.225 Annual reports. The annual report of a domestic or foreign professional corporation shall meet the requirements of the Oregon Business Corporation Act. [1969 c.592 §23; 1985 c.764 §6; 1987 c.94 §25; 1993 c.235 §14; 1995 c.215 §4; 1997 c.774 §9]
 
 ## Provenance & change history
 

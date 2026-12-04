@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,23 @@ ORS 431A.869 — Sharing and use of program information with other states and tr
 
 ## Full text
 
-431A.869 Sharing and use of program information with other states and tribes.
+431A.869 Sharing and use of program information with other states and tribes. (1) The Oregon Health Authority may enter into agreements with the authorities of other states that administer prescription monitoring programs to share and use information described in ORS 431A.860 (1). An agreement entered into under this section must adhere to the disclosure limitations listed under ORS 431A.865 (3). An agreement entered into under this section may:
 
-(1) The Oregon Health Authority may enter into agreements with the authorities of other states that administer prescription monitoring programs to share and use information described in ORS 431A.860 (1). An agreement entered into under this section must adhere to the disclosure limitations listed under ORS 431A.865 (3). An agreement entered into under this section may: (a) Provide for the transmission of information between electronic systems, provided that any electronic system to which the Oregon Health Authority transmits information meets the confidentiality, security and privacy standards adopted by the authority under ORS 431A.855; or (b) Provide for the transmission of information to practitioners or pharmacists licensed to practice in another state.
+(a) Provide for the transmission of information between electronic systems, provided that any electronic system to which the Oregon Health Authority transmits information meets the confidentiality, security and privacy standards adopted by the authority under ORS 431A.855; or
 
-(2) The Oregon Health Authority may enter into an agreement with a tribe or a tribal epidemiology center to share and use information described in ORS 431A.860
+(b) Provide for the transmission of information to practitioners or pharmacists licensed to practice in another state.
 
-(1) for the purpose of: (a) Aiding the tribe or tribal epidemiology center in identifying patients that are affiliated with the tribe or tribal epidemiology center in the electronic system; or (b) Transmitting aggregated data on tribal affiliation of patients to the tribe or the tribal epidemiology center.
+(2) The Oregon Health Authority may enter into an agreement with a tribe or a tribal epidemiology center to share and use information described in ORS 431A.860 (1) for the purpose of:
 
-(3) An agreement entered into under subsection
+(a) Aiding the tribe or tribal epidemiology center in identifying patients that are affiliated with the tribe or tribal epidemiology center in the electronic system; or
 
-(2) of this section: (a) Must permit only the minimum transmission of information necessary to fulfill the intended purpose; and (b) May apply subsection (1)(a) of this section to the transmission of information between electronic systems. [2017 c.683 §22; 2019 c.470 §12; 2025 c.265 §6] 
+(b) Transmitting aggregated data on tribal affiliation of patients to the tribe or the tribal epidemiology center.
+
+(3) An agreement entered into under subsection (2) of this section:
+
+(a) Must permit only the minimum transmission of information necessary to fulfill the intended purpose; and
+
+(b) May apply subsection (1)(a) of this section to the transmission of information between electronic systems. [2017 c.683 §22; 2019 c.470 §12; 2025 c.265 §6]
 
 ## Provenance & change history
 

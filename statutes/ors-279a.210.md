@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,11 +50,15 @@ ORS 279A.210 — Joint cooperative procurements. Chapter 279A (Public Contractin
 
 ## Full text
 
-279A.210 Joint cooperative procurements.
+279A.210 Joint cooperative procurements. (1) A joint cooperative procurement is valid only if:
 
-(1) A joint cooperative procurement is valid only if: (a) The administering contracting agency’s solicitation and award process for the original contract is an open and impartial competitive process and uses source selection methods substantially equivalent to those specified in ORS 279B.055, 279B.060 or 279B.085 or uses a competitive bidding process substantially equivalent to the competitive bidding process in ORS chapter 279C; (b) The administering contracting agency’s solicitation and the original contract or price agreement identifies the cooperative procurement group or each participating purchasing contracting agency and specifies the estimated contract requirements; and (c) No material change is made in the terms, conditions or prices of the contract between the contractor and the purchasing contracting agency from the terms, conditions and prices of the original contract between the contractor and the administering contracting agency.
+(a) The administering contracting agency’s solicitation and award process for the original contract is an open and impartial competitive process and uses source selection methods substantially equivalent to those specified in ORS 279B.055, 279B.060 or 279B.085 or uses a competitive bidding process substantially equivalent to the competitive bidding process in ORS chapter 279C;
 
-(2) A joint cooperative procurement may not be a permissive cooperative procurement. [2003 c.794 §27] 
+(b) The administering contracting agency’s solicitation and the original contract or price agreement identifies the cooperative procurement group or each participating purchasing contracting agency and specifies the estimated contract requirements; and
+
+(c) No material change is made in the terms, conditions or prices of the contract between the contractor and the purchasing contracting agency from the terms, conditions and prices of the original contract between the contractor and the administering contracting agency.
+
+(2) A joint cooperative procurement may not be a permissive cooperative procurement. [2003 c.794 §27]
 
 ## Provenance & change history
 

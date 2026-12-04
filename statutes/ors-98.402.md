@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,11 +50,9 @@ ORS 98.402 — Hearing on claim; petition to compel action. Chapter 98 (Lost, Un
 
 ## Full text
 
-98.402 Hearing on claim; petition to compel action.
+98.402 Hearing on claim; petition to compel action. (1) A person aggrieved by a decision of the State Treasurer under ORS 98.302 to 98.436 may request a contested case hearing in accordance with ORS 183.413 to 183.470.
 
-(1) A person aggrieved by a decision of the State Treasurer under ORS 98.302 to 98.436 may request a contested case hearing in accordance with ORS 183.413 to 183.470.
-
-(2) If the State Treasurer fails to act on a claim within 120 days after a person files the claim under ORS 98.392, the claimant may petition a court under ORS 183.484 to compel the State Treasurer to act. [1957 c.670 §23; 1983 c.716 §20; 2003 c.272 §5; 2019 c.678 §24] 
+(2) If the State Treasurer fails to act on a claim within 120 days after a person files the claim under ORS 98.392, the claimant may petition a court under ORS 183.484 to compel the State Treasurer to act. [1957 c.670 §23; 1983 c.716 §20; 2003 c.272 §5; 2019 c.678 §24]
 
 ## Provenance & change history
 

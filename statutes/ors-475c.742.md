@@ -23,7 +23,7 @@ enacted: 2024
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475C.742 — Financial institution exempt from certain criminal laws. Chapte
 
 ## Full text
 
-475C.742 Financial institution exempt from certain criminal laws. A financial institution that provides financial services customarily provided by financial institutions pursuant to powers granted by ORS 717.200 to 717.320, 717.900 and 717.905, the Bank Act or by ORS chapter 723 to a marijuana processing site registered under ORS 475C.815, a medical marijuana dispensary registered under ORS 475C.833, a marijuana producer that holds a license under ORS 475C.065, a marijuana processor that holds a license under ORS 475C.085, a marijuana wholesaler that holds a license under ORS 475C.093, a marijuana retailer that holds a license under ORS 475C.097, a laboratory that holds a license under ORS 475C.548 or a person to whom a permit or temporary permit has been issued under ORS 475C.273 is exempt from any criminal law of this state an element of which may be proven by substantiating that a person provides financial services customarily provided by financial institutions pursuant to powers granted by ORS 717.200 to 717.320, 717.900 and 717.905, the Bank Act or ORS chapter 723 to a person who possesses, delivers or manufactures marijuana or marijuana derived products. [Formerly 475B.766; 2024 c.16 §33] 
+475C.742 Financial institution exempt from certain criminal laws. A financial institution that provides financial services customarily provided by financial institutions pursuant to powers granted by ORS 717.200 to 717.320, 717.900 and 717.905, the Bank Act or by ORS chapter 723 to a marijuana processing site registered under ORS 475C.815, a medical marijuana dispensary registered under ORS 475C.833, a marijuana producer that holds a license under ORS 475C.065, a marijuana processor that holds a license under ORS 475C.085, a marijuana wholesaler that holds a license under ORS 475C.093, a marijuana retailer that holds a license under ORS 475C.097, a laboratory that holds a license under ORS 475C.548 or a person to whom a permit or temporary permit has been issued under ORS 475C.273 is exempt from any criminal law of this state an element of which may be proven by substantiating that a person provides financial services customarily provided by financial institutions pursuant to powers granted by ORS 717.200 to 717.320, 717.900 and 717.905, the Bank Act or ORS chapter 723 to a person who possesses, delivers or manufactures marijuana or marijuana derived products. [Formerly 475B.766; 2024 c.16 §33]
 
 ## Provenance & change history
 

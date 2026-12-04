@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 12.230 — Acknowledgment or promise taking contract case out of statute; ef
 
 ## Full text
 
-12.230 Acknowledgment or promise taking contract case out of statute; effect of payment. No acknowledgment or promise shall be sufficient evidence of a new or continuing contract, whereby to take the case out of the operation of this chapter, unless the same is contained in some writing, signed by the party to be charged thereby; but this section shall not alter the effect of any payment of principal or interest. 
+12.230 Acknowledgment or promise taking contract case out of statute; effect of payment. No acknowledgment or promise shall be sufficient evidence of a new or continuing contract, whereby to take the case out of the operation of this chapter, unless the same is contained in some writing, signed by the party to be charged thereby; but this section shall not alter the effect of any payment of principal or interest.
 
 ## Provenance & change history
 

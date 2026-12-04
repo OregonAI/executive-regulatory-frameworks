@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,21 @@ ORS 86.736 — Certificate of compliance; expiration. Chapter 86 (Mortgages; Tru
 
 ## Full text
 
-86.736 Certificate of compliance; expiration. (1)(a) The service provider shall issue, within five days after receiving a report from a facilitator under ORS 86.732 (4), a certificate of compliance to a beneficiary that: (A) Complied with ORS 86.726, 86.729 and 86.732; (B) Submitted the materials required under ORS 86.729
+86.736 Certificate of compliance; expiration. (1)(a) The service provider shall issue, within five days after receiving a report from a facilitator under ORS 86.732 (4), a certificate of compliance to a beneficiary that:
 
-(4) to the service provider; (C) Appeared in person or by remote audio or video communication at, or sent an agent in person or by remote audio or video communication to, the resolution conference with complete authority to negotiate on the beneficiary’s behalf and commit the beneficiary to a foreclosure avoidance measure or, if the beneficiary or agent did not have complete authority, required the participation by remote audio or video communication of a person with complete authority to negotiate on the beneficiary’s behalf and commit the beneficiary to a foreclosure avoidance measure; and (D) Signed a document that sets forth the terms of any foreclosure avoidance measure to which the beneficiary and the grantor agreed. (b) A certificate of compliance expires one year after the date on which the service provider issues the certificate of compliance under paragraph (a) of this subsection. (c) The service provider shall notify a beneficiary that failed to meet a requirement to which the beneficiary was subject under ORS 86.726, 86.729 or 86.732 that the service provider will not issue a certificate of compliance, explaining in the notice why the service provider will not issue the certificate of compliance. The service provider shall provide a copy of the notice under this paragraph to the grantor and to the Attorney General.
+(A) Complied with ORS 86.726, 86.729 and 86.732;
 
-(2) Notwithstanding the requirements set forth in subsection
+(B) Submitted the materials required under ORS 86.729 (4) to the service provider;
 
-(1) of this section, if a service provider cancels a resolution conference under ORS 86.729 (5)(b), the service provider shall issue a certificate of compliance to the beneficiary within five days after canceling the resolution conference. [2013 c.304 §5; 2021 c.106 §10] 
+(C) Appeared in person or by remote audio or video communication at, or sent an agent in person or by remote audio or video communication to, the resolution conference with complete authority to negotiate on the beneficiary’s behalf and commit the beneficiary to a foreclosure avoidance measure or, if the beneficiary or agent did not have complete authority, required the participation by remote audio or video communication of a person with complete authority to negotiate on the beneficiary’s behalf and commit the beneficiary to a foreclosure avoidance measure; and
+
+(D) Signed a document that sets forth the terms of any foreclosure avoidance measure to which the beneficiary and the grantor agreed.
+
+(b) A certificate of compliance expires one year after the date on which the service provider issues the certificate of compliance under paragraph (a) of this subsection.
+
+(c) The service provider shall notify a beneficiary that failed to meet a requirement to which the beneficiary was subject under ORS 86.726, 86.729 or 86.732 that the service provider will not issue a certificate of compliance, explaining in the notice why the service provider will not issue the certificate of compliance. The service provider shall provide a copy of the notice under this paragraph to the grantor and to the Attorney General.
+
+(2) Notwithstanding the requirements set forth in subsection (1) of this section, if a service provider cancels a resolution conference under ORS 86.729 (5)(b), the service provider shall issue a certificate of compliance to the beneficiary within five days after canceling the resolution conference. [2013 c.304 §5; 2021 c.106 §10]
 
 ## Provenance & change history
 

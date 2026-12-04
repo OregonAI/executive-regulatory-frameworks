@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,19 @@ ORS 308A.128 — Certain district assessments inapplicable to exclusive farm use
 
 ## Full text
 
-308A.128 Certain district assessments inapplicable to exclusive farm use zone farmland.
+308A.128 Certain district assessments inapplicable to exclusive farm use zone farmland. (1) Except as otherwise provided in subsection (2) of this section, the assessments and levies of the following taxing units and special districts shall not be imposed while land is qualified for special assessment as exclusive farm use zone farmland under ORS 308A.062:
 
-(1) Except as otherwise provided in subsection
+(a) Sanitary districts formed under ORS 450.005 to 450.245.
 
-(2) of this section, the assessments and levies of the following taxing units and special districts shall not be imposed while land is qualified for special assessment as exclusive farm use zone farmland under ORS 308A.062: (a) Sanitary districts formed under ORS 450.005 to 450.245. (b) Domestic water supply districts formed under ORS chapter 264. (c) Water authorities, sanitary authorities or joint water and sanitary authorities formed under ORS 450.600 to 450.989.
+(b) Domestic water supply districts formed under ORS chapter 264.
 
-(2) Subsection
+(c) Water authorities, sanitary authorities or joint water and sanitary authorities formed under ORS 450.600 to 450.989.
 
-(1) of this section does not apply to: (a) Benefit assessments or special ad valorem tax levies imposed upon homesites situated within a parcel of farm use land. As used in this paragraph, “homesite” means not more than one acre of land upon which are constructed nonfarm dwellings and appurtenances; or (b) Benefit assessments or special ad valorem tax levies imposed subsequent to disqualification of lands for farm use special assessment under ORS 308A.062. [Formerly 308.401]
+(2) Subsection (1) of this section does not apply to:
+
+(a) Benefit assessments or special ad valorem tax levies imposed upon homesites situated within a parcel of farm use land. As used in this paragraph, “homesite” means not more than one acre of land upon which are constructed nonfarm dwellings and appurtenances; or
+
+(b) Benefit assessments or special ad valorem tax levies imposed subsequent to disqualification of lands for farm use special assessment under ORS 308A.062. [Formerly 308.401]
 
 ## Provenance & change history
 

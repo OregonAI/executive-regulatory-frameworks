@@ -23,7 +23,7 @@ enacted: 2012
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,13 @@ ORS 646A.068 — Penalty for violating ORS 646A.065. Chapter 646A (Chapter 646A)
 
 ## Full text
 
-646A.068 Penalty for violating ORS 646A.065.
+646A.068 Penalty for violating ORS 646A.065. (1) A person that violates the provisions of ORS 646A.065 commits a Class C violation.
 
-(1) A person that violates the provisions of ORS 646A.065 commits a Class C violation.
+(2) Notwithstanding subsection (1) of this section, a person that violates the provisions of ORS 646A.065 three or more times commits a Class A violation for each subsequent violation.
 
-(2) Notwithstanding subsection
+(3) Notwithstanding subsections (1) and (2) of this section, a person that violates the provisions of ORS 646A.065 six or more times is subject to a fine of not less than $5,000 for each subsequent violation. [2012 c.99 §5]
 
-(1) of this section, a person that violates the provisions of ORS 646A.065 three or more times commits a Class A violation for each subsequent violation.
-
-(3) Notwithstanding subsections
-
-(1) and
-
-(2) of this section, a person that violates the provisions of ORS 646A.065 six or more times is subject to a fine of not less than $5,000 for each subsequent violation. [2012 c.99 §5] (Telephonic Equipment) 
+(Telephonic Equipment)
 
 ## Provenance & change history
 

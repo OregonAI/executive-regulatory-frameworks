@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 25.690 — Foreclosure of lien. Chapter 25 (Child Support Services), 2025 Ed
 
 ## Full text
 
-25.690 Foreclosure of lien. A lien arising pursuant to ORS 25.670 may be foreclosed in the manner set out in ORS 87.262 or ORS chapter 18 or in any other manner permitted under law. [1985 c.671 §49; 1999 c.80 §36; 2003 c.576 §577a] 
+25.690 Foreclosure of lien. A lien arising pursuant to ORS 25.670 may be foreclosed in the manner set out in ORS 87.262 or ORS chapter 18 or in any other manner permitted under law. [1985 c.671 §49; 1999 c.80 §36; 2003 c.576 §577a]
 
 ## Provenance & change history
 

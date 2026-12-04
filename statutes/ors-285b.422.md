@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,27 @@ ORS 285B.422 — Funding to municipalities for development projects; criteria fo
 
 ## Full text
 
-285B.422 Funding to municipalities for development projects; criteria for project funding; prohibited uses.
+285B.422 Funding to municipalities for development projects; criteria for project funding; prohibited uses. (1) The Oregon Infrastructure Finance Authority may provide financial or other assistance to a municipality for a development project.
 
-(1) The Oregon Infrastructure Finance Authority may provide financial or other assistance to a municipality for a development project.
+(2) The project must be municipally owned and operated either by the municipality or under a management contract or an operating agreement with the municipality. If the project consists:
 
-(2) The project must be municipally owned and operated either by the municipality or under a management contract or an operating agreement with the municipality. If the project consists: (a) Solely of the purchase or acquisition of land by the municipality, the land must be identified in the applicable land use or capital plan as necessary for a potential development project or be zoned solely for commercial or industrial use. (b) Of a privately owned railroad, the railroad must be designated by the owner and operator as subject to abandonment within three years, pursuant to federal law governing abandonment of common carrier railroad lines. (c) Of a telecommunications system, the governing body of the municipality shall adopt a resolution, after a public hearing, finding that the proposed telecommunications system project is necessary and would not otherwise be provided by a for-profit entity within a reasonable time and for a reasonable cost.
+(a) Solely of the purchase or acquisition of land by the municipality, the land must be identified in the applicable land use or capital plan as necessary for a potential development project or be zoned solely for commercial or industrial use.
+
+(b) Of a privately owned railroad, the railroad must be designated by the owner and operator as subject to abandonment within three years, pursuant to federal law governing abandonment of common carrier railroad lines.
+
+(c) Of a telecommunications system, the governing body of the municipality shall adopt a resolution, after a public hearing, finding that the proposed telecommunications system project is necessary and would not otherwise be provided by a for-profit entity within a reasonable time and for a reasonable cost.
 
 (3) If the project is an energy system, the municipality and the serving utility must execute an ownership and operating agreement for the proposed energy system. This subsection does not apply when the energy system will be located within the recognized service territory of the municipality.
 
-(4) The authority may not use funds to provide assistance for: (a) Projects that primarily focus on relocating business or economic activity from one part of the state to another, except in cases where the business or economic activity would otherwise locate outside of Oregon; or (b) Ongoing operations or maintenance expenses. [1997 c.800 §12; 1999 c.509 §44; 2001 c.883 §30; 2003 c.773 §31; 2005 c.835 §6; 2009 c.11 §33; 2009 c.830 §96] Note: 285B.422 was added to and made a part of 285B.410 to 285B.482 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. (Housing Infrastructure Financing) 
+(4) The authority may not use funds to provide assistance for:
+
+(a) Projects that primarily focus on relocating business or economic activity from one part of the state to another, except in cases where the business or economic activity would otherwise locate outside of Oregon; or
+
+(b) Ongoing operations or maintenance expenses. [1997 c.800 §12; 1999 c.509 §44; 2001 c.883 §30; 2003 c.773 §31; 2005 c.835 §6; 2009 c.11 §33; 2009 c.830 §96]
+
+Note: 285B.422 was added to and made a part of 285B.410 to 285B.482 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
+
+(Housing Infrastructure Financing)
 
 ## Provenance & change history
 

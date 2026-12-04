@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 65.374 — Duties and authority of officers. Chapter 65 (Nonprofit Corporati
 
 ## Full text
 
-65.374 Duties and authority of officers. Each officer has the authority and shall perform the duties set forth in the bylaws or, to the extent consistent with the bylaws, the duties and authority prescribed by the board of directors or by direction of an officer authorized by the board of directors to prescribe the duties of other officers. [1989 c.1010 §94] 
+65.374 Duties and authority of officers. Each officer has the authority and shall perform the duties set forth in the bylaws or, to the extent consistent with the bylaws, the duties and authority prescribed by the board of directors or by direction of an officer authorized by the board of directors to prescribe the duties of other officers. [1989 c.1010 §94]
 
 ## Provenance & change history
 

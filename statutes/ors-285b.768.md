@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,29 @@ ORS 285B.768 — Oregon Business Development Department to develop and implement
 
 ## Full text
 
-285B.768 Oregon Business Development Department to develop and implement loan program; limits and requirements.
+285B.768 Oregon Business Development Department to develop and implement loan program; limits and requirements. (1) The Oregon Business Development Department shall develop and implement a program to make loans to eligible businesses.
 
-(1) The Oregon Business Development Department shall develop and implement a program to make loans to eligible businesses.
+(2) Loans made under the program may be for the following amounts:
 
-(2) Loans made under the program may be for the following amounts: (a) For eligible businesses that have operated for less than two years, up to $100,000. (b) For eligible businesses that have operated for two years or more, up to $250,000. (3)(a) The term of a loan may not exceed 10 years. (b)(A) Interest on a loan shall be charged at the prime rate plus two percent. (B) Notwithstanding subparagraph (A) of this paragraph, the rate of interest may be increased for risk based on the loan-to-value ratio. (c) Loans shall be subject to business underwriting standards used in secondary markets. (d) To the extent possible, loans must be secured by business and personal assets. (e) Loans shall require standard commercial loan documentation, including reasonable provisions related to default that the department may adopt by rule.
+(a) For eligible businesses that have operated for less than two years, up to $100,000.
 
-(4) An eligible business may use the proceeds of a loan made pursuant to this section for equipment, inventory, fixtures and working capital or other business-related expenses other than capital costs. [2021 c.676 §12] Note: See note under 285B.764. 
+(b) For eligible businesses that have operated for two years or more, up to $250,000.
+
+(3)(a) The term of a loan may not exceed 10 years.
+
+(b)(A) Interest on a loan shall be charged at the prime rate plus two percent.
+
+(B) Notwithstanding subparagraph (A) of this paragraph, the rate of interest may be increased for risk based on the loan-to-value ratio.
+
+(c) Loans shall be subject to business underwriting standards used in secondary markets.
+
+(d) To the extent possible, loans must be secured by business and personal assets.
+
+(e) Loans shall require standard commercial loan documentation, including reasonable provisions related to default that the department may adopt by rule.
+
+(4) An eligible business may use the proceeds of a loan made pursuant to this section for equipment, inventory, fixtures and working capital or other business-related expenses other than capital costs. [2021 c.676 §12]
+
+Note: See note under 285B.764.
 
 ## Provenance & change history
 

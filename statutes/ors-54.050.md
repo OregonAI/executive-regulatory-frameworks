@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 54.050 — Qualifications of jurors. Chapter 54 (Juries), 2025 Edition.
 
 ## Full text
 
-54.050 Qualifications of jurors. A person competent to act as a juror in a justice court, in addition to the qualifications prescribed in ORS 10.030, must be an inhabitant of the district in which the court is being held at the time the person is summoned, and must have been an inhabitant of that district for three months next preceding such time. [Amended by 1983 c.673 §13] 
+54.050 Qualifications of jurors. A person competent to act as a juror in a justice court, in addition to the qualifications prescribed in ORS 10.030, must be an inhabitant of the district in which the court is being held at the time the person is summoned, and must have been an inhabitant of that district for three months next preceding such time. [Amended by 1983 c.673 §13]
 
 ## Provenance & change history
 

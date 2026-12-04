@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,9 +52,15 @@ ORS 63.002 — Inclusion of limited liability companies and managers and members
 
 (1) Wherever the term “person” is defined to include both a corporation and a partnership, the term “person” shall also include a limited liability company.
 
-(2) Wherever a section of Oregon Revised Statutes applies to both “partners” and “directors,” the section shall also apply: (a) In a limited liability company with one or more managers, to the managers of the limited liability company. (b) In a limited liability company without managers, to the members of the limited liability company.
+(2) Wherever a section of Oregon Revised Statutes applies to both “partners” and “directors,” the section shall also apply:
 
-(3) Wherever a section of Oregon Revised Statutes applies to both “partners” and “shareholders,” the section shall also apply to members of a limited liability company. [1995 c.93 §25] (Filing Documents) 
+(a) In a limited liability company with one or more managers, to the managers of the limited liability company.
+
+(b) In a limited liability company without managers, to the members of the limited liability company.
+
+(3) Wherever a section of Oregon Revised Statutes applies to both “partners” and “shareholders,” the section shall also apply to members of a limited liability company. [1995 c.93 §25]
+
+(Filing Documents)
 
 ## Provenance & change history
 

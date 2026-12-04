@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 53.185 — Defendant’s plea; refusal to plead. Chapter 53 (Criminal Action
 
 ## Full text
 
-53.185 Defendant’s plea; refusal to plead.
+53.185 Defendant’s plea; refusal to plead. (1) The defendant may plead the same pleas as upon an indictment. The plea shall be oral and entered in the docket. If the defendant refuses to plead, the justice shall enter the fact, together with the plea of not guilty, on behalf of the defendant.
 
-(1) The defendant may plead the same pleas as upon an indictment. The plea shall be oral and entered in the docket. If the defendant refuses to plead, the justice shall enter the fact, together with the plea of not guilty, on behalf of the defendant.
-
-(2) Notwithstanding ORS 53.150 and 135.335, in a justice court that has not become a court of record, a defendant may not enter a conditional plea of guilty or no contest, but may seek to transfer the case to the circuit court as provided in ORS 51.053 (2). [Formerly 156.080] 
+(2) Notwithstanding ORS 53.150 and 135.335, in a justice court that has not become a court of record, a defendant may not enter a conditional plea of guilty or no contest, but may seek to transfer the case to the circuit court as provided in ORS 51.053 (2). [Formerly 156.080]
 
 ## Provenance & change history
 

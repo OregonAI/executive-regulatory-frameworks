@@ -23,7 +23,7 @@ enacted: 1955
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 86.140 — Liability of mortgagee for failure to discharge mortgage. Chapter
 
 ## Full text
 
-86.140 Liability of mortgagee for failure to discharge mortgage. If any mortgagee or the personal representative or assignee of the mortgagee, after full performance of the condition of the mortgage before or after a breach thereof, shall, within 30 days after being thereto requested, and after tender of reasonable charges, fail to discharge the same, or to execute and acknowledge a certificate of discharge or release thereof, that person shall be liable to the mortgagor, or the heirs or assigns of the mortgagor, in the sum of $500 damages and also for all actual damages occasioned by such failure, to be recovered in an action at law. The owner and holder of the promissory note referred to in ORS 86.110 is deemed the personal representative of the mortgagee for the purposes of this section. [Amended by 1955 c.29 §1; 1955 c.512 §1; 1993 c.648 §1] 
+86.140 Liability of mortgagee for failure to discharge mortgage. If any mortgagee or the personal representative or assignee of the mortgagee, after full performance of the condition of the mortgage before or after a breach thereof, shall, within 30 days after being thereto requested, and after tender of reasonable charges, fail to discharge the same, or to execute and acknowledge a certificate of discharge or release thereof, that person shall be liable to the mortgagor, or the heirs or assigns of the mortgagor, in the sum of $500 damages and also for all actual damages occasioned by such failure, to be recovered in an action at law. The owner and holder of the promissory note referred to in ORS 86.110 is deemed the personal representative of the mortgagee for the purposes of this section. [Amended by 1955 c.29 §1; 1955 c.512 §1; 1993 c.648 §1]
 
 ## Provenance & change history
 

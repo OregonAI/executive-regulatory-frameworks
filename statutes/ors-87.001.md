@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 87.001 — Short title. Chapter 87 (Statutory Liens), 2025 Edition.
 
 ## Full text
 
-87.001 Short title. ORS 87.001 to 87.060 and 87.075 to 87.093 shall be known and may be cited as the Construction Lien Law. [1975 c.466 §1] 
+87.001 Short title. ORS 87.001 to 87.060 and 87.075 to 87.093 shall be known and may be cited as the Construction Lien Law. [1975 c.466 §1]
 
 ## Provenance & change history
 

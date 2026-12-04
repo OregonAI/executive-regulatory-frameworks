@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 475A.355 — Administration session. Chapter 475A (Chapter 475A), 2025 Editi
 
 ## Full text
 
-475A.355 Administration session.
-
-(1) After a client completes a preparation session and completes and signs a client information form, the client may participate in an administration session.
+475A.355 Administration session. (1) After a client completes a preparation session and completes and signs a client information form, the client may participate in an administration session.
 
 (2) An administration session must be held at a psilocybin service center.
 
-(3) If an administration session is completed in accordance with all applicable requirements, specifications and guidelines, as determined by the Oregon Health Authority, the psilocybin service facilitator must certify, in a form and manner prescribed by the authority, that the client completed the administration session. [2021 c.1 §36] 
+(3) If an administration session is completed in accordance with all applicable requirements, specifications and guidelines, as determined by the Oregon Health Authority, the psilocybin service facilitator must certify, in a form and manner prescribed by the authority, that the client completed the administration session. [2021 c.1 §36]
 
 ## Provenance & change history
 

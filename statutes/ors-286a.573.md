@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 286A.573 — Lottery Bond Administrative Fund; purposes. Chapter 286A (Chapt
 
 ## Full text
 
-286A.573 Lottery Bond Administrative Fund; purposes. The Lottery Bond Administrative Fund is established in the State Treasury, separate and distinct from the General Fund. The amounts of unobligated net lottery proceeds specified in ORS 286A.576 (2)(c), the proceeds of any lottery bonds issued to pay bond-related costs and the investment earnings on amounts in the Lottery Bond Administrative Fund shall be credited to the Lottery Bond Administrative Fund. All moneys credited from time to time to the Lottery Bond Administrative Fund, including any investment earnings thereon, are appropriated continuously to the Oregon Department of Administrative Services only for payment of bond-related costs. Amounts in the Lottery Bond Administrative Fund shall be disbursed upon the written request of the Director of the Oregon Department of Administrative Services. [Formerly 286.573] 
+286A.573 Lottery Bond Administrative Fund; purposes. The Lottery Bond Administrative Fund is established in the State Treasury, separate and distinct from the General Fund. The amounts of unobligated net lottery proceeds specified in ORS 286A.576 (2)(c), the proceeds of any lottery bonds issued to pay bond-related costs and the investment earnings on amounts in the Lottery Bond Administrative Fund shall be credited to the Lottery Bond Administrative Fund. All moneys credited from time to time to the Lottery Bond Administrative Fund, including any investment earnings thereon, are appropriated continuously to the Oregon Department of Administrative Services only for payment of bond-related costs. Amounts in the Lottery Bond Administrative Fund shall be disbursed upon the written request of the Director of the Oregon Department of Administrative Services. [Formerly 286.573]
 
 ## Provenance & change history
 

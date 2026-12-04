@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,9 @@ ORS 285B.203 — Purpose of Credit Enhancement Fund. Chapter 285B (Chapter 285B)
 
 (4) Encourage the export of goods and services by Oregon businesses in international markets.
 
-(5) Encourage and promote the redevelopment of brownfields by providing assistance to perform environmental action on brownfield sites. [Formerly 285.468; 2001 c.96 §4; 2007 c.804 §57] Note: See note under 285B.200. 
+(5) Encourage and promote the redevelopment of brownfields by providing assistance to perform environmental action on brownfield sites. [Formerly 285.468; 2001 c.96 §4; 2007 c.804 §57]
+
+Note: See note under 285B.200.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 419C.388 — Objection to report; hearing; findings. Chapter 419C (Chapter 4
 
 ## Full text
 
-419C.388 Objection to report; hearing; findings.
-
-(1) Any party to a proceeding initiated by a petition alleging jurisdiction under ORS 419C.005 may file written objection to an evaluation report filed under ORS 419C.386 within 14 days after the report is received by the party. The objection must state whether the party seeks another evaluation. If a party files an objection, the court shall hold a hearing within 21 days after the objection is filed with the court.
+419C.388 Objection to report; hearing; findings. (1) Any party to a proceeding initiated by a petition alleging jurisdiction under ORS 419C.005 may file written objection to an evaluation report filed under ORS 419C.386 within 14 days after the report is received by the party. The objection must state whether the party seeks another evaluation. If a party files an objection, the court shall hold a hearing within 21 days after the objection is filed with the court.
 
 (2) If a written objection is not filed under this section, and the court does not adopt the evaluator’s opinion regarding the youth’s fitness to proceed, the court shall hold a hearing within 21 days after the report is filed with the court. The court may postpone the hearing for good cause shown.
 
-(3) The court shall decide whether a youth is unfit to proceed by a preponderance of the competent evidence introduced at a hearing under this section. The order must set forth findings on the youth’s fitness to proceed. [2013 c.709 §6] Note: See note under 419C.378. 
+(3) The court shall decide whether a youth is unfit to proceed by a preponderance of the competent evidence introduced at a hearing under this section. The order must set forth findings on the youth’s fitness to proceed. [2013 c.709 §6]
+
+Note: See note under 419C.378.
 
 ## Provenance & change history
 

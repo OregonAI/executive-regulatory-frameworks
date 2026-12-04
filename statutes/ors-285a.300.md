@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 285A.300 — Definition for ORS 285A.300 to 285A.312. Chapter 285A (Chapter 
 
 ## Full text
 
-285A.300 Definition for ORS 285A.300 to 285A.312. As used in ORS 285A.300 to 285A.312, “fund” means the Title I Bank Fund. [Formerly 285.680; 1999 c.509 §12] 
+285A.300 Definition for ORS 285A.300 to 285A.312. As used in ORS 285A.300 to 285A.312, “fund” means the Title I Bank Fund. [Formerly 285.680; 1999 c.509 §12]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 646A.512 — Private right of action; attorney fees. Chapter 646A (Chapter 6
 
 ## Full text
 
-646A.512 Private right of action; attorney fees. Any person may maintain an action against a commercial user who violates ORS 646A.506
-
-(1) to (3), to enjoin the remanufacture, retrofitting, sale, contract to sell or resell, lease or subletting of a crib that is unsafe for an infant, and for reasonable attorney fees and costs. [Formerly 646.506] 
+646A.512 Private right of action; attorney fees. Any person may maintain an action against a commercial user who violates ORS 646A.506 (1) to (3), to enjoin the remanufacture, retrofitting, sale, contract to sell or resell, lease or subletting of a crib that is unsafe for an infant, and for reasonable attorney fees and costs. [Formerly 646.506]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,23 +48,13 @@ ORS 87.475 — Effect of settlement on lien; satisfaction of judgment. Chapter 8
 
 ## Full text
 
-87.475 Effect of settlement on lien; satisfaction of judgment.
+87.475 Effect of settlement on lien; satisfaction of judgment. (1) Except as provided in subsections (3) and (4) of this section, the lien created by ORS 87.445 is not affected by a settlement between the parties to the action, suit or proceeding before or after judgment, order or award.
 
-(1) Except as provided in subsections
-
-(3) and
-
-(4) of this section, the lien created by ORS 87.445 is not affected by a settlement between the parties to the action, suit or proceeding before or after judgment, order or award.
-
-(2) Except as provided in subsections
-
-(3) and
-
-(4) of this section, a party to the action, suit or proceeding, or any other person, does not have the right to satisfy the lien created by ORS 87.445 or any judgment, order or award entered in the action, suit or proceeding until the lien, and claim of the attorney for fees based thereon, is satisfied in full.
+(2) Except as provided in subsections (3) and (4) of this section, a party to the action, suit or proceeding, or any other person, does not have the right to satisfy the lien created by ORS 87.445 or any judgment, order or award entered in the action, suit or proceeding until the lien, and claim of the attorney for fees based thereon, is satisfied in full.
 
 (3) A judgment debtor may pay the full amount of a judgment into court and the clerk of the court shall thereupon fully satisfy the judgment on the record and the judgment debtor shall be thereby released from any further claims thereunder.
 
-(4) If more than one attorney appears of record for a litigant, the satisfaction of the lien created by ORS 87.445 by any one of the attorneys is conclusive evidence that the lien is fully satisfied. [1975 c.648 §65 (enacted in lieu of 87.495); 2003 c.576 §341] 
+(4) If more than one attorney appears of record for a litigant, the satisfaction of the lien created by ORS 87.445 by any one of the attorneys is conclusive evidence that the lien is fully satisfied. [1975 c.648 §65 (enacted in lieu of 87.495); 2003 c.576 §341]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1977
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -64,7 +64,7 @@ ORS 97.740 — Definitions for ORS 97.740 to 97.760. Chapter 97 (Rights and Duti
 
 (6) “Professional archaeologist” means a person who has extensive formal training and experience in systematic, scientific archaeology.
 
-(7) “Sacred object” has the meaning given that term in ORS 358.905. [1977 c.647 §1; 1981 c.442 §3; 1985 c.198 §2; 1993 c.459 §9; 1997 c.249 §34] 
+(7) “Sacred object” has the meaning given that term in ORS 358.905. [1977 c.647 §1; 1981 c.442 §3; 1985 c.198 §2; 1993 c.459 §9; 1997 c.249 §34]
 
 ## Provenance & change history
 

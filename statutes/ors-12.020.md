@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 12.020 — When action deemed begun. Chapter 12 (Limitations of Actions and 
 
 ## Full text
 
-12.020 When action deemed begun.
+12.020 When action deemed begun. (1) Except as provided in subsection (2) of this section, for the purpose of determining whether an action has been commenced within the time limited, an action shall be deemed commenced as to each defendant, when the complaint is filed, and the summons served on the defendant, or on a codefendant who is a joint contractor, or otherwise united in interest with the defendant.
 
-(1) Except as provided in subsection
-
-(2) of this section, for the purpose of determining whether an action has been commenced within the time limited, an action shall be deemed commenced as to each defendant, when the complaint is filed, and the summons served on the defendant, or on a codefendant who is a joint contractor, or otherwise united in interest with the defendant.
-
-(2) If the first publication of summons or other service of summons in an action occurs before the expiration of 60 days after the date on which the complaint in the action was filed, the action against each person of whom the court by such service has acquired jurisdiction shall be deemed to have been commenced upon the date on which the complaint in the action was filed. [Amended by 1973 c.731 §1] 
+(2) If the first publication of summons or other service of summons in an action occurs before the expiration of 60 days after the date on which the complaint in the action was filed, the action against each person of whom the court by such service has acquired jurisdiction shall be deemed to have been commenced upon the date on which the complaint in the action was filed. [Amended by 1973 c.731 §1]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 285A.055 — Prerequisites for certain commission actions. Chapter 285A (Cha
 
 (4) Find that the project involved is consistent with the Oregon Business Development Department’s comprehensive policy and programs; and
 
-(5) Find that the project involved is consistent with applicable adopted local economic development plans. [Formerly 285.025; 1999 c.509 §6; 2001 c.883 §2; 2007 c.804 §6; 2009 c.830 §13] 
+(5) Find that the project involved is consistent with applicable adopted local economic development plans. [Formerly 285.025; 1999 c.509 §6; 2001 c.883 §2; 2007 c.804 §6; 2009 c.830 §13]
 
 ## Provenance & change history
 

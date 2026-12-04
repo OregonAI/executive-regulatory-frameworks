@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 18.362 — Exemption for firearms. Chapter 18 (Judgments), 2025 Edition.
 
 ## Full text
 
-18.362 Exemption for firearms. Every citizen of this state above the age of 16 years shall be entitled to have, hold and keep, for the own use and defense of the citizen and shall have exempt from execution one rifle or shotgun and one pistol. The combined value of all firearms claimed as exempt under this section may not exceed $1,000. [Formerly 23.200] 
+18.362 Exemption for firearms. Every citizen of this state above the age of 16 years shall be entitled to have, hold and keep, for the own use and defense of the citizen and shall have exempt from execution one rifle or shotgun and one pistol. The combined value of all firearms claimed as exempt under this section may not exceed $1,000. [Formerly 23.200]
 
 ## Provenance & change history
 

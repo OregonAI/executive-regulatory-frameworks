@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419B.201 — Compensation for court-appointed counsel for child or ward unde
 
 ## Full text
 
-419B.201 Compensation for court-appointed counsel for child or ward under ORS 135.055. When the court appoints counsel for the child or ward and the child or ward is determined to be entitled to, and financially eligible for, appointment of counsel at state expense, and the parent or guardian is without sufficient financial means to employ counsel, the compensation for counsel and reasonable fees and expenses of investigation, preparation and presentation paid or incurred shall be determined and paid as provided in ORS 135.055. [1993 c.33 §74; 2001 c.962 §45; 2003 c.396 §§48,49; 2003 c.449 §30] 
+419B.201 Compensation for court-appointed counsel for child or ward under ORS 135.055. When the court appoints counsel for the child or ward and the child or ward is determined to be entitled to, and financially eligible for, appointment of counsel at state expense, and the parent or guardian is without sufficient financial means to employ counsel, the compensation for counsel and reasonable fees and expenses of investigation, preparation and presentation paid or incurred shall be determined and paid as provided in ORS 135.055. [1993 c.33 §74; 2001 c.962 §45; 2003 c.396 §§48,49; 2003 c.449 §30]
 
 ## Provenance & change history
 

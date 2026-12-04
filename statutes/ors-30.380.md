@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.380 — Action by assignee of claim for money illegally charged or exacte
 
 ## Full text
 
-30.380 Action by assignee of claim for money illegally charged or exacted. No assignee of any claim against any county, city or municipal corporation of this state or any county, city or municipal officer in this state, for money claimed to have been illegally charged or exacted by such county, city or municipal corporation or such officer, except money collected as taxes or license, or money due on contract, shall have the right to institute or maintain any action or suit for the recovery thereof in any court in this state. 
+30.380 Action by assignee of claim for money illegally charged or exacted. No assignee of any claim against any county, city or municipal corporation of this state or any county, city or municipal officer in this state, for money claimed to have been illegally charged or exacted by such county, city or municipal corporation or such officer, except money collected as taxes or license, or money due on contract, shall have the right to institute or maintain any action or suit for the recovery thereof in any court in this state.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -195,7 +195,7 @@ ORS 468A.015 — Purpose of air pollution laws. Chapter 468A (Chapter 468A), 202
 
 ## Full text
 
-468A.015 Purpose of air pollution laws. It is the purpose of the air pollution laws contained in ORS 448.305, 454.010 to 454.040, 454.205 to 454.255, 454.505 to 454.535, 454.605 to 454.755 and ORS chapters 468, 468A and 468B to safeguard the air resources of the state by controlling, abating and preventing air pollution under a program which shall be consistent with the declaration of policy in this section and with ORS 468A.010. [Formerly 449.770 and then 468.285] 
+468A.015 Purpose of air pollution laws. It is the purpose of the air pollution laws contained in ORS 448.305, 454.010 to 454.040, 454.205 to 454.255, 454.505 to 454.535, 454.605 to 454.755 and ORS chapters 468, 468A and 468B to safeguard the air resources of the state by controlling, abating and preventing air pollution under a program which shall be consistent with the declaration of policy in this section and with ORS 468A.010. [Formerly 449.770 and then 468.285]
 
 ## Provenance & change history
 

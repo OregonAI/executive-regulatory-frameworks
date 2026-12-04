@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 1.120 — Proceedings unaffected by vacancy in office. Chapter 1 (Courts and
 
 ## Full text
 
-1.120 Proceedings unaffected by vacancy in office. No action, suit or proceeding pending in a court of justice is affected by a vacancy in the office of any or all of the judges. [Amended by 2015 c.212 §10] 
+1.120 Proceedings unaffected by vacancy in office. No action, suit or proceeding pending in a court of justice is affected by a vacancy in the office of any or all of the judges. [Amended by 2015 c.212 §10]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 238A.145 — Loss of retirement credit. Chapter 238A (Chapter 238A), 2025 Ed
 
 ## Full text
 
-238A.145 Loss of retirement credit.
+238A.145 Loss of retirement credit. (1) A pension program member who is not vested forfeits all retirement credit if the member performs fewer than 600 hours of service in each of five consecutive calendar years. A forfeiture under this section takes effect at the end of the fifth calendar year.
 
-(1) A pension program member who is not vested forfeits all retirement credit if the member performs fewer than 600 hours of service in each of five consecutive calendar years. A forfeiture under this section takes effect at the end of the fifth calendar year.
+(2) If a pension program member forfeits retirement credit under this section and is subsequently reemployed by a participating public employer:
 
-(2) If a pension program member forfeits retirement credit under this section and is subsequently reemployed by a participating public employer: (a) The person may acquire retirement credit under the pension program only for the purpose of service performed after the person is reemployed; and (b) Any service performed before the forfeiture may not be credited toward the period of service required by ORS 238A.100 or 238A.115, or toward the accrual of retirement credit under ORS 238A.140, 238A.150 or 238A.155. [2003 c.733 §12] 
+(a) The person may acquire retirement credit under the pension program only for the purpose of service performed after the person is reemployed; and
+
+(b) Any service performed before the forfeiture may not be credited toward the period of service required by ORS 238A.100 or 238A.115, or toward the accrual of retirement credit under ORS 238A.140, 238A.150 or 238A.155. [2003 c.733 §12]
 
 ## Provenance & change history
 

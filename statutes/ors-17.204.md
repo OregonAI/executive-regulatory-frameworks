@@ -23,7 +23,7 @@ enacted: 2024
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 17.204 — Confidentiality of record relating to settlement of minor’s cla
 
 ## Full text
 
-17.204 Confidentiality of record relating to settlement of minor’s claim. A court record relating to the settlement of a minor’s claim approved under ORCP 27 I is confidential and may not be disclosed, except pursuant to a court order issued for good cause shown. Good cause for purposes of this section includes, but is not limited to, a showing that the claimant is no longer a minor. [2024 c.64 §3] 
+17.204 Confidentiality of record relating to settlement of minor’s claim. A court record relating to the settlement of a minor’s claim approved under ORCP 27 I is confidential and may not be disclosed, except pursuant to a court order issued for good cause shown. Good cause for purposes of this section includes, but is not limited to, a showing that the claimant is no longer a minor. [2024 c.64 §3]
 
 ## Provenance & change history
 

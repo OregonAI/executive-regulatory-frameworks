@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,9 @@ ORS 646A.278 — Requirements for sale of gift card that expires. Chapter 646A (
 
 (2) The person sells the gift card at a cost below the face value of the card; and
 
-(3) The gift card does not expire until at least 30 days after the date of sale. [2007 c.772 §3] (Simulated Invoices) 
+(3) The gift card does not expire until at least 30 days after the date of sale. [2007 c.772 §3]
+
+(Simulated Invoices)
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,25 @@ ORS 468A.725 — Grounds for license suspension or revocation. Chapter 468A (Cha
 
 ## Full text
 
-468A.725 Grounds for license suspension or revocation.
+468A.725 Grounds for license suspension or revocation. (1) As used in this section, “related person” has the meaning given that term in ORS 468A.720.
 
-(1) As used in this section, “related person” has the meaning given that term in ORS 468A.720.
+(2) The Department of Environmental Quality may suspend or revoke an asbestos abatement license issued to a contractor under ORS 468A.720 if the licensee:
 
-(2) The Department of Environmental Quality may suspend or revoke an asbestos abatement license issued to a contractor under ORS 468A.720 if the licensee: (a) Fraudulently obtains or attempts to obtain a license. (b) Fails at any time to satisfy the qualifications for a license or to comply with rules adopted by the Environmental Quality Commission under ORS 468A.700 to 468A.760. (c) Fails to meet any applicable state or federal standard relating to asbestos abatement. (d) Permits an untrained worker to work on an asbestos abatement project. (e) Employs a worker who fails to comply with applicable state or federal rules or regulations relating to asbestos abatement.
+(a) Fraudulently obtains or attempts to obtain a license.
 
-(3) In addition to any penalty provided by ORS 468.140, the department may: (a) Suspend or revoke the certification of any person who violates the conditions of ORS 468A.700 to 468A.755 or rules adopted under ORS 468A.700 to 468A.755; or (b) Suspend or revoke the asbestos abatement license issued to any contractor if the contractor or a related person violates the provisions of ORS 468A.700 to 468A.755 or rules adopted under ORS 468A.700 to 468A.755. [Formerly 468.885; 2021 c.307 §4] 
+(b) Fails at any time to satisfy the qualifications for a license or to comply with rules adopted by the Environmental Quality Commission under ORS 468A.700 to 468A.760.
+
+(c) Fails to meet any applicable state or federal standard relating to asbestos abatement.
+
+(d) Permits an untrained worker to work on an asbestos abatement project.
+
+(e) Employs a worker who fails to comply with applicable state or federal rules or regulations relating to asbestos abatement.
+
+(3) In addition to any penalty provided by ORS 468.140, the department may:
+
+(a) Suspend or revoke the certification of any person who violates the conditions of ORS 468A.700 to 468A.755 or rules adopted under ORS 468A.700 to 468A.755; or
+
+(b) Suspend or revoke the asbestos abatement license issued to any contractor if the contractor or a related person violates the provisions of ORS 468A.700 to 468A.755 or rules adopted under ORS 468A.700 to 468A.755. [Formerly 468.885; 2021 c.307 §4]
 
 ## Provenance & change history
 

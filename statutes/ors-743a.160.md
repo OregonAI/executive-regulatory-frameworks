@@ -23,7 +23,7 @@ enacted: 2016
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -65,11 +65,15 @@ ORS 743A.160 — Alcoholism treatment. Chapter 743A (Chapter 743A), 2025 Edition
 
 (3) The coverage may be made subject to provisions of the policy that apply to other benefits under the policy, including but not limited to provisions relating to deductibles and coinsurance.
 
-(4) The policy may limit hospital expense coverage to treatment provided by the following facilities: (a) A health care facility licensed as required by ORS 441.015. (b) A health care facility accredited by the Joint Commission.
+(4) The policy may limit hospital expense coverage to treatment provided by the following facilities:
 
-(5) Except as permitted by subsection
+(a) A health care facility licensed as required by ORS 441.015.
 
-(3) of this section, the policy may not limit payments thereunder for alcoholism to an amount less than $4,500 in any 24-consecutive month period and the policy shall provide coverage, within the limits of this subsection, of not less than 80 percent of the hospital and medical expenses for treatment for alcoholism. [Formerly 743.412; 2016 c.11 §6; 2017 c.17 §56] Note: See 743.402. 
+(b) A health care facility accredited by the Joint Commission.
+
+(5) Except as permitted by subsection (3) of this section, the policy may not limit payments thereunder for alcoholism to an amount less than $4,500 in any 24-consecutive month period and the policy shall provide coverage, within the limits of this subsection, of not less than 80 percent of the hospital and medical expenses for treatment for alcoholism. [Formerly 743.412; 2016 c.11 §6; 2017 c.17 §56]
+
+Note: See 743.402.
 
 ## Provenance & change history
 

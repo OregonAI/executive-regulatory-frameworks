@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 25.084 — Assignment of rights or written application required for services
 
 ## Full text
 
-25.084 Assignment of rights or written application required for services; incorporation into request for support or support judgment.
+25.084 Assignment of rights or written application required for services; incorporation into request for support or support judgment. (1) The administrator may provide child support services as described in ORS 25.080 only if support rights have been assigned to the state or if a person has provided a written application to the administrator that:
 
-(1) The administrator may provide child support services as described in ORS 25.080 only if support rights have been assigned to the state or if a person has provided a written application to the administrator that: (a) Is signed by the person; and (b) Indicates that the person is applying for child support services.
+(a) Is signed by the person; and
 
-(2) An application to enroll in services with the Oregon Child Support Program may be incorporated into a motion or petition that requests child support or a support judgment that provides for payment to the Department of Justice under ORS 25.020. [2009 c.352 §2; 2011 c.318 §5; 2019 c.291 §3; 2025 c.99 §12] Note: 25.084 was added to and made a part of ORS chapter 25 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(b) Indicates that the person is applying for child support services.
+
+(2) An application to enroll in services with the Oregon Child Support Program may be incorporated into a motion or petition that requests child support or a support judgment that provides for payment to the Department of Justice under ORS 25.020. [2009 c.352 §2; 2011 c.318 §5; 2019 c.291 §3; 2025 c.99 §12]
+
+Note: 25.084 was added to and made a part of ORS chapter 25 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

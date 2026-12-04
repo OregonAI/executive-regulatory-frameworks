@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,25 @@ ORS 197A.110 — City report on housing permitting and production. Chapter 197A 
 
 ## Full text
 
-197A.110 City report on housing permitting and production.
+197A.110 City report on housing permitting and production. (1) Each year, by a date established by the Department of Land Conservation and Development, each city with a population of 10,000 or greater shall submit to the department a report for the immediately preceding calendar year setting forth:
 
-(1) Each year, by a date established by the Department of Land Conservation and Development, each city with a population of 10,000 or greater shall submit to the department a report for the immediately preceding calendar year setting forth: (a) The number of residential units permitted and the number produced, segmented by: (A) Single-unit dwellings. (B) Accessory dwelling units. (C) Units of middle housing. (D) Multiunit housing, not including middle housing. (E) Units with accessibility features or of an accessibility category as recognized by a building code established under ORS chapter 455. (b) For each segment under paragraph (a) of this subsection, the number of units that were subject to a recorded agreement that runs with the land and that requires affordability for an established income level for a defined period, but that would not be included in the inventory of publicly supported housing described in ORS 456.601 (4)(a).
+(a) The number of residential units permitted and the number produced, segmented by:
+
+(A) Single-unit dwellings.
+
+(B) Accessory dwelling units.
+
+(C) Units of middle housing.
+
+(D) Multiunit housing, not including middle housing.
+
+(E) Units with accessibility features or of an accessibility category as recognized by a building code established under ORS chapter 455.
+
+(b) For each segment under paragraph (a) of this subsection, the number of units that were subject to a recorded agreement that runs with the land and that requires affordability for an established income level for a defined period, but that would not be included in the inventory of publicly supported housing described in ORS 456.601 (4)(a).
 
 (2) The Department of Land Conservation and Development, in consultation with the Housing and Community Services Department, shall develop a format by which data required under this section must be submitted. The Department of Land Conservation and Development shall provide a copy of any form or notice of the format to each city required to provide a report.
 
-(3) The Department of Land Conservation and Development shall provide a copy of the data received under this section to the Oregon Department of Administrative Services and the Housing and Community Services Department each year. [2023 c.13 §37; 2025 c.2 §9; 2025 c.38 §8] 
+(3) The Department of Land Conservation and Development shall provide a copy of the data received under this section to the Oregon Department of Administrative Services and the Housing and Community Services Department each year. [2023 c.13 §37; 2025 c.2 §9; 2025 c.38 §8]
 
 ## Provenance & change history
 

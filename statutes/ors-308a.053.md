@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,7 +60,7 @@ ORS 308A.053 — Definitions for ORS 308A.050 to 308A.128. Chapter 308A (Chapter
 
 (5) “Remediation plan” means a plan certified by an extension agent of the Oregon State University Extension Service to remediate or mitigate severe adverse conditions on farmland.
 
-(6) “Severe adverse conditions on farmland” means conditions that render impracticable continued farm use and that are not due to an intentional or negligent act or omission by the owner, tenant or lessee of the farmland or the applicant for certification of a remediation plan. [1999 c.314 §2; 2003 c.539 §34; 2009 c.776 §1; 2011 c.679 §10] 
+(6) “Severe adverse conditions on farmland” means conditions that render impracticable continued farm use and that are not due to an intentional or negligent act or omission by the owner, tenant or lessee of the farmland or the applicant for certification of a remediation plan. [1999 c.314 §2; 2003 c.539 §34; 2009 c.776 §1; 2011 c.679 §10]
 
 ## Provenance & change history
 

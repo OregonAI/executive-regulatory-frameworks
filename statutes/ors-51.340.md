@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 51.340 — Monthly report of fines collected. Chapter 51 (Justice Courts; Ju
 
 ## Full text
 
-51.340 Monthly report of fines collected. Justices of the peace in each county shall report to the county treasurer once in each month the amount of all fines collected by them, from whom collected, and what the fine was for, and at the same time pay to the county treasurer in money the full amount of the fines collected. If the justices of the peace have collected no fines, they shall report that fact to the county treasurer. 
+51.340 Monthly report of fines collected. Justices of the peace in each county shall report to the county treasurer once in each month the amount of all fines collected by them, from whom collected, and what the fine was for, and at the same time pay to the county treasurer in money the full amount of the fines collected. If the justices of the peace have collected no fines, they shall report that fact to the county treasurer.
 
 ## Provenance & change history
 

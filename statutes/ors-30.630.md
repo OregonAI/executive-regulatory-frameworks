@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.630 — Filing copy of judgment with Secretary of State. Chapter 30 (Acti
 
 ## Full text
 
-30.630 Filing copy of judgment with Secretary of State. If judgment is given against a corporation, the effect of which is that the corporation ceases to exist, or whereby any letters patent are determined to be vacated or annulled, it shall be the duty of the district attorney to cause a copy of the judgment to be filed with the Secretary of State. [Amended by 1991 c.111 §3] 
+30.630 Filing copy of judgment with Secretary of State. If judgment is given against a corporation, the effect of which is that the corporation ceases to exist, or whereby any letters patent are determined to be vacated or annulled, it shall be the duty of the district attorney to cause a copy of the judgment to be filed with the Secretary of State. [Amended by 1991 c.111 §3]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 75.1050 — Consideration. Chapter 75 (Letters of Credit), 2025 Edition.
 
 ## Full text
 
-75.1050 Consideration. Consideration is not required to issue, amend, transfer or cancel a letter of credit, advice or confirmation. [1961 c.726 §75.1050; 1997 c.150 §8] 
+75.1050 Consideration. Consideration is not required to issue, amend, transfer or cancel a letter of credit, advice or confirmation. [1961 c.726 §75.1050; 1997 c.150 §8]
 
 ## Provenance & change history
 

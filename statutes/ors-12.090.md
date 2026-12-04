@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 12.090 — Accounts; accrual of cause of action. Chapter 12 (Limitations of 
 
 ## Full text
 
-12.090 Accounts; accrual of cause of action. In an action to recover a balance due upon an account, the cause of action shall be deemed to have accrued from the time of the last charge or payment proved in the account. Interest, financing and carrying charges shall not be deemed such a charge. [Amended by 1973 c.204 §1] 
+12.090 Accounts; accrual of cause of action. In an action to recover a balance due upon an account, the cause of action shall be deemed to have accrued from the time of the last charge or payment proved in the account. Interest, financing and carrying charges shall not be deemed such a charge. [Amended by 1973 c.204 §1]
 
 ## Provenance & change history
 

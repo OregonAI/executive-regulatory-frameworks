@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,15 +49,23 @@ ORS 25.396 — Exception to withholding; termination of withholding; rules. Chap
 
 ## Full text
 
-25.396 Exception to withholding; termination of withholding; rules.
+25.396 Exception to withholding; termination of withholding; rules. (1) When a court or the administrator enters or modifies a support order, the court or administrator may grant an exception to income withholding required under ORS 25.378 if the court or administrator makes a written finding that there is good cause not to require income withholding. Good cause exists when there is proof of timely payment of previously ordered support and when initiating or continuing income withholding would not be in the best interests of the child.
 
-(1) When a court or the administrator enters or modifies a support order, the court or administrator may grant an exception to income withholding required under ORS 25.378 if the court or administrator makes a written finding that there is good cause not to require income withholding. Good cause exists when there is proof of timely payment of previously ordered support and when initiating or continuing income withholding would not be in the best interests of the child.
+(2) The court or administrator may grant an exception to income withholding required under ORS 25.378 if:
 
-(2) The court or administrator may grant an exception to income withholding required under ORS 25.378 if: (a) The obligor and obligee at any time agree in writing to an alternative payment method; (b) When money is owed to the state under the support order, the state agrees in writing to the alternative payment method; (c) The obligor has paid in full all arrears accrued under the support order; and (d) The court or administrator accepts the alternative payment method.
+(a) The obligor and obligee at any time agree in writing to an alternative payment method;
 
-(3) Notwithstanding subsection
+(b) When money is owed to the state under the support order, the state agrees in writing to the alternative payment method;
 
-(1) of this section, when child support is currently assigned to the state and the child is in the custody of the Department of Human Services, the state or the obligor may request and the court or administrator may grant an exception from income withholding if: (a) The order to withhold is a barrier to reunification of the family or is prejudicial to the obligor’s ability to provide for another child to whom a duty of support is owed; and (b) The state and the obligor agree in writing to an alternative payment method.
+(c) The obligor has paid in full all arrears accrued under the support order; and
+
+(d) The court or administrator accepts the alternative payment method.
+
+(3) Notwithstanding subsection (1) of this section, when child support is currently assigned to the state and the child is in the custody of the Department of Human Services, the state or the obligor may request and the court or administrator may grant an exception from income withholding if:
+
+(a) The order to withhold is a barrier to reunification of the family or is prejudicial to the obligor’s ability to provide for another child to whom a duty of support is owed; and
+
+(b) The state and the obligor agree in writing to an alternative payment method.
 
 (4) Exceptions to income withholding described in this section may be granted by the administrator or the court, except that when child support services are being provided under ORS 25.080 the only permissible alternative payment methods are an electronic funds transfer to the Department of Justice or another method permitted under rules adopted under this section.
 
@@ -65,7 +73,7 @@ ORS 25.396 — Exception to withholding; termination of withholding; rules. Chap
 
 (6) Income withholding may be terminated only if the conditions set forth in this section are met.
 
-(7) The Department of Justice shall adopt rules and establish procedures to implement this section. [Formerly 25.317; 2001 c.171 §1; 2003 c.73 §32; 2003 c.572 §8; 2021 c.498 §1; 2025 c.99 §30] 
+(7) The Department of Justice shall adopt rules and establish procedures to implement this section. [Formerly 25.317; 2001 c.171 §1; 2003 c.73 §32; 2003 c.572 §8; 2021 c.498 §1; 2025 c.99 §30]
 
 ## Provenance & change history
 

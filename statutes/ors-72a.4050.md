@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,19 +50,11 @@ ORS 72A.4050 — Excused performance. Chapter 72A (Leases), 2025 Edition.
 
 72A.4050 Excused performance. Subject to ORS 72A.4040 on substituted performance, the following rules apply:
 
-(1) Delay in delivery or nondelivery in whole or in part by a lessor or a supplier who complies with subsections
+(1) Delay in delivery or nondelivery in whole or in part by a lessor or a supplier who complies with subsections (2) and (3) of this section is not a default under the lease contract if performance as agreed has been made impracticable by the occurrence of a contingency the nonoccurrence of which was a basic assumption on which the lease contract was made or by compliance in good faith with any applicable foreign or domestic governmental regulation or order, whether or not the regulation or order later proves to be invalid.
 
-(2) and
+(2) If the causes mentioned in subsection (1) of this section affect only part of the lessor’s or the supplier’s capacity to perform, the lessor or supplier shall allocate production and deliveries among the lessor’s or supplier’s customers but at the lessor’s or supplier’s option may include regular customers not then under contract for sale or lease as well as the lessor or supplier’s own requirements for further manufacture. The lessor or supplier may so allocate in any manner that is fair and reasonable.
 
-(3) of this section is not a default under the lease contract if performance as agreed has been made impracticable by the occurrence of a contingency the nonoccurrence of which was a basic assumption on which the lease contract was made or by compliance in good faith with any applicable foreign or domestic governmental regulation or order, whether or not the regulation or order later proves to be invalid.
-
-(2) If the causes mentioned in subsection
-
-(1) of this section affect only part of the lessor’s or the supplier’s capacity to perform, the lessor or supplier shall allocate production and deliveries among the lessor’s or supplier’s customers but at the lessor’s or supplier’s option may include regular customers not then under contract for sale or lease as well as the lessor or supplier’s own requirements for further manufacture. The lessor or supplier may so allocate in any manner that is fair and reasonable.
-
-(3) The lessor seasonably shall notify the lessee and in the case of a finance lease the supplier seasonably shall notify the lessor and the lessee, if known, that there will be delay or nondelivery and, if allocation is required under subsection
-
-(2) of this section, of the estimated quota thus made available for the lessee. [1989 c.676 §45] 
+(3) The lessor seasonably shall notify the lessee and in the case of a finance lease the supplier seasonably shall notify the lessor and the lessee, if known, that there will be delay or nondelivery and, if allocation is required under subsection (2) of this section, of the estimated quota thus made available for the lessee. [1989 c.676 §45]
 
 ## Provenance & change history
 

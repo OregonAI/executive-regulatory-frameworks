@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.350 — Challenge of attorney’s authority to appear for adverse party. C
 
 ## Full text
 
-9.350 Challenge of attorney’s authority to appear for adverse party. The court or judge thereof may, on motion of either party and on showing reasonable grounds therefor, require the attorney for an adverse party to prove the authority under which the attorney appears, and until the attorney does so, may stay all proceedings by the attorney on behalf of the party for whom the attorney assumes to appear. 
+9.350 Challenge of attorney’s authority to appear for adverse party. The court or judge thereof may, on motion of either party and on showing reasonable grounds therefor, require the attorney for an adverse party to prove the authority under which the attorney appears, and until the attorney does so, may stay all proceedings by the attorney on behalf of the party for whom the attorney assumes to appear.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 79A.3370 — UCC 9-337. Priority of security interests in goods covered by c
 
 (1) A buyer of the goods, other than a person in the business of selling goods of that kind, takes free of the security interest if the buyer gives value and receives delivery of the goods after issuance of the certificate of title or manufactured structure ownership document or recording in the deed record and without knowledge of the security interest; and
 
-(2) The security interest is subordinate to a conflicting security interest in the goods that attaches, and is perfected under ORS 79A.3110 (2), 446.611 or 446.626, after issuance of the certificate of title or manufactured structure ownership document or recording in the deed record and without the conflicting secured party’s knowledge of the security interest. [Formerly 79.0337] 
+(2) The security interest is subordinate to a conflicting security interest in the goods that attaches, and is perfected under ORS 79A.3110 (2), 446.611 or 446.626, after issuance of the certificate of title or manufactured structure ownership document or recording in the deed record and without the conflicting secured party’s knowledge of the security interest. [Formerly 79.0337]
 
 ## Provenance & change history
 

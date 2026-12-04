@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -69,7 +69,9 @@ ORS 420A.021 — Authority of Oregon Youth Authority to require fingerprints. Ch
 
 (2) Provides services or seeks to provide services to the youth authority as a contractor, vendor or volunteer; or
 
-(3) Is an applicant to operate an adjudicated youth foster home, as defined in ORS 420.888, or who is an adult member of the applicant’s household as defined by rule. [2005 c.730 §61; 2009 c.207 §1; 2021 c.489 §138] Note: 420A.021 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 420A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(3) Is an applicant to operate an adjudicated youth foster home, as defined in ORS 420.888, or who is an adult member of the applicant’s household as defined by rule. [2005 c.730 §61; 2009 c.207 §1; 2021 c.489 §138]
+
+Note: 420A.021 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 420A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

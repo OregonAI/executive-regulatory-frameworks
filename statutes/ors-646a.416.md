@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 646A.416 — Limitation on commencement of action. Chapter 646A (Chapter 646
 
 (2) The two-year period following the date of the original delivery of the motor vehicle to the consumer; or
 
-(3) The period that ends after an extension of time provided under ORS 646A.406 (3). [Formerly 646.365; 2009 c.448 §8] 
+(3) The period that ends after an extension of time provided under ORS 646A.406 (3). [Formerly 646.365; 2009 c.448 §8]
 
 ## Provenance & change history
 

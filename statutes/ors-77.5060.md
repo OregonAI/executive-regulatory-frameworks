@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 77.5060 — Delivery without indorsement; right to compel indorsement. Chapt
 
 ## Full text
 
-77.5060 Delivery without indorsement; right to compel indorsement. The transferee of a negotiable tangible document of title has a specifically enforceable right to have the document’s transferor supply any necessary indorsement, but the transfer becomes a negotiation only as of the time the indorsement is supplied. [1961 c.726 §77.5060; 2009 c.181 §82] 
+77.5060 Delivery without indorsement; right to compel indorsement. The transferee of a negotiable tangible document of title has a specifically enforceable right to have the document’s transferor supply any necessary indorsement, but the transfer becomes a negotiation only as of the time the indorsement is supplied. [1961 c.726 §77.5060; 2009 c.181 §82]
 
 ## Provenance & change history
 

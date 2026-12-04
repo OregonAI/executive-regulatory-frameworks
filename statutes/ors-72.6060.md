@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 72.6060 — What constitutes acceptance of goods. Chapter 72 (Sales), 2025 E
 
 ## Full text
 
-72.6060 What constitutes acceptance of goods.
+72.6060 What constitutes acceptance of goods. (1) Acceptance of goods occurs when the buyer:
 
-(1) Acceptance of goods occurs when the buyer: (a) After a reasonable opportunity to inspect the goods signifies to the seller that the goods are conforming or that the buyer will take or retain them in spite of their nonconformity; or (b) Fails to make an effective rejection as provided in ORS 72.6020 (1), but such acceptance does not occur until the buyer has had a reasonable opportunity to inspect them; or (c) Does any act inconsistent with the seller’s ownership; but if such act is wrongful as against the seller it is an acceptance only if ratified by the seller.
+(a) After a reasonable opportunity to inspect the goods signifies to the seller that the goods are conforming or that the buyer will take or retain them in spite of their nonconformity; or
 
-(2) Acceptance of a part of any commercial unit is acceptance of that entire unit. [1961 c.726 §72.6060] 
+(b) Fails to make an effective rejection as provided in ORS 72.6020 (1), but such acceptance does not occur until the buyer has had a reasonable opportunity to inspect them; or
+
+(c) Does any act inconsistent with the seller’s ownership; but if such act is wrongful as against the seller it is an acceptance only if ratified by the seller.
+
+(2) Acceptance of a part of any commercial unit is acceptance of that entire unit. [1961 c.726 §72.6060]
 
 ## Provenance & change history
 

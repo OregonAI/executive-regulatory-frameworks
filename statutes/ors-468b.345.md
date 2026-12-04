@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,17 +56,19 @@ ORS 468B.345 — Oil spill contingency plan required to operate facility or cove
 
 ## Full text
 
-468B.345 Oil spill contingency plan required to operate facility or covered vessel in state or state waters; exceptions.
+468B.345 Oil spill contingency plan required to operate facility or covered vessel in state or state waters; exceptions. (1) Unless an oil spill prevention and emergency response plan has been approved by the Department of Environmental Quality and has been properly implemented, no person shall:
 
-(1) Unless an oil spill prevention and emergency response plan has been approved by the Department of Environmental Quality and has been properly implemented, no person shall: (a) Cause or permit the operation of an onshore facility in the state; (b) Cause or permit the operation of an offshore facility in the state; or (c) Cause or permit the operation of a covered vessel within the navigable waters of the state.
+(a) Cause or permit the operation of an onshore facility in the state;
 
-(2) It is not a defense to an action brought for a violation of subsection
+(b) Cause or permit the operation of an offshore facility in the state; or
 
-(1) of this section that the person charged believed that a current contingency plan had been approved by the department.
+(c) Cause or permit the operation of a covered vessel within the navigable waters of the state.
+
+(2) It is not a defense to an action brought for a violation of subsection (1) of this section that the person charged believed that a current contingency plan had been approved by the department.
 
 (3) A contingency plan shall be renewed at least once every five years.
 
-(4) This section shall not apply to the operation of a cargo or passenger vessel on Yaquina Bay or on the navigable waters of the state in the Pacific Ocean used by cargo or passenger vessels entering or leaving Yaquina Bay until January 1, 1998. [1991 c.651 §4; 1995 c.535 §2] 
+(4) This section shall not apply to the operation of a cargo or passenger vessel on Yaquina Bay or on the navigable waters of the state in the Pacific Ocean used by cargo or passenger vessels entering or leaving Yaquina Bay until January 1, 1998. [1991 c.651 §4; 1995 c.535 §2]
 
 ## Provenance & change history
 

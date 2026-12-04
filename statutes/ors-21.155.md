@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 21.155 — Domestic relations filing fee. Chapter 21 (State Court Fees), 202
 
 (2) Proceedings to adjudicate parentage under ORS 109.124 to 109.171.
 
-(3) Proceedings under ORS 108.110, 109.100 and 109.103. [2011 c.595 §11; 2013 c.685 §§32,32a; 2014 c.76 §6; 2017 c.663 §4; 2019 c.605 §3; 2025 c.592 §110] 
+(3) Proceedings under ORS 108.110, 109.100 and 109.103. [2011 c.595 §11; 2013 c.685 §§32,32a; 2014 c.76 §6; 2017 c.663 §4; 2019 c.605 §3; 2025 c.592 §110]
 
 ## Provenance & change history
 

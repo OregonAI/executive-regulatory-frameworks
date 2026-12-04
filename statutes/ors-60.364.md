@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,15 @@ ORS 60.364 — Loans to directors. Chapter 60 (Private Corporations), 2025 Editi
 
 ## Full text
 
-60.364 Loans to directors.
+60.364 Loans to directors. (1) Except as provided by subsection (3) of this section, a corporation may not lend money to or guarantee the obligation of a director of the corporation unless:
 
-(1) Except as provided by subsection
+(a) The particular loan or guarantee is approved by a majority of the votes represented by the outstanding voting shares of all classes, voting as a single voting group, excluding the votes of shares owned by or voted under the control of the benefited director; or
 
-(3) of this section, a corporation may not lend money to or guarantee the obligation of a director of the corporation unless: (a) The particular loan or guarantee is approved by a majority of the votes represented by the outstanding voting shares of all classes, voting as a single voting group, excluding the votes of shares owned by or voted under the control of the benefited director; or (b) The corporation’s board of directors determines that the loan or guarantee benefits the corporation and either approves the specific loan or guarantee or a general plan authorizing the loans and guarantees.
+(b) The corporation’s board of directors determines that the loan or guarantee benefits the corporation and either approves the specific loan or guarantee or a general plan authorizing the loans and guarantees.
 
 (2) The fact that a loan or guarantee is made in violation of this section does not affect the borrower’s liability on the loan.
 
-(3) This section does not apply to loans and guarantees authorized by statute regulating any special class of corporations. [1987 c.52 §87] 
+(3) This section does not apply to loans and guarantees authorized by statute regulating any special class of corporations. [1987 c.52 §87]
 
 ## Provenance & change history
 

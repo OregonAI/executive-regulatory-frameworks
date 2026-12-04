@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 10.025 — Rules for use of electronic transmission and electronic signature
 
 ## Full text
 
-10.025 Rules for use of electronic transmission and electronic signature on documents.
+10.025 Rules for use of electronic transmission and electronic signature on documents. (1) The Chief Justice of the Supreme Court may make rules for the use of electronic transmission and electronic signature on documents transmitted to or from a circuit court under this chapter.
 
-(1) The Chief Justice of the Supreme Court may make rules for the use of electronic transmission and electronic signature on documents transmitted to or from a circuit court under this chapter.
-
-(2) ORS 84.072 does not apply to rules adopted under this section. [2013 c.2 §2] 
+(2) ORS 84.072 does not apply to rules adopted under this section. [2013 c.2 §2]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 659A.830 — Authority of commissioner. Chapter 659A (Chapter 659A), 2025 Ed
 
 ## Full text
 
-659A.830 Authority of commissioner.
+659A.830 Authority of commissioner. (1) Except as provided in subsection (5) of this section, all authority of the Commissioner of the Bureau of Labor and Industries to conduct investigations or other proceedings to resolve a complaint filed under ORS 659A.820 ceases upon the filing of a civil action by the complainant alleging the same matters that are the basis of the complaint under ORS 659A.820.
 
-(1) Except as provided in subsection
+(2)(a) Except as provided in paragraph (b) of this subsection, the commissioner may dismiss a complaint at any time after the complaint is filed. Upon the written request of the person who filed the complaint under ORS 659A.820, the commissioner shall dismiss the complaint. Upon dismissal of the complaint, the commissioner shall issue a notice to the complainant if notice is required under ORS 659A.880.
 
-(5) of this section, all authority of the Commissioner of the Bureau of Labor and Industries to conduct investigations or other proceedings to resolve a complaint filed under ORS 659A.820 ceases upon the filing of a civil action by the complainant alleging the same matters that are the basis of the complaint under ORS 659A.820. (2)(a) Except as provided in paragraph (b) of this subsection, the commissioner may dismiss a complaint at any time after the complaint is filed. Upon the written request of the person who filed the complaint under ORS 659A.820, the commissioner shall dismiss the complaint. Upon dismissal of the complaint, the commissioner shall issue a notice to the complainant if notice is required under ORS 659A.880. (b) Paragraph (a) of this subsection does not apply to a complaint alleging an unlawful practice under ORS 659A.145 or 659A.421 or discrimination under federal housing law. The commissioner shall dismiss a complaint alleging an unlawful practice under ORS 659A.145 or 659A.421 or discrimination under federal housing law if the commissioner finds no substantial evidence that an unlawful practice or discriminatory housing practice has occurred or is about to occur.
+(b) Paragraph (a) of this subsection does not apply to a complaint alleging an unlawful practice under ORS 659A.145 or 659A.421 or discrimination under federal housing law. The commissioner shall dismiss a complaint alleging an unlawful practice under ORS 659A.145 or 659A.421 or discrimination under federal housing law if the commissioner finds no substantial evidence that an unlawful practice or discriminatory housing practice has occurred or is about to occur.
 
 (3) Except as provided in this section, all authority of the commissioner to conduct investigations or other proceedings to resolve a complaint filed under ORS 659A.820 ceases one year after the complaint is filed unless the commissioner has issued a finding of substantial evidence under ORS 659A.835 during the one-year period. Unless it is impracticable to do so, the commissioner shall make a final administrative disposition of a complaint alleging an unlawful practice under ORS 659A.145 or 659A.421 or discrimination under federal housing law no later than one year after receipt of the complaint.
 
@@ -60,15 +60,17 @@ ORS 659A.830 — Authority of commissioner. Chapter 659A (Chapter 659A), 2025 Ed
 
 (5) The authority of the commissioner to conduct investigations or other proceedings to resolve a complaint filed under ORS 659A.820 alleging an unlawful practice under ORS 659A.145 or 659A.421 or discrimination under federal housing law does not cease upon the filing of a civil action by the complainant, but ceases upon the commencement of a trial in the civil action.
 
-(6) The authority of the commissioner to conduct investigations or other proceedings to resolve a complaint filed under ORS 659A.820 alleging a violation of ORS 659A.145 or 659A.421 or 659A.406 does not cease under subsection
+(6) The authority of the commissioner to conduct investigations or other proceedings to resolve a complaint filed under ORS 659A.820 alleging a violation of ORS 659A.145 or 659A.421 or 659A.406 does not cease under subsection (3) of this section if the issuance of a finding of substantial evidence under ORS 659A.835 within the time allowed under subsection (3) of this section is not practicable. The commissioner shall notify the parties in writing of the reasons that the issuance of substantial evidence cannot be made within the time allowed.
 
-(3) of this section if the issuance of a finding of substantial evidence under ORS 659A.835 within the time allowed under subsection
+(7) Nothing in this section affects the ability of the commissioner to enforce any order entered by the commissioner or to enforce any settlement agreement signed by a representative of the commissioner. [2001 c.621 §4; 2007 c.903 §7; 2008 c.36 §9; 2025 c.379 §4]
 
-(3) of this section is not practicable. The commissioner shall notify the parties in writing of the reasons that the issuance of substantial evidence cannot be made within the time allowed.
+Note: Section 7 (2), chapter 379, Oregon Laws 2025, provides:
 
-(7) Nothing in this section affects the ability of the commissioner to enforce any order entered by the commissioner or to enforce any settlement agreement signed by a representative of the commissioner. [2001 c.621 §4; 2007 c.903 §7; 2008 c.36 §9; 2025 c.379 §4] Note: Section 7 (2), chapter 379, Oregon Laws 2025, provides: Sec. 7.
+Sec. 7. (2) The amendments to ORS 659A.830, 659A.870, 659A.875 and 659A.880 by sections 3 to 6 of this 2025 Act apply to complaints and actions:
 
-(2) The amendments to ORS 659A.830, 659A.870, 659A.875 and 659A.880 by sections 3 to 6 of this 2025 Act apply to complaints and actions: (a) Filed on or after the effective date of this 2025 Act [June 24, 2025]. (b) Filed before the effective date of this 2025 Act and for which no notice was issued by the Bureau of Labor and Industries under ORS 659A.880. [2025 c.379 §7(2)] 
+(a) Filed on or after the effective date of this 2025 Act [June 24, 2025].
+
+(b) Filed before the effective date of this 2025 Act and for which no notice was issued by the Bureau of Labor and Industries under ORS 659A.880. [2025 c.379 §7(2)]
 
 ## Provenance & change history
 

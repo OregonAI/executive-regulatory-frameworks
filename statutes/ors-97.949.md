@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 97.949 — Notification by director to appropriate federal, state or local l
 
 ## Full text
 
-97.949 Notification by director to appropriate federal, state or local law enforcement officer of violation of ORS 97.923 to 97.949.
+97.949 Notification by director to appropriate federal, state or local law enforcement officer of violation of ORS 97.923 to 97.949. (1) If the Director of the Department of Consumer and Business Services has reason to believe that a person has violated any provision of ORS 97.923 to 97.949, the director may give the information relative to the violation to the appropriate federal, state or local law enforcement officer having jurisdiction over the violation.
 
-(1) If the Director of the Department of Consumer and Business Services has reason to believe that a person has violated any provision of ORS 97.923 to 97.949, the director may give the information relative to the violation to the appropriate federal, state or local law enforcement officer having jurisdiction over the violation.
+(2) If the director, in the course of taking an action against a certified provider, master trustee or entity acting as a certified provider or master trustee without certification or registration, finds that a salesperson or person acting as a salesperson has violated any provision of ORS 97.923 to 97.949, the director shall provide the State Mortuary and Cemetery Board with a copy of the findings and the order of the director. The board shall, upon receipt of such information, discipline the salesperson or person acting as a salesperson as required by law. [2001 c.796 §5; 2003 c.362 §8; 2005 c.338 §3; 2012 c.7 §16]
 
-(2) If the director, in the course of taking an action against a certified provider, master trustee or entity acting as a certified provider or master trustee without certification or registration, finds that a salesperson or person acting as a salesperson has violated any provision of ORS 97.923 to 97.949, the director shall provide the State Mortuary and Cemetery Board with a copy of the findings and the order of the director. The board shall, upon receipt of such information, discipline the salesperson or person acting as a salesperson as required by law. [2001 c.796 §5; 2003 c.362 §8; 2005 c.338 §3; 2012 c.7 §16] Note: See note under 97.923. 
+Note: See note under 97.923.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,11 @@ ORS 646A.005 — Definitions. Chapter 646A (Chapter 646A), 2025 Edition.
 
 646A.005 Definitions. As used in ORS 646A.005 to 646A.025:
 
-(1) “Animal” means a live, nonhuman vertebrate. (2)(a) “Cosmetic” means a product intended to be rubbed, poured, sprinkled, sprayed on, introduced into or otherwise applied to the human body, or any part thereof, for cleansing, beautifying, promoting attractiveness or altering an individual’s appearance. (b) “Cosmetic” does not include soap.
+(1) “Animal” means a live, nonhuman vertebrate.
+
+(2)(a) “Cosmetic” means a product intended to be rubbed, poured, sprinkled, sprayed on, introduced into or otherwise applied to the human body, or any part thereof, for cleansing, beautifying, promoting attractiveness or altering an individual’s appearance.
+
+(b) “Cosmetic” does not include soap.
 
 (3) “Cosmetic animal test” means the internal or external application or exposure of any cosmetic, cosmetic ingredient or nonfunctional constituent to the skin, eyes, or any other body part, organ or extremity, of an animal.
 
@@ -60,7 +64,7 @@ ORS 646A.005 — Definitions. Chapter 646A (Chapter 646A), 2025 Edition.
 
 (6) “Nonfunctional constituent” means an incidental ingredient described in 21 C.F.R. 701.3(l).
 
-(7) “Supplier” means a person that supplies, directly or through a third party, any cosmetic ingredient used by a manufacturer in the formulation of a cosmetic. [2023 c.536 §1] 
+(7) “Supplier” means a person that supplies, directly or through a third party, any cosmetic ingredient used by a manufacturer in the formulation of a cosmetic. [2023 c.536 §1]
 
 ## Provenance & change history
 

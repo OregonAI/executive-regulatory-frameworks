@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,9 @@ ORS 659A.411 — Definitions for ORS 659A.411 to 659A.415. Chapter 659A (Chapter
 
 (2) “Eligible medical condition” means the use of an ostomy device or a diagnosis of Crohn’s disease, ulcerative colitis, any other inflammatory bowel disease, irritable bowel syndrome or other medical condition that can cause a person to require access to a toilet facility without delay.
 
-(3) “Place of public accommodation” has the meaning given that term in ORS 659A.400. [2009 c.415 §1] Note: 659A.411 to 659A.415 and 659A.417 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 659A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(3) “Place of public accommodation” has the meaning given that term in ORS 659A.400. [2009 c.415 §1]
+
+Note: 659A.411 to 659A.415 and 659A.417 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 659A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

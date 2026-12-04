@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,9 @@ ORS 646A.508 — Penalties. Chapter 646A (Chapter 646A), 2025 Edition.
 
 ## Full text
 
-646A.508 Penalties.
+646A.508 Penalties. (1) A commercial user who willfully and knowingly sells, leases or otherwise places in the stream of commerce an unsafe baby crib as described in ORS 646A.506 (1) to (3) commits a Class A violation.
 
-(1) A commercial user who willfully and knowingly sells, leases or otherwise places in the stream of commerce an unsafe baby crib as described in ORS 646A.506
-
-(1) to
-
-(3) commits a Class A violation.
-
-(2) An individual who willfully and knowingly sells, leases or otherwise places in the stream of commerce an unsafe baby crib as described in ORS 646A.506
-
-(1) to
-
-(3) commits a Class B violation. [Formerly 646.504; 2011 c.597 §259] 
+(2) An individual who willfully and knowingly sells, leases or otherwise places in the stream of commerce an unsafe baby crib as described in ORS 646A.506 (1) to (3) commits a Class B violation. [Formerly 646.504; 2011 c.597 §259]
 
 ## Provenance & change history
 

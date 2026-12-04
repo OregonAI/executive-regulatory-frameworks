@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 475A.686 — Disclosure of information. Chapter 475A (Chapter 475A), 2025 Ed
 
 ## Full text
 
-475A.686 Disclosure of information.
+475A.686 Disclosure of information. (1) Notwithstanding the confidentiality provisions of ORS 475A.706, the Department of Revenue may disclose information received under ORS 317.363 and 475A.658 to 475A.714 to the Oregon Health Authority to carry out the provisions of ORS 475A.210 to 475A.722.
 
-(1) Notwithstanding the confidentiality provisions of ORS 475A.706, the Department of Revenue may disclose information received under ORS 317.363 and 475A.658 to 475A.714 to the Oregon Health Authority to carry out the provisions of ORS 475A.210 to 475A.722.
-
-(2) The authority may disclose information obtained pursuant to ORS 475A.210 to 475A.722 to the department for the purpose of carrying out the provisions of ORS 475A.210 to 475A.722. [2021 c.1 §120] 
+(2) The authority may disclose information obtained pursuant to ORS 475A.210 to 475A.722 to the department for the purpose of carrying out the provisions of ORS 475A.210 to 475A.722. [2021 c.1 §120]
 
 ## Provenance & change history
 

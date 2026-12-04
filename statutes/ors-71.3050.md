@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 71.3050 — Remedies to be liberally administered. Chapter 71 (General Provi
 
 ## Full text
 
-71.3050 Remedies to be liberally administered.
+71.3050 Remedies to be liberally administered. (1) The remedies provided by the Uniform Commercial Code must be liberally administered to the end that the aggrieved party may be put in as good a position as if the other party had fully performed but consequential damages, special damages or penal damages may not be had except as specifically provided in the Uniform Commercial Code or by other rule of law.
 
-(1) The remedies provided by the Uniform Commercial Code must be liberally administered to the end that the aggrieved party may be put in as good a position as if the other party had fully performed but consequential damages, special damages or penal damages may not be had except as specifically provided in the Uniform Commercial Code or by other rule of law.
+(2) Any right or obligation declared by the Uniform Commercial Code is enforceable by action unless the provision declaring the right or obligation specifies a different and limited effect. [2009 c.181 §18]
 
-(2) Any right or obligation declared by the Uniform Commercial Code is enforceable by action unless the provision declaring the right or obligation specifies a different and limited effect. [2009 c.181 §18] Note: See note under 71.3010. 
+Note: See note under 71.3010.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419C.320 — When arrest warrant for summoned person authorized. Chapter 419
 
 ## Full text
 
-419C.320 When arrest warrant for summoned person authorized. If a summons issued under ORS 419C.300 cannot be served, if the person to whom the summons is directed fails to obey it or if it appears to the court that the summons will be ineffectual, the court may direct issuance of a warrant of arrest against the person summoned or against the youth. [1993 c.33 §209; 2023 c.9 §31] 
+419C.320 When arrest warrant for summoned person authorized. If a summons issued under ORS 419C.300 cannot be served, if the person to whom the summons is directed fails to obey it or if it appears to the court that the summons will be ineffectual, the court may direct issuance of a warrant of arrest against the person summoned or against the youth. [1993 c.33 §209; 2023 c.9 §31]
 
 ## Provenance & change history
 

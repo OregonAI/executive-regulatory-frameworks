@@ -23,7 +23,7 @@ enacted: 2018
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 181A.287 — Entry of certain convictions related to possession of firearms 
 
 ## Full text
 
-181A.287 Entry of certain convictions related to possession of firearms or ammunition into Law Enforcement Data System and databases of National Crime Information Center. Upon receipt of a record of conviction for an offense described in ORS 166.255 (1)(b), the Department of State Police shall immediately enter the conviction into the Law Enforcement Data System and shall cause the conviction to be entered into the databases of the National Crime Information Center of the United States Department of Justice. The entry must include any judicial findings or terms of the judgment, when available, that are necessary to designate the conviction as a misdemeanor crime of domestic violence as defined in 18 U.S.C. 921 or as an offense described in ORS 166.255 (1)(b). [2018 c.5 §3] 
+181A.287 Entry of certain convictions related to possession of firearms or ammunition into Law Enforcement Data System and databases of National Crime Information Center. Upon receipt of a record of conviction for an offense described in ORS 166.255 (1)(b), the Department of State Police shall immediately enter the conviction into the Law Enforcement Data System and shall cause the conviction to be entered into the databases of the National Crime Information Center of the United States Department of Justice. The entry must include any judicial findings or terms of the judgment, when available, that are necessary to designate the conviction as a misdemeanor crime of domestic violence as defined in 18 U.S.C. 921 or as an offense described in ORS 166.255 (1)(b). [2018 c.5 §3]
 
 ## Provenance & change history
 

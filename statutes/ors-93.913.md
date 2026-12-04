@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 93.913 — Forfeiture allowed for default under certain collateral assignmen
 
 ## Full text
 
-93.913 Forfeiture allowed for default under certain collateral assignments of interest. In the event of a default under a collateral assignment of the interest of a seller or purchaser in a land sale contract, including a collateral assignment of the proceeds thereof, the assignee may enforce a remedy of forfeiture, as set forth in ORS 93.905 to 93.945, unless the agreement between the parties otherwise prohibits such remedy. [1989 c.516 §3] Note: 93.913 and 93.918 were added to and made a part of ORS chapter 93 by legislative action but were not added to any series therein. See Preface to Oregon Revised Statutes for further explanation. 
+93.913 Forfeiture allowed for default under certain collateral assignments of interest. In the event of a default under a collateral assignment of the interest of a seller or purchaser in a land sale contract, including a collateral assignment of the proceeds thereof, the assignee may enforce a remedy of forfeiture, as set forth in ORS 93.905 to 93.945, unless the agreement between the parties otherwise prohibits such remedy. [1989 c.516 §3]
+
+Note: 93.913 and 93.918 were added to and made a part of ORS chapter 93 by legislative action but were not added to any series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,13 @@ ORS 86.150 — Loan agreements and promissory notes to state maximum prepayment 
 
 ## Full text
 
-86.150 Loan agreements and promissory notes to state maximum prepayment privilege penalty.
+86.150 Loan agreements and promissory notes to state maximum prepayment privilege penalty. (1) Any person making a loan having a loan period of more than three years secured by a mortgage or by a trust deed on real property located in this state shall, with respect to such loan, expressly and clearly state on the loan agreement and promissory note any maximum prepayment privilege penalty. The statement shall include the maximum prepayment penalty applicable for prepayment during the first year of the loan period and for each year thereafter.
 
-(1) Any person making a loan having a loan period of more than three years secured by a mortgage or by a trust deed on real property located in this state shall, with respect to such loan, expressly and clearly state on the loan agreement and promissory note any maximum prepayment privilege penalty. The statement shall include the maximum prepayment penalty applicable for prepayment during the first year of the loan period and for each year thereafter.
-
-(2) Violation of subsection
-
-(1) of this section with respect to a loan agreement or promissory note shall render any prepayment privilege penalty provision in the agreement void.
+(2) Violation of subsection (1) of this section with respect to a loan agreement or promissory note shall render any prepayment privilege penalty provision in the agreement void.
 
 (3) “Loan agreement” as used in this section means a written document issued in connection with a particular loan which sets forth the terms upon which the loan will be made. “Loan agreement” does not include a mortgage or trust deed which secures a promissory note. Nothing in this section shall be deemed to require a lender to issue a loan agreement.
 
-(4) This section does not apply to any loan agreement executed on or before September 13, 1967, or any loan not primarily for personal, family or household use. [1967 c.336 §§1,2; 1987 c.716 §3] 
+(4) This section does not apply to any loan agreement executed on or before September 13, 1967, or any loan not primarily for personal, family or household use. [1967 c.336 §§1,2; 1987 c.716 §3]
 
 ## Provenance & change history
 

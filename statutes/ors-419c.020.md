@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,21 @@ ORS 419C.020 — Notice to parents or guardian of youth; when given; contents. C
 
 ## Full text
 
-419C.020 Notice to parents or guardian of youth; when given; contents.
+419C.020 Notice to parents or guardian of youth; when given; contents. (1) At the first appearance by the parents or guardian of a youth before the court, the court shall inform the parents or guardian verbally and provide a standard notice describing:
 
-(1) At the first appearance by the parents or guardian of a youth before the court, the court shall inform the parents or guardian verbally and provide a standard notice describing: (a) The youth’s right to court-appointed counsel at state expense; (b) The right of the parents or guardian to appeal a decision on jurisdiction or disposition made by the court; (c) The time for filing an appeal of a decision by the court; (d) That neither the youth nor the youth’s parents or guardian may be asked or ordered to pay administrative costs associated with the youth’s involvement with the court, probation, detention or Oregon Youth Authority services, including but not limited to applications for court-appointed counsel, court-appointed counsel attorney fees and costs associated with legal representation, collection referral fees, transaction assessments, copy fees, fees for applications for expunction of records, juvenile sex offender reporting fees, electronic payment fees or fees for checks that are returned for insufficient funds; and (e) The court’s obligation to consider assessment of restitution, including establishing a payment schedule and finding satisfaction of a restitution judgment, under ORS 419C.450.
+(a) The youth’s right to court-appointed counsel at state expense;
 
-(2) The Judicial Department shall prepare and provide the standard notice required under subsection
+(b) The right of the parents or guardian to appeal a decision on jurisdiction or disposition made by the court;
 
-(1) of this section.
+(c) The time for filing an appeal of a decision by the court;
 
-(3) The court shall place a notation in the record of the case of the date that the parents or guardian were provided information under this section. [1997 c.748 §4; 2003 c.396 §99; 2021 c.597 §12] 
+(d) That neither the youth nor the youth’s parents or guardian may be asked or ordered to pay administrative costs associated with the youth’s involvement with the court, probation, detention or Oregon Youth Authority services, including but not limited to applications for court-appointed counsel, court-appointed counsel attorney fees and costs associated with legal representation, collection referral fees, transaction assessments, copy fees, fees for applications for expunction of records, juvenile sex offender reporting fees, electronic payment fees or fees for checks that are returned for insufficient funds; and
+
+(e) The court’s obligation to consider assessment of restitution, including establishing a payment schedule and finding satisfaction of a restitution judgment, under ORS 419C.450.
+
+(2) The Judicial Department shall prepare and provide the standard notice required under subsection (1) of this section.
+
+(3) The court shall place a notation in the record of the case of the date that the parents or guardian were provided information under this section. [1997 c.748 §4; 2003 c.396 §99; 2021 c.597 §12]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2018
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,19 @@ ORS 659A.219 — Uniform standards and procedures manual for implementation of W
 
 ## Full text
 
-659A.219 Uniform standards and procedures manual for implementation of Whistleblower Law; requirements.
-
-(1) The Bureau of Labor and Industries shall adopt a uniform standards and procedures manual that provides guidelines for implementing ORS 659A.200 to 659A.224.
+659A.219 Uniform standards and procedures manual for implementation of Whistleblower Law; requirements. (1) The Bureau of Labor and Industries shall adopt a uniform standards and procedures manual that provides guidelines for implementing ORS 659A.200 to 659A.224.
 
 (2) The bureau shall make the manual available to the public on the bureau’s website.
 
-(3) The manual must include, but need not be limited to, the following information: (a) Proper procedures for disclosing information under ORS 659A.200 to 659A.224; (b) The rights and remedies provided to an employee who discloses information under ORS 659A.200 to 659A.224; and (c) The implementation of statutes and rules relating to protected activity under ORS 659A.200 to 659A.224 as interpreted by the case law of this state.
+(3) The manual must include, but need not be limited to, the following information:
 
-(4) The bureau shall review the manual on a periodic basis and make updates as necessary to reflect recent changes in rule or law, including case law, regarding disclosures of information under ORS 659A.200 to 659A.224. [2018 c.83 §3] 
+(a) Proper procedures for disclosing information under ORS 659A.200 to 659A.224;
+
+(b) The rights and remedies provided to an employee who discloses information under ORS 659A.200 to 659A.224; and
+
+(c) The implementation of statutes and rules relating to protected activity under ORS 659A.200 to 659A.224 as interpreted by the case law of this state.
+
+(4) The bureau shall review the manual on a periodic basis and make updates as necessary to reflect recent changes in rule or law, including case law, regarding disclosures of information under ORS 659A.200 to 659A.224. [2018 c.83 §3]
 
 ## Provenance & change history
 

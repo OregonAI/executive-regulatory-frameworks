@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -61,7 +61,7 @@ ORS 468A.005 — Definitions for air pollution laws. Chapter 468A (Chapter 468A)
 
 (5) “Air pollution” means the presence in the outdoor atmosphere of one or more air contaminants, or any combination thereof, in sufficient quantities and of such characteristics and of a duration as are or are likely to be injurious to public welfare, to the health of human, plant or animal life or to property or to interfere unreasonably with enjoyment of life and property throughout such area of the state as shall be affected thereby.
 
-(6) “Area of the state” means any city or county or portion thereof or other geographical area of the state as may be designated by the Environmental Quality Commission. [Formerly 468.275; 2009 c.387 §13] 
+(6) “Area of the state” means any city or county or portion thereof or other geographical area of the state as may be designated by the Environmental Quality Commission. [Formerly 468.275; 2009 c.387 §13]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,23 @@ ORS 97.936 — Emergency orders of suspension or restriction. Chapter 97 (Rights
 
 ## Full text
 
-97.936 Emergency orders of suspension or restriction.
+97.936 Emergency orders of suspension or restriction. (1) In addition to other actions authorized under ORS 97.948 (2), the Director of the Department of Consumer and Business Services may:
 
-(1) In addition to other actions authorized under ORS 97.948 (2), the Director of the Department of Consumer and Business Services may: (a) Issue an emergency order suspending or restricting a certificate or registration or ordering a certified provider or master trustee or an entity acting as a certified provider or master trustee to cease and desist from specified conduct; or (b) Take other action deemed necessary by the director in the circumstances.
+(a) Issue an emergency order suspending or restricting a certificate or registration or ordering a certified provider or master trustee or an entity acting as a certified provider or master trustee to cease and desist from specified conduct; or
+
+(b) Take other action deemed necessary by the director in the circumstances.
 
 (2) The director shall promptly provide opportunity for hearing pursuant to ORS chapter 183.
 
-(3) Emergency orders are: (a) Effective when issued; (b) Reviewable as provided in ORS 183.480; and (c) Enforceable in the courts of this state. [2007 c.661 §23; 2012 c.7 §6] Note: See note under 97.923. 
+(3) Emergency orders are:
+
+(a) Effective when issued;
+
+(b) Reviewable as provided in ORS 183.480; and
+
+(c) Enforceable in the courts of this state. [2007 c.661 §23; 2012 c.7 §6]
+
+Note: See note under 97.923.
 
 ## Provenance & change history
 

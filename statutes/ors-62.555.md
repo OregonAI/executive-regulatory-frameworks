@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 62.555 — Right to amend articles of incorporation. Chapter 62 (Cooperative
 
 ## Full text
 
-62.555 Right to amend articles of incorporation.
+62.555 Right to amend articles of incorporation. (1) A cooperative may amend its articles from time to time in any and as many respects as may be desired, so long as its articles as amended contain only such provisions as might be lawfully contained in original articles at the time of making the amendment, and, if a change in shares or the rights of shareholders or members, or an exchange, reclassification or cancellation of shares or rights of shareholders or members is to be made, such provisions as may be necessary to effect the change, exchange, reclassification or cancellation.
 
-(1) A cooperative may amend its articles from time to time in any and as many respects as may be desired, so long as its articles as amended contain only such provisions as might be lawfully contained in original articles at the time of making the amendment, and, if a change in shares or the rights of shareholders or members, or an exchange, reclassification or cancellation of shares or rights of shareholders or members is to be made, such provisions as may be necessary to effect the change, exchange, reclassification or cancellation.
+(2) Amendments to the articles shall be made in the following manner:
 
-(2) Amendments to the articles shall be made in the following manner: (a) The board shall adopt a resolution setting forth the proposed amendment and directing that it be submitted to a vote at a meeting of the members of the cooperative, which may be either an annual or a special meeting. (b) Written or printed notice setting forth the proposed amendment or a summary of the changes to be effected thereby shall be given to each member of record within the time and in the manner provided in ORS 62.255 for the giving of notice of meetings of members. If the meeting is an annual meeting, the proposed amendment or the summary may be included in the notice of the annual meeting. (c) At the meeting a vote of the members shall be taken on the proposed amendment. The proposed amendment is adopted upon receiving the affirmative vote of a majority of the member votes cast thereon, unless shareholders are entitled by ORS 62.560 to vote on the proposed amendment, in which event the proposed amendment is adopted upon receiving the approval of shareholders as specified in ORS 62.560, as well as the affirmative vote of a majority of member votes cast thereon. Any number of amendments may be submitted to the members and voted upon by them at one meeting. [1957 c.716 §38] 
+(a) The board shall adopt a resolution setting forth the proposed amendment and directing that it be submitted to a vote at a meeting of the members of the cooperative, which may be either an annual or a special meeting.
+
+(b) Written or printed notice setting forth the proposed amendment or a summary of the changes to be effected thereby shall be given to each member of record within the time and in the manner provided in ORS 62.255 for the giving of notice of meetings of members. If the meeting is an annual meeting, the proposed amendment or the summary may be included in the notice of the annual meeting.
+
+(c) At the meeting a vote of the members shall be taken on the proposed amendment. The proposed amendment is adopted upon receiving the affirmative vote of a majority of the member votes cast thereon, unless shareholders are entitled by ORS 62.560 to vote on the proposed amendment, in which event the proposed amendment is adopted upon receiving the approval of shareholders as specified in ORS 62.560, as well as the affirmative vote of a majority of member votes cast thereon. Any number of amendments may be submitted to the members and voted upon by them at one meeting. [1957 c.716 §38]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 475A.345 — Preparation session. Chapter 475A (Chapter 475A), 2025 Edition.
 
 ## Full text
 
-475A.345 Preparation session.
-
-(1) Before a client participates in an administration session, the client must attend a preparation session with a psilocybin service facilitator.
+475A.345 Preparation session. (1) Before a client participates in an administration session, the client must attend a preparation session with a psilocybin service facilitator.
 
 (2) A preparation session may be, but need not be, held at a psilocybin service center.
 
-(3) If a preparation session is completed in accordance with all applicable requirements, specifications and guidelines, as determined by the Oregon Health Authority, the psilocybin service facilitator must certify, in a form and manner prescribed by the authority, that the client completed the preparation session. [2021 c.1 §34] 
+(3) If a preparation session is completed in accordance with all applicable requirements, specifications and guidelines, as determined by the Oregon Health Authority, the psilocybin service facilitator must certify, in a form and manner prescribed by the authority, that the client completed the preparation session. [2021 c.1 §34]
 
 ## Provenance & change history
 

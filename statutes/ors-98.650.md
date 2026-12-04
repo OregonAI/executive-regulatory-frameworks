@@ -23,7 +23,7 @@ enacted: 1953
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 98.650 — Owner’s duty to remove trees, logs, poles or piling deposited o
 
 ## Full text
 
-98.650 Owner’s duty to remove trees, logs, poles or piling deposited on county roads.
+98.650 Owner’s duty to remove trees, logs, poles or piling deposited on county roads. (1) No person shall place or deposit any trees, timber, logs, poles or piling upon the right of way of any county road, except with permission of any duly authorized weighmaster or peace officer given in connection with the removal of portions of loads, which removal is pursuant to ORS 810.490.
 
-(1) No person shall place or deposit any trees, timber, logs, poles or piling upon the right of way of any county road, except with permission of any duly authorized weighmaster or peace officer given in connection with the removal of portions of loads, which removal is pursuant to ORS 810.490.
-
-(2) Any trees, timber, logs, poles or piling so placed or deposited, accidentally or in violation of this section, or which have fallen, dropped or been blown upon said right of way, shall be removed by the owner thereof within a period of not more than 30 days. [1953 c.339 §1; 1983 c.338 §885] 
+(2) Any trees, timber, logs, poles or piling so placed or deposited, accidentally or in violation of this section, or which have fallen, dropped or been blown upon said right of way, shall be removed by the owner thereof within a period of not more than 30 days. [1953 c.339 §1; 1983 c.338 §885]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -77,19 +77,17 @@ ORS 59.065 — Registration procedures; application; fees; rules. Chapter 59 (Se
 
 ## Full text
 
-59.065 Registration procedures; application; fees; rules.
+59.065 Registration procedures; application; fees; rules. (1) The Director of the Department of Consumer and Business Services by rule shall establish procedures for registering securities. The director may coordinate registration in this state with any federal securities Act or national registration system.
 
-(1) The Director of the Department of Consumer and Business Services by rule shall establish procedures for registering securities. The director may coordinate registration in this state with any federal securities Act or national registration system.
+(2) Every registration application submitted shall be accompanied by a fee. The director shall set the fee by rule in an amount per $1,000 of the aggregate price of the securities that are to be offered in this state. The fee is not refundable.
 
-(2) Every registration application submitted shall be accompanied by a fee. The director shall set the fee by rule in an amount per $1,000 of the aggregate price of the securities that are to be offered in this state. The fee is not refundable. (3)(a) The director shall set the fee described in subsection
+(3)(a) The director shall set the fee described in subsection (2) of this section in an amount that the director determines is equal as nearly as possible to the national midpoint for similar fees charged by all other state regulatory agencies within the United States responsible for regulating securities.
 
-(2) of this section in an amount that the director determines is equal as nearly as possible to the national midpoint for similar fees charged by all other state regulatory agencies within the United States responsible for regulating securities. (b) The director may adjust the amount of the fee described in subsection
+(b) The director may adjust the amount of the fee described in subsection (2) of this section every two years to reflect changes in the national midpoint for a similar fee.
 
-(2) of this section every two years to reflect changes in the national midpoint for a similar fee. (c) In determining the national midpoint for similar fees under this section, the director may consider national midpoints determined by the North American Securities Administrators Association, the National Association of Securities Dealers or the United States Securities and Exchange Commission.
+(c) In determining the national midpoint for similar fees under this section, the director may consider national midpoints determined by the North American Securities Administrators Association, the National Association of Securities Dealers or the United States Securities and Exchange Commission.
 
-(4) If a registrant sells securities in Oregon in excess of the quantity registered or for a price in excess of the aggregate price for which fees were initially paid, the registrant may obtain registration of the excess securities by paying three times the difference between the initial fee paid and the fee required under subsection
-
-(2) of this section for the securities sold in Oregon. The additional fee may not be less than $100. Registration of the excess securities shall be effective retroactively to the date of sale. [1967 c.537 §8; 1973 c.366 §4; 1985 c.349 §8; 1987 c.603 §3; 1997 c.772 §7; 2003 c.270 §3; 2003 c.785 §2] 
+(4) If a registrant sells securities in Oregon in excess of the quantity registered or for a price in excess of the aggregate price for which fees were initially paid, the registrant may obtain registration of the excess securities by paying three times the difference between the initial fee paid and the fee required under subsection (2) of this section for the securities sold in Oregon. The additional fee may not be less than $100. Registration of the excess securities shall be effective retroactively to the date of sale. [1967 c.537 §8; 1973 c.366 §4; 1985 c.349 §8; 1987 c.603 §3; 1997 c.772 §7; 2003 c.270 §3; 2003 c.785 §2]
 
 ## Provenance & change history
 

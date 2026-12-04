@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,19 @@ ORS 419C.472 — Suspension of driving privileges. Chapter 419C (Chapter 419C), 
 
 ## Full text
 
-419C.472 Suspension of driving privileges.
+419C.472 Suspension of driving privileges. (1) The court may order that the driving privileges of a youth be suspended if:
 
-(1) The court may order that the driving privileges of a youth be suspended if: (a) The petition alleges that the youth is within the jurisdiction of the court for violating ORS 471.430 or 475C.317; (b) The youth has been issued a summons under ORS 419C.306; and (c) The youth fails to appear as required by the summons.
+(a) The petition alleges that the youth is within the jurisdiction of the court for violating ORS 471.430 or 475C.317;
 
-(2) When a court issues an order under subsection
+(b) The youth has been issued a summons under ORS 419C.306; and
 
-(1) of this section: (a) The court shall send a notice to the Department of Transportation certifying that the youth failed to appear and that the court has ordered the suspension of the driving privileges of the youth; and (b) Neither the state nor a juvenile department counselor may file a petition under ORS 419C.250 alleging that the youth is within the jurisdiction of the court for having committed an act that if committed by an adult would constitute a violation of ORS 153.992. [2001 c.817 §5; 2017 c.20 §7] 
+(c) The youth fails to appear as required by the summons.
+
+(2) When a court issues an order under subsection (1) of this section:
+
+(a) The court shall send a notice to the Department of Transportation certifying that the youth failed to appear and that the court has ordered the suspension of the driving privileges of the youth; and
+
+(b) Neither the state nor a juvenile department counselor may file a petition under ORS 419C.250 alleging that the youth is within the jurisdiction of the court for having committed an act that if committed by an adult would constitute a violation of ORS 153.992. [2001 c.817 §5; 2017 c.20 §7]
 
 ## Provenance & change history
 

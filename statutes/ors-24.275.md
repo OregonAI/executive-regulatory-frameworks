@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 24.275 — Determining proper money of the claim. Chapter 24 (Enforcement an
 
 ## Full text
 
-24.275 Determining proper money of the claim.
+24.275 Determining proper money of the claim. (1) The money in which the parties to a transaction have agreed that payment is to be made is the proper money of the claim for payment.
 
-(1) The money in which the parties to a transaction have agreed that payment is to be made is the proper money of the claim for payment.
+(2) If the parties to a transaction have not otherwise agreed, the money of the claim, as in each case may be appropriate, is the money:
 
-(2) If the parties to a transaction have not otherwise agreed, the money of the claim, as in each case may be appropriate, is the money: (a) Regularly used between the parties as a matter of usage or course of dealing; (b) Used at the time of a transaction in international trade, by trade usage or common practice, for valuing or settling transactions in the particular commodity or service involved; or (c) In which the loss was ultimately felt or will be incurred by the party claimant. [1991 c.202 §5] 
+(a) Regularly used between the parties as a matter of usage or course of dealing;
+
+(b) Used at the time of a transaction in international trade, by trade usage or common practice, for valuing or settling transactions in the particular commodity or service involved; or
+
+(c) In which the loss was ultimately felt or will be incurred by the party claimant. [1991 c.202 §5]
 
 ## Provenance & change history
 

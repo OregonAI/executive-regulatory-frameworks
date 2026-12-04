@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,11 @@ ORS 279A.990 — Penalties. Chapter 279A (Public Contracting - General Provision
 
 ## Full text
 
-279A.990 Penalties.
-
-(1) The provisions of ORS 291.990 apply to ORS 279A.140, 279A.280 and 279B.270. Any violation of ORS 279A.140, 279A.280 or 279B.270 shall be punished as described in ORS 291.990.
+279A.990 Penalties. (1) The provisions of ORS 291.990 apply to ORS 279A.140, 279A.280 and 279B.270. Any violation of ORS 279A.140, 279A.280 or 279B.270 shall be punished as described in ORS 291.990.
 
 (2) Any contractor, subcontractor, agent or person in authority or in charge who violates any provision of ORS 279C.520 or 279C.540 as to hours of labor commits a Class A misdemeanor.
 
-(3) Any contractor or subcontractor subject to ORS 279C.840 who fails to pay the prevailing rate of wage as required by ORS 279C.840 commits a Class B misdemeanor. [2003 c.794 §46; 2011 c.597 §176] 
+(3) Any contractor or subcontractor subject to ORS 279C.840 who fails to pay the prevailing rate of wage as required by ORS 279C.840 commits a Class B misdemeanor. [2003 c.794 §46; 2011 c.597 §176]
 
 ## Provenance & change history
 

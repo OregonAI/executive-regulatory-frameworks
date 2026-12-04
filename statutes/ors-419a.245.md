@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,19 @@ ORS 419A.245 — Use of restraints during transport. Chapter 419A (Chapter 419A)
 
 ## Full text
 
-419A.245 Use of restraints during transport.
+419A.245 Use of restraints during transport. (1) During the transportation of a youth, adjudicated youth, young person, ward or child by the Department of Human Services, the Oregon Health Authority or an agent of the department or authority:
 
-(1) During the transportation of a youth, adjudicated youth, young person, ward or child by the Department of Human Services, the Oregon Health Authority or an agent of the department or authority: (a) Instruments of physical restraint, such as handcuffs, chains, irons, straitjackets, cloth restraints, leather restraints, plastic restraints and other similar items, may not be used unless: (A) The transportation is secure transportation to a detention facility, youth correction facility, as defined in ORS 420.005, secure hospital, secure intensive community inpatient facility or other secure facility; or (B) Restraints are necessary due to an immediate and serious risk of dangerous or disruptive behavior and there are no less restrictive alternatives that will alleviate the immediate and serious risk of dangerous or disruptive behavior. (b) Prior to the use of restraints during transportation, a transportation safety plan, including documentation of the need for restraints, must be created. The transportation safety plan must address intervention strategies designed to modify behavior without the use of restraints and recommend the least restrictive effective alternative. (c) Only staff who have been adequately trained in restraint device usage may use and apply restraints during transportation. (d) Restraints during transportation may not be used as punishment, for convenience or as a substitute for staff supervision.
+(a) Instruments of physical restraint, such as handcuffs, chains, irons, straitjackets, cloth restraints, leather restraints, plastic restraints and other similar items, may not be used unless:
+
+(A) The transportation is secure transportation to a detention facility, youth correction facility, as defined in ORS 420.005, secure hospital, secure intensive community inpatient facility or other secure facility; or
+
+(B) Restraints are necessary due to an immediate and serious risk of dangerous or disruptive behavior and there are no less restrictive alternatives that will alleviate the immediate and serious risk of dangerous or disruptive behavior.
+
+(b) Prior to the use of restraints during transportation, a transportation safety plan, including documentation of the need for restraints, must be created. The transportation safety plan must address intervention strategies designed to modify behavior without the use of restraints and recommend the least restrictive effective alternative.
+
+(c) Only staff who have been adequately trained in restraint device usage may use and apply restraints during transportation.
+
+(d) Restraints during transportation may not be used as punishment, for convenience or as a substitute for staff supervision.
 
 (2) This section applies to all circumstances of transportation of a ward or child by the Department of Human Services, the Oregon Health Authority or an agent of the department or authority, including but not limited to transportation between placements with child-caring agencies, foster homes, shelter care facilities, treatment and residential facilities or any other type of placement destination for a ward or child in the custody of the Department of Human Services. [2017 c.257 §3; 2019 c.382 §6; 2021 c.489 §49]
 

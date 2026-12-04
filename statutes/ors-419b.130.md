@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,15 @@ ORS 419B.130 — Delegation of jurisdiction by county of residence. Chapter 419B
 
 (1) The court may hear, determine and dispose of the case in its entirety; or
 
-(2) The court may, prior to transferring the case: (a) Conduct a hearing into the facts alleged to bring the child within the jurisdiction of the juvenile court; (b) Determine the facts; (c) Enter an order including the court’s findings; and (d) Notify the juvenile court of the county in which the child resides. [1993 c.33 §58; 2017 c.252 §18] 
+(2) The court may, prior to transferring the case:
+
+(a) Conduct a hearing into the facts alleged to bring the child within the jurisdiction of the juvenile court;
+
+(b) Determine the facts;
+
+(c) Enter an order including the court’s findings; and
+
+(d) Notify the juvenile court of the county in which the child resides. [1993 c.33 §58; 2017 c.252 §18]
 
 ## Provenance & change history
 

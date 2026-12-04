@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,13 @@ ORS 15.360 — General rule. Chapter 15 (Choice of Laws), 2025 Edition.
 
 (2) Identifying the policies underlying any apparently conflicting laws of these states that are relevant to the issue; and
 
-(3) Evaluating the relative strength and pertinence of these policies in: (a) Meeting the needs and giving effect to the policies of the interstate and international systems; and (b) Facilitating the planning of transactions, protecting a party from undue imposition by another party, giving effect to justified expectations of the parties concerning which state’s law applies to the issue and minimizing adverse effects on strong legal policies of other states. [Formerly 81.130] (Presumptive Rules) 
+(3) Evaluating the relative strength and pertinence of these policies in:
+
+(a) Meeting the needs and giving effect to the policies of the interstate and international systems; and
+
+(b) Facilitating the planning of transactions, protecting a party from undue imposition by another party, giving effect to justified expectations of the parties concerning which state’s law applies to the issue and minimizing adverse effects on strong legal policies of other states. [Formerly 81.130]
+
+(Presumptive Rules)
 
 ## Provenance & change history
 

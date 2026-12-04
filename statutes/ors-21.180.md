@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,31 @@ ORS 21.180 — Conservatorship filing fees and accounting fees. Chapter 21 (Stat
 
 ## Full text
 
-21.180 Conservatorship filing fees and accounting fees.
+21.180 Conservatorship filing fees and accounting fees. (1) The court shall collect the following filing fees for the filing of the initial documents in a conservatorship proceeding:
 
-(1) The court shall collect the following filing fees for the filing of the initial documents in a conservatorship proceeding: (a) If the value of the estate is less than $50,000, $278. (b) If the value of the estate is $50,000 or more, but less than $1 million, $591. (c) If the value of the estate is $1 million or more, but less than $10 million, $882. (d) If the value of the estate is $10 million or more, $1,176.
+(a) If the value of the estate is less than $50,000, $278.
 
-(2) The court shall collect the following fees for an annual or final accounting filed in a conservatorship proceeding: (a) If the value of the estate is less than $50,000, $35. (b) If the value of the estate is $50,000 or more, but less than $1 million, $298. (c) If the value of the estate is $1 million or more, but less than $10 million, $591. (d) If the value of the estate is $10 million or more, $1,176.
+(b) If the value of the estate is $50,000 or more, but less than $1 million, $591.
+
+(c) If the value of the estate is $1 million or more, but less than $10 million, $882.
+
+(d) If the value of the estate is $10 million or more, $1,176.
+
+(2) The court shall collect the following fees for an annual or final accounting filed in a conservatorship proceeding:
+
+(a) If the value of the estate is less than $50,000, $35.
+
+(b) If the value of the estate is $50,000 or more, but less than $1 million, $298.
+
+(c) If the value of the estate is $1 million or more, but less than $10 million, $591.
+
+(d) If the value of the estate is $10 million or more, $1,176.
 
 (3) For the purpose of determining the value of the estate under this section, the amount of a settlement in a wrongful death action brought for the benefit of the decedent’s surviving spouse or dependents is not part of the estate.
 
-(4) Except as provided in subsection
+(4) Except as provided in subsection (1) of this section, at the time of filing an appearance in a conservatorship proceeding the party filing the appearance must pay the filing fee established under ORS 21.135.
 
-(1) of this section, at the time of filing an appearance in a conservatorship proceeding the party filing the appearance must pay the filing fee established under ORS 21.135.
-
-(5) The fees established by this section apply to county courts exercising probate jurisdiction. [2011 c.595 §28; 2013 c.685 §§35,35a; 2014 c.76 §9; 2017 c.663 §7; 2019 c.605 §6] 
+(5) The fees established by this section apply to county courts exercising probate jurisdiction. [2011 c.595 §28; 2013 c.685 §§35,35a; 2014 c.76 §9; 2017 c.663 §7; 2019 c.605 §6]
 
 ## Provenance & change history
 

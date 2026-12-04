@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.320 — Obligations secured by shipping documents. Chapter 708A (Chapte
 
 ## Full text
 
-708A.320 Obligations secured by shipping documents. In addition to obligations permitted under ORS 708A.295, an Oregon commercial bank may make loans to or acquire other obligations of a person without regard to amount, provided the obligations are fully secured by shipping documents conveying or securing title to goods or commodities in process of shipment. [1997 c.631 §149] 
+708A.320 Obligations secured by shipping documents. In addition to obligations permitted under ORS 708A.295, an Oregon commercial bank may make loans to or acquire other obligations of a person without regard to amount, provided the obligations are fully secured by shipping documents conveying or securing title to goods or commodities in process of shipment. [1997 c.631 §149]
 
 ## Provenance & change history
 

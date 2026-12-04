@@ -23,7 +23,7 @@ enacted: 1969
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 5.100 — Order of docketing and disposal of business; records of proceeding
 
 ## Full text
 
-5.100 Order of docketing and disposal of business; records of proceedings.
+5.100 Order of docketing and disposal of business; records of proceedings. (1) The business of the county court at each term shall be docketed and disposed of in the following order:
 
-(1) The business of the county court at each term shall be docketed and disposed of in the following order: (a) Judicial business. (b) County business.
+(a) Judicial business.
 
-(2) The proceedings and records of the court pertaining to the respective classifications of business specified in this section shall be kept in separate books. [Amended by 1969 c.591 §266] 
+(b) County business.
+
+(2) The proceedings and records of the court pertaining to the respective classifications of business specified in this section shall be kept in separate books. [Amended by 1969 c.591 §266]
 
 ## Provenance & change history
 

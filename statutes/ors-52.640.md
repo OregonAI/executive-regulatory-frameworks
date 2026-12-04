@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 52.640 — Setoff of judgment; application and notice. Chapter 52 (Civil Act
 
 ## Full text
 
-52.640 Setoff of judgment; application and notice. A party against whom a judgment is given in a justice court may, upon three days’ notice to the adverse party, apply to the justice of the court to have another judgment given in a justice court, between the same parties and against the adverse party, set off against the first mentioned judgment. 
+52.640 Setoff of judgment; application and notice. A party against whom a judgment is given in a justice court may, upon three days’ notice to the adverse party, apply to the justice of the court to have another judgment given in a justice court, between the same parties and against the adverse party, set off against the first mentioned judgment.
 
 ## Provenance & change history
 

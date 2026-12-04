@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,21 @@ ORS 308A.427 — Valuation; potential additional tax liability. Chapter 308A (Ch
 
 ## Full text
 
-308A.427 Valuation; potential additional tax liability.
+308A.427 Valuation; potential additional tax liability. (1) The county assessor shall value land for wildlife habitat special assessment in accordance with this section.
 
-(1) The county assessor shall value land for wildlife habitat special assessment in accordance with this section. (a) For property that was specially assessed during the previous assessment year under a program listed in ORS 308A.706 (1)(d), the property shall continue to have a specially assessed value, a maximum assessed value and an assessed value as determined under whichever of the following was an applicable method of valuation for the previous assessment year: (A) Under ORS 308A.050 to 308A.128; or (B) Under ORS 321.354 or 321.833. (b) For property that was not specially assessed during the previous assessment year, the property shall have a specially assessed value, a maximum assessed value and an assessed value: (A) Determined under ORS 321.354 or 321.833 if, at the time of application, the land has growing upon it trees of a marketable species and in numbers sufficient to meet requirements for designated forestland under ORS 321.358 or 321.839; or (B) If the criteria set forth in subparagraph (A) of this paragraph are not satisfied, determined under ORS 308A.050 to 308A.128.
+(a) For property that was specially assessed during the previous assessment year under a program listed in ORS 308A.706 (1)(d), the property shall continue to have a specially assessed value, a maximum assessed value and an assessed value as determined under whichever of the following was an applicable method of valuation for the previous assessment year:
 
-(2) For property subject to wildlife habitat special assessment, the county assessor shall enter on the assessment and tax roll the notation “potential additional tax liability” until the land is disqualified under ORS 308A.430. [2003 c.539 §9] 
+(A) Under ORS 308A.050 to 308A.128; or
+
+(B) Under ORS 321.354 or 321.833.
+
+(b) For property that was not specially assessed during the previous assessment year, the property shall have a specially assessed value, a maximum assessed value and an assessed value:
+
+(A) Determined under ORS 321.354 or 321.833 if, at the time of application, the land has growing upon it trees of a marketable species and in numbers sufficient to meet requirements for designated forestland under ORS 321.358 or 321.839; or
+
+(B) If the criteria set forth in subparagraph (A) of this paragraph are not satisfied, determined under ORS 308A.050 to 308A.128.
+
+(2) For property subject to wildlife habitat special assessment, the county assessor shall enter on the assessment and tax roll the notation “potential additional tax liability” until the land is disqualified under ORS 308A.430. [2003 c.539 §9]
 
 ## Provenance & change history
 

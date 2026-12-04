@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 459A.245 — Secure Drug Take-Back Account. Chapter 459A (Chapter 459A), 202
 
 ## Full text
 
-459A.245 Secure Drug Take-Back Account.
+459A.245 Secure Drug Take-Back Account. (1) The Secure Drug Take-Back Account is established in the State Treasury, separate and distinct from the General Fund. Interest earned by the account shall be credited to the account. All moneys in the account are continuously appropriated to the Department of Environmental Quality for purposes of administering ORS 459A.200 to 459A.266.
 
-(1) The Secure Drug Take-Back Account is established in the State Treasury, separate and distinct from the General Fund. Interest earned by the account shall be credited to the account. All moneys in the account are continuously appropriated to the Department of Environmental Quality for purposes of administering ORS 459A.200 to 459A.266.
+(2) The account shall consist of all moneys deposited into or credited to the account, including:
 
-(2) The account shall consist of all moneys deposited into or credited to the account, including: (a) Moneys collected under and deposited into the account pursuant to ORS 459A.239 and 459A.242; and (b) Moneys appropriated or transferred to the account by the Legislative Assembly. [2019 c.659 §16] Note: See note under 459A.200. 
+(a) Moneys collected under and deposited into the account pursuant to ORS 459A.239 and 459A.242; and
+
+(b) Moneys appropriated or transferred to the account by the Legislative Assembly. [2019 c.659 §16]
+
+Note: See note under 459A.200.
 
 ## Provenance & change history
 

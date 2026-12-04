@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,19 @@ ORS 181A.220 — Confidentiality of some records. Chapter 181A (State Police; Pu
 
 ## Full text
 
-181A.220 Confidentiality of some records.
+181A.220 Confidentiality of some records. (1) Notwithstanding the provisions of ORS 192.311 to 192.478 relating to public records the fingerprints, photographs, records and reports compiled under ORS 137.225, 181A.010, 181A.160, 181A.175, 181A.230, 805.060 and this section are confidential and exempt from public inspection except:
 
-(1) Notwithstanding the provisions of ORS 192.311 to 192.478 relating to public records the fingerprints, photographs, records and reports compiled under ORS 137.225, 181A.010, 181A.160, 181A.175, 181A.230, 805.060 and this section are confidential and exempt from public inspection except: (a) As ordered by a court; (b) As provided in rules adopted by the Department of State Police under ORS chapter 183 to govern access to and use of computerized criminal offender information including access by an individual for review or challenge of the individual’s own records; (c) As provided in ORS 181A.230 and 181A.245; (d) As provided in ORS 181A.180; or (e) As provided in ORS 418.747 (5).
+(a) As ordered by a court;
 
-(2) The records of the department of crime reports to the department and of arrests made by the department, however, shall not be confidential and shall be available in the same manner as the records of arrest and reports of crimes of other law enforcement agencies under ORS 192.345 (3). [Formerly 181.548] 
+(b) As provided in rules adopted by the Department of State Police under ORS chapter 183 to govern access to and use of computerized criminal offender information including access by an individual for review or challenge of the individual’s own records;
+
+(c) As provided in ORS 181A.230 and 181A.245;
+
+(d) As provided in ORS 181A.180; or
+
+(e) As provided in ORS 418.747 (5).
+
+(2) The records of the department of crime reports to the department and of arrests made by the department, however, shall not be confidential and shall be available in the same manner as the records of arrest and reports of crimes of other law enforcement agencies under ORS 192.345 (3). [Formerly 181.548]
 
 ## Provenance & change history
 

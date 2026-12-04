@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -75,7 +75,7 @@ ORS 431A.190 — Definitions for ORS 431A.190 to 431A.216. Chapter 431A (Chapter
 
 (4) “Premises” means the real property on which a business that makes retail sales of tobacco products or inhalant delivery systems is located.
 
-(5) “Tobacco products” has the meaning given that term in ORS 431A.175. [2021 c.586 §1] 
+(5) “Tobacco products” has the meaning given that term in ORS 431A.175. [2021 c.586 §1]
 
 ## Provenance & change history
 

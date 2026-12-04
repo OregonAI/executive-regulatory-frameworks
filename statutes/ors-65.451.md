@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 65.451 — Restated articles of incorporation. Chapter 65 (Nonprofit Corpora
 
 ## Full text
 
-65.451 Restated articles of incorporation.
-
-(1) A corporation’s board of directors may restate the corporation’s articles of incorporation at any time with or without approval by the members entitled to vote on articles of incorporation or any other person.
+65.451 Restated articles of incorporation. (1) A corporation’s board of directors may restate the corporation’s articles of incorporation at any time with or without approval by the members entitled to vote on articles of incorporation or any other person.
 
 (2) The restatement may include one or more amendments to the articles of incorporation. If the restatement includes an amendment requiring approval by the members entitled to vote on articles of incorporation or any other person, the restatement must be adopted as provided in ORS 65.437.
 
@@ -60,15 +58,21 @@ ORS 65.451 — Restated articles of incorporation. Chapter 65 (Nonprofit Corpora
 
 (5) A restatement requiring approval by the members entitled to vote on articles of incorporation must be approved by the same vote as an amendment to articles of incorporation under ORS 65.437.
 
-(6) A corporation restating the corporation’s articles of incorporation shall deliver to the Secretary of State for filing articles of restatement setting forth the name of the corporation and the text of the restated articles of incorporation together with a certificate setting forth: (a) Whether the restatement contains an amendment to the articles of incorporation requiring approval by the members entitled to vote on articles of incorporation or any other person other than the board of directors and, if the restatement does not, that the board of directors adopted the restatement, or if the restatement contains an amendment to the articles of incorporation requiring approval by the members entitled to vote on articles of incorporation, the information required by ORS 65.447; and (b) If the restatement contains an amendment to the articles of incorporation requiring approval by a person whose approval is required pursuant to ORS 65.467, a statement that such approval was obtained.
+(6) A corporation restating the corporation’s articles of incorporation shall deliver to the Secretary of State for filing articles of restatement setting forth the name of the corporation and the text of the restated articles of incorporation together with a certificate setting forth:
 
-(7) Restated articles of incorporation must include all statements required to be included in original articles of incorporation except that a statement is not required to be made with respect to: (a) The names and addresses of the incorporators or the initial or present registered office or agent; or (b) The mailing address of the corporation if an annual report has been filed with the Secretary of State.
+(a) Whether the restatement contains an amendment to the articles of incorporation requiring approval by the members entitled to vote on articles of incorporation or any other person other than the board of directors and, if the restatement does not, that the board of directors adopted the restatement, or if the restatement contains an amendment to the articles of incorporation requiring approval by the members entitled to vote on articles of incorporation, the information required by ORS 65.447; and
+
+(b) If the restatement contains an amendment to the articles of incorporation requiring approval by a person whose approval is required pursuant to ORS 65.467, a statement that such approval was obtained.
+
+(7) Restated articles of incorporation must include all statements required to be included in original articles of incorporation except that a statement is not required to be made with respect to:
+
+(a) The names and addresses of the incorporators or the initial or present registered office or agent; or
+
+(b) The mailing address of the corporation if an annual report has been filed with the Secretary of State.
 
 (8) Duly adopted restated articles of incorporation supersede the original articles of incorporation and all amendments to the original articles of incorporation.
 
-(9) The Secretary of State may certify restated articles of incorporation as the articles of incorporation currently in effect without including the certificate information required by subsection
-
-(6) of this section. [1989 c.1010 §112; 2005 c.22 §47; 2019 c.174 §77] 
+(9) The Secretary of State may certify restated articles of incorporation as the articles of incorporation currently in effect without including the certificate information required by subsection (6) of this section. [1989 c.1010 §112; 2005 c.22 §47; 2019 c.174 §77]
 
 ## Provenance & change history
 

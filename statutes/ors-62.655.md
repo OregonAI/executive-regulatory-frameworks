@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 62.655 — Voluntary dissolution by act of cooperative. Chapter 62 (Cooperat
 
 (2) Written or printed notice shall be given to each member in the manner provided in ORS 62.255 for the giving of notice of meetings of members, and whether the meeting be an annual or special meeting, shall state that the purpose, or one of the purposes, of the meeting is to consider the advisability of dissolving the cooperative.
 
-(3) At the meeting a vote of members shall be taken on a resolution to dissolve the cooperative. Adoption of the resolution shall be by affirmative vote of two-thirds of the member votes cast on that resolution. The articles may permit shareholders to vote on such a resolution for dissolution, and may fix the proportion of authorized shareholder votes required for adoption thereof. [1957 c.716 §49; 1965 c.631 §20] 
+(3) At the meeting a vote of members shall be taken on a resolution to dissolve the cooperative. Adoption of the resolution shall be by affirmative vote of two-thirds of the member votes cast on that resolution. The articles may permit shareholders to vote on such a resolution for dissolution, and may fix the proportion of authorized shareholder votes required for adoption thereof. [1957 c.716 §49; 1965 c.631 §20]
 
 ## Provenance & change history
 

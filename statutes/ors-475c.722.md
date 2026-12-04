@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,7 +51,7 @@ ORS 475C.722 — Applicability of tax laws to ORS 475C.670 to 475C.734. Chapter 
 
 ## Full text
 
-475C.722 Applicability of tax laws to ORS 475C.670 to 475C.734. Except as otherwise provided in ORS 475C.670 to 475C.734 or where the context requires otherwise, the provisions of ORS chapters 305 and 314 as to the audit and examination of returns, periods of limitation, determination of and notices of deficiencies, assessments, collections, liens, delinquencies, claims for refund and refunds, conferences, appeals to the Oregon Tax Court, stays of collection pending appeal, confidentiality of returns and the penalties relative thereto, and the procedures relating thereto, apply to the determinations of taxes, penalties and interest under ORS 475C.670 to 475C.734. [Formerly 475B.755] 
+475C.722 Applicability of tax laws to ORS 475C.670 to 475C.734. Except as otherwise provided in ORS 475C.670 to 475C.734 or where the context requires otherwise, the provisions of ORS chapters 305 and 314 as to the audit and examination of returns, periods of limitation, determination of and notices of deficiencies, assessments, collections, liens, delinquencies, claims for refund and refunds, conferences, appeals to the Oregon Tax Court, stays of collection pending appeal, confidentiality of returns and the penalties relative thereto, and the procedures relating thereto, apply to the determinations of taxes, penalties and interest under ORS 475C.670 to 475C.734. [Formerly 475B.755]
 
 ## Provenance & change history
 

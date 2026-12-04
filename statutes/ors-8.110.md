@@ -23,7 +23,7 @@ enacted: 1953
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 8.110 — State Court Administrator; appointment; term; duties. Chapter 8 (C
 
 ## Full text
 
-8.110 State Court Administrator; appointment; term; duties.
-
-(1) The office of State Court Administrator is established.
+8.110 State Court Administrator; appointment; term; duties. (1) The office of State Court Administrator is established.
 
 (2) The Chief Justice of the Supreme Court shall appoint after conferring with and seeking the advice of the Supreme Court, may remove at pleasure and shall fix the compensation of the State Court Administrator.
 
-(3) The State Court Administrator shall perform the duties, powers and functions of the office under the supervision and subject to the direction of the Chief Justice of the Supreme Court. [Amended by 1953 c.382 §4; 1971 c.193 §1; 1981 s.s. c.1 §12] 
+(3) The State Court Administrator shall perform the duties, powers and functions of the office under the supervision and subject to the direction of the Chief Justice of the Supreme Court. [Amended by 1953 c.382 §4; 1971 c.193 §1; 1981 s.s. c.1 §12]
 
 ## Provenance & change history
 

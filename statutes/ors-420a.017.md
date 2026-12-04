@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 420A.017 — Senate confirmation of director. Chapter 420A (Chapter 420A), 2
 
 ## Full text
 
-420A.017 Senate confirmation of director. The appointment of the Director of the Oregon Youth Authority is subject to confirmation by the Senate in the manner prescribed in ORS 171.562 and 171.565. [1995 c.422 §6] 
+420A.017 Senate confirmation of director. The appointment of the Director of the Oregon Youth Authority is subject to confirmation by the Senate in the manner prescribed in ORS 171.562 and 171.565. [1995 c.422 §6]
 
 ## Provenance & change history
 

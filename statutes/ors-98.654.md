@@ -23,7 +23,7 @@ enacted: 1953
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 98.654 — ORS 98.650 and 98.652 inapplicable to certain trees, logs, poles 
 
 ## Full text
 
-98.654 ORS 98.650 and 98.652 inapplicable to certain trees, logs, poles or piling and to certain county roads. The provisions of ORS 98.650 and 98.652 shall not apply to trees, timber, logs, poles or piling which have been placed or deposited or allowed to remain upon the right of way of a county road under the provisions of a permit granted by the county court or board of county commissioners having jurisdiction over said county road, nor to poles placed upon the right of way of a county road under authority of ORS 758.010 or 758.020, nor to any county road which is not maintained for public travel by the county court or board of county commissioners of the county in which the road is located. [1953 c.339 §3] 
+98.654 ORS 98.650 and 98.652 inapplicable to certain trees, logs, poles or piling and to certain county roads. The provisions of ORS 98.650 and 98.652 shall not apply to trees, timber, logs, poles or piling which have been placed or deposited or allowed to remain upon the right of way of a county road under the provisions of a permit granted by the county court or board of county commissioners having jurisdiction over said county road, nor to poles placed upon the right of way of a county road under authority of ORS 758.010 or 758.020, nor to any county road which is not maintained for public travel by the county court or board of county commissioners of the county in which the road is located. [1953 c.339 §3]
 
 ## Provenance & change history
 

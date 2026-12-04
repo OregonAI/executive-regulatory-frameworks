@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 743B.300 — Disclosure of differences in replacement health insurance polic
 
 ## Full text
 
-743B.300 Disclosure of differences in replacement health insurance policies; nonduplication for persons 65 and older; rules.
-
-(1) The Director of the Department of Consumer and Business Services shall adopt by rule requirements for disclosure by group and individual health insurers to individual and group health insurance policyholders the difference between coverage under the existing policy and coverage being offered to replace that coverage.
+743B.300 Disclosure of differences in replacement health insurance policies; nonduplication for persons 65 and older; rules. (1) The Director of the Department of Consumer and Business Services shall adopt by rule requirements for disclosure by group and individual health insurers to individual and group health insurance policyholders the difference between coverage under the existing policy and coverage being offered to replace that coverage.
 
 (2) The provisions of this section do not apply to disability income insurance.
 
-(3) The director shall adopt by rule requirements for nonduplication and replacement of major medical, Medicare supplement, long term care and special illness policies for applicants 65 years of age and older. The insurance producer shall offer to compare for any applicants 65 years of age and older the applicant’s existing policy or policies and coverage being offered to replace or supplement the applicant’s existing coverage. [Formerly 743.013] (Rescission) 
+(3) The director shall adopt by rule requirements for nonduplication and replacement of major medical, Medicare supplement, long term care and special illness policies for applicants 65 years of age and older. The insurance producer shall offer to compare for any applicants 65 years of age and older the applicant’s existing policy or policies and coverage being offered to replace or supplement the applicant’s existing coverage. [Formerly 743.013]
+
+(Rescission)
 
 ## Provenance & change history
 

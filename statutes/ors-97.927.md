@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 97.927 — Applicability of ORS 97.923 to 97.949. Chapter 97 (Rights and Dut
 
 ## Full text
 
-97.927 Applicability of ORS 97.923 to 97.949.
+97.927 Applicability of ORS 97.923 to 97.949. (1) ORS 97.923 to 97.949, 97.992, 97.994 and 692.180 do not apply to a nonprofit memorial society charging less than a $100 membership fee.
 
-(1) ORS 97.923 to 97.949, 97.992, 97.994 and 692.180 do not apply to a nonprofit memorial society charging less than a $100 membership fee.
+(2) Notwithstanding subsection (1) of this section, ORS 97.937 applies to a nonprofit memorial society charging less than a $100 membership fee. [Formerly 128.407; 2003 c.362 §2; 2007 c.661 §14; 2012 c.7 §3]
 
-(2) Notwithstanding subsection
-
-(1) of this section, ORS 97.937 applies to a nonprofit memorial society charging less than a $100 membership fee. [Formerly 128.407; 2003 c.362 §2; 2007 c.661 §14; 2012 c.7 §3] Note: See note under 97.923. 
+Note: See note under 97.923.
 
 ## Provenance & change history
 

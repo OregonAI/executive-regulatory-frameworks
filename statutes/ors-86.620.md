@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 86.620 — Investment of funds of financial institutions, fiduciaries and ot
 
 ## Full text
 
-86.620 Investment of funds of financial institutions, fiduciaries and others in bonds and mortgages accepted by Federal Housing Administration, debentures issued thereby, and obligations of national mortgage associations. Financial institutions as defined in ORS 706.008, trustees, guardians, conservators, executors, administrators, other fiduciaries and all other persons, associations and corporations, subject to the laws of this state, may invest their funds, and the money in their custody or possession, eligible for investment, in bonds and mortgages on real property insured by the Federal Housing Administration, in debentures issued by the Federal Housing Administration, and in obligations of national mortgage associations. [Amended by 1967 c.359 §679; 1973 c.823 §94; 1997 c.631 §387; 2019 c.13 §22] 
+86.620 Investment of funds of financial institutions, fiduciaries and others in bonds and mortgages accepted by Federal Housing Administration, debentures issued thereby, and obligations of national mortgage associations. Financial institutions as defined in ORS 706.008, trustees, guardians, conservators, executors, administrators, other fiduciaries and all other persons, associations and corporations, subject to the laws of this state, may invest their funds, and the money in their custody or possession, eligible for investment, in bonds and mortgages on real property insured by the Federal Housing Administration, in debentures issued by the Federal Housing Administration, and in obligations of national mortgage associations. [Amended by 1967 c.359 §679; 1973 c.823 §94; 1997 c.631 §387; 2019 c.13 §22]
 
 ## Provenance & change history
 

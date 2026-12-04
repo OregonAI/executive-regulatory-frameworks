@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.112 — Board of governors to establish minimum continuing legal education
 
 ## Full text
 
-9.112 Board of governors to establish minimum continuing legal education requirements. The board of governors shall by rule establish minimum continuing legal education requirements for all active licensees of the Oregon State Bar. Rules adopted by the board of governors are subject to review by the Supreme Court. [1999 c.953 §3; 2025 c.32 §11] 
+9.112 Board of governors to establish minimum continuing legal education requirements. The board of governors shall by rule establish minimum continuing legal education requirements for all active licensees of the Oregon State Bar. Rules adopted by the board of governors are subject to review by the Supreme Court. [1999 c.953 §3; 2025 c.32 §11]
 
 ## Provenance & change history
 

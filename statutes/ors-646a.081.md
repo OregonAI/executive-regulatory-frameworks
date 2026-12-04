@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,17 @@ ORS 646A.081 — Prohibition on sale or installation of mercury vapor outdoor li
 
 ## Full text
 
-646A.081 Prohibition on sale or installation of mercury vapor outdoor lighting fixtures.
+646A.081 Prohibition on sale or installation of mercury vapor outdoor lighting fixtures. (1) As used in this section:
 
-(1) As used in this section: (a) “Mercury vapor lighting fixture” means an artificial illumination device that produces a high-intensity discharge of light by passing electricity through mercury vapor. (b) “Outdoor lighting fixture” has the meaning given that term in ORS 757.765.
+(a) “Mercury vapor lighting fixture” means an artificial illumination device that produces a high-intensity discharge of light by passing electricity through mercury vapor.
+
+(b) “Outdoor lighting fixture” has the meaning given that term in ORS 757.765.
 
 (2) A person may not sell an outdoor lighting fixture that is a mercury vapor lighting fixture.
 
 (3) A person may not install a mercury vapor lighting fixture outdoors. This subsection does not apply to the reinstallation of an existing fixture after servicing or repair.
 
-(4) State moneys may not be expended for the installation or reinstallation of outdoor lighting fixtures that are mercury vapor lighting fixtures. [2009 c.588 §3] 
+(4) State moneys may not be expended for the installation or reinstallation of outdoor lighting fixtures that are mercury vapor lighting fixtures. [2009 c.588 §3]
 
 ## Provenance & change history
 

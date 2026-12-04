@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 285C.365 — Application of enterprise zone laws. Chapter 285C (Chapter 285C
 
 ## Full text
 
-285C.365 Application of enterprise zone laws. Except where inconsistent with the provisions of ORS 285C.350 to 285C.370, the provisions of ORS 285C.050 to 285C.250 apply to rural renewable energy development zones as if rural renewable energy development zones were enterprise zones, and to the exemption or disqualification from exemption of property located in rural renewable energy development zones. [2003 c.662 §74] 
+285C.365 Application of enterprise zone laws. Except where inconsistent with the provisions of ORS 285C.350 to 285C.370, the provisions of ORS 285C.050 to 285C.250 apply to rural renewable energy development zones as if rural renewable energy development zones were enterprise zones, and to the exemption or disqualification from exemption of property located in rural renewable energy development zones. [2003 c.662 §74]
 
 ## Provenance & change history
 

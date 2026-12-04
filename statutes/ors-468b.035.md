@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -154,11 +154,9 @@ ORS 468B.035 — Implementation of Federal Water Pollution Control Act; rules. C
 
 ## Full text
 
-468B.035 Implementation of Federal Water Pollution Control Act; rules.
+468B.035 Implementation of Federal Water Pollution Control Act; rules. (1) The Environmental Quality Commission may perform or cause to be performed any acts necessary to be performed by the state to implement within the jurisdiction of the state the provisions of the Federal Water Pollution Control Act, P.L. 92-500, as amended, and federal regulations or guidelines issued pursuant to the Act. The commission may adopt, modify or repeal rules, pursuant to ORS chapter 183, for the administration and implementation of this subsection.
 
-(1) The Environmental Quality Commission may perform or cause to be performed any acts necessary to be performed by the state to implement within the jurisdiction of the state the provisions of the Federal Water Pollution Control Act, P.L. 92-500, as amended, and federal regulations or guidelines issued pursuant to the Act. The commission may adopt, modify or repeal rules, pursuant to ORS chapter 183, for the administration and implementation of this subsection.
-
-(2) The State Department of Agriculture may perform or cause to be performed any acts necessary to be performed by the state to implement the provisions of the Federal Water Pollution Control Act, P.L. 92-500, as amended, and any federal regulations or guidelines issued pursuant to the Act, relating to the control and prevention of water pollution from livestock and other animal-based agricultural operations. The department may adopt rules pursuant to ORS chapter 183 for the administration and implementation of this subsection. [Formerly 468.730; 2001 c.248 §3] 
+(2) The State Department of Agriculture may perform or cause to be performed any acts necessary to be performed by the state to implement the provisions of the Federal Water Pollution Control Act, P.L. 92-500, as amended, and any federal regulations or guidelines issued pursuant to the Act, relating to the control and prevention of water pollution from livestock and other animal-based agricultural operations. The department may adopt rules pursuant to ORS chapter 183 for the administration and implementation of this subsection. [Formerly 468.730; 2001 c.248 §3]
 
 ## Provenance & change history
 

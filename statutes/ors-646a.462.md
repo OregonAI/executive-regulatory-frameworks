@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 646A.462 — Express warranty; duration. Chapter 646A (Chapter 646A), 2025 E
 
 ## Full text
 
-646A.462 Express warranty; duration.
+646A.462 Express warranty; duration. (1) A manufacturer who sells or leases an assistive device, including a demonstrator, to a consumer, either directly or through a dealer, shall furnish, at a minimum, an express warranty that the device shall be free from any nonconformity. The manufacturer shall set forth the warranty fully in readily understood language and shall clearly identify the party making the warranty, the rights that the warranty gives the consumer and how the consumer can exercise the rights.
 
-(1) A manufacturer who sells or leases an assistive device, including a demonstrator, to a consumer, either directly or through a dealer, shall furnish, at a minimum, an express warranty that the device shall be free from any nonconformity. The manufacturer shall set forth the warranty fully in readily understood language and shall clearly identify the party making the warranty, the rights that the warranty gives the consumer and how the consumer can exercise the rights.
+(2) If the manufacturer does not furnish the express warranty described in subsection (1) of this section, the manufacturer shall be considered to have provided an express warranty that the device shall be free from any nonconformity.
 
-(2) If the manufacturer does not furnish the express warranty described in subsection
-
-(1) of this section, the manufacturer shall be considered to have provided an express warranty that the device shall be free from any nonconformity.
-
-(3) The duration of the warranty shall be not less than one year from the date of first delivery of the assistive device to the consumer. [Formerly 646.484] 
+(3) The duration of the warranty shall be not less than one year from the date of first delivery of the assistive device to the consumer. [Formerly 646.484]
 
 ## Provenance & change history
 

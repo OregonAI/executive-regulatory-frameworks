@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 90.403 — Taking possession of premises from unauthorized possessor. Chapte
 
 ## Full text
 
-90.403 Taking possession of premises from unauthorized possessor.
+90.403 Taking possession of premises from unauthorized possessor. (1) If an unauthorized person is in possession of the premises, after at least 24 hours’ written notice specifying the cause and the date and time by which the person must vacate, a landlord may take possession as provided in ORS 105.100 to 105.168 if:
 
-(1) If an unauthorized person is in possession of the premises, after at least 24 hours’ written notice specifying the cause and the date and time by which the person must vacate, a landlord may take possession as provided in ORS 105.100 to 105.168 if: (a) The tenant has vacated the premises; (b) The rental agreement with the tenant prohibited subleasing or allowing another person to occupy the premises without the written permission of the landlord; and (c) The landlord has not knowingly accepted rent from the person in possession of the premises.
+(a) The tenant has vacated the premises;
 
-(2) Service of notice under this section does not create a right of tenancy for the person in possession of the premises. [2005 c.391 §12] 
+(b) The rental agreement with the tenant prohibited subleasing or allowing another person to occupy the premises without the written permission of the landlord; and
+
+(c) The landlord has not knowingly accepted rent from the person in possession of the premises.
+
+(2) Service of notice under this section does not create a right of tenancy for the person in possession of the premises. [2005 c.391 §12]
 
 ## Provenance & change history
 

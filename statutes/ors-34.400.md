@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.400 — Execution of warrant; return and proceedings thereon. Chapter 34 
 
 ## Full text
 
-34.400 Execution of warrant; return and proceedings thereon. Any officer or person to whom a warrant issued under ORS 34.380 is directed shall execute the same by bringing the party therein named and the person who detains the party, if so commanded by the warrant, before the court or judge issuing the warrant; and thereupon the person detaining such party shall make a return in like manner, and the like proceedings shall be had thereon, as if a writ of habeas corpus had been issued in the first instance. 
+34.400 Execution of warrant; return and proceedings thereon. Any officer or person to whom a warrant issued under ORS 34.380 is directed shall execute the same by bringing the party therein named and the person who detains the party, if so commanded by the warrant, before the court or judge issuing the warrant; and thereupon the person detaining such party shall make a return in like manner, and the like proceedings shall be had thereon, as if a writ of habeas corpus had been issued in the first instance.
 
 ## Provenance & change history
 

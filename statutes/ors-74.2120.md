@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 74.2120 — Presentment by notice of item not payable by, through or at bank
 
 ## Full text
 
-74.2120 Presentment by notice of item not payable by, through or at bank; liability of drawer or indorser.
+74.2120 Presentment by notice of item not payable by, through or at bank; liability of drawer or indorser. (1) Unless otherwise instructed, a collecting bank may present an item not payable by, through or at a bank by sending to the party to accept or pay a written notice that the bank holds the item for acceptance or payment. The notice must be sent in time to be received on or before the day when presentment is due and the bank must meet any requirement of the party to accept or pay under ORS 73.0501 by the close of the bank’s next banking day after it knows of the requirement.
 
-(1) Unless otherwise instructed, a collecting bank may present an item not payable by, through or at a bank by sending to the party to accept or pay a written notice that the bank holds the item for acceptance or payment. The notice must be sent in time to be received on or before the day when presentment is due and the bank must meet any requirement of the party to accept or pay under ORS 73.0501 by the close of the bank’s next banking day after it knows of the requirement.
-
-(2) If presentment is made by notice, and payment, acceptance or request for compliance with a requirement under ORS 73.0501 is not received by the close of business on the day after maturity or, in the case of demand items, by the close of business on the third banking day after notice was sent, the presenting bank may treat the item as dishonored and charge any drawer or indorser by sending it notice of the facts. [1961 c.726 §74.2120; 1985 c.436 §1; 1993 c.545 §95; 1995 c.79 §26] 
+(2) If presentment is made by notice, and payment, acceptance or request for compliance with a requirement under ORS 73.0501 is not received by the close of business on the day after maturity or, in the case of demand items, by the close of business on the third banking day after notice was sent, the presenting bank may treat the item as dishonored and charge any drawer or indorser by sending it notice of the facts. [1961 c.726 §74.2120; 1985 c.436 §1; 1993 c.545 §95; 1995 c.79 §26]
 
 ## Provenance & change history
 

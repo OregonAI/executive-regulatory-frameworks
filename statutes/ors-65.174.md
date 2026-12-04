@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,13 @@ ORS 65.174 — Derivative suits. Chapter 65 (Nonprofit Corporations), 2025 Editi
 
 ## Full text
 
-65.174 Derivative suits.
+65.174 Derivative suits. (1) A proceeding may be brought in the right of a domestic corporation or foreign corporation to procure a judgment in the corporation’s favor by:
 
-(1) A proceeding may be brought in the right of a domestic corporation or foreign corporation to procure a judgment in the corporation’s favor by: (a) Any member or members having two percent or more of the voting power or by 20 members, whichever is less; (b) Any director; or (c) The Attorney General, if the domestic corporation or foreign corporation is a public benefit corporation or a religious corporation.
+(a) Any member or members having two percent or more of the voting power or by 20 members, whichever is less;
+
+(b) Any director; or
+
+(c) The Attorney General, if the domestic corporation or foreign corporation is a public benefit corporation or a religious corporation.
 
 (2) In a proceeding brought under this section, each member complainant must have been a member when the transaction complained of occurred.
 
@@ -58,7 +62,9 @@ ORS 65.174 — Derivative suits. Chapter 65 (Nonprofit Corporations), 2025 Editi
 
 (4) The complainants shall notify the Attorney General within 10 days after commencing any proceeding under this section if the proceeding involves a public benefit corporation or religious corporation or assets held in charitable trust by a mutual benefit corporation.
 
-(5) A proceeding commenced under this section may not be discontinued or settled without the court’s approval. If the court determines that a proposed discontinuance or settlement will substantially affect the interest of the corporation’s members or a class of members, the court shall direct that notice be given the members affected. [1989 c.1010 §50; 2019 c.174 §36] (Delegates) 
+(5) A proceeding commenced under this section may not be discontinued or settled without the court’s approval. If the court determines that a proposed discontinuance or settlement will substantially affect the interest of the corporation’s members or a class of members, the court shall direct that notice be given the members affected. [1989 c.1010 §50; 2019 c.174 §36]
+
+(Delegates)
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -73,9 +73,21 @@ ORS 419C.520 — Definitions. Chapter 419C (Chapter 419C), 2025 Edition.
 
 (1) “Conditional release” includes but is not limited to the monitoring of mental and physical health treatment.
 
-(2) “Qualifying mental disorder” does not include an abnormality: (a) Manifested only by repeated criminal or otherwise antisocial conduct; (b) Constituting solely a personality disorder; or (c) Constituting solely a conduct disorder.
+(2) “Qualifying mental disorder” does not include an abnormality:
 
-(3) “Serious mental condition” means a condition that requires supervision and treatment services for the safety of others and is: (a) A mental illness of major depression; (b) A mental illness of bipolar disorder; or (c) A mental illness of psychotic disorder. [2005 c.843 §3; 2007 c.889 §3; 2017 c.634 §22; 2025 c.56 §15] 
+(a) Manifested only by repeated criminal or otherwise antisocial conduct;
+
+(b) Constituting solely a personality disorder; or
+
+(c) Constituting solely a conduct disorder.
+
+(3) “Serious mental condition” means a condition that requires supervision and treatment services for the safety of others and is:
+
+(a) A mental illness of major depression;
+
+(b) A mental illness of bipolar disorder; or
+
+(c) A mental illness of psychotic disorder. [2005 c.843 §3; 2007 c.889 §3; 2017 c.634 §22; 2025 c.56 §15]
 
 ## Provenance & change history
 

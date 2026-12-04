@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,19 @@ ORS 30.691 — Limitations on liability; exceptions. Chapter 30 (Actions and Sui
 
 ## Full text
 
-30.691 Limitations on liability; exceptions.
+30.691 Limitations on liability; exceptions. (1) Except as provided in subsection (2) of this section and in ORS 30.693, an equine activity sponsor or an equine professional shall not be liable for an injury to or the death of a participant arising out of riding, training, driving, grooming or riding as a passenger upon an equine and, except as provided in subsection (2) of this section and ORS 30.693, no participant or participant’s representative may maintain an action against or recover from an equine activity sponsor or an equine professional for an injury to or the death of a participant arising out of riding, training, driving, grooming or riding as a passenger upon an equine.
 
-(1) Except as provided in subsection
+(2)(a) The provisions of ORS 30.687 to 30.697 do not apply to any injury or death arising out of a race as defined in ORS 462.010.
 
-(2) of this section and in ORS 30.693, an equine activity sponsor or an equine professional shall not be liable for an injury to or the death of a participant arising out of riding, training, driving, grooming or riding as a passenger upon an equine and, except as provided in subsection
+(b) Nothing in subsection (1) of this section shall limit the liability of an equine activity sponsor or an equine professional:
 
-(2) of this section and ORS 30.693, no participant or participant’s representative may maintain an action against or recover from an equine activity sponsor or an equine professional for an injury to or the death of a participant arising out of riding, training, driving, grooming or riding as a passenger upon an equine. (2)(a) The provisions of ORS 30.687 to 30.697 do not apply to any injury or death arising out of a race as defined in ORS 462.010. (b) Nothing in subsection
+(A) If the equine activity sponsor or the equine professional commits an act or omission that constitutes willful or wanton disregard for the safety of the participant and that act or omission caused the injury;
 
-(1) of this section shall limit the liability of an equine activity sponsor or an equine professional: (A) If the equine activity sponsor or the equine professional commits an act or omission that constitutes willful or wanton disregard for the safety of the participant and that act or omission caused the injury; (B) If the equine activity sponsor or the equine professional intentionally injures the participant; (C) Under the products liability provisions of ORS 30.900 to 30.920; or (D) Under ORS 30.820 or 608.015. [1991 c.864 §3] 
+(B) If the equine activity sponsor or the equine professional intentionally injures the participant;
+
+(C) Under the products liability provisions of ORS 30.900 to 30.920; or
+
+(D) Under ORS 30.820 or 608.015. [1991 c.864 §3]
 
 ## Provenance & change history
 

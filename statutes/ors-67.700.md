@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,31 @@ ORS 67.700 — Authority to transact business. Chapter 67 (Partnerships; Limited
 
 ## Full text
 
-67.700 Authority to transact business.
+67.700 Authority to transact business. (1) A foreign limited liability partnership may not transact business in this state until it has been authorized to do so by the Secretary of State.
 
-(1) A foreign limited liability partnership may not transact business in this state until it has been authorized to do so by the Secretary of State.
+(2) The following activities, among others, do not constitute transacting business within the meaning of subsection (1) of this section:
 
-(2) The following activities, among others, do not constitute transacting business within the meaning of subsection
+(a) Maintaining, defending or settling any proceeding;
 
-(1) of this section: (a) Maintaining, defending or settling any proceeding; (b) Holding meetings of the partners or carrying on other activities concerning the internal affairs of the partnership; (c) Maintaining bank accounts; (d) Selling through independent contractors; (e) Soliciting or obtaining orders, whether by mail or through employees or agents or otherwise, if the orders require acceptance outside this state before they become contracts; (f) Creating or acquiring indebtedness, mortgages and security interests in real or personal property; (g) Securing or collecting debts or enforcing mortgages and security interests in property securing the debts; (h) Owning, without more, real or personal property; (i) Conducting an isolated transaction that is completed within 30 days and is not one in the course of repeated transactions of a like nature; or (j) Transacting business in interstate commerce.
+(b) Holding meetings of the partners or carrying on other activities concerning the internal affairs of the partnership;
 
-(3) The list of activities in subsection
+(c) Maintaining bank accounts;
 
-(2) of this section is not exhaustive. [1997 c.775 §68] 
+(d) Selling through independent contractors;
+
+(e) Soliciting or obtaining orders, whether by mail or through employees or agents or otherwise, if the orders require acceptance outside this state before they become contracts;
+
+(f) Creating or acquiring indebtedness, mortgages and security interests in real or personal property;
+
+(g) Securing or collecting debts or enforcing mortgages and security interests in property securing the debts;
+
+(h) Owning, without more, real or personal property;
+
+(i) Conducting an isolated transaction that is completed within 30 days and is not one in the course of repeated transactions of a like nature; or
+
+(j) Transacting business in interstate commerce.
+
+(3) The list of activities in subsection (2) of this section is not exhaustive. [1997 c.775 §68]
 
 ## Provenance & change history
 

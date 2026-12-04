@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 52.220 — Attachment proceedings conducted as in circuit court. Chapter 52 
 
 ## Full text
 
-52.220 Attachment proceedings conducted as in circuit court. The provisions for proceedings in the circuit courts on attachment and delivery of personal property shall govern in like cases in justice courts, except as otherwise provided. [Amended by 1981 c.898 §42] 
+52.220 Attachment proceedings conducted as in circuit court. The provisions for proceedings in the circuit courts on attachment and delivery of personal property shall govern in like cases in justice courts, except as otherwise provided. [Amended by 1981 c.898 §42]
 
 ## Provenance & change history
 

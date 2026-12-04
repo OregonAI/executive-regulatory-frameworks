@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 72.3130 — Express warranties by affirmation, promise, description, sample.
 
 ## Full text
 
-72.3130 Express warranties by affirmation, promise, description, sample.
+72.3130 Express warranties by affirmation, promise, description, sample. (1) Express warranties by the seller are created as follows:
 
-(1) Express warranties by the seller are created as follows: (a) Any affirmation of fact or promise made by the seller to the buyer which relates to the goods and becomes part of the basis of the bargain creates an express warranty that the goods shall conform to the affirmation or promise. (b) Any description of the goods which is made part of the basis of the bargain creates an express warranty that the goods shall conform to the description. (c) Any sample or model which is made part of the basis of the bargain creates an express warranty that the whole of the goods shall conform to the sample or model.
+(a) Any affirmation of fact or promise made by the seller to the buyer which relates to the goods and becomes part of the basis of the bargain creates an express warranty that the goods shall conform to the affirmation or promise.
 
-(2) It is not necessary to the creation of an express warranty that the seller use formal words such as “warrant” or “guarantee” or that the seller have a specific intention to make a warranty, but an affirmation merely of the value of the goods or a statement purporting to be merely the seller’s opinion or commendation of the goods does not create a warranty. [1961 c.726 §72.3130] 
+(b) Any description of the goods which is made part of the basis of the bargain creates an express warranty that the goods shall conform to the description.
+
+(c) Any sample or model which is made part of the basis of the bargain creates an express warranty that the whole of the goods shall conform to the sample or model.
+
+(2) It is not necessary to the creation of an express warranty that the seller use formal words such as “warrant” or “guarantee” or that the seller have a specific intention to make a warranty, but an affirmation merely of the value of the goods or a statement purporting to be merely the seller’s opinion or commendation of the goods does not create a warranty. [1961 c.726 §72.3130]
 
 ## Provenance & change history
 

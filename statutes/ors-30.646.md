@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 30.646 — Payment of costs under judgment against adult in custody. Chapter
 
 ## Full text
 
-30.646 Payment of costs under judgment against adult in custody.
+30.646 Payment of costs under judgment against adult in custody. (1) If an adult in custody files an action against a public body and a judgment is entered that requires the adult in custody to pay costs to the public body, the adult in custody must pay the full amount of the costs ordered.
 
-(1) If an adult in custody files an action against a public body and a judgment is entered that requires the adult in custody to pay costs to the public body, the adult in custody must pay the full amount of the costs ordered.
-
-(2) Payment for costs under this section shall be made by deductions from the income credited to the trust account of the adult in custody. [1999 c.657 §4; 2019 c.213 §7] 
+(2) Payment for costs under this section shall be made by deductions from the income credited to the trust account of the adult in custody. [1999 c.657 §4; 2019 c.213 §7]
 
 ## Provenance & change history
 

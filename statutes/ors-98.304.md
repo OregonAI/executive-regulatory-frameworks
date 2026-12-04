@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,11 +54,23 @@ ORS 98.304 — Intangible property subject to custody of state. Chapter 98 (Lost
 
 (2) The records of the holder do not reflect the identity of the person entitled to the property and it is established that the last-known address of the person entitled to the property is in this state.
 
-(3) The records of the holder do not reflect the address of the apparent owner, and one or more of the following is established: (a) The last-known address of the person entitled to the property is in this state. (b) The holder is a domiciliary or a government or political subdivision or agency of this state and has not previously paid or delivered the property to the state of the last-known address of the apparent owner or other person entitled to the property. (c) The last-known address, as shown on the records of the holder, or the apparent owner is in a state that does not provide by law for the escheat or custodial taking of the property or its escheat or unclaimed property law is not applicable to the property and the holder is a domiciliary or a government or political subdivision or agency of this state.
+(3) The records of the holder do not reflect the address of the apparent owner, and one or more of the following is established:
+
+(a) The last-known address of the person entitled to the property is in this state.
+
+(b) The holder is a domiciliary or a government or political subdivision or agency of this state and has not previously paid or delivered the property to the state of the last-known address of the apparent owner or other person entitled to the property.
+
+(c) The last-known address, as shown on the records of the holder, or the apparent owner is in a state that does not provide by law for the escheat or custodial taking of the property or its escheat or unclaimed property law is not applicable to the property and the holder is a domiciliary or a government or political subdivision or agency of this state.
 
 (4) The last-known address, as shown on the records of the holder, of the apparent owner is in a foreign nation and the holder is a domiciliary or a government or political subdivision or agency of this state.
 
-(5) The transaction out of which the property arose occurred in this state, and: (a) There is no known address of the apparent owner or other person entitled to the property; (b) The last-known address of the apparent owner or other person entitled to the property is in a state that does not provide by law for the escheats or custodial taking of the property or its escheats or unclaimed property law is not applicable to the property; or (c) The holder is a domiciliary of a state that does not provide by law for the escheat or custodial taking of the property or its escheat or unclaimed property law is not applicable to the property. [1983 c.716 §28; 1993 c.694 §1] 
+(5) The transaction out of which the property arose occurred in this state, and:
+
+(a) There is no known address of the apparent owner or other person entitled to the property;
+
+(b) The last-known address of the apparent owner or other person entitled to the property is in a state that does not provide by law for the escheats or custodial taking of the property or its escheats or unclaimed property law is not applicable to the property; or
+
+(c) The holder is a domiciliary of a state that does not provide by law for the escheat or custodial taking of the property or its escheat or unclaimed property law is not applicable to the property. [1983 c.716 §28; 1993 c.694 §1]
 
 ## Provenance & change history
 

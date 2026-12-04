@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 81.257 — Courtesy notice. Chapter 81 (Tender and Receipts; Choice of Forum
 
 ## Full text
 
-81.257 Courtesy notice. Nothing in ORS 81.230 to 81.263 shall prevent a secured party from providing a courtesy notice to any person regarding the secured party’s security interests in farm products. The rights or obligations of the secured party or any other person shall not be affected by the failure of a secured party to give a courtesy notice or by the accuracy or completeness of the information given in such a notice. [Formerly 80.124] 
+81.257 Courtesy notice. Nothing in ORS 81.230 to 81.263 shall prevent a secured party from providing a courtesy notice to any person regarding the secured party’s security interests in farm products. The rights or obligations of the secured party or any other person shall not be affected by the failure of a secured party to give a courtesy notice or by the accuracy or completeness of the information given in such a notice. [Formerly 80.124]
 
 ## Provenance & change history
 

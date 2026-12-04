@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,7 @@ ORS 285C.045 — Short title. Chapter 285C (Chapter 285C), 2025 Edition.
 
 ## Full text
 
-285C.045 Short title. ORS 285C.050 to 285C.250 shall be known and may be cited as the Oregon Enterprise Zone Act. [Formerly 285C.260] 
+285C.045 Short title. ORS 285C.050 to 285C.250 shall be known and may be cited as the Oregon Enterprise Zone Act. [Formerly 285C.260]
 
 ## Provenance & change history
 

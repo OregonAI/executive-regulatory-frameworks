@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 84.049 — Creation and retention of electronic records by governmental agen
 
 ## Full text
 
-84.049 Creation and retention of electronic records by governmental agency; conversion of records into electronic records.
+84.049 Creation and retention of electronic records by governmental agency; conversion of records into electronic records. (1) A governmental agency of this state shall determine whether, and the extent to which, the governmental agency will create and retain electronic records or convert written records or records that exist in other forms into electronic records.
 
-(1) A governmental agency of this state shall determine whether, and the extent to which, the governmental agency will create and retain electronic records or convert written records or records that exist in other forms into electronic records.
-
-(2) A person with authority to create or retain custody of a record on behalf of a governmental agency may approve the conversion of the record into an electronic record in accordance with policies the governmental agency adopts. [2001 c.535 §17; 2011 c.39 §3] 
+(2) A person with authority to create or retain custody of a record on behalf of a governmental agency may approve the conversion of the record into an electronic record in accordance with policies the governmental agency adopts. [2001 c.535 §17; 2011 c.39 §3]
 
 ## Provenance & change history
 

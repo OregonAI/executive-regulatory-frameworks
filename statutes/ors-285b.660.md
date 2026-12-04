@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,11 @@ ORS 285B.660 — Oregon Business Development Department to develop policy for di
 
 (3) Determine the amount of moneys available for distribution to Oregon’s Economic Development Districts under ORS 285B.655.
 
-(4) Consult and coordinate with the district association on the distribution of moneys under ORS 285B.655. When consulting with the district association on the use of moneys, the department and the district association shall consider: (a) Which rural jurisdictions are most in need of the assistance provided under ORS 285B.651 to 285B.676; and (b) The geographical balance of the distributions and assistance.
+(4) Consult and coordinate with the district association on the distribution of moneys under ORS 285B.655. When consulting with the district association on the use of moneys, the department and the district association shall consider:
+
+(a) Which rural jurisdictions are most in need of the assistance provided under ORS 285B.651 to 285B.676; and
+
+(b) The geographical balance of the distributions and assistance.
 
 (5) Work with the district association to determine the number and location of the grant writers and rural capacity builders to be hired with the moneys distributed.
 
@@ -64,7 +68,9 @@ ORS 285B.660 — Oregon Business Development Department to develop policy for di
 
 (7) Oversee the rural grant services provided under ORS 285B.651 to 285B.676.
 
-(8) Periodically consult with the League of Oregon Cities, the Association of Oregon Counties, the Oregon School Boards Association and the Special Districts Association of Oregon on the implementation of ORS 285B.651 to 285B.676. [2021 c.614 §3] Note: See note under 285B.651. 
+(8) Periodically consult with the League of Oregon Cities, the Association of Oregon Counties, the Oregon School Boards Association and the Special Districts Association of Oregon on the implementation of ORS 285B.651 to 285B.676. [2021 c.614 §3]
+
+Note: See note under 285B.651.
 
 ## Provenance & change history
 

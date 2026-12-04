@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,19 @@ ORS 78.3010 — Delivery. Chapter 78 (Investment Securities), 2025 Edition.
 
 ## Full text
 
-78.3010 Delivery.
+78.3010 Delivery. (1) Delivery of a certificated security to a purchaser occurs when:
 
-(1) Delivery of a certificated security to a purchaser occurs when: (a) The purchaser acquires possession of the security certificate; (b) Another person, other than a securities intermediary, either acquires possession of the security certificate on behalf of the purchaser or, having previously acquired possession of the certificate, acknowledges that it holds for the purchaser; or (c) A securities intermediary acting on behalf of the purchaser acquires possession of the security certificate, only if the certificate is in registered form and is (i) registered in the name of the purchaser, (ii) payable to the order of the purchaser, or (iii) specially indorsed to the purchaser by an effective indorsement and has not been indorsed to the securities intermediary or in blank.
+(a) The purchaser acquires possession of the security certificate;
 
-(2) Delivery of an uncertificated security to a purchaser occurs when: (a) The issuer registers the purchaser as the registered owner, upon original issue or registration of transfer; or (b) Another person, other than a securities intermediary, either becomes the registered owner of the uncertificated security on behalf of the purchaser or, having previously become the registered owner, acknowledges that it holds for the purchaser. [1961 c.726 §78.3010; 1985 c.676 §78.3010; 1995 c.328 §27; 2001 c.445 §154] 
+(b) Another person, other than a securities intermediary, either acquires possession of the security certificate on behalf of the purchaser or, having previously acquired possession of the certificate, acknowledges that it holds for the purchaser; or
+
+(c) A securities intermediary acting on behalf of the purchaser acquires possession of the security certificate, only if the certificate is in registered form and is (i) registered in the name of the purchaser, (ii) payable to the order of the purchaser, or (iii) specially indorsed to the purchaser by an effective indorsement and has not been indorsed to the securities intermediary or in blank.
+
+(2) Delivery of an uncertificated security to a purchaser occurs when:
+
+(a) The issuer registers the purchaser as the registered owner, upon original issue or registration of transfer; or
+
+(b) Another person, other than a securities intermediary, either becomes the registered owner of the uncertificated security on behalf of the purchaser or, having previously become the registered owner, acknowledges that it holds for the purchaser. [1961 c.726 §78.3010; 1985 c.676 §78.3010; 1995 c.328 §27; 2001 c.445 §154]
 
 ## Provenance & change history
 

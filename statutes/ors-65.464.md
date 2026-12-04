@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,9 +50,13 @@ ORS 65.464 — Amendment by directors and members. Chapter 65 (Nonprofit Corpora
 
 65.464 Amendment by directors and members. Except as provided in ORS 65.241 and 65.244:
 
-(1) A corporation’s board of directors may amend or repeal the corporation’s bylaws unless: (a) The articles of incorporation or this chapter reserve the power to amend or repeal exclusively to the members, or to a party authorized under ORS 65.467, or both, in whole or in part; or (b) The members entitled to vote on bylaws, in amending or repealing a particular bylaw, provide expressly that the board of directors may not amend or repeal that bylaw.
+(1) A corporation’s board of directors may amend or repeal the corporation’s bylaws unless:
 
-(2) A corporation’s members entitled to vote on bylaws, subject to ORS 65.467, may amend or repeal the corporation’s bylaws even though the bylaws may also be amended or repealed by the corporation’s board of directors. [1989 c.1010 §116; 2019 c.174 §80] 
+(a) The articles of incorporation or this chapter reserve the power to amend or repeal exclusively to the members, or to a party authorized under ORS 65.467, or both, in whole or in part; or
+
+(b) The members entitled to vote on bylaws, in amending or repealing a particular bylaw, provide expressly that the board of directors may not amend or repeal that bylaw.
+
+(2) A corporation’s members entitled to vote on bylaws, subject to ORS 65.467, may amend or repeal the corporation’s bylaws even though the bylaws may also be amended or repealed by the corporation’s board of directors. [1989 c.1010 §116; 2019 c.174 §80]
 
 ## Provenance & change history
 

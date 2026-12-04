@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,7 +51,7 @@ ORS 419B.180 — Shelter facilities. Chapter 419B (Chapter 419B), 2025 Edition.
 
 ## Full text
 
-419B.180 Shelter facilities. The juvenile court of each county shall designate the place or places in which children are to be placed in shelter care when taken into protective custody. [1993 c.33 §68; 1993 c.546 §34; 2019 c.382 §14] 
+419B.180 Shelter facilities. The juvenile court of each county shall designate the place or places in which children are to be placed in shelter care when taken into protective custody. [1993 c.33 §68; 1993 c.546 §34; 2019 c.382 §14]
 
 ## Provenance & change history
 

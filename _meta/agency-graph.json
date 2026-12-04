@@ -871,7 +871,7 @@
   {
    "slug": "department-of-administrative-services",
    "name": "Oregon Department of Administrative Services",
-   "rules": 361,
+   "rules": 364,
    "parent": null,
    "group": "department-of-administrative-services",
    "group_name": "Oregon Department of Administrative Services",
@@ -1612,7 +1612,7 @@
   {
    "slug": "department-of-environmental-quality",
    "name": "Department of Environmental Quality",
-   "rules": 1809,
+   "rules": 1810,
    "parent": null,
    "group": "department-of-environmental-quality",
    "group_name": "Department of Environmental Quality",
@@ -1706,7 +1706,7 @@
   {
    "slug": "department-of-geology-and-mineral-industries",
    "name": "Department of Geology and Mineral Industries",
-   "rules": 221,
+   "rules": 224,
    "parent": null,
    "group": "department-of-geology-and-mineral-industries",
    "group_name": "Department of Geology and Mineral Industries",
@@ -1904,7 +1904,7 @@
   {
    "slug": "department-of-justice",
    "name": "Department of Justice",
-   "rules": 640,
+   "rules": 641,
    "parent": null,
    "group": "department-of-justice",
    "group_name": "Department of Justice",
@@ -1985,7 +1985,7 @@
   {
    "slug": "department-of-revenue",
    "name": "Department of Revenue",
-   "rules": 980,
+   "rules": 981,
    "parent": null,
    "group": "department-of-revenue",
    "group_name": "Department of Revenue",
@@ -2046,7 +2046,7 @@
   {
    "slug": "department-of-state-lands",
    "name": "Department of State Lands",
-   "rules": 511,
+   "rules": 535,
    "parent": null,
    "group": "department-of-state-lands",
    "group_name": "Department of State Lands",
@@ -2361,7 +2361,7 @@
   {
    "slug": "employment-department",
    "name": "Employment Department",
-   "rules": 275,
+   "rules": 288,
    "parent": null,
    "group": "employment-department",
    "group_name": "Employment Department",
@@ -2990,7 +2990,7 @@
   {
    "slug": "oregon-health-authority",
    "name": "Oregon Health Authority",
-   "rules": 82,
+   "rules": 83,
    "parent": null,
    "group": "oregon-health-authority",
    "group_name": "Oregon Health Authority",
@@ -3326,7 +3326,7 @@
   {
    "slug": "oregon-health-authority-public-health-division",
    "name": "Oregon Health Authority, Public Health Division",
-   "rules": 2395,
+   "rules": 2396,
    "parent": "oregon-health-authority",
    "group": "oregon-health-authority",
    "group_name": "Oregon Health Authority",
@@ -3397,7 +3397,7 @@
   {
    "slug": "oregon-housing-and-community-services-department",
    "name": "Housing and Community Services Department",
-   "rules": 683,
+   "rules": 687,
    "parent": null,
    "group": "oregon-housing-and-community-services-department",
    "group_name": "Housing and Community Services Department",
@@ -3453,7 +3453,7 @@
   {
    "slug": "oregon-medical-board",
    "name": "Oregon Medical Board",
-   "rules": 196,
+   "rules": 197,
    "parent": null,
    "group": "oregon-medical-board",
    "group_name": "Oregon Medical Board",
@@ -3984,7 +3984,7 @@
   {
    "slug": "teacher-standards-and-practices-commission",
    "name": "Teacher Standards and Practices Commission",
-   "rules": 248,
+   "rules": 251,
    "parent": null,
    "group": "teacher-standards-and-practices-commission",
    "group_name": "Teacher Standards and Practices Commission",

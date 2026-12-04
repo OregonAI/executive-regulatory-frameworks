@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 77.2030 — Liability for nonreceipt or misdescription. Chapter 77 (Warehous
 
 (1) The document conspicuously indicates that the issuer does not know whether all or part of the goods in fact were received or conform to the description, such as a case in which the description is in terms of marks or labels or kind, quantity or condition, or the receipt or description is qualified by “contents, condition and quality unknown,” “said to contain” or words of similar import, if the indication is true; or
 
-(2) The party or purchaser otherwise has notice of the nonreceipt or misdescription. [1961 c.726 §77.2030; 2009 c.181 §57] 
+(2) The party or purchaser otherwise has notice of the nonreceipt or misdescription. [1961 c.726 §77.2030; 2009 c.181 §57]
 
 ## Provenance & change history
 

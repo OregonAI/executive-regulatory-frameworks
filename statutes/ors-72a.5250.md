@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,11 @@ ORS 72A.5250 — Lessor’s right to possession of goods. Chapter 72A (Leases), 
 
 ## Full text
 
-72A.5250 Lessor’s right to possession of goods.
+72A.5250 Lessor’s right to possession of goods. (1) If a lessor discovers the lessee to be insolvent, the lessor may refuse to deliver the goods.
 
-(1) If a lessor discovers the lessee to be insolvent, the lessor may refuse to deliver the goods.
+(2) After a default by the lessee under the lease contract of the type described in ORS 72A.5230 (1) and (3)(a) or, if agreed, after other default by the lessee, the lessor has the right to take possession of the goods. If the lease contract so provides, the lessor may require the lessee to assemble the goods and make them available to the lessor at a place to be designated by the lessor which is reasonably convenient to both parties. Without removal, the lessor may render unusable any goods employed in trade or business and may dispose of goods on the lessee’s premises as provided in ORS 72A.5270.
 
-(2) After a default by the lessee under the lease contract of the type described in ORS 72A.5230
-
-(1) and (3)(a) or, if agreed, after other default by the lessee, the lessor has the right to take possession of the goods. If the lease contract so provides, the lessor may require the lessee to assemble the goods and make them available to the lessor at a place to be designated by the lessor which is reasonably convenient to both parties. Without removal, the lessor may render unusable any goods employed in trade or business and may dispose of goods on the lessee’s premises as provided in ORS 72A.5270.
-
-(3) The lessor may proceed under subsection
-
-(2) of this section without judicial process if it can be done without breach of the peace or the lessor may proceed by action. [1989 c.676 §72; 1993 c.646 §16] 
+(3) The lessor may proceed under subsection (2) of this section without judicial process if it can be done without breach of the peace or the lessor may proceed by action. [1989 c.676 §72; 1993 c.646 §16]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,11 @@ ORS 329A.400 — Duties of Oregon Health Authority; inspection. Chapter 329A (Ch
 
 ## Full text
 
-329A.400 Duties of Oregon Health Authority; inspection.
-
-(1) An authorized representative of the Oregon Health Authority may inspect the premises of a child care facility certified under ORS 329A.280 to determine whether the facility is in conformity with applicable laws and regulations relating to health and sanitation.
+329A.400 Duties of Oregon Health Authority; inspection. (1) An authorized representative of the Oregon Health Authority may inspect the premises of a child care facility certified under ORS 329A.280 to determine whether the facility is in conformity with applicable laws and regulations relating to health and sanitation.
 
 (2) An authorized representative of the authority shall inspect any child care facility when requested to do so by the Department of Early Learning and Care in accordance with arrangements under ORS 329A.420 and shall submit written findings to the department. The department shall not issue or renew any certification for any child care facility for which an inspection by the authority has been requested unless an authorized representative of the authority submits a written finding that the facility is in compliance with applicable laws and regulations relating to health and sanitation.
 
-(3) An environmental health specialist’s inspection may be performed by a private consultant so long as the consultant is registered under ORS chapter 700. [Formerly 657A.400; 2023 c.554 §31] 
+(3) An environmental health specialist’s inspection may be performed by a private consultant so long as the consultant is registered under ORS chapter 700. [Formerly 657A.400; 2023 c.554 §31]
 
 ## Provenance & change history
 

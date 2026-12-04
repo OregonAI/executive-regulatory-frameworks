@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 15.300 — Definitions for ORS 15.300 to 15.380. Chapter 15 (Choice of Laws)
 
 (1) “Law” means any rule of general legal applicability adopted by a state, whether that rule is domestic or foreign and whether derived from international law, a constitution, statute, other publicly adopted measure or published judicial precedent. Except for references to the law of Oregon, “law” does not include rules governing choice of law.
 
-(2) “State” means the United States, any state of the United States, any territory, possession or other jurisdiction of the United States, any Indian tribe, other Native American group or Native Hawaiian group that is recognized by federal law or formally acknowledged by a state of the United States, and any foreign country, including any territorial subdivision or other entity with its own system of laws. [Formerly 81.100] 
+(2) “State” means the United States, any state of the United States, any territory, possession or other jurisdiction of the United States, any Indian tribe, other Native American group or Native Hawaiian group that is recognized by federal law or formally acknowledged by a state of the United States, and any foreign country, including any territorial subdivision or other entity with its own system of laws. [Formerly 81.100]
 
 ## Provenance & change history
 

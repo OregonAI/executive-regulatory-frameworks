@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -62,7 +62,7 @@ ORS 60.434 — Amendment by board of directors. Chapter 60 (Private Corporations
 
 (6) In the case of a corporation registered as an open-end investment company under the Investment Company Act of 1940, as amended, increase or decrease the number of shares the corporation is authorized to issue; or
 
-(7) Make any other change expressly permitted by this chapter to be made without shareholder action. [1987 c.52 §104; 1989 c.1040 §23; 1991 c.883 §8; 1997 c.249 §25] 
+(7) Make any other change expressly permitted by this chapter to be made without shareholder action. [1987 c.52 §104; 1989 c.1040 §23; 1991 c.883 §8; 1997 c.249 §25]
 
 ## Provenance & change history
 

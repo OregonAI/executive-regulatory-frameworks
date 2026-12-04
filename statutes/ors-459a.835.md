@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,29 @@ ORS 459A.835 — Approval for amendment or update to plan for architectural pain
 
 ## Full text
 
-459A.835 Approval for amendment or update to plan for architectural paint stewardship program.
+459A.835 Approval for amendment or update to plan for architectural paint stewardship program. (1) A stewardship organization must submit to the Director of the Department of Environmental Quality for approval an amendment to a plan or updated plan that has been approved by the director under ORS 459A.832 if, at any time:
 
-(1) A stewardship organization must submit to the Director of the Department of Environmental Quality for approval an amendment to a plan or updated plan that has been approved by the director under ORS 459A.832 if, at any time: (a) The stewardship organization makes a change to the architectural paint stewardship assessment that was approved by the director as part of the plan; (b) The stewardship organization makes a change to the types of post-consumer architectural paint that will be collected by the stewardship organization under the plan; (c) The stewardship organization makes a change to the goals that were approved by the director as part of the plan; or (d) The director requests an amendment to the plan in order to address a specific finding by the director that: (A) The administrative costs to the stewardship organization for the architectural paint stewardship program equaled 20 percent or more of the organization’s total annual budget for the program during the prior calendar year; (B) The cost per gallon of the program during the prior calendar year was 10 or more percent higher than the preceding calendar year; (C) The unallocated reserve funds held by the stewardship organization for the program during the prior calendar year equaled 35 percent or more of the total annual budget for the program during the year; (D) The total volume, in gallons, of post-consumer architectural paint collected as part of the program during the prior calendar year was 10 or more percent lower than the preceding calendar year; or (E) The recycling rate for the program during the prior calendar year was 10 or more percent lower than the preceding calendar year.
+(a) The stewardship organization makes a change to the architectural paint stewardship assessment that was approved by the director as part of the plan;
 
-(2) A stewardship organization must submit an amendment under subsection
+(b) The stewardship organization makes a change to the types of post-consumer architectural paint that will be collected by the stewardship organization under the plan;
 
-(1) of this section within 120 days after the date of the change by the stewardship organization or the date of the request by the director. [2013 c.677 §5] Note: See note under 459A.820. 
+(c) The stewardship organization makes a change to the goals that were approved by the director as part of the plan; or
+
+(d) The director requests an amendment to the plan in order to address a specific finding by the director that:
+
+(A) The administrative costs to the stewardship organization for the architectural paint stewardship program equaled 20 percent or more of the organization’s total annual budget for the program during the prior calendar year;
+
+(B) The cost per gallon of the program during the prior calendar year was 10 or more percent higher than the preceding calendar year;
+
+(C) The unallocated reserve funds held by the stewardship organization for the program during the prior calendar year equaled 35 percent or more of the total annual budget for the program during the year;
+
+(D) The total volume, in gallons, of post-consumer architectural paint collected as part of the program during the prior calendar year was 10 or more percent lower than the preceding calendar year; or
+
+(E) The recycling rate for the program during the prior calendar year was 10 or more percent lower than the preceding calendar year.
+
+(2) A stewardship organization must submit an amendment under subsection (1) of this section within 120 days after the date of the change by the stewardship organization or the date of the request by the director. [2013 c.677 §5]
+
+Note: See note under 459A.820.
 
 ## Provenance & change history
 

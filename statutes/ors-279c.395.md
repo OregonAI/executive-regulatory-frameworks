@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -74,7 +74,9 @@ ORS 279C.395 — Rejection of bids. Chapter 279C (Public Contracting - Public Im
 
 ## Full text
 
-279C.395 Rejection of bids. A contracting agency may reject any bid not in compliance with all prescribed public bidding procedures and requirements, and may, for good cause, reject all bids upon a finding of the contracting agency it is in the public interest to do so. In any case where competitive bids are required and all bids are rejected, and the proposed project is not abandoned, new bids may be called for as in the first instance. [2003 c.794 §121] (Competitive Proposals) 
+279C.395 Rejection of bids. A contracting agency may reject any bid not in compliance with all prescribed public bidding procedures and requirements, and may, for good cause, reject all bids upon a finding of the contracting agency it is in the public interest to do so. In any case where competitive bids are required and all bids are rejected, and the proposed project is not abandoned, new bids may be called for as in the first instance. [2003 c.794 §121]
+
+(Competitive Proposals)
 
 ## Provenance & change history
 

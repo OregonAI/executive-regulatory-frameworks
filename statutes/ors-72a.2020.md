@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 72A.2020 — Final expression; parol or extrinsic evidence. Chapter 72A (Lea
 
 (1) By course of dealing or usage of trade or by course of performance; and
 
-(2) By evidence of consistent additional terms unless the court finds the record to have been intended also as a complete and exclusive statement of the terms of the agreement. [1989 c.676 §11; 2025 c.33 §18] 
+(2) By evidence of consistent additional terms unless the court finds the record to have been intended also as a complete and exclusive statement of the terms of the agreement. [1989 c.676 §11; 2025 c.33 §18]
 
 ## Provenance & change history
 

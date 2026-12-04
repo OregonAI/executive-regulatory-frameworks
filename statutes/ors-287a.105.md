@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 287A.105 — Limitation on bonded indebtedness of county. Chapter 287A (Chap
 
 ## Full text
 
-287A.105 Limitation on bonded indebtedness of county.
+287A.105 Limitation on bonded indebtedness of county. (1) A county may incur bonded indebtedness within the meaning of section 10, Article XI of the Oregon Constitution, by issuing revenue bonds when a county is expressly authorized to issue revenue bonds by a law other than this section. The amount of revenue bonds permitted by this section may not exceed the lesser of:
 
-(1) A county may incur bonded indebtedness within the meaning of section 10, Article XI of the Oregon Constitution, by issuing revenue bonds when a county is expressly authorized to issue revenue bonds by a law other than this section. The amount of revenue bonds permitted by this section may not exceed the lesser of: (a) One percent of the real market value of all taxable property in the county, calculated as provided in ORS 308.207; or (b) A limitation on bonded indebtedness in the county charter.
+(a) One percent of the real market value of all taxable property in the county, calculated as provided in ORS 308.207; or
 
-(2) The limitation on bonded indebtedness in subsection
+(b) A limitation on bonded indebtedness in the county charter.
 
-(1) of this section does not apply to revenue bonds issued to finance pension liabilities under ORS 238.692 to 238.698 or any other law in effect prior to enactment of ORS 238.692 to 238.698. [2007 c.783 §45] 
+(2) The limitation on bonded indebtedness in subsection (1) of this section does not apply to revenue bonds issued to finance pension liabilities under ORS 238.692 to 238.698 or any other law in effect prior to enactment of ORS 238.692 to 238.698. [2007 c.783 §45]
 
 ## Provenance & change history
 

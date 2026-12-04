@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 86.610 — Power of financial institutions, fiduciaries and others to make l
 
 ## Full text
 
-86.610 Power of financial institutions, fiduciaries and others to make loans secured by property insured by Federal Housing Administration. Financial institutions as defined in ORS 706.008, trustees, guardians, conservators, executors, administrators, other fiduciaries and all other persons, associations and corporations, subject to the laws of this state, may make such loans, secured by real property or leasehold, as the Federal Housing Administration insures or makes a commitment to insure, and may obtain such insurance. [Amended by 1967 c.359 §678; 1973 c.823 §93; 1997 c.631 §386; 2019 c.13 §21] 
+86.610 Power of financial institutions, fiduciaries and others to make loans secured by property insured by Federal Housing Administration. Financial institutions as defined in ORS 706.008, trustees, guardians, conservators, executors, administrators, other fiduciaries and all other persons, associations and corporations, subject to the laws of this state, may make such loans, secured by real property or leasehold, as the Federal Housing Administration insures or makes a commitment to insure, and may obtain such insurance. [Amended by 1967 c.359 §678; 1973 c.823 §93; 1997 c.631 §386; 2019 c.13 §21]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 63.625 — Distribution of assets upon dissolution. Chapter 63 (Limited Liab
 
 (2) Except as provided in the articles of organization or any operating agreement, to members and former members of the limited liability company in satisfaction of the limited liability company’s obligations for distributions due and owing under ORS 63.200 or 63.249; and
 
-(3) Except as provided in the articles of organization or any operating agreement, to members of the limited liability company first for the return of their previously unreturned contributions and thereafter in the proportions in which the members share in profits. [1993 c.173 §59; 1997 c.646 §11] 
+(3) Except as provided in the articles of organization or any operating agreement, to members of the limited liability company first for the return of their previously unreturned contributions and thereafter in the proportions in which the members share in profits. [1993 c.173 §59; 1997 c.646 §11]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 285B.548 — Amount of infrastructure lottery bonds. Chapter 285B (Chapter 2
 
 ## Full text
 
-285B.548 Amount of infrastructure lottery bonds. Infrastructure lottery bonds may not be issued in excess of the amounts permitted by ORS 286A.035. [1997 c.800 §22; 2007 c.783 §106] Note: See note under 285B.530. 
+285B.548 Amount of infrastructure lottery bonds. Infrastructure lottery bonds may not be issued in excess of the amounts permitted by ORS 286A.035. [1997 c.800 §22; 2007 c.783 §106]
+
+Note: See note under 285B.530.
 
 ## Provenance & change history
 

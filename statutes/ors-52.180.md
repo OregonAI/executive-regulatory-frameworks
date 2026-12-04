@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 52.180 — Form of undertaking; qualifications and justification of sureties
 
 ## Full text
 
-52.180 Form of undertaking; qualifications and justification of sureties; deposit in lieu of undertaking.
+52.180 Form of undertaking; qualifications and justification of sureties; deposit in lieu of undertaking. (1) The undertaking may be substantially in the following form: ______________________________________________________________________________
 
-(1) The undertaking may be substantially in the following form: ______________________________________________________________________________ “I, A B,” or “We, A B and C D, undertake to pay E F, the defendant in this action, all disbursements that may be adjudged to E F in this action.” ______________________________________________________________________________
+“I, A B,” or “We, A B and C D, undertake to pay E F, the defendant in this action, all disbursements that may be adjudged to E F in this action.” ______________________________________________________________________________
 
-(2) The sureties must possess the qualifications of bail upon arrest, and, if required by the defendant, must justify in a sum not less than $50. A deposit with the justice of such sum as the justice may deem sufficient shall be equivalent to giving the required undertaking. If the undertaking or deposit in lieu thereof is not given or made by the time the action is at issue and ready for trial on a question of fact, the justice must dismiss the action as for want of prosecution. [Amended by 1995 c.79 §14] (Attachment) 
+(2) The sureties must possess the qualifications of bail upon arrest, and, if required by the defendant, must justify in a sum not less than $50. A deposit with the justice of such sum as the justice may deem sufficient shall be equivalent to giving the required undertaking. If the undertaking or deposit in lieu thereof is not given or made by the time the action is at issue and ready for trial on a question of fact, the justice must dismiss the action as for want of prosecution. [Amended by 1995 c.79 §14]
+
+(Attachment)
 
 ## Provenance & change history
 

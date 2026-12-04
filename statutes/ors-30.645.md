@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,15 @@ ORS 30.645 — Waiver or deferral of fees after three dismissals of action. Chap
 
 ## Full text
 
-30.645 Waiver or deferral of fees after three dismissals of action.
+30.645 Waiver or deferral of fees after three dismissals of action. (1) Except as provided in subsection (2) of this section, the court may not waive or defer the fees or court costs under ORS 30.643 for an adult in custody if the adult in custody has, on three or more prior occasions while incarcerated or detained in any correctional facility, filed an action against a public body in a court of this state that was dismissed on the grounds that the action:
 
-(1) Except as provided in subsection
+(a) Was frivolous or malicious;
 
-(2) of this section, the court may not waive or defer the fees or court costs under ORS 30.643 for an adult in custody if the adult in custody has, on three or more prior occasions while incarcerated or detained in any correctional facility, filed an action against a public body in a court of this state that was dismissed on the grounds that the action: (a) Was frivolous or malicious; (b) Failed to state a claim upon which relief could be granted; or (c) Sought monetary relief from a defendant who is immune from a claim for monetary relief.
+(b) Failed to state a claim upon which relief could be granted; or
 
-(2) The court may waive or defer fees or court costs of an adult in custody who would not otherwise be eligible for waiver or deferral under subsection
+(c) Sought monetary relief from a defendant who is immune from a claim for monetary relief.
 
-(1) of this section if the adult in custody establishes in the application for waiver or deferral that the adult in custody is in imminent danger of serious physical injury and the action against a public body is needed to seek relief from that danger. [1999 c.657 §3; 2007 c.493 §12; 2019 c.213 §6] 
+(2) The court may waive or defer fees or court costs of an adult in custody who would not otherwise be eligible for waiver or deferral under subsection (1) of this section if the adult in custody establishes in the application for waiver or deferral that the adult in custody is in imminent danger of serious physical injury and the action against a public body is needed to seek relief from that danger. [1999 c.657 §3; 2007 c.493 §12; 2019 c.213 §6]
 
 ## Provenance & change history
 

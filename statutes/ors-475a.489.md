@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 475A.489 — Whistleblower protection for employees. Chapter 475A (Chapter 4
 
 ## Full text
 
-475A.489 Whistleblower protection for employees.
+475A.489 Whistleblower protection for employees. (1) It is an unlawful employment practice for a licensee to discharge, demote, suspend or in any manner discriminate or retaliate against an employee of the licensee with regard to promotion, compensation or other terms, conditions or privileges of employment on the basis that the employee has in good faith reported information to the Oregon Health Authority that the employee believes is evidence of a violation of ORS 475A.210 to 475A.722 or a rule adopted under ORS 475A.210 to 475A.722.
 
-(1) It is an unlawful employment practice for a licensee to discharge, demote, suspend or in any manner discriminate or retaliate against an employee of the licensee with regard to promotion, compensation or other terms, conditions or privileges of employment on the basis that the employee has in good faith reported information to the Oregon Health Authority that the employee believes is evidence of a violation of ORS 475A.210 to 475A.722 or a rule adopted under ORS 475A.210 to 475A.722.
+(2) This section is subject to enforcement under ORS chapter 659A. [2021 c.1 §68]
 
-(2) This section is subject to enforcement under ORS chapter 659A. [2021 c.1 §68] (Psilocybin Control and Regulation Fund) 
+(Psilocybin Control and Regulation Fund)
 
 ## Provenance & change history
 

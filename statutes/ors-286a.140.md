@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 286A.140 — State taxation of bond interest. Chapter 286A (Chapter 286A), 2
 
 ## Full text
 
-286A.140 State taxation of bond interest. Except as provided in ORS 289.250, interest on all bonds of the State of Oregon is exempt from personal income tax under ORS chapter 316. [2007 c.783 §22; 2015 c.548 §4] 
+286A.140 State taxation of bond interest. Except as provided in ORS 289.250, interest on all bonds of the State of Oregon is exempt from personal income tax under ORS chapter 316. [2007 c.783 §22; 2015 c.548 §4]
 
 ## Provenance & change history
 

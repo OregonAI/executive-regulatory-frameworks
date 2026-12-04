@@ -3,7 +3,7 @@ schema_version: 1
 corpus: "executive-regulatory-frameworks"
 jurisdiction: "oregon"
 id: ors-82.025
-title: "Exemptions from application of ORS 82.010 (3) and (4) and"
+title: "Exemptions from application of ORS 82.010 (3) and (4) and 82.020"
 doc_type: statute
 citation: "ORS 82.025"
 authority_level: statute
@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -40,23 +40,15 @@ tags: ["ors", "chapter-82"]
 > published copy of the Oregon Revised Statutes. Verify against the official source:
 > <https://www.oregonlegislature.gov/bills_laws/ors/ors082.html> (retrieved 2026-07-26, 2025 Edition).
 
-# Exemptions from application of ORS 82.010 (3) and (4) and (ORS 82.025)
+# Exemptions from application of ORS 82.010 (3) and (4) and 82.020 (ORS 82.025)
 
 ## At a glance
 
-ORS 82.025 — Exemptions from application of ORS 82.010 (3) and (4) and. Chapter 82 (Interest; Repayment Restrictions), 2025 Edition.
+ORS 82.025 — Exemptions from application of ORS 82.010 (3) and (4) and 82.020. Chapter 82 (Interest; Repayment Restrictions), 2025 Edition.
 
 ## Full text
 
-82.025 Exemptions from application of ORS 82.010
-
-(3) and
-
-(4) and 82.020. ORS 82.010
-
-(3) and
-
-(4) and 82.020 do not apply to:
+82.025 Exemptions from application of ORS 82.010 (3) and (4) and 82.020. ORS 82.010 (3) and (4) and 82.020 do not apply to:
 
 (1) Any financial institution or trust company, as those terms are defined in ORS 706.008, any consumer finance licensee under ORS chapter 725 or any pawnbroker licensed under ORS chapter 726.
 
@@ -72,7 +64,7 @@ ORS 82.025 — Exemptions from application of ORS 82.010 (3) and (4) and. Chapte
 
 (7) Any bona fide sale or resale of securities or commercial paper.
 
-(8) Any interest charge by broker-dealers registered under the Securities Exchange Act of 1934 for carrying a debit balance in an account for a customer if the debit balance is payable on demand and secured by stocks or bonds. [1987 c.215 §21; 1991 c.67 §13; 1997 c.631 §382; 2007 c.71 §17] 
+(8) Any interest charge by broker-dealers registered under the Securities Exchange Act of 1934 for carrying a debit balance in an account for a customer if the debit balance is payable on demand and secured by stocks or bonds. [1987 c.215 §21; 1991 c.67 §13; 1997 c.631 §382; 2007 c.71 §17]
 
 ## Provenance & change history
 

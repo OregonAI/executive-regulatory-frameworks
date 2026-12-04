@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 60.164 — Shares without certificates. Chapter 60 (Private Corporations), 2
 
 ## Full text
 
-60.164 Shares without certificates.
+60.164 Shares without certificates. (1) Unless the articles of incorporation or bylaws provide otherwise, the board of directors of a corporation may authorize the issue of some or all of the shares of any or all of its classes or series without certificates. The authorization does not affect shares already represented by certificates until they are surrendered to the corporation.
 
-(1) Unless the articles of incorporation or bylaws provide otherwise, the board of directors of a corporation may authorize the issue of some or all of the shares of any or all of its classes or series without certificates. The authorization does not affect shares already represented by certificates until they are surrendered to the corporation.
-
-(2) Within a reasonable time after the issue or transfer of shares without certificates, the corporation shall send the shareholder a written statement of the information required on certificates by ORS 60.161
-
-(2) and (3), and if applicable, ORS 60.167. [1987 c.52 §43] 
+(2) Within a reasonable time after the issue or transfer of shares without certificates, the corporation shall send the shareholder a written statement of the information required on certificates by ORS 60.161 (2) and (3), and if applicable, ORS 60.167. [1987 c.52 §43]
 
 ## Provenance & change history
 

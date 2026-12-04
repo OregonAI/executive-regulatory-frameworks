@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 468B.169 — Requests for funding, advice or assistance for ground water pro
 
 ## Full text
 
-468B.169 Requests for funding, advice or assistance for ground water projects.
+468B.169 Requests for funding, advice or assistance for ground water projects. (1) Any person, state agency, political subdivision of this state or ground water management committee organized under ORS 468B.179 or 468B.182 may submit to the Department of Environmental Quality a request for funding, advice or assistance for a research or development project related to ground water quality as it relates to Oregon’s ground water resource.
 
-(1) Any person, state agency, political subdivision of this state or ground water management committee organized under ORS 468B.179 or 468B.182 may submit to the Department of Environmental Quality a request for funding, advice or assistance for a research or development project related to ground water quality as it relates to Oregon’s ground water resource.
+(2) The request under subsection (1) of this section shall be filed in the manner, be in the form and contain the information required by the department.
 
-(2) The request under subsection
+(3) The department shall approve only those requests that meet the criteria established by the department under ORS 468B.171. [Formerly 536.129; 2025 c.605 §25]
 
-(1) of this section shall be filed in the manner, be in the form and contain the information required by the department.
-
-(3) The department shall approve only those requests that meet the criteria established by the department under ORS 468B.171. [Formerly 536.129; 2025 c.605 §25] Note: See note under 468B.150. 
+Note: See note under 468B.150.
 
 ## Provenance & change history
 

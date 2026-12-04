@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 431A.353 — Definitions. Chapter 431A (Chapter 431A), 2025 Edition.
 
 (4) “Lead-based paint activities” has the meaning given that term in 40 C.F.R. 745.223 and as further defined pursuant to the authorities described in ORS 431A.350.
 
-(5) “Renovation” has the meaning given that term in 40 C.F.R. 745.83 and as further defined pursuant to the authorities described in ORS 431A.350. [Formerly 431.918] 
+(5) “Renovation” has the meaning given that term in 40 C.F.R. 745.83 and as further defined pursuant to the authorities described in ORS 431A.350. [Formerly 431.918]
 
 ## Provenance & change history
 

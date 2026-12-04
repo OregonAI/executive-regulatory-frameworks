@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 63.441 — Amendment by managers. Chapter 63 (Limited Liability Companies), 
 
 (4) Change the limited liability company’s name by substituting “limited liability company” for the abbreviation “L.L.C.” or “LLC,” substituting the abbreviation “L.L.C.” for “limited liability company” or “LLC,” or substituting the abbreviation “LLC” for “limited liability company” or “L.L.C.”; or
 
-(5) Make any other changes expressly permitted by this chapter to be made without member action. [1993 c.173 §73; 1995 c.93 §16; 1999 c.86 §14] 
+(5) Make any other changes expressly permitted by this chapter to be made without member action. [1993 c.173 §73; 1995 c.93 §16; 1999 c.86 §14]
 
 ## Provenance & change history
 

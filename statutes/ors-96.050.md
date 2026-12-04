@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 96.050 — Gate in partition fence. Chapter 96 (Line and Partition Fences), 
 
 ## Full text
 
-96.050 Gate in partition fence. In all cases where a partition fence exists between the land of two or more persons and a gate is established for passage through their lands, any other person may pass through the gate free, doing no unnecessary damage, and if any such person leaves any such gate open or does other damage to the premises, the person is liable to the aggrieved party in double damages. 
+96.050 Gate in partition fence. In all cases where a partition fence exists between the land of two or more persons and a gate is established for passage through their lands, any other person may pass through the gate free, doing no unnecessary damage, and if any such person leaves any such gate open or does other damage to the premises, the person is liable to the aggrieved party in double damages.
 
 ## Provenance & change history
 

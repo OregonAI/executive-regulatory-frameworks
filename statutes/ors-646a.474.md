@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 646A.474 — Applicability of other laws; waiver. Chapter 646A (Chapter 646A
 
 ## Full text
 
-646A.474 Applicability of other laws; waiver. ORS 646A.460 to 646A.476 shall not be construed as limiting rights or remedies available to a consumer under any other law. Any waiver by a consumer of rights provided by ORS 646A.460 to 646A.476 is void. [Formerly 646.496] 
+646A.474 Applicability of other laws; waiver. ORS 646A.460 to 646A.476 shall not be construed as limiting rights or remedies available to a consumer under any other law. Any waiver by a consumer of rights provided by ORS 646A.460 to 646A.476 is void. [Formerly 646.496]
 
 ## Provenance & change history
 

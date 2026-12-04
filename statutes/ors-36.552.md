@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 36.552 — Effect of conciliation on jurisdiction of courts. Chapter 36 (Med
 
 ## Full text
 
-36.552 Effect of conciliation on jurisdiction of courts. Neither the request for conciliation, the consent to participate in the conciliation proceeding, the participation in such proceedings, nor the entering into a conciliation agreement or settlement, shall be deemed as consent to the jurisdiction of any court in this state in the event conciliation fails. [1991 c.405 §53] 
+36.552 Effect of conciliation on jurisdiction of courts. Neither the request for conciliation, the consent to participate in the conciliation proceeding, the participation in such proceedings, nor the entering into a conciliation agreement or settlement, shall be deemed as consent to the jurisdiction of any court in this state in the event conciliation fails. [1991 c.405 §53]
 
 ## Provenance & change history
 

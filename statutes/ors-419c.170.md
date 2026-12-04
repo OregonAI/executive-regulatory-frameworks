@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419C.170 — Time limitations on shelter care. Chapter 419C (Chapter 419C), 
 
 ## Full text
 
-419C.170 Time limitations on shelter care. No youth shall be held in shelter care more than 36 hours, excluding Saturdays, Sundays and judicial holidays, except on order of the court made pursuant to a hearing under ORS 419C.145, 419C.150, 419C.153 and 419C.156. [1993 c.33 §178; 1995 c.422 §73h] 
+419C.170 Time limitations on shelter care. No youth shall be held in shelter care more than 36 hours, excluding Saturdays, Sundays and judicial holidays, except on order of the court made pursuant to a hearing under ORS 419C.145, 419C.150, 419C.153 and 419C.156. [1993 c.33 §178; 1995 c.422 §73h]
 
 ## Provenance & change history
 

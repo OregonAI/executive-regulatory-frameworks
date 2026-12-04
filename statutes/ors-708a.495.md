@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.495 — P.O.D. account; payment to any original party; payment to other
 
 ## Full text
 
-708A.495 P.O.D. account; payment to any original party; payment to others. An insured institution may pay any P.O.D. account, on request, to any original party to the account. The insured institution may pay, on request, the P.O.D. payee or the personal representative or heirs of a deceased P.O.D. payee upon presentation to the insured institution of proof of death showing that the P.O.D. payee survived all persons named as original parties. The insured institution may pay the personal representative or heirs of a deceased original party if proof of death is presented to the insured institution showing that the decedent survived all other persons named on the account either as an original party or as P.O.D. payee. [1997 c.631 §180; 2015 c.244 §61] 
+708A.495 P.O.D. account; payment to any original party; payment to others. An insured institution may pay any P.O.D. account, on request, to any original party to the account. The insured institution may pay, on request, the P.O.D. payee or the personal representative or heirs of a deceased P.O.D. payee upon presentation to the insured institution of proof of death showing that the P.O.D. payee survived all persons named as original parties. The insured institution may pay the personal representative or heirs of a deceased original party if proof of death is presented to the insured institution showing that the decedent survived all other persons named on the account either as an original party or as P.O.D. payee. [1997 c.631 §180; 2015 c.244 §61]
 
 ## Provenance & change history
 

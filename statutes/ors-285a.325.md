@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 285A.325 — Foreign trade zones; operators of zones. Chapter 285A (Chapter 
 
 ## Full text
 
-285A.325 Foreign trade zones; operators of zones.
+285A.325 Foreign trade zones; operators of zones. (1) Any port organized under the laws of this state, any municipal corporation in this state or any dock commission of any city of this state may apply to the United States for permission and may establish, operate and maintain foreign trade zones within or without their boundaries.
 
-(1) Any port organized under the laws of this state, any municipal corporation in this state or any dock commission of any city of this state may apply to the United States for permission and may establish, operate and maintain foreign trade zones within or without their boundaries.
+(2) A private for-profit corporation may also establish, operate and maintain a foreign trade zone in this state when the corporation is:
 
-(2) A private for-profit corporation may also establish, operate and maintain a foreign trade zone in this state when the corporation is: (a) Incorporated and organized under the laws of this state for the purpose of establishing, operating and maintaining a foreign trade zone; and (b) Authorized to establish, operate and maintain a foreign trade zone under a special Act of the Legislative Assembly that specifically names and grants such authority to the corporation. [Formerly 307.850] Note: 285A.325 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 285A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(a) Incorporated and organized under the laws of this state for the purpose of establishing, operating and maintaining a foreign trade zone; and
+
+(b) Authorized to establish, operate and maintain a foreign trade zone under a special Act of the Legislative Assembly that specifically names and grants such authority to the corporation. [Formerly 307.850]
+
+Note: 285A.325 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 285A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

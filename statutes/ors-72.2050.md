@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 72.2050 — Firm offers. Chapter 72 (Sales), 2025 Edition.
 
 ## Full text
 
-72.2050 Firm offers. An offer by a merchant to buy or sell goods in a signed record that by its terms gives assurance that it will be held open is not revocable, for lack of consideration, during the time stated or if no time is stated for a reasonable time, but in no event may such period of irrevocability exceed three months. Any such term of assurance on a form supplied by the offeree must be separately signed by the offeror. [1961 c.726 §72.2050; 2025 c.33 §12] 
+72.2050 Firm offers. An offer by a merchant to buy or sell goods in a signed record that by its terms gives assurance that it will be held open is not revocable, for lack of consideration, during the time stated or if no time is stated for a reasonable time, but in no event may such period of irrevocability exceed three months. Any such term of assurance on a form supplied by the offeree must be separately signed by the offeror. [1961 c.726 §72.2050; 2025 c.33 §12]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 94.695 — Authority to delegate association powers to master association. C
 
 ## Full text
 
-94.695 Authority to delegate association powers to master association. A declaration for a planned community may delegate any of the powers of the homeowners association under ORS 94.630 to a master association or provide that the master association may exercise any such power. [1981 c.782 §62] 
+94.695 Authority to delegate association powers to master association. A declaration for a planned community may delegate any of the powers of the homeowners association under ORS 94.630 to a master association or provide that the master association may exercise any such power. [1981 c.782 §62]
 
 ## Provenance & change history
 

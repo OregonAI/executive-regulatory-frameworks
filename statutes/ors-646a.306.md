@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,19 @@ ORS 646A.306 — Repurchase of inventory by supplier; effect of new retailer agr
 
 ## Full text
 
-646A.306 Repurchase of inventory by supplier; effect of new retailer agreement.
+646A.306 Repurchase of inventory by supplier; effect of new retailer agreement. (1) A supplier shall repurchase the inventory of a retailer, as if the supplier had terminated the retailer agreement, as follows:
 
-(1) A supplier shall repurchase the inventory of a retailer, as if the supplier had terminated the retailer agreement, as follows: (a) Upon the death of a retailer whose business is owned as a tenancy by the entirety, at the option of the spouse or the heir or heirs of the retailer. (b) Upon the death of a stockholder of a corporation operating as a retailer, at the option of the heir or heirs of the stockholder and upon the consent of the board of directors.
+(a) Upon the death of a retailer whose business is owned as a tenancy by the entirety, at the option of the spouse or the heir or heirs of the retailer.
+
+(b) Upon the death of a stockholder of a corporation operating as a retailer, at the option of the heir or heirs of the stockholder and upon the consent of the board of directors.
 
 (2) The surviving spouse or the heir or heirs may exercise the option under this section not later than one year from the date of the death of the retailer or the stockholder.
 
-(3) Nothing in ORS 646A.300 to 646A.322 requires the repurchase of inventory by the supplier: (a) If the supplier and the corporation acting as a retailer enter into a new retailer agreement to operate the retail dealership. (b) If the supplier and the surviving spouse or the heir or heirs of the retailer enter into a new retailer agreement to operate the retail dealership. [Formerly 646.435] 
+(3) Nothing in ORS 646A.300 to 646A.322 requires the repurchase of inventory by the supplier:
+
+(a) If the supplier and the corporation acting as a retailer enter into a new retailer agreement to operate the retail dealership.
+
+(b) If the supplier and the surviving spouse or the heir or heirs of the retailer enter into a new retailer agreement to operate the retail dealership. [Formerly 646.435]
 
 ## Provenance & change history
 

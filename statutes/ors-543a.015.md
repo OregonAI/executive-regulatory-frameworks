@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 543A.015 — Purpose. Chapter 543A (Chapter 543A), 2025 Edition.
 
 ## Full text
 
-543A.015 Purpose. It is the purpose of this chapter and ORS 468.065, 468B.040, 468B.045, 468B.046, 536.015, 536.050, 543.012 and 543.710 to establish a process for developing a coordinated state position to be reflected in governmental proceedings related to the reauthorization of existing hydroelectric facilities. The coordinated state position shall be reflected in state decisions, including but not limited to decisions relating to the allocation of water, certification of water quality and other state regulatory actions, as well as in state comments on federal actions, including relicensing by the Federal Energy Regulatory Commission. [1997 c.449 §3] 
+543A.015 Purpose. It is the purpose of this chapter and ORS 468.065, 468B.040, 468B.045, 468B.046, 536.015, 536.050, 543.012 and 543.710 to establish a process for developing a coordinated state position to be reflected in governmental proceedings related to the reauthorization of existing hydroelectric facilities. The coordinated state position shall be reflected in state decisions, including but not limited to decisions relating to the allocation of water, certification of water quality and other state regulatory actions, as well as in state comments on federal actions, including relicensing by the Federal Energy Regulatory Commission. [1997 c.449 §3]
 
 ## Provenance & change history
 

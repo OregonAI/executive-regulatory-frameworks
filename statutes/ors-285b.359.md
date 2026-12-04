@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 285B.359 — Validity of bonds. Chapter 285B (Chapter 285B), 2025 Edition.
 
 ## Full text
 
-285B.359 Validity of bonds. The validity of bonds issued under ORS 285B.320 to 285B.371 shall not be dependent on nor be affected by the validity or regularity of any proceeding relating to the acquisition, purchase, construction, installation, reconstruction, improvement, betterment or extension of the eligible project for which the bonds are issued. The official action authorizing such bonds may provide that the bonds shall contain a recital that they are issued pursuant to ORS 285B.320 to 285B.371 and such recital shall be conclusive evidence of their validity and of the regularity of their issuance. [Formerly 285.375] 
+285B.359 Validity of bonds. The validity of bonds issued under ORS 285B.320 to 285B.371 shall not be dependent on nor be affected by the validity or regularity of any proceeding relating to the acquisition, purchase, construction, installation, reconstruction, improvement, betterment or extension of the eligible project for which the bonds are issued. The official action authorizing such bonds may provide that the bonds shall contain a recital that they are issued pursuant to ORS 285B.320 to 285B.371 and such recital shall be conclusive evidence of their validity and of the regularity of their issuance. [Formerly 285.375]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 419C.653 — Notice; appearance. Chapter 419C (Chapter 419C), 2025 Edition.
 
 ## Full text
 
-419C.653 Notice; appearance.
+419C.653 Notice; appearance. (1) The court may order that the adjudicated youth or any other person be present during a hearing under ORS 419C.626.
 
-(1) The court may order that the adjudicated youth or any other person be present during a hearing under ORS 419C.626.
-
-(2) The court shall notify the parties listed in ORS 419C.626 and any other interested parties of the hearing. The notice shall state the time and place of the hearing. Upon request of the court, the Oregon Youth Authority or other legal custodian of the adjudicated youth shall provide the court with information concerning the whereabouts and identity of such parties. If the victim requests notice, the district attorney or juvenile department shall notify the victim of the time and place of the hearing. [1993 c.33 §269; 2003 c.396 §137; 2005 c.159 §9; 2007 c.609 §24; 2021 c.489 §109] 
+(2) The court shall notify the parties listed in ORS 419C.626 and any other interested parties of the hearing. The notice shall state the time and place of the hearing. Upon request of the court, the Oregon Youth Authority or other legal custodian of the adjudicated youth shall provide the court with information concerning the whereabouts and identity of such parties. If the victim requests notice, the district attorney or juvenile department shall notify the victim of the time and place of the hearing. [1993 c.33 §269; 2003 c.396 §137; 2005 c.159 §9; 2007 c.609 §24; 2021 c.489 §109]
 
 ## Provenance & change history
 

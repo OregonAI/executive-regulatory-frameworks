@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,13 @@ ORS 86A.992 — Civil penalties for violations of ORS 86A.095 to 86A.198. Chapte
 
 ## Full text
 
-86A.992 Civil penalties for violations of ORS 86A.095 to 86A.198.
+86A.992 Civil penalties for violations of ORS 86A.095 to 86A.198. (1) In addition to all other penalties and enforcement provisions provided by law, any person who violates or who procures, aids or abets in the violation of any provision of ORS 86A.095 to 86A.198 or any rule or order of the Director of the Department of Consumer and Business Services shall be subject to a penalty of not more than $5,000 for every violation, which shall be paid to the General Fund of the State Treasury.
 
-(1) In addition to all other penalties and enforcement provisions provided by law, any person who violates or who procures, aids or abets in the violation of any provision of ORS 86A.095 to 86A.198 or any rule or order of the Director of the Department of Consumer and Business Services shall be subject to a penalty of not more than $5,000 for every violation, which shall be paid to the General Fund of the State Treasury.
-
-(2) Notwithstanding subsection
-
-(1) of this section, a person who fails to submit a report required under ORS 86A.112
-
-(3) on the date specified is subject to a penalty of not more than $100 per day for each day after the specified date during which the failure continues.
+(2) Notwithstanding subsection (1) of this section, a person who fails to submit a report required under ORS 86A.112 (3) on the date specified is subject to a penalty of not more than $100 per day for each day after the specified date during which the failure continues.
 
 (3) Every violation is a separate offense and, in the case of a continuing violation, each day’s continuance is a separate violation, but the maximum penalty for any continuing violation shall not exceed $20,000 for each offense.
 
-(4) Civil penalties under this section shall be imposed as provided in ORS 183.745. [Formerly 59.996] 
+(4) Civil penalties under this section shall be imposed as provided in ORS 183.745. [Formerly 59.996]
 
 ## Provenance & change history
 

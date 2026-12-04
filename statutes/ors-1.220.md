@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,17 @@ ORS 1.220 — Judicial officer or partner acting as attorney. Chapter 1 (Courts 
 
 ## Full text
 
-1.220 Judicial officer or partner acting as attorney.
-
-(1) Except as provided in this section, a judicial officer appointed or elected to a full-time position may not act as an attorney in an action or proceeding.
+1.220 Judicial officer or partner acting as attorney. (1) Except as provided in this section, a judicial officer appointed or elected to a full-time position may not act as an attorney in an action or proceeding.
 
 (2) A judicial officer appointed or elected to a full-time position may act as an attorney in an action or proceeding if the judicial officer is an active licensee of the Oregon State Bar and is either a party to the action or proceeding or the judicial officer has a direct interest in the action or proceeding.
 
-(3) A judge of a county court or justice court who is an active licensee of the Oregon State Bar: (a) May act as an attorney in a court other than the court in which the judge presides; and (b) May not be engaged in the practice of law with an attorney who appears in the court in which the judge presides.
+(3) A judge of a county court or justice court who is an active licensee of the Oregon State Bar:
 
-(4) A judge pro tempore may not preside in an action or proceeding if an attorney who is engaged in the practice of law with the judge appears in the action or proceeding. [Amended by 2007 c.547 §4; 2025 c.32 §60] 
+(a) May act as an attorney in a court other than the court in which the judge presides; and
+
+(b) May not be engaged in the practice of law with an attorney who appears in the court in which the judge presides.
+
+(4) A judge pro tempore may not preside in an action or proceeding if an attorney who is engaged in the practice of law with the judge appears in the action or proceeding. [Amended by 2007 c.547 §4; 2025 c.32 §60]
 
 ## Provenance & change history
 

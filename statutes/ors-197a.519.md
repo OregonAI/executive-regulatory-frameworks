@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,23 @@ ORS 197A.519 — Amendments to land use final order. Chapter 197A (Chapter 197A)
 
 ## Full text
 
-197A.519 Amendments to land use final order.
+197A.519 Amendments to land use final order. (1) Following execution of a Full Funding Grant Agreement, the Metro Council shall amend the land use final order to be consistent with the terms and conditions of the Full Funding Grant Agreement.
 
-(1) Following execution of a Full Funding Grant Agreement, the Metro Council shall amend the land use final order to be consistent with the terms and conditions of the Full Funding Grant Agreement.
+(2) The council shall remove, modify or defer one or more project improvements or measures if:
 
-(2) The council shall remove, modify or defer one or more project improvements or measures if: (a) The federal government requires the removal, modification or deferral of portions of the approved project, or the removal, modification or deferral of measures is expressly provided for in a Final Statement as a condition of executing a Full Funding Grant Agreement; or (b) Subsequent to execution of a Full Funding Grant Agreement, the steering committee determines that additional removals, modifications or deferrals are appropriate due to insufficient funds in the budget for the project.
+(a) The federal government requires the removal, modification or deferral of portions of the approved project, or the removal, modification or deferral of measures is expressly provided for in a Final Statement as a condition of executing a Full Funding Grant Agreement; or
 
-(3) The following amendments to a land use final order are not subject to review by any court or agency: (a) Amendments resulting from adoption of a Final Statement; (b) Amendments required to ensure consistency with an executed Full Funding Grant Agreement; and (c) Amendments to remove, modify or defer a portion of the project as provided for in subsection
+(b) Subsequent to execution of a Full Funding Grant Agreement, the steering committee determines that additional removals, modifications or deferrals are appropriate due to insufficient funds in the budget for the project.
 
-(2) of this section. [2017 c.714 §11] Note: See note under 197A.500. 
+(3) The following amendments to a land use final order are not subject to review by any court or agency:
+
+(a) Amendments resulting from adoption of a Final Statement;
+
+(b) Amendments required to ensure consistency with an executed Full Funding Grant Agreement; and
+
+(c) Amendments to remove, modify or defer a portion of the project as provided for in subsection (2) of this section. [2017 c.714 §11]
+
+Note: See note under 197A.500.
 
 ## Provenance & change history
 

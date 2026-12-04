@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 646A.132 — Renegotiation or extension of lease-purchase agreement. Chapter
 
 ## Full text
 
-646A.132 Renegotiation or extension of lease-purchase agreement.
+646A.132 Renegotiation or extension of lease-purchase agreement. (1) A renegotiation shall occur when an existing lease-purchase agreement is satisfied and replaced by a new agreement undertaken by the same lessor and consumer. A renegotiation shall be considered a new agreement requiring new disclosures. A renegotiation shall not include:
 
-(1) A renegotiation shall occur when an existing lease-purchase agreement is satisfied and replaced by a new agreement undertaken by the same lessor and consumer. A renegotiation shall be considered a new agreement requiring new disclosures. A renegotiation shall not include: (a) The addition or return of property in a multiple item agreement or the substitution of the lease property, if in either case the average payment allocable to a payment period is not changed by more than 10 percent; (b) A deferral or extension of one or more periodic payments, or portions of a periodic payment; (c) A reduction in charges in the lease or agreement; and (d) A lease or agreement involved in a court proceeding.
+(a) The addition or return of property in a multiple item agreement or the substitution of the lease property, if in either case the average payment allocable to a payment period is not changed by more than 10 percent;
 
-(2) No disclosures are required for any extension of a lease-purchase agreement. [Formerly 646.257] 
+(b) A deferral or extension of one or more periodic payments, or portions of a periodic payment;
+
+(c) A reduction in charges in the lease or agreement; and
+
+(d) A lease or agreement involved in a court proceeding.
+
+(2) No disclosures are required for any extension of a lease-purchase agreement. [Formerly 646.257]
 
 ## Provenance & change history
 

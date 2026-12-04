@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,25 @@ ORS 65.377 — Standards of conduct for officers. Chapter 65 (Nonprofit Corporat
 
 ## Full text
 
-65.377 Standards of conduct for officers.
+65.377 Standards of conduct for officers. (1) An officer shall discharge the officer’s duties:
 
-(1) An officer shall discharge the officer’s duties: (a) In good faith; (b) With the care an ordinarily prudent person in a like position would exercise under similar circumstances; and (c) In a manner the officer reasonably believes to be in the best interests of the corporation.
+(a) In good faith;
 
-(2) In discharging the duties of an officer, an officer is entitled to rely on information, opinions, reports or statements, including financial statements and other financial data, if prepared or presented by: (a) One or more officers or employees of the corporation whom the officer reasonably believes to be reliable and competent in the matters presented; (b) Legal counsel, public accountants or other persons as to matters the officer reasonably believes are within the person’s professional or expert competence; or (c) In the case of religious corporations, religious authorities and ministers, priests, rabbis or other persons whose position or duties in the religious organization the officer believes justify reliance and confidence and whom the officer believes to be reliable and competent in the matters presented.
+(b) With the care an ordinarily prudent person in a like position would exercise under similar circumstances; and
 
-(3) An officer is not acting in good faith if the officer has knowledge concerning the matter in question that makes reliance otherwise permitted by subsection
+(c) In a manner the officer reasonably believes to be in the best interests of the corporation.
 
-(2) of this section unwarranted.
+(2) In discharging the duties of an officer, an officer is entitled to rely on information, opinions, reports or statements, including financial statements and other financial data, if prepared or presented by:
 
-(4) An officer is not liable to the corporation, any member or other person for any action taken or not taken as an officer if the officer acted in compliance with this section. The liability of the officer for monetary damages to the corporation and the corporation’s members may be eliminated or limited in the corporation’s articles of incorporation to the extent provided in ORS 65.047 (2)(c). [1989 c.1010 §95; 2019 c.174 §70] 
+(a) One or more officers or employees of the corporation whom the officer reasonably believes to be reliable and competent in the matters presented;
+
+(b) Legal counsel, public accountants or other persons as to matters the officer reasonably believes are within the person’s professional or expert competence; or
+
+(c) In the case of religious corporations, religious authorities and ministers, priests, rabbis or other persons whose position or duties in the religious organization the officer believes justify reliance and confidence and whom the officer believes to be reliable and competent in the matters presented.
+
+(3) An officer is not acting in good faith if the officer has knowledge concerning the matter in question that makes reliance otherwise permitted by subsection (2) of this section unwarranted.
+
+(4) An officer is not liable to the corporation, any member or other person for any action taken or not taken as an officer if the officer acted in compliance with this section. The liability of the officer for monetary damages to the corporation and the corporation’s members may be eliminated or limited in the corporation’s articles of incorporation to the extent provided in ORS 65.047 (2)(c). [1989 c.1010 §95; 2019 c.174 §70]
 
 ## Provenance & change history
 

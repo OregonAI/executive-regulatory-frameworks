@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,25 @@ ORS 657B.175 — Effect of place of performance of service. Chapter 657B (Family
 
 ## Full text
 
-657B.175 Effect of place of performance of service.
+657B.175 Effect of place of performance of service. (1) An employee’s wages shall be used to make determinations under this chapter if the wages are earned for service that is:
 
-(1) An employee’s wages shall be used to make determinations under this chapter if the wages are earned for service that is: (a) Localized within this state; or (b) Not localized within any state, but some of the service is performed within this state and: (A) The base of operations is in this state or, if there is no base of operations, the place from which the service is directed or controlled is in this state; or (B) The base of operations or place from which the service is directed or controlled is not in any state in which some part of the service is performed, but the individual’s residence is in this state.
+(a) Localized within this state; or
 
-(2) Service is localized within this state if it is: (a) Performed entirely within this state; or (b) Performed both within and outside this state, but the service performed outside this state is incidental to the employee’s service within this state. [2019 c.700 §21; 2023 c.292 §13] Note: Section 16 (10), chapter 292, Oregon Laws 2023, provides: Sec. 16.
+(b) Not localized within any state, but some of the service is performed within this state and:
 
-(10) The amendments to ORS 657B.175 by section 13 of this 2023 Act apply to wages earned on or after January 1, 2023. [2023 c.292 §16(10); 2023 c.292 §16a(10)] 
+(A) The base of operations is in this state or, if there is no base of operations, the place from which the service is directed or controlled is in this state; or
+
+(B) The base of operations or place from which the service is directed or controlled is not in any state in which some part of the service is performed, but the individual’s residence is in this state.
+
+(2) Service is localized within this state if it is:
+
+(a) Performed entirely within this state; or
+
+(b) Performed both within and outside this state, but the service performed outside this state is incidental to the employee’s service within this state. [2019 c.700 §21; 2023 c.292 §13]
+
+Note: Section 16 (10), chapter 292, Oregon Laws 2023, provides:
+
+Sec. 16. (10) The amendments to ORS 657B.175 by section 13 of this 2023 Act apply to wages earned on or after January 1, 2023. [2023 c.292 §16(10); 2023 c.292 §16a(10)]
 
 ## Provenance & change history
 

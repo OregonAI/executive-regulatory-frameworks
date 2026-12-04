@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 86.794 — Disposition of proceeds of sale. Chapter 86 (Mortgages; Trust Dee
 
 (3) To all persons having recorded liens subsequent to the interest of the trustee in the trust deed as their interests may appear in the order of their priority.
 
-(4) The surplus, if any, to the grantor of the trust deed or to the successor in interest of the grantor entitled to such surplus. [Formerly 86.765] 
+(4) The surplus, if any, to the grantor of the trust deed or to the successor in interest of the grantor entitled to such surplus. [Formerly 86.765]
 
 ## Provenance & change history
 

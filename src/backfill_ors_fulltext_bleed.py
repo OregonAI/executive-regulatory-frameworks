@@ -28,6 +28,9 @@ FT_BLOCK_RE = re.compile(r"(## Full text\n\n)(.*?)(\n\n## Provenance)", re.S)
 
 
 def main():
+    sys.exit("superseded by `python3 src/ingest_ors.py --from-snapshots`: the paragraphs of an ORS "
+             "document follow the publisher's now (#463) and this script would write the old "
+             "'break before every (n)' paragraphing back")
     check = "--check" in sys.argv
     candidates = [p for p in content_files() if p.stem.startswith("ors-")
                   and p.parent.name == "statutes"]

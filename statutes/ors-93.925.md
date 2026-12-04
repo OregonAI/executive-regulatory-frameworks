@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 93.925 — Failure to cure default; exclusiveness of notice. Chapter 93 (Con
 
 ## Full text
 
-93.925 Failure to cure default; exclusiveness of notice. Notwithstanding a seller’s waiver of prior defaults, if notice is given and purchaser does not cure the default within the period specified in ORS 93.915, the contract forfeiture remedy may be exercised and the contract shall not be reinstated by any subsequent offer or tender of performance. The notice required in ORS 93.915 shall be in lieu of any notice that may be required under the terms of the contract itself, except where greater notice or notice to persons other than those described in ORS 93.915 is required by the terms of the contract, in which case notice shall be given for such longer period of time and to such additional persons as required by the contract. [1985 c.718 §5] 
+93.925 Failure to cure default; exclusiveness of notice. Notwithstanding a seller’s waiver of prior defaults, if notice is given and purchaser does not cure the default within the period specified in ORS 93.915, the contract forfeiture remedy may be exercised and the contract shall not be reinstated by any subsequent offer or tender of performance. The notice required in ORS 93.915 shall be in lieu of any notice that may be required under the terms of the contract itself, except where greater notice or notice to persons other than those described in ORS 93.915 is required by the terms of the contract, in which case notice shall be given for such longer period of time and to such additional persons as required by the contract. [1985 c.718 §5]
 
 ## Provenance & change history
 

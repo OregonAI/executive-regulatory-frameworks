@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,17 @@ ORS 419C.053 — Transfer to court of county of youth’s residence. Chapter 419
 
 ## Full text
 
-419C.053 Transfer to court of county of youth’s residence.
+419C.053 Transfer to court of county of youth’s residence. (1) A court, on its own motion or on the motion of a party made at any time prior to disposition, may transfer a proceeding to the court of the county where a youth resides if:
 
-(1) A court, on its own motion or on the motion of a party made at any time prior to disposition, may transfer a proceeding to the court of the county where a youth resides if: (a) The proceeding was initiated in a court of a county other than the county where the youth resides; (b) The residence of the youth changes during the proceeding; or (c) The youth has been adjudicated to be within the jurisdiction of the court under ORS 419C.005 (1), and other proceedings involving the youth are pending in the county of the youth’s residence.
+(a) The proceeding was initiated in a court of a county other than the county where the youth resides;
+
+(b) The residence of the youth changes during the proceeding; or
+
+(c) The youth has been adjudicated to be within the jurisdiction of the court under ORS 419C.005 (1), and other proceedings involving the youth are pending in the county of the youth’s residence.
 
 (2) The clerk of a court transferring a proceeding under this section shall notify the court to which the proceeding is transferred.
 
-(3) Notwithstanding subsection
-
-(1) of this section, if a youth has no ascertainable residence in any county in this state, the court of the county wherein a proceeding is initiated may adjudicate any petition under ORS 419C.005 (1). [1993 c.33 §153; 1995 c.422 §73c; 2017 c.252 §21] 
+(3) Notwithstanding subsection (1) of this section, if a youth has no ascertainable residence in any county in this state, the court of the county wherein a proceeding is initiated may adjudicate any petition under ORS 419C.005 (1). [1993 c.33 §153; 1995 c.422 §73c; 2017 c.252 §21]
 
 ## Provenance & change history
 

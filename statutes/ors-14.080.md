@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 14.080 — Venue for other actions; residence of corporations and partnershi
 
 ## Full text
 
-14.080 Venue for other actions; residence of corporations and partnerships.
-
-(1) All other actions shall be commenced in the county in which the defendants, or one of them, reside at the commencement of the action or in the county where the cause of action arose. A party resident of more than one county shall be deemed a resident of each such county. If none of the defendants reside in this state the action may be commenced in any county.
+14.080 Venue for other actions; residence of corporations and partnerships. (1) All other actions shall be commenced in the county in which the defendants, or one of them, reside at the commencement of the action or in the county where the cause of action arose. A party resident of more than one county shall be deemed a resident of each such county. If none of the defendants reside in this state the action may be commenced in any county.
 
 (2) For purposes of this section, a corporation incorporated under the laws of this state, a limited partnership or a foreign corporation authorized to do business in this state shall be deemed to be a resident of any county where the corporation or limited partnership conducts regular, sustained business activity or has an office for the transaction of business or where any agent authorized to receive process resides. A foreign corporation or foreign limited partnership not authorized to transact business in this state shall be deemed not to be a resident of any county in this state.
 

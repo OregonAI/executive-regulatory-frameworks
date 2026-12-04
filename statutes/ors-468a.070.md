@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -115,19 +115,13 @@ ORS 468A.070 — Measurement and testing of contamination sources; rules. Chapte
 
 ## Full text
 
-468A.070 Measurement and testing of contamination sources; rules.
-
-(1) Pursuant to rules adopted by the Environmental Quality Commission, the Department of Environmental Quality shall establish a program for measurement and testing of contamination sources and may perform such sampling or testing or may require any person in control of an air contamination source to perform the sampling or testing, subject to the provisions of subsections
-
-(2) to
-
-(4) of this section. Whenever samples of air or air contaminants are taken by the department for analysis, a duplicate of the analytical report shall be furnished promptly to the person owning or operating the air contamination source.
+468A.070 Measurement and testing of contamination sources; rules. (1) Pursuant to rules adopted by the Environmental Quality Commission, the Department of Environmental Quality shall establish a program for measurement and testing of contamination sources and may perform such sampling or testing or may require any person in control of an air contamination source to perform the sampling or testing, subject to the provisions of subsections (2) to (4) of this section. Whenever samples of air or air contaminants are taken by the department for analysis, a duplicate of the analytical report shall be furnished promptly to the person owning or operating the air contamination source.
 
 (2) The department may require any person in control of an air contamination source to provide necessary holes in stacks or ducts and proper sampling and testing facilities, as may be necessary and reasonable for the accurate determination of the nature, extent, quantity and degree of air contaminants which are emitted as the result of operation of the source.
 
 (3) All sampling and testing shall be conducted in accordance with methods used by the department or equivalent methods of measurement acceptable to the department.
 
-(4) All sampling and testing performed under this section shall be conducted in accordance with applicable safety rules and procedures established by law. [Formerly 449.702 and then 468.340] 
+(4) All sampling and testing performed under this section shall be conducted in accordance with applicable safety rules and procedures established by law. [Formerly 449.702 and then 468.340]
 
 ## Provenance & change history
 

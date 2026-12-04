@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 52.020 — Mode of proceeding and rules of evidence. Chapter 52 (Civil Actio
 
 ## Full text
 
-52.020 Mode of proceeding and rules of evidence. The mode of proceeding and the rules of evidence are the same in a justice court as in a like action or proceeding in the circuit courts, except where otherwise specially provided. 
+52.020 Mode of proceeding and rules of evidence. The mode of proceeding and the rules of evidence are the same in a justice court as in a like action or proceeding in the circuit courts, except where otherwise specially provided.
 
 ## Provenance & change history
 

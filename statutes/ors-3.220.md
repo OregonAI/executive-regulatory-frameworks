@@ -23,7 +23,7 @@ enacted: 1953
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 3.220 — Rules; procedure when judges disagree. Chapter 3 (Circuit Courts G
 
 ## Full text
 
-3.220 Rules; procedure when judges disagree.
+3.220 Rules; procedure when judges disagree. (1) A circuit court may make and enforce all rules necessary for the prompt and orderly dispatch of the business of the court and not inconsistent with applicable provisions of law, the Oregon Rules of Civil Procedure or rules made or orders issued by the Chief Justice of the Supreme Court or the presiding judge for the judicial district. If a majority of the judges of the court in a judicial district having two or more circuit court judges do not agree in respect to the making of rules under this subsection, the decision of the presiding judge shall control.
 
-(1) A circuit court may make and enforce all rules necessary for the prompt and orderly dispatch of the business of the court and not inconsistent with applicable provisions of law, the Oregon Rules of Civil Procedure or rules made or orders issued by the Chief Justice of the Supreme Court or the presiding judge for the judicial district. If a majority of the judges of the court in a judicial district having two or more circuit court judges do not agree in respect to the making of rules under this subsection, the decision of the presiding judge shall control. (2)(a) A certified copy of a rule referred to in subsection
+(2)(a) A certified copy of a rule referred to in subsection (1) of this section made or in effect before January 1, 1984, shall be filed in the office of the State Court Administrator not later than January 1, 1984. If a copy of a rule is not so filed, the rule is void.
 
-(1) of this section made or in effect before January 1, 1984, shall be filed in the office of the State Court Administrator not later than January 1, 1984. If a copy of a rule is not so filed, the rule is void. (b) A certified copy of a rule referred to in subsection
+(b) A certified copy of a rule referred to in subsection (1) of this section made or amended on or after January 1, 1984, shall be filed in the office of the State Court Administrator. No rule or amendment shall be effective unless so filed, and no rule or amendment so filed shall become effective before the 30th day after the date of filing.
 
-(1) of this section made or amended on or after January 1, 1984, shall be filed in the office of the State Court Administrator. No rule or amendment shall be effective unless so filed, and no rule or amendment so filed shall become effective before the 30th day after the date of filing. (c) The State Court Administrator shall maintain the copies of all rules filed pursuant to this subsection, and shall keep a record of the date of filing thereof. The administrator shall, upon request, supply copies of the rules, and may charge a reasonable fee for such copies in order to recover the cost of compilation, copying and distribution of the rules. [Subsection
-
-(2) of 1955 part derived from 1953 c.52 §§6,7; 1957 c.713 §9; 1961 c.724 §9; 1967 c.531 §2; 1973 c.484 §3; 1981 c.215 §4; 1981 s.s. c.1 §9; 1983 c.763 §31; 1995 c.781 §7] 
+(c) The State Court Administrator shall maintain the copies of all rules filed pursuant to this subsection, and shall keep a record of the date of filing thereof. The administrator shall, upon request, supply copies of the rules, and may charge a reasonable fee for such copies in order to recover the cost of compilation, copying and distribution of the rules. [Subsection (2) of 1955 part derived from 1953 c.52 §§6,7; 1957 c.713 §9; 1961 c.724 §9; 1967 c.531 §2; 1973 c.484 §3; 1981 c.215 §4; 1981 s.s. c.1 §9; 1983 c.763 §31; 1995 c.781 §7]
 
 ## Provenance & change history
 

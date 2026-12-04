@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,61 @@ ORS 1.180 — Advisory committees on court security and emergency preparedness; 
 
 ## Full text
 
-1.180 Advisory committees on court security and emergency preparedness; plans.
+1.180 Advisory committees on court security and emergency preparedness; plans. (1) As used in this section, “court facility” means a state court or justice court other than the Supreme Court, Court of Appeals, Oregon Tax Court or office of the State Court Administrator.
 
-(1) As used in this section, “court facility” means a state court or justice court other than the Supreme Court, Court of Appeals, Oregon Tax Court or office of the State Court Administrator.
+(2) The presiding judge for a judicial district may appoint an Advisory Committee on Court Security and Emergency Preparedness for the judicial district. A committee appointed under this section shall consist of:
 
-(2) The presiding judge for a judicial district may appoint an Advisory Committee on Court Security and Emergency Preparedness for the judicial district. A committee appointed under this section shall consist of: (a) The sheriff of each county in which a court facility is located; (b) The district attorney of each county in which a court facility is located; (c) A member of the local governing body of each county in which a court facility is located, or the member’s representative; (d) The president of the county bar association, if any, for each county in which a court facility is located, or the president’s representative; (e) A justice of the peace from each county in the district in which a justice court is located; and (f) The following persons as designated by the presiding judge: (A) The trial court administrator for each county in which a court facility is located; and (B) A judge from each county in which a court facility is located.
+(a) The sheriff of each county in which a court facility is located;
+
+(b) The district attorney of each county in which a court facility is located;
+
+(c) A member of the local governing body of each county in which a court facility is located, or the member’s representative;
+
+(d) The president of the county bar association, if any, for each county in which a court facility is located, or the president’s representative;
+
+(e) A justice of the peace from each county in the district in which a justice court is located; and
+
+(f) The following persons as designated by the presiding judge:
+
+(A) The trial court administrator for each county in which a court facility is located; and
+
+(B) A judge from each county in which a court facility is located.
 
 (3) A committee appointed under this section shall meet at the call of the presiding judge that appointed the committee.
 
-(4) A committee appointed under this section shall submit to the presiding judge of the judicial district a plan for court security improvement, emergency preparedness and business continuity for each building containing a court facility in the county. The plan shall include capital outlay needs and may include recommendations concerning: (a) Security procedures for the transportation and supervision of prisoners for court appearances including, as otherwise allowed by law, the use of video transmission equipment for the appearance of defendants who are in custody; (b) Procedures for the secure handling, transportation and disposal of hazardous substances and contraband in court proceedings; (c) Emergency alarm systems accessible to all court employees; (d) Physical security for judges, justices of the peace, staff and the public; (e) Procedures for emergency evacuation of buildings containing court facilities; (f) Procedures for identifying court security personnel, including a court security officer to be appointed by the presiding judge, who shall be responsible for: (A) The management of the plan; (B) A regular security inspection of each building containing a court facility; and (C) Regular security training of sheriff department, judicial department and district attorney personnel; and (g) Priorities for available court facilities within the building based on the level of security needed.
+(4) A committee appointed under this section shall submit to the presiding judge of the judicial district a plan for court security improvement, emergency preparedness and business continuity for each building containing a court facility in the county. The plan shall include capital outlay needs and may include recommendations concerning:
 
-(5) The plan may also include: (a) An evaluation of how each of the items listed in subsection
+(a) Security procedures for the transportation and supervision of prisoners for court appearances including, as otherwise allowed by law, the use of video transmission equipment for the appearance of defendants who are in custody;
 
-(4) of this section is being addressed and should be addressed; (b) How practices, facilities and equipment falling below appropriate levels are to be improved; (c) The anticipated cost of improving practices, facilities and equipment that fall below appropriate levels; (d) The funding source for each improvement; and (e) The time schedule for implementation of improvements.
+(b) Procedures for the secure handling, transportation and disposal of hazardous substances and contraband in court proceedings;
+
+(c) Emergency alarm systems accessible to all court employees;
+
+(d) Physical security for judges, justices of the peace, staff and the public;
+
+(e) Procedures for emergency evacuation of buildings containing court facilities;
+
+(f) Procedures for identifying court security personnel, including a court security officer to be appointed by the presiding judge, who shall be responsible for:
+
+(A) The management of the plan;
+
+(B) A regular security inspection of each building containing a court facility; and
+
+(C) Regular security training of sheriff department, judicial department and district attorney personnel; and
+
+(g) Priorities for available court facilities within the building based on the level of security needed.
+
+(5) The plan may also include:
+
+(a) An evaluation of how each of the items listed in subsection (4) of this section is being addressed and should be addressed;
+
+(b) How practices, facilities and equipment falling below appropriate levels are to be improved;
+
+(c) The anticipated cost of improving practices, facilities and equipment that fall below appropriate levels;
+
+(d) The funding source for each improvement; and
+
+(e) The time schedule for implementation of improvements.
 
 (6) Adoption of a plan under this section is subject to the approval of the presiding judge that appointed the committee. The plan may conclude that court facility security is adequate.
 

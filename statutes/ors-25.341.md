@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,7 @@ ORS 25.341 — Notice of termination of employer’s relationship with providing
 
 ## Full text
 
-25.341 Notice of termination of employer’s relationship with providing party. When an employer is unable to continue withholding from a providing party’s compensation because the relationship between the employer and the providing party ends, the employer shall send the enforcing agency a written notice within 15 days of the termination of the relationship. The notice must include the providing party’s name, the providing party’s last known address, the providing party’s Social Security number, the date the relationship terminated and, if known, the name and address of a new employer of or other provider of a health benefit plan to the providing party. [2003 c.637 §12; 2007 c.878 §13] 
+25.341 Notice of termination of employer’s relationship with providing party. When an employer is unable to continue withholding from a providing party’s compensation because the relationship between the employer and the providing party ends, the employer shall send the enforcing agency a written notice within 15 days of the termination of the relationship. The notice must include the providing party’s name, the providing party’s last known address, the providing party’s Social Security number, the date the relationship terminated and, if known, the name and address of a new employer of or other provider of a health benefit plan to the providing party. [2003 c.637 §12; 2007 c.878 §13]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,9 @@ ORS 419C.613 — Notice of modification. Chapter 419C (Chapter 419C), 2025 Editi
 
 ## Full text
 
-419C.613 Notice of modification.
+419C.613 Notice of modification. (1) Except as provided in subsection (2) of this section, notice and a hearing as provided in this chapter shall be granted in any case where the effect of modifying or setting aside the order will or may be to deprive a parent of the legal custody of the adjudicated youth, to place the adjudicated youth in an institution or agency or to transfer the adjudicated youth from one institution or agency to another. However, the provisions of this subsection do not apply to a parent whose rights have been terminated by the court or whose child has been permanently committed by order of the court unless an appeal from such order is pending.
 
-(1) Except as provided in subsection
-
-(2) of this section, notice and a hearing as provided in this chapter shall be granted in any case where the effect of modifying or setting aside the order will or may be to deprive a parent of the legal custody of the adjudicated youth, to place the adjudicated youth in an institution or agency or to transfer the adjudicated youth from one institution or agency to another. However, the provisions of this subsection do not apply to a parent whose rights have been terminated by the court or whose child has been permanently committed by order of the court unless an appeal from such order is pending.
-
-(2) Notice and a hearing as provided in subsection
-
-(1) of this section are not required where the effect of modifying or setting aside the order will be to transfer the adjudicated youth from one foster home to another. [1993 c.33 §262; 2003 c.396 §135; 2021 c.489 §104] 
+(2) Notice and a hearing as provided in subsection (1) of this section are not required where the effect of modifying or setting aside the order will be to transfer the adjudicated youth from one foster home to another. [1993 c.33 §262; 2003 c.396 §135; 2021 c.489 §104]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -68,7 +68,11 @@ ORS 468B.095 — Use of sludge on agricultural, horticultural or silvicultural l
 
 (5) Restrictions on public access to and cropping of land on which sludge has been applied; and
 
-(6) Any other requirement necessary to protect surface water, ground water, public health and soil productivity from any adverse effects resulting from sludge application. [Formerly 468.778] Note: 468B.095 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 468B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. (Forest Operations) 
+(6) Any other requirement necessary to protect surface water, ground water, public health and soil productivity from any adverse effects resulting from sludge application. [Formerly 468.778]
+
+Note: 468B.095 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 468B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
+
+(Forest Operations)
 
 ## Provenance & change history
 

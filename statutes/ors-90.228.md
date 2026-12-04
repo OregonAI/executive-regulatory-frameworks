@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 90.228 — Notice of location in 100-year flood plain. Chapter 90 (Residenti
 
 ## Full text
 
-90.228 Notice of location in 100-year flood plain.
-
-(1) As used in this section, “100-year flood plain” means the level that flood waters may be expected to equal or exceed once each 100 years, as determined by the National Flood Insurance Program of the Federal Emergency Management Agency.
+90.228 Notice of location in 100-year flood plain. (1) As used in this section, “100-year flood plain” means the level that flood waters may be expected to equal or exceed once each 100 years, as determined by the National Flood Insurance Program of the Federal Emergency Management Agency.
 
 (2) If a dwelling unit is located in a 100-year flood plain, the landlord shall provide notice in the dwelling unit rental agreement that the dwelling unit is located within the flood plain.
 
-(3) If a landlord fails to provide a notice required under this section, and the tenant of the dwelling unit suffers an uninsured loss due to flooding, the tenant may recover from the landlord the lesser of the actual damages for the uninsured loss or two months’ rent. [2009 c.306 §2] Note: 90.228 was added to and made a part of ORS chapter 90 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(3) If a landlord fails to provide a notice required under this section, and the tenant of the dwelling unit suffers an uninsured loss due to flooding, the tenant may recover from the landlord the lesser of the actual damages for the uninsured loss or two months’ rent. [2009 c.306 §2]
+
+Note: 90.228 was added to and made a part of ORS chapter 90 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

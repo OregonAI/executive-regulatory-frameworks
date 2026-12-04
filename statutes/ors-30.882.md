@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,25 @@ ORS 30.882 — Award of liquidated damages to sports official subjected to offen
 
 ## Full text
 
-30.882 Award of liquidated damages to sports official subjected to offensive physical contact; attorney fees.
+30.882 Award of liquidated damages to sports official subjected to offensive physical contact; attorney fees. (1) In addition to, and not in lieu of any other damages that may be claimed, a plaintiff who is a sports official shall receive liquidated damages in an amount not less than $500 but not more than $1,000 in any action in which the plaintiff establishes that:
 
-(1) In addition to, and not in lieu of any other damages that may be claimed, a plaintiff who is a sports official shall receive liquidated damages in an amount not less than $500 but not more than $1,000 in any action in which the plaintiff establishes that: (a) The defendant intentionally subjected the plaintiff to offensive physical contact; (b) The defendant knew that the plaintiff was a sports official at the time the offensive physical contact was made; (c) The offensive physical contact is made while the plaintiff is within, or in the immediate vicinity of, a facility at which the plaintiff serves as a sports official for a sports event; and (d) The offensive physical contact is made while the plaintiff is serving as a sports official or within a brief period of time thereafter.
+(a) The defendant intentionally subjected the plaintiff to offensive physical contact;
+
+(b) The defendant knew that the plaintiff was a sports official at the time the offensive physical contact was made;
+
+(c) The offensive physical contact is made while the plaintiff is within, or in the immediate vicinity of, a facility at which the plaintiff serves as a sports official for a sports event; and
+
+(d) The offensive physical contact is made while the plaintiff is serving as a sports official or within a brief period of time thereafter.
 
 (2) The court shall award reasonable attorney fees to a prevailing plaintiff in an action in which liquidated damages are awarded under this section.
 
 (3) An award of liquidated damages under this section is not subject to ORS 31.725, 31.730 or 31.735.
 
-(4) As used in this section, “sports official” means a person who: (a) Serves as a referee, umpire, linesman or judge or performs similar functions under a different title; and (b) Is a member of, or registered by, a local, state, regional or national organization that engages in providing education and training in sports officiating. [1999 c.786 §1] 
+(4) As used in this section, “sports official” means a person who:
+
+(a) Serves as a referee, umpire, linesman or judge or performs similar functions under a different title; and
+
+(b) Is a member of, or registered by, a local, state, regional or national organization that engages in providing education and training in sports officiating. [1999 c.786 §1]
 
 ## Provenance & change history
 

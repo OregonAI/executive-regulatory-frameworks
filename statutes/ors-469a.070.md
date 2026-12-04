@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,13 +51,15 @@ ORS 469A.070 — Manner of complying with renewable portfolio standards. Chapter
 
 ## Full text
 
-469A.070 Manner of complying with renewable portfolio standards.
+469A.070 Manner of complying with renewable portfolio standards. (1) Except as provided in subsection (2) of this section, an electric utility or electricity service supplier must comply with the renewable portfolio standard applicable to the utility or supplier in each calendar year by:
 
-(1) Except as provided in subsection
+(a) Using bundled renewable energy certificates issued or acquired during the compliance year;
 
-(2) of this section, an electric utility or electricity service supplier must comply with the renewable portfolio standard applicable to the utility or supplier in each calendar year by: (a) Using bundled renewable energy certificates issued or acquired during the compliance year; (b) Subject to the limitations described in ORS 469A.140 and 469A.145, using unbundled or banked renewable energy certificates; or (c) Making alternative compliance payments as described in ORS 469A.180.
+(b) Subject to the limitations described in ORS 469A.140 and 469A.145, using unbundled or banked renewable energy certificates; or
 
-(2) Bundled or unbundled renewable energy certificates that are issued or acquired by an electric utility or electricity service supplier on or before March 31 in a calendar year may be used by the utility or supplier to comply with the renewable portfolio standard applicable to the utility or supplier for the preceding calendar year. [2007 c.301 §10] 
+(c) Making alternative compliance payments as described in ORS 469A.180.
+
+(2) Bundled or unbundled renewable energy certificates that are issued or acquired by an electric utility or electricity service supplier on or before March 31 in a calendar year may be used by the utility or supplier to comply with the renewable portfolio standard applicable to the utility or supplier for the preceding calendar year. [2007 c.301 §10]
 
 ## Provenance & change history
 

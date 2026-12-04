@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.730 — Forfeiture for refusing copy of order or process. Chapter 34 (Wri
 
 ## Full text
 
-34.730 Forfeiture for refusing copy of order or process. Any officer or other person refusing to deliver a copy of any order, warrant, process or other authority by which the officer or person detains any person, to anyone who demands a copy, and tenders the fees therefor, shall forfeit $200 to the person so detained. AMENDMENT OF PETITION OR ACTION TO SEEK PROPER REMEDY 
+34.730 Forfeiture for refusing copy of order or process. Any officer or other person refusing to deliver a copy of any order, warrant, process or other authority by which the officer or person detains any person, to anyone who demands a copy, and tenders the fees therefor, shall forfeit $200 to the person so detained.
 
 ## Provenance & change history
 

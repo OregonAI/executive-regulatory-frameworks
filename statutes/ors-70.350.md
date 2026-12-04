@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 70.350 — Law applicable to foreign limited partnership. Chapter 70 (Limite
 
 ## Full text
 
-70.350 Law applicable to foreign limited partnership.
+70.350 Law applicable to foreign limited partnership. (1) The laws of the jurisdiction under which a foreign limited partnership is organized govern its organization and internal affairs and the liability of its limited partners.
 
-(1) The laws of the jurisdiction under which a foreign limited partnership is organized govern its organization and internal affairs and the liability of its limited partners.
-
-(2) A foreign limited partnership may not be denied registration by reason of any difference between those laws and the laws of this state. [1985 c.677 §49] 
+(2) A foreign limited partnership may not be denied registration by reason of any difference between those laws and the laws of this state. [1985 c.677 §49]
 
 ## Provenance & change history
 

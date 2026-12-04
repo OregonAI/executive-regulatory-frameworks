@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 279A.270 — Contracts with federal government for accepting gifts and acqui
 
 ## Full text
 
-279A.270 Contracts with federal government for accepting gifts and acquiring surplus property; bids not required. The Oregon Department of Administrative Services may enter into contracts with any federal government unit for the purpose of accepting gifts and for the acquisition of surplus property upon such terms and conditions as may be agreed upon, without regard to the provisions of law requiring the posting of notices or public advertising for bids or the soliciting or receiving of competitive bids. [2003 c.794 §40] 
+279A.270 Contracts with federal government for accepting gifts and acquiring surplus property; bids not required. The Oregon Department of Administrative Services may enter into contracts with any federal government unit for the purpose of accepting gifts and for the acquisition of surplus property upon such terms and conditions as may be agreed upon, without regard to the provisions of law requiring the posting of notices or public advertising for bids or the soliciting or receiving of competitive bids. [2003 c.794 §40]
 
 ## Provenance & change history
 

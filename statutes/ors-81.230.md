@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -66,7 +66,7 @@ ORS 81.230 — Definitions for ORS 81.230 to 81.263. Chapter 81 (Tender and Rece
 
 (8) “Security interest” means an interest in farm products that secures payment or performance of an obligation.
 
-(9) “Selling agent” means any person, other than a commission merchant, who is engaged in the business of negotiating the sale and purchase of any farm product on behalf of a person engaged in farming operations. [Formerly 80.100] 
+(9) “Selling agent” means any person, other than a commission merchant, who is engaged in the business of negotiating the sale and purchase of any farm product on behalf of a person engaged in farming operations. [Formerly 80.100]
 
 ## Provenance & change history
 

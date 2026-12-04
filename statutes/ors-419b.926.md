@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 419B.926 — Stay of order or judgment pending appeal. Chapter 419B (Chapter
 
 ## Full text
 
-419B.926 Stay of order or judgment pending appeal.
+419B.926 Stay of order or judgment pending appeal. (1) On its own motion or on the motion of a party, the court may stay the effect of any order or judgment made by it pending appeal as provided in ORS 19.335, 19.340 and 19.350 or other provision of law.
 
-(1) On its own motion or on the motion of a party, the court may stay the effect of any order or judgment made by it pending appeal as provided in ORS 19.335, 19.340 and 19.350 or other provision of law.
-
-(2) This section does not limit the right of a party to a stay otherwise provided for by law. [2001 c.622 §34] 
+(2) This section does not limit the right of a party to a stay otherwise provided for by law. [2001 c.622 §34]
 
 ## Provenance & change history
 

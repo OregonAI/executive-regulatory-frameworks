@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,15 +60,31 @@ ORS 329A.505 — Inspection; right to enter premises and to inspect records; inv
 
 ## Full text
 
-329A.505 Inspection; right to enter premises and to inspect records; investigation; rules.
+329A.505 Inspection; right to enter premises and to inspect records; investigation; rules. (1) At any reasonable time, an authorized representative of the Department of Early Learning and Care may conduct an inspection or investigation of a subsidized care facility, as defined in ORS 329A.250.
 
-(1) At any reasonable time, an authorized representative of the Department of Early Learning and Care may conduct an inspection or investigation of a subsidized care facility, as defined in ORS 329A.250.
+(2) When conducting an investigation under this section, the department may:
 
-(2) When conducting an investigation under this section, the department may: (a) Take evidence; (b) Take the depositions of witnesses, including the person under investigation, in the manner prescribed by law for depositions in civil actions; (c) Compel the appearance of witnesses, including the person under investigation, in the manner prescribed by law for appearances in civil actions; (d) Require answers to interrogatories; (e) Compel the production of books, papers, accounts, documents or testimony that pertains to the matter under investigation; (f) Issue subpoenas; and (g) Inspect the premises of the facility under investigation.
+(a) Take evidence;
+
+(b) Take the depositions of witnesses, including the person under investigation, in the manner prescribed by law for depositions in civil actions;
+
+(c) Compel the appearance of witnesses, including the person under investigation, in the manner prescribed by law for appearances in civil actions;
+
+(d) Require answers to interrogatories;
+
+(e) Compel the production of books, papers, accounts, documents or testimony that pertains to the matter under investigation;
+
+(f) Issue subpoenas; and
+
+(g) Inspect the premises of the facility under investigation.
 
 (3) The department may, as a condition of finalizing an inspection, require improvements, corrections or other measures to ensure that the subsidized care facility complies with the requirements under the rules adopted under this section.
 
-(4) In addition to any rules adopted under ORS 329A.500, the Early Learning Council may adopt rules to establish minimum health and safety standards for subsidized care facilities and for the administration of this section. [2015 c.698 §2; 2019 c.187 §8; 2021 c.631 §§8a,74; 2023 c.554 §36] Note: See second note under 329A.500. WORKFORCE 
+(4) In addition to any rules adopted under ORS 329A.500, the Early Learning Council may adopt rules to establish minimum health and safety standards for subsidized care facilities and for the administration of this section. [2015 c.698 §2; 2019 c.187 §8; 2021 c.631 §§8a,74; 2023 c.554 §36]
+
+Note: See second note under 329A.500.
+
+WORKFORCE
 
 ## Provenance & change history
 

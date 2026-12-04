@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,39 @@ ORS 431A.525 — Stroke Care Committee. Chapter 431A (Chapter 431A), 2025 Editio
 
 ## Full text
 
-431A.525 Stroke Care Committee.
+431A.525 Stroke Care Committee. (1) The Stroke Care Committee is established under the Oregon Health Authority.
 
-(1) The Stroke Care Committee is established under the Oregon Health Authority.
+(2) The Director of the Oregon Health Authority shall appoint at least 10 members to serve on the committee as follows:
 
-(2) The Director of the Oregon Health Authority shall appoint at least 10 members to serve on the committee as follows: (a) Two physicians who specialize in the care of stroke patients, one of whom is a neurologist; (b) One physician who specializes in emergency medicine; (c) At least three hospital administrators, or designees of hospital administrators, of whom: (A) At least one must be from a certified Comprehensive Stroke Center; (B) One must be from a certified Primary Stroke Center; and (C) One must be from a rural hospital that uses Telestroke; (d) One nurse who is a stroke coordinator or who works in an emergency department and has experience treating stroke; (e) One emergency medical services provider who works for a licensed ambulance service; (f) One health practitioner who specializes in rehabilitative medicine; and (g) One individual who has experience advocating for the care of stroke patients and who is not a health care provider.
+(a) Two physicians who specialize in the care of stroke patients, one of whom is a neurologist;
 
-(3) In appointing members under subsection
+(b) One physician who specializes in emergency medicine;
 
-(2) of this section, the director must consider the geographic diversity of this state and appoint members who are from rural areas.
+(c) At least three hospital administrators, or designees of hospital administrators, of whom:
 
-(4) For the purpose of achieving continuous improvement in the quality of stroke care, the committee shall: (a) Analyze data related to the prevention and treatment of strokes; (b) Identify potential interventions to improve stroke care; and (c) Advise the authority on meeting the objectives of the authority, including but not limited to the objectives of the emergency medical services and trauma system developed pursuant to ORS 431A.050, that are related to stroke care.
+(A) At least one must be from a certified Comprehensive Stroke Center;
+
+(B) One must be from a certified Primary Stroke Center; and
+
+(C) One must be from a rural hospital that uses Telestroke;
+
+(d) One nurse who is a stroke coordinator or who works in an emergency department and has experience treating stroke;
+
+(e) One emergency medical services provider who works for a licensed ambulance service;
+
+(f) One health practitioner who specializes in rehabilitative medicine; and
+
+(g) One individual who has experience advocating for the care of stroke patients and who is not a health care provider.
+
+(3) In appointing members under subsection (2) of this section, the director must consider the geographic diversity of this state and appoint members who are from rural areas.
+
+(4) For the purpose of achieving continuous improvement in the quality of stroke care, the committee shall:
+
+(a) Analyze data related to the prevention and treatment of strokes;
+
+(b) Identify potential interventions to improve stroke care; and
+
+(c) Advise the authority on meeting the objectives of the authority, including but not limited to the objectives of the emergency medical services and trauma system developed pursuant to ORS 431A.050, that are related to stroke care.
 
 (5) A majority of the members of the committee constitutes a quorum for the transaction of business.
 
@@ -72,7 +94,9 @@ ORS 431A.525 — Stroke Care Committee. Chapter 431A (Chapter 431A), 2025 Editio
 
 (10) The term of office of each member of the committee is four years, but a member serves at the pleasure of the director. Before the expiration of the term of a member, the director shall appoint a successor whose term begins January 1 next following. A member is eligible for reappointment. If there is a vacancy for any cause, the director shall make an appointment to become immediately effective for the unexpired term.
 
-(11) Members of the committee are not entitled to compensation, but may be reimbursed from funds available to the authority, for actual and necessary travel and other expenses incurred by them in the performance of their official duties in the manner and amounts provided for in ORS 292.495. [Formerly 431.673] Note: 431A.525 is repealed January 1, 2027. See sections 43 and 44, chapter 32, Oregon Laws 2024. 
+(11) Members of the committee are not entitled to compensation, but may be reimbursed from funds available to the authority, for actual and necessary travel and other expenses incurred by them in the performance of their official duties in the manner and amounts provided for in ORS 292.495. [Formerly 431.673]
+
+Note: 431A.525 is repealed January 1, 2027. See sections 43 and 44, chapter 32, Oregon Laws 2024.
 
 ## Provenance & change history
 

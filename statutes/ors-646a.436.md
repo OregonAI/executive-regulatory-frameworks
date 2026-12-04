@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,27 @@ ORS 646A.436 — Warrantor registration; requirements; expiration; fees; rules. 
 
 ## Full text
 
-646A.436 Warrantor registration; requirements; expiration; fees; rules.
+646A.436 Warrantor registration; requirements; expiration; fees; rules. (1) A person may not conduct business as a warrantor in this state or make a representation that the person is a warrantor in this state unless the person registers in writing with the Director of the Department of Consumer and Business Services in a form the director prescribes by rule. For purposes of this section, a person who offers for sale or sells a vehicle protection product but does not offer a warranty with the product or is not contractually obligated to any performance under the terms and conditions of a warranty that accompanies the product is not a warrantor subject to this section.
 
-(1) A person may not conduct business as a warrantor in this state or make a representation that the person is a warrantor in this state unless the person registers in writing with the Director of the Department of Consumer and Business Services in a form the director prescribes by rule. For purposes of this section, a person who offers for sale or sells a vehicle protection product but does not offer a warranty with the product or is not contractually obligated to any performance under the terms and conditions of a warranty that accompanies the product is not a warrantor subject to this section.
+(2) A registration form submitted to the director under this section shall contain the following information:
 
-(2) A registration form submitted to the director under this section shall contain the following information: (a) The warrantor’s name and telephone number and the address of the warrantor’s principal office; (b) The name, address and telephone number of the warrantor’s agent for the service of process in this state if the agent is not the warrantor; (c) The identities of the warrantor’s executive officer and officers directly responsible for the warrantor’s business operations related to vehicle protection product warranties; (d) The name, address and telephone number of any person the warrantor designates to administer the warrantor’s vehicle protection product warranties in this state; (e) A copy of each warranty form the warrantor proposes to use in this state; and (f) A copy of a warranty reimbursement insurance policy the warrantor intends to use to demonstrate the warrantor’s financial responsibility in accordance with ORS 646A.438.
+(a) The warrantor’s name and telephone number and the address of the warrantor’s principal office;
+
+(b) The name, address and telephone number of the warrantor’s agent for the service of process in this state if the agent is not the warrantor;
+
+(c) The identities of the warrantor’s executive officer and officers directly responsible for the warrantor’s business operations related to vehicle protection product warranties;
+
+(d) The name, address and telephone number of any person the warrantor designates to administer the warrantor’s vehicle protection product warranties in this state;
+
+(e) A copy of each warranty form the warrantor proposes to use in this state; and
+
+(f) A copy of a warranty reimbursement insurance policy the warrantor intends to use to demonstrate the warrantor’s financial responsibility in accordance with ORS 646A.438.
 
 (3) A warrantor shall report any changes to the information provided in this section to the director not later than 30 days after the information has changed.
 
 (4) A registration under this section expires on December 31 of each year. The director by rule shall prescribe a procedure for renewing a registration under this section.
 
-(5) A warrantor shall pay a fee in an amount the director sets by rule for each registration or renewal under this section. The fee must be in an amount that, when aggregated with all other fees collected under this section, is sufficient to pay the expenses of administering and enforcing ORS 646A.430 to 646A.450. [2007 c.685 §4] 
+(5) A warrantor shall pay a fee in an amount the director sets by rule for each registration or renewal under this section. The fee must be in an amount that, when aggregated with all other fees collected under this section, is sufficient to pay the expenses of administering and enforcing ORS 646A.430 to 646A.450. [2007 c.685 §4]
 
 ## Provenance & change history
 

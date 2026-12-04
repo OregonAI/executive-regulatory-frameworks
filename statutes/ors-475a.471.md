@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 475A.471 — Other prohibitions. Chapter 475A (Chapter 475A), 2025 Edition.
 
 ## Full text
 
-475A.471 Other prohibitions.
-
-(1) A person may not make false representations or statements to the Oregon Health Authority in order to induce or prevent action by the authority.
+475A.471 Other prohibitions. (1) A person may not make false representations or statements to the Oregon Health Authority in order to induce or prevent action by the authority.
 
 (2) A licensee may not maintain a noisy, lewd, disorderly or insanitary establishment or supply impure or otherwise deleterious psilocybin products.
 
-(3) A licensee may not misrepresent to a person or to the public any psilocybin products. [2021 c.1 §62] 
+(3) A licensee may not misrepresent to a person or to the public any psilocybin products. [2021 c.1 §62]
 
 ## Provenance & change history
 

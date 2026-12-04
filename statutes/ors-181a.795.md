@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 181A.795 — Admissibility of conclusions and recommendations. Chapter 181A 
 
 ## Full text
 
-181A.795 Admissibility of conclusions and recommendations. Conclusions and recommendations for future action made by or for a law enforcement agency that result from activities conducted pursuant to the element of a plan described in ORS 181A.780 (4)(e) are not admissible as evidence in any subsequent civil action or administrative proceeding. [Formerly 181.791] 
+181A.795 Admissibility of conclusions and recommendations. Conclusions and recommendations for future action made by or for a law enforcement agency that result from activities conducted pursuant to the element of a plan described in ORS 181A.780 (4)(e) are not admissible as evidence in any subsequent civil action or administrative proceeding. [Formerly 181.791]
 
 ## Provenance & change history
 

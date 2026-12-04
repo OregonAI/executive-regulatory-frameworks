@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 468A.735 — Alternatives to protection requirements; approval. Chapter 468A
 
 ## Full text
 
-468A.735 Alternatives to protection requirements; approval. Subject to the direction of the Environmental Quality Commission, the Director of the Department of Environmental Quality may approve, on a case-by-case basis, an alternative to a specific worker and public health protection requirement for an asbestos abatement project if the contractor or facility owner or operator submits a written description of the alternative procedure and demonstrates to the director’s satisfaction that the proposed alternative procedure provides worker and public health protection equivalent to the protection that would be provided by the waived provisions. [Formerly 468.889] 
+468A.735 Alternatives to protection requirements; approval. Subject to the direction of the Environmental Quality Commission, the Director of the Department of Environmental Quality may approve, on a case-by-case basis, an alternative to a specific worker and public health protection requirement for an asbestos abatement project if the contractor or facility owner or operator submits a written description of the alternative procedure and demonstrates to the director’s satisfaction that the proposed alternative procedure provides worker and public health protection equivalent to the protection that would be provided by the waived provisions. [Formerly 468.889]
 
 ## Provenance & change history
 

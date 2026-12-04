@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,23 @@ ORS 87.202 — Statement of account of foreclosure sale. Chapter 87 (Statutory L
 
 ## Full text
 
-87.202 Statement of account of foreclosure sale.
+87.202 Statement of account of foreclosure sale. (1) A person that forecloses a lien created under ORS 87.152 to 87.162 by sale shall file a statement of account that the person verifies by oath with the recording officer of the county in which the sale took place if:
 
-(1) A person that forecloses a lien created under ORS 87.152 to 87.162 by sale shall file a statement of account that the person verifies by oath with the recording officer of the county in which the sale took place if: (a) The chattel sold at the foreclosure sale has a fair market value of $1,000 or more; or (b) The chattel sold at the foreclosure sale is an animal that bears a brand or other mark recorded with the State Department of Agriculture under ORS chapter 604.
+(a) The chattel sold at the foreclosure sale has a fair market value of $1,000 or more; or
 
-(2) The statement of account required under subsection
+(b) The chattel sold at the foreclosure sale is an animal that bears a brand or other mark recorded with the State Department of Agriculture under ORS chapter 604.
 
-(1) of this section must show: (a) The amount of the lien claim and the cost of foreclosing the lien; (b) A copy of the published or posted notice of foreclosure sale; (c) The amount received for the chattel sold at the sale; and (d) The name of each person that received proceeds from the foreclosure sale as described in ORS 87.206 and the amount each person received.
+(2) The statement of account required under subsection (1) of this section must show:
 
-(3) A person that files a statement of account under this section shall send a copy of the statement by registered or certified mail to the last-known address of the owner of the chattel sold at the foreclosure sale. If the chattel sold at a foreclosure sale is an animal that bears a brand or other mark recorded with the State Department of Agriculture under ORS chapter 604, a person that files a statement of account under this section shall send a copy of the statement to the State Department of Agriculture. [1975 c.648 §13; 2005 c.86 §2; 2013 c.206 §1] 
+(a) The amount of the lien claim and the cost of foreclosing the lien;
+
+(b) A copy of the published or posted notice of foreclosure sale;
+
+(c) The amount received for the chattel sold at the sale; and
+
+(d) The name of each person that received proceeds from the foreclosure sale as described in ORS 87.206 and the amount each person received.
+
+(3) A person that files a statement of account under this section shall send a copy of the statement by registered or certified mail to the last-known address of the owner of the chattel sold at the foreclosure sale. If the chattel sold at a foreclosure sale is an animal that bears a brand or other mark recorded with the State Department of Agriculture under ORS chapter 604, a person that files a statement of account under this section shall send a copy of the statement to the State Department of Agriculture. [1975 c.648 §13; 2005 c.86 §2; 2013 c.206 §1]
 
 ## Provenance & change history
 

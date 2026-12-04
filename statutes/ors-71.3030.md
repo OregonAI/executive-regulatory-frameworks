@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,11 @@ ORS 71.3030 — Course of performance, course of dealing and usage of trade. Cha
 
 ## Full text
 
-71.3030 Course of performance, course of dealing and usage of trade.
+71.3030 Course of performance, course of dealing and usage of trade. (1) A “course of performance” is a sequence of conduct between the parties to a particular transaction that exists if:
 
-(1) A “course of performance” is a sequence of conduct between the parties to a particular transaction that exists if: (a) The agreement of the parties with respect to the transaction involves repeated occasions for performance by a party; and (b) The other party, with knowledge of the nature of the performance and opportunity for objection to it, accepts the performance or acquiesces in it without objection.
+(a) The agreement of the parties with respect to the transaction involves repeated occasions for performance by a party; and
+
+(b) The other party, with knowledge of the nature of the performance and opportunity for objection to it, accepts the performance or acquiesces in it without objection.
 
 (2) A “course of dealing” is a sequence of conduct concerning previous transactions between the parties to a particular transaction that is fairly to be regarded as establishing a common basis of understanding for interpreting the parties’ expressions and other conduct.
 
@@ -58,13 +60,19 @@ ORS 71.3030 — Course of performance, course of dealing and usage of trade. Cha
 
 (4) A course of performance or course of dealing between the parties or usage of trade in the vocation or trade in which the parties are engaged or of which they are or should be aware is relevant in ascertaining the meaning of the parties’ agreement, may give particular meaning to specific terms of the agreement and may supplement or qualify the terms of the agreement. A usage of trade applicable in the place in which part of the performance under the agreement is to occur may be so utilized as to that part of the performance.
 
-(5) Except as otherwise provided in subsection
+(5) Except as otherwise provided in subsection (6) of this section, the express terms of an agreement and any applicable course of performance, course of dealing or usage of trade must be construed whenever reasonable as consistent with each other. If such a construction is unreasonable:
 
-(6) of this section, the express terms of an agreement and any applicable course of performance, course of dealing or usage of trade must be construed whenever reasonable as consistent with each other. If such a construction is unreasonable: (a) Express terms prevail over course of performance, course of dealing and usage of trade; (b) Course of performance prevails over course of dealing and usage of trade; and (c) Course of dealing prevails over usage of trade.
+(a) Express terms prevail over course of performance, course of dealing and usage of trade;
+
+(b) Course of performance prevails over course of dealing and usage of trade; and
+
+(c) Course of dealing prevails over usage of trade.
 
 (6) Subject to ORS 72.2090, a course of performance is relevant to show a waiver or modification of any term inconsistent with the course of performance.
 
-(7) Evidence of a relevant usage of trade offered by one party is not admissible unless that party has given the other party notice that the court finds sufficient to prevent unfair surprise to the other party. [2009 c.181 §16] Note: See note under 71.3010. 
+(7) Evidence of a relevant usage of trade offered by one party is not admissible unless that party has given the other party notice that the court finds sufficient to prevent unfair surprise to the other party. [2009 c.181 §16]
+
+Note: See note under 71.3010.
 
 ## Provenance & change history
 

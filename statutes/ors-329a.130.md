@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,7 @@ ORS 329A.130 — Resource and referral entities required to match funds; rules. 
 
 ## Full text
 
-329A.130 Resource and referral entities required to match funds; rules. A resource and referral entity must match funds as required by the Early Learning Council by rule. [Formerly 657A.130; 2017 c.187 §5; 2019 c.148 §2] 
+329A.130 Resource and referral entities required to match funds; rules. A resource and referral entity must match funds as required by the Early Learning Council by rule. [Formerly 657A.130; 2017 c.187 §5; 2019 c.148 §2]
 
 ## Provenance & change history
 

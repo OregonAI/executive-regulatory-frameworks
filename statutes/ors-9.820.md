@@ -23,7 +23,7 @@ enacted: 1963
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 9.820 — Law libraries in Multnomah County. Chapter 9 (Oregon State Bar; At
 
 ## Full text
 
-9.820 Law libraries in Multnomah County.
+9.820 Law libraries in Multnomah County. (1) In all counties containing more than 700,000 inhabitants, according to the latest federal decennial census, the governing body of the county may:
 
-(1) In all counties containing more than 700,000 inhabitants, according to the latest federal decennial census, the governing body of the county may: (a) Enter into an intergovernmental agreement with the Judicial Department to provide law library services; or (b) Enter into a contract with any law library association or corporation owning and maintaining a law library in the county at or convenient to the courthouse, for the use of the library by the judges of the circuit and county courts, county commissioners, district attorney and all licensees of the bar.
+(a) Enter into an intergovernmental agreement with the Judicial Department to provide law library services; or
 
-(2) Law library services may include services provided by a family law facilitation program established under ORS 3.428 or a court facilitation program established under ORS 3.445. [Amended by 1963 c.519 §1; 1965 c.619 §3; 2011 c.595 §105; 2018 c.29 §1; 2025 c.32 §59] 
+(b) Enter into a contract with any law library association or corporation owning and maintaining a law library in the county at or convenient to the courthouse, for the use of the library by the judges of the circuit and county courts, county commissioners, district attorney and all licensees of the bar.
+
+(2) Law library services may include services provided by a family law facilitation program established under ORS 3.428 or a court facilitation program established under ORS 3.445. [Amended by 1963 c.519 §1; 1965 c.619 §3; 2011 c.595 §105; 2018 c.29 §1; 2025 c.32 §59]
 
 ## Provenance & change history
 

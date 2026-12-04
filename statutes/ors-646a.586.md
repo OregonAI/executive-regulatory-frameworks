@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,27 @@ ORS 646A.586 — Data protection assessment for processing activities with heigh
 
 ## Full text
 
-646A.586 Data protection assessment for processing activities with heightened risk of harm; criteria for conducting data protection assessment; provision to Attorney General; retention of records; confidentiality. (1)(a) A controller shall conduct and document a data protection assessment for each of the controller’s processing activities that presents a heightened risk of harm to a consumer. (b) Processing activities that present a heightened risk of harm to a consumer include: (A) Processing personal data for the purpose of targeted advertising; (B) Processing sensitive data; (C) Selling personal data; and (D) Using the personal data for purposes of profiling, if the profiling presents a reasonably foreseeable risk of: (i) Unfair or deceptive treatment of, or unlawful disparate impact on, consumers; (ii) Financial, physical or reputational injury to consumers; (iii) Physical or other types of intrusion upon a consumer’s solitude, seclusion or private affairs or concerns, if the intrusion would be offensive to a reasonable person; or (iv) Other substantial injury to consumers. (c) A single data protection assessment may address a comparable set of processing operations that present a similar heightened risk of harm.
+646A.586 Data protection assessment for processing activities with heightened risk of harm; criteria for conducting data protection assessment; provision to Attorney General; retention of records; confidentiality. (1)(a) A controller shall conduct and document a data protection assessment for each of the controller’s processing activities that presents a heightened risk of harm to a consumer.
+
+(b) Processing activities that present a heightened risk of harm to a consumer include:
+
+(A) Processing personal data for the purpose of targeted advertising;
+
+(B) Processing sensitive data;
+
+(C) Selling personal data; and
+
+(D) Using the personal data for purposes of profiling, if the profiling presents a reasonably foreseeable risk of:
+
+(i) Unfair or deceptive treatment of, or unlawful disparate impact on, consumers;
+
+(ii) Financial, physical or reputational injury to consumers;
+
+(iii) Physical or other types of intrusion upon a consumer’s solitude, seclusion or private affairs or concerns, if the intrusion would be offensive to a reasonable person; or
+
+(iv) Other substantial injury to consumers.
+
+(c) A single data protection assessment may address a comparable set of processing operations that present a similar heightened risk of harm.
 
 (2) A data protection assessment shall identify and weigh how processing personal data may directly or indirectly benefit the controller, the consumer, other stakeholders and the public against potential risks to the consumer, taking into account how safeguards the controller employs can mitigate the risks. In conducting the assessment, the controller shall consider how deidentified data might reduce risks, the reasonable expectations of consumers, the context in which the data is processed and the relationship between the controller and the consumers whose personal data the controller will process.
 
@@ -60,7 +80,7 @@ ORS 646A.586 — Data protection assessment for processing activities with heigh
 
 (6) A controller shall retain for at least five years all data protection assessments the controller conducts under this section.
 
-(7) A data protection assessment is confidential and is not subject to disclosure under ORS 192.311 to 192.478. [2023 c.369 §8] 
+(7) A data protection assessment is confidential and is not subject to disclosure under ORS 192.311 to 192.478. [2023 c.369 §8]
 
 ## Provenance & change history
 

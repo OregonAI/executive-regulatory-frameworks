@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 18.989 — Equitable interests in property. Chapter 18 (Judgments), 2025 Edi
 
 ## Full text
 
-18.989 Equitable interests in property.
+18.989 Equitable interests in property. (1) Except as provided in subsection (3) of this section, an equitable interest in property may be sold pursuant to a writ of execution only if:
 
-(1) Except as provided in subsection
+(a) An order or judgment specifically authorizes the sale of the equitable interest; and
 
-(3) of this section, an equitable interest in property may be sold pursuant to a writ of execution only if: (a) An order or judgment specifically authorizes the sale of the equitable interest; and (b) The writ of execution specifically directs the sale of the equitable interest.
+(b) The writ of execution specifically directs the sale of the equitable interest.
 
 (2) If a writ of execution specifically directs the sale of the equitable interest in property, the judgment creditor must submit a copy of the order or judgment authorizing the sale with the instructions to the sheriff required by ORS 18.875.
 

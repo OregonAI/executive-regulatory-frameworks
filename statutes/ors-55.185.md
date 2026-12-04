@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 55.185 — Submission of record. Chapter 55 (Appeals), 2025 Edition.
 
 ## Full text
 
-55.185 Submission of record.
-
-(1) The justice court shall submit the case record described in ORS 51.115 to the circuit court immediately and no later than 30 days after the date the notice of appeal was filed, or no later than 10 days if the defendant is in custody.
+55.185 Submission of record. (1) The justice court shall submit the case record described in ORS 51.115 to the circuit court immediately and no later than 30 days after the date the notice of appeal was filed, or no later than 10 days if the defendant is in custody.
 
 (2) The circuit court by order may extend the time for the justice court to submit the case record.
 
-(3) If the justice court and the circuit court agree, the justice court may submit its case record, or make the case record available, to the circuit court in electronic form. If the circuit court does not agree to accept the justice court record in electronic form, the justice court shall submit a paper copy of the case record to the circuit court. [2025 c.268 §12] 
+(3) If the justice court and the circuit court agree, the justice court may submit its case record, or make the case record available, to the circuit court in electronic form. If the circuit court does not agree to accept the justice court record in electronic form, the justice court shall submit a paper copy of the case record to the circuit court. [2025 c.268 §12]
 
 ## Provenance & change history
 

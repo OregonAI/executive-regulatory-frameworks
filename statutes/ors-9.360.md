@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.360 — Compelling delivery by attorney of money or papers. Chapter 9 (Ore
 
 ## Full text
 
-9.360 Compelling delivery by attorney of money or papers. When an attorney refuses to deliver over money or papers to a person from whom or for whom the attorney has received them in the course of professional employment, the attorney may be required by an order of the court in which a judicial proceeding was prosecuted or defended, or if none were prosecuted or defended, then by an order of the circuit court or judge thereof for the county where such attorney resides or may be found, to do so within a specified time, or show cause why the attorney should not be punished for a contempt. 
+9.360 Compelling delivery by attorney of money or papers. When an attorney refuses to deliver over money or papers to a person from whom or for whom the attorney has received them in the course of professional employment, the attorney may be required by an order of the court in which a judicial proceeding was prosecuted or defended, or if none were prosecuted or defended, then by an order of the circuit court or judge thereof for the county where such attorney resides or may be found, to do so within a specified time, or show cause why the attorney should not be punished for a contempt.
 
 ## Provenance & change history
 

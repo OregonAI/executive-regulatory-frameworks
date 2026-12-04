@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 18.988 — Seller’s right to receive payments under land sale contract. Ch
 
 ## Full text
 
-18.988 Seller’s right to receive payments under land sale contract.
+18.988 Seller’s right to receive payments under land sale contract. (1) Except as provided by this section, the right of a seller to receive payments under a land sale contract, as defined by ORS 18.960:
 
-(1) Except as provided by this section, the right of a seller to receive payments under a land sale contract, as defined by ORS 18.960: (a) May not be sold pursuant to a writ of garnishment; (b) May be sold only under a writ of execution in conjunction with a sale of the seller’s interest in the real property; and (c) Must be levied on and sold in the same manner as provided for real property under ORS 18.860 to 18.993.
+(a) May not be sold pursuant to a writ of garnishment;
 
-(2) This section does not affect the ability of a judgment creditor to garnish payments owed to a seller under a land sale contract, as defined by ORS 18.960, that are due when the writ of garnishment is delivered or within 45 days after the writ of garnishment is delivered, as provided by ORS 18.685 (5). [2005 c.542 §51] 
+(b) May be sold only under a writ of execution in conjunction with a sale of the seller’s interest in the real property; and
+
+(c) Must be levied on and sold in the same manner as provided for real property under ORS 18.860 to 18.993.
+
+(2) This section does not affect the ability of a judgment creditor to garnish payments owed to a seller under a land sale contract, as defined by ORS 18.960, that are due when the writ of garnishment is delivered or within 45 days after the writ of garnishment is delivered, as provided by ORS 18.685 (5). [2005 c.542 §51]
 
 ## Provenance & change history
 

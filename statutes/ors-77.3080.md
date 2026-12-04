@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 77.3080 — Enforcement of carrier’s lien. Chapter 77 (Warehouse Receipts,
 
 ## Full text
 
-77.3080 Enforcement of carrier’s lien.
-
-(1) A carrier’s lien on goods may be enforced by public or private sale of the goods, in bulk or in packages, at any time or place and on any terms that are commercially reasonable, after notifying all persons known to claim an interest in the goods. The notification must include a statement of the amount due, the nature of the proposed sale and the time and place of any public sale. The fact that a better price could have been obtained by a sale at a different time or in a method different from that selected by the carrier is not of itself sufficient to establish that the sale was not made in a commercially reasonable manner. The carrier sells goods in a commercially reasonable manner if the carrier sells the goods in the usual manner in any recognized market therefor, sells at the price current in that market at the time of sale or otherwise sells in conformity with commercially reasonable practices among dealers in the type of goods sold. A sale of more goods than apparently necessary to be offered to ensure satisfaction of the obligation is not commercially reasonable except in cases covered by the preceding sentence.
+77.3080 Enforcement of carrier’s lien. (1) A carrier’s lien on goods may be enforced by public or private sale of the goods, in bulk or in packages, at any time or place and on any terms that are commercially reasonable, after notifying all persons known to claim an interest in the goods. The notification must include a statement of the amount due, the nature of the proposed sale and the time and place of any public sale. The fact that a better price could have been obtained by a sale at a different time or in a method different from that selected by the carrier is not of itself sufficient to establish that the sale was not made in a commercially reasonable manner. The carrier sells goods in a commercially reasonable manner if the carrier sells the goods in the usual manner in any recognized market therefor, sells at the price current in that market at the time of sale or otherwise sells in conformity with commercially reasonable practices among dealers in the type of goods sold. A sale of more goods than apparently necessary to be offered to ensure satisfaction of the obligation is not commercially reasonable except in cases covered by the preceding sentence.
 
 (2) Before any sale pursuant to this section any person claiming a right in the goods may pay the amount necessary to satisfy the lien and the reasonable expenses incurred in complying with this section. In that event, the goods may not be sold but must be retained by the carrier subject to the terms of the bill of lading and this chapter.
 
@@ -62,11 +60,9 @@ ORS 77.3080 — Enforcement of carrier’s lien. Chapter 77 (Warehouse Receipts,
 
 (6) The rights provided by this section are in addition to all other rights allowed by law to a creditor against a debtor.
 
-(7) A carrier’s lien may be enforced pursuant to either subsection
+(7) A carrier’s lien may be enforced pursuant to either subsection (1) of this section or the procedure set forth in ORS 77.2100 (2).
 
-(1) of this section or the procedure set forth in ORS 77.2100 (2).
-
-(8) A carrier is liable for damages caused by failure to comply with the requirements for sale under this section and in case of willful violation is liable for conversion. [1961 c.726 §77.3080; 2009 c.181 §71] 
+(8) A carrier is liable for damages caused by failure to comply with the requirements for sale under this section and in case of willful violation is liable for conversion. [1961 c.726 §77.3080; 2009 c.181 §71]
 
 ## Provenance & change history
 

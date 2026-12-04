@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,13 +60,35 @@ ORS 468B.555 — Trading program development; priorities; fees. Chapter 468B (Ch
 
 ## Full text
 
-468B.555 Trading program development; priorities; fees.
+468B.555 Trading program development; priorities; fees. (1) The Department of Environmental Quality shall develop and implement a pollutant reduction trading program as a means of achieving water quality objectives and standards in this state. The department shall develop the program in a manner that complies with state and federal water quality regulations and promotes economic efficiency.
 
-(1) The Department of Environmental Quality shall develop and implement a pollutant reduction trading program as a means of achieving water quality objectives and standards in this state. The department shall develop the program in a manner that complies with state and federal water quality regulations and promotes economic efficiency.
+(2) In developing the program, the department shall place a priority on trades that improve the water quality of the Willamette River and on the following pollutants or conditions:
 
-(2) In developing the program, the department shall place a priority on trades that improve the water quality of the Willamette River and on the following pollutants or conditions: (a) Nitrogenous and phosphorous compounds commonly referred to as nutrients; (b) Sediment; (c) Temperature; (d) Biological oxygen demand; and (e) Chemical oxygen demand.
+(a) Nitrogenous and phosphorous compounds commonly referred to as nutrients;
 
-(3) The department shall: (a) Develop a procedure to assist persons entering into an agreement to offset or trade quantities of pollutants under this section in a manner that results in a net reduction of pollutants, assists in meeting water quality standards and implements total maximum daily load allocations; (b) Provide oversight and administration of agreements entered into under this section; (c) Minimize administrative and technical requirements in order to encourage and facilitate pollutant trading under this section; and (d) Emphasize practical procedures for pollutant trading that can be implemented using reasonable estimations and engineering judgment. (4)(a) The department may assess reasonable fees to a party engaging in pollutant reduction trading under this section to offset its administrative costs associated with the pollutant reduction trading program. (b) The department shall make every effort to minimize fees to facilitate and encourage pollutant trading. (c) Fees collected by the department under this section shall be deposited in the State Treasury to the credit of an account of the department and are continuously appropriated to the department.
+(b) Sediment;
+
+(c) Temperature;
+
+(d) Biological oxygen demand; and
+
+(e) Chemical oxygen demand.
+
+(3) The department shall:
+
+(a) Develop a procedure to assist persons entering into an agreement to offset or trade quantities of pollutants under this section in a manner that results in a net reduction of pollutants, assists in meeting water quality standards and implements total maximum daily load allocations;
+
+(b) Provide oversight and administration of agreements entered into under this section;
+
+(c) Minimize administrative and technical requirements in order to encourage and facilitate pollutant trading under this section; and
+
+(d) Emphasize practical procedures for pollutant trading that can be implemented using reasonable estimations and engineering judgment.
+
+(4)(a) The department may assess reasonable fees to a party engaging in pollutant reduction trading under this section to offset its administrative costs associated with the pollutant reduction trading program.
+
+(b) The department shall make every effort to minimize fees to facilitate and encourage pollutant trading.
+
+(c) Fees collected by the department under this section shall be deposited in the State Treasury to the credit of an account of the department and are continuously appropriated to the department.
 
 (5) The department shall seek any approvals, waivers or authorizations from the United States Environmental Protection Agency necessary to implement the program.
 

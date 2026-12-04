@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 468A.836 — Program to support community monitoring of air quality conditio
 
 ## Full text
 
-468A.836 Program to support community monitoring of air quality conditions caused by smoke.
+468A.836 Program to support community monitoring of air quality conditions caused by smoke. (1) The Department of Environmental Quality shall establish and implement a program to support communities across this state in monitoring, interpreting and communicating data related to ambient air quality conditions caused by smoke.
 
-(1) The Department of Environmental Quality shall establish and implement a program to support communities across this state in monitoring, interpreting and communicating data related to ambient air quality conditions caused by smoke.
+(2) As part of the program, the department shall:
 
-(2) As part of the program, the department shall: (a) Conduct community outreach in areas of this state that are prone to poor air quality attributable to smoke events. (b) Deploy air quality monitoring equipment in a manner sufficient to evaluate smoke events. (c) Monitor meteorological conditions in a manner sufficient to forecast smoke impacts. [2021 c.592 §13b; 2024 c.26 §6] Note: See note under 468A.830. 
+(a) Conduct community outreach in areas of this state that are prone to poor air quality attributable to smoke events.
+
+(b) Deploy air quality monitoring equipment in a manner sufficient to evaluate smoke events.
+
+(c) Monitor meteorological conditions in a manner sufficient to forecast smoke impacts. [2021 c.592 §13b; 2024 c.26 §6]
+
+Note: See note under 468A.830.
 
 ## Provenance & change history
 

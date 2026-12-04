@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,23 @@ ORS 67.610 — Effect of changes in partnership on limited liability partnership
 
 ## Full text
 
-67.610 Effect of changes in partnership on limited liability partnership status and liability of partners; amendment of application for registration.
-
-(1) The status of a partnership as a limited liability partnership is not affected by changes, occurring after the filing of an application for registration, in the information stated in the application. The partnership is not required to amend or correct the application for registration with respect to the changes, but is required to provide accurate information in any annual report that is subsequently filed.
+67.610 Effect of changes in partnership on limited liability partnership status and liability of partners; amendment of application for registration. (1) The status of a partnership as a limited liability partnership is not affected by changes, occurring after the filing of an application for registration, in the information stated in the application. The partnership is not required to amend or correct the application for registration with respect to the changes, but is required to provide accurate information in any annual report that is subsequently filed.
 
 (2) The dissolution or winding up of a limited liability partnership does not affect the liability of a partner under ORS 67.105 for any obligation incurred while the partnership was a limited liability partnership.
 
-(3) The status of a partnership as a limited liability partnership is not affected by errors in the information stated in an application for registration. The partnership shall correct any errors in the application by amending its registration in accordance with subsection
+(3) The status of a partnership as a limited liability partnership is not affected by errors in the information stated in an application for registration. The partnership shall correct any errors in the application by amending its registration in accordance with subsection (4) of this section.
 
-(4) of this section.
+(4) Consistent with the provisions of this chapter, a limited liability partnership may amend its application for registration at any time. A limited liability partnership amending its application shall deliver the amendment to the office of the Secretary of State for filing. The amendment shall contain:
 
-(4) Consistent with the provisions of this chapter, a limited liability partnership may amend its application for registration at any time. A limited liability partnership amending its application shall deliver the amendment to the office of the Secretary of State for filing. The amendment shall contain: (a) The name of the limited liability partnership; (b) The date of filing of the initial application for registration; (c) The text of each amendment adopted; and (d) The date of adoption of each amendment.
+(a) The name of the limited liability partnership;
 
-(5) An amendment of an application for registration is effective when filed or at a later effective date specified in the amendment. [1997 c.775 §58] 
+(b) The date of filing of the initial application for registration;
+
+(c) The text of each amendment adopted; and
+
+(d) The date of adoption of each amendment.
+
+(5) An amendment of an application for registration is effective when filed or at a later effective date specified in the amendment. [1997 c.775 §58]
 
 ## Provenance & change history
 

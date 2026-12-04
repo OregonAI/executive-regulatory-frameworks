@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 21.145 — Simple proceeding filing fee. Chapter 21 (State Court Fees), 2025
 
 (3) Guardianship proceedings under ORS chapter 125.
 
-(4) Any other action or proceeding that is statutorily made subject to the fee established by this section. [2011 c.595 §13; 2013 c.685 §§31,31a; 2014 c.76 §5; 2017 c.663 §3; 2019 c.605 §2] 
+(4) Any other action or proceeding that is statutorily made subject to the fee established by this section. [2011 c.595 §13; 2013 c.685 §§31,31a; 2014 c.76 §5; 2017 c.663 §3; 2019 c.605 §2]
 
 ## Provenance & change history
 

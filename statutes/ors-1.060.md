@@ -23,7 +23,7 @@ enacted: 1971
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,17 @@ ORS 1.060 — Days for transaction of judicial business; exceptions. Chapter 1 (
 
 ## Full text
 
-1.060 Days for transaction of judicial business; exceptions.
+1.060 Days for transaction of judicial business; exceptions. (1) Except as provided in subsection (2) of this section, the courts of justice may be held and judicial business transacted on any day.
 
-(1) Except as provided in subsection
+(2) On any legal holiday in this state no court may be open or transact any judicial business for any purpose except:
 
-(2) of this section, the courts of justice may be held and judicial business transacted on any day.
+(a) To give instructions to a jury then deliberating upon its verdict;
 
-(2) On any legal holiday in this state no court may be open or transact any judicial business for any purpose except: (a) To give instructions to a jury then deliberating upon its verdict; (b) To receive the verdict of a jury, or to discharge a jury in case of its inability to agree upon a verdict; or (c) For the exercise of the powers of a magistrate in criminal actions or proceedings of a criminal nature.
+(b) To receive the verdict of a jury, or to discharge a jury in case of its inability to agree upon a verdict; or
 
-(3) Except to the extent provided by the order, a court may not be open or transact judicial business for any purpose when the court is closed by an order of the Chief Justice. [Amended by 1971 c.240 §1; 1973 c.512 §1; 1981 s.s. c.3 §21; 2002 s.s.1 c.10 §7] 
+(c) For the exercise of the powers of a magistrate in criminal actions or proceedings of a criminal nature.
+
+(3) Except to the extent provided by the order, a court may not be open or transact judicial business for any purpose when the court is closed by an order of the Chief Justice. [Amended by 1971 c.240 §1; 1973 c.512 §1; 1981 s.s. c.3 §21; 2002 s.s.1 c.10 §7]
 
 ## Provenance & change history
 

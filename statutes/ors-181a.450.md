@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 181A.450 — Child abuse and domestic violence training; report. Chapter 181
 
 ## Full text
 
-181A.450 Child abuse and domestic violence training; report. No later than January 1 of each year, the Department of Public Safety Standards and Training, in consultation with the Board on Public Safety Standards and Training, shall submit to the Legislative Assembly, as provided in ORS 192.245, a report on the implementation of child abuse and domestic violence training provided by the department. [Formerly 181.712] 
+181A.450 Child abuse and domestic violence training; report. No later than January 1 of each year, the Department of Public Safety Standards and Training, in consultation with the Board on Public Safety Standards and Training, shall submit to the Legislative Assembly, as provided in ORS 192.245, a report on the implementation of child abuse and domestic violence training provided by the department. [Formerly 181.712]
 
 ## Provenance & change history
 

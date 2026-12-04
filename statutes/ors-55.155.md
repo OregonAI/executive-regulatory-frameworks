@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 55.155 — Definition for ORS 55.160 to 55.335. Chapter 55 (Appeals), 2025 E
 
 (1) On appeal from a judgment of conviction and sentence, the entire case; or
 
-(2) On appeal from a pretrial order or order entered after trial, or an amended or corrected judgment, the order or judgment from which the appeal is taken and any issue, factual or legal, necessary to decide the appeal. [2025 c.268 §6b] 
+(2) On appeal from a pretrial order or order entered after trial, or an amended or corrected judgment, the order or judgment from which the appeal is taken and any issue, factual or legal, necessary to decide the appeal. [2025 c.268 §6b]
 
 ## Provenance & change history
 

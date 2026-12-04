@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 431A.194 — Licensure requirement. Chapter 431A (Chapter 431A), 2025 Editio
 
 ## Full text
 
-431A.194 Licensure requirement. A person may not make a retail sale of a tobacco product or an inhalant delivery system at or from a premises located in this state unless the person sells the tobacco product or inhalant delivery system at or from a premises licensed or otherwise authorized under ORS 431A.198 or 431A.220. [2021 c.586 §3] 
+431A.194 Licensure requirement. A person may not make a retail sale of a tobacco product or an inhalant delivery system at or from a premises located in this state unless the person sells the tobacco product or inhalant delivery system at or from a premises licensed or otherwise authorized under ORS 431A.198 or 431A.220. [2021 c.586 §3]
 
 ## Provenance & change history
 

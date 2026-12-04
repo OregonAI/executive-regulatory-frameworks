@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,15 @@ ORS 743B.452 — Interest on unpaid claims. Chapter 743B (Chapter 743B), 2025 Ed
 
 ## Full text
 
-743B.452 Interest on unpaid claims.
+743B.452 Interest on unpaid claims. (1) An insurer that fails to pay a claim to a provider within the timelines established in ORS 743B.450 shall pay simple interest of 12 percent per annum on the unpaid amount of the claim that is due and owing, accruing from the date after the payment was due until the claim is paid. Interest on any overdue payment for a claim begins to accrue on the 31st day after:
 
-(1) An insurer that fails to pay a claim to a provider within the timelines established in ORS 743B.450 shall pay simple interest of 12 percent per annum on the unpaid amount of the claim that is due and owing, accruing from the date after the payment was due until the claim is paid. Interest on any overdue payment for a claim begins to accrue on the 31st day after: (a) The date on which the insurer received the claim; or (b) The date the insurer receives the requested additional information.
+(a) The date on which the insurer received the claim; or
+
+(b) The date the insurer receives the requested additional information.
 
 (2) The interest is payable with the payment of the claim. An insurer is not required to pay interest that is in the amount of $2 or less on any claim.
 
-(3) The availability of interest under subsection
-
-(1) of this section is in addition to and not in lieu of administrative actions and penalties that may be imposed by the Director of the Department of Consumer and Business Services under the Insurance Code. [Formerly 743.913] 
+(3) The availability of interest under subsection (1) of this section is in addition to and not in lieu of administrative actions and penalties that may be imposed by the Director of the Department of Consumer and Business Services under the Insurance Code. [Formerly 743.913]
 
 ## Provenance & change history
 

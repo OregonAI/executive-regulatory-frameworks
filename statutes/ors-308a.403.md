@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 308A.403 — Legislative intent. Chapter 308A (Chapter 308A), 2025 Edition.
 
 ## Full text
 
-308A.403 Legislative intent.
-
-(1) The Legislative Assembly declares that the protection and preservation of the wildlife resources of this state ought to be encouraged by recognizing wildlife habitat conservation and management as a legitimate land use.
+308A.403 Legislative intent. (1) The Legislative Assembly declares that the protection and preservation of the wildlife resources of this state ought to be encouraged by recognizing wildlife habitat conservation and management as a legitimate land use.
 
 (2) The Legislative Assembly further declares that ORS 308A.403 to 308A.430 are intended to allow for the conservation and management of wildlife habitat.
 
-(3) The Legislative Assembly recognizes that the integration of wildlife habitat conservation and management plans with generally accepted agricultural and forestry practices is an important element in exercising good land stewardship. [2003 c.539 §3] 
+(3) The Legislative Assembly recognizes that the integration of wildlife habitat conservation and management plans with generally accepted agricultural and forestry practices is an important element in exercising good land stewardship. [2003 c.539 §3]
 
 ## Provenance & change history
 

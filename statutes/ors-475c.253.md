@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 475C.253 — Labeling of industrial hemp commodity or product. Chapter 475C 
 
 ## Full text
 
-475C.253 Labeling of industrial hemp commodity or product.
+475C.253 Labeling of industrial hemp commodity or product. (1) An industrial hemp product or commodity offered for sale by a marijuana retailer that holds a license issued under ORS 475C.097 must carry a label that clearly identifies whether the product or commodity is derived from hemp or marijuana.
 
-(1) An industrial hemp product or commodity offered for sale by a marijuana retailer that holds a license issued under ORS 475C.097 must carry a label that clearly identifies whether the product or commodity is derived from hemp or marijuana.
-
-(2) The Oregon Liquor and Cannabis Commission may inspect the premises of a marijuana retailer that holds a license issued under ORS 475C.097 to ensure compliance with this section. [Formerly 475B.253] 
+(2) The Oregon Liquor and Cannabis Commission may inspect the premises of a marijuana retailer that holds a license issued under ORS 475C.097 to ensure compliance with this section. [Formerly 475B.253]
 
 ## Provenance & change history
 

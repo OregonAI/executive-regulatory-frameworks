@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 659A.355 — Discrimination based on wage inquiry or wage complaint; excepti
 
 ## Full text
 
-659A.355 Discrimination based on wage inquiry or wage complaint; exception.
+659A.355 Discrimination based on wage inquiry or wage complaint; exception. (1) It is an unlawful employment practice for an employer to discharge, demote or suspend, or to discriminate or retaliate against, an employee with regard to promotion, compensation or other terms, conditions or privileges of employment because the employee has:
 
-(1) It is an unlawful employment practice for an employer to discharge, demote or suspend, or to discriminate or retaliate against, an employee with regard to promotion, compensation or other terms, conditions or privileges of employment because the employee has: (a) Inquired about, discussed or disclosed in any manner the wages of the employee or of another employee; or (b) Made a charge, filed a complaint or instituted, or caused to be instituted, an investigation, proceeding, hearing or action based on the disclosure of wage information by the employee.
+(a) Inquired about, discussed or disclosed in any manner the wages of the employee or of another employee; or
 
-(2) This section does not apply to an employee who has access to wage information of employees as part of the job functions of the employee’s position and discloses the wages of those employees to individuals not authorized access to the information, unless the disclosure is in response to a charge or complaint or is in furtherance of an investigation, proceeding, hearing or action, including but not limited to an investigation conducted by the employer. [2015 c.307 §2] 
+(b) Made a charge, filed a complaint or instituted, or caused to be instituted, an investigation, proceeding, hearing or action based on the disclosure of wage information by the employee.
+
+(2) This section does not apply to an employee who has access to wage information of employees as part of the job functions of the employee’s position and discloses the wages of those employees to individuals not authorized access to the information, unless the disclosure is in response to a charge or complaint or is in furtherance of an investigation, proceeding, hearing or action, including but not limited to an investigation conducted by the employer. [2015 c.307 §2]
 
 ## Provenance & change history
 

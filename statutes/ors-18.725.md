@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 18.725 — Claim by person other than debtor for all or part of garnished pr
 
 ## Full text
 
-18.725 Claim by person other than debtor for all or part of garnished property. Any person other than a debtor who has an interest in any garnished property or in any part of the garnished property may assert that interest by filing with the court administrator for the court specified in the writ of garnishment an application in substantially the form set forth in ORS 18.850 for a challenge to a garnishment. The provisions of ORS 18.700 to 18.715 apply to an application made under this section. [2001 c.249 §37; 2003 c.576 §64] (Payment of Money Under Writ Generally) 
+18.725 Claim by person other than debtor for all or part of garnished property. Any person other than a debtor who has an interest in any garnished property or in any part of the garnished property may assert that interest by filing with the court administrator for the court specified in the writ of garnishment an application in substantially the form set forth in ORS 18.850 for a challenge to a garnishment. The provisions of ORS 18.700 to 18.715 apply to an application made under this section. [2001 c.249 §37; 2003 c.576 §64]
+
+(Payment of Money Under Writ Generally)
 
 ## Provenance & change history
 

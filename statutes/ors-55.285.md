@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,11 @@ ORS 55.285 — Appeal from circuit court. Chapter 55 (Appeals), 2025 Edition.
 
 ## Full text
 
-55.285 Appeal from circuit court.
+55.285 Appeal from circuit court. (1) Upon entry by the circuit court of an order or judgment:
 
-(1) Upon entry by the circuit court of an order or judgment: (a) In a matter involving a violation, the order or judgment may be appealed as provided in ORS 138.057. (b) In a matter involving a misdemeanor, the order or judgment may be appealed as provided in ORS 138.010 to 138.310.
+(a) In a matter involving a violation, the order or judgment may be appealed as provided in ORS 138.057.
+
+(b) In a matter involving a misdemeanor, the order or judgment may be appealed as provided in ORS 138.010 to 138.310.
 
 (2) In any case in which only a violation or violations are charged, the state may not appeal from an order dismissing the case that is entered by reason of a police officer’s failure to appear at the trial on the matter if the police officer was timely provided with notice of the trial date. [2025 c.268 §23]
 

@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 72A.3010 — Enforceability of lease contract. Chapter 72A (Leases), 2025 Ed
 
 ## Full text
 
-72A.3010 Enforceability of lease contract. Except as otherwise provided in this chapter, a lease contract is effective and enforceable according to its terms between the parties, against purchasers of the goods and against creditors of the parties. [1989 c.676 §31] 
+72A.3010 Enforceability of lease contract. Except as otherwise provided in this chapter, a lease contract is effective and enforceable according to its terms between the parties, against purchasers of the goods and against creditors of the parties. [1989 c.676 §31]
 
 ## Provenance & change history
 

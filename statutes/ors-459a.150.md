@@ -23,7 +23,7 @@ enacted: 2022
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,15 @@ ORS 459A.150 — Legislative findings; policy. Chapter 459A (Chapter 459A), 2025
 
 (1) It is in the best interests of the State of Oregon for producers of mattresses to take responsibility for developing, implementing and administering a statewide system for the financing, collection and environmentally sound management of discarded mattresses; and
 
-(2) It is the State of Oregon’s policy that a statewide system for the financing, collection and environmentally sound management of discarded mattresses: (a) Provide free, convenient and accessible opportunities for collection of mattresses discarded in this state from any person, in both the urban and rural areas of this state; (b) Be technologically feasible and economically practical; and (c) Be consistent with the policies for materials management set forth in ORS 459.015 (2). [2022 c.102 §1] Note: 459A.150 to 459A.189 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 459A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(2) It is the State of Oregon’s policy that a statewide system for the financing, collection and environmentally sound management of discarded mattresses:
+
+(a) Provide free, convenient and accessible opportunities for collection of mattresses discarded in this state from any person, in both the urban and rural areas of this state;
+
+(b) Be technologically feasible and economically practical; and
+
+(c) Be consistent with the policies for materials management set forth in ORS 459.015 (2). [2022 c.102 §1]
+
+Note: 459A.150 to 459A.189 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 459A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

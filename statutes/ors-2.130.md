@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 2.130 — Rules governing original jurisdiction. Chapter 2 (Supreme Court; C
 
 ## Full text
 
-2.130 Rules governing original jurisdiction. The Supreme Court is empowered to prescribe and make rules governing the conduct in that court of all causes of original jurisdiction therein. 
+2.130 Rules governing original jurisdiction. The Supreme Court is empowered to prescribe and make rules governing the conduct in that court of all causes of original jurisdiction therein.
 
 ## Provenance & change history
 

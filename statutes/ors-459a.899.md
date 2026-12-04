@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,33 @@ ORS 459A.899 — Oregon Recycling System Advisory Council. Chapter 459A (Chapter
 
 ## Full text
 
-459A.899 Oregon Recycling System Advisory Council.
+459A.899 Oregon Recycling System Advisory Council. (1) The Oregon Recycling System Advisory Council is established.
 
-(1) The Oregon Recycling System Advisory Council is established.
+(2) The council consists of 19 members appointed as follows:
 
-(2) The council consists of 19 members appointed as follows: (a) The President of the Senate shall appoint one member from among the members of the Senate, and the Speaker of the House of Representatives shall appoint one member from among members of the House of Representatives, but the members appointed under this paragraph may not be from the same political party. (b) The Governor shall appoint 17 members as follows: (A) Four representatives of local governments; (B) Two representatives of community-based organizations representing the interests of historically underserved groups; (C) One owner or operator of a small business that is not eligible for representation under subparagraph (E) or (F) of this paragraph; (D) Two representatives of environmental nonprofit organizations; (E) Four representatives of the recycling industry, including local governments’ service providers, processors or material end users; and (F) Four representatives of producers of covered products or producer trade associations or suppliers. Any members appointed to the council under this subparagraph that are producers of covered products shall belong to a producer responsibility organization and represent different industries. (c) The Governor shall appoint members that reflect the geographic diversity of this state and the interests of both large and small communities. (3)(a) The term of office of each member of the council is three years, but members who are not legislators serve at the pleasure of the Governor. (b) Before the expiration of the term of a member, the appointing authority shall appoint a successor whose term begins on July 1 following the appointment. A member is eligible for reappointment. (c) If there is a vacancy for any cause, the appointing authority shall make an appointment to become immediately effective for the unexpired term.
+(a) The President of the Senate shall appoint one member from among the members of the Senate, and the Speaker of the House of Representatives shall appoint one member from among members of the House of Representatives, but the members appointed under this paragraph may not be from the same political party.
+
+(b) The Governor shall appoint 17 members as follows:
+
+(A) Four representatives of local governments;
+
+(B) Two representatives of community-based organizations representing the interests of historically underserved groups;
+
+(C) One owner or operator of a small business that is not eligible for representation under subparagraph (E) or (F) of this paragraph;
+
+(D) Two representatives of environmental nonprofit organizations;
+
+(E) Four representatives of the recycling industry, including local governments’ service providers, processors or material end users; and
+
+(F) Four representatives of producers of covered products or producer trade associations or suppliers. Any members appointed to the council under this subparagraph that are producers of covered products shall belong to a producer responsibility organization and represent different industries.
+
+(c) The Governor shall appoint members that reflect the geographic diversity of this state and the interests of both large and small communities.
+
+(3)(a) The term of office of each member of the council is three years, but members who are not legislators serve at the pleasure of the Governor.
+
+(b) Before the expiration of the term of a member, the appointing authority shall appoint a successor whose term begins on July 1 following the appointment. A member is eligible for reappointment.
+
+(c) If there is a vacancy for any cause, the appointing authority shall make an appointment to become immediately effective for the unexpired term.
 
 (4) A majority of the voting members of the council constitutes a quorum.
 
@@ -66,7 +88,7 @@ ORS 459A.899 — Oregon Recycling System Advisory Council. Chapter 459A (Chapter
 
 (9) Members of the Legislative Assembly that are appointed to the council are nonvoting members of the council and may act in an advisory capacity only.
 
-(10) The council may adopt rules necessary for the operation of the council. [2021 c.681 §17] 
+(10) The council may adopt rules necessary for the operation of the council. [2021 c.681 §17]
 
 ## Provenance & change history
 

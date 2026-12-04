@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.410 — Criminal offense by person having custody. Chapter 34 (Writs), 20
 
 ## Full text
 
-34.410 Criminal offense by person having custody. If the person having such party in custody is brought before the court or judge as for a criminal offense, the person shall be examined, committed, released or discharged by the court or judge in like manner as in other criminal cases of like nature. [Amended by 1973 c.836 §324] 
+34.410 Criminal offense by person having custody. If the person having such party in custody is brought before the court or judge as for a criminal offense, the person shall be examined, committed, released or discharged by the court or judge in like manner as in other criminal cases of like nature. [Amended by 1973 c.836 §324]
 
 ## Provenance & change history
 

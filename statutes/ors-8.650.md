@@ -23,7 +23,7 @@ enacted: 1971
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 8.650 — District attorney as public prosecutor. Chapter 8 (Court Officers 
 
 ## Full text
 
-8.650 District attorney as public prosecutor. The district attorney in each county is the public prosecutor therein and has the authority to appear and prosecute violations of the charter and ordinances of any city provided the circuit court for the county has jurisdiction with respect to violations of the charter and ordinances of each such city. In cities of a population of more than 300,000 the district attorney shall be responsible for the prosecution of all city ordinance violations. [Amended by 1971 c.633 §14; 1995 c.658 §21] 
+8.650 District attorney as public prosecutor. The district attorney in each county is the public prosecutor therein and has the authority to appear and prosecute violations of the charter and ordinances of any city provided the circuit court for the county has jurisdiction with respect to violations of the charter and ordinances of each such city. In cities of a population of more than 300,000 the district attorney shall be responsible for the prosecution of all city ordinance violations. [Amended by 1971 c.633 §14; 1995 c.658 §21]
 
 ## Provenance & change history
 

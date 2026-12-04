@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 87.480 — Attorney’s right and power over actions and judgments. Chapter 
 
 ## Full text
 
-87.480 Attorney’s right and power over actions and judgments. Attorneys have the same right and power over actions, suits, proceedings, judgments, orders and awards to enforce their liens as their clients have for the amount due thereon to them. [1975 c.648 §66 (enacted in lieu of 87.495); 2003 c.576 §342] 
+87.480 Attorney’s right and power over actions and judgments. Attorneys have the same right and power over actions, suits, proceedings, judgments, orders and awards to enforce their liens as their clients have for the amount due thereon to them. [1975 c.648 §66 (enacted in lieu of 87.495); 2003 c.576 §342]
 
 ## Provenance & change history
 

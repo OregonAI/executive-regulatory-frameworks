@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,29 @@ ORS 285A.091 — Oregon Infrastructure Finance Authority Board; members; terms; 
 
 ## Full text
 
-285A.091 Oregon Infrastructure Finance Authority Board; members; terms; quorum.
+285A.091 Oregon Infrastructure Finance Authority Board; members; terms; quorum. (1) The Oregon Infrastructure Finance Authority Board is created as a policy-making and advisory body within the Oregon Business Development Department. The board consists of nine members as follows:
 
-(1) The Oregon Infrastructure Finance Authority Board is created as a policy-making and advisory body within the Oregon Business Development Department. The board consists of nine members as follows: (a) One nonvoting member appointed from members of the Senate by the President of the Senate; (b) One nonvoting member appointed from members of the House of Representatives by the Speaker of the House of Representatives; (c) One member appointed by the State Treasurer; and (d) Six members appointed by the Governor.
+(a) One nonvoting member appointed from members of the Senate by the President of the Senate;
 
-(2) Persons appointed members of the board must be Oregon residents, well qualified by experience to make policy and recommendations in areas of concern to the Oregon Infrastructure Finance Authority and to perform the duties of office. Members shall be appointed with consideration given to knowledge and experience: (a) In the field of state and municipal finance; (b) Of the infrastructure and public works needs in Oregon cities; (c) Of the infrastructure and public works needs in Oregon counties; (d) Of issues related to ports that affect the state; (e) Of issues related to special service district services furnished across the state; and (f) Of infrastructure and public works necessary to further Oregon’s long term economic growth.
+(b) One nonvoting member appointed from members of the House of Representatives by the Speaker of the House of Representatives;
+
+(c) One member appointed by the State Treasurer; and
+
+(d) Six members appointed by the Governor.
+
+(2) Persons appointed members of the board must be Oregon residents, well qualified by experience to make policy and recommendations in areas of concern to the Oregon Infrastructure Finance Authority and to perform the duties of office. Members shall be appointed with consideration given to knowledge and experience:
+
+(a) In the field of state and municipal finance;
+
+(b) Of the infrastructure and public works needs in Oregon cities;
+
+(c) Of the infrastructure and public works needs in Oregon counties;
+
+(d) Of issues related to ports that affect the state;
+
+(e) Of issues related to special service district services furnished across the state; and
+
+(f) Of infrastructure and public works necessary to further Oregon’s long term economic growth.
 
 (3) The office of the State Treasurer may recommend persons with expertise in the field of state and municipal finance for membership on the board.
 
@@ -68,7 +86,7 @@ ORS 285A.091 — Oregon Infrastructure Finance Authority Board; members; terms; 
 
 (9) Notwithstanding ORS 171.072, members of the board who are members of the Legislative Assembly are not entitled to mileage expenses or a per diem and serve as volunteers on the board.
 
-(10) Members of the board who are not members of the Legislative Assembly are entitled to compensation and reimbursement for expenses as provided in ORS 292.495. [2009 c.830 §1a; 2011 c.272 §5] 
+(10) Members of the board who are not members of the Legislative Assembly are entitled to compensation and reimbursement for expenses as provided in ORS 292.495. [2009 c.830 §1a; 2011 c.272 §5]
 
 ## Provenance & change history
 

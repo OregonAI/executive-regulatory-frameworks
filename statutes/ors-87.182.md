@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 87.182 — Effect of prior security interest on method of foreclosure. Chapt
 
 ## Full text
 
-87.182 Effect of prior security interest on method of foreclosure.
+87.182 Effect of prior security interest on method of foreclosure. (1) When a lien created by ORS 87.162 is subordinate to a prior duly perfected security interest in a chattel as provided in ORS 87.146, the lien created by ORS 87.162 shall be foreclosed by suit as provided in ORS chapter 88.
 
-(1) When a lien created by ORS 87.162 is subordinate to a prior duly perfected security interest in a chattel as provided in ORS 87.146, the lien created by ORS 87.162 shall be foreclosed by suit as provided in ORS chapter 88.
-
-(2) Except as provided in subsection
-
-(1) of this section, liens created by ORS 87.152 to 87.162 may be foreclosed by suit as provided in ORS chapter 88, or by sale of the chattel subject to the lien at public auction to the highest bidder for cash. [1975 c.648 §9] 
+(2) Except as provided in subsection (1) of this section, liens created by ORS 87.152 to 87.162 may be foreclosed by suit as provided in ORS chapter 88, or by sale of the chattel subject to the lien at public auction to the highest bidder for cash. [1975 c.648 §9]
 
 ## Provenance & change history
 

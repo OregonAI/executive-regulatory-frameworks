@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,9 @@ ORS 459A.837 — Notification regarding changes to architectural paint stewardsh
 
 (3) A change in the processors that manage the post-consumer architectural paint collected by the stewardship organization under the program; or
 
-(4) A change in the transporters of the post-consumer architectural paint collected by the stewardship organization under the program. [2013 c.677 §7] Note: See note under 459A.820. 
+(4) A change in the transporters of the post-consumer architectural paint collected by the stewardship organization under the program. [2013 c.677 §7]
+
+Note: See note under 459A.820.
 
 ## Provenance & change history
 

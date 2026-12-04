@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,25 +48,23 @@ ORS 59.127 — Liability in connection with purchase or successful solicitation 
 
 ## Full text
 
-59.127 Liability in connection with purchase or successful solicitation of purchase of securities; recovery by seller; limitations on proceeding; attorney fees.
+59.127 Liability in connection with purchase or successful solicitation of purchase of securities; recovery by seller; limitations on proceeding; attorney fees. (1) A person is liable as provided in subsection (2) of this section to the person selling the security, if the person:
 
-(1) A person is liable as provided in subsection
+(a) Purchases or successfully solicits the purchase of a security, other than a federal covered security, in violation of any condition, limitation or restriction imposed upon a registration under the Oregon Securities Law; or
 
-(2) of this section to the person selling the security, if the person: (a) Purchases or successfully solicits the purchase of a security, other than a federal covered security, in violation of any condition, limitation or restriction imposed upon a registration under the Oregon Securities Law; or (b) Purchases or successfully solicits the purchase of a security in violation of ORS 59.135
+(b) Purchases or successfully solicits the purchase of a security in violation of ORS 59.135 (1) or (3) or by means of an untrue statement of a material fact or an omission to state a material fact necessary in order to make the statements made, in light of the circumstances under which they were made, not misleading (the seller not knowing of the untruth or omission), and if the person does not sustain the burden of proof that the person did not know, and in the exercise of reasonable care could not have known, of the untruth or omission.
 
-(1) or
+(2) The seller may recover:
 
-(3) or by means of an untrue statement of a material fact or an omission to state a material fact necessary in order to make the statements made, in light of the circumstances under which they were made, not misleading (the seller not knowing of the untruth or omission), and if the person does not sustain the burden of proof that the person did not know, and in the exercise of reasonable care could not have known, of the untruth or omission.
+(a) Upon a tender of the consideration paid for the security, the security plus interest from the date of purchase equal to the greater of the rate of interest specified in ORS 82.010 for judgments for the payment of money, or the rate provided in the security if the security is an interest-bearing obligation;
 
-(2) The seller may recover: (a) Upon a tender of the consideration paid for the security, the security plus interest from the date of purchase equal to the greater of the rate of interest specified in ORS 82.010 for judgments for the payment of money, or the rate provided in the security if the security is an interest-bearing obligation; (b) Damages in the amount that would be recoverable upon a tender, plus any amount received on the security, less the consideration paid for the security; or (c) If the purchaser no longer owns the security, damages equal to the value of the security when the purchaser disposed of it plus interest on such value at the rate of interest specified in ORS 82.010 for judgments for the payment of money from the date of disposition, less the consideration paid for the security.
+(b) Damages in the amount that would be recoverable upon a tender, plus any amount received on the security, less the consideration paid for the security; or
 
-(3) Every person who directly or indirectly controls a purchaser liable under subsection
+(c) If the purchaser no longer owns the security, damages equal to the value of the security when the purchaser disposed of it plus interest on such value at the rate of interest specified in ORS 82.010 for judgments for the payment of money from the date of disposition, less the consideration paid for the security.
 
-(1) of this section, every partner, limited liability company manager, including a member who is a manager, officer or director of such purchaser, every person occupying a similar status or performing similar functions, and every person who participates or materially aids in the purchase is also liable jointly and severally with and to the same extent as the purchaser, unless the nonpurchaser sustains the burden of proof that the nonpurchaser did not know, and, in the exercise of reasonable care, could not have known, of the existence of facts on which the liability is based. Any person held liable under this section shall be entitled to contribution from those jointly and severally liable with the person.
+(3) Every person who directly or indirectly controls a purchaser liable under subsection (1) of this section, every partner, limited liability company manager, including a member who is a manager, officer or director of such purchaser, every person occupying a similar status or performing similar functions, and every person who participates or materially aids in the purchase is also liable jointly and severally with and to the same extent as the purchaser, unless the nonpurchaser sustains the burden of proof that the nonpurchaser did not know, and, in the exercise of reasonable care, could not have known, of the existence of facts on which the liability is based. Any person held liable under this section shall be entitled to contribution from those jointly and severally liable with the person.
 
-(4) Notwithstanding the provisions of subsection
-
-(3) of this section, a person whose sole function in connection with the purchase of a security is to provide ministerial functions of escrow, custody or deposit services in accordance with applicable law is liable only if the person participates or materially aids in the purchase and the seller sustains the burden of proof that the person knew of the existence of facts on which liability is based or that the person’s failure to know of the existence of such facts was the result of the person’s recklessness or gross negligence.
+(4) Notwithstanding the provisions of subsection (3) of this section, a person whose sole function in connection with the purchase of a security is to provide ministerial functions of escrow, custody or deposit services in accordance with applicable law is liable only if the person participates or materially aids in the purchase and the seller sustains the burden of proof that the person knew of the existence of facts on which liability is based or that the person’s failure to know of the existence of such facts was the result of the person’s recklessness or gross negligence.
 
 (5) Any tender specified in this section may be made at any time before entry of judgment.
 
@@ -74,19 +72,15 @@ ORS 59.127 — Liability in connection with purchase or successful solicitation 
 
 (7) Any person having a right of action against a broker-dealer, state investment adviser or against a salesperson or investment adviser representative acting within the course and scope or apparent course and scope of the authority of the salesperson or investment adviser representative, under this section shall have a right of action under the bond or irrevocable letter of credit provided in ORS 59.175.
 
-(8) Subsection
+(8) Subsection (4) of this section shall not limit the liability of any persons:
 
-(4) of this section shall not limit the liability of any persons: (a) For conduct other than in the circumstances described in subsection
+(a) For conduct other than in the circumstances described in subsection (4) of this section; or
 
-(4) of this section; or (b) Under any other law, including any other provisions of the Oregon Securities Law.
+(b) Under any other law, including any other provisions of the Oregon Securities Law.
 
-(9) Except as provided in subsection
+(9) Except as provided in subsection (10) of this section, the court may award reasonable attorney fees to the prevailing party in an action under this section.
 
-(10) of this section, the court may award reasonable attorney fees to the prevailing party in an action under this section.
-
-(10) The court may not award attorney fees to a prevailing defendant under the provisions of subsection
-
-(9) of this section if the action under this section is maintained as a class action pursuant to ORCP 32. [1975 c.300 §2; 1985 c.349 §14a; 1987 c.158 §11; 1987 c.603 §7; 1991 c.762 §2; 1993 c.508 §29; 1995 c.93 §28; 1995 c.696 §10; 1997 c.772 §11; 2003 c.576 §319; 2003 c.631 §2; 2003 c.786 §2] 
+(10) The court may not award attorney fees to a prevailing defendant under the provisions of subsection (9) of this section if the action under this section is maintained as a class action pursuant to ORCP 32. [1975 c.300 §2; 1985 c.349 §14a; 1987 c.158 §11; 1987 c.603 §7; 1991 c.762 §2; 1993 c.508 §29; 1995 c.93 §28; 1995 c.696 §10; 1997 c.772 §11; 2003 c.576 §319; 2003 c.631 §2; 2003 c.786 §2]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 708A.300 — Obligations secured by readily marketable collateral. Chapter 7
 
 (2) The market value is at least 15 percent greater than the amount of the obligation at the time it is incurred; and
 
-(3) The market value is at all times while the obligation is outstanding at least 100 percent of the balance of principal, interest and other charges applicable to the obligation. [1997 c.631 §145] 
+(3) The market value is at all times while the obligation is outstanding at least 100 percent of the balance of principal, interest and other charges applicable to the obligation. [1997 c.631 §145]
 
 ## Provenance & change history
 

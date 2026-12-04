@@ -23,7 +23,7 @@ enacted: 2010
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,7 +53,7 @@ ORS 725A.052 — Record keeping requirements. Chapter 725A (Short-Term Loans and
 
 ## Full text
 
-725A.052 Record keeping requirements. The Director of the Department of Consumer and Business Services may specify the form and content of the books and records the licensee must keep in accordance with the provisions of ORS 725A.010 to 725A.092 and 725A.990. The licensee shall preserve and make available the books and records for a period of at least two years after the licensee makes the final entry in connection with a loan or account recorded in the book or record. [2010 c.23 §15] 
+725A.052 Record keeping requirements. The Director of the Department of Consumer and Business Services may specify the form and content of the books and records the licensee must keep in accordance with the provisions of ORS 725A.010 to 725A.092 and 725A.990. The licensee shall preserve and make available the books and records for a period of at least two years after the licensee makes the final entry in connection with a loan or account recorded in the book or record. [2010 c.23 §15]
 
 ## Provenance & change history
 

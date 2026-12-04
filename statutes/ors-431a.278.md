@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,17 @@ ORS 431A.278 — High Priority Chemicals of Concern for Children’s Health Fund
 
 ## Full text
 
-431A.278 High Priority Chemicals of Concern for Children’s Health Fund.
-
-(1) The High Priority Chemicals of Concern for Children’s Health Fund is established in the State Treasury, separate and distinct from the General Fund. Interest earned by the High Priority Chemicals of Concern for Children’s Health Fund shall be credited to the fund. Moneys in the fund are continuously appropriated to the Oregon Health Authority to administer ORS 431A.253 to 431A.280.
+431A.278 High Priority Chemicals of Concern for Children’s Health Fund. (1) The High Priority Chemicals of Concern for Children’s Health Fund is established in the State Treasury, separate and distinct from the General Fund. Interest earned by the High Priority Chemicals of Concern for Children’s Health Fund shall be credited to the fund. Moneys in the fund are continuously appropriated to the Oregon Health Authority to administer ORS 431A.253 to 431A.280.
 
 (2) The authority may accept gifts, grants or contributions from any public or private source for the purpose of carrying out ORS 431A.253 to 431A.280.
 
-(3) The High Priority Chemicals of Concern for Children’s Health Fund shall consist of: (a) Moneys accepted by the authority pursuant to subsection
+(3) The High Priority Chemicals of Concern for Children’s Health Fund shall consist of:
 
-(2) of this section. (b) Payments and fees collected under ORS 431A.265 and 431A.270. (c) Civil penalties imposed under ORS 431A.275. [2015 c.786 §12] 
+(a) Moneys accepted by the authority pursuant to subsection (2) of this section.
+
+(b) Payments and fees collected under ORS 431A.265 and 431A.270.
+
+(c) Civil penalties imposed under ORS 431A.275. [2015 c.786 §12]
 
 ## Provenance & change history
 

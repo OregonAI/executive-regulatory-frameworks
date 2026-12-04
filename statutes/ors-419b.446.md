@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 419B.446 — Filing report. Chapter 419B (Chapter 419B), 2025 Edition.
 
 ## Full text
 
-419B.446 Filing report.
+419B.446 Filing report. (1) Notwithstanding the requirements under ORS 419B.440 that reports be filed with the court, any report after the initial report that is required by ORS 419B.443 on a child or ward whose case is being regularly reviewed by a local citizen review board shall be filed with that local citizen review board rather than the court.
 
-(1) Notwithstanding the requirements under ORS 419B.440 that reports be filed with the court, any report after the initial report that is required by ORS 419B.443 on a child or ward whose case is being regularly reviewed by a local citizen review board shall be filed with that local citizen review board rather than the court.
-
-(2) Notwithstanding subsection
-
-(1) of this section, all reports made under ORS 419B.440 (1)(b)(C) on wards in the legal custody of the Department of Human Services shall be filed with the court. [1993 c.33 §131; 2003 c.396 §76; 2007 c.610 §3; 2015 c.795 §9] 
+(2) Notwithstanding subsection (1) of this section, all reports made under ORS 419B.440 (1)(b)(C) on wards in the legal custody of the Department of Human Services shall be filed with the court. [1993 c.33 §131; 2003 c.396 §76; 2007 c.610 §3; 2015 c.795 §9]
 
 ## Provenance & change history
 

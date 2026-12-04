@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,7 +51,9 @@ ORS 97.947 — Examination of providers and master trustees by director; subpoen
 
 ## Full text
 
-97.947 Examination of providers and master trustees by director; subpoena power; depositions. (1)(a) The Director of the Department of Consumer and Business Services may examine the conditions and resources, including sales contracts, of a certified provider, master trustee or entity acting as a certified provider or master trustee without certification or registration to determine whether the certified provider, master trustee or entity acting as a certified provider or master trustee without certification or registration is complying with ORS 97.923 to 97.949, the rules of the director and any other laws of this state applicable to a certified provider or master trustee. (b) In addition to the authority conferred by ORS 97.948, the director may require a certified provider, master trustee or entity acting as a certified provider or master trustee without certification or registration to pay the actual and reasonable costs of the examination.
+97.947 Examination of providers and master trustees by director; subpoena power; depositions. (1)(a) The Director of the Department of Consumer and Business Services may examine the conditions and resources, including sales contracts, of a certified provider, master trustee or entity acting as a certified provider or master trustee without certification or registration to determine whether the certified provider, master trustee or entity acting as a certified provider or master trustee without certification or registration is complying with ORS 97.923 to 97.949, the rules of the director and any other laws of this state applicable to a certified provider or master trustee.
+
+(b) In addition to the authority conferred by ORS 97.948, the director may require a certified provider, master trustee or entity acting as a certified provider or master trustee without certification or registration to pay the actual and reasonable costs of the examination.
 
 (2) For the purpose of an examination under this section, the director may administer oaths and affirmations, compel the attendance of witnesses, take evidence and require the production of books, papers, correspondence, memoranda, agreements or other documents or records that the director considers relevant or material to the examination.
 
@@ -59,7 +61,9 @@ ORS 97.947 — Examination of providers and master trustees by director; subpoen
 
 (4) Each witness who appears before the director under a subpoena issued under this section shall receive the fees and mileage provided for witnesses in ORS 44.415 (2), except that a witness subpoenaed at the instance of parties other than the director or an examiner may not be compensated for attendance or travel unless the director certifies that the testimony of the witness was material to the matter investigated.
 
-(5) During the course of any examination, the director may cause the depositions of witnesses to be taken in the manner prescribed by law for like depositions in civil suits in the circuit court. [2001 c.796 §3; 2003 c.362 §6; 2005 c.338 §1; 2012 c.7 §14] Note: See note under 97.923. 
+(5) During the course of any examination, the director may cause the depositions of witnesses to be taken in the manner prescribed by law for like depositions in civil suits in the circuit court. [2001 c.796 §3; 2003 c.362 §6; 2005 c.338 §1; 2012 c.7 §14]
+
+Note: See note under 97.923.
 
 ## Provenance & change history
 

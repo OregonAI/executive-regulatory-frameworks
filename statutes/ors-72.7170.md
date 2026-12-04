@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 72.7170 — Deduction of damages from the price. Chapter 72 (Sales), 2025 Ed
 
 ## Full text
 
-72.7170 Deduction of damages from the price. The buyer on notifying the seller of the intention of the buyer to do so may deduct all or any part of the damages resulting from any breach of the contract from any part of the price still due under the same contract. [1961 c.726 §72.7170] 
+72.7170 Deduction of damages from the price. The buyer on notifying the seller of the intention of the buyer to do so may deduct all or any part of the damages resulting from any breach of the contract from any part of the price still due under the same contract. [1961 c.726 §72.7170]
 
 ## Provenance & change history
 

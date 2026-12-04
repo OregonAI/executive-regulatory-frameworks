@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 59.560 — Effect of registration in beneficiary form. Chapter 59 (Securitie
 
 ## Full text
 
-59.560 Effect of registration in beneficiary form. The designation of a TOD beneficiary on a registration in beneficiary form has no effect on ownership until the owner’s death. A registration of a security in beneficiary form may be canceled or changed at any time by the sole owner or all then surviving owners without the consent of the beneficiary. [1991 c.306 §6] 
+59.560 Effect of registration in beneficiary form. The designation of a TOD beneficiary on a registration in beneficiary form has no effect on ownership until the owner’s death. A registration of a security in beneficiary form may be canceled or changed at any time by the sole owner or all then surviving owners without the consent of the beneficiary. [1991 c.306 §6]
 
 ## Provenance & change history
 

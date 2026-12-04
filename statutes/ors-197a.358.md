@@ -23,7 +23,7 @@ enacted: 2014
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 197A.358 — Metro urban growth boundary designation. Chapter 197A (Chapter 
 
 (2) The real property in Area 7D on Metro’s map denominated as the “Urban and Rural Reserves in Washington County, Attachment A to Staff Report for Resolution No. 11-4245 (03/17/11 DRAFT),” is included within the acknowledged urban growth boundary.
 
-(3) The real property in Area 7E on Metro’s map denominated as the “Urban and Rural Reserves in Washington County, Attachment A to Staff Report for Resolution No. 11-4245 (03/17/11 DRAFT),” is included within the acknowledged urban growth boundary. [2014 c.92 §4] 
+(3) The real property in Area 7E on Metro’s map denominated as the “Urban and Rural Reserves in Washington County, Attachment A to Staff Report for Resolution No. 11-4245 (03/17/11 DRAFT),” is included within the acknowledged urban growth boundary. [2014 c.92 §4]
 
 ## Provenance & change history
 

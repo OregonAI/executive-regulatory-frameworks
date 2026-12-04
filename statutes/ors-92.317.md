@@ -23,7 +23,7 @@ enacted: 1974
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,7 @@ ORS 92.317 — Policy; protection of consumers. Chapter 92 (Subdivisions and Par
 
 ## Full text
 
-92.317 Policy; protection of consumers. The Legislative Assembly finds that the repeal of ORS 92.500 to 92.810 and 92.990
-
-(2) and
-
-(3) (1973 Replacement Part), by section 23, chapter 1, Oregon Laws 1974 (special session), may cause irreparable damage to the interests of consumers involved in real estate transactions. It is therefore declared to be the policy of the State of Oregon that the Attorney General protect the rights of such real estate purchasers to the greatest extent practicable through the application of the provisions of ORS 336.184 and 646.605 to 646.652. [1974 c.1 §29; 2005 c.22 §72] 
+92.317 Policy; protection of consumers. The Legislative Assembly finds that the repeal of ORS 92.500 to 92.810 and 92.990 (2) and (3) (1973 Replacement Part), by section 23, chapter 1, Oregon Laws 1974 (special session), may cause irreparable damage to the interests of consumers involved in real estate transactions. It is therefore declared to be the policy of the State of Oregon that the Attorney General protect the rights of such real estate purchasers to the greatest extent practicable through the application of the provisions of ORS 336.184 and 646.605 to 646.652. [1974 c.1 §29; 2005 c.22 §72]
 
 ## Provenance & change history
 

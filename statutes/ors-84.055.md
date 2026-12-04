@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 84.055 — Interoperability. Chapter 84 (Electronic Transactions), 2025 Edit
 
 ## Full text
 
-84.055 Interoperability. A governmental agency in this state that adopts standards pursuant to ORS 84.052 may encourage and promote consistency and interoperability with similar requirements adopted by other governmental agencies of this state and other states and the federal government and nongovernmental persons interacting with governmental agencies of this state. If appropriate, those standards may specify differing levels of standards from which governmental agencies of this state may choose in implementing the most appropriate standard for a particular application. [2001 c.535 §19] 
+84.055 Interoperability. A governmental agency in this state that adopts standards pursuant to ORS 84.052 may encourage and promote consistency and interoperability with similar requirements adopted by other governmental agencies of this state and other states and the federal government and nongovernmental persons interacting with governmental agencies of this state. If appropriate, those standards may specify differing levels of standards from which governmental agencies of this state may choose in implementing the most appropriate standard for a particular application. [2001 c.535 §19]
 
 ## Provenance & change history
 

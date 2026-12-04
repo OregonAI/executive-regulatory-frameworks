@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,31 @@ ORS 97.710 — Power of cemetery authority to make rules and regulations. Chapte
 
 ## Full text
 
-97.710 Power of cemetery authority to make rules and regulations.
+97.710 Power of cemetery authority to make rules and regulations. (1) The cemetery authority may make and enforce rules and regulations for:
 
-(1) The cemetery authority may make and enforce rules and regulations for: (a) The use, care, control, management, restriction and protection of its cemetery; (b) Restricting and limiting the use of all property within its cemetery; (c) Regulating the uniformity, class and kind of all markers, monuments and other structures within its cemetery; (d) Prohibiting the erection of monuments, markers or other structures in or upon any portion of its property; (e) Regulating or preventing the erection of monuments, effigies and structures within any portion of the cemetery grounds and for the removal thereof; (f) Regulating the care or preventing the introduction of plants or shrubs within such grounds; (g) Preventing the interment in any part thereof of a body not entitled to interment therein; (h) Preventing the use of burial plots for purposes violative of its restrictions; (i) Regulating the conduct of persons and preventing improper assemblages therein; and (j) All other purposes deemed necessary by the cemetery authority for the proper conduct of its business and the protection and safeguarding of the premises and the principles, plans and ideals on which the cemetery was organized.
+(a) The use, care, control, management, restriction and protection of its cemetery;
+
+(b) Restricting and limiting the use of all property within its cemetery;
+
+(c) Regulating the uniformity, class and kind of all markers, monuments and other structures within its cemetery;
+
+(d) Prohibiting the erection of monuments, markers or other structures in or upon any portion of its property;
+
+(e) Regulating or preventing the erection of monuments, effigies and structures within any portion of the cemetery grounds and for the removal thereof;
+
+(f) Regulating the care or preventing the introduction of plants or shrubs within such grounds;
+
+(g) Preventing the interment in any part thereof of a body not entitled to interment therein;
+
+(h) Preventing the use of burial plots for purposes violative of its restrictions;
+
+(i) Regulating the conduct of persons and preventing improper assemblages therein; and
+
+(j) All other purposes deemed necessary by the cemetery authority for the proper conduct of its business and the protection and safeguarding of the premises and the principles, plans and ideals on which the cemetery was organized.
 
 (2) The cemetery authority from time to time may amend, add to, revise, change or modify such rules and regulations.
 
-(3) Such rules and regulations shall be plainly printed or typewritten and maintained, subject to inspection, in the office of the cemetery authority. 
+(3) Such rules and regulations shall be plainly printed or typewritten and maintained, subject to inspection, in the office of the cemetery authority.
 
 ## Provenance & change history
 

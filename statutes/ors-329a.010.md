@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -80,13 +80,11 @@ ORS 329A.010 — Implementation of child care laws by department; child care inf
 
 ## Full text
 
-329A.010 Implementation of child care laws by department; child care information.
-
-(1) For the purpose of implementing the provisions of ORS chapter 329A, the Department of Early Learning and Care shall comply with the rules of the Early Learning Council and may act through any division or office of the department.
+329A.010 Implementation of child care laws by department; child care information. (1) For the purpose of implementing the provisions of ORS chapter 329A, the Department of Early Learning and Care shall comply with the rules of the Early Learning Council and may act through any division or office of the department.
 
 (2) The department may maintain information about child care facilities and providers through electronic records systems.
 
-(3) Except as otherwise prohibited by state or federal law, the department may share information with other public entities when the department determines that sharing the information would support the health or safety of children in child care. [Formerly 657A.010; 2017 c.617 §1; 2021 c.631 §37; 2022 c.27 §§8,9; 2023 c.554 §4] 
+(3) Except as otherwise prohibited by state or federal law, the department may share information with other public entities when the department determines that sharing the information would support the health or safety of children in child care. [Formerly 657A.010; 2017 c.617 §1; 2021 c.631 §37; 2022 c.27 §§8,9; 2023 c.554 §4]
 
 ## Provenance & change history
 

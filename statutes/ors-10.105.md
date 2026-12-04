@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 10.105 — Jury service term. Chapter 10 (Juries), 2025 Edition.
 
 ## Full text
 
-10.105 Jury service term. The length of a jury service term in a county shall be established by the presiding judge for the judicial district, but no trial juror shall be required to serve more than 10 days unless necessary to complete the trial of an action. A day of service is each day during a jury service term on which a juror is required to attend and attends. [1985 c.703 §4; 1995 c.781 §22] 
+10.105 Jury service term. The length of a jury service term in a county shall be established by the presiding judge for the judicial district, but no trial juror shall be required to serve more than 10 days unless necessary to complete the trial of an action. A day of service is each day during a jury service term on which a juror is required to attend and attends. [1985 c.703 §4; 1995 c.781 §22]
 
 ## Provenance & change history
 

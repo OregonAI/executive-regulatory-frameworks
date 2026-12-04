@@ -23,7 +23,7 @@ enacted: 2024
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 181A.890 — Disposition of funds received by department. Chapter 181A (Stat
 
 ## Full text
 
-181A.890 Disposition of funds received by department. Except as provided in ORS 181A.900 (3), all moneys received by the Department of Public Safety Standards and Training under ORS 181A.840 to 181A.918 and 181A.995, including penalties recovered under ORS 181A.995 (2), shall be paid into the General Fund in the State Treasury and placed to the credit of the Police Standards and Training Account established in ORS 181A.665. [Formerly 181.887; 2024 c.107 §4] 
+181A.890 Disposition of funds received by department. Except as provided in ORS 181A.900 (3), all moneys received by the Department of Public Safety Standards and Training under ORS 181A.840 to 181A.918 and 181A.995, including penalties recovered under ORS 181A.995 (2), shall be paid into the General Fund in the State Treasury and placed to the credit of the Police Standards and Training Account established in ORS 181A.665. [Formerly 181.887; 2024 c.107 §4]
 
 ## Provenance & change history
 

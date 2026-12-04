@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.006 — Authority of Supreme Court. Chapter 9 (Oregon State Bar; Attorneys
 
 ## Full text
 
-9.006 Authority of Supreme Court. Nothing in ORS 9.005 to 9.757 affects the inherent authority of the Supreme Court to adopt rules for the operation of the courts, including any rules relating to the regulation of the practice of law, that are deemed necessary by the court. [2019 c.248 §6] 
+9.006 Authority of Supreme Court. Nothing in ORS 9.005 to 9.757 affects the inherent authority of the Supreme Court to adopt rules for the operation of the courts, including any rules relating to the regulation of the practice of law, that are deemed necessary by the court. [2019 c.248 §6]
 
 ## Provenance & change history
 

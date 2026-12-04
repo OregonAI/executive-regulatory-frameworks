@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 97.145 — Liability for failure to conform to written instrument directing 
 
 ## Full text
 
-97.145 Liability for failure to conform to written instrument directing control of remains. No cemetery authority, crematory operator, alternative disposition facility operator or licensed funeral service practitioner interring, cremating or reducing remains pursuant to a written instrument signed by the decedent or a person described in ORS 97.130
-
-(2) shall be liable for any failure to conform to the priority of control of remains provided in ORS 97.130, except when it shall have received two or more conflicting written instruments prior to interment, cremation or reduction of said remains. [1957 c.423 §3 (97.141 and 97.145 enacted in lieu of 97.140); 1997 c.472 §2; 2021 c.296 §4] 
+97.145 Liability for failure to conform to written instrument directing control of remains. No cemetery authority, crematory operator, alternative disposition facility operator or licensed funeral service practitioner interring, cremating or reducing remains pursuant to a written instrument signed by the decedent or a person described in ORS 97.130 (2) shall be liable for any failure to conform to the priority of control of remains provided in ORS 97.130, except when it shall have received two or more conflicting written instruments prior to interment, cremation or reduction of said remains. [1957 c.423 §3 (97.141 and 97.145 enacted in lieu of 97.140); 1997 c.472 §2; 2021 c.296 §4]
 
 ## Provenance & change history
 

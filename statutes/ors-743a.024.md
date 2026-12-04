@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 743A.024 — Services provided by clinical social worker. Chapter 743A (Chap
 
 ## Full text
 
-743A.024 Services provided by clinical social worker. Whenever any individual or group health insurance policy or blanket health insurance policy described in ORS 743.536
-
-(3) provides for payment or reimbursement for any service within the lawful scope of service of a clinical social worker licensed under ORS 675.530:
+743A.024 Services provided by clinical social worker. Whenever any individual or group health insurance policy or blanket health insurance policy described in ORS 743.536 (3) provides for payment or reimbursement for any service within the lawful scope of service of a clinical social worker licensed under ORS 675.530:
 
 (1) The insured under the policy shall be entitled to the services of a clinical social worker licensed under ORS 675.530, upon referral by a physician or psychologist.
 
-(2) The insured under the policy shall be entitled to have payment or reimbursement made to the insured or on behalf of the insured for the services performed. The payment or reimbursement shall be in accordance with the benefits provided in the policy and shall be computed in the same manner whether performed by a physician, by a psychologist or by a clinical social worker, according to the customary and usual fee of clinical social workers in the area served. [Formerly 743.714; 2009 c.442 §46] 
+(2) The insured under the policy shall be entitled to have payment or reimbursement made to the insured or on behalf of the insured for the services performed. The payment or reimbursement shall be in accordance with the benefits provided in the policy and shall be computed in the same manner whether performed by a physician, by a psychologist or by a clinical social worker, according to the customary and usual fee of clinical social workers in the area served. [Formerly 743.714; 2009 c.442 §46]
 
 ## Provenance & change history
 

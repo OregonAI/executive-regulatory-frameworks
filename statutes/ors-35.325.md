@@ -23,7 +23,7 @@ enacted: 1971
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 35.325 — Effect of judgment; effect of payment under judgment. Chapter 35 
 
 ## Full text
 
-35.325 Effect of judgment; effect of payment under judgment. Upon the assessment of the compensation by the jury, the court shall give judgment appropriating the property in question to the condemner, conditioned upon the condemner’s paying into court the compensation assessed by the jury; and, after the making of such payment, the judgment shall become effective to convey the property, and the right of possession thereof to the condemner if not previously acquired. [1971 c.741 §16] 
+35.325 Effect of judgment; effect of payment under judgment. Upon the assessment of the compensation by the jury, the court shall give judgment appropriating the property in question to the condemner, conditioned upon the condemner’s paying into court the compensation assessed by the jury; and, after the making of such payment, the judgment shall become effective to convey the property, and the right of possession thereof to the condemner if not previously acquired. [1971 c.741 §16]
 
 ## Provenance & change history
 

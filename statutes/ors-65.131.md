@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 65.131 — Admission. Chapter 65 (Nonprofit Corporations), 2025 Edition.
 
 ## Full text
 
-65.131 Admission.
-
-(1) Articles of incorporation or bylaws may establish criteria or procedures for admission of members.
+65.131 Admission. (1) Articles of incorporation or bylaws may establish criteria or procedures for admission of members.
 
 (2) A person may not be admitted as a member without consent of the person, express or implied.
 
-(3) A corporation may not issue a document that entitles an unidentified individual or entity that possesses the document to membership in the corporation. [1989 c.1010 §39; 2019 c.174 §28] 
+(3) A corporation may not issue a document that entitles an unidentified individual or entity that possesses the document to membership in the corporation. [1989 c.1010 §39; 2019 c.174 §28]
 
 ## Provenance & change history
 

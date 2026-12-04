@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 72.7210 — Remedies for fraud. Chapter 72 (Sales), 2025 Edition.
 
 ## Full text
 
-72.7210 Remedies for fraud. Remedies for material misrepresentation or fraud include all remedies available under this chapter for nonfraudulent breach. Neither rescission or a claim for rescission of the contract for sale nor rejection or return of the goods shall bar or be deemed inconsistent with a claim for damages or other remedy. [1961 c.726 §72.7210] 
+72.7210 Remedies for fraud. Remedies for material misrepresentation or fraud include all remedies available under this chapter for nonfraudulent breach. Neither rescission or a claim for rescission of the contract for sale nor rejection or return of the goods shall bar or be deemed inconsistent with a claim for damages or other remedy. [1961 c.726 §72.7210]
 
 ## Provenance & change history
 

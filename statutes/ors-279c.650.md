@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,7 +51,7 @@ ORS 279C.650 — “Labor dispute” defined. Chapter 279C (Public Contracting -
 
 ## Full text
 
-279C.650 “Labor dispute” defined. As used in ORS 279C.650 to 279C.670, “labor dispute” has the meaning given that term in ORS 662.010. [2003 c.794 §160] 
+279C.650 “Labor dispute” defined. As used in ORS 279C.650 to 279C.670, “labor dispute” has the meaning given that term in ORS 662.010. [2003 c.794 §160]
 
 ## Provenance & change history
 

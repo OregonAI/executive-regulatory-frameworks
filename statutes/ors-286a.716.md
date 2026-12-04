@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 286A.716 — Article XI-D Bond Administration Fund; purposes. Chapter 286A (
 
 ## Full text
 
-286A.716 Article XI-D Bond Administration Fund; purposes.
+286A.716 Article XI-D Bond Administration Fund; purposes. (1) The Article XI-D Bond Administration Fund is established in the State Treasury, separate and distinct from the General Fund. Amounts in the bond administration fund may be invested as provided in ORS 293.701 to 293.857, and interest earned on the bond administration fund must be credited to the bond administration fund. Amounts credited to the bond administration fund are continuously appropriated to the Oregon Department of Administrative Services for payment of bond-related costs. The department shall credit to the bond administration fund:
 
-(1) The Article XI-D Bond Administration Fund is established in the State Treasury, separate and distinct from the General Fund. Amounts in the bond administration fund may be invested as provided in ORS 293.701 to 293.857, and interest earned on the bond administration fund must be credited to the bond administration fund. Amounts credited to the bond administration fund are continuously appropriated to the Oregon Department of Administrative Services for payment of bond-related costs. The department shall credit to the bond administration fund: (a) Proceeds of Article XI-D bonds that were issued to pay bond-related costs; (b) Amounts appropriated or otherwise provided by the Legislative Assembly for deposit in the bond administration fund; and (c) Amounts transferred from the Renewable Energy Fund by the State Department of Energy as provided in ORS 286A.718.
+(a) Proceeds of Article XI-D bonds that were issued to pay bond-related costs;
 
-(2) The department may create separate accounts in the bond administration fund. [2009 c.893 §5] 
+(b) Amounts appropriated or otherwise provided by the Legislative Assembly for deposit in the bond administration fund; and
+
+(c) Amounts transferred from the Renewable Energy Fund by the State Department of Energy as provided in ORS 286A.718.
+
+(2) The department may create separate accounts in the bond administration fund. [2009 c.893 §5]
 
 ## Provenance & change history
 

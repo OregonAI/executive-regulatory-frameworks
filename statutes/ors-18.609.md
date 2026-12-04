@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 18.609 — Validity of writ after issuance. Chapter 18 (Judgments), 2025 Edi
 
 ## Full text
 
-18.609 Validity of writ after issuance.
+18.609 Validity of writ after issuance. (1) A writ of garnishment is valid only if the writ is delivered not more than 60 days after the writ is issued. If the writ is delivered within the time specified in this section, the writ acts to garnish property for the period of time specified by ORS 18.625.
 
-(1) A writ of garnishment is valid only if the writ is delivered not more than 60 days after the writ is issued. If the writ is delivered within the time specified in this section, the writ acts to garnish property for the period of time specified by ORS 18.625.
-
-(2) If the court administrator is issuing a writ of garnishment, the date of issuance for the writ is the date the court administrator stamps and signs the writ. If the writ is issued by any other person, the date of issuance for the writ is the date on which the issuer signs the certification described in ORS 18.607 (4). [2001 c.249 §5; 2003 c.576 §49] 
+(2) If the court administrator is issuing a writ of garnishment, the date of issuance for the writ is the date the court administrator stamps and signs the writ. If the writ is issued by any other person, the date of issuance for the writ is the date on which the issuer signs the certification described in ORS 18.607 (4). [2001 c.249 §5; 2003 c.576 §49]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 25.542 — Preventing transfer of assets to evade compliance with order. Cha
 
 ## Full text
 
-25.542 Preventing transfer of assets to evade compliance with order. If at any time subsequent to service, receipt or refusal of a notice pursuant to ORS 25.511, and prior to the entry of an order, the administrator reasonably believes that the parent is about to transfer, encumber, convey, sell, remove, secrete, waste or otherwise dispose of property which could be made subject to collection action to satisfy the order for past support, the administrator may certify the matter to the circuit court, accompanied by a legal description of the property in question, in order to obtain a temporary restraining order directing that such property not be transferred, encumbered, conveyed, sold, removed, secreted, wasted or otherwise disposed of pending entry of a support order by the circuit court. The administrator shall, in such cases, file in the case record a certified statement of the reasons upon which such belief is founded. If the parent furnishes a good and sufficient bond satisfactory to the court, the temporary restraining order shall be vacated. A certified copy of an order entered under this section may be recorded in the same manner as a notice of lis pendens under ORS 93.740. [Formerly 416.450] (Parentage Determinations) 
+25.542 Preventing transfer of assets to evade compliance with order. If at any time subsequent to service, receipt or refusal of a notice pursuant to ORS 25.511, and prior to the entry of an order, the administrator reasonably believes that the parent is about to transfer, encumber, convey, sell, remove, secrete, waste or otherwise dispose of property which could be made subject to collection action to satisfy the order for past support, the administrator may certify the matter to the circuit court, accompanied by a legal description of the property in question, in order to obtain a temporary restraining order directing that such property not be transferred, encumbered, conveyed, sold, removed, secreted, wasted or otherwise disposed of pending entry of a support order by the circuit court. The administrator shall, in such cases, file in the case record a certified statement of the reasons upon which such belief is founded. If the parent furnishes a good and sufficient bond satisfactory to the court, the temporary restraining order shall be vacated. A certified copy of an order entered under this section may be recorded in the same manner as a notice of lis pendens under ORS 93.740. [Formerly 416.450]
+
+(Parentage Determinations)
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1979
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.750 — Confidentiality of files and records; attorney-client privilege. C
 
 ## Full text
 
-9.750 Confidentiality of files and records; attorney-client privilege. Persons examining the files and records of the law practice of an affected licensee pursuant to ORS 9.705 to 9.757 shall preserve the confidentiality of the information relating to the affected licensee’s representation of a client and shall make disclosure only to the extent necessary to carry out the purposes of ORS 9.705 to 9.757. Such disclosure is a disclosure which is reasonably necessary for the accomplishment of the purpose for which the affected licensee was consulted. Communications between the Oregon State Bar or its designees or an attorney appointed as custodian of a law practice under ORS 9.725 and a client of the affected licensee are subject to the attorney-client privilege to the same extent as it would have applied to communications by or to the affected licensee. [1979 c.252 §10; 1985 c.512 §12; 1989 c.1052 §23; 2015 c.6 §12; 2021 c.497 §7; 2023 c.72 §29; 2025 c.32 §56] 
+9.750 Confidentiality of files and records; attorney-client privilege. Persons examining the files and records of the law practice of an affected licensee pursuant to ORS 9.705 to 9.757 shall preserve the confidentiality of the information relating to the affected licensee’s representation of a client and shall make disclosure only to the extent necessary to carry out the purposes of ORS 9.705 to 9.757. Such disclosure is a disclosure which is reasonably necessary for the accomplishment of the purpose for which the affected licensee was consulted. Communications between the Oregon State Bar or its designees or an attorney appointed as custodian of a law practice under ORS 9.725 and a client of the affected licensee are subject to the attorney-client privilege to the same extent as it would have applied to communications by or to the affected licensee. [1979 c.252 §10; 1985 c.512 §12; 1989 c.1052 §23; 2015 c.6 §12; 2021 c.497 §7; 2023 c.72 §29; 2025 c.32 §56]
 
 ## Provenance & change history
 

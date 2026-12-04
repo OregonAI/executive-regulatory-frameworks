@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,11 @@ ORS 285A.690 — Powers to enforce loan agreement. Chapter 285A (Chapter 285A), 
 
 ## Full text
 
-285A.690 Powers to enforce loan agreement.
-
-(1) The Oregon Business Development Department may institute proceedings to foreclose any lien for delinquent loan payments.
+285A.690 Powers to enforce loan agreement. (1) The Oregon Business Development Department may institute proceedings to foreclose any lien for delinquent loan payments.
 
 (2) If a port district fails to comply with a contract entered into pursuant to ORS 285A.681, the department may seek appropriate legal remedies to secure the loan, and may contract with any port project developer for continuation of the project and for repayment of moneys from the Oregon Port Revolving Fund used therefor and interest thereon.
 
-(3) The department may also provide by contract or otherwise for a project until the project is assumed by the new port project developer. [Formerly 285.893; 2001 c.883 §15; 2009 c.830 §44] 
+(3) The department may also provide by contract or otherwise for a project until the project is assumed by the new port project developer. [Formerly 285.893; 2001 c.883 §15; 2009 c.830 §44]
 
 ## Provenance & change history
 

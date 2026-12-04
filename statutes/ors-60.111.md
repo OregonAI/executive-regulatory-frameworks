@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 60.111 — Registered office and registered agent. Chapter 60 (Private Corpo
 
 ## Full text
 
-60.111 Registered office and registered agent.
+60.111 Registered office and registered agent. (1) A corporation shall continuously maintain in this state a registered agent and registered office that may be, but need not be, the same as any of the corporation’s places of business. The registered office must be located at a physical street address where process may be personally served on the registered agent. The registered office may not be a commercial mail receiving agency, a mail forwarding business or a virtual office.
 
-(1) A corporation shall continuously maintain in this state a registered agent and registered office that may be, but need not be, the same as any of the corporation’s places of business. The registered office must be located at a physical street address where process may be personally served on the registered agent. The registered office may not be a commercial mail receiving agency, a mail forwarding business or a virtual office.
+(2) A registered agent must be:
 
-(2) A registered agent must be: (a) An individual who resides in this state and whose business office is identical to the registered office; (b) A domestic corporation, domestic limited liability company, domestic professional corporation or domestic nonprofit corporation, the business office of which is identical to the registered office; or (c) A foreign corporation, foreign limited liability company, foreign professional corporation or foreign nonprofit corporation that is authorized to transact business in this state, the business office of which is identical to the registered office. [1987 c.52 §29; 2001 c.315 §24; 2013 c.158 §20; 2017 c.705 §12] 
+(a) An individual who resides in this state and whose business office is identical to the registered office;
+
+(b) A domestic corporation, domestic limited liability company, domestic professional corporation or domestic nonprofit corporation, the business office of which is identical to the registered office; or
+
+(c) A foreign corporation, foreign limited liability company, foreign professional corporation or foreign nonprofit corporation that is authorized to transact business in this state, the business office of which is identical to the registered office. [1987 c.52 §29; 2001 c.315 §24; 2013 c.158 §20; 2017 c.705 §12]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2024
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,15 @@ ORS 197A.820 — Housing Accountability and Production Office Fund. Chapter 197A
 
 ## Full text
 
-197A.820 Housing Accountability and Production Office Fund.
-
-(1) The Housing Accountability and Production Office Fund is established in the State Treasury, separate and distinct from the General Fund.
+197A.820 Housing Accountability and Production Office Fund. (1) The Housing Accountability and Production Office Fund is established in the State Treasury, separate and distinct from the General Fund.
 
 (2) The Housing Accountability and Production Office Fund consists of moneys appropriated, allocated, deposited or transferred to the fund by the Legislative Assembly or otherwise.
 
 (3) Interest earned by the fund shall be credited to the fund.
 
-(4) Moneys in the fund are continuously appropriated to the Department of Land Conservation and Development to administer the fund, to operate the Housing Accountability and Production Office and to implement ORS 197A.800 to 197A.820. [2024 c.110 §4] Note: See first note under 197A.800. 
+(4) Moneys in the fund are continuously appropriated to the Department of Land Conservation and Development to administer the fund, to operate the Housing Accountability and Production Office and to implement ORS 197A.800 to 197A.820. [2024 c.110 §4]
+
+Note: See first note under 197A.800.
 
 ## Provenance & change history
 

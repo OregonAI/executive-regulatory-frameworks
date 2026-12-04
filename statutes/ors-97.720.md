@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 97.720 — Record of interments, cremations and reductions; inspection. Chap
 
 ## Full text
 
-97.720 Record of interments, cremations and reductions; inspection.
+97.720 Record of interments, cremations and reductions; inspection. (1) The person in charge of any premises on which interments, cremations or reductions are made shall keep a record of all remains interred or cremated or reduced on the premises under the person’s charge, in each case stating the name of each deceased person, the date of interment, cremation or reduction, and the name and address of the funeral service practitioner. The interment records shall be open to inspection by survivors of the decedent during the customary office hours of the cemetery authority.
 
-(1) The person in charge of any premises on which interments, cremations or reductions are made shall keep a record of all remains interred or cremated or reduced on the premises under the person’s charge, in each case stating the name of each deceased person, the date of interment, cremation or reduction, and the name and address of the funeral service practitioner. The interment records shall be open to inspection by survivors of the decedent during the customary office hours of the cemetery authority.
-
-(2) A record shall be kept of the ownership of all plots in the cemetery which have been conveyed by the cemetery authority and of all transfers of plots in the cemetery. [Amended by 2021 c.296 §17] 
+(2) A record shall be kept of the ownership of all plots in the cemetery which have been conveyed by the cemetery authority and of all transfers of plots in the cemetery. [Amended by 2021 c.296 §17]
 
 ## Provenance & change history
 

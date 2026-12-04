@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 30.695 — Effect of written release on liability of veterinarian or farrier
 
 ## Full text
 
-30.695 Effect of written release on liability of veterinarian or farrier.
+30.695 Effect of written release on liability of veterinarian or farrier. (1) No veterinarian or farrier shall be liable to any person who assists the veterinarian or farrier in rendering veterinarian or farrier services to an equine if the person, prior to assisting the veterinarian or farrier, executes a release stating that the person rendering assistance waives the right to bring an action against the veterinarian or farrier for any injury or death arising out of assisting in the provision of veterinarian or farrier services. A release so executed shall be enforceable regardless of lack of consideration.
 
-(1) No veterinarian or farrier shall be liable to any person who assists the veterinarian or farrier in rendering veterinarian or farrier services to an equine if the person, prior to assisting the veterinarian or farrier, executes a release stating that the person rendering assistance waives the right to bring an action against the veterinarian or farrier for any injury or death arising out of assisting in the provision of veterinarian or farrier services. A release so executed shall be enforceable regardless of lack of consideration.
-
-(2) A release executed pursuant to this section shall not limit the liability of a veterinarian or farrier for gross negligence or intentional misconduct. [1991 c.864 §5] 
+(2) A release executed pursuant to this section shall not limit the liability of a veterinarian or farrier for gross negligence or intentional misconduct. [1991 c.864 §5]
 
 ## Provenance & change history
 

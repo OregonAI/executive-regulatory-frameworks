@@ -23,7 +23,7 @@ enacted: 1953
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 98.652 — Effect of failure to remove trees, logs, poles or piling. Chapter
 
 ## Full text
 
-98.652 Effect of failure to remove trees, logs, poles or piling. Any trees, timber, logs, poles or piling which remain for a period of more than 30 days upon the right of way of any county road shall be conclusively presumed abandoned, and title thereto shall vest in the county having jurisdiction over such county road, and the county court or board of county commissioners of said county may remove, destroy, sell or otherwise dispose of the same. [1953 c.339 §2] 
+98.652 Effect of failure to remove trees, logs, poles or piling. Any trees, timber, logs, poles or piling which remain for a period of more than 30 days upon the right of way of any county road shall be conclusively presumed abandoned, and title thereto shall vest in the county having jurisdiction over such county road, and the county court or board of county commissioners of said county may remove, destroy, sell or otherwise dispose of the same. [1953 c.339 §2]
 
 ## Provenance & change history
 

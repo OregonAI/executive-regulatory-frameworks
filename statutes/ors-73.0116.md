@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,11 @@ ORS 73.0116 — Joint and several liability; contribution. Chapter 73 (Negotiabl
 
 ## Full text
 
-73.0116 Joint and several liability; contribution.
+73.0116 Joint and several liability; contribution. (1) Except as otherwise provided in the instrument, two or more persons who have the same liability on an instrument as makers, drawers, acceptors, indorsers who indorse as joint payees, or anomalous indorsers are jointly and severally liable in the capacity in which they sign.
 
-(1) Except as otherwise provided in the instrument, two or more persons who have the same liability on an instrument as makers, drawers, acceptors, indorsers who indorse as joint payees, or anomalous indorsers are jointly and severally liable in the capacity in which they sign.
+(2) Except as provided in ORS 73.0419 (5) or by agreement of the affected parties, a party having joint and several liability who pays the instrument is entitled to receive, from any party having the same joint and several liability, contribution in accordance with applicable law.
 
-(2) Except as provided in ORS 73.0419
-
-(5) or by agreement of the affected parties, a party having joint and several liability who pays the instrument is entitled to receive, from any party having the same joint and several liability, contribution in accordance with applicable law.
-
-(3) Discharge of one party having joint and several liability by a person entitled to enforce the instrument does not affect the right under subsection
-
-(2) of this section of a party having the same joint and several liability to receive contribution from the party discharged. [1993 c.545 §19] 
+(3) Discharge of one party having joint and several liability by a person entitled to enforce the instrument does not affect the right under subsection (2) of this section of a party having the same joint and several liability to receive contribution from the party discharged. [1993 c.545 §19]
 
 ## Provenance & change history
 

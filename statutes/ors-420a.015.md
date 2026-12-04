@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -65,9 +65,7 @@ ORS 420A.015 — Director; appointment. Chapter 420A (Chapter 420A), 2025 Editio
 
 ## Full text
 
-420A.015 Director; appointment.
-
-(1) The Oregon Youth Authority is under the supervision and control of a director, who is responsible for the performance of the duties, functions and powers of the youth authority.
+420A.015 Director; appointment. (1) The Oregon Youth Authority is under the supervision and control of a director, who is responsible for the performance of the duties, functions and powers of the youth authority.
 
 (2) The Governor shall appoint the director, who holds office at the pleasure of the Governor.
 
@@ -75,7 +73,7 @@ ORS 420A.015 — Director; appointment. Chapter 420A (Chapter 420A), 2025 Editio
 
 (4) For purposes of administration, subject to the approval of the Governor, the Director of the Oregon Youth Authority may organize and reorganize the youth authority as the director considers necessary to conduct properly the work of the youth authority.
 
-(5) The director may divide the functions of the youth authority into administrative divisions. Each division is under the supervision of a person appointed by the director, subject to the approval of the Governor, to serve at the pleasure of the director and not to be subject to the State Personnel Relations Law. Each person must be well qualified by technical training and experience in the functions to be performed by the person. [1995 c.422 §5] 
+(5) The director may divide the functions of the youth authority into administrative divisions. Each division is under the supervision of a person appointed by the director, subject to the approval of the Governor, to serve at the pleasure of the director and not to be subject to the State Personnel Relations Law. Each person must be well qualified by technical training and experience in the functions to be performed by the person. [1995 c.422 §5]
 
 ## Provenance & change history
 

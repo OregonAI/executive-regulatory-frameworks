@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 71.3020 — Variation by agreement. Chapter 71 (General Provisions for Unifo
 
 ## Full text
 
-71.3020 Variation by agreement.
-
-(1) Except as otherwise provided in subsection
-
-(2) of this section or elsewhere in the Uniform Commercial Code, the effect of provisions of the Uniform Commercial Code may be varied by agreement.
+71.3020 Variation by agreement. (1) Except as otherwise provided in subsection (2) of this section or elsewhere in the Uniform Commercial Code, the effect of provisions of the Uniform Commercial Code may be varied by agreement.
 
 (2) The obligations of good faith, diligence, reasonableness and care prescribed by the Uniform Commercial Code may not be disclaimed by agreement. The parties, by agreement, may determine the standards by which the performance of those obligations is to be measured if those standards are not manifestly unreasonable. Whenever the Uniform Commercial Code requires an action to be taken within a reasonable time, a time that is not manifestly unreasonable may be fixed by agreement.
 
-(3) The presence in certain provisions of the Uniform Commercial Code of the phrase “unless otherwise agreed,” or words of similar import, does not imply that the effect of other provisions may not be varied by agreement under this section. [2009 c.181 §15] Note: See note under 71.3010. 
+(3) The presence in certain provisions of the Uniform Commercial Code of the phrase “unless otherwise agreed,” or words of similar import, does not imply that the effect of other provisions may not be varied by agreement under this section. [2009 c.181 §15]
+
+Note: See note under 71.3010.
 
 ## Provenance & change history
 

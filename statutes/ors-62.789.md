@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 62.789 — Procedure for revocation of election; limits on merger. Chapter 6
 
 ## Full text
 
-62.789 Procedure for revocation of election; limits on merger.
+62.789 Procedure for revocation of election; limits on merger. (1) When any employee cooperative revokes its election in accordance with ORS 62.771, the amendment to the articles of incorporation shall provide for conversion of membership shares and internal capital accounts or their conversion to securities or other property in a manner consistent with this chapter.
 
-(1) When any employee cooperative revokes its election in accordance with ORS 62.771, the amendment to the articles of incorporation shall provide for conversion of membership shares and internal capital accounts or their conversion to securities or other property in a manner consistent with this chapter.
-
-(2) An employee cooperative which has not revoked its election under ORS 62.765 to 62.792 may not merge with another corporation other than an employee cooperative. Two or more employee cooperatives may merge in accordance with this chapter. [1987 c.677 §21; 1995 c.195 §43] 
+(2) An employee cooperative which has not revoked its election under ORS 62.765 to 62.792 may not merge with another corporation other than an employee cooperative. Two or more employee cooperatives may merge in accordance with this chapter. [1987 c.677 §21; 1995 c.195 §43]
 
 ## Provenance & change history
 

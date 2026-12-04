@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 285A.080 — Salaries and expenses of personnel. Chapter 285A (Chapter 285A)
 
 ## Full text
 
-285A.080 Salaries and expenses of personnel. The Director of the Oregon Business Development Department and all unclassified personnel shall receive such salary as may be provided by law or be fixed by the Oregon Business Development Commission. In addition to salaries, the director and all unclassified personnel, subject to the limitations otherwise provided by law, shall be reimbursed for all reasonable expenses necessarily incurred in the performance of official duties. [Formerly 285.036; 2009 c.830 §17] 
+285A.080 Salaries and expenses of personnel. The Director of the Oregon Business Development Department and all unclassified personnel shall receive such salary as may be provided by law or be fixed by the Oregon Business Development Commission. In addition to salaries, the director and all unclassified personnel, subject to the limitations otherwise provided by law, shall be reimbursed for all reasonable expenses necessarily incurred in the performance of official duties. [Formerly 285.036; 2009 c.830 §17]
 
 ## Provenance & change history
 

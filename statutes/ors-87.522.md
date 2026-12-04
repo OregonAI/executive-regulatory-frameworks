@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 87.522 — Foreclosure of lien; attorney fees. Chapter 87 (Statutory Liens),
 
 ## Full text
 
-87.522 Foreclosure of lien; attorney fees. A lien created by ORS 87.503 may be foreclosed by an action in the circuit court in accordance with ORS chapter 88. In a suit to foreclose a lien created by ORS 87.503, the court, upon entering judgment for the lien claimant, shall allow as part of the lien the moneys paid for the recording of the notice of lien under ORS 87.517. The court shall also allow reasonable attorney fees at trial and on appeal to the prevailing party. [1995 c.749 §6] Note: See note under 87.501. 
+87.522 Foreclosure of lien; attorney fees. A lien created by ORS 87.503 may be foreclosed by an action in the circuit court in accordance with ORS chapter 88. In a suit to foreclose a lien created by ORS 87.503, the court, upon entering judgment for the lien claimant, shall allow as part of the lien the moneys paid for the recording of the notice of lien under ORS 87.517. The court shall also allow reasonable attorney fees at trial and on appeal to the prevailing party. [1995 c.749 §6]
+
+Note: See note under 87.501.
 
 ## Provenance & change history
 

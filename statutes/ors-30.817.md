@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,13 @@ ORS 30.817 — Action against animal abuser for costs of providing veterinary ca
 
 ## Full text
 
-30.817 Action against animal abuser for costs of providing veterinary care; attorney fees.
-
-(1) As used in this section, “abuse” means an act or omission in violation of ORS 167.310 to 167.351 that results in physical injury to a domestic animal.
+30.817 Action against animal abuser for costs of providing veterinary care; attorney fees. (1) As used in this section, “abuse” means an act or omission in violation of ORS 167.310 to 167.351 that results in physical injury to a domestic animal.
 
 (2) A person that provides or ensures the provision of veterinary care for an animal for the purpose of addressing the effects of abuse has a private right of action against the person inflicting the abuse. A court shall award a plaintiff prevailing in an action under this section compensatory damages for all reasonable expenses incurred by the person in relation to veterinary care for the abused animal, plus costs and reasonable attorney fees.
 
-(3) Subsection
+(3) Subsection (2) of this section does not affect the existence of a lien arising under ORS 87.159 or any petition or order for forfeiture under ORS 167.347.
 
-(2) of this section does not affect the existence of a lien arising under ORS 87.159 or any petition or order for forfeiture under ORS 167.347.
-
-(4) When determining whether to require a defendant in a criminal proceeding to pay restitution for the cost of veterinary care provided to an injured animal, a court may not consider the availability of an action under this section. [2019 c.161 §1] 
+(4) When determining whether to require a defendant in a criminal proceeding to pay restitution for the cost of veterinary care provided to an injured animal, a court may not consider the availability of an action under this section. [2019 c.161 §1]
 
 ## Provenance & change history
 

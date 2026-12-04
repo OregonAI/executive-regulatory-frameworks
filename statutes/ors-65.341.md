@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 65.341 — Action without meeting. Chapter 65 (Nonprofit Corporations), 2025
 
 ## Full text
 
-65.341 Action without meeting.
-
-(1) Unless the articles of incorporation or bylaws specify that a board of directors’ meeting is necessary to take an action, action required or permitted by this chapter to be taken at a board of directors’ meeting may be taken without a meeting if the action is taken by all members of the board of directors. The action must be evidenced by one or more written consents describing the action taken, signed by each director, and included in the minutes or filed with the corporate records reflecting the action taken.
+65.341 Action without meeting. (1) Unless the articles of incorporation or bylaws specify that a board of directors’ meeting is necessary to take an action, action required or permitted by this chapter to be taken at a board of directors’ meeting may be taken without a meeting if the action is taken by all members of the board of directors. The action must be evidenced by one or more written consents describing the action taken, signed by each director, and included in the minutes or filed with the corporate records reflecting the action taken.
 
 (2) Action taken under this section is effective when the last director signs the consent, unless the consent specifies an earlier or later effective date.
 
-(3) A consent signed under this section has the effect of a meeting vote and may be described as a meeting vote in any document. [1989 c.1010 §83; 2005 c.161 §2; 2019 c.174 §61] 
+(3) A consent signed under this section has the effect of a meeting vote and may be described as a meeting vote in any document. [1989 c.1010 §83; 2005 c.161 §2; 2019 c.174 §61]
 
 ## Provenance & change history
 

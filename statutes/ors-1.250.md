@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 1.250 — Punishment for contempt. Chapter 1 (Courts and Judicial Officers G
 
 ## Full text
 
-1.250 Punishment for contempt. For the effectual exercise of the powers specified in ORS 1.240, a judicial officer may punish for contempt, in the cases and manner provided by statute. 
+1.250 Punishment for contempt. For the effectual exercise of the powers specified in ORS 1.240, a judicial officer may punish for contempt, in the cases and manner provided by statute.
 
 ## Provenance & change history
 

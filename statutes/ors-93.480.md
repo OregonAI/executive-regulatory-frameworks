@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 93.480 — Deed acknowledged or proved as evidence; recordability. Chapter 9
 
 ## Full text
 
-93.480 Deed acknowledged or proved as evidence; recordability. Every conveyance acknowledged, proved or certified in the manner prescribed by law by any of the authorized officers may be read in evidence without further proof thereof and is entitled to be recorded in the county where the land is situated. 
+93.480 Deed acknowledged or proved as evidence; recordability. Every conveyance acknowledged, proved or certified in the manner prescribed by law by any of the authorized officers may be read in evidence without further proof thereof and is entitled to be recorded in the county where the land is situated.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 60.244 — Action by single and multiple voting groups. Chapter 60 (Private 
 
 ## Full text
 
-60.244 Action by single and multiple voting groups.
+60.244 Action by single and multiple voting groups. (1) If the articles of incorporation or this chapter provide for voting by a single group on a matter, action on that matter is taken when voted upon by that voting group as provided in ORS 60.241.
 
-(1) If the articles of incorporation or this chapter provide for voting by a single group on a matter, action on that matter is taken when voted upon by that voting group as provided in ORS 60.241.
-
-(2) If the articles of incorporation or this chapter provide for voting by two or more voting groups on a matter, action on that matter is taken only when voted upon by each of those voting groups counted separately as provided in ORS 60.241. Action may be taken by one voting group on a matter even though no action is taken by another voting group entitled to vote on the matter. [1987 c.52 §62; 1991 c.883 §5] 
+(2) If the articles of incorporation or this chapter provide for voting by two or more voting groups on a matter, action on that matter is taken only when voted upon by each of those voting groups counted separately as provided in ORS 60.241. Action may be taken by one voting group on a matter even though no action is taken by another voting group entitled to vote on the matter. [1987 c.52 §62; 1991 c.883 §5]
 
 ## Provenance & change history
 

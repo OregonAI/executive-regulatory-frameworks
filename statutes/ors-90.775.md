@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 90.775 — Rules. Chapter 90 (Residential Landlord and Tenant), 2025 Edition
 
 ## Full text
 
-90.775 Rules. The Housing and Community Services Department may adopt rules necessary to carry out the provisions of ORS 90.771. [Formerly 91.955; 2001 c.596 §49] (Facility Purchase) 
+90.775 Rules. The Housing and Community Services Department may adopt rules necessary to carry out the provisions of ORS 90.771. [Formerly 91.955; 2001 c.596 §49]
+
+(Facility Purchase)
 
 ## Provenance & change history
 

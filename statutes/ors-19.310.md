@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 19.310 — Waiver, reduction or limitation of undertaking. Chapter 19 (Appea
 
 ## Full text
 
-19.310 Waiver, reduction or limitation of undertaking.
+19.310 Waiver, reduction or limitation of undertaking. (1) By written stipulation of the parties, an undertaking on appeal may be waived, reduced or limited. The stipulation must be filed with the trial court administrator within 14 days after the filing of the notice of appeal. Unless disapproved or modified by the trial court, the stipulation has the effect specified by the terms of the stipulation.
 
-(1) By written stipulation of the parties, an undertaking on appeal may be waived, reduced or limited. The stipulation must be filed with the trial court administrator within 14 days after the filing of the notice of appeal. Unless disapproved or modified by the trial court, the stipulation has the effect specified by the terms of the stipulation.
-
-(2) The trial court may waive, reduce or limit an undertaking on appeal upon a showing of good cause, including indigence, and on such terms as are just and equitable. [1997 c.71 §4; 1999 c.367 §8] 
+(2) The trial court may waive, reduce or limit an undertaking on appeal upon a showing of good cause, including indigence, and on such terms as are just and equitable. [1997 c.71 §4; 1999 c.367 §8]
 
 ## Provenance & change history
 

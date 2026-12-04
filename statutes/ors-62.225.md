@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 62.225 — Dividends on capital stock. Chapter 62 (Cooperatives), 2025 Editi
 
 ## Full text
 
-62.225 Dividends on capital stock. A cooperative organized with capital stock may pay a dividend upon capital stock as is authorized by its articles. A payment under this section shall not be made if the result of the payment would be to bring the value of the cooperative’s remaining assets below the aggregate of the cooperative’s indebtedness. [1957 c.716 §18; 1995 c.195 §5] 
+62.225 Dividends on capital stock. A cooperative organized with capital stock may pay a dividend upon capital stock as is authorized by its articles. A payment under this section shall not be made if the result of the payment would be to bring the value of the cooperative’s remaining assets below the aggregate of the cooperative’s indebtedness. [1957 c.716 §18; 1995 c.195 §5]
 
 ## Provenance & change history
 

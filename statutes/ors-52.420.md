@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 52.420 — Trial fee payable in advance; effect of failure to pay; recovery 
 
 ## Full text
 
-52.420 Trial fee payable in advance; effect of failure to pay; recovery of fee as disbursement.
+52.420 Trial fee payable in advance; effect of failure to pay; recovery of fee as disbursement. (1) The trial fee in a justice court shall be paid to the justice upon the demand for a jury, and unless so paid the demand shall be disregarded and the trial proceed as if no demand had been made.
 
-(1) The trial fee in a justice court shall be paid to the justice upon the demand for a jury, and unless so paid the demand shall be disregarded and the trial proceed as if no demand had been made.
-
-(2) If the party paying the fee prevails in the action or proceeding so as to be entitled to recover costs therein, the fee shall be allowed and taxed as a disbursement and collected from the adverse party. [Amended by 2005 c.22 §35] 
+(2) If the party paying the fee prevails in the action or proceeding so as to be entitled to recover costs therein, the fee shall be allowed and taxed as a disbursement and collected from the adverse party. [Amended by 2005 c.22 §35]
 
 ## Provenance & change history
 

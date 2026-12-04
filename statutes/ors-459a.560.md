@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,9 @@ ORS 459A.560 — Legislative findings. Chapter 459A (Chapter 459A), 2025 Edition
 
 (2) Used oil is a valuable petroleum resource which can be recycled; and
 
-(3) In spite of this potential for recycling, significant quantities of used oil are wastefully disposed of or improperly used by means which pollute the waters, land and air and endanger the public health and welfare. [Formerly 468.853] Note: See note under 459A.552. 
+(3) In spite of this potential for recycling, significant quantities of used oil are wastefully disposed of or improperly used by means which pollute the waters, land and air and endanger the public health and welfare. [Formerly 468.853]
+
+Note: See note under 459A.552.
 
 ## Provenance & change history
 

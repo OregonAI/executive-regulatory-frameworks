@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 469B.273 — Preference given to certain projects; criteria. Chapter 469B (C
 
 ## Full text
 
-469B.273 Preference given to certain projects; criteria.
+469B.273 Preference given to certain projects; criteria. (1) In determining the priority of any energy conservation project for tax credits, preference shall be given to those projects that have the highest energy savings over the five-year credit allowance period per tax credit dollar.
 
-(1) In determining the priority of any energy conservation project for tax credits, preference shall be given to those projects that have the highest energy savings over the five-year credit allowance period per tax credit dollar.
-
-(2) In administering this section, the Director of the State Department of Energy shall compare projects of similar technology types against each other, take into account the amount of energy saved over the life of the equipment, market or industry sector, expected lifespan of the project compared to the simple payback period, whether the energy savings of the project benefit a party other than the owner and any other factors defined in State Department of Energy rule. The department may certify less than the total cost of any project based on this evaluation. [2011 c.730 §39] 
+(2) In administering this section, the Director of the State Department of Energy shall compare projects of similar technology types against each other, take into account the amount of energy saved over the life of the equipment, market or industry sector, expected lifespan of the project compared to the simple payback period, whether the energy savings of the project benefit a party other than the owner and any other factors defined in State Department of Energy rule. The department may certify less than the total cost of any project based on this evaluation. [2011 c.730 §39]
 
 ## Provenance & change history
 

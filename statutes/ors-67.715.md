@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 67.715 — Amendment to application for authority. Chapter 67 (Partnerships;
 
 ## Full text
 
-67.715 Amendment to application for authority.
+67.715 Amendment to application for authority. (1) A foreign limited liability partnership authorized to transact business in this state shall deliver an amendment to its application for authorization to the office of the Secretary of State for filing if it changes:
 
-(1) A foreign limited liability partnership authorized to transact business in this state shall deliver an amendment to its application for authorization to the office of the Secretary of State for filing if it changes: (a) Its name as shown on the records of the office of the Secretary of State; or (b) The address of its principal office.
+(a) Its name as shown on the records of the office of the Secretary of State; or
 
-(2) The amendment to the application for authorization shall set forth its name shown on the records of the office of the Secretary of State and the text of each amendment. The name as changed must satisfy the requirements of ORS 67.730. [1997 c.775 §71] 
+(b) The address of its principal office.
+
+(2) The amendment to the application for authorization shall set forth its name shown on the records of the office of the Secretary of State and the text of each amendment. The name as changed must satisfy the requirements of ORS 67.730. [1997 c.775 §71]
 
 ## Provenance & change history
 

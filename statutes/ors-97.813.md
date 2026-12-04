@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,9 @@ ORS 97.813 — Standards of care for and public access to endowment care cemeter
 
 (1) Minimum standards of care for the maintenance and operation of endowment care cemeteries; and
 
-(2) The ability of the public to access the premises of endowment care cemeteries. [2019 c.8 §4] Note: 97.813 was added to and made a part of 97.810 to 97.920 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(2) The ability of the public to access the premises of endowment care cemeteries. [2019 c.8 §4]
+
+Note: 97.813 was added to and made a part of 97.810 to 97.920 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

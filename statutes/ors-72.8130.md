@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,9 @@ ORS 72.8130 — Liability to retailer of manufacturer not maintaining service an
 
 (2) In the event of service and repair, in an amount equal to that which would be received by the retail seller for like service rendered to a retail consumer who is not entitled to warranty protection, including actual and reasonable costs of the service and repair and the costs of transporting the good, if such costs are incurred, plus a reasonable profit.
 
-(3) In the event of reimbursement under ORS 72.8110 (1), in an amount equal to that reimbursed to the buyer plus a reasonable handling or service charge. [1973 c.413 §11] Note: See note under 72.8010. 
+(3) In the event of reimbursement under ORS 72.8110 (1), in an amount equal to that reimbursed to the buyer plus a reasonable handling or service charge. [1973 c.413 §11]
+
+Note: See note under 72.8010.
 
 ## Provenance & change history
 

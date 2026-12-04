@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,21 @@ ORS 65.084 — Challenge of corporate authority; remedy. Chapter 65 (Nonprofit C
 
 ## Full text
 
-65.084 Challenge of corporate authority; remedy.
+65.084 Challenge of corporate authority; remedy. (1) Except as provided in subsection (2) of this section, the validity of corporate action may not be challenged on the ground that the corporation lacks or lacked power to act.
 
-(1) Except as provided in subsection
+(2) A corporation’s power to act may be challenged:
 
-(2) of this section, the validity of corporate action may not be challenged on the ground that the corporation lacks or lacked power to act.
+(a) In a proceeding by a member or members, a director or the Attorney General against the corporation to enjoin the act;
 
-(2) A corporation’s power to act may be challenged: (a) In a proceeding by a member or members, a director or the Attorney General against the corporation to enjoin the act; (b) In a proceeding by the corporation, directly, derivatively or through a receiver, a trustee or other legal representative, including the Attorney General in the case of a public benefit corporation, against an incumbent or former director, officer, employee or agent of the corporation; (c) In a proceeding under ORS 65.664; or (d) In an action under ORS 65.281.
+(b) In a proceeding by the corporation, directly, derivatively or through a receiver, a trustee or other legal representative, including the Attorney General in the case of a public benefit corporation, against an incumbent or former director, officer, employee or agent of the corporation;
 
-(3) In a proceeding under subsection (2)(a) of this section to enjoin an unauthorized corporate act, the court may enjoin or set aside the act, if equitable and if all affected persons are parties to the proceeding, and may award damages for loss other than anticipated profits suffered by the corporation or another party because of enjoining the unauthorized act. [1989 c.1010 §31; 2019 c.325 §23] NAME 
+(c) In a proceeding under ORS 65.664; or
+
+(d) In an action under ORS 65.281.
+
+(3) In a proceeding under subsection (2)(a) of this section to enjoin an unauthorized corporate act, the court may enjoin or set aside the act, if equitable and if all affected persons are parties to the proceeding, and may award damages for loss other than anticipated profits suffered by the corporation or another party because of enjoining the unauthorized act. [1989 c.1010 §31; 2019 c.325 §23]
+
+NAME
 
 ## Provenance & change history
 

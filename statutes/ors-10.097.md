@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 10.097 — Prohibition of identification of jurors by name in open proceedin
 
 ## Full text
 
-10.097 Prohibition of identification of jurors by name in open proceedings.
+10.097 Prohibition of identification of jurors by name in open proceedings. (1) A juror may not be identified by name in any court proceeding open to the public.
 
-(1) A juror may not be identified by name in any court proceeding open to the public.
-
-(2) Notwithstanding subsection
-
-(1) of this section, a court shall ensure that the names of jurors are available to the parties to a proceeding unless the court determines that there is good cause to order otherwise. [2021 c.295 §2] 
+(2) Notwithstanding subsection (1) of this section, a court shall ensure that the names of jurors are available to the parties to a proceeding unless the court determines that there is good cause to order otherwise. [2021 c.295 §2]
 
 ## Provenance & change history
 

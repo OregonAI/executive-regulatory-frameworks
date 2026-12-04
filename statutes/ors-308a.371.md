@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 308A.371 — Additional taxes; payment; collection. Chapter 308A (Chapter 30
 
 ## Full text
 
-308A.371 Additional taxes; payment; collection.
+308A.371 Additional taxes; payment; collection. (1) The amount determined to be due under ORS 308A.368 may be paid to the tax collector prior to the completion of the next general property tax roll, pursuant to ORS 311.370.
 
-(1) The amount determined to be due under ORS 308A.368 may be paid to the tax collector prior to the completion of the next general property tax roll, pursuant to ORS 311.370.
-
-(2) The amounts under ORS 308A.368 shall be added to the tax extended against the entire parcel of land of which the riparian land is a part on the next general property tax roll, to be collected and distributed in the same manner as the remainder of the real property taxes. [Formerly 308.799] 
+(2) The amounts under ORS 308A.368 shall be added to the tax extended against the entire parcel of land of which the riparian land is a part on the next general property tax roll, to be collected and distributed in the same manner as the remainder of the real property taxes. [Formerly 308.799]
 
 ## Provenance & change history
 

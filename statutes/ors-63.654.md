@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,19 +49,17 @@ ORS 63.654 — Reinstatement following administrative dissolution. Chapter 63 (L
 
 ## Full text
 
-63.654 Reinstatement following administrative dissolution.
+63.654 Reinstatement following administrative dissolution. (1) A limited liability company that the Secretary of State administratively dissolved under ORS 63.651 may apply to the Secretary of State for reinstatement within five years from the date of dissolution. The application must:
 
-(1) A limited liability company that the Secretary of State administratively dissolved under ORS 63.651 may apply to the Secretary of State for reinstatement within five years from the date of dissolution. The application must: (a) State the name of the limited liability company and the effective date of the limited liability company’s administrative dissolution; and (b) State that the ground or grounds for dissolution either did not exist or have been eliminated.
+(a) State the name of the limited liability company and the effective date of the limited liability company’s administrative dissolution; and
 
-(2) If the Secretary of State determines that the application contains the information required by subsection
+(b) State that the ground or grounds for dissolution either did not exist or have been eliminated.
 
-(1) of this section, that the information is correct and that the limited liability company’s name satisfies the requirements of ORS 63.094, the Secretary of State shall reinstate the limited liability company.
+(2) If the Secretary of State determines that the application contains the information required by subsection (1) of this section, that the information is correct and that the limited liability company’s name satisfies the requirements of ORS 63.094, the Secretary of State shall reinstate the limited liability company.
 
 (3) When effective, the reinstatement relates back to and takes effect as of the effective date of the administrative dissolution and the limited liability company resumes carrying on the limited liability company’s business as if the administrative dissolution had never occurred.
 
-(4) The Secretary of State may waive the requirement under subsection
-
-(1) of this section that the limited liability company apply for reinstatement within five years after the date of administrative dissolution if the limited liability company requests the waiver and provides evidence of the limited liability company’s continued existence as an active concern during the period of administrative dissolution. [1993 c.173 §64; 1995 c.215 §11; 2011 c.147 §10] 
+(4) The Secretary of State may waive the requirement under subsection (1) of this section that the limited liability company apply for reinstatement within five years after the date of administrative dissolution if the limited liability company requests the waiver and provides evidence of the limited liability company’s continued existence as an active concern during the period of administrative dissolution. [1993 c.173 §64; 1995 c.215 §11; 2011 c.147 §10]
 
 ## Provenance & change history
 

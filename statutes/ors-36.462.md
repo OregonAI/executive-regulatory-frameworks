@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 36.462 — Prohibition on intervention by court. Chapter 36 (Mediation and A
 
 ## Full text
 
-36.462 Prohibition on intervention by court. In matters governed by ORS 36.450 to 36.558, no court shall intervene except where so provided in ORS 36.450 to 36.558 or in applicable federal law. [1991 c.405 §8] 
+36.462 Prohibition on intervention by court. In matters governed by ORS 36.450 to 36.558, no court shall intervene except where so provided in ORS 36.450 to 36.558 or in applicable federal law. [1991 c.405 §8]
 
 ## Provenance & change history
 

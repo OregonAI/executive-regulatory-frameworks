@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,9 +50,13 @@ ORS 708A.140 — Discrimination by bank service corporation prohibited against n
 
 708A.140 Discrimination by bank service corporation prohibited against nonstockholding depository institution; permitted conduct. A bank service corporation shall not unreasonably discriminate in the provision of any services authorized under ORS 708A.130 to 708A.145 against any financial institution that does not own stock in the bank service corporation on the basis of the fact that the nonstockholding financial institution is in competition with a financial institution that owns stock in the bank service corporation, except that:
 
-(1) It shall not be considered unreasonable discrimination for a bank service corporation, at its option, to either: (a) Provide services to nonstockholding financial institutions only at a price that fully reflects all of the costs of offering those services, including the cost of capital and a reasonable return thereon; or (b) If an Oregon commercial bank is authorized under ORS 708A.135 to invest in a bank service corporation, the bank service corporation may require that the Oregon commercial bank invest in the stock of the bank service corporation, in which case the bank service corporation shall provide services to the Oregon commercial bank on the same basis as for other stockholder financial institutions of the bank service corporation.
+(1) It shall not be considered unreasonable discrimination for a bank service corporation, at its option, to either:
 
-(2) A bank service corporation may refuse to provide services to a nonstockholding financial institution if comparable services are available from another source at competitive overall costs, or if the providing of services would be beyond the practical capacity of the bank service corporation. [1997 c.631 §123] 
+(a) Provide services to nonstockholding financial institutions only at a price that fully reflects all of the costs of offering those services, including the cost of capital and a reasonable return thereon; or
+
+(b) If an Oregon commercial bank is authorized under ORS 708A.135 to invest in a bank service corporation, the bank service corporation may require that the Oregon commercial bank invest in the stock of the bank service corporation, in which case the bank service corporation shall provide services to the Oregon commercial bank on the same basis as for other stockholder financial institutions of the bank service corporation.
+
+(2) A bank service corporation may refuse to provide services to a nonstockholding financial institution if comparable services are available from another source at competitive overall costs, or if the providing of services would be beyond the practical capacity of the bank service corporation. [1997 c.631 §123]
 
 ## Provenance & change history
 

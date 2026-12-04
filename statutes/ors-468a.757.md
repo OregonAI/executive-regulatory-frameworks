@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,15 @@ ORS 468A.757 — Residential asbestos surveys; rules. Chapter 468A (Chapter 468A
 
 ## Full text
 
-468A.757 Residential asbestos surveys; rules.
+468A.757 Residential asbestos surveys; rules. (1) The Environmental Quality Commission shall adopt rules prohibiting the demolition of a residence or residential building unless an asbestos survey has been conducted by an inspector accredited in accordance with rules adopted by the commission for the purpose of determining whether asbestos-containing materials are present at the residence or residential building and for other purposes as determined by the commission.
 
-(1) The Environmental Quality Commission shall adopt rules prohibiting the demolition of a residence or residential building unless an asbestos survey has been conducted by an inspector accredited in accordance with rules adopted by the commission for the purpose of determining whether asbestos-containing materials are present at the residence or residential building and for other purposes as determined by the commission.
+(2) The commission may, by rule:
 
-(2) The commission may, by rule: (a) Establish the procedures for conducting the survey described in subsection
+(a) Establish the procedures for conducting the survey described in subsection (1) of this section; and
 
-(1) of this section; and (b) Establish exemptions to the prohibition described in subsection
+(b) Establish exemptions to the prohibition described in subsection (1) of this section.
 
-(1) of this section.
-
-(3) This section does not apply to a residence or residential building constructed on or after a date identified by the commission by rule. [2015 c.583 §2] 
+(3) This section does not apply to a residence or residential building constructed on or after a date identified by the commission by rule. [2015 c.583 §2]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 87.560 — Limitations on extent of lien. Chapter 87 (Statutory Liens), 2025
 
 ## Full text
 
-87.560 Limitations on extent of lien.
+87.560 Limitations on extent of lien. (1) No lien under ORS 87.555 (1) shall be allowed:
 
-(1) No lien under ORS 87.555
+(a) For hospitalization and treatment from a physician, physician associate or nurse practitioner rendered after a settlement has been effected by or on behalf of the party causing the injury;
 
-(1) shall be allowed: (a) For hospitalization and treatment from a physician, physician associate or nurse practitioner rendered after a settlement has been effected by or on behalf of the party causing the injury; (b) Against any sum for necessary attorney fees, costs and expenses incurred by the injured party in securing a settlement, compromise, award or judgment; or (c) For an amount payable for medical services under a policy that provides personal injury protection coverage provided to an injured person prior to a hospital, physician, physician associate or nurse practitioner perfecting a lien under ORS 87.565 (2).
+(b) Against any sum for necessary attorney fees, costs and expenses incurred by the injured party in securing a settlement, compromise, award or judgment; or
 
-(2) This section does not preclude a hospital, a physician licensed under ORS chapter 677, physician associate licensed under ORS 677.505 to 677.525 or nurse practitioner licensed under ORS 678.375 to 678.390 from perfecting a lien under ORS 87.555. [Amended by 1989 c.727 §2; 1999 c.146 §2; 2005 c.465 §5; 2014 c.45 §6; 2024 c.73 §23] 
+(c) For an amount payable for medical services under a policy that provides personal injury protection coverage provided to an injured person prior to a hospital, physician, physician associate or nurse practitioner perfecting a lien under ORS 87.565 (2).
+
+(2) This section does not preclude a hospital, a physician licensed under ORS chapter 677, physician associate licensed under ORS 677.505 to 677.525 or nurse practitioner licensed under ORS 678.375 to 678.390 from perfecting a lien under ORS 87.555. [Amended by 1989 c.727 §2; 1999 c.146 §2; 2005 c.465 §5; 2014 c.45 §6; 2024 c.73 §23]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 468A.235 — Coordination of state and local efforts to reduce greenhouse ga
 
 ## Full text
 
-468A.235 Coordination of state and local efforts to reduce greenhouse gas emissions. The Oregon Climate Action Commission shall recommend ways to coordinate state and local efforts to reduce greenhouse gas emissions in Oregon consistent with the greenhouse gas emissions reduction goals established by ORS 468A.205 and shall recommend efforts to help Oregon prepare for the effects of global warming. The Office of the Governor and state agencies working on multistate and regional efforts to reduce greenhouse gas emissions shall inform the commission about these efforts and shall consider input from the commission for such efforts. [2007 c.907 §9; 2023 c.442 §44] Note: See note under 468A.200. 
+468A.235 Coordination of state and local efforts to reduce greenhouse gas emissions. The Oregon Climate Action Commission shall recommend ways to coordinate state and local efforts to reduce greenhouse gas emissions in Oregon consistent with the greenhouse gas emissions reduction goals established by ORS 468A.205 and shall recommend efforts to help Oregon prepare for the effects of global warming. The Office of the Governor and state agencies working on multistate and regional efforts to reduce greenhouse gas emissions shall inform the commission about these efforts and shall consider input from the commission for such efforts. [2007 c.907 §9; 2023 c.442 §44]
+
+Note: See note under 468A.200.
 
 ## Provenance & change history
 

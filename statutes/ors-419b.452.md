@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 419B.452 — Distribution of report by court. Chapter 419B (Chapter 419B), 2
 
 ## Full text
 
-419B.452 Distribution of report by court. Except when a child or ward has been surrendered for adoption or the parents’ rights have been terminated, the court shall send a copy of the report required by ORS 419B.440 to the parents and shall notify the parents either that a hearing will be held or that the parents may request a hearing at which time they may ask for modifications in the care, treatment and supervision of the child or ward. If the court finds that informing the parents of the identity and location of the foster parents of the child or ward is not in the best interest of the child or ward, the court may order such information deleted from the report before sending the report to the parents. If the child is an Indian child, the court shall send a copy of the report to the Indian child’s tribe as required by the notice requirements under ORS 419B.639. [1993 c.33 §133; 1993 c.546 §126; 2003 c.396 §78; 2020 s.s.1 c.14 §59; 2021 c.398 §74] (Child Surrendered for Adoption) 
+419B.452 Distribution of report by court. Except when a child or ward has been surrendered for adoption or the parents’ rights have been terminated, the court shall send a copy of the report required by ORS 419B.440 to the parents and shall notify the parents either that a hearing will be held or that the parents may request a hearing at which time they may ask for modifications in the care, treatment and supervision of the child or ward. If the court finds that informing the parents of the identity and location of the foster parents of the child or ward is not in the best interest of the child or ward, the court may order such information deleted from the report before sending the report to the parents. If the child is an Indian child, the court shall send a copy of the report to the Indian child’s tribe as required by the notice requirements under ORS 419B.639. [1993 c.33 §133; 1993 c.546 §126; 2003 c.396 §78; 2020 s.s.1 c.14 §59; 2021 c.398 §74]
+
+(Child Surrendered for Adoption)
 
 ## Provenance & change history
 

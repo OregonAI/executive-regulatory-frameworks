@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 1.176 — Capital improvements to county courthouses; plan; report. Chapter 
 
 ## Full text
 
-1.176 Capital improvements to county courthouses; plan; report.
+1.176 Capital improvements to county courthouses; plan; report. (1) The Chief Justice of the Supreme Court shall develop a biennial plan for capital improvements to county courthouses. The plan shall prioritize the need for capital improvements in the counties and establish budgets for capital improvement projects. The list of projects and costs of those projects shall be submitted to the Legislative Assembly with the Judicial Department’s request for an allocation from the Criminal Fine Account for the purpose of funding the State Court Facilities and Security Account established under ORS 1.178.
 
-(1) The Chief Justice of the Supreme Court shall develop a biennial plan for capital improvements to county courthouses. The plan shall prioritize the need for capital improvements in the counties and establish budgets for capital improvement projects. The list of projects and costs of those projects shall be submitted to the Legislative Assembly with the Judicial Department’s request for an allocation from the Criminal Fine Account for the purpose of funding the State Court Facilities and Security Account established under ORS 1.178.
-
-(2) The Chief Justice of the Supreme Court shall prepare a biennial report to the Legislative Assembly that reflects the original budget of projects funded in whole or part with amounts from the State Court Facilities and Security Account, any revisions to those budgets, and the amounts from the account actually expended on those projects. [2011 c.689 §2; 2011 c.597 §312] 
+(2) The Chief Justice of the Supreme Court shall prepare a biennial report to the Legislative Assembly that reflects the original budget of projects funded in whole or part with amounts from the State Court Facilities and Security Account, any revisions to those budgets, and the amounts from the account actually expended on those projects. [2011 c.689 §2; 2011 c.597 §312]
 
 ## Provenance & change history
 

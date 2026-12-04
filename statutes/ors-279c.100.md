@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -69,7 +69,7 @@ ORS 279C.100 — Definitions for ORS 279C.100 to 279C.125. Chapter 279C (Public 
 
 (8) “Related services” means personal services, other than architectural, engineering, photogrammetric mapping, transportation planning or land surveying services, that are related to planning, designing, engineering or overseeing public improvement projects or components of public improvement projects, including but not limited to landscape architectural services, facilities planning services, energy planning services, space planning services, hazardous substances or hazardous waste or toxic substances testing services, cost estimating services, appraising services, material testing services, mechanical system balancing services, commissioning services, project management services, construction management services and owner’s representation services or land-use planning services.
 
-(9) “Transportation planning services” means transportation planning services for projects that require compliance with the National Environmental Policy Act, 42 U.S.C. 4321 et seq. [2003 c.794 §89; 2005 c.103 §10; 2005 c.445 §12; 2011 c.458 §1; 2013 c.196 §20] 
+(9) “Transportation planning services” means transportation planning services for projects that require compliance with the National Environmental Policy Act, 42 U.S.C. 4321 et seq. [2003 c.794 §89; 2005 c.103 §10; 2005 c.445 §12; 2011 c.458 §1; 2013 c.196 §20]
 
 ## Provenance & change history
 

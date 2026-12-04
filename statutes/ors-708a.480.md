@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.480 — Transfer of moneys upon death of depositor or trustee is not te
 
 ## Full text
 
-708A.480 Transfer of moneys upon death of depositor or trustee is not testamentary disposition. Any transfers resulting from the application of ORS 708A.470 are effective by reason of the account contracts involved and ORS 708A.470, and are not to be considered as testamentary or subject to administration in the estate of a deceased party. [1997 c.631 §177] 
+708A.480 Transfer of moneys upon death of depositor or trustee is not testamentary disposition. Any transfers resulting from the application of ORS 708A.470 are effective by reason of the account contracts involved and ORS 708A.470, and are not to be considered as testamentary or subject to administration in the estate of a deceased party. [1997 c.631 §177]
 
 ## Provenance & change history
 

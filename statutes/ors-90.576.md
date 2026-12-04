@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 90.576 — Legislative findings. Chapter 90 (Residential Landlord and Tenant
 
 (2) Conservation of water is critical for the future of this state; and
 
-(3) Billing for water according to usage encourages users to conserve water and allows users to exercise better control over their costs. [Formerly 90.541] 
+(3) Billing for water according to usage encourages users to conserve water and allows users to exercise better control over their costs. [Formerly 90.541]
 
 ## Provenance & change history
 

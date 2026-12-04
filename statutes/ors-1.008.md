@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 1.008 — Personnel plan, fiscal plan and property plan. Chapter 1 (Courts a
 
 (2) A plan for budgeting, accounting and other fiscal management and control applicable to expenditures made and revenues received by the state in respect to the courts of this state.
 
-(3) A plan for acquisition, use and disposition of supplies, materials, equipment and other property provided by the state for the use of the courts of this state. [1981 s.s. c.3 §4] 
+(3) A plan for acquisition, use and disposition of supplies, materials, equipment and other property provided by the state for the use of the courts of this state. [1981 s.s. c.3 §4]
 
 ## Provenance & change history
 

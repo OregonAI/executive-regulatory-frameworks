@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 94.565 — Planned community to be created under ORS 94.550 to 94.783; excep
 
 ## Full text
 
-94.565 Planned community to be created under ORS 94.550 to 94.783; exception; conveyance of lot or unit prohibited until declaration recorded.
+94.565 Planned community to be created under ORS 94.550 to 94.783; exception; conveyance of lot or unit prohibited until declaration recorded. (1) Except as provided in ORS 94.570, a person may not create a planned community in this state except as provided in ORS 94.550 to 94.783.
 
-(1) Except as provided in ORS 94.570, a person may not create a planned community in this state except as provided in ORS 94.550 to 94.783.
-
-(2) A person may not convey any lot or unit in a planned community until the planned community is created by the recording of the declaration for the planned community with the county recording officer of each county in which the planned community is located. [1981 c.782 §5; 1999 c.677 §2; 2001 c.756 §6] 
+(2) A person may not convey any lot or unit in a planned community until the planned community is created by the recording of the declaration for the planned community with the county recording officer of each county in which the planned community is located. [1981 c.782 §5; 1999 c.677 §2; 2001 c.756 §6]
 
 ## Provenance & change history
 

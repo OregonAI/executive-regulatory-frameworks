@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,19 +54,33 @@ ORS 94.635 — Association bylaws. Chapter 94 (Real Property Development), 2025 
 
 (2) If a Class I planned community, the formation of a transitional advisory committee in accordance with ORS 94.604.
 
-(3) The turnover meeting required under ORS 94.609, including the time by which the meeting shall be called, the method of calling the meeting, the right of an owner under ORS 94.609
+(3) The turnover meeting required under ORS 94.609, including the time by which the meeting shall be called, the method of calling the meeting, the right of an owner under ORS 94.609 (3) to call the meeting and a statement of the purpose of the meeting.
 
-(3) to call the meeting and a statement of the purpose of the meeting. (4)(a) The method of calling the annual meeting and all other meetings of the owners in accordance with ORS 94.650; and (b) The percentage of votes that constitutes a quorum in accordance with ORS 94.655. (5)(a) The election of a board of directors and the number of persons constituting the board; (b) The powers and duties of the board; (c) Any compensation of the directors; and (d) The method of removing directors from office in accordance with ORS 94.640 (6).
+(4)(a) The method of calling the annual meeting and all other meetings of the owners in accordance with ORS 94.650; and
+
+(b) The percentage of votes that constitutes a quorum in accordance with ORS 94.655.
+
+(5)(a) The election of a board of directors and the number of persons constituting the board;
+
+(b) The powers and duties of the board;
+
+(c) Any compensation of the directors; and
+
+(d) The method of removing directors from office in accordance with ORS 94.640 (6).
 
 (6) The terms of office of directors.
 
-(7) The method of calling meetings of the board of directors in accordance with ORS 94.644
-
-(6) and a statement that all meetings of the board of directors shall be open to owners.
+(7) The method of calling meetings of the board of directors in accordance with ORS 94.644 (6) and a statement that all meetings of the board of directors shall be open to owners.
 
 (8) The offices of president, secretary and treasurer and any other offices of the association, and the method of selecting and removing officers and filling vacancies in the offices.
 
-(9) The preparation and adoption of a budget in accordance with ORS 94.645. (10)(a) The program for maintenance, upkeep, repair and replacement of the common property; (b) The method of payment for the expense of the program and other expenses of the planned community; and (c) The method of approving payment vouchers.
+(9) The preparation and adoption of a budget in accordance with ORS 94.645.
+
+(10)(a) The program for maintenance, upkeep, repair and replacement of the common property;
+
+(b) The method of payment for the expense of the program and other expenses of the planned community; and
+
+(c) The method of approving payment vouchers.
 
 (11) The employment of personnel necessary for the administration of the planned community and maintenance, upkeep and repair of the common property.
 
@@ -82,7 +96,7 @@ ORS 94.635 — Association bylaws. Chapter 94 (Real Property Development), 2025 
 
 (17) If additional property is proposed to be annexed pursuant to ORS 94.580 (3), the method of apportioning common expenses if new lots are added during the fiscal year.
 
-(18) Any other details regarding the planned community that the declarant or the association consider desirable. However, if a provision required to be in the declaration under ORS 94.580 is included in the bylaws, the voting requirements for amending the declaration shall govern the amendment of that provision of the bylaws. [1981 c.782 §37; 1999 c.677 §14; 2001 c.756 §14; 2009 c.641 §7; 2011 c.532 §16; 2021 c.40 §12] 
+(18) Any other details regarding the planned community that the declarant or the association consider desirable. However, if a provision required to be in the declaration under ORS 94.580 is included in the bylaws, the voting requirements for amending the declaration shall govern the amendment of that provision of the bylaws. [1981 c.782 §37; 1999 c.677 §14; 2001 c.756 §14; 2009 c.641 §7; 2011 c.532 §16; 2021 c.40 §12]
 
 ## Provenance & change history
 

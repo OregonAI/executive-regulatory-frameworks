@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,19 @@ ORS 459A.765 — Recycling and waste reduction component of curriculum; teacher�
 
 ## Full text
 
-459A.765 Recycling and waste reduction component of curriculum; teacher’s guide; informational materials.
+459A.765 Recycling and waste reduction component of curriculum; teacher’s guide; informational materials. (1) By January 1, 1995, the Department of Education, in cooperation with the Department of Environmental Quality, shall integrate a recycling and waste reduction component into a required curriculum for all Oregon students in grades kindergarten through 12.
 
-(1) By January 1, 1995, the Department of Education, in cooperation with the Department of Environmental Quality, shall integrate a recycling and waste reduction component into a required curriculum for all Oregon students in grades kindergarten through 12.
+(2) The Department of Environmental Quality, in cooperation with the Department of Education, as appropriate in paragraphs (a) and (c) of this subsection, shall provide statewide promotion, education and technical assistance to local government units and schools in each wasteshed to increase participation in recycling. The assistance provided shall include but need not be limited to:
 
-(2) The Department of Environmental Quality, in cooperation with the Department of Education, as appropriate in paragraphs (a) and (c) of this subsection, shall provide statewide promotion, education and technical assistance to local government units and schools in each wasteshed to increase participation in recycling. The assistance provided shall include but need not be limited to: (a) Developing a current teacher’s guide which shall be supplied to every school in the state for use in complying with this section. The Department of Environmental Quality shall update, revise and replace the teacher’s guide at least once every four years as necessary to keep the teacher’s guide current and effective. The teacher’s guide also shall be available to local government units and recycling educators upon request. The Department of Environmental Quality shall participate each year as requested in teacher in-service workshops to present and facilitate use of the teacher’s guide. (b) Providing professionally produced informational materials including but not limited to camera-ready art and recycling and waste reduction copy for use by local government units, schools or recycling educators in each wasteshed for public information correspondence, brochures, flyers, newsletters and news releases, camera-ready newspaper public service advertisements and two annual workshops on recycling and waste reduction education and promotion, one to be held within and one to be held outside, the Portland metropolitan area. The Department of Environmental Quality shall revise the material annually to keep the information presented current and effective. (c) Providing professionally produced instructional audiovisual materials to each school in the state to be used as part of the school’s recycling and waste reduction education component. The audiovisual materials shall be appropriate to the grade level of the school to which they are supplied and shall be reviewed every two years and updated as necessary to keep the information presented current and effective. The materials also shall be available to local government units and recycling educators upon request. [Formerly 459A.750] Note: 459A.765 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 459A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. FOOD PACKAGING REGULATION 
+(a) Developing a current teacher’s guide which shall be supplied to every school in the state for use in complying with this section. The Department of Environmental Quality shall update, revise and replace the teacher’s guide at least once every four years as necessary to keep the teacher’s guide current and effective. The teacher’s guide also shall be available to local government units and recycling educators upon request. The Department of Environmental Quality shall participate each year as requested in teacher in-service workshops to present and facilitate use of the teacher’s guide.
+
+(b) Providing professionally produced informational materials including but not limited to camera-ready art and recycling and waste reduction copy for use by local government units, schools or recycling educators in each wasteshed for public information correspondence, brochures, flyers, newsletters and news releases, camera-ready newspaper public service advertisements and two annual workshops on recycling and waste reduction education and promotion, one to be held within and one to be held outside, the Portland metropolitan area. The Department of Environmental Quality shall revise the material annually to keep the information presented current and effective.
+
+(c) Providing professionally produced instructional audiovisual materials to each school in the state to be used as part of the school’s recycling and waste reduction education component. The audiovisual materials shall be appropriate to the grade level of the school to which they are supplied and shall be reviewed every two years and updated as necessary to keep the information presented current and effective. The materials also shall be available to local government units and recycling educators upon request. [Formerly 459A.750]
+
+Note: 459A.765 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 459A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
+
+FOOD PACKAGING REGULATION
 
 ## Provenance & change history
 

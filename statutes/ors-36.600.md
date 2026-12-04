@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -62,7 +62,9 @@ ORS 36.600 — Definitions. Chapter 36 (Mediation and Arbitration), 2025 Edition
 
 (5) “Person” means an individual, corporation, business trust, partnership, limited liability company, association, joint venture, government, governmental subdivision, agency or instrumentality, public corporation or any other legal or commercial entity.
 
-(6) “Record” means information that is inscribed on a tangible medium or that is stored in an electronic or other medium and is retrievable in perceivable form. [2003 c.598 §1; 2009 c.294 §3] Note: 36.600 to 36.740 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 36 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(6) “Record” means information that is inscribed on a tangible medium or that is stored in an electronic or other medium and is retrievable in perceivable form. [2003 c.598 §1; 2009 c.294 §3]
+
+Note: 36.600 to 36.740 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 36 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

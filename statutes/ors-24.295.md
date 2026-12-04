@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 24.295 — Conversions of foreign money in distribution proceeding. Chapter 
 
 ## Full text
 
-24.295 Conversions of foreign money in distribution proceeding. The rate of exchange prevailing at or near the close of business on the day the distribution proceeding is initiated governs all exchanges of foreign money in a distribution proceeding. A foreign-money claimant in a distribution proceeding shall assert its claim in the named foreign money and show the amount of United States dollars resulting from a conversion as of the date the proceeding was initiated. [1991 c.202 §9] 
+24.295 Conversions of foreign money in distribution proceeding. The rate of exchange prevailing at or near the close of business on the day the distribution proceeding is initiated governs all exchanges of foreign money in a distribution proceeding. A foreign-money claimant in a distribution proceeding shall assert its claim in the named foreign money and show the amount of United States dollars resulting from a conversion as of the date the proceeding was initiated. [1991 c.202 §9]
 
 ## Provenance & change history
 

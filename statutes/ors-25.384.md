@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 25.384 — Statement on withholding in support order. Chapter 25 (Child Supp
 
 ## Full text
 
-25.384 Statement on withholding in support order.
+25.384 Statement on withholding in support order. (1) Any child support order issued or modified after October 1, 1989, shall include a statement in substantially the following form: ______________________________________________________________________________ NOTICE OF INCOME WITHHOLDING
 
-(1) Any child support order issued or modified after October 1, 1989, shall include a statement in substantially the following form: ______________________________________________________________________________ NOTICE OF INCOME WITHHOLDING The support order is enforceable by income withholding under ORS 25.372 to 25.427. Withholding shall occur immediately, whenever there are arrears at least equal to the support payment for one month, whenever the obligated parent requests such withholding or whenever the obligee requests withholding for good cause. The district attorney or, as appropriate, the Division of Child Support of the Department of Justice will assist in securing such withholding. Exceptions may apply in some circumstances. ______________________________________________________________________________
+The support order is enforceable by income withholding under ORS 25.372 to 25.427. Withholding shall occur immediately, whenever there are arrears at least equal to the support payment for one month, whenever the obligated parent requests such withholding or whenever the obligee requests withholding for good cause. The district attorney or, as appropriate, the Division of Child Support of the Department of Justice will assist in securing such withholding. Exceptions may apply in some circumstances. ______________________________________________________________________________
 
-(2) The Department of Justice shall provide annual notice to each obligor and obligee on support orders being enforced by the district attorney or Division of Child Support of the availability of and requirements for exceptions to withholding. [Formerly 25.370] 
+(2) The Department of Justice shall provide annual notice to each obligor and obligee on support orders being enforced by the district attorney or Division of Child Support of the availability of and requirements for exceptions to withholding. [Formerly 25.370]
 
 ## Provenance & change history
 

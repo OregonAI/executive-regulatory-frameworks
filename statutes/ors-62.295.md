@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,13 @@ ORS 62.295 — Officers. Chapter 62 (Cooperatives), 2025 Edition.
 
 ## Full text
 
-62.295 Officers.
+62.295 Officers. (1) The principal officers of a cooperative are a president, one or more vice presidents as prescribed in the bylaws, a secretary and a treasurer. These officers shall be elected annually by the board at such time and in such manner as the bylaws provide. The offices of secretary and treasurer may be combined in one person. At least one principal officer must be a director of the cooperative. The manager of a cooperative may hold the office of president or any other office.
 
-(1) The principal officers of a cooperative are a president, one or more vice presidents as prescribed in the bylaws, a secretary and a treasurer. These officers shall be elected annually by the board at such time and in such manner as the bylaws provide. The offices of secretary and treasurer may be combined in one person. At least one principal officer must be a director of the cooperative. The manager of a cooperative may hold the office of president or any other office.
-
-(2) The bylaws may provide for a chairperson of the board of directors. The offices of chairperson and president may be combined in one person. However, notwithstanding subsection
-
-(1) of this section, a person who is not a director may not serve as chairperson of the board of directors.
+(2) The bylaws may provide for a chairperson of the board of directors. The offices of chairperson and president may be combined in one person. However, notwithstanding subsection (1) of this section, a person who is not a director may not serve as chairperson of the board of directors.
 
 (3) Any other officer may be chosen by the board.
 
-(4) All officers shall have such authority and perform such duties as the bylaws provide, or as the board may determine, not inconsistent with the bylaws. Any officer may be removed by the board whenever in its judgment the best interests of the cooperative will be served thereby. Election or appointment shall not of itself create contract rights. [1957 c.716 §26; 1969 c.312 §1; 1981 c.542 §4] 
+(4) All officers shall have such authority and perform such duties as the bylaws provide, or as the board may determine, not inconsistent with the bylaws. Any officer may be removed by the board whenever in its judgment the best interests of the cooperative will be served thereby. Election or appointment shall not of itself create contract rights. [1957 c.716 §26; 1969 c.312 §1; 1981 c.542 §4]
 
 ## Provenance & change history
 

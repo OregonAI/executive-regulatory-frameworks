@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -59,9 +59,7 @@ ORS 659A.800 — Elimination and prevention of discrimination by Bureau of Labor
 
 ## Full text
 
-659A.800 Elimination and prevention of discrimination by Bureau of Labor and Industries; subpoenas.
-
-(1) The Bureau of Labor and Industries may take all steps necessary to eliminate and prevent unlawful practices. To eliminate the effects of unlawful discrimination, the bureau may promote voluntarily affirmative action by employers, labor organizations, governmental agencies, private organizations and individuals and may accept financial assistance and grants or funds for this purpose.
+659A.800 Elimination and prevention of discrimination by Bureau of Labor and Industries; subpoenas. (1) The Bureau of Labor and Industries may take all steps necessary to eliminate and prevent unlawful practices. To eliminate the effects of unlawful discrimination, the bureau may promote voluntarily affirmative action by employers, labor organizations, governmental agencies, private organizations and individuals and may accept financial assistance and grants or funds for this purpose.
 
 (2) The bureau is given general jurisdiction and power for the purpose of eliminating and preventing unlawful practices.
 
@@ -69,7 +67,7 @@ ORS 659A.800 — Elimination and prevention of discrimination by Bureau of Labor
 
 (4) In the manner described in ORS 651.060, the commissioner may conduct investigations, issue subpoenas and subpoenas duces tecum, administer oaths, obtain evidence and take testimony in all matters relating to the duties required under this chapter.
 
-(5) A person delegated any powers or duties under this section and ORS 659A.805 may not act as prosecutor and examiner in processing any violation under this chapter. [Formerly 659.100; 2007 c.277 §4] 
+(5) A person delegated any powers or duties under this section and ORS 659A.805 may not act as prosecutor and examiner in processing any violation under this chapter. [Formerly 659.100; 2007 c.277 §4]
 
 ## Provenance & change history
 

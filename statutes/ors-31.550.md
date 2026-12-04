@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 31.550 — “Advance payment” defined. Chapter 31 (Tort Actions), 2025 Ed
 
 ## Full text
 
-31.550 “Advance payment” defined. As used in ORS 12.155 and 31.550 to 31.565, “advance payment” means compensation for the injury or death of a person or the injury or destruction of property prior to the determination of legal liability therefor. [Formerly 18.500] 
+31.550 “Advance payment” defined. As used in ORS 12.155 and 31.550 to 31.565, “advance payment” means compensation for the injury or death of a person or the injury or destruction of property prior to the determination of legal liability therefor. [Formerly 18.500]
 
 ## Provenance & change history
 

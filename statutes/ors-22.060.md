@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 22.060 — Deposit to be in special fund or depository; interest. Chapter 22
 
 ## Full text
 
-22.060 Deposit to be in special fund or depository; interest. Any money or securities received by any treasurer under the provisions of ORS 22.030 shall be deposited in a special fund or place of deposit subject to the order of the proper court, board or commission. Any interest accumulating upon such fund shall be paid into the general fund or corresponding fund of the state, county or city, according to the nature of the case or in accordance with the order of the proper court, board or commission; provided, however, that when bonds or other securities are deposited the interest coupons shall not be detached therefrom but shall follow the disposition of the securities. 
+22.060 Deposit to be in special fund or depository; interest. Any money or securities received by any treasurer under the provisions of ORS 22.030 shall be deposited in a special fund or place of deposit subject to the order of the proper court, board or commission. Any interest accumulating upon such fund shall be paid into the general fund or corresponding fund of the state, county or city, according to the nature of the case or in accordance with the order of the proper court, board or commission; provided, however, that when bonds or other securities are deposited the interest coupons shall not be detached therefrom but shall follow the disposition of the securities.
 
 ## Provenance & change history
 

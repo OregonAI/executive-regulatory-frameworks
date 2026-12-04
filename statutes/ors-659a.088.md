@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,25 +49,15 @@ ORS 659A.088 — Violation of ORS 659A.086 as unlawful employment practice; comp
 
 ## Full text
 
-659A.088 Violation of ORS 659A.086 as unlawful employment practice; complaint; remedies and penalties.
+659A.088 Violation of ORS 659A.086 as unlawful employment practice; complaint; remedies and penalties. (1) Any violation of ORS 659A.086 (1) to (3) by an employer is an unlawful employment practice.
 
-(1) Any violation of ORS 659A.086
+(2) Complaints alleging a violation of ORS 659A.086 (1) to (3) may be filed by employees with the Commissioner of the Bureau of Labor and Industries in the manner provided by ORS 659A.820. The commissioner shall enforce ORS 659A.086 in the manner provided in ORS chapter 659A regarding other unlawful employment practices.
 
-(1) to
+(3) Violation of ORS 659A.086 (1) to (3) subjects the violator to the same civil remedies and penalties as provided in ORS chapter 659A. [Formerly 399.235]
 
-(3) by an employer is an unlawful employment practice.
+Note: See note under 659A.086.
 
-(2) Complaints alleging a violation of ORS 659A.086
-
-(1) to
-
-(3) may be filed by employees with the Commissioner of the Bureau of Labor and Industries in the manner provided by ORS 659A.820. The commissioner shall enforce ORS 659A.086 in the manner provided in ORS chapter 659A regarding other unlawful employment practices.
-
-(3) Violation of ORS 659A.086
-
-(1) to
-
-(3) subjects the violator to the same civil remedies and penalties as provided in ORS chapter 659A. [Formerly 399.235] Note: See note under 659A.086. (Notification to Director of Veterans’ Affairs) 
+(Notification to Director of Veterans’ Affairs)
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2010
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 725A.040 — Effect of license revocation, suspension or surrender. Chapter 
 
 ## Full text
 
-725A.040 Effect of license revocation, suspension or surrender. Revocation, suspension or surrender of a license issued under ORS 725A.024 does not impair or affect the rights or obligations specified in a lawful contract between the licensee and a borrower that existed before the revocation, suspension or surrender. [2010 c.23 §13] (Regulation) 
+725A.040 Effect of license revocation, suspension or surrender. Revocation, suspension or surrender of a license issued under ORS 725A.024 does not impair or affect the rights or obligations specified in a lawful contract between the licensee and a borrower that existed before the revocation, suspension or surrender. [2010 c.23 §13]
+
+(Regulation)
 
 ## Provenance & change history
 

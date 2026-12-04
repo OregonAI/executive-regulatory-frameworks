@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 646A.346 — Damages. Chapter 646A (Chapter 646A), 2025 Edition.
 
 ## Full text
 
-646A.346 Damages. Upon proof by a preponderance of evidence that a mail agent has failed to satisfy any of the mail agent’s duties set forth in ORS 646A.342, the mail agent shall be liable for actual damages caused to any person who sent United States mail or materials received from or delivered by a private express carrier addressed to a fictitious person at any tenant’s mailbox and who is damaged because the person who sent the United States mail or materials received from or delivered by a private express carrier is unable to identify the tenant. A mail agent’s liability under this section shall not exceed $1,000 per occurrence. [Formerly 646.235] 
+646A.346 Damages. Upon proof by a preponderance of evidence that a mail agent has failed to satisfy any of the mail agent’s duties set forth in ORS 646A.342, the mail agent shall be liable for actual damages caused to any person who sent United States mail or materials received from or delivered by a private express carrier addressed to a fictitious person at any tenant’s mailbox and who is damaged because the person who sent the United States mail or materials received from or delivered by a private express carrier is unable to identify the tenant. A mail agent’s liability under this section shall not exceed $1,000 per occurrence. [Formerly 646.235]
 
 ## Provenance & change history
 

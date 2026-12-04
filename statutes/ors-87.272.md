@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,7 +60,7 @@ ORS 87.272 — Petition for foreclosure without suit. Chapter 87 (Statutory Lien
 
 (5) That there is no reasonable probability that the lien debtor can establish a successful defense to the underlying claim of the lien; and
 
-(6) That the person filing the petition under this section has fully complied with the notice and filing requirements of ORS 9.370, 87.142 to 87.490, 87.705, 87.710, 87.910 and 90.120. [1975 c.648 §27] 
+(6) That the person filing the petition under this section has fully complied with the notice and filing requirements of ORS 9.370, 87.142 to 87.490, 87.705, 87.710, 87.910 and 90.120. [1975 c.648 §27]
 
 ## Provenance & change history
 

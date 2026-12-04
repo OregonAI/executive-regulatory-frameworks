@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 468A.833 — Grants, contracts and agreements for community responses to smo
 
 ## Full text
 
-468A.833 Grants, contracts and agreements for community responses to smoke. The Department of Environmental Quality shall establish a program for supporting local communities through intergovernmental agreements, grants, contracts or cooperative agreements to develop and implement community response plans to enhance the communities’ readiness and mitigation capacity for smoke. [2021 c.592 §13a] Note: See note under 468A.830. 
+468A.833 Grants, contracts and agreements for community responses to smoke. The Department of Environmental Quality shall establish a program for supporting local communities through intergovernmental agreements, grants, contracts or cooperative agreements to develop and implement community response plans to enhance the communities’ readiness and mitigation capacity for smoke. [2021 c.592 §13a]
+
+Note: See note under 468A.830.
 
 ## Provenance & change history
 

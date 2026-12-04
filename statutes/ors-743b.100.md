@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,11 +51,15 @@ ORS 743B.100 — Department’s authority to regulate market. Chapter 743B (Chap
 
 ## Full text
 
-743B.100 Department’s authority to regulate market.
+743B.100 Department’s authority to regulate market. (1) In order to ensure the broadest availability of small employer and individual health benefit plans, the Department of Consumer and Business Services may approve market conduct and other requirements for carriers and insurance producers, including:
 
-(1) In order to ensure the broadest availability of small employer and individual health benefit plans, the Department of Consumer and Business Services may approve market conduct and other requirements for carriers and insurance producers, including: (a) Registration by each carrier with the department of the carrier’s intention to offer group health benefit plans under ORS 743B.010 to 743B.013 or individual health benefit plans, or both. (b) To the extent deemed necessary by the department to ensure the fair distribution of high-risk individuals and groups among carriers, periodic reports by carriers and insurance producers concerning small employer and individual health benefit plans issued, provided that reporting requirements shall be limited to information concerning case characteristics and numbers of health benefit plans in various categories sold or issued to small employers and individuals. (c) Methods concerning periodic demonstration by carriers offering health benefit plans to individuals or small employers and insurance producers that the carriers and insurance producers are selling or issuing health benefit plans in fulfillment of the purposes of ORS 743.004, 743.022, 743.535 and 743B.003 to 743B.127.
+(a) Registration by each carrier with the department of the carrier’s intention to offer group health benefit plans under ORS 743B.010 to 743B.013 or individual health benefit plans, or both.
 
-(2) The department may require carriers and insurance producers offering health benefit plans to individuals or small employers to use the open and special enrollment periods prescribed by the department by rule. [Formerly 743.745] 
+(b) To the extent deemed necessary by the department to ensure the fair distribution of high-risk individuals and groups among carriers, periodic reports by carriers and insurance producers concerning small employer and individual health benefit plans issued, provided that reporting requirements shall be limited to information concerning case characteristics and numbers of health benefit plans in various categories sold or issued to small employers and individuals.
+
+(c) Methods concerning periodic demonstration by carriers offering health benefit plans to individuals or small employers and insurance producers that the carriers and insurance producers are selling or issuing health benefit plans in fulfillment of the purposes of ORS 743.004, 743.022, 743.535 and 743B.003 to 743B.127.
+
+(2) The department may require carriers and insurance producers offering health benefit plans to individuals or small employers to use the open and special enrollment periods prescribed by the department by rule. [Formerly 743.745]
 
 ## Provenance & change history
 

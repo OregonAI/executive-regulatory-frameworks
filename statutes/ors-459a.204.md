@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 459A.204 — Period to begin participation in drug take-back program. Chapte
 
 ## Full text
 
-459A.204 Period to begin participation in drug take-back program. A manufacturer that becomes a covered manufacturer after January 1, 2020, shall, not more than six months after the date on which the manufacturer becomes a covered manufacturer, participate in a drug take-back program in compliance with ORS 459A.203. [2019 c.659 §26(3)] Note: 459A.204 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 459A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+459A.204 Period to begin participation in drug take-back program. A manufacturer that becomes a covered manufacturer after January 1, 2020, shall, not more than six months after the date on which the manufacturer becomes a covered manufacturer, participate in a drug take-back program in compliance with ORS 459A.203. [2019 c.659 §26(3)]
+
+Note: 459A.204 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 459A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 70.110 — Filing as notice of limited partnership. Chapter 70 (Limited Part
 
 ## Full text
 
-70.110 Filing as notice of limited partnership. The fact that a certificate of limited partnership is on file in the Office of Secretary of State is notice that the partnership is a limited partnership and the persons designated therein as general partners are general partners, but it is not notice of any other fact. [1985 c.677 §16; 1987 c.543 §13] 
+70.110 Filing as notice of limited partnership. The fact that a certificate of limited partnership is on file in the Office of Secretary of State is notice that the partnership is a limited partnership and the persons designated therein as general partners are general partners, but it is not notice of any other fact. [1985 c.677 §16; 1987 c.543 §13]
 
 ## Provenance & change history
 

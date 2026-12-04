@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,31 @@ ORS 743A.252 — Child abuse assessments. Chapter 743A (Chapter 743A), 2025 Edit
 
 ## Full text
 
-743A.252 Child abuse assessments.
+743A.252 Child abuse assessments. (1) As used in this section:
 
-(1) As used in this section: (a) “Child abuse assessment” has the meaning given that term in ORS 418.782. (b) “Children’s advocacy center” has the meaning given that term in ORS 418.782. (c) “Forensic interview” has the meaning given that term in ORS 418.782. (d) “Health benefit plan” has the meaning given that term in ORS 743B.005.
+(a) “Child abuse assessment” has the meaning given that term in ORS 418.782.
 
-(2) A health benefit plan shall provide payment to or reimburse a children’s advocacy center for the services provided by the center: (a) In conducting a child abuse assessment of a child enrolled in the plan; and (b) That are related to the child abuse assessment including, but not limited to: (A) A forensic interview; and (B) Mental health treatment.
+(b) “Children’s advocacy center” has the meaning given that term in ORS 418.782.
+
+(c) “Forensic interview” has the meaning given that term in ORS 418.782.
+
+(d) “Health benefit plan” has the meaning given that term in ORS 743B.005.
+
+(2) A health benefit plan shall provide payment to or reimburse a children’s advocacy center for the services provided by the center:
+
+(a) In conducting a child abuse assessment of a child enrolled in the plan; and
+
+(b) That are related to the child abuse assessment including, but not limited to:
+
+(A) A forensic interview; and
+
+(B) Mental health treatment.
 
 (3) The payment or reimbursement made in accordance with this section must be proportionate to the scope and intensity of the services provided by the children’s advocacy center.
 
-(4) This section is exempt from ORS 743A.001. [2015 c.100 §4; 2019 c.141 §28] Note: 743A.252 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743A or any series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(4) This section is exempt from ORS 743A.001. [2015 c.100 §4; 2019 c.141 §28]
+
+Note: 743A.252 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743A or any series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

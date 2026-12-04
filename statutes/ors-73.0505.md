@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 73.0505 — Evidence of dishonor. Chapter 73 (Negotiable Instruments), 2025 
 
 ## Full text
 
-73.0505 Evidence of dishonor.
+73.0505 Evidence of dishonor. (1) The following are admissible as evidence and create a presumption of dishonor and of any notice of dishonor stated:
 
-(1) The following are admissible as evidence and create a presumption of dishonor and of any notice of dishonor stated: (a) A document regular in form as provided in subsection
+(a) A document regular in form as provided in subsection (2) of this section which purports to be a protest;
 
-(2) of this section which purports to be a protest; (b) A purported stamp or writing of the drawee, payor bank or presenting bank on or accompanying the instrument stating that acceptance or payment has been refused unless reasons for the refusal are stated and the reasons are not consistent with dishonor; and (c) A book or record of the drawee, payor bank or collecting bank, kept in the usual course of business which shows dishonor, even if there is no evidence of who made the entry.
+(b) A purported stamp or writing of the drawee, payor bank or presenting bank on or accompanying the instrument stating that acceptance or payment has been refused unless reasons for the refusal are stated and the reasons are not consistent with dishonor; and
+
+(c) A book or record of the drawee, payor bank or collecting bank, kept in the usual course of business which shows dishonor, even if there is no evidence of who made the entry.
 
 (2) A protest is a certificate of dishonor made by a United States consul or vice consul, or a notary public described in ORS 194.375 or other person authorized to administer oaths by the law of the place where dishonor occurs. The protest may be made upon information satisfactory to that person. The protest must identify the instrument and certify that either presentment has been made or, if not made, the reason why it was not made, and that the instrument has been dishonored by nonacceptance or nonpayment. The protest may also certify that notice of dishonor has been given to some or all parties. [1993 c.545 §66; 2009 c.123 §6; 2013 c.219 §54]
 

@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 59.500 — Limitation on liability. Chapter 59 (Securities Regulation), 2025
 
 (2) Failing to notify a vulnerable person of a disclosure of information under ORS 59.485, 59.490 or 59.505; or
 
-(3) Delaying a disbursement under ORS 59.495. [2017 c.514 §6] 
+(3) Delaying a disbursement under ORS 59.495. [2017 c.514 §6]
 
 ## Provenance & change history
 

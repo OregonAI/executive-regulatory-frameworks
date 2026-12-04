@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 98.200 — Procedure by county treasurer. Chapter 98 (Lost, Unclaimed or Aba
 
 ## Full text
 
-98.200 Procedure by county treasurer. The county treasurer shall make an entry of the amount received by the county treasurer and the time when received, and shall file in the office of the county treasurer the statement delivered to the county treasurer by the justice pursuant to ORS 98.190. 
+98.200 Procedure by county treasurer. The county treasurer shall make an entry of the amount received by the county treasurer and the time when received, and shall file in the office of the county treasurer the statement delivered to the county treasurer by the justice pursuant to ORS 98.190.
 
 ## Provenance & change history
 

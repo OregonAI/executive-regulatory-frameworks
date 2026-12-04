@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 468A.710 — License required for asbestos abatement project. Chapter 468A (
 
 ## Full text
 
-468A.710 License required for asbestos abatement project.
+468A.710 License required for asbestos abatement project. (1) Except as provided in ORS 468A.707 (1)(c) and (3), after the Environmental Quality Commission adopts rules under ORS 468A.707 and 468A.745, no contractor shall work on an asbestos abatement project unless the contractor holds a license issued by the Department of Environmental Quality under ORS 468A.720.
 
-(1) Except as provided in ORS 468A.707 (1)(c) and (3), after the Environmental Quality Commission adopts rules under ORS 468A.707 and 468A.745, no contractor shall work on an asbestos abatement project unless the contractor holds a license issued by the Department of Environmental Quality under ORS 468A.720.
-
-(2) A contractor carrying out an asbestos abatement project shall be responsible for the safe and proper handling and delivery of waste that includes asbestos-containing material to a landfill authorized to receive such waste. [Formerly 468.879] 
+(2) A contractor carrying out an asbestos abatement project shall be responsible for the safe and proper handling and delivery of waste that includes asbestos-containing material to a landfill authorized to receive such waste. [Formerly 468.879]
 
 ## Provenance & change history
 

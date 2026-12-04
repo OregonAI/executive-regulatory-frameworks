@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 53.300 — Commitment of defendant. Chapter 53 (Criminal Actions), 2025 Edit
 
 ## Full text
 
-53.300 Commitment of defendant. If the defendant is not released from custody as provided in ORS 135.230 to 135.290 when brought before the justice upon the warrant of arrest, the defendant shall be continued in the custody of the officer or, if the court is held in the vicinity of the county jail, committed to jail, to answer the action, as the justice may direct. [Formerly 156.440] 
+53.300 Commitment of defendant. If the defendant is not released from custody as provided in ORS 135.230 to 135.290 when brought before the justice upon the warrant of arrest, the defendant shall be continued in the custody of the officer or, if the court is held in the vicinity of the county jail, committed to jail, to answer the action, as the justice may direct. [Formerly 156.440]
 
 ## Provenance & change history
 

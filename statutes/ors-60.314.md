@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 60.314 — Terms of directors generally. Chapter 60 (Private Corporations), 
 
 ## Full text
 
-60.314 Terms of directors generally.
-
-(1) The terms of the initial directors of a corporation expire at the first shareholders’ meeting at which directors are elected.
+60.314 Terms of directors generally. (1) The terms of the initial directors of a corporation expire at the first shareholders’ meeting at which directors are elected.
 
 (2) The terms of all other directors expire at the next annual shareholders’ meeting following their election unless their terms are staggered under ORS 60.317.
 
@@ -58,7 +56,7 @@ ORS 60.314 — Terms of directors generally. Chapter 60 (Private Corporations), 
 
 (4) The term of a director elected by the board of directors to fill a vacancy expires at the next shareholders’ meeting at which directors are elected.
 
-(5) Despite the expiration of a director’s term, the director continues to serve until the director’s successor is elected and qualifies or until there is a decrease in the number of directors. [1987 c.52 §72; 1989 c.1040 §20] 
+(5) Despite the expiration of a director’s term, the director continues to serve until the director’s successor is elected and qualifies or until there is a decrease in the number of directors. [1987 c.52 §72; 1989 c.1040 §20]
 
 ## Provenance & change history
 

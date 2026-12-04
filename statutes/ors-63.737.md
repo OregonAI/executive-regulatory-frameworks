@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -66,7 +66,7 @@ ORS 63.737 — Grounds for revocation. Chapter 63 (Limited Liability Companies),
 
 (8) The Secretary of State receives a duly authenticated certificate from the official having custody of the limited liability company records in the state or country under whose law the foreign limited liability company is organized stating that the foreign limited liability company has been dissolved or has ceased to exist as the result of a merger or other reorganization transaction; or
 
-(9) The period of duration of the foreign limited liability company expires. [1993 c.173 §86; 2017 c.705 §25] 
+(9) The period of duration of the foreign limited liability company expires. [1993 c.173 §86; 2017 c.705 §25]
 
 ## Provenance & change history
 

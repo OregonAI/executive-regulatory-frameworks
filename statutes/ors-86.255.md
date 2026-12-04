@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,9 +54,7 @@ ORS 86.255 — Arrangements where security protection provisions not required; i
 
 (2) If it is an escrow account, whether or not the lender will pay interest and if interest is to be paid, the rate of interest; and
 
-(3) Whether or not the borrower must pay the lender a charge for the service. If a charge is agreed to, the charge shall not exceed the amount of interest income earned under subsection
-
-(2) of this section. [1975 c.337 §10] 
+(3) Whether or not the borrower must pay the lender a charge for the service. If a charge is agreed to, the charge shall not exceed the amount of interest income earned under subsection (2) of this section. [1975 c.337 §10]
 
 ## Provenance & change history
 

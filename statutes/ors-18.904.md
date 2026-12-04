@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 18.904 — Order required for sale of residential property; exceptions. Chap
 
 ## Full text
 
-18.904 Order required for sale of residential property; exceptions.
-
-(1) If the judgment debtor is a natural person, residential property may be sold under a writ of execution only after the entry of a court order authorizing the sale.
+18.904 Order required for sale of residential property; exceptions. (1) If the judgment debtor is a natural person, residential property may be sold under a writ of execution only after the entry of a court order authorizing the sale.
 
 (2) This section does not apply to writs of execution that direct the sheriff to sell specific property pursuant to the terms of the judgment.
 
-(3) This section does not apply to a writ of execution issued to enforce a judgment foreclosing: (a) A construction lien for work, labor or material done or furnished exclusively for the improvement of the property to be sold; (b) A lawfully executed purchase money lien against the property to be sold; or (c) A lawfully executed mortgage or trust deed on the property to be sold. [2005 c.542 §16] 
+(3) This section does not apply to a writ of execution issued to enforce a judgment foreclosing:
+
+(a) A construction lien for work, labor or material done or furnished exclusively for the improvement of the property to be sold;
+
+(b) A lawfully executed purchase money lien against the property to be sold; or
+
+(c) A lawfully executed mortgage or trust deed on the property to be sold. [2005 c.542 §16]
 
 ## Provenance & change history
 

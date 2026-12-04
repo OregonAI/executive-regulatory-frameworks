@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,45 @@ ORS 56.180 — Business Registration Information Center; functions; rules. Chapt
 
 ## Full text
 
-56.180 Business Registration Information Center; functions; rules.
+56.180 Business Registration Information Center; functions; rules. (1) A Business Registration Information Center is established within the Office of the Secretary of State.
 
-(1) A Business Registration Information Center is established within the Office of the Secretary of State.
+(2) The primary functions of the center are:
 
-(2) The primary functions of the center are: (a) To develop a system within the center by which accurate and easily understandable information with respect to the business registration requirements of participating state agencies may be made available to persons undertaking a new business or operating an existing business; (b) To establish a business portal as provided in subsection
+(a) To develop a system within the center by which accurate and easily understandable information with respect to the business registration requirements of participating state agencies may be made available to persons undertaking a new business or operating an existing business;
 
-(3) of this section; and (c) To advertise and make the business portal described in subsection
+(b) To establish a business portal as provided in subsection (3) of this section; and
 
-(3) of this section and information described in this subsection available to all persons who request the information. (3)(a) The center shall establish, maintain and update a business portal called the “One Stop Shop for Oregon Business” that is accessible through the Internet and that provides information, services and resources for: (A) Starting, expanding and operating a business in Oregon or relocating a business within or to Oregon; (B) Understanding state and local government rules, ordinances and policies that apply to business; (C) Understanding how to classify a business for registration purposes; (D) Registering, licensing and obtaining needed permits for a business; (E) Obtaining information about financing and tax credits available to businesses; (F) Understanding business taxes and rules and policies concerning taxation that apply to businesses; (G) Obtaining information about and assistance with exporting; (H) Obtaining information about and resources for hiring workers in Oregon; (I) Obtaining information about public contracting; (J) Obtaining information about and resources for business relocation; (K) Obtaining information about and assistance with training for businesses; and (L) Obtaining other information, services and resources related to business in Oregon. (b) All agencies of state government, as defined in ORS 174.111, and local government, as defined in ORS 174.116, that have functions related to business registration, licensing, permitting or taxation or that otherwise can provide information for or assist with establishing, expanding, operating or relocating a business are directed to cooperate with and assist the center in performing the center’s duties under subsection
+(c) To advertise and make the business portal described in subsection (3) of this section and information described in this subsection available to all persons who request the information.
 
-(3) of this section.
+(3)(a) The center shall establish, maintain and update a business portal called the “One Stop Shop for Oregon Business” that is accessible through the Internet and that provides information, services and resources for:
 
-(4) The Secretary of State may adopt rules necessary to implement the provisions of subsection
+(A) Starting, expanding and operating a business in Oregon or relocating a business within or to Oregon;
 
-(3) of this section. [1993 c.805 §5; 2003 c.7 §1; 2011 c.677 §1] 
+(B) Understanding state and local government rules, ordinances and policies that apply to business;
+
+(C) Understanding how to classify a business for registration purposes;
+
+(D) Registering, licensing and obtaining needed permits for a business;
+
+(E) Obtaining information about financing and tax credits available to businesses;
+
+(F) Understanding business taxes and rules and policies concerning taxation that apply to businesses;
+
+(G) Obtaining information about and assistance with exporting;
+
+(H) Obtaining information about and resources for hiring workers in Oregon;
+
+(I) Obtaining information about public contracting;
+
+(J) Obtaining information about and resources for business relocation;
+
+(K) Obtaining information about and assistance with training for businesses; and
+
+(L) Obtaining other information, services and resources related to business in Oregon.
+
+(b) All agencies of state government, as defined in ORS 174.111, and local government, as defined in ORS 174.116, that have functions related to business registration, licensing, permitting or taxation or that otherwise can provide information for or assist with establishing, expanding, operating or relocating a business are directed to cooperate with and assist the center in performing the center’s duties under subsection (3) of this section.
+
+(4) The Secretary of State may adopt rules necessary to implement the provisions of subsection (3) of this section. [1993 c.805 §5; 2003 c.7 §1; 2011 c.677 §1]
 
 ## Provenance & change history
 

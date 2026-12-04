@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 279C.660 — Compensation when contract terminated due to public interest. C
 
 (1) Shall be determined on the basis of the contract price in the case of any fully completed separate item or portion of the work for which there is a separate or unit contract price; and
 
-(2) May, with respect to any other work, be a percent of the contract price equal to the percentage of the work completed. [2003 c.794 §162] 
+(2) May, with respect to any other work, be a percent of the contract price equal to the percentage of the work completed. [2003 c.794 §162]
 
 ## Provenance & change history
 

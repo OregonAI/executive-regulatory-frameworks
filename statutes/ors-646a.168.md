@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 646A.168 — Assessment fee; rules; purpose; registration fee. Chapter 646A 
 
 ## Full text
 
-646A.168 Assessment fee; rules; purpose; registration fee.
+646A.168 Assessment fee; rules; purpose; registration fee. (1) Each obligor that issues a service contract to a resident of this state shall pay an assessment not to exceed $1,000 to the Director of the Department of Consumer and Business Services for the purpose of supporting the legislatively authorized budget of the department for administering ORS 646A.150 to 646A.172, 742.390 and 742.392. The director shall determine by rule the basis of assessment, the amount or rate of assessment and when assessments shall be paid.
 
-(1) Each obligor that issues a service contract to a resident of this state shall pay an assessment not to exceed $1,000 to the Director of the Department of Consumer and Business Services for the purpose of supporting the legislatively authorized budget of the department for administering ORS 646A.150 to 646A.172, 742.390 and 742.392. The director shall determine by rule the basis of assessment, the amount or rate of assessment and when assessments shall be paid.
-
-(2) The fee prescribed by the director for registration under ORS 646A.154 shall not exceed $200 per obligor per year. [Formerly 646.281] 
+(2) The fee prescribed by the director for registration under ORS 646A.154 shall not exceed $200 per obligor per year. [Formerly 646.281]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,13 +54,9 @@ ORS 181A.880 — Hearing if license or certificate denied, suspended or revoked.
 
 ## Full text
 
-181A.880 Hearing if license or certificate denied, suspended or revoked.
+181A.880 Hearing if license or certificate denied, suspended or revoked. (1) If the Board on Public Safety Standards and Training or the Department of Public Safety Standards and Training denies a license or certificate or declines to renew a license or certificate or suspends or revokes a license or certificate, opportunity for a hearing consistent with the provisions of ORS 181A.630 shall be afforded as provided in ORS chapter 183.
 
-(1) If the Board on Public Safety Standards and Training or the Department of Public Safety Standards and Training denies a license or certificate or declines to renew a license or certificate or suspends or revokes a license or certificate, opportunity for a hearing consistent with the provisions of ORS 181A.630 shall be afforded as provided in ORS chapter 183.
-
-(2) Judicial review of orders issued after a hearing under subsection
-
-(1) of this section shall be as provided in ORS chapter 183. [Formerly 181.882] 
+(2) Judicial review of orders issued after a hearing under subsection (1) of this section shall be as provided in ORS chapter 183. [Formerly 181.882]
 
 ## Provenance & change history
 

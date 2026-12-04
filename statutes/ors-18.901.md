@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 18.901 — Definition of residential property. Chapter 18 (Judgments), 2025 
 
 (3) A manufactured dwelling as defined by ORS 446.003 that is not being held as inventory for sale or lease in the regular course of business.
 
-(4) A floating home as defined in ORS 830.700 that is not being held as inventory for sale or lease in the regular course of business. [2005 c.542 §15] 
+(4) A floating home as defined in ORS 830.700 that is not being held as inventory for sale or lease in the regular course of business. [2005 c.542 §15]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 1.760 — Legislative advisory committee. Chapter 1 (Courts and Judicial Off
 
 ## Full text
 
-1.760 Legislative advisory committee.
-
-(1) The Council on Court Procedures shall elect five persons from among its members to serve as a legislative advisory committee. Two members of the committee shall be judges. Two members shall be licensees of the Oregon State Bar who are not judges. One member shall be the public member designated under ORS 1.730 (1)(e). The committee shall elect one of its members to serve as chairperson of the committee.
+1.760 Legislative advisory committee. (1) The Council on Court Procedures shall elect five persons from among its members to serve as a legislative advisory committee. Two members of the committee shall be judges. Two members shall be licensees of the Oregon State Bar who are not judges. One member shall be the public member designated under ORS 1.730 (1)(e). The committee shall elect one of its members to serve as chairperson of the committee.
 
 (2) Upon the request of the chairperson of a legislative committee considering legislation that proposes changes to the Oregon Rules of Civil Procedure, the legislative advisory committee established under this section shall provide technical analysis and advice to the legislative committee. Analysis and advice shall be by a majority vote of the legislative advisory committee. The committee shall consult with and consider comments from the full Council on Court Procedures to the extent possible. Analysis and advice under this subsection must be provided within 10 days after the request from the chairperson of a legislative committee.
 

@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,15 @@ ORS 74A.5010 — Variation by agreement and effect of funds-transfer system rule
 
 ## Full text
 
-74A.5010 Variation by agreement and effect of funds-transfer system rule.
+74A.5010 Variation by agreement and effect of funds-transfer system rule. (1) Except as otherwise provided in this chapter, the rights and obligations of a party to a funds transfer may be varied by agreement of the affected party.
 
-(1) Except as otherwise provided in this chapter, the rights and obligations of a party to a funds transfer may be varied by agreement of the affected party.
+(2) “Funds-transfer system rule” means a rule of an association of banks:
 
-(2) “Funds-transfer system rule” means a rule of an association of banks: (a) Governing transmission of payment orders by means of a funds-transfer system of the association or rights and obligations with respect to those orders; or (b) To the extent the rule governs rights and obligations between banks that are parties to a funds transfer in which a Federal Reserve Bank, acting as an intermediary bank, sends a payment order to the beneficiary’s bank.
+(a) Governing transmission of payment orders by means of a funds-transfer system of the association or rights and obligations with respect to those orders; or
 
-(3) Except as otherwise provided in this chapter, a funds-transfer system rule governing rights and obligations between participating banks using the system may be effective even if the rule conflicts with this chapter and indirectly affects another party to the funds transfer who does not consent to the rule. A funds-transfer system rule may also govern rights and obligations of parties other than participating banks using the system to the extent stated in ORS 74A.4040 (3), 74A.4050
+(b) To the extent the rule governs rights and obligations between banks that are parties to a funds transfer in which a Federal Reserve Bank, acting as an intermediary bank, sends a payment order to the beneficiary’s bank.
 
-(4) and 74A.5070 (3). [1991 c.442 §32] 
+(3) Except as otherwise provided in this chapter, a funds-transfer system rule governing rights and obligations between participating banks using the system may be effective even if the rule conflicts with this chapter and indirectly affects another party to the funds transfer who does not consent to the rule. A funds-transfer system rule may also govern rights and obligations of parties other than participating banks using the system to the extent stated in ORS 74A.4040 (3), 74A.4050 (4) and 74A.5070 (3). [1991 c.442 §32]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 708A.580 — Capital-strengthening corporations. Chapter 708A (Chapter 708A)
 
 ## Full text
 
-708A.580 Capital-strengthening corporations.
+708A.580 Capital-strengthening corporations. (1) An institution may not carry on the institution’s books, at a value in excess of 20 percent of the institution’s capital, the aggregate amount of stock of or membership interests in a corporation or limited liability company the institution acquired under ORS 708A.125 for the purpose of strengthening the institution’s capital or eliminating undesirable assets.
 
-(1) An institution may not carry on the institution’s books, at a value in excess of 20 percent of the institution’s capital, the aggregate amount of stock of or membership interests in a corporation or limited liability company the institution acquired under ORS 708A.125 for the purpose of strengthening the institution’s capital or eliminating undesirable assets.
-
-(2) The institution each year shall amortize the book value of the stock or membership interests by not less than five percent of the original book value of the stock or membership interests. [1997 c.631 §191; 2015 c.244 §69] 
+(2) The institution each year shall amortize the book value of the stock or membership interests by not less than five percent of the original book value of the stock or membership interests. [1997 c.631 §191; 2015 c.244 §69]
 
 ## Provenance & change history
 

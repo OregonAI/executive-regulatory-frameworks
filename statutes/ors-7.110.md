@@ -23,7 +23,7 @@ enacted: 1971
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 7.110 — Custody of records and files. Chapter 7 (Records and Files of Cour
 
 ## Full text
 
-7.110 Custody of records and files.
+7.110 Custody of records and files. (1) The records and files of the court shall be maintained by the clerk or court administrator of the respective trial or appellate court, and the clerk or court administrator is the custodian of and responsible for those records and files. Paper records and files may not be taken out of the office, and electronic records may not be removed from any file or electronic database, by any person except when allowed by special order of the court or a judge or general rule made by the court.
 
-(1) The records and files of the court shall be maintained by the clerk or court administrator of the respective trial or appellate court, and the clerk or court administrator is the custodian of and responsible for those records and files. Paper records and files may not be taken out of the office, and electronic records may not be removed from any file or electronic database, by any person except when allowed by special order of the court or a judge or general rule made by the court.
-
-(2) Custody of and responsibility for records and files of the court relating to an action, suit or proceeding may be transferred to the clerk or court administrator of another court, for the purposes of storage and servicing, after the expiration of 25 years after the entry of final judgment in the action, suit or proceeding. [Amended by 1971 c.193 §15; 1975 c.588 §12; 1985 c.540 §5; 2007 c.129 §5] 
+(2) Custody of and responsibility for records and files of the court relating to an action, suit or proceeding may be transferred to the clerk or court administrator of another court, for the purposes of storage and servicing, after the expiration of 25 years after the entry of final judgment in the action, suit or proceeding. [Amended by 1971 c.193 §15; 1975 c.588 §12; 1985 c.540 §5; 2007 c.129 §5]
 
 ## Provenance & change history
 

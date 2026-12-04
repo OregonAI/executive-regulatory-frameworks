@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,25 @@ ORS 475C.750 — Required disclosure by Oregon Health Authority; fees. Chapter 4
 
 ## Full text
 
-475C.750 Required disclosure by Oregon Health Authority; fees.
+475C.750 Required disclosure by Oregon Health Authority; fees. (1) Notwithstanding any law relating to the exemption of information from public disclosure under ORS 475C.770 to 475C.919, upon the request of a financial institution, the Oregon Health Authority shall provide to the financial institution the following information:
 
-(1) Notwithstanding any law relating to the exemption of information from public disclosure under ORS 475C.770 to 475C.919, upon the request of a financial institution, the Oregon Health Authority shall provide to the financial institution the following information: (a) Whether a person with whom the financial institution is doing business is registered under ORS 475C.815 or 475C.833; (b) The name of any other business or individual affiliated with the person; (c) A copy of the application, and any supporting documentation submitted with that application, for registration submitted by the person; (d) Data relating to the volume of product transferred by the person; (e) Whether the person is currently compliant with the provisions of ORS 475C.540 to 475C.586, 475C.600 to 475C.648 and 475C.770 to 475C.919 and rules adopted under ORS 475C.540 to 475C.586, 475C.600 to 475C.648 and 475C.770 to 475C.919; (f) Any past or pending violation by the person of a provision of ORS 475C.540 to 475C.586, 475C.600 to 475C.648 or 475C.770 to 475C.919 or a rule adopted under ORS 475C.540 to 475C.586, 475C.600 to 475C.648 or 475C.770 to 475C.919; and (g) Any penalty imposed upon the person for violating a provision of ORS 475C.540 to 475C.586, 475C.600 to 475C.648 or 475C.770 to 475C.919 or a rule adopted under ORS 475C.540 to 475C.586, 475C.600 to 475C.648 or 475C.770 to 475C.919.
+(a) Whether a person with whom the financial institution is doing business is registered under ORS 475C.815 or 475C.833;
 
-(2) Upon receiving a request under subsection
+(b) The name of any other business or individual affiliated with the person;
 
-(1) of this section, the authority shall provide the requesting financial institution with the requested information.
+(c) A copy of the application, and any supporting documentation submitted with that application, for registration submitted by the person;
 
-(3) The authority may charge a financial institution a reasonable fee to cover the administrative costs of providing information under this section. [Formerly 475B.772] 
+(d) Data relating to the volume of product transferred by the person;
+
+(e) Whether the person is currently compliant with the provisions of ORS 475C.540 to 475C.586, 475C.600 to 475C.648 and 475C.770 to 475C.919 and rules adopted under ORS 475C.540 to 475C.586, 475C.600 to 475C.648 and 475C.770 to 475C.919;
+
+(f) Any past or pending violation by the person of a provision of ORS 475C.540 to 475C.586, 475C.600 to 475C.648 or 475C.770 to 475C.919 or a rule adopted under ORS 475C.540 to 475C.586, 475C.600 to 475C.648 or 475C.770 to 475C.919; and
+
+(g) Any penalty imposed upon the person for violating a provision of ORS 475C.540 to 475C.586, 475C.600 to 475C.648 or 475C.770 to 475C.919 or a rule adopted under ORS 475C.540 to 475C.586, 475C.600 to 475C.648 or 475C.770 to 475C.919.
+
+(2) Upon receiving a request under subsection (1) of this section, the authority shall provide the requesting financial institution with the requested information.
+
+(3) The authority may charge a financial institution a reasonable fee to cover the administrative costs of providing information under this section. [Formerly 475B.772]
 
 ## Provenance & change history
 

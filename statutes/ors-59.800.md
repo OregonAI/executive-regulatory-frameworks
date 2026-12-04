@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 59.800 — Pledge or sale by broker-dealer of customer’s securities. Chapt
 
 (2) While having in the possession of the broker-dealer stocks or bonds belonging to a customer on which the broker-dealer has a lien for indebtedness due to the broker-dealer by the customer, pledge the same for more than the amount due to the broker-dealer thereon, or otherwise dispose thereof for the broker-dealer’s own benefit, with or without the customer’s consent, and without having in possession of the broker-dealer or subject to control of the broker-dealer, stocks or bonds of the kind and amount to which the customer is then entitled, for delivery to the customer upon demand of the customer therefor and tender of the amount due thereon, and thereby cause the customer to lose, in whole or in part, such stocks or bonds, or the value thereof; or
 
-(3) Fail, on demand, to deliver to any customer, stocks or bonds owned by the customer, and in the possession of such broker-dealer, upon payment or tender of the amount the same was pledged to secure. [Amended by 1987 c.158 §13] 
+(3) Fail, on demand, to deliver to any customer, stocks or bonds owned by the customer, and in the possession of such broker-dealer, upon payment or tender of the amount the same was pledged to secure. [Amended by 1987 c.158 §13]
 
 ## Provenance & change history
 

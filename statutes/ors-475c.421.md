@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,19 @@ ORS 475C.421 — Notification to Oregon Liquor and Cannabis Commission of licens
 
 ## Full text
 
-475C.421 Notification to Oregon Liquor and Cannabis Commission of licensee conviction; notification to commission, county assessor, Department of Revenue of judicial outcome.
-
-(1) The county courts, district attorneys and municipal authorities, immediately upon the conviction of a licensee of a violation of ORS 475C.005 to 475C.525, or of a violation of any other law of this state or ordinance of a city or county located in this state an element of which is the possession, delivery or manufacture of a marijuana item, shall notify the Oregon Liquor and Cannabis Commission of the conviction.
+475C.421 Notification to Oregon Liquor and Cannabis Commission of licensee conviction; notification to commission, county assessor, Department of Revenue of judicial outcome. (1) The county courts, district attorneys and municipal authorities, immediately upon the conviction of a licensee of a violation of ORS 475C.005 to 475C.525, or of a violation of any other law of this state or ordinance of a city or county located in this state an element of which is the possession, delivery or manufacture of a marijuana item, shall notify the Oregon Liquor and Cannabis Commission of the conviction.
 
 (2) Immediately upon a judicial outcome subject to notice in the case of a licensee, or a person required to be licensed under ORS 475C.005 to 475C.525, for a violation subject to notice, the county courts, district attorneys and municipal authorities shall notify the commission, each county assessor having jurisdiction over the farmland on which the prohibited conduct occurred and the Department of Revenue of the judicial outcome subject to notice and the location of the farmland.
 
-(3) As used in this section: (a) “Final judgment of conviction” has the meaning given that term in ORS 308A.117. (b) “Illegal growing of marijuana” has the meaning given that term in ORS 308A.117. (c) “Judicial outcome subject to notice” means the issuance of an order imposing a civil penalty, or the entry of a final judgment of conviction, as described in ORS 308A.117 (2). (d) “Violation subject to notice” means a violation of ORS 475C.005 to 475C.525, or a violation of any other law of this state or ordinance of a city or county located in this state, an element of which is the illegal growing of marijuana on farmland. [Formerly 475B.442; 2025 c.533 §5] 
+(3) As used in this section:
+
+(a) “Final judgment of conviction” has the meaning given that term in ORS 308A.117.
+
+(b) “Illegal growing of marijuana” has the meaning given that term in ORS 308A.117.
+
+(c) “Judicial outcome subject to notice” means the issuance of an order imposing a civil penalty, or the entry of a final judgment of conviction, as described in ORS 308A.117 (2).
+
+(d) “Violation subject to notice” means a violation of ORS 475C.005 to 475C.525, or a violation of any other law of this state or ordinance of a city or county located in this state, an element of which is the illegal growing of marijuana on farmland. [Formerly 475B.442; 2025 c.533 §5]
 
 ## Provenance & change history
 

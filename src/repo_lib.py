@@ -2,6 +2,7 @@
 import argparse
 import ast
 import datetime
+import functools
 import hashlib
 import html
 import os
@@ -826,15 +827,69 @@ def operative_print(prints: list, section: str) -> str:
     return with_text[0] if with_text else prints[0]
 
 
-_ORS_CITATION_PREFIX_RE = re.compile(r"(?:\bORS|\band|\bto|\bor|\bsections?|,)\s*$", re.I)
-
-
-# A REPEALED OR RENUMBERED SECTION is printed as a number and a bracket, with no catchline
-# ('171.020 [Repealed by 1955 c.211 §7]'), sometimes for a list or a range of numbers
-# ('74.560, 74.570 [Repealed ...]', '171.020 to 171.030 [Repealed ...]'). It is a section
-# boundary: its history belongs to it, not to the section in force before it (#446).
+# THE CHAPTER PAGE'S OWN STRUCTURE IS THE EVIDENCE FOR WHERE A SECTION BEGINS AND ENDS
+# (#446, #448). The committed `ors-chapter-*.txt` is the page's text with its markup removed
+# and its source line breaks kept, so it still carries the publisher's paragraphs: blank-line
+# separated, and every BODY paragraph opens with five no-break spaces. A table-of-contents
+# entry is a paragraph whose number is followed by a no-break space, and a heading or part
+# title is a paragraph with no such lead. Measured over all 616 committed chapters (70,259
+# lead paragraphs open with a section number; 39,218 TOC paragraphs; 147 non-lead paragraphs
+# that open with a number are 142 repealed-section stubs and 5 table-of-contents rows).
+#
+# The slicer used to look for 'number, space, capital letter' in the whitespace-collapsed
+# text. That finds a heading only when its catchline starts with a capital: a catchline that
+# opens with a section sign ('127.800 §1.01. Definitions.') or a digit ('403.115 9-1-1 as
+# primary emergency number') was missed, so the section before it ran on through it and the
+# section itself was never sliced; a table row that merely opens with a number ('497.102
+# RESIDENT SENIOR') ended its section early; a stub inside a note ('742.508 and 742.510
+# [formerly 743.796 ...]') ended the note. A paragraph that OPENS with a section number is the
+# boundary; a number inside a paragraph never is.
 _ORS_NUM = r"\d{1,3}[A-Z]?\.\d{3,4}"
-_ORS_STUB_RE = re.compile(rf"\b{_ORS_NUM}(?:(?:,| to| and|, and) {_ORS_NUM})* \[")
+_ORS_PARA_SPLIT_RE = re.compile(r"\n[ \xa0\t\r]*\n")
+_ORS_LEAD_RE = re.compile(r"^[ \t\r\n]*\xa0{5}")
+# A chunk that opens with '(2)' or a higher number after a plain blank line is a paragraph of the
+# page's own (ORS 677.235's Note prints '(2) The term of an emeritus board member ...' so, with
+# no lead); '(1)' is printed inside the heading's paragraph, so it is not matched (review F9).
+_ORS_SUBSECTION_PARA_RE = re.compile(r"\((?:[2-9]|\d\d)\) ")
+# A REPEALED OR RENUMBERED SECTION is printed as a paragraph of a number and a bracket, with
+# no catchline ('171.020 [Repealed by 1955 c.211 §7]'), sometimes for a list or a range of
+# numbers ('74.560, 74.570 [Repealed ...]', '171.020 to 171.030 [Repealed ...]'), sometimes
+# with a period after the number ('540.550. [Renumbered 540.589 in 2017]') or a qualifier
+# ('407.090 (Original) [Amended ...]'). It is a section boundary: its history belongs to it,
+# not to the section in force before it (#446). The bracket is a HISTORY bracket, and one opens
+# on its text ('[Repealed', '[1959 c.638'): the bracket a chapter page prints around an enrolled
+# bill's deleted text opens on a space ('184.665. [ (1) The Oregon Transportation ... ]'), which
+# is the bill's, not a stub (measured over all 616 chapters: 30,781 stubs, 4 deletions).
+_ORS_STUB_PARA_RE = re.compile(
+    rf"^{_ORS_NUM}(?:(?:,| to| and|, and) {_ORS_NUM})*\.?\s*(?:\((?:Original|Reassigned)\)\s*)?\[(?!\s)")
+# A section in force: a body paragraph opening with its number and then its catchline. A
+# number followed by a period ('238.360. (1) As soon as practicable ...') is the publisher's
+# print of the amended text that becomes operative later, which the slice has always kept
+# inside the section before it; it is not a heading.
+# The catchline opens with a capital, a quotation mark, a section sign or a digit, never with a
+# lowercase letter: a printed table row ('90.405 or 90.427 (2).') is not a heading.
+_ORS_HEADING_PARA_RE = re.compile(rf"^({_ORS_NUM})\s+[^\sa-z]")
+# 'CHAPTERS 533 TO 535 [Reserved for expansion]', 'CHAPTERS 839 et seq. [Reserved for
+# expansion]' and 'TITLES 63 et seq. [Reserved for expansion]' are page furniture between
+# parts of a page.
+_ORS_RESERVED_RE = re.compile(r"^(?:CHAPTERS?|TITLES?) [^\[]*\[Reserved for expansion\]")
+# A bare part/subpart heading ("TREATMENT OF PRISONERS") has no section number of its own. It
+# is its own paragraph, with no lead, right after the paragraph that closes a section with its
+# HISTORY bracket ('[1999 c.423 §5a]', '[Formerly 12.345]'). (This was a text pattern --
+# ']' + capitals anywhere -- and fired inside a printed form, where a bracketed word ends a
+# line of a form that goes on: 'AMENDMENT OF [DECLARATION/BYLAWS]' / 'TO COMPLY WITH ORS'
+# ended 93.271.)
+_ORS_PART_HEADING_RE = re.compile(r"[A-Z][A-Z '\-]{7,}(?:\s|$)")
+# A part heading may also carry commas, digits, an ampersand, a slash or parentheses ('PARKS,
+# MEMORIALS AND OTHER PUBLIC GROUNDS IN CITIES OF 5,000 OR MORE'); this form must be the whole
+# paragraph. It ends a section after a history bracket, and also where the section prints no
+# bracket at all, when the paragraph after it opens a section in force, a stub or nothing
+# ('564.010 Definition. ...' / 'WILDFLOWERS' / '564.020 Wildflower protection.'). It does not
+# end a section after a Legislative Counsel note (the group heading stays with the note, #459).
+_ORS_PART_HEADING_FULL_RE = re.compile(r"[A-Z][A-Z0-9 ,'\-&/()]{7,}")
+_ORS_HISTORY_END_RE = re.compile(
+    r"(?:\[[^\[\]]*(?:\bc\.\d|\b(?:Formerly|Amended by|Renumbered|renumbered|repealed))[^\[\]]*\]"
+    r"(?: \])?|^\])$")  # a stray ']' on a line of its own ('[Formerly 459A.744] / ] / CHECKOUT BAGS')
 
 # THE CLOSING RULE of a chapter page (or of a part of one) is fifteen underscores, followed by
 # the end of the page or by the next block of page furniture ('Chapter 106 — ...', '2025 EDITION',
@@ -845,7 +900,150 @@ _ORS_STUB_RE = re.compile(rf"\b{_ORS_NUM}(?:(?:,| to| and|, and) {_ORS_NUM})* \[
 # sometimes glues a stray '_' to the rule ('violations._ ______________'); that is furniture
 # too.
 _ORS_CLOSING_RULE_RE = re.compile(
-    r"(?:_ )?(?<!_)_{14,15}(?!_)(?=\s*(?:$|(?:Chapters?|CHAPTERS?) \d|\d{4} EDITION))")
+    r"(?:_ )?(?<!_)_{14,15}(?!_)(?=\s*(?:$|(?:Chapters?|CHAPTERS?|TITLES?) \d|\d{4} EDITION))")
+
+
+@functools.lru_cache(maxsize=4)
+def _ors_page(raw_text: str):
+    """(paragraphs, {section number: index of the LAST paragraph that opens it in force},
+    {section number: how many stub paragraphs name it}) of one chapter snapshot, kept for the
+    few chapters a caller slices section after section."""
+    paras = ors_paragraphs(raw_text)
+    last, stubs = {}, {}
+    for i, (q, lead) in enumerate(paras):
+        n = _ors_heading_number(q, lead)
+        if n:
+            last[n] = i
+        elif _ORS_STUB_PARA_RE.match(q):
+            for num in re.findall(_ORS_NUM, q[:q.index("[")]):
+                stubs[num.upper()] = stubs.get(num.upper(), 0) + 1
+    return paras, last, stubs
+
+
+def ors_paragraphs(raw_text: str) -> list:
+    """The publisher's paragraphs of an ORS chapter snapshot: [(text, lead)], `text` with its
+    whitespace collapsed, `lead` True for a body paragraph (five no-break spaces before it).
+
+    A paragraph STARTS where the page starts one: at a body paragraph (the lead), or after a
+    line of its own holding only a no-break space, which is how the page separates a heading,
+    a table-of-contents entry, a stub or a note. A chunk that follows a plain blank line and
+    neither opens a body paragraph nor follows that spacer is the rest of the paragraph before
+    it, broken by the page's source layout ('exceptions;' / blank line / 'penalty'; a table of
+    contents entry split over two lines), and is joined to it with a space -- unless that
+    paragraph is complete, which is to say it ends in a history bracket: a part heading is
+    printed after the bracket with a plain blank line and no spacer ('[1987 c.5 §2]' / blank
+    line / 'FREIGHT ADVISORY COMMITTEE'). `" ".join(text)` is `ws_only(raw_text)`, so nothing is
+    added or dropped."""
+    out = []
+    spacer = True
+    for chunk in re.split(r"(\n[ \xa0\t\r]*\n)", raw_text):
+        if _ORS_PARA_SPLIT_RE.fullmatch(chunk):
+            spacer = spacer or "\xa0" in chunk
+            continue
+        q = ws_only(chunk)
+        if not q:
+            spacer = spacer or "\xa0" in chunk
+            continue
+        lead = bool(_ORS_LEAD_RE.match(chunk))
+        if (out and not lead and not spacer and not out[-1][0].endswith("]")
+                and not _ORS_SUBSECTION_PARA_RE.match(q)):
+            out[-1] = (out[-1][0] + " " + q, out[-1][1])
+        else:
+            out.append((q, lead))
+        spacer = False
+    return out
+
+
+def _ors_heading_number(text: str, lead: bool):
+    """The section number a body paragraph opens as a section in force, else None."""
+    if not lead or _ORS_STUB_PARA_RE.match(text):
+        return None
+    m = _ORS_HEADING_PARA_RE.match(text)
+    return m.group(1).upper() if m else None
+
+
+def _ors_part_heading_at(paras: list, j: int) -> bool:
+    """Is paragraph `j` a bare part heading that follows a section's text (see the patterns)?"""
+    q, lead = paras[j]
+    if lead:
+        return False
+    prev = paras[j - 1][0]
+    if _ORS_HISTORY_END_RE.search(prev):
+        return bool(_ORS_PART_HEADING_RE.match(q) or _ORS_PART_HEADING_FULL_RE.fullmatch(q))
+    if not _ORS_PART_HEADING_FULL_RE.fullmatch(q) or prev.startswith("Note"):
+        return False
+    if j + 1 == len(paras):
+        return True
+    nq, nlead = paras[j + 1]
+    return _ors_heading_number(nq, nlead) is not None or bool(_ORS_STUB_PARA_RE.match(nq))
+
+
+def ors_section_paragraphs(sec: str, raw_text: str) -> list:
+    """The paragraphs of section `sec` in a chapter snapshot, [] when the page prints no
+    section in force under that number. It begins at the LAST paragraph that opens as `sec`
+    in force (a section can be printed again, after a repealed stub, as its text 'set forth
+    for the user's convenience'), and ends before the first paragraph that opens as another
+    section in force or as a stub, before page furniture, and before a part heading."""
+    paras, last, _ = _ors_page(raw_text)
+    start = last.get(sec)
+    if start is None:
+        return []
+    end = len(paras)
+    for j in range(start + 1, len(paras)):
+        q, lead = paras[j]
+        if (_ors_heading_number(q, lead) is not None or _ORS_STUB_PARA_RE.match(q)
+                or _ORS_RESERVED_RE.match(q) or _ors_part_heading_at(paras, j)):
+            end = j
+            break
+    if end < len(paras) and end - 1 > start and paras[end - 1][0] == "]":
+        end -= 1  # the stray ']' on a line of its own before a part heading is furniture too
+    parts = [q for q, _ in paras[start:end]]
+    flat = " ".join(parts)
+    rule = _ORS_CLOSING_RULE_RE.search(flat, 10)
+    if rule:
+        cut, kept, pos = rule.start(), [], 0
+        for q in parts:
+            if pos >= cut:
+                break
+            kept.append(q[:cut - pos].rstrip() if pos + len(q) > cut else q)
+            pos += len(q) + 1
+        parts = [q for q in kept if q]
+    return parts
+
+
+NOTE_RE = re.compile(r"Note(?: \d)?: ")
+
+
+def lost_notes(removed: str, others: dict) -> list:
+    """Legislative Counsel 'Note:' texts inside `removed` that appear in no other document
+    (`others` maps a name to its flattened text). Trimming a section whose overrun carries
+    such a note would delete verbatim session-law text from the corpus, so the backfill
+    refuses it. A note is identified by its first 70 characters."""
+    flat = re.sub(r"\s+", " ", removed)
+    out = []
+    for m in NOTE_RE.finditer(flat):
+        frag = flat[m.end():m.end() + 70]
+        if not any(frag in t for t in others.values()):
+            out.append(frag)
+    return out
+
+
+def ors_print_kind(sec: str, raw_text: str) -> str:
+    """What a chapter page prints under a section number: 'heading' (a section in force),
+    'stub' (only a repealed or renumbered section's bracket), or 'absent' (no paragraph of the
+    page opens with the number; it occurs, if at all, inside other text)."""
+    _, last, stubs = _ors_page(raw_text)
+    return "heading" if sec in last else "stub" if sec in stubs else "absent"
+
+
+def snapshot_slice_paragraphs(doc_id: str, snapshot_id: str, raw_text: str) -> str:
+    """`snapshot_slice` with the publisher's own paragraph breaks kept: the same text, a blank
+    line between paragraphs (#463). For an ORS section only; any other snapshot returns what
+    `snapshot_slice` returns. `ws_only` of the result is `snapshot_slice`'s, which is what
+    `verify_provenance` compares."""
+    if snapshot_id.startswith("ors-chapter-"):
+        return "\n\n".join(ors_section_paragraphs(doc_id.replace("ors-", "").upper(), raw_text))
+    return snapshot_slice(doc_id, snapshot_id, raw_text)
 
 
 def snapshot_slice(doc_id: str, snapshot_id: str, raw_text: str) -> str:
@@ -860,49 +1058,7 @@ def snapshot_slice(doc_id: str, snapshot_id: str, raw_text: str) -> str:
                                           orconst_article_designation(m.group(1)),
                                           m.group(2))
     if snapshot_id.startswith("ors-chapter-"):
-        sec = doc_id.replace("ors-", "").upper()  # e.g. 276A.300, 192.018
-        norm = ws_only(raw_text)
-        matches = list(re.finditer(re.escape(sec) + r" [A-Z“\"]", norm))
-        if not matches:
-            return ""
-        # A later section that CITES this one ('ORS 74A.1030 "Receiving bank"', 'filed under
-        # ORS 31.262 Act may...') matches the same pattern; taking the last match anchored the
-        # slice mid-sentence there. A number right after 'ORS', 'and', 'to', 'or',
-        # 'section(s)' or a comma is a citation, not a heading: skip those, and keep the old
-        # last-match answer when nothing else matches. No already-ingested slice changes.
-        headings = [m for m in matches
-                    if not _ORS_CITATION_PREFIX_RE.search(norm[max(0, m.start() - 12):m.start()])]
-        start = (headings or matches)[-1].start()
-        window = norm[start + 10:]
-        # The next section's number, in a chapter of ANY width ("24.335", "1.002", "74A.1030",
-        # "276A.300"; section tails run 3-4 digits). This once required a three-digit chapter,
-        # so in every chapter below 100 and in 72A/74A a slice ran on to the next part
-        # heading or the end of the page. A number that is itself CITED ('ORS 24.260 to 24.335
-        # Short...') is skipped, as for the start above.
-        nxt = next((m for m in re.finditer(r"\b\d{1,3}[A-Z]?\.\d{3,4} [A-Z“\"]", window)
-                    if not _ORS_CITATION_PREFIX_RE.search(window[max(0, m.start() - 12):m.start()])),
-                   None)
-        # A bare part/subpart heading ("TREATMENT OF PRISONERS") right after this section's
-        # closing citation bracket has no section number of its own, so the next-numbered-
-        # section search above doesn't stop there — it would otherwise bleed into this
-        # slice. If one immediately follows the bracket before the next real section, end
-        # right after the bracket instead.
-        head = re.search(r"\]\s+[A-Z][A-Z '\-]{7,}(?:\s|$)", window)
-        candidates = [start + 10 + nxt.start()] if nxt else []
-        # A repealed/renumbered section's bracket stub is a boundary of its own (#446), and so
-        # is the chapter page's closing rule (#449). A cited stub is skipped as above.
-        stub = next((m for m in _ORS_STUB_RE.finditer(window)
-                     if not _ORS_CITATION_PREFIX_RE.search(window[max(0, m.start() - 12):m.start()])),
-                    None)
-        if stub:
-            candidates.append(start + 10 + stub.start())
-        rule = _ORS_CLOSING_RULE_RE.search(window)
-        if rule:
-            candidates.append(start + 10 + rule.start())
-        if head:
-            candidates.append(start + 10 + head.start() + 1)  # +1 = right after "]"
-        end = min(candidates) if candidates else len(norm)
-        return norm[start:end]
+        return " ".join(ors_section_paragraphs(doc_id.replace("ors-", "").upper(), raw_text))
     if doc_id.startswith("oar-"):
         # OARD page text includes site chrome; the rule text runs from the rule number
         # heading to OARD's bookmark hint.

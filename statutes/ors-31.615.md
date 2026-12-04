@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 31.615 — Setoff of damages not allowed. Chapter 31 (Tort Actions), 2025 Ed
 
 ## Full text
 
-31.615 Setoff of damages not allowed. Setoff of damages shall not be granted in actions subject to ORS 31.600 to 31.620. [Formerly 18.490] 
+31.615 Setoff of damages not allowed. Setoff of damages shall not be granted in actions subject to ORS 31.600 to 31.620. [Formerly 18.490]
 
 ## Provenance & change history
 

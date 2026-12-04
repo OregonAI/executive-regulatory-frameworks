@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419B.836 — Effect of error in summons or service of summons. Chapter 419B 
 
 ## Full text
 
-419B.836 Effect of error in summons or service of summons. Failure to comply with provisions of ORS 419B.812, 419B.815, 419B.818, 419B.819, 419B.822 and 419B.839 relating to the form of summons, issuance of summons or who may serve summons does not affect the validity of service of summons or the existence of jurisdiction over the person if the court determines that the served person received actual notice of the substance and pendency of the action. The court may allow amendment to a summons or affidavit or certificate of service of summons. The court shall disregard any error in the content of summons that does not materially prejudice the substantive rights of the party to whom summons was issued. If service is made in any manner complying with ORS 419B.812 to 419B.839, the court shall also disregard any error in the service of summons that does not violate the due process rights of the party against whom summons was issued. [2001 c.622 §12; 2003 c.205 §15] 
+419B.836 Effect of error in summons or service of summons. Failure to comply with provisions of ORS 419B.812, 419B.815, 419B.818, 419B.819, 419B.822 and 419B.839 relating to the form of summons, issuance of summons or who may serve summons does not affect the validity of service of summons or the existence of jurisdiction over the person if the court determines that the served person received actual notice of the substance and pendency of the action. The court may allow amendment to a summons or affidavit or certificate of service of summons. The court shall disregard any error in the content of summons that does not materially prejudice the substantive rights of the party to whom summons was issued. If service is made in any manner complying with ORS 419B.812 to 419B.839, the court shall also disregard any error in the service of summons that does not violate the due process rights of the party against whom summons was issued. [2001 c.622 §12; 2003 c.205 §15]
 
 ## Provenance & change history
 

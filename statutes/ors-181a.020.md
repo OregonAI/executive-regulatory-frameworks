@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 181A.020 — State Police Account; subaccount; uses; authority to accept pro
 
 ## Full text
 
-181A.020 State Police Account; subaccount; uses; authority to accept property.
-
-(1) There is established in the General Fund of the State Treasury an account to be known as the State Police Account. All moneys received by the Department of State Police shall be paid to the credit of the State Police Account, and such moneys are continuously appropriated to the department for the payment of expenses of the department.
+181A.020 State Police Account; subaccount; uses; authority to accept property. (1) There is established in the General Fund of the State Treasury an account to be known as the State Police Account. All moneys received by the Department of State Police shall be paid to the credit of the State Police Account, and such moneys are continuously appropriated to the department for the payment of expenses of the department.
 
 (2) There is established a subaccount in the State Police Account consisting of all moneys, revenue and income described in ORS 463.220. All moneys in the subaccount are continuously appropriated to the Department of State Police to carry out the provisions of ORS chapter 463.
 
-(3) The Department of State Police may accept and distribute gifts, grants, donations and funds from any source, including services and property, to carry out the duties of the department. [Formerly 181.175] 
+(3) The Department of State Police may accept and distribute gifts, grants, donations and funds from any source, including services and property, to carry out the duties of the department. [Formerly 181.175]
 
 ## Provenance & change history
 

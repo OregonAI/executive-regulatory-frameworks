@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 20.105 — Attorney fees where party disobeys court order or asserts claim, 
 
 ## Full text
 
-20.105 Attorney fees where party disobeys court order or asserts claim, defense or ground for appeal without objectively reasonable basis.
+20.105 Attorney fees where party disobeys court order or asserts claim, defense or ground for appeal without objectively reasonable basis. (1) In any civil action, suit or other proceeding in a circuit court or in the regular division or the magistrate division of the Oregon Tax Court, or in any civil appeal to or review by the Court of Appeals or Supreme Court, the court shall award reasonable attorney fees to a party against whom a claim, defense or ground for appeal or review is asserted, if that party is a prevailing party in the proceeding and to be paid by the party asserting the claim, defense or ground, upon a finding by the court that the party willfully disobeyed a court order or that there was no objectively reasonable basis for asserting the claim, defense or ground for appeal.
 
-(1) In any civil action, suit or other proceeding in a circuit court or in the regular division or the magistrate division of the Oregon Tax Court, or in any civil appeal to or review by the Court of Appeals or Supreme Court, the court shall award reasonable attorney fees to a party against whom a claim, defense or ground for appeal or review is asserted, if that party is a prevailing party in the proceeding and to be paid by the party asserting the claim, defense or ground, upon a finding by the court that the party willfully disobeyed a court order or that there was no objectively reasonable basis for asserting the claim, defense or ground for appeal.
-
-(2) All attorney fees paid to any agency of the state under this section shall be deposited to the credit of the agency’s appropriation or cash account from which the costs and expenses of the proceeding were paid or incurred. If the agency obtained an Emergency Board allocation to pay costs and expenses of the proceeding, to that extent the attorney fees shall be deposited in the General Fund available for general governmental expenses. [1983 c.763 §57; 1995 c.618 §2; 2021 c.555 §5] 
+(2) All attorney fees paid to any agency of the state under this section shall be deposited to the credit of the agency’s appropriation or cash account from which the costs and expenses of the proceeding were paid or incurred. If the agency obtained an Emergency Board allocation to pay costs and expenses of the proceeding, to that extent the attorney fees shall be deposited in the General Fund available for general governmental expenses. [1983 c.763 §57; 1995 c.618 §2; 2021 c.555 §5]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 79A.3190 — UCC 9-319. Rights and title of consignee with respect to credit
 
 ## Full text
 
-79A.3190 UCC 9-319. Rights and title of consignee with respect to creditors and purchasers.
+79A.3190 UCC 9-319. Rights and title of consignee with respect to creditors and purchasers. (1) Except as otherwise provided in subsection (2) of this section, for purposes of determining the rights of creditors of, and purchasers for value of goods from, a consignee, while the goods are in the possession of the consignee, the consignee is deemed to have rights and title to the goods identical to those the consignor had or had power to transfer.
 
-(1) Except as otherwise provided in subsection
-
-(2) of this section, for purposes of determining the rights of creditors of, and purchasers for value of goods from, a consignee, while the goods are in the possession of the consignee, the consignee is deemed to have rights and title to the goods identical to those the consignor had or had power to transfer.
-
-(2) For purposes of determining the rights of a creditor of a consignee, law other than this chapter determines the rights and title of a consignee while goods are in the consignee’s possession if, under ORS 79A.3010 to 79A.3420, a perfected security interest held by the consignor would have priority over the rights of the creditor. [Formerly 79.0319] 
+(2) For purposes of determining the rights of a creditor of a consignee, law other than this chapter determines the rights and title of a consignee while goods are in the consignee’s possession if, under ORS 79A.3010 to 79A.3420, a perfected security interest held by the consignor would have priority over the rights of the creditor. [Formerly 79.0319]
 
 ## Provenance & change history
 

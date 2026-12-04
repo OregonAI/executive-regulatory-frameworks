@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,15 @@ ORS 420A.111 — Levels of custody; transfer between levels; significance. Chapt
 
 ## Full text
 
-420A.111 Levels of custody; transfer between levels; significance.
+420A.111 Levels of custody; transfer between levels; significance. (1) The Director of the Oregon Youth Authority may authorize the transfer of an adjudicated youth from one level of custody to another.
 
-(1) The Director of the Oregon Youth Authority may authorize the transfer of an adjudicated youth from one level of custody to another.
-
-(2) Before a transfer under subsection
-
-(1) of this section may take place, the Director of the Oregon Youth Authority shall review the record of the adjudicated youth and enter an order granting or denying the transfer.
+(2) Before a transfer under subsection (1) of this section may take place, the Director of the Oregon Youth Authority shall review the record of the adjudicated youth and enter an order granting or denying the transfer.
 
 (3) The adjudicated youth subject to a transfer order, or an order denying transfer, may request a hearing. The request must be in writing and submitted no later than 10 days after receipt of the order.
 
 (4) In a hearing that would result in the transfer of an adjudicated youth to a less restrictive setting, the adjudicated youth has the burden of demonstrating that the transfer is warranted and consistent with ORS 419C.001.
 
-(5) Different levels of custody in youth correction facilities reflect the differences between the level of security and direct supervision of the facilities. [1995 c.422 §§14,18; 2021 c.489 §146] 
+(5) Different levels of custody in youth correction facilities reflect the differences between the level of security and direct supervision of the facilities. [1995 c.422 §§14,18; 2021 c.489 §146]
 
 ## Provenance & change history
 

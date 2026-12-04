@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -68,11 +68,21 @@ ORS 468A.620 — Experimental field sanitization; rules. Chapter 468A (Chapter 4
 
 ## Full text
 
-468A.620 Experimental field sanitization; rules.
+468A.620 Experimental field sanitization; rules. (1) For the purpose of improving by demonstration or investigation the environmental or agronomic effects of alternative methods of field sanitization, the Environmental Quality Commission shall by rule allow experimental field sanitization under the direction of the Department of Environmental Quality for up to 1,000 acres of perennial grass seed crops, annual grass seed crops and grain crops in such areas and for such periods of time as the commission considers necessary. Experimental field sanitization includes but is not limited to:
 
-(1) For the purpose of improving by demonstration or investigation the environmental or agronomic effects of alternative methods of field sanitization, the Environmental Quality Commission shall by rule allow experimental field sanitization under the direction of the Department of Environmental Quality for up to 1,000 acres of perennial grass seed crops, annual grass seed crops and grain crops in such areas and for such periods of time as the commission considers necessary. Experimental field sanitization includes but is not limited to: (a) Development, demonstration or training personnel in the use of special or unusual field ignition techniques or methodologies. (b) Setting aside times, days or areas for special studies. (c) Operation of experimental mobile field sanitizers and improved propane flaming devices. (d) Improved methods of stack or pile burning.
+(a) Development, demonstration or training personnel in the use of special or unusual field ignition techniques or methodologies.
 
-(2) The commission may allow open burning under this section of acreage for which permits have not been issued under ORS 468A.575 if the commission finds that the experimental burning: (a) Can, in theory, reduce the adverse effects on air quality or public health from open field burning; and (b) Is necessary in order to obtain information on air quality, public health or the agronomic effects of an experimental form of field sanitization.
+(b) Setting aside times, days or areas for special studies.
+
+(c) Operation of experimental mobile field sanitizers and improved propane flaming devices.
+
+(d) Improved methods of stack or pile burning.
+
+(2) The commission may allow open burning under this section of acreage for which permits have not been issued under ORS 468A.575 if the commission finds that the experimental burning:
+
+(a) Can, in theory, reduce the adverse effects on air quality or public health from open field burning; and
+
+(b) Is necessary in order to obtain information on air quality, public health or the agronomic effects of an experimental form of field sanitization.
 
 (3) The commission may, by rule, establish fees, registration requirements and other requirements or limitations necessary to carry out the provisions of this section. [1991 c.920 §14; 2009 c.692 §10]
 

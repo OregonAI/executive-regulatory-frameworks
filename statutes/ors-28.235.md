@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 28.235 — Certification to another state. Chapter 28 (Declaratory Judgments
 
 ## Full text
 
-28.235 Certification to another state. The Supreme Court or the Court of Appeals of this state, on their own motion or the motion of any party, may order certification of questions of law to the highest court of any state when it appears to the certifying court that there are involved in any proceeding before the court questions of law of the receiving state which may be determinative of the cause then pending in the certifying court and it appears to the certifying court that there are no controlling precedents in the decisions of the highest court or intermediate appellate courts of the receiving state. [1983 c.103 §8] Note: See note under 28.200. 
+28.235 Certification to another state. The Supreme Court or the Court of Appeals of this state, on their own motion or the motion of any party, may order certification of questions of law to the highest court of any state when it appears to the certifying court that there are involved in any proceeding before the court questions of law of the receiving state which may be determinative of the cause then pending in the certifying court and it appears to the certifying court that there are no controlling precedents in the decisions of the highest court or intermediate appellate courts of the receiving state. [1983 c.103 §8]
+
+Note: See note under 28.200.
 
 ## Provenance & change history
 

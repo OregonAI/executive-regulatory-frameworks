@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419B.007 — Policy. Chapter 419B (Chapter 419B), 2025 Edition.
 
 ## Full text
 
-419B.007 Policy. The Legislative Assembly finds that for the purpose of facilitating the use of protective social services to prevent further abuse, safeguard and enhance the welfare of abused children, and preserve family life when consistent with the protection of the child by stabilizing the family and improving parental capacity, it is necessary and in the public interest to require mandatory reports and investigations of abuse of children and to encourage voluntary reports. [1993 c.546 §13] 
+419B.007 Policy. The Legislative Assembly finds that for the purpose of facilitating the use of protective social services to prevent further abuse, safeguard and enhance the welfare of abused children, and preserve family life when consistent with the protection of the child by stabilizing the family and improving parental capacity, it is necessary and in the public interest to require mandatory reports and investigations of abuse of children and to encourage voluntary reports. [1993 c.546 §13]
 
 ## Provenance & change history
 

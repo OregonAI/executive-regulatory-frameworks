@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,15 +49,13 @@ ORS 84.019 — Legal recognition of electronic records, electronic signatures an
 
 ## Full text
 
-84.019 Legal recognition of electronic records, electronic signatures and electronic contracts.
-
-(1) A record or signature may not be denied legal effect or enforceability solely because it is in electronic form.
+84.019 Legal recognition of electronic records, electronic signatures and electronic contracts. (1) A record or signature may not be denied legal effect or enforceability solely because it is in electronic form.
 
 (2) A contract may not be denied legal effect or enforceability solely because an electronic record was used in its formation.
 
 (3) If a law requires a record to be in writing, an electronic record satisfies the law.
 
-(4) If a law requires a signature, an electronic signature satisfies the law. [2001 c.535 §7] 
+(4) If a law requires a signature, an electronic signature satisfies the law. [2001 c.535 §7]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,21 @@ ORS 285B.605 — Certification of eligible employers; time period to approve app
 
 ## Full text
 
-285B.605 Certification of eligible employers; time period to approve application.
+285B.605 Certification of eligible employers; time period to approve application. (1) Subject to standards and procedures that the Oregon Business Development Department shall establish by rule, the department shall certify eligible employers to participate in the Oregon Business Retention and Expansion Program established in ORS 285B.615. The department may establish certification standards regarding:
 
-(1) Subject to standards and procedures that the Oregon Business Development Department shall establish by rule, the department shall certify eligible employers to participate in the Oregon Business Retention and Expansion Program established in ORS 285B.615. The department may establish certification standards regarding: (a) Employers maintaining certain levels of payroll or per-employee compensation including benefits; (b) Employers consulting with vendors in this state before entering into contracts; (c) Eligible employers not laying off current employees in order to achieve hiring goals; (d) Specifying the types and amounts of employer expenses that are the reasonable costs of financing, developing, furnishing and operating a facility to be used by the certified employer in the course of business under ORS 285B.615; and (e) Verifying that an employer is an eligible employer.
+(a) Employers maintaining certain levels of payroll or per-employee compensation including benefits;
 
-(2) The department must approve or deny an application submitted under ORS 285B.608 within 120 days after the date a complete application is filed. [2011 c.549 §3] Note: See note under 285B.600. 
+(b) Employers consulting with vendors in this state before entering into contracts;
+
+(c) Eligible employers not laying off current employees in order to achieve hiring goals;
+
+(d) Specifying the types and amounts of employer expenses that are the reasonable costs of financing, developing, furnishing and operating a facility to be used by the certified employer in the course of business under ORS 285B.615; and
+
+(e) Verifying that an employer is an eligible employer.
+
+(2) The department must approve or deny an application submitted under ORS 285B.608 within 120 days after the date a complete application is filed. [2011 c.549 §3]
+
+Note: See note under 285B.600.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,11 @@ ORS 46.560 — Where action to be commenced and tried. Chapter 46 (Small Claims 
 
 ## Full text
 
-46.560 Where action to be commenced and tried.
-
-(1) Except as provided in subsections
-
-(2) and
-
-(3) of this section, all actions in small claims department shall be commenced and tried in the county in which the defendants, or one of them, reside or may be found at the commencement of the action.
+46.560 Where action to be commenced and tried. (1) Except as provided in subsections (2) and (3) of this section, all actions in small claims department shall be commenced and tried in the county in which the defendants, or one of them, reside or may be found at the commencement of the action.
 
 (2) When an action is founded on an alleged tort, it may be commenced either in the county where the cause of action arose or in the county where the defendants, or one of them, reside or may be found at the commencement of the action.
 
-(3) When the defendant has contracted to perform an obligation in a particular county, action may be commenced either in that county or in the county where the defendants, or one of them, reside or may be found at the commencement of the action. [1973 c.446 §2; 2015 c.27 §3] 
+(3) When the defendant has contracted to perform an obligation in a particular county, action may be commenced either in that county or in the county where the defendants, or one of them, reside or may be found at the commencement of the action. [1973 c.446 §2; 2015 c.27 §3]
 
 ## Provenance & change history
 

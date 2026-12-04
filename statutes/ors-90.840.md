@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -57,11 +57,9 @@ ORS 90.840 — Park purchase funds, loans. Chapter 90 (Residential Landlord and 
 
 ## Full text
 
-90.840 Park purchase funds, loans.
+90.840 Park purchase funds, loans. (1) The Director of the Housing and Community Services Department may lend funds available to the Housing and Community Services Department to provide funds necessary to carry out the provisions of ORS 456.581 (2). Such funds advanced shall be repaid to the Housing and Community Services Department as determined by the director.
 
-(1) The Director of the Housing and Community Services Department may lend funds available to the Housing and Community Services Department to provide funds necessary to carry out the provisions of ORS 456.581 (2). Such funds advanced shall be repaid to the Housing and Community Services Department as determined by the director.
-
-(2) Notwithstanding any budget limitation, the director may spend funds available from the Manufactured Dwelling Parks Account to employ personnel to carry out the provisions of ORS 456.581 (1). [1989 c.919 §12; 2019 c.595 §17] 
+(2) Notwithstanding any budget limitation, the director may spend funds available from the Manufactured Dwelling Parks Account to employ personnel to carry out the provisions of ORS 456.581 (1). [1989 c.919 §12; 2019 c.595 §17]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,15 @@ ORS 94.661 — Electronic ballot. Chapter 94 (Real Property Development), 2025 E
 
 ## Full text
 
-94.661 Electronic ballot.
+94.661 Electronic ballot. (1) As used in this section, “electronic ballot” means a ballot given by:
 
-(1) As used in this section, “electronic ballot” means a ballot given by: (a) Electronic mail; (b) Facsimile transmission; (c) Posting on a website; or (d) Other means of electronic communication acceptable to the board of directors.
+(a) Electronic mail;
+
+(b) Facsimile transmission;
+
+(c) Posting on a website; or
+
+(d) Other means of electronic communication acceptable to the board of directors.
 
 (2) Unless the declaration or bylaws prohibit or provide for other methods of electronic ballots, the board of directors of a homeowners association, in its discretion, may provide that a vote, approval or consent of an owner may be given by electronic ballot.
 
@@ -64,7 +70,11 @@ ORS 94.661 — Electronic ballot. Chapter 94 (Real Property Development), 2025 E
 
 (7) Unless otherwise provided in the declaration or bylaws or rules adopted by the board of directors, a vote by electronic ballot may not be revoked.
 
-(8) The board of directors may not elect to use electronic ballots unless there are procedures to ensure: (a) Compliance with ORS 94.647 if the vote conducted by written ballot under ORS 94.647 uses the procedures specified in ORS 94.647 (2)(b); and (b) That the electronic ballot is secret, if the declaration or bylaws or rules adopted by the board require that electronic ballots be secret. [2007 c.409 §5] 
+(8) The board of directors may not elect to use electronic ballots unless there are procedures to ensure:
+
+(a) Compliance with ORS 94.647 if the vote conducted by written ballot under ORS 94.647 uses the procedures specified in ORS 94.647 (2)(b); and
+
+(b) That the electronic ballot is secret, if the declaration or bylaws or rules adopted by the board require that electronic ballots be secret. [2007 c.409 §5]
 
 ## Provenance & change history
 

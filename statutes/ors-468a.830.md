@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 468A.830 — Program for environmental and public health impacts of wildfire
 
 ## Full text
 
-468A.830 Program for environmental and public health impacts of wildfire smoke. The Department of Environmental Quality shall develop and implement a program for supporting local communities, in detecting, preparing for, communicating or mitigating the environmental and public health impacts of wildfire smoke. [2021 c.592 §13] Note: 468A.830 to 468A.836 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 468A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+468A.830 Program for environmental and public health impacts of wildfire smoke. The Department of Environmental Quality shall develop and implement a program for supporting local communities, in detecting, preparing for, communicating or mitigating the environmental and public health impacts of wildfire smoke. [2021 c.592 §13]
+
+Note: 468A.830 to 468A.836 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 468A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

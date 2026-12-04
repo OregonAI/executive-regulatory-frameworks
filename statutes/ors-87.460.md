@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,11 @@ ORS 87.460 — Filing of notice of claim of lien on judgment for possession of r
 
 ## Full text
 
-87.460 Filing of notice of claim of lien on judgment for possession of real property; recording; foreclosure.
+87.460 Filing of notice of claim of lien on judgment for possession of real property; recording; foreclosure. (1) When an attorney or other licensee of the Oregon State Bar licensed to practice law claims a lien under ORS 87.445, if the judgment is for the possession, award or conveyance of real property, the attorney or licensee must file a notice of claim of lien not later than six months after entry of the judgment and disposition of any appeal of the judgment. The notice shall be filed with the recording officer of the county in which the real property, or any part of it, is situated. The recording officer of a county shall record the notices filed under this section in a book that shall be indexed in the same manner as the record of deeds and mortgages.
 
-(1) When an attorney or other licensee of the Oregon State Bar licensed to practice law claims a lien under ORS 87.445, if the judgment is for the possession, award or conveyance of real property, the attorney or licensee must file a notice of claim of lien not later than six months after entry of the judgment and disposition of any appeal of the judgment. The notice shall be filed with the recording officer of the county in which the real property, or any part of it, is situated. The recording officer of a county shall record the notices filed under this section in a book that shall be indexed in the same manner as the record of deeds and mortgages.
+(2) Except as provided in subsection (3) of this section, a lien under ORS 87.445 upon a judgment for the possession, award or conveyance of real property must be foreclosed in the manner provided in ORS chapter 88, not later than one year after the notice of claim of lien is filed under subsection (1) of this section.
 
-(2) Except as provided in subsection
-
-(3) of this section, a lien under ORS 87.445 upon a judgment for the possession, award or conveyance of real property must be foreclosed in the manner provided in ORS chapter 88, not later than one year after the notice of claim of lien is filed under subsection
-
-(1) of this section.
-
-(3) An attorney or licensee and the client of the attorney or licensee may, by agreement, in writing, extend the period of time within which a lien created by ORS 87.445 must be foreclosed to two years after the notice of claim of lien is filed. An agreement to extend a foreclosure period under this subsection shall contain the time and place of the filing of the notice of claim of lien by the attorney or licensee and shall be filed with the recording officer with whom the notice of claim of lien was filed. [1975 c.648 §62 (enacted in lieu of 87.495); 2003 c.576 §340; 2023 c.72 §43; 2025 c.32 §91] 
+(3) An attorney or licensee and the client of the attorney or licensee may, by agreement, in writing, extend the period of time within which a lien created by ORS 87.445 must be foreclosed to two years after the notice of claim of lien is filed. An agreement to extend a foreclosure period under this subsection shall contain the time and place of the filing of the notice of claim of lien by the attorney or licensee and shall be filed with the recording officer with whom the notice of claim of lien was filed. [1975 c.648 §62 (enacted in lieu of 87.495); 2003 c.576 §340; 2023 c.72 §43; 2025 c.32 §91]
 
 ## Provenance & change history
 

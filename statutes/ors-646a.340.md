@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 646A.340 — Definitions for ORS 646A.340 to 646A.348. Chapter 646A (Chapter
 
 (2) “Mailbox” means any physical location or receptacle where United States mail or materials received from or delivered by a private express carrier are received, stored or sorted, including letter boxes.
 
-(3) “Tenant” means any person, sole proprietorship, partnership, corporation or other entity who contracts with or otherwise causes a mail agent to receive, store, sort, hold or forward any United States mail or materials received from or delivered by any private express carrier on the tenant’s behalf. [Formerly 646.221] 
+(3) “Tenant” means any person, sole proprietorship, partnership, corporation or other entity who contracts with or otherwise causes a mail agent to receive, store, sort, hold or forward any United States mail or materials received from or delivered by any private express carrier on the tenant’s behalf. [Formerly 646.221]
 
 ## Provenance & change history
 

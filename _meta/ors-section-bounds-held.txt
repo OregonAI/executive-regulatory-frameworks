@@ -2,26 +2,32 @@
 # stub or part heading) holds a Legislative Counsel 'Note:' found in no other document, verbatim
 # session-law text. check_ors_section_bounds.py reports them as held, not failed; the backfill
 # refuses to trim them. Remove an entry when such notes have a home (see statutes/CHANGELOG.md).
-ors-127.765
-ors-137.286
-ors-188.125
-ors-188.140
-ors-195.125
-ors-222.183
-ors-238a.475
-ors-284.720
-ors-311.701
-ors-314.140
-ors-319.420
-ors-358.509
-ors-358.528
-ors-430.233
-ors-454.380
-ors-459.350
-ors-469.619
-ors-469b.403
-ors-476.290
-ors-498.504
-ors-675.063
-ors-676.760
-ors-679.525
+#
+# Format: 'ors-N.NNN token token ...'. The tokens are the overrun recorded when the document was
+# held: heading:N (another section's heading), stub:N (a repealed section's stub), rule (ends in
+# the closing rule), furniture. A held document tolerates those and NO others: a new foreign
+# heading or stub in it fails the gate. ors-127.765 also duplicates 127.800-127.890, which are
+# published as documents of their own (its conversion_notes say so).
+ors-127.765 heading:127.800 heading:127.805 heading:127.810 heading:127.815 heading:127.820 heading:127.825 heading:127.830 heading:127.835 heading:127.840 heading:127.845 heading:127.850 heading:127.855 heading:127.865 heading:127.870 heading:127.875 heading:127.880 heading:127.885 heading:127.890 stub:127.860
+ors-137.286 stub:137.288 stub:137.289 stub:137.290 stub:137.291 stub:137.292 stub:137.293 stub:137.294 stub:137.295 stub:137.296 stub:137.297
+ors-188.125 stub:188.130 stub:188.135
+ors-188.140 stub:188.210 stub:188.220 stub:188.230 stub:188.235 stub:188.240 stub:188.245 stub:188.255 stub:188.265 stub:188.275 stub:188.285 stub:188.290 stub:188.295
+ors-195.125 stub:195.137 stub:195.139 stub:195.141 stub:195.143 stub:195.144 stub:195.145
+ors-222.183 stub:222.185 stub:222.190
+ors-238a.475 rule
+ors-284.720 stub:284.725 stub:284.730 stub:284.735
+ors-311.701 stub:311.702 stub:311.704 stub:311.705 stub:311.706 stub:311.708 stub:311.710 stub:311.711 stub:311.713 stub:311.715 stub:311.716 stub:311.717 stub:311.718 stub:311.720 stub:311.721 stub:311.722 stub:311.723 stub:311.725 stub:311.727 stub:311.729 stub:311.730 stub:311.731 stub:311.732 stub:311.735
+ors-314.140 stub:314.155 stub:314.160 stub:314.165 stub:314.170 stub:314.175 stub:314.210 stub:314.220 stub:314.230 stub:314.250
+ors-319.420 stub:319.430
+ors-358.509 stub:358.510 stub:358.511
+ors-358.528 stub:358.530 stub:358.535 stub:358.540
+ors-430.233 stub:430.234
+ors-454.380 stub:454.405 stub:454.415 stub:454.425
+ors-459.350 stub:459.355
+ors-469.619 stub:469.621
+ors-469b.403 stub:469B.407
+ors-476.290 stub:476.310 stub:476.320 stub:476.330 stub:476.340
+ors-498.504 stub:498.505 stub:498.510 stub:498.515 stub:498.520 stub:498.525 stub:498.530 stub:498.535 stub:498.540 stub:498.545 stub:498.550 stub:498.555 stub:498.560 stub:498.565 stub:498.570 stub:498.575 stub:498.577 stub:498.580 stub:498.585 stub:498.590 stub:498.605 stub:498.610 stub:498.615 stub:498.620 stub:498.625 stub:498.630 stub:498.635 stub:498.640 stub:498.641 stub:498.645 stub:498.646 stub:498.650 stub:498.655 stub:498.660 stub:498.665 stub:498.705 stub:498.710 stub:498.715 stub:498.720 stub:498.725 stub:498.730 stub:498.732 stub:498.735 stub:498.740 stub:498.745 stub:498.750 stub:498.805 stub:498.810 stub:498.815 stub:498.820 stub:498.825 stub:498.827 stub:498.829 stub:498.831 stub:498.833
+ors-675.063 stub:675.065
+ors-676.760 stub:676.762 stub:676.765 stub:676.768
+ors-679.525 stub:679.530

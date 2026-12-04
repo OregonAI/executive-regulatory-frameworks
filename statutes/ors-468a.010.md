@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -188,11 +188,15 @@ ORS 468A.010 — Policy. Chapter 468A (Chapter 468A), 2025 Edition.
 
 ## Full text
 
-468A.010 Policy.
+468A.010 Policy. (1) In the interest of the public health and welfare of the people, it is declared to be the public policy of the State of Oregon:
 
-(1) In the interest of the public health and welfare of the people, it is declared to be the public policy of the State of Oregon: (a) To restore and maintain the quality of the air resources of the state in a condition as free from air pollution as is practicable, consistent with the overall public welfare of the state. (b) To provide for a coordinated statewide program of air quality control and to allocate between the state and the units of local government responsibility for such control. (c) To facilitate cooperation among units of local government in establishing and supporting air quality control programs.
+(a) To restore and maintain the quality of the air resources of the state in a condition as free from air pollution as is practicable, consistent with the overall public welfare of the state.
 
-(2) The program for the control of air pollution in this state shall be undertaken in a progressive manner, and each of its successive objectives shall be sought to be accomplished by cooperation and conciliation among all the parties concerned. [Formerly 449.765 and then 468.280] 
+(b) To provide for a coordinated statewide program of air quality control and to allocate between the state and the units of local government responsibility for such control.
+
+(c) To facilitate cooperation among units of local government in establishing and supporting air quality control programs.
+
+(2) The program for the control of air pollution in this state shall be undertaken in a progressive manner, and each of its successive objectives shall be sought to be accomplished by cooperation and conciliation among all the parties concerned. [Formerly 449.765 and then 468.280]
 
 ## Provenance & change history
 

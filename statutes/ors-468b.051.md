@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,15 @@ ORS 468B.051 — Fees for water quality permits and programs. Chapter 468B (Chap
 
 ## Full text
 
-468B.051 Fees for water quality permits and programs.
+468B.051 Fees for water quality permits and programs. (1) Subject to subsection (2) of this section, the Environmental Quality Commission may increase the fees established under:
 
-(1) Subject to subsection
+(a) ORS 448.410, 454.745, 454.755, 454.792, 468B.047 or 468B.195; or
 
-(2) of this section, the Environmental Quality Commission may increase the fees established under: (a) ORS 448.410, 454.745, 454.755, 454.792, 468B.047 or 468B.195; or (b) ORS 468.065 for permits issued under ORS 468B.050.
+(b) ORS 468.065 for permits issued under ORS 468B.050.
 
-(2) The commission may not increase a fee described in subsection
+(2) The commission may not increase a fee described in subsection (1) of this section more than once each calendar year. The amount of the annual increase may not exceed the anticipated increase in the cost of administering the program to which the fee is applicable or three percent, whichever is lower, unless a larger increase is provided for in the Department of Environmental Quality’s legislatively approved budget. [2005 c.523 §2; 2015 c.640 §1; 2023 c.258 §1]
 
-(1) of this section more than once each calendar year. The amount of the annual increase may not exceed the anticipated increase in the cost of administering the program to which the fee is applicable or three percent, whichever is lower, unless a larger increase is provided for in the Department of Environmental Quality’s legislatively approved budget. [2005 c.523 §2; 2015 c.640 §1; 2023 c.258 §1] Note: 468B.051 was added to and made a part of ORS chapter 468B by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+Note: 468B.051 was added to and made a part of ORS chapter 468B by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,9 @@ ORS 285B.179 — Purposes of Microenterprise Development Act. Chapter 285B (Chap
 
 (2) Enhance the development of a statewide infrastructure for microenterprise support; and
 
-(3) Enable the Oregon Business Development Department to engage in contractual relationships with statewide microenterprise support organizations that have the capacity to administer grants to local microenterprise support organizations, subject to ORS 285B.178 and this section, and to leverage additional funds from sources other than moneys appropriated from the General Fund. [2001 c.419 §3; 2007 c.804 §21; 2009 c.830 §70] Note: See note under 285B.178. 
+(3) Enable the Oregon Business Development Department to engage in contractual relationships with statewide microenterprise support organizations that have the capacity to administer grants to local microenterprise support organizations, subject to ORS 285B.178 and this section, and to leverage additional funds from sources other than moneys appropriated from the General Fund. [2001 c.419 §3; 2007 c.804 §21; 2009 c.830 §70]
+
+Note: See note under 285B.178.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 28.080 — Supplemental relief. Chapter 28 (Declaratory Judgments; Certifica
 
 ## Full text
 
-28.080 Supplemental relief. Further relief based on a declaratory judgment may be granted whenever necessary or proper. The application thereof shall be by petition to a court having jurisdiction to grant the relief. If the application be deemed sufficient, the court shall, on reasonable notice, require any adverse party whose rights have been adjudicated by the declaratory judgment to show cause why further relief should not be granted forthwith. [Amended by 2003 c.576 §306] 
+28.080 Supplemental relief. Further relief based on a declaratory judgment may be granted whenever necessary or proper. The application thereof shall be by petition to a court having jurisdiction to grant the relief. If the application be deemed sufficient, the court shall, on reasonable notice, require any adverse party whose rights have been adjudicated by the declaratory judgment to show cause why further relief should not be granted forthwith. [Amended by 2003 c.576 §306]
 
 ## Provenance & change history
 

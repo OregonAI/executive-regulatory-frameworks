@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 65.301 — Requirement for and duties of board. Chapter 65 (Nonprofit Corpor
 
 ## Full text
 
-65.301 Requirement for and duties of board.
+65.301 Requirement for and duties of board. (1) Each corporation must have a board of directors.
 
-(1) Each corporation must have a board of directors.
-
-(2) The board of directors shall exercise, or delegate or otherwise authorize the exercise of, all corporate powers and shall direct the management of the corporation’s affairs, subject to any limitation set forth in the articles of incorporation. The board of directors shall retain authority over an exercise of corporate powers that the board delegates or authorizes under this section. [1989 c.1010 §70; 2019 c.174 §51] 
+(2) The board of directors shall exercise, or delegate or otherwise authorize the exercise of, all corporate powers and shall direct the management of the corporation’s affairs, subject to any limitation set forth in the articles of incorporation. The board of directors shall retain authority over an exercise of corporate powers that the board delegates or authorizes under this section. [1989 c.1010 §70; 2019 c.174 §51]
 
 ## Provenance & change history
 

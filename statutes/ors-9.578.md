@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.578 — Funding sources. Chapter 9 (Oregon State Bar; Attorneys; Law Libra
 
 ## Full text
 
-9.578 Funding sources. The Oregon State Bar may apply for, accept and expend moneys from any public or private source, including the federal government, made available for the purpose of establishing or funding legal service programs in Oregon. [1997 c.801 §75] 
+9.578 Funding sources. The Oregon State Bar may apply for, accept and expend moneys from any public or private source, including the federal government, made available for the purpose of establishing or funding legal service programs in Oregon. [1997 c.801 §75]
 
 ## Provenance & change history
 

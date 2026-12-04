@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 51.230 — At what election justice to be elected. Chapter 51 (Justice Court
 
 ## Full text
 
-51.230 At what election justice to be elected. The election at which a justice of the peace shall be elected shall be the general election or, if applicable, the election specified in ORS 249.088 next preceding the expiration of the term of the incumbent of the office. [Amended by 1991 c.719 §3] 
+51.230 At what election justice to be elected. The election at which a justice of the peace shall be elected shall be the general election or, if applicable, the election specified in ORS 249.088 next preceding the expiration of the term of the incumbent of the office. [Amended by 1991 c.719 §3]
 
 ## Provenance & change history
 

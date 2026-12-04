@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 52.170 — Security for disbursements. Chapter 52 (Civil Actions; Small Clai
 
 ## Full text
 
-52.170 Security for disbursements. If the plaintiff is a nonresident of this state, the justice may require the plaintiff to give an undertaking with one or more sureties, or an irrevocable letter of credit issued by an insured institution, as defined in ORS 706.008, for the disbursements of the action before issuing the summons; and if at any time before the commencement of the trial the defendant applies therefor, the justice must require such plaintiff to give the undertaking or irrevocable letter of credit. If the plaintiff is a resident of this state, the justice may, in the discretion of the justice, upon a like application on the part of the defendant, require the plaintiff to give such undertaking or irrevocable letter of credit. However, if the plaintiff is a resident of Oregon and makes the affidavit that the plaintiff is unable to furnish the undertaking or irrevocable letter of credit as required by this section, the giving of such undertaking or irrevocable letter of credit shall be waived. [Amended by 1991 c.331 §14; 1997 c.631 §374] 
+52.170 Security for disbursements. If the plaintiff is a nonresident of this state, the justice may require the plaintiff to give an undertaking with one or more sureties, or an irrevocable letter of credit issued by an insured institution, as defined in ORS 706.008, for the disbursements of the action before issuing the summons; and if at any time before the commencement of the trial the defendant applies therefor, the justice must require such plaintiff to give the undertaking or irrevocable letter of credit. If the plaintiff is a resident of this state, the justice may, in the discretion of the justice, upon a like application on the part of the defendant, require the plaintiff to give such undertaking or irrevocable letter of credit. However, if the plaintiff is a resident of Oregon and makes the affidavit that the plaintiff is unable to furnish the undertaking or irrevocable letter of credit as required by this section, the giving of such undertaking or irrevocable letter of credit shall be waived. [Amended by 1991 c.331 §14; 1997 c.631 §374]
 
 ## Provenance & change history
 

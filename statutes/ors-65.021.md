@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 65.021 — Appeal from Secretary of State’s refusal to file document. Chap
 
 ## Full text
 
-65.021 Appeal from Secretary of State’s refusal to file document. If the Secretary of State refuses to file a document delivered to the Secretary of State for filing, a domestic corporation or foreign corporation, in addition to any other legal remedy which may be available, has the right to appeal from such final order pursuant to the provisions of ORS 183.484. [1989 c.1010 §9; 2019 c.174 §11] 
+65.021 Appeal from Secretary of State’s refusal to file document. If the Secretary of State refuses to file a document delivered to the Secretary of State for filing, a domestic corporation or foreign corporation, in addition to any other legal remedy which may be available, has the right to appeal from such final order pursuant to the provisions of ORS 183.484. [1989 c.1010 §9; 2019 c.174 §11]
 
 ## Provenance & change history
 

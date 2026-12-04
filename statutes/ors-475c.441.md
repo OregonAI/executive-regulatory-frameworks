@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,21 @@ ORS 475C.441 — Ordinance prohibiting possession. Chapter 475C (Chapter 475C), 
 
 ## Full text
 
-475C.441 Ordinance prohibiting possession.
+475C.441 Ordinance prohibiting possession. (1) As used in this section, “designated primary caregiver,” “immature marijuana plant,” “marijuana,” “medical cannabinoid product” and “registry identification cardholder” have the meanings given those terms in ORS 475C.777.
 
-(1) As used in this section, “designated primary caregiver,” “immature marijuana plant,” “marijuana,” “medical cannabinoid product” and “registry identification cardholder” have the meanings given those terms in ORS 475C.777.
+(2) A city or county may not adopt an ordinance, by referral or otherwise, that prohibits or otherwise limits:
 
-(2) A city or county may not adopt an ordinance, by referral or otherwise, that prohibits or otherwise limits: (a) The privileges described in ORS 475C.305; or (b) The right of a registry identification cardholder and the designated primary caregiver of a registry identification cardholder to: (A) Possess the seeds of marijuana, immature marijuana plants or medical cannabinoid products as described in ORS 475C.770 to 475C.919; (B) Jointly possess up to six mature marijuana plants and up to 12 immature marijuana plants under ORS 475C.806 (1); or (C) Jointly possess up to 24 ounces of usable marijuana under ORS 475C.809 (1). [Formerly 475B.477] Note: 475C.441 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 475C or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(a) The privileges described in ORS 475C.305; or
+
+(b) The right of a registry identification cardholder and the designated primary caregiver of a registry identification cardholder to:
+
+(A) Possess the seeds of marijuana, immature marijuana plants or medical cannabinoid products as described in ORS 475C.770 to 475C.919;
+
+(B) Jointly possess up to six mature marijuana plants and up to 12 immature marijuana plants under ORS 475C.806 (1); or
+
+(C) Jointly possess up to 24 ounces of usable marijuana under ORS 475C.809 (1). [Formerly 475B.477]
+
+Note: 475C.441 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 475C or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

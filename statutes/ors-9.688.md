@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.688 — Circuit court jurisdiction to determine entitlement to property in
 
 ## Full text
 
-9.688 Circuit court jurisdiction to determine entitlement to property in lawyer trust account. A circuit court has jurisdiction to determine who is entitled to property contained in a lawyer trust account during a probate of a deceased licensee’s estate. [2021 c.497 §10; 2023 c.72 §18; 2025 c.32 §47] 
+9.688 Circuit court jurisdiction to determine entitlement to property in lawyer trust account. A circuit court has jurisdiction to determine who is entitled to property contained in a lawyer trust account during a probate of a deceased licensee’s estate. [2021 c.497 §10; 2023 c.72 §18; 2025 c.32 §47]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,13 +53,11 @@ ORS 286A.050 — Short Term Borrowing Account; sources; uses. Chapter 286A (Chap
 
 ## Full text
 
-286A.050 Short Term Borrowing Account; sources; uses.
-
-(1) The Short Term Borrowing Account is created in the General Fund.
+286A.050 Short Term Borrowing Account; sources; uses. (1) The Short Term Borrowing Account is created in the General Fund.
 
 (2) The State Treasurer shall credit the proceeds of bonds issued by the State Treasurer under ORS 286A.045 to the Short Term Borrowing Account. The State Treasurer shall, in addition, transfer to the Short Term Borrowing Account any amounts that are pledged to pay bonds issued by the State Treasurer under ORS 286A.045 and that are required to pay those bonds.
 
-(3) Amounts in the Short Term Borrowing Account are continuously appropriated to the respective state agencies for which the revenues that are pledged to pay the bonds were appropriated, for the purposes described in ORS 286A.045 (3)(c). Amounts appropriated under this subsection may not be taken into account in preparing budget estimates, plans or reports required to be prepared under ORS 291.201 to 291.222. [Formerly 293.175] 
+(3) Amounts in the Short Term Borrowing Account are continuously appropriated to the respective state agencies for which the revenues that are pledged to pay the bonds were appropriated, for the purposes described in ORS 286A.045 (3)(c). Amounts appropriated under this subsection may not be taken into account in preparing budget estimates, plans or reports required to be prepared under ORS 291.201 to 291.222. [Formerly 293.175]
 
 ## Provenance & change history
 

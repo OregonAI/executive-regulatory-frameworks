@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 90.130 — Obligation of good faith. Chapter 90 (Residential Landlord and Te
 
 ## Full text
 
-90.130 Obligation of good faith. Every duty under this chapter and every act which must be performed as a condition precedent to the exercise of a right or remedy under this chapter imposes an obligation of good faith in its performance or enforcement. [Formerly 91.730] 
+90.130 Obligation of good faith. Every duty under this chapter and every act which must be performed as a condition precedent to the exercise of a right or remedy under this chapter imposes an obligation of good faith in its performance or enforcement. [Formerly 91.730]
 
 ## Provenance & change history
 

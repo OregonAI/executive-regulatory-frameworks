@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,11 +54,17 @@ ORS 36.220 — Confidentiality of mediation communications and agreements; excep
 
 ## Full text
 
-36.220 Confidentiality of mediation communications and agreements; exceptions.
+36.220 Confidentiality of mediation communications and agreements; exceptions. (1) Except as provided in ORS 36.220 to 36.238:
 
-(1) Except as provided in ORS 36.220 to 36.238: (a) Mediation communications are confidential and may not be disclosed to any other person. (b) The parties to a mediation may agree in writing that all or part of the mediation communications are not confidential.
+(a) Mediation communications are confidential and may not be disclosed to any other person.
 
-(2) Except as provided in ORS 36.220 to 36.238: (a) The terms of any mediation agreement are not confidential. (b) The parties to a mediation may agree that all or part of the terms of a mediation agreement are confidential.
+(b) The parties to a mediation may agree in writing that all or part of the mediation communications are not confidential.
+
+(2) Except as provided in ORS 36.220 to 36.238:
+
+(a) The terms of any mediation agreement are not confidential.
+
+(b) The parties to a mediation may agree that all or part of the terms of a mediation agreement are confidential.
 
 (3) Statements, memoranda, work products, documents and other materials, otherwise subject to discovery, that were not prepared specifically for use in a mediation, are not confidential.
 
@@ -70,7 +76,7 @@ ORS 36.220 — Confidentiality of mediation communications and agreements; excep
 
 (7) A party to a mediation may disclose confidential mediation communications to a person if the party’s communication with that person is privileged under ORS 40.010 to 40.585 or other provision of law. A party may disclose confidential mediation communications to any other person for the purpose of obtaining advice concerning the subject matter of the mediation, if all parties to the mediation so agree.
 
-(8) The confidentiality of mediation communications and agreements in a mediation in which a public body is a party, or in which a state agency is mediating a dispute as to which the state agency has regulatory authority, is subject to ORS 36.224, 36.226 and 36.230. [1997 c.670 §1] 
+(8) The confidentiality of mediation communications and agreements in a mediation in which a public body is a party, or in which a state agency is mediating a dispute as to which the state agency has regulatory authority, is subject to ORS 36.224, 36.226 and 36.230. [1997 c.670 §1]
 
 ## Provenance & change history
 

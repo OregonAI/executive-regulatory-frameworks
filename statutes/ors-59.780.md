@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 59.780 — Broker’s trading against customer’s order; violation of ORS 5
 
 ## Full text
 
-59.780 Broker’s trading against customer’s order; violation of ORS 59.780 to 59.800 by member of broker’s firm.
-
-(1) No broker, employed by a customer to buy and carry upon margin stocks or bonds, while acting as broker for the customer in respect to such stocks or bonds, shall sell for the broker’s own account the same kind or issue of stocks or bonds, with intent to trade against the customer’s order.
+59.780 Broker’s trading against customer’s order; violation of ORS 59.780 to 59.800 by member of broker’s firm. (1) No broker, employed by a customer to buy and carry upon margin stocks or bonds, while acting as broker for the customer in respect to such stocks or bonds, shall sell for the broker’s own account the same kind or issue of stocks or bonds, with intent to trade against the customer’s order.
 
 (2) No broker, employed by a customer to sell stocks or bonds, while acting as broker for the customer in respect to the sale of such stocks or bonds, shall purchase for the broker’s own account the same kind or issue of stocks or bonds, with intent to trade against the customer’s order.
 
-(3) Every member of a firm of brokers who either does, or consents or assents to the doing of, any act prohibited by this section, ORS 59.790 or 59.800 is guilty of violating the section prohibiting the act. 
+(3) Every member of a firm of brokers who either does, or consents or assents to the doing of, any act prohibited by this section, ORS 59.790 or 59.800 is guilty of violating the section prohibiting the act.
 
 ## Provenance & change history
 

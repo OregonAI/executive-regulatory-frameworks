@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,9 +52,7 @@ ORS 285C.320 — Status of reservation enterprise zone and reservation partnersh
 
 ## Full text
 
-285C.320 Status of reservation enterprise zone and reservation partnership zone; sponsor.
-
-(1) A reservation enterprise zone and a reservation partnership zone are rural enterprise zones for purposes of ORS 285C.050 to 285C.250.
+285C.320 Status of reservation enterprise zone and reservation partnership zone; sponsor. (1) A reservation enterprise zone and a reservation partnership zone are rural enterprise zones for purposes of ORS 285C.050 to 285C.250.
 
 (2) Reservation enterprise zones and reservation partnership zones may not be taken into account in determining the number of rural enterprise zones allowable in this state under ORS 285C.050 to 285C.250, and are not subject to numerical limitation under ORS 285C.050 to 285C.250.
 

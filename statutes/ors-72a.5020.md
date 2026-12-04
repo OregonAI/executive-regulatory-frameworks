@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 72A.5020 — Notice after default. Chapter 72A (Leases), 2025 Edition.
 
 ## Full text
 
-72A.5020 Notice after default. Except as otherwise provided in this chapter or the lease agreement, the lessor or lessee in default under the lease contract is not entitled to notice of default or notice of enforcement from the other party to the lease agreement. [1989 c.676 §49] 
+72A.5020 Notice after default. Except as otherwise provided in this chapter or the lease agreement, the lessor or lessee in default under the lease contract is not entitled to notice of default or notice of enforcement from the other party to the lease agreement. [1989 c.676 §49]
 
 ## Provenance & change history
 

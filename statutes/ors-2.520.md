@@ -23,7 +23,7 @@ enacted: 1969
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 2.520 — Procedure for review of decisions of Court of Appeals. Chapter 2 (
 
 ## Full text
 
-2.520 Procedure for review of decisions of Court of Appeals. Any party aggrieved by a decision of the Court of Appeals may petition the Supreme Court for review within 35 days after the date of the decision, in such manner as provided by rules of the Supreme Court. [1969 c.198 §2; 1973 c.516 §1; 1983 c.774 §2] 
+2.520 Procedure for review of decisions of Court of Appeals. Any party aggrieved by a decision of the Court of Appeals may petition the Supreme Court for review within 35 days after the date of the decision, in such manner as provided by rules of the Supreme Court. [1969 c.198 §2; 1973 c.516 §1; 1983 c.774 §2]
 
 ## Provenance & change history
 

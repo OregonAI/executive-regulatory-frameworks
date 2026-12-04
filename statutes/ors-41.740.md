@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 41.740 — Parol evidence rule. Chapter 41 (Evidence Generally), 2025 Editio
 
 ## Full text
 
-41.740 Parol evidence rule. When the terms of an agreement have been reduced to writing by the parties, it is to be considered as containing all those terms, and therefore there can be, between the parties and their representatives or successors in interest, no evidence of the terms of the agreement, other than the contents of the writing, except where a mistake or imperfection of the writing is put in issue by the pleadings or where the validity of the agreement is the fact in dispute. However this section does not exclude other evidence of the circumstances under which the agreement was made, or to which it relates, as defined in ORS 42.220, or to explain an ambiguity, intrinsic or extrinsic, or to establish illegality or fraud. The term “agreement” includes deeds and wills as well as contracts between parties. 
+41.740 Parol evidence rule. When the terms of an agreement have been reduced to writing by the parties, it is to be considered as containing all those terms, and therefore there can be, between the parties and their representatives or successors in interest, no evidence of the terms of the agreement, other than the contents of the writing, except where a mistake or imperfection of the writing is put in issue by the pleadings or where the validity of the agreement is the fact in dispute. However this section does not exclude other evidence of the circumstances under which the agreement was made, or to which it relates, as defined in ORS 42.220, or to explain an ambiguity, intrinsic or extrinsic, or to establish illegality or fraud. The term “agreement” includes deeds and wills as well as contracts between parties.
 
 ## Provenance & change history
 

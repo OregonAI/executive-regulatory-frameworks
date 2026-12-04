@@ -23,7 +23,7 @@ enacted: 1963
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 83.090 — Service charge; other fees. Chapter 83 (Retail Installment Contra
 
 ## Full text
 
-83.090 Service charge; other fees. The service charge shall be inclusive of all charges incident to investigating and making the retail installment contract or charge agreement and for the privilege of making the installment payments thereunder and no other fee, expense or charge whatsoever shall be taken, received, reserved or contracted therefor. [1963 c.489 §13] 
+83.090 Service charge; other fees. The service charge shall be inclusive of all charges incident to investigating and making the retail installment contract or charge agreement and for the privilege of making the installment payments thereunder and no other fee, expense or charge whatsoever shall be taken, received, reserved or contracted therefor. [1963 c.489 §13]
 
 ## Provenance & change history
 

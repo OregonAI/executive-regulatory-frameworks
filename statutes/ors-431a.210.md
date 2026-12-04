@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 431A.210 — Fees. Chapter 431A (Chapter 431A), 2025 Edition.
 
 ## Full text
 
-431A.210 Fees. The Oregon Health Authority shall adopt by rule fees necessary to pay the expenses of administering and enforcing ORS 431A.175, 431A.183 and 431A.218. Pursuant to an agreement entered into under ORS 431A.212, the Department of Revenue shall collect the fee moneys for, and transfer the fee moneys to, the authority. Moneys transferred to the authority under this section must be deposited in the Oregon Health Authority Fund established under ORS 413.101. Moneys deposited in the fund under this section are continuously appropriated to the authority for the purposes of administering and enforcing ORS 431A.175, 431A.183 and 431A.218. [2021 c.586 §12] 
+431A.210 Fees. The Oregon Health Authority shall adopt by rule fees necessary to pay the expenses of administering and enforcing ORS 431A.175, 431A.183 and 431A.218. Pursuant to an agreement entered into under ORS 431A.212, the Department of Revenue shall collect the fee moneys for, and transfer the fee moneys to, the authority. Moneys transferred to the authority under this section must be deposited in the Oregon Health Authority Fund established under ORS 413.101. Moneys deposited in the fund under this section are continuously appropriated to the authority for the purposes of administering and enforcing ORS 431A.175, 431A.183 and 431A.218. [2021 c.586 §12]
 
 ## Provenance & change history
 

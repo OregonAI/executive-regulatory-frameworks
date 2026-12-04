@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,11 @@ ORS 181A.540 — Certification of judicial marshals. Chapter 181A (State Police;
 
 ## Full text
 
-181A.540 Certification of judicial marshals.
+181A.540 Certification of judicial marshals. (1) Upon request of the Marshal’s Office of the Judicial Department, the Department of Public Safety Standards and Training shall certify individual judicial marshals appointed under ORS 1.177 as being qualified in the same manner as police officers pursuant to ORS 181A.410.
 
-(1) Upon request of the Marshal’s Office of the Judicial Department, the Department of Public Safety Standards and Training shall certify individual judicial marshals appointed under ORS 1.177 as being qualified in the same manner as police officers pursuant to ORS 181A.410.
+(2) The provisions of ORS 181A.355 to 181A.689 relating to the training and certification of police officers apply to individual judicial marshals trained pursuant to subsection (1) of this section.
 
-(2) The provisions of ORS 181A.355 to 181A.689 relating to the training and certification of police officers apply to individual judicial marshals trained pursuant to subsection
-
-(1) of this section.
-
-(3) Notwithstanding any other provision of law, the Marshal’s Office of the Judicial Department shall bear the expense of training pursuant to subsection
-
-(1) of this section. [Formerly 181.647; 2021 c.173 §5] 
+(3) Notwithstanding any other provision of law, the Marshal’s Office of the Judicial Department shall bear the expense of training pursuant to subsection (1) of this section. [Formerly 181.647; 2021 c.173 §5]
 
 ## Provenance & change history
 

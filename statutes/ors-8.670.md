@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 8.670 — Proceedings before magistrates and grand jury. Chapter 8 (Court Of
 
 ## Full text
 
-8.670 Proceedings before magistrates and grand jury. The district attorney shall institute proceedings before magistrates for the arrest of persons charged with or reasonably suspected of public offenses, when the district attorney has information that any such offense has been committed, and attend upon and advise the grand jury when required. 
+8.670 Proceedings before magistrates and grand jury. The district attorney shall institute proceedings before magistrates for the arrest of persons charged with or reasonably suspected of public offenses, when the district attorney has information that any such offense has been committed, and attend upon and advise the grand jury when required.
 
 ## Provenance & change history
 

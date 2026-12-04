@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,23 @@ ORS 285B.774 — Disadvantaged and Emerging Small Business Loan Fund. Chapter 28
 
 ## Full text
 
-285B.774 Disadvantaged and Emerging Small Business Loan Fund.
+285B.774 Disadvantaged and Emerging Small Business Loan Fund. (1) There is established in the State Treasury, separate and distinct from the General Fund, the Disadvantaged and Emerging Small Business Loan Fund. All moneys in the fund are continuously appropriated to the Oregon Business Development Department for the purposes of:
 
-(1) There is established in the State Treasury, separate and distinct from the General Fund, the Disadvantaged and Emerging Small Business Loan Fund. All moneys in the fund are continuously appropriated to the Oregon Business Development Department for the purposes of: (a) Paying the actual costs of the department in administering the loan program developed and implemented under ORS 285B.764 to 285B.775; and (b) Making loans under the loan program developed and implemented under ORS 285B.764 to 285B.775.
+(a) Paying the actual costs of the department in administering the loan program developed and implemented under ORS 285B.764 to 285B.775; and
 
-(2) The Disadvantaged and Emerging Small Business Loan Fund shall consist of: (a) Moneys appropriated or otherwise allocated or transferred to the fund by the Legislative Assembly; (b) Interest earned on moneys in the fund; (c) Moneys received as repayment of principal and interest on loans made from the fund under ORS 285B.764 to 285B.775; and (d) Moneys or property of any kind received by the department for deposit in the fund from any source. [2021 c.676 §14] Note: See note under 285B.764. 
+(b) Making loans under the loan program developed and implemented under ORS 285B.764 to 285B.775.
+
+(2) The Disadvantaged and Emerging Small Business Loan Fund shall consist of:
+
+(a) Moneys appropriated or otherwise allocated or transferred to the fund by the Legislative Assembly;
+
+(b) Interest earned on moneys in the fund;
+
+(c) Moneys received as repayment of principal and interest on loans made from the fund under ORS 285B.764 to 285B.775; and
+
+(d) Moneys or property of any kind received by the department for deposit in the fund from any source. [2021 c.676 §14]
+
+Note: See note under 285B.764.
 
 ## Provenance & change history
 

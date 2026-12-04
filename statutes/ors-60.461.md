@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 60.461 — Amendment or repeal by board of directors or shareholders. Chapte
 
 ## Full text
 
-60.461 Amendment or repeal by board of directors or shareholders.
+60.461 Amendment or repeal by board of directors or shareholders. (1) A corporation’s board of directors may amend or repeal the corporation’s bylaws unless:
 
-(1) A corporation’s board of directors may amend or repeal the corporation’s bylaws unless: (a) The articles of incorporation or this chapter reserve this power exclusively to the shareholders in whole or in part; or (b) The shareholders in amending or repealing a particular bylaw provide expressly that the board of directors may not amend or repeal that bylaw.
+(a) The articles of incorporation or this chapter reserve this power exclusively to the shareholders in whole or in part; or
 
-(2) A corporation’s shareholders may amend or repeal the corporation’s bylaws even though the bylaws may also be amended or repealed by its board of directors. [1987 c.52 §112] 
+(b) The shareholders in amending or repealing a particular bylaw provide expressly that the board of directors may not amend or repeal that bylaw.
+
+(2) A corporation’s shareholders may amend or repeal the corporation’s bylaws even though the bylaws may also be amended or repealed by its board of directors. [1987 c.52 §112]
 
 ## Provenance & change history
 

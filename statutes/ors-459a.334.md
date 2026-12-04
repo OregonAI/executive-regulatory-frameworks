@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,11 +49,11 @@ ORS 459A.334 — Fees; rules. Chapter 459A (Chapter 459A), 2025 Edition.
 
 ## Full text
 
-459A.334 Fees; rules.
+459A.334 Fees; rules. (1) The Environmental Quality Commission shall establish by rule an annual fee, which must be reasonably calculated to cover the costs to the Department of Environmental Quality of implementing, administering and enforcing ORS 459A.305 to 459A.355.
 
-(1) The Environmental Quality Commission shall establish by rule an annual fee, which must be reasonably calculated to cover the costs to the Department of Environmental Quality of implementing, administering and enforcing ORS 459A.305 to 459A.355.
+(2) The commission shall establish by rule a one-time plan review fee reasonably calculated to cover the costs to the department of reviewing the initial electronics producer responsibility program plan submitted to the department for approval under ORS 459A.321 by each electronics producer responsibility organization. The department may not approve an initial plan under ORS 459A.321 if the electronics producer responsibility organization has not paid the fee required by this subsection. [2023 c.259 §8]
 
-(2) The commission shall establish by rule a one-time plan review fee reasonably calculated to cover the costs to the department of reviewing the initial electronics producer responsibility program plan submitted to the department for approval under ORS 459A.321 by each electronics producer responsibility organization. The department may not approve an initial plan under ORS 459A.321 if the electronics producer responsibility organization has not paid the fee required by this subsection. [2023 c.259 §8] Note: See note under 459A.300. 
+Note: See note under 459A.300.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 79A.3330 — UCC 9-333. Priority of certain liens arising by operation of la
 
 ## Full text
 
-79A.3330 UCC 9-333. Priority of certain liens arising by operation of law.
+79A.3330 UCC 9-333. Priority of certain liens arising by operation of law. (1) As used in this section, “possessory lien” means an interest, other than a security interest or an agricultural lien:
 
-(1) As used in this section, “possessory lien” means an interest, other than a security interest or an agricultural lien: (a) Which secures payment or performance of an obligation for services or materials furnished with respect to goods by a person in the ordinary course of the person’s business; (b) Which is created by statute or rule of law in favor of the person; and (c) Whose effectiveness depends on the person’s possession of the goods.
+(a) Which secures payment or performance of an obligation for services or materials furnished with respect to goods by a person in the ordinary course of the person’s business;
 
-(2) A possessory lien on goods has priority over a security interest in the goods unless the lien is created by a statute that expressly provides otherwise. [Formerly 79.0333] 
+(b) Which is created by statute or rule of law in favor of the person; and
+
+(c) Whose effectiveness depends on the person’s possession of the goods.
+
+(2) A possessory lien on goods has priority over a security interest in the goods unless the lien is created by a statute that expressly provides otherwise. [Formerly 79.0333]
 
 ## Provenance & change history
 

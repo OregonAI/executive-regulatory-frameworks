@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 31.710 — Limitation on award for noneconomic damages in claim for wrongful
 
 ## Full text
 
-31.710 Limitation on award for noneconomic damages in claim for wrongful death.
-
-(1) Except for claims subject to ORS 30.260 to 30.300 and ORS chapter 656, in any civil action for the wrongful death of any one person including claims for loss of care, comfort, companionship and society and loss of consortium, the amount awarded for noneconomic damages, as defined in ORS 31.705, shall not exceed $500,000.
+31.710 Limitation on award for noneconomic damages in claim for wrongful death. (1) Except for claims subject to ORS 30.260 to 30.300 and ORS chapter 656, in any civil action for the wrongful death of any one person including claims for loss of care, comfort, companionship and society and loss of consortium, the amount awarded for noneconomic damages, as defined in ORS 31.705, shall not exceed $500,000.
 
 (2) This section does not apply to punitive damages.
 
-(3) The jury shall not be advised of the limitation set forth in this section. [Formerly 18.560; 2021 c.478 §1] 
+(3) The jury shall not be advised of the limitation set forth in this section. [Formerly 18.560; 2021 c.478 §1]
 
 ## Provenance & change history
 

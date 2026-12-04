@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,11 +49,15 @@ ORS 475A.425 — Authority to investigate, discipline permit holder. Chapter 475
 
 ## Full text
 
-475A.425 Authority to investigate, discipline permit holder.
+475A.425 Authority to investigate, discipline permit holder. (1) Notwithstanding the lapse, suspension or revocation of a permit issued under ORS 475A.483, the Oregon Health Authority may:
 
-(1) Notwithstanding the lapse, suspension or revocation of a permit issued under ORS 475A.483, the Oregon Health Authority may: (a) Proceed with any investigation of, or any action or disciplinary proceeding against, the person who held the permit; or (b) Revise or render void an order suspending or revoking the permit.
+(a) Proceed with any investigation of, or any action or disciplinary proceeding against, the person who held the permit; or
 
-(2) In cases involving the proposed denial of a permit issued under ORS 475A.483, the applicant may not withdraw the applicant’s application. [2021 c.1 §50] (Conduct of Licensees) 
+(b) Revise or render void an order suspending or revoking the permit.
+
+(2) In cases involving the proposed denial of a permit issued under ORS 475A.483, the applicant may not withdraw the applicant’s application. [2021 c.1 §50]
+
+(Conduct of Licensees)
 
 ## Provenance & change history
 

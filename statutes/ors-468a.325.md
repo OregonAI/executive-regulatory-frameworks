@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,21 @@ ORS 468A.325 — Priority of department work schedule. Chapter 468A (Chapter 468
 
 ## Full text
 
-468A.325 Priority of department work schedule.
+468A.325 Priority of department work schedule. (1) Nothing in ORS 468A.040, 468A.300 to 468A.320 or this section shall require the Environmental Quality Commission or Department of Environmental Quality to make less stringent any existing element of the state’s air pollution control program.
 
-(1) Nothing in ORS 468A.040, 468A.300 to 468A.320 or this section shall require the Environmental Quality Commission or Department of Environmental Quality to make less stringent any existing element of the state’s air pollution control program.
+(2) To the maximum extent possible under federal laws and regulations and within budgetary constraints, the department shall prioritize its permitting work schedule to address all of the following:
 
-(2) To the maximum extent possible under federal laws and regulations and within budgetary constraints, the department shall prioritize its permitting work schedule to address all of the following: (a) Sources required to have permits under the federal operating permit program; (b) Other sources over which the department has been granted authority for control of the emission of air contaminants that: (A) Are either within nonattainment areas or within attainment areas projected by the department to exceed air standards within five years, and which substantially contribute to or cause the nonattainment or projected nonattainment of air quality standards; or (B) May individually be causing exceedances of air quality standards; (c) Applications for construction or modification; and (d) Sources that request a federally enforceable permit from the department regardless of whether such a permit would be required under the federal operating permit program. Within budgetary constraints, the department shall cooperate with sources seeking a federally enforceable permit. [1991 c.752 §8] 
+(a) Sources required to have permits under the federal operating permit program;
+
+(b) Other sources over which the department has been granted authority for control of the emission of air contaminants that:
+
+(A) Are either within nonattainment areas or within attainment areas projected by the department to exceed air standards within five years, and which substantially contribute to or cause the nonattainment or projected nonattainment of air quality standards; or
+
+(B) May individually be causing exceedances of air quality standards;
+
+(c) Applications for construction or modification; and
+
+(d) Sources that request a federally enforceable permit from the department regardless of whether such a permit would be required under the federal operating permit program. Within budgetary constraints, the department shall cooperate with sources seeking a federally enforceable permit. [1991 c.752 §8]
 
 ## Provenance & change history
 

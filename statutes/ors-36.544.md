@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 36.544 — Submission to conciliation not waiver. Chapter 36 (Mediation and 
 
 ## Full text
 
-36.544 Submission to conciliation not waiver. By submitting to conciliation, no party shall be deemed to have waived any rights or remedies which that party would have had if conciliation had not been initiated, other than those set forth in any settlement agreement which results from the conciliation. [1991 c.405 §49] 
+36.544 Submission to conciliation not waiver. By submitting to conciliation, no party shall be deemed to have waived any rights or remedies which that party would have had if conciliation had not been initiated, other than those set forth in any settlement agreement which results from the conciliation. [1991 c.405 §49]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,21 +49,15 @@ ORS 659A.212 — Policy on cooperation with law enforcement officials; duty to r
 
 ## Full text
 
-659A.212 Policy on cooperation with law enforcement officials; duty to report person subject to warrant for arrest.
-
-(1) In order to protect the safety of the citizens of this state, it is the policy of this state that all public employers and their employees cooperate with law enforcement officials in the apprehension of persons subject to a felony or misdemeanor warrant for arrest.
+659A.212 Policy on cooperation with law enforcement officials; duty to report person subject to warrant for arrest. (1) In order to protect the safety of the citizens of this state, it is the policy of this state that all public employers and their employees cooperate with law enforcement officials in the apprehension of persons subject to a felony or misdemeanor warrant for arrest.
 
 (2) Notwithstanding any other law, when an employee reasonably believes that a person receiving services, benefits or assistance from the state or any agency or political subdivision in the state is subject to a felony or misdemeanor warrant for arrest issued by this state, any other state, the federal government, or any territory, commonwealth or governmental instrumentality of the United States, the employee shall promptly and without delay report to the employee’s immediate supervisor or a person designated by the agency by rule to receive such report.
 
 (3) The supervisor or person designated by the agency shall notify the Oregon State Police promptly and without delay of the information supplied by the employee.
 
-(4) The notification required by subsections
+(4) The notification required by subsections (2) and (3) of this section shall include disclosure of the name and address of the person, available information concerning the felony or misdemeanor warrant for arrest and other available identifying information.
 
-(2) and
-
-(3) of this section shall include disclosure of the name and address of the person, available information concerning the felony or misdemeanor warrant for arrest and other available identifying information.
-
-(5) Information disclosed under this section shall only be used by law enforcement officials to verify the existence of a felony or misdemeanor warrant for arrest of the person and to apprehend the person if a felony or misdemeanor warrant for arrest exists. [Formerly 659.525] 
+(5) Information disclosed under this section shall only be used by law enforcement officials to verify the existence of a felony or misdemeanor warrant for arrest of the person and to apprehend the person if a felony or misdemeanor warrant for arrest exists. [Formerly 659.525]
 
 ## Provenance & change history
 

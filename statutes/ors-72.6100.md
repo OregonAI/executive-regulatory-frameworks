@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 72.6100 — Anticipatory repudiation. Chapter 72 (Sales), 2025 Edition.
 
 (2) Resort to any remedy for breach as provided in ORS 72.7030 and 72.7110, even though the aggrieved party has notified the repudiating party that the aggrieved party would await the latter’s performance and has urged retraction; and
 
-(3) In either case suspend the performance of the aggrieved party or proceed in accordance with the provisions of ORS 72.7040 on the seller’s right to identify goods to the contract notwithstanding breach or to salvage unfinished goods. [1961 c.726 §72.6100] 
+(3) In either case suspend the performance of the aggrieved party or proceed in accordance with the provisions of ORS 72.7040 on the seller’s right to identify goods to the contract notwithstanding breach or to salvage unfinished goods. [1961 c.726 §72.6100]
 
 ## Provenance & change history
 

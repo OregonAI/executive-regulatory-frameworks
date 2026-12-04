@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 25.777 — Reimbursing issuing entities for costs incurred. Chapter 25 (Chil
 
 ## Full text
 
-25.777 Reimbursing issuing entities for costs incurred. The Department of Justice shall enter into agreements to reimburse issuing entities for their costs of compliance with ORS 25.750 to 25.783 to the extent that those costs are eligible for Federal Financial Participation under Title IV-D of the Social Security Act. [1993 c.365 §11; 1995 c.620 §8; 2001 c.323 §7] 
+25.777 Reimbursing issuing entities for costs incurred. The Department of Justice shall enter into agreements to reimburse issuing entities for their costs of compliance with ORS 25.750 to 25.783 to the extent that those costs are eligible for Federal Financial Participation under Title IV-D of the Social Security Act. [1993 c.365 §11; 1995 c.620 §8; 2001 c.323 §7]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,29 @@ ORS 431A.360 — Lead poisoning prevention clearinghouse for schools. Chapter 43
 
 ## Full text
 
-431A.360 Lead poisoning prevention clearinghouse for schools.
+431A.360 Lead poisoning prevention clearinghouse for schools. (1) The Oregon Health Authority shall develop and maintain a lead poisoning prevention clearinghouse on its website for public and private schools that provide instruction at levels kindergarten through grade 12 in order to provide these schools with information about:
 
-(1) The Oregon Health Authority shall develop and maintain a lead poisoning prevention clearinghouse on its website for public and private schools that provide instruction at levels kindergarten through grade 12 in order to provide these schools with information about: (a) The dangers to students posed by the exposure to lead; and (b) How to best protect students from the hazards posed by lead-based paint.
+(a) The dangers to students posed by the exposure to lead; and
 
-(2) In order to provide the information described in subsection
+(b) How to best protect students from the hazards posed by lead-based paint.
 
-(1) of this section, the clearinghouse must include: (a) Information about the adverse health effects from exposure to lead; (b) Information about the common sources of exposure to lead; (c) Tips regarding how to recognize hazards posed by lead-based paint; (d) Information about how to safely paint, or renovate, a school and thereby prevent exposure to lead; (e) A list of this state’s laws and rules relating to lead-based paint; (f) Tips about how to comply with this state’s laws and rules relating to lead-based paint; (g) Information about how to maintain a school and keep it safe from the dangers posed by lead-based paint; and (h) Resources and education materials concerning how to prevent students from being exposed to lead-based paint. [Formerly 431.926] 
+(2) In order to provide the information described in subsection (1) of this section, the clearinghouse must include:
+
+(a) Information about the adverse health effects from exposure to lead;
+
+(b) Information about the common sources of exposure to lead;
+
+(c) Tips regarding how to recognize hazards posed by lead-based paint;
+
+(d) Information about how to safely paint, or renovate, a school and thereby prevent exposure to lead;
+
+(e) A list of this state’s laws and rules relating to lead-based paint;
+
+(f) Tips about how to comply with this state’s laws and rules relating to lead-based paint;
+
+(g) Information about how to maintain a school and keep it safe from the dangers posed by lead-based paint; and
+
+(h) Resources and education materials concerning how to prevent students from being exposed to lead-based paint. [Formerly 431.926]
 
 ## Provenance & change history
 

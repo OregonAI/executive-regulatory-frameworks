@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.575 — Market-making corporations. Chapter 708A (Chapter 708A), 2025 E
 
 ## Full text
 
-708A.575 Market-making corporations. An institution shall carry on the institution’s books, at a value that does not exceed $1, any investments in a corporation or limited liability company that is engaged in the business of purchasing the institution’s stock for purposes of holding and making a market for the stock. [1997 c.631 §190; 2015 c.244 §68] 
+708A.575 Market-making corporations. An institution shall carry on the institution’s books, at a value that does not exceed $1, any investments in a corporation or limited liability company that is engaged in the business of purchasing the institution’s stock for purposes of holding and making a market for the stock. [1997 c.631 §190; 2015 c.244 §68]
 
 ## Provenance & change history
 

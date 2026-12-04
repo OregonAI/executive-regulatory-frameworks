@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 87.364 — Attachment of liens. Chapter 87 (Statutory Liens), 2025 Edition.
 
 ## Full text
 
-87.364 Attachment of liens.
+87.364 Attachment of liens. (1) The liens created by ORS 87.352 to 87.358 attach to the land, mine or improvement described in those sections on the day on which the lien claimant ceases to perform the labor or transport or furnish the materials or provisions for which the lien is claimed.
 
-(1) The liens created by ORS 87.352 to 87.358 attach to the land, mine or improvement described in those sections on the day on which the lien claimant ceases to perform the labor or transport or furnish the materials or provisions for which the lien is claimed.
-
-(2) The lien created by ORS 87.362, attaches to the land described in that section on the day of the first delivery of electricity for which the lien is claimed. [1975 c.648 §45] 
+(2) The lien created by ORS 87.362, attaches to the land described in that section on the day of the first delivery of electricity for which the lien is claimed. [1975 c.648 §45]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 131A.175 — Expedited hearing on affirmative defenses. Chapter 131A (Civil 
 
 ## Full text
 
-131A.175 Expedited hearing on affirmative defenses.
-
-(1) In any expedited hearing under ORS 131A.170 in which a petitioner seeks a determination at the hearing of any of the affirmative defenses provided for in ORS 131A.260, the court may consider evidence relating to those affirmative defenses and shall make a determination as to any of those defenses that may be asserted by the petitioner.
+131A.175 Expedited hearing on affirmative defenses. (1) In any expedited hearing under ORS 131A.170 in which a petitioner seeks a determination at the hearing of any of the affirmative defenses provided for in ORS 131A.260, the court may consider evidence relating to those affirmative defenses and shall make a determination as to any of those defenses that may be asserted by the petitioner.
 
 (2) If the court finds that the petitioner has proven an affirmative defense provided for in ORS 131A.260, the court shall order that custody of the seized property be returned to the petitioner, to the extent of the petitioner’s interest, pending a final determination as to the disposition of the property, unless the forfeiting agency can show that the return of the property will result in prejudice to the agency in seeking forfeiture of other claimants’ interest in the property.
 
-(3) If the court finds that the petitioner has failed to prove an affirmative defense provided for in ORS 131A.260, the court shall continue the matter for further proceedings as a forfeiture action under this chapter. [2009 c.78 §23] 
+(3) If the court finds that the petitioner has failed to prove an affirmative defense provided for in ORS 131A.260, the court shall continue the matter for further proceedings as a forfeiture action under this chapter. [2009 c.78 §23]
 
 ## Provenance & change history
 

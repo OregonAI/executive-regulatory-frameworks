@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 72.5140 — When documents deliverable on acceptance; when on payment. Chapt
 
 ## Full text
 
-72.5140 When documents deliverable on acceptance; when on payment. Unless otherwise agreed documents against which a draft is drawn are to be delivered to the drawee on acceptance of the draft if it is payable more than three days after presentment; otherwise, only on payment. [1961 c.726 §72.5140] 
+72.5140 When documents deliverable on acceptance; when on payment. Unless otherwise agreed documents against which a draft is drawn are to be delivered to the drawee on acceptance of the draft if it is payable more than three days after presentment; otherwise, only on payment. [1961 c.726 §72.5140]
 
 ## Provenance & change history
 

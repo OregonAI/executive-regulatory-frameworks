@@ -23,7 +23,7 @@ enacted: 1979
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 9.710 — Jurisdiction of circuit court over law practice of nonperforming l
 
 (1) The licensee failed to make arrangements for the orderly suspension or termination of the law practice of the licensee; or
 
-(2) A duly appointed personal representative or other person assisting with the suspension or termination of the law practice is unable to adequately protect the interests of the licensee’s clients. [1979 c.252 §3; 1985 c.512 §5; 1989 c.1052 §16; 2015 c.6 §2; 2023 c.72 §21; 2025 c.32 §50] 
+(2) A duly appointed personal representative or other person assisting with the suspension or termination of the law practice is unable to adequately protect the interests of the licensee’s clients. [1979 c.252 §3; 1985 c.512 §5; 1989 c.1052 §16; 2015 c.6 §2; 2023 c.72 §21; 2025 c.32 §50]
 
 ## Provenance & change history
 

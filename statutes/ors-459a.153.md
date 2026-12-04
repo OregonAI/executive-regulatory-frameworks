@@ -23,7 +23,7 @@ enacted: 2022
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,11 +56,47 @@ ORS 459A.153 — Definitions. Chapter 459A (Chapter 459A), 2025 Edition.
 
 (3) “Discarded mattress” means a mattress that has been used, and abandoned or discarded, in this state.
 
-(4) “Environmentally sound management” includes, but is not limited to, the following management practices, implemented in a manner that is designed to protect public health and safety and the environment: (a) Adequate record keeping; (b) Keeping detailed documentation of the methods used to: (A) Manage discarded mattresses; and (B) Track and document the fate of discarded mattresses from collection through final disposition within this state and outside this state; (c) Performance audits and inspections of recyclers, haulers and other parties as determined by a stewardship organization; (d) Compliance with worker health and safety requirements; and (e) Maintenance of adequate liability insurance for a stewardship organization and contractors working for the stewardship organization.
+(4) “Environmentally sound management” includes, but is not limited to, the following management practices, implemented in a manner that is designed to protect public health and safety and the environment:
+
+(a) Adequate record keeping;
+
+(b) Keeping detailed documentation of the methods used to:
+
+(A) Manage discarded mattresses; and
+
+(B) Track and document the fate of discarded mattresses from collection through final disposition within this state and outside this state;
+
+(c) Performance audits and inspections of recyclers, haulers and other parties as determined by a stewardship organization;
+
+(d) Compliance with worker health and safety requirements; and
+
+(e) Maintenance of adequate liability insurance for a stewardship organization and contractors working for the stewardship organization.
 
 (5) “Final disposition” means the point beyond which no further processing takes place and a discarded mattress and its components have been recycled, renovated or disposed of.
 
-(6) “Foundation” means a ticking-covered structure that is used to support a mattress or sleep surface and that may be constructed of frames, foam, box springs or other materials, used alone or in combination. (7)(a) “Mattress” means: (A) A resilient material or combination of materials that is enclosed by a ticking, is used alone or in combination with other products and is intended for or promoted for sleeping upon; or (B) A foundation. (b) “Mattress” does not mean: (A) An unattached mattress pad or unattached mattress topper, with or without resilient filling or ticking, that is intended to be used with or on top of a mattress; (B) A sleeping bag; (C) A pillow; (D) A car bed, crib mattress or bassinet mattress; (E) A carriage, basket, dressing table, stroller, playpen, infant carrier, lounge pad, crib bumper or other product manufactured for young children or the pad for a product described in this subparagraph; (F) A water bed, an air mattress or another product that contains liquid- or gas-filled ticking and that does not contain upholstery material between the ticking and the mattress core; or (G) A foldout sofa bed, futon, futon mattress or upholstered furniture.
+(6) “Foundation” means a ticking-covered structure that is used to support a mattress or sleep surface and that may be constructed of frames, foam, box springs or other materials, used alone or in combination.
+
+(7)(a) “Mattress” means:
+
+(A) A resilient material or combination of materials that is enclosed by a ticking, is used alone or in combination with other products and is intended for or promoted for sleeping upon; or
+
+(B) A foundation.
+
+(b) “Mattress” does not mean:
+
+(A) An unattached mattress pad or unattached mattress topper, with or without resilient filling or ticking, that is intended to be used with or on top of a mattress;
+
+(B) A sleeping bag;
+
+(C) A pillow;
+
+(D) A car bed, crib mattress or bassinet mattress;
+
+(E) A carriage, basket, dressing table, stroller, playpen, infant carrier, lounge pad, crib bumper or other product manufactured for young children or the pad for a product described in this subparagraph;
+
+(F) A water bed, an air mattress or another product that contains liquid- or gas-filled ticking and that does not contain upholstery material between the ticking and the mattress core; or
+
+(G) A foldout sofa bed, futon, futon mattress or upholstered furniture.
 
 (8) “Mattress core” means the principal support system that is present in a mattress and that may be constructed of materials such as springs, foam, air or water bladders or resilient filling.
 
@@ -76,7 +112,25 @@ ORS 459A.153 — Definitions. Chapter 459A (Chapter 459A), 2025 Edition.
 
 (14) “Premium service” means a service such as at-home pickup service, including curbside pickup service.
 
-(15) “Producer” means any person, irrespective of the selling technique used, including that of remote sale, that: (a) Manufactures a mattress that is sold, offered for sale or distributed in this state; (b) Is the owner of a trademark or brand under which a mattress is sold, offered for sale or distributed in this state, whether or not such trademark or brand is registered in this state; or (c) Imports a mattress into the United States that is sold or offered for sale in this state. (16)(a) “Program mattress” means a discarded mattress that a stewardship organization will provide environmentally sound management for under a mattress stewardship program. (b) “Program mattress” does not mean a mattress transported from outside this state to be discarded in this state. (17)(a) “Renovate” means to alter a discarded mattress for resale through replacing the ticking or filling, adding additional filling or replacing components of the discarded mattress with new or recycled materials. (b) “Renovate” does not mean: (A) Stripping a discarded mattress of the ticking or filling without adding new material; or (B) The sanitization or sterilization of a discarded mattress without other alteration to the discarded mattress.
+(15) “Producer” means any person, irrespective of the selling technique used, including that of remote sale, that:
+
+(a) Manufactures a mattress that is sold, offered for sale or distributed in this state;
+
+(b) Is the owner of a trademark or brand under which a mattress is sold, offered for sale or distributed in this state, whether or not such trademark or brand is registered in this state; or
+
+(c) Imports a mattress into the United States that is sold or offered for sale in this state.
+
+(16)(a) “Program mattress” means a discarded mattress that a stewardship organization will provide environmentally sound management for under a mattress stewardship program.
+
+(b) “Program mattress” does not mean a mattress transported from outside this state to be discarded in this state.
+
+(17)(a) “Renovate” means to alter a discarded mattress for resale through replacing the ticking or filling, adding additional filling or replacing components of the discarded mattress with new or recycled materials.
+
+(b) “Renovate” does not mean:
+
+(A) Stripping a discarded mattress of the ticking or filling without adding new material; or
+
+(B) The sanitization or sterilization of a discarded mattress without other alteration to the discarded mattress.
 
 (18) “Renovator” means a person that renovates discarded mattresses.
 
@@ -88,7 +142,13 @@ ORS 459A.153 — Definitions. Chapter 459A (Chapter 459A), 2025 Edition.
 
 (22) “Sterilization” means the mitigation of any deleterious substances or organisms, including pathogens that cause human disease, fungi and insects, from a mattress or filling material using a chemical or heat process.
 
-(23) “Stewardship organization” means a nonprofit organization designated by a producer or group of producers to implement a mattress stewardship program. (24)(a) “Ticking” means the outermost layer of fabric or related material of a mattress. (b) “Ticking” does not mean any layer of fabric or material quilted together with, or otherwise attached to, the outermost layer of fabric or material of a mattress. [2022 c.102 §2] Note: See note under 459A.150. 
+(23) “Stewardship organization” means a nonprofit organization designated by a producer or group of producers to implement a mattress stewardship program.
+
+(24)(a) “Ticking” means the outermost layer of fabric or related material of a mattress.
+
+(b) “Ticking” does not mean any layer of fabric or material quilted together with, or otherwise attached to, the outermost layer of fabric or material of a mattress. [2022 c.102 §2]
+
+Note: See note under 459A.150.
 
 ## Provenance & change history
 

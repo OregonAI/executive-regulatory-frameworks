@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,13 @@ ORS 286A.718 — Renewable Energy Fund; purposes; rules. Chapter 286A (Chapter 2
 
 ## Full text
 
-286A.718 Renewable Energy Fund; purposes; rules.
+286A.718 Renewable Energy Fund; purposes; rules. (1) The Renewable Energy Fund is established in the State Treasury, separate and distinct from the General Fund. Amounts in the fund may be invested as provided in ORS 293.701 to 293.857, and interest earned on the fund must be credited to the fund. Amounts credited to the fund are continuously appropriated to the State Department of Energy for the purpose described in ORS 286A.712 (2)(a) and for the purpose of paying bond-related costs. The department shall deposit in the fund:
 
-(1) The Renewable Energy Fund is established in the State Treasury, separate and distinct from the General Fund. Amounts in the fund may be invested as provided in ORS 293.701 to 293.857, and interest earned on the fund must be credited to the fund. Amounts credited to the fund are continuously appropriated to the State Department of Energy for the purpose described in ORS 286A.712 (2)(a) and for the purpose of paying bond-related costs. The department shall deposit in the fund: (a) The net proceeds of Article XI-D bonds transferred pursuant to ORS 286A.712 (4); (b) Amounts appropriated or otherwise provided by the Legislative Assembly for deposit in the fund; and (c) Gifts, grants or contributions received by the department for the purpose described in ORS 286A.712 (2)(a).
+(a) The net proceeds of Article XI-D bonds transferred pursuant to ORS 286A.712 (4);
+
+(b) Amounts appropriated or otherwise provided by the Legislative Assembly for deposit in the fund; and
+
+(c) Gifts, grants or contributions received by the department for the purpose described in ORS 286A.712 (2)(a).
 
 (2) The State Department of Energy may create separate accounts in the Renewable Energy Fund as appropriate for the management of moneys in the fund.
 
@@ -58,7 +62,7 @@ ORS 286A.718 — Renewable Energy Fund; purposes; rules. Chapter 286A (Chapter 2
 
 (4) If at any time the Oregon Department of Administrative Services or the State Department of Energy determines that there are moneys in the Renewable Energy Fund in excess of the amounts necessary for the purpose described in ORS 286A.712 (2)(a), the Oregon Department of Administrative Services or the State Department of Energy may transfer the excess amounts to the Article XI-D Bond Fund or to the Article XI-D Bond Administration Fund.
 
-(5) The State Department of Energy may adopt rules to carry out this section, including procedures for distributing and monitoring the use of moneys from the Renewable Energy Fund. [2009 c.893 §6] 
+(5) The State Department of Energy may adopt rules to carry out this section, including procedures for distributing and monitoring the use of moneys from the Renewable Energy Fund. [2009 c.893 §6]
 
 ## Provenance & change history
 

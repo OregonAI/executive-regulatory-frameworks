@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 308A.421 — Effect of designation or removal for property tax purposes. Cha
 
 ## Full text
 
-308A.421 Effect of designation or removal for property tax purposes. A determination by the State Fish and Wildlife Commission to designate land as eligible for wildlife habitat special assessment under ORS 308A.415 or to remove that designation under ORS 308A.418 shall for property tax purposes be effective as of the tax year beginning the July 1 immediately following the determination. [2003 c.539 §7b] 
+308A.421 Effect of designation or removal for property tax purposes. A determination by the State Fish and Wildlife Commission to designate land as eligible for wildlife habitat special assessment under ORS 308A.415 or to remove that designation under ORS 308A.418 shall for property tax purposes be effective as of the tax year beginning the July 1 immediately following the determination. [2003 c.539 §7b]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,15 @@ ORS 72A.5180 — Cover; substitute goods. Chapter 72A (Leases), 2025 Edition.
 
 ## Full text
 
-72A.5180 Cover; substitute goods.
+72A.5180 Cover; substitute goods. (1) After a default by a lessor under the lease contract of the type described in ORS 72A.5080, or, if agreed, after other default by the lessor, the lessee may cover by making any purchase or lease of or contract to purchase or lease goods in substitution for those due from the lessor.
 
-(1) After a default by a lessor under the lease contract of the type described in ORS 72A.5080, or, if agreed, after other default by the lessor, the lessee may cover by making any purchase or lease of or contract to purchase or lease goods in substitution for those due from the lessor.
+(2) Except as otherwise provided in ORS 72A.5030 with respect to damages liquidated in the lease agreement or otherwise determined pursuant to agreement of the parties under ORS 71.3020 and 72A.5030, if a lessee’s cover is by a lease agreement substantially similar to the original lease agreement and the new lease agreement is made in good faith and in a commercially reasonable manner, the lessee may recover from the lessor as damages:
 
-(2) Except as otherwise provided in ORS 72A.5030 with respect to damages liquidated in the lease agreement or otherwise determined pursuant to agreement of the parties under ORS 71.3020 and 72A.5030, if a lessee’s cover is by a lease agreement substantially similar to the original lease agreement and the new lease agreement is made in good faith and in a commercially reasonable manner, the lessee may recover from the lessor as damages: (a) The present value, as of the date of the commencement of the term of the new lease agreement, of the rent under the new lease agreement applicable to that period of the new lease term which is comparable to the then remaining term of the original lease agreement minus the present value as of the same date of the total rent for the then remaining lease term of the original lease agreement; and (b) Any incidental or consequential damages, less expenses saved in consequence of the lessor’s default.
+(a) The present value, as of the date of the commencement of the term of the new lease agreement, of the rent under the new lease agreement applicable to that period of the new lease term which is comparable to the then remaining term of the original lease agreement minus the present value as of the same date of the total rent for the then remaining lease term of the original lease agreement; and
 
-(3) If a lessee’s cover is by lease agreement that for any reason does not qualify for treatment under subsection
+(b) Any incidental or consequential damages, less expenses saved in consequence of the lessor’s default.
 
-(2) of this section, or is by purchase or otherwise, the lessee may recover from the lessor as if the lessee had elected not to cover and ORS 72A.5190 governs. [1989 c.676 §65; 1993 c.646 §13; 2009 c.181 §39] 
+(3) If a lessee’s cover is by lease agreement that for any reason does not qualify for treatment under subsection (2) of this section, or is by purchase or otherwise, the lessee may recover from the lessor as if the lessee had elected not to cover and ORS 72A.5190 governs. [1989 c.676 §65; 1993 c.646 §13; 2009 c.181 §39]
 
 ## Provenance & change history
 

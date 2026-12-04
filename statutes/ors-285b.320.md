@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 285B.320 — Purpose of ORS 285B.320 to 285B.371. Chapter 285B (Chapter 285B
 
 ## Full text
 
-285B.320 Purpose of ORS 285B.320 to 285B.371. It is the purpose of ORS 285B.320 to 285B.371 to authorize the exercise of powers granted by ORS 285B.320 to 285B.371 by this state in addition to and not in lieu of any other powers it may possess. [Formerly 285.310; 1999 c.509 §29; 2001 c.680 §2; 2007 c.804 §72] 
+285B.320 Purpose of ORS 285B.320 to 285B.371. It is the purpose of ORS 285B.320 to 285B.371 to authorize the exercise of powers granted by ORS 285B.320 to 285B.371 by this state in addition to and not in lieu of any other powers it may possess. [Formerly 285.310; 1999 c.509 §29; 2001 c.680 §2; 2007 c.804 §72]
 
 ## Provenance & change history
 

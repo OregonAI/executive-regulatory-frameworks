@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -55,7 +55,9 @@ ORS 25.165 — Application of support payments; rules. Chapter 25 (Child Support
 
 (2) Permit the division to develop criteria for when the division may override the debtor’s designation of the particular support debt to which the payment of child support or spousal support is applied; and
 
-(3) Provide the manner in which payments of child, medical or spousal support shall be applied to principal and interest that is due and owing on such obligations and arrears, irrespective of any contrary law. [2017 c.458 §2] Note: 25.165 was added to and made a part of ORS chapter 25 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(3) Provide the manner in which payments of child, medical or spousal support shall be applied to principal and interest that is due and owing on such obligations and arrears, irrespective of any contrary law. [2017 c.458 §2]
+
+Note: 25.165 was added to and made a part of ORS chapter 25 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

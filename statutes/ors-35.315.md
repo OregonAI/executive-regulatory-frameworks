@@ -23,7 +23,7 @@ enacted: 1971
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 35.315 — View of property by order of court. Chapter 35 (Eminent Domain; P
 
 ## Full text
 
-35.315 View of property by order of court. If motion is made by either party before the formation of the jury, the court shall order a view of the property in question. Upon the return of the jury, the evidence of the parties may be heard and the verdict of the jury given. [1971 c.741 §15; 2007 c.71 §11] 
+35.315 View of property by order of court. If motion is made by either party before the formation of the jury, the court shall order a view of the property in question. Upon the return of the jury, the evidence of the parties may be heard and the verdict of the jury given. [1971 c.741 §15; 2007 c.71 §11]
 
 ## Provenance & change history
 

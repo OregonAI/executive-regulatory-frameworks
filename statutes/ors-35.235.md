@@ -23,7 +23,7 @@ enacted: 1971
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,15 @@ ORS 35.235 — Agreement for compensation; status of resolution or ordinance of 
 
 ## Full text
 
-35.235 Agreement for compensation; status of resolution or ordinance of public condemner; status of action of private condemner; agreement effort not prerequisite.
-
-(1) Subject to ORS 758.015 and 836.050, whenever in the judgment of the condemner it is necessary to acquire property for a purpose for which the condemner is authorized by law to acquire property, the condemner shall, after first declaring by resolution or ordinance such necessity and the purpose for which it is required, attempt to agree with the owner with respect to the compensation to be paid therefor, and the damages, if any, for the taking thereof.
+35.235 Agreement for compensation; status of resolution or ordinance of public condemner; status of action of private condemner; agreement effort not prerequisite. (1) Subject to ORS 758.015 and 836.050, whenever in the judgment of the condemner it is necessary to acquire property for a purpose for which the condemner is authorized by law to acquire property, the condemner shall, after first declaring by resolution or ordinance such necessity and the purpose for which it is required, attempt to agree with the owner with respect to the compensation to be paid therefor, and the damages, if any, for the taking thereof.
 
 (2) The resolution or ordinance of a public condemner is presumptive evidence of the public necessity of the proposed use, that the property is necessary therefor and that the proposed use, improvement or project is planned or located in a manner which will be most compatible with the greatest public good and the least private injury.
 
 (3) The commencement of an action to condemn property by a private condemner creates a disputable presumption of the necessity of the proposed use, that the property is necessary therefor and that the proposed use, improvement or project is planned or located in a manner which will be most compatible with the greatest public good and the least private injury.
 
-(4) The question of the validity of the disputable presumptions created in subsection
+(4) The question of the validity of the disputable presumptions created in subsection (3) of this section, if raised, shall be determined by the court in a summary proceeding prior to trial.
 
-(3) of this section, if raised, shall be determined by the court in a summary proceeding prior to trial.
-
-(5) It is not a prerequisite to the exercise of the right of eminent domain by the condemner to attempt first to agree with an owner or to allege or prove any effort to agree with such owner as to reasonable value, when such owner is at the time concealed within the state or, after reasonable effort by condemner, cannot be found within the state. [1971 c.741 §6; 1973 c.579 §1] 
+(5) It is not a prerequisite to the exercise of the right of eminent domain by the condemner to attempt first to agree with an owner or to allege or prove any effort to agree with such owner as to reasonable value, when such owner is at the time concealed within the state or, after reasonable effort by condemner, cannot be found within the state. [1971 c.741 §6; 1973 c.579 §1]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 475A.265 — Duties of Oregon Health Authority with respect to issuing licen
 
 ## Full text
 
-475A.265 Duties of Oregon Health Authority with respect to issuing licenses.
-
-(1) The Oregon Health Authority shall approve or deny an application to be licensed under ORS 475A.210 to 475A.722. Upon receiving an application under ORS 475A.245, the authority may not unreasonably delay processing, approving or denying the application or, if the application is approved, issuing the license.
+475A.265 Duties of Oregon Health Authority with respect to issuing licenses. (1) The Oregon Health Authority shall approve or deny an application to be licensed under ORS 475A.210 to 475A.722. Upon receiving an application under ORS 475A.245, the authority may not unreasonably delay processing, approving or denying the application or, if the application is approved, issuing the license.
 
 (2) The licenses described in ORS 475A.210 to 475A.722 must be issued by the authority, subject to the provisions of ORS 475A.210 to 475A.722 and rules adopted under ORS 475A.210 to 475A.722.
 
-(3) The authority may not license a premises that does not have defined boundaries. A premises does not need to be enclosed by a wall, fence or other structure, but the authority may require a premises to be enclosed as a condition of issuing or renewing a license. The authority may not license a mobile premises. [2021 c.1 §18] 
+(3) The authority may not license a premises that does not have defined boundaries. A premises does not need to be enclosed by a wall, fence or other structure, but the authority may require a premises to be enclosed as a condition of issuing or renewing a license. The authority may not license a mobile premises. [2021 c.1 §18]
 
 ## Provenance & change history
 

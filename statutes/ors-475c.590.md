@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 475C.590 — Advisory committee on standards for testing potency of marijuan
 
 ## Full text
 
-475C.590 Advisory committee on standards for testing potency of marijuana and marijuana items.
+475C.590 Advisory committee on standards for testing potency of marijuana and marijuana items. (1) The Oregon Liquor and Cannabis Commission shall establish an advisory committee to advise the commission, the Oregon Health Authority and the State Department of Agriculture on establishing and maintaining standards for testing the potency of marijuana and marijuana items, as those terms are defined in ORS 475C.009. The members of the committee must include members who are:
 
-(1) The Oregon Liquor and Cannabis Commission shall establish an advisory committee to advise the commission, the Oregon Health Authority and the State Department of Agriculture on establishing and maintaining standards for testing the potency of marijuana and marijuana items, as those terms are defined in ORS 475C.009. The members of the committee must include members who are: (a) Representatives of the commission, the authority and the department; (b) Stakeholders in the marijuana industry; and (c) Individuals who have expertise in the potency testing of marijuana and marijuana items.
+(a) Representatives of the commission, the authority and the department;
 
-(2) The commission may adopt rules to carry out this section. [Formerly 475B.593] PACKAGING, LABELING AND CONCENTRATION OF CANNABIS AND CANNABIS PRODUCTS 
+(b) Stakeholders in the marijuana industry; and
+
+(c) Individuals who have expertise in the potency testing of marijuana and marijuana items.
+
+(2) The commission may adopt rules to carry out this section. [Formerly 475B.593]
 
 ## Provenance & change history
 

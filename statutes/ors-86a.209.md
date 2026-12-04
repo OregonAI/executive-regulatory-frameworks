@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -55,7 +55,7 @@ ORS 86A.209 — Interim license; findings required. Chapter 86A (Mortgage Lendin
 
 (2) Substantially meets the requirements of ORS 86A.206, 86A.212 and 86A.215 as of July 31, 2010; and
 
-(3) Has not committed an act prohibited under ORS 86A.236. [2009 c.863 §3a] 
+(3) Has not committed an act prohibited under ORS 86A.236. [2009 c.863 §3a]
 
 ## Provenance & change history
 

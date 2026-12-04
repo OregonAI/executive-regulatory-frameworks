@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 72A.5210 — Lessee’s right to specific performance or replevin. Chapter 7
 
 ## Full text
 
-72A.5210 Lessee’s right to specific performance or replevin.
-
-(1) A judgment requiring specific performance may be entered if the goods are unique or in other proper circumstances.
+72A.5210 Lessee’s right to specific performance or replevin. (1) A judgment requiring specific performance may be entered if the goods are unique or in other proper circumstances.
 
 (2) A judgment for specific performance may include any terms and conditions as to payment of the rent, damages or other relief that the court considers just.
 
-(3) A lessee has a right of replevin, detinue, sequestration, claim and delivery or the like for goods identified to the lease contract if after reasonable effort the lessee is unable to effect cover for those goods or the circumstances reasonably indicate that the effort will be unavailing. [1989 c.676 §68; 2003 c.576 §334] 
+(3) A lessee has a right of replevin, detinue, sequestration, claim and delivery or the like for goods identified to the lease contract if after reasonable effort the lessee is unable to effect cover for those goods or the circumstances reasonably indicate that the effort will be unavailing. [1989 c.676 §68; 2003 c.576 §334]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 8.665 — Prosecuting violations. Chapter 8 (Court Officers and District Att
 
 ## Full text
 
-8.665 Prosecuting violations. Upon the issuance of a citation by any person authorized to issue citations for violations, a district attorney shall prosecute the case if it appears that a violation has occurred. [1981 c.692 §10; 1999 c.1051 §117] 
+8.665 Prosecuting violations. Upon the issuance of a citation by any person authorized to issue citations for violations, a district attorney shall prosecute the case if it appears that a violation has occurred. [1981 c.692 §10; 1999 c.1051 §117]
 
 ## Provenance & change history
 

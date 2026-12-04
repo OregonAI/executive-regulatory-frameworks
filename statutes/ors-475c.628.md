@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,7 +53,7 @@ ORS 475C.628 — Authority of Oregon Liquor and Cannabis Commission to inspect. 
 
 ## Full text
 
-475C.628 Authority of Oregon Liquor and Cannabis Commission to inspect. To ensure compliance with ORS 475C.600 to 475C.648 and any rule adopted under ORS 475C.600 to 475C.648, the Oregon Liquor and Cannabis Commission may inspect the premises of a person that holds a license under ORS 475C.065, 475C.085, 475C.093 or 475C.097. [Formerly 475B.635] 
+475C.628 Authority of Oregon Liquor and Cannabis Commission to inspect. To ensure compliance with ORS 475C.600 to 475C.648 and any rule adopted under ORS 475C.600 to 475C.648, the Oregon Liquor and Cannabis Commission may inspect the premises of a person that holds a license under ORS 475C.065, 475C.085, 475C.093 or 475C.097. [Formerly 475B.635]
 
 ## Provenance & change history
 

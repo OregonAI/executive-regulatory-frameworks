@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 3.412 — Chief family court judge. Chapter 3 (Circuit Courts Generally), 20
 
 ## Full text
 
-3.412 Chief family court judge. If there is more than one judge assigned to a family court department for the judicial district, the presiding judge of the judicial district may designate one of the judges as the chief family court judge. [1993 c.165 §3] 
+3.412 Chief family court judge. If there is more than one judge assigned to a family court department for the judicial district, the presiding judge of the judicial district may designate one of the judges as the chief family court judge. [1993 c.165 §3]
 
 ## Provenance & change history
 

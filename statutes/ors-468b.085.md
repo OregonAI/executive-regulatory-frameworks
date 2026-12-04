@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 468B.085 — Depositing vehicles or manufactured structures into water prohi
 
 ## Full text
 
-468B.085 Depositing vehicles or manufactured structures into water prohibited. Subject to ORS 468B.083, a person, including a person in the possession or control of land, may not deposit, discard or place the chassis, body or shell of a motor vehicle as defined by ORS 801.360, a vehicle as defined by ORS 801.590, a manufactured structure as defined in ORS 446.561 or parts and accessories thereof, including tires, into the waters of the state for any purpose, or deposit, discard or place such materials in a location where the materials are likely to escape or be carried into the waters of the state by any means. [Formerly 449.109 and then 468.775; 2003 c.655 §77] 
+468B.085 Depositing vehicles or manufactured structures into water prohibited. Subject to ORS 468B.083, a person, including a person in the possession or control of land, may not deposit, discard or place the chassis, body or shell of a motor vehicle as defined by ORS 801.360, a vehicle as defined by ORS 801.590, a manufactured structure as defined in ORS 446.561 or parts and accessories thereof, including tires, into the waters of the state for any purpose, or deposit, discard or place such materials in a location where the materials are likely to escape or be carried into the waters of the state by any means. [Formerly 449.109 and then 468.775; 2003 c.655 §77]
 
 ## Provenance & change history
 

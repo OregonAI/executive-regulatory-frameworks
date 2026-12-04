@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,9 +51,7 @@ ORS 25.166 — Support payment due dates. Chapter 25 (Child Support Services), 2
 
 ## Full text
 
-25.166 Support payment due dates.
-
-(1) Any court order or administrative order issued or modified in a proceeding under ORS 25.501 to 25.556 or ORS chapter 107, 108, 109, 110, 419B or 419C that contains an order for the payment of child support or spousal support must specify an initial due date and year for the payment of support that is on the first day of a calendar month, with subsequent payments due on the first day of each subsequent month for which the support is payable.
+25.166 Support payment due dates. (1) Any court order or administrative order issued or modified in a proceeding under ORS 25.501 to 25.556 or ORS chapter 107, 108, 109, 110, 419B or 419C that contains an order for the payment of child support or spousal support must specify an initial due date and year for the payment of support that is on the first day of a calendar month, with subsequent payments due on the first day of each subsequent month for which the support is payable.
 
 (2) For purposes of support enforcement, any support payment that becomes due and payable on a day other than the first day of the month in which the payment is due shall be enforceable by income withholding as of the first day of that month.
 
@@ -61,11 +59,9 @@ ORS 25.166 — Support payment due dates. Chapter 25 (Child Support Services), 2
 
 (4) Support payments become delinquent only if not paid in full within one month of the payment due date. A monthly child support obligation that is to be paid in two or more installments does not become delinquent until the obligation is not paid in full by the due date for the first installment in the next month. This subsection does not apply to the accrual of interest under ORS 82.010.
 
-(5) Subsections
+(5) Subsections (2) and (3) of this section do not apply to the determination or issuance of support arrearage liens, installment arrearage liens, judgment liens, writs of garnishment or any other action or proceeding that affects property rights under ORS chapter 18. [2017 c.462 §1; 2019 c.13 §12; 2019 c.291 §5]
 
-(2) and
-
-(3) of this section do not apply to the determination or issuance of support arrearage liens, installment arrearage liens, judgment liens, writs of garnishment or any other action or proceeding that affects property rights under ORS chapter 18. [2017 c.462 §1; 2019 c.13 §12; 2019 c.291 §5] Note: 25.166 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 25 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+Note: 25.166 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 25 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

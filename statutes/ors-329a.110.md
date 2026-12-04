@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 329A.110 — Policy. Chapter 329A (Chapter 329A), 2025 Edition.
 
 ## Full text
 
-329A.110 Policy. The Legislative Assembly believes that a resource and referral system involving a statewide network of local resource and referral entities coordinated centrally is essential to long-range solutions to meet the child care needs of communities in this state. Services may be both public and private ventures designed to meet the needs of diverse communities. [Formerly 657A.110; 2017 c.187 §3] 
+329A.110 Policy. The Legislative Assembly believes that a resource and referral system involving a statewide network of local resource and referral entities coordinated centrally is essential to long-range solutions to meet the child care needs of communities in this state. Services may be both public and private ventures designed to meet the needs of diverse communities. [Formerly 657A.110; 2017 c.187 §3]
 
 ## Provenance & change history
 

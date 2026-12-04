@@ -23,7 +23,7 @@ enacted: 1965
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 10.810 — Definition. Chapter 10 (Juries), 2025 Edition.
 
 ## Full text
 
-10.810 Definition. A jury of inquest is a body of six persons, legally qualified to serve as jurors, summoned from the inhabitants of a particular district before the district attorney, sheriff or other ministerial officer, to inquire of particular facts. [Formerly 146.010; 1965 c.221 §9] 
+10.810 Definition. A jury of inquest is a body of six persons, legally qualified to serve as jurors, summoned from the inhabitants of a particular district before the district attorney, sheriff or other ministerial officer, to inquire of particular facts. [Formerly 146.010; 1965 c.221 §9]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,25 @@ ORS 67.160 — Actions by partnership and partners. Chapter 67 (Partnerships; Li
 
 ## Full text
 
-67.160 Actions by partnership and partners.
-
-(1) A partner is liable to a partnership and the other partners for a breach of the partnership agreement or for a violation of a duty to the partnership or the other partners under this chapter.
+67.160 Actions by partnership and partners. (1) A partner is liable to a partnership and the other partners for a breach of the partnership agreement or for a violation of a duty to the partnership or the other partners under this chapter.
 
 (2) A partnership may maintain an action against a partner for a breach of the partnership agreement or for the violation of a duty to the partnership.
 
-(3) A partner may maintain an action against the partnership or another partner for legal or equitable relief, with or without an accounting as to partnership business, to: (a) Enforce the partner’s rights under the partnership agreement; (b) Enforce the partner’s rights under this chapter, including: (A) The partner’s rights under ORS 67.140, 67.150 or 67.155; (B) The partner’s right on dissociation to have the partner’s interest in the partnership purchased pursuant to ORS 67.250 or enforce any other right under ORS 67.220 to 67.265; or (C) The partner’s right to compel a dissolution and winding up of the partnership business under ORS 67.290 or enforce any other right under ORS 67.290 to 67.315; or (c) Enforce the rights and otherwise protect the interests of the partner, including rights and interests arising independently of the partnership relationship.
+(3) A partner may maintain an action against the partnership or another partner for legal or equitable relief, with or without an accounting as to partnership business, to:
 
-(4) The accrual of and any time limitation on a right of action for a remedy under this section is governed by other law. A right to an accounting upon a dissolution and winding up does not revive a claim barred by law. [1997 c.775 §21] 
+(a) Enforce the partner’s rights under the partnership agreement;
+
+(b) Enforce the partner’s rights under this chapter, including:
+
+(A) The partner’s rights under ORS 67.140, 67.150 or 67.155;
+
+(B) The partner’s right on dissociation to have the partner’s interest in the partnership purchased pursuant to ORS 67.250 or enforce any other right under ORS 67.220 to 67.265; or
+
+(C) The partner’s right to compel a dissolution and winding up of the partnership business under ORS 67.290 or enforce any other right under ORS 67.290 to 67.315; or
+
+(c) Enforce the rights and otherwise protect the interests of the partner, including rights and interests arising independently of the partnership relationship.
+
+(4) The accrual of and any time limitation on a right of action for a remedy under this section is governed by other law. A right to an accounting upon a dissolution and winding up does not revive a claim barred by law. [1997 c.775 §21]
 
 ## Provenance & change history
 

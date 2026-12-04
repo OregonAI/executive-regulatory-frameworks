@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 646A.042 — Remedies and obligations supplementary to existing remedies. Ch
 
 ## Full text
 
-646A.042 Remedies and obligations supplementary to existing remedies. The remedies and obligations provided in ORS 646A.030 to 646A.042 are in addition to any other remedies and obligations, civil or criminal, existing at common law or under the laws of this state. [Formerly 646.691] (Manufactured Dwellings) 
+646A.042 Remedies and obligations supplementary to existing remedies. The remedies and obligations provided in ORS 646A.030 to 646A.042 are in addition to any other remedies and obligations, civil or criminal, existing at common law or under the laws of this state. [Formerly 646.691]
+
+(Manufactured Dwellings)
 
 ## Provenance & change history
 

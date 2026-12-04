@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 40.175 — Rule 405. Methods of proving character. Chapter 40 (Evidence Code
 
 ## Full text
 
-40.175 Rule 405. Methods of proving character.
+40.175 Rule 405. Methods of proving character. (1) In all cases in which evidence of character or a trait of character of a person is admissible, proof may be made by testimony as to reputation or by testimony in the form of an opinion. On cross-examination, inquiry is allowable into relevant specific instances of conduct.
 
-(1) In all cases in which evidence of character or a trait of character of a person is admissible, proof may be made by testimony as to reputation or by testimony in the form of an opinion. On cross-examination, inquiry is allowable into relevant specific instances of conduct. (2)(a) In cases in which character or a trait of character of a person is admissible under ORS 40.170 (1), proof may also be made of specific instances of the conduct of the person. (b) When evidence is admissible under ORS 40.170
+(2)(a) In cases in which character or a trait of character of a person is admissible under ORS 40.170 (1), proof may also be made of specific instances of the conduct of the person.
 
-(3) or (4), proof may be made of specific instances of the conduct of the person. [1981 c.892 §25; 1997 c.313 §34] 
+(b) When evidence is admissible under ORS 40.170 (3) or (4), proof may be made of specific instances of the conduct of the person. [1981 c.892 §25; 1997 c.313 §34]
 
 ## Provenance & change history
 

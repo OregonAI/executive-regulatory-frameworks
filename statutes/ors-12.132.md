@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 12.132 — Action arising out of real estate appraisal activity or appraisal
 
 ## Full text
 
-12.132 Action arising out of real estate appraisal activity or appraisal review.
+12.132 Action arising out of real estate appraisal activity or appraisal review. (1) Except as provided in subsection (2) of this section, an action arising out of real estate appraisal activity, as defined in ORS 674.010, or appraisal review, as defined in ORS 674.200, must be commenced before the earlier of:
 
-(1) Except as provided in subsection
+(a) Two years after the date on which the person commencing the action knew or should have known the facts on which the action is based; or
 
-(2) of this section, an action arising out of real estate appraisal activity, as defined in ORS 674.010, or appraisal review, as defined in ORS 674.200, must be commenced before the earlier of: (a) Two years after the date on which the person commencing the action knew or should have known the facts on which the action is based; or (b) Five years after the date on which the real estate appraisal activity or appraisal review on which the action is based was completed or should have been completed.
+(b) Five years after the date on which the real estate appraisal activity or appraisal review on which the action is based was completed or should have been completed.
 
-(2) Subsection (1)(b) of this section does not apply to an action arising out of real estate appraisal activity or appraisal review based on fraud or misrepresentation. [2017 c.143 §1; 2019 c.114 §2] Note: 12.132 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 12 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(2) Subsection (1)(b) of this section does not apply to an action arising out of real estate appraisal activity or appraisal review based on fraud or misrepresentation. [2017 c.143 §1; 2019 c.114 §2]
+
+Note: 12.132 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 12 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

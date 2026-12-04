@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 91.122 — Occupancy of dwelling unit by employee of resident of dwelling un
 
 ## Full text
 
-91.122 Occupancy of dwelling unit by employee of resident of dwelling unit.
-
-(1) As used in this section, “dwelling unit” has the meaning given that term in ORS 90.100.
+91.122 Occupancy of dwelling unit by employee of resident of dwelling unit. (1) As used in this section, “dwelling unit” has the meaning given that term in ORS 90.100.
 
 (2) An employee of a resident of a dwelling unit whose occupancy is conditional upon employment in and about the premises, and members of the employee’s household, may only be evicted pursuant to ORS 105.100 to 105.168 after at least 24 hours’ written notice of the termination of employment or a notice period set forth in a written employment contract, whichever is longer.
 
-(3) This section does not create the relationship of landlord and tenant between the resident and the employee or members of the employee’s household. [Formerly 105.117] 
+(3) This section does not create the relationship of landlord and tenant between the resident and the employee or members of the employee’s household. [Formerly 105.117]
 
 ## Provenance & change history
 

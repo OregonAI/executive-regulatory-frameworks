@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,9 @@ ORS 18.245 — Jurisdictional requirements. Chapter 18 (Judgments), 2025 Edition
 
 (2) The judgment document for the judgment must comply with the requirements of ORS 18.038 (4).
 
-(3) The court administrator for the circuit court rendering the judgment must note in the register of the court that the judgment document has been filed, as required by ORS 18.058 (1). [2005 c.568 §2] Note: See first note under 18.005. 
+(3) The court administrator for the circuit court rendering the judgment must note in the register of the court that the judgment document has been filed, as required by ORS 18.058 (1). [2005 c.568 §2]
+
+Note: See first note under 18.005.
 
 ## Provenance & change history
 

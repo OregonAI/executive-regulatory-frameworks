@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 28.215 — Form of certification order; submission of record. Chapter 28 (De
 
 ## Full text
 
-28.215 Form of certification order; submission of record. The certification order shall be prepared by the certifying court, signed by the judge presiding at the hearing, and forwarded to the Supreme Court by the clerk of the certifying court under its official seal. The Supreme Court may require the original or copies of all or of any portion of the record before the certifying court to be filed with the certification order, if, in the opinion of the Supreme Court, the record or portion thereof may be necessary in answering the questions. [1983 c.103 §4] Note: See note under 28.200. 
+28.215 Form of certification order; submission of record. The certification order shall be prepared by the certifying court, signed by the judge presiding at the hearing, and forwarded to the Supreme Court by the clerk of the certifying court under its official seal. The Supreme Court may require the original or copies of all or of any portion of the record before the certifying court to be filed with the certification order, if, in the opinion of the Supreme Court, the record or portion thereof may be necessary in answering the questions. [1983 c.103 §4]
+
+Note: See note under 28.200.
 
 ## Provenance & change history
 

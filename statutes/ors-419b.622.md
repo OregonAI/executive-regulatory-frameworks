@@ -23,7 +23,7 @@ enacted: 2020
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,15 @@ ORS 419B.622 — Domicile. Chapter 419B (Chapter 419B), 2025 Edition.
 
 (1) A person’s domicile is the place the person regards as home, where the person intends to remain or to which, if absent, the person intends to return.
 
-(2) An Indian child’s domicile is, in order of priority, the domicile of: (a) The Indian child’s parents or, if the Indian child’s parents do not have the same domicile, the Indian child’s parent who has physical custody of the Indian child; (b) The Indian child’s Indian custodian; or (c) The Indian child’s guardian. [2020 s.s.1 c.14 §6] Note: See note under 419B.600. 
+(2) An Indian child’s domicile is, in order of priority, the domicile of:
+
+(a) The Indian child’s parents or, if the Indian child’s parents do not have the same domicile, the Indian child’s parent who has physical custody of the Indian child;
+
+(b) The Indian child’s Indian custodian; or
+
+(c) The Indian child’s guardian. [2020 s.s.1 c.14 §6]
+
+Note: See note under 419B.600.
 
 ## Provenance & change history
 

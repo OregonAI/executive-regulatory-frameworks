@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -70,7 +70,7 @@ ORS 468A.467 — Prohibition on burning certain materials in solid fuel burning 
 
 (10) Paper or paper products, except for paper used to kindle a fire; or
 
-(11) Any other materials described in rules adopted by the commission. [2009 c.387 §6] 
+(11) Any other materials described in rules adopted by the commission. [2009 c.387 §6]
 
 ## Provenance & change history
 

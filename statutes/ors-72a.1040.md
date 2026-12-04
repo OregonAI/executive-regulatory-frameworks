@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,17 @@ ORS 72A.1040 — Leases subject to other statutes. Chapter 72A (Leases), 2025 Ed
 
 ## Full text
 
-72A.1040 Leases subject to other statutes.
+72A.1040 Leases subject to other statutes. (1) A lease, although subject to this chapter, is also subject to any applicable:
 
-(1) A lease, although subject to this chapter, is also subject to any applicable: (a) Certificate of title statute of this state; (b) Certificate of title statute of another jurisdiction as described in ORS 72A.1050; or (c) Consumer protection statute of this state, or final consumer protection decision of a court of this state existing on November 4, 1993.
+(a) Certificate of title statute of this state;
 
-(2) In case of conflict between this chapter, other than ORS 72A.1050, 72A.3040 and 72A.3050, and a statute or decision referred to in subsection
+(b) Certificate of title statute of another jurisdiction as described in ORS 72A.1050; or
 
-(1) of this section, the statute or decision controls.
+(c) Consumer protection statute of this state, or final consumer protection decision of a court of this state existing on November 4, 1993.
 
-(3) Failure to comply with an applicable law has only the effect specified therein. [1989 c.676 §4; 1993 c.646 §2] 
+(2) In case of conflict between this chapter, other than ORS 72A.1050, 72A.3040 and 72A.3050, and a statute or decision referred to in subsection (1) of this section, the statute or decision controls.
+
+(3) Failure to comply with an applicable law has only the effect specified therein. [1989 c.676 §4; 1993 c.646 §2]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.935 — Prohibition on local laws that make farm practice a nuisance or t
 
 ## Full text
 
-30.935 Prohibition on local laws that make farm practice a nuisance or trespass. Any local government or special district ordinance or regulation now in effect or subsequently adopted that makes a farm practice a nuisance or trespass or provides for its abatement as a nuisance or trespass is invalid with respect to that farm practice for which no action or claim is allowed under ORS 30.936 or 30.937. [1981 c.716 §2; 1985 c.565 §4; 1993 c.792 §37] 
+30.935 Prohibition on local laws that make farm practice a nuisance or trespass. Any local government or special district ordinance or regulation now in effect or subsequently adopted that makes a farm practice a nuisance or trespass or provides for its abatement as a nuisance or trespass is invalid with respect to that farm practice for which no action or claim is allowed under ORS 30.936 or 30.937. [1981 c.716 §2; 1985 c.565 §4; 1993 c.792 §37]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,15 @@ ORS 33.135 — Limitations of actions. Chapter 33 (Special Proceedings and Proce
 
 ## Full text
 
-33.135 Limitations of actions.
-
-(1) Except as provided in subsection
-
-(5) of this section, proceedings under ORS 33.055 to impose remedial sanctions for contempt and under ORS 33.065 to impose punitive sanctions for contempt shall be commenced within two years of the act or omission constituting the contempt.
+33.135 Limitations of actions. (1) Except as provided in subsection (5) of this section, proceedings under ORS 33.055 to impose remedial sanctions for contempt and under ORS 33.065 to impose punitive sanctions for contempt shall be commenced within two years of the act or omission constituting the contempt.
 
 (2) For the purposes of this section, a proceeding to impose remedial sanctions shall be deemed commenced as to each defendant when the motion provided for in ORS 33.055 is filed.
 
 (3) Proceedings to impose punitive sanctions are subject to ORS 131.135, 131.145 and 131.155.
 
-(4) The time limitations imposed by subsection
+(4) The time limitations imposed by subsection (1) of this section shall not act to bar proceedings to impose sanctions for an act or omission that constitutes a continuing contempt at the time contempt proceedings are commenced. The willful failure of an obligor, as that term is defined in ORS 110.503, to pay a support obligation after that obligation becomes a judgment is a contempt without regard to when the obligation became a judgment.
 
-(1) of this section shall not act to bar proceedings to impose sanctions for an act or omission that constitutes a continuing contempt at the time contempt proceedings are commenced. The willful failure of an obligor, as that term is defined in ORS 110.503, to pay a support obligation after that obligation becomes a judgment is a contempt without regard to when the obligation became a judgment.
-
-(5) Proceedings to impose remedial or punitive sanctions for failure to pay a support obligation by an obligor, as defined in ORS 110.503, shall be commenced within 10 years of the act or omission constituting contempt. [1991 c.724 §12; 2005 c.560 §15; 2015 c.298 §88] 
+(5) Proceedings to impose remedial or punitive sanctions for failure to pay a support obligation by an obligor, as defined in ORS 110.503, shall be commenced within 10 years of the act or omission constituting contempt. [1991 c.724 §12; 2005 c.560 §15; 2015 c.298 §88]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 53.205 — Injured person must appear or be subpoenaed. Chapter 53 (Criminal
 
 ## Full text
 
-53.205 Injured person must appear or be subpoenaed. No judgment of conviction or acquittal can be given in a criminal action in a justice court unless the person injured appears or is subpoenaed to attend the trial as a witness. [Formerly 156.120] 
+53.205 Injured person must appear or be subpoenaed. No judgment of conviction or acquittal can be given in a criminal action in a justice court unless the person injured appears or is subpoenaed to attend the trial as a witness. [Formerly 156.120]
 
 ## Provenance & change history
 

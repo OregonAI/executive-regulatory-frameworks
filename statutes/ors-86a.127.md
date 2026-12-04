@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 86A.127 — Investigations; publicity with respect to violations; cease and 
 
 (3) May publish information concerning any violation under this section or ORS 86A.130, 86A.990 or 86A.992 or any rule or order of the director after an action taken under this section or ORS 86A.130, 86A.990 or 86A.992; and
 
-(4) If the director has reasonable cause to believe that any person has been engaged, is engaging or is about to engage in any violation of any provision of ORS 86A.095 to 86A.198, may issue an order, subject to ORS 86A.139, directed to the person, and to any other person directly or indirectly controlling the person, to cease and desist from the violation or threatened violation. [Formerly 59.885] 
+(4) If the director has reasonable cause to believe that any person has been engaged, is engaging or is about to engage in any violation of any provision of ORS 86A.095 to 86A.198, may issue an order, subject to ORS 86A.139, directed to the person, and to any other person directly or indirectly controlling the person, to cease and desist from the violation or threatened violation. [Formerly 59.885]
 
 ## Provenance & change history
 

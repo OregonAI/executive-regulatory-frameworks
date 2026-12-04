@@ -23,7 +23,7 @@ enacted: 1953
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 8.850 — Offices, supplies and stenographic assistance for district attorne
 
 ## Full text
 
-8.850 Offices, supplies and stenographic assistance for district attorneys and deputies. Each county shall provide the district attorney and any deputies for such county with such office space, facilities, supplies and stenographic assistance as is necessary to perform efficiently the duties of such office. [1953 c.652 §3] 
+8.850 Offices, supplies and stenographic assistance for district attorneys and deputies. Each county shall provide the district attorney and any deputies for such county with such office space, facilities, supplies and stenographic assistance as is necessary to perform efficiently the duties of such office. [1953 c.652 §3]
 
 ## Provenance & change history
 

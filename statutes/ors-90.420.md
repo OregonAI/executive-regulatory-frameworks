@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 90.420 — Enforceability of landlord liens; distraint for rent abolished. C
 
 ## Full text
 
-90.420 Enforceability of landlord liens; distraint for rent abolished.
+90.420 Enforceability of landlord liens; distraint for rent abolished. (1) A lien or security interest on behalf of the landlord in the tenant’s household goods is not enforceable unless perfected before October 5, 1973.
 
-(1) A lien or security interest on behalf of the landlord in the tenant’s household goods is not enforceable unless perfected before October 5, 1973.
-
-(2) Distraint for rent is abolished. [Formerly 91.835] 
+(2) Distraint for rent is abolished. [Formerly 91.835]
 
 ## Provenance & change history
 

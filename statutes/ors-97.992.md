@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 97.992 — Penalties for ORS 97.937. Chapter 97 (Rights and Duties Relating 
 
 ## Full text
 
-97.992 Penalties for ORS 97.937. Violation of any of the provisions of ORS 97.937 is a Class A misdemeanor. [Formerly 128.990; 2011 c.597 §157] 
+97.992 Penalties for ORS 97.937. Violation of any of the provisions of ORS 97.937 is a Class A misdemeanor. [Formerly 128.990; 2011 c.597 §157]
 
 ## Provenance & change history
 

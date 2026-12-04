@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -84,7 +84,9 @@ ORS 285C.060 — Duties of Oregon Business Development Department; rules. Chapte
 
 (5) Take action necessary to ensure that zones designated by sponsors comply with statutory requirements.
 
-(6) Assist in implementing first-source hiring agreements by publicly funded job training providers with authorized business firms and in ensuring compliance with business firm eligibility requirements and with provisions addressing the avoidance of job losses outside of enterprise zones. [Formerly 285B.668; 2015 c.648 §2] (Designation of Enterprise Zone) 
+(6) Assist in implementing first-source hiring agreements by publicly funded job training providers with authorized business firms and in ensuring compliance with business firm eligibility requirements and with provisions addressing the avoidance of job losses outside of enterprise zones. [Formerly 285B.668; 2015 c.648 §2]
+
+(Designation of Enterprise Zone)
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -59,7 +59,7 @@ ORS 659A.040 — Discrimination against worker applying for or inquiring about w
 
 (2) Invoked or utilized the procedures provided for in ORS chapter 656; or
 
-(3) Given testimony under the provisions of ORS chapter 656. [2001 c.621 §32; 2022 c.6 §4] 
+(3) Given testimony under the provisions of ORS chapter 656. [2001 c.621 §32; 2022 c.6 §4]
 
 ## Provenance & change history
 

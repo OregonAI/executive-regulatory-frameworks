@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,7 +53,7 @@ ORS 98.992 — Penalty for failure to report, pay or deliver property under ORS 
 
 ## Full text
 
-98.992 Penalty for failure to report, pay or deliver property under ORS 98.302 to 98.436. A person who willfully fails to render any report, to pay or deliver property or to perform other duties required by ORS 98.302 to 98.436 and 98.992 may be required to forfeit and pay to the State Treasurer to be deposited in the Unclaimed Property and Estates Fund, an amount determined by the State Treasurer pursuant to ORS 183.745 of not more than $1,000 for individuals and $50,000 for corporations. This penalty shall be assessed only after at least one reporting cycle, and only after the State Treasurer has provided the person with written instructions, including copies of applicable laws and policies. The State Treasurer may waive any penalty due under this section with appropriate justification. [1993 c.694 §25; 2019 c.678 §30; 2021 c.424 §13] 
+98.992 Penalty for failure to report, pay or deliver property under ORS 98.302 to 98.436. A person who willfully fails to render any report, to pay or deliver property or to perform other duties required by ORS 98.302 to 98.436 and 98.992 may be required to forfeit and pay to the State Treasurer to be deposited in the Unclaimed Property and Estates Fund, an amount determined by the State Treasurer pursuant to ORS 183.745 of not more than $1,000 for individuals and $50,000 for corporations. This penalty shall be assessed only after at least one reporting cycle, and only after the State Treasurer has provided the person with written instructions, including copies of applicable laws and policies. The State Treasurer may waive any penalty due under this section with appropriate justification. [1993 c.694 §25; 2019 c.678 §30; 2021 c.424 §13]
 
 ## Provenance & change history
 

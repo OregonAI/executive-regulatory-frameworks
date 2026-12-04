@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,21 @@ ORS 475A.435 — Restrictions on delivery or receipt; waiver by authority. Chapt
 
 ## Full text
 
-475A.435 Restrictions on delivery or receipt; waiver by authority.
+475A.435 Restrictions on delivery or receipt; waiver by authority. (1) A psilocybin product manufacturer that holds a license under ORS 475A.290:
 
-(1) A psilocybin product manufacturer that holds a license under ORS 475A.290: (a) May deliver psilocybin products only to or on a premises for which a license has been issued under ORS 475A.290 or 475A.305; and (b) May receive psilocybin products only from a psilocybin product manufacturer that holds a license under ORS 475A.290.
+(a) May deliver psilocybin products only to or on a premises for which a license has been issued under ORS 475A.290 or 475A.305; and
 
-(2) A psilocybin service center operator that holds a license under ORS 475A.305: (a) May deliver psilocybin products only to or on a premises for which a license has been issued under ORS 475A.305; and (b) May receive psilocybin products only from a psilocybin product manufacturer that holds a license under ORS 475A.290 or a psilocybin service center operator that holds a license under ORS 475A.305.
+(b) May receive psilocybin products only from a psilocybin product manufacturer that holds a license under ORS 475A.290.
+
+(2) A psilocybin service center operator that holds a license under ORS 475A.305:
+
+(a) May deliver psilocybin products only to or on a premises for which a license has been issued under ORS 475A.305; and
+
+(b) May receive psilocybin products only from a psilocybin product manufacturer that holds a license under ORS 475A.290 or a psilocybin service center operator that holds a license under ORS 475A.305.
 
 (3) The sale of psilocybin products to a client by a psilocybin service center operator that holds a license issued under ORS 475A.305 must be restricted to the premises for which the license has been issued.
 
-(4) The Oregon Health Authority may by order waive the requirements of subsections
-
-(1) and
-
-(2) of this section to ensure compliance with ORS 475A.210 to 475A.722 or a rule adopted under ORS 475A.210 to 475A.722. An order issued under this subsection does not constitute a waiver of any other requirement of ORS 475A.210 to 475A.722 or any other rule adopted under ORS 475A.210 to 475A.722. [2021 c.1 §53] 
+(4) The Oregon Health Authority may by order waive the requirements of subsections (1) and (2) of this section to ensure compliance with ORS 475A.210 to 475A.722 or a rule adopted under ORS 475A.210 to 475A.722. An order issued under this subsection does not constitute a waiver of any other requirement of ORS 475A.210 to 475A.722 or any other rule adopted under ORS 475A.210 to 475A.722. [2021 c.1 §53]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 659A.321 — Seniority systems and benefit plans not unlawful employment pra
 
 ## Full text
 
-659A.321 Seniority systems and benefit plans not unlawful employment practices. It is not an unlawful employment practice for an employer, employment agency or labor organization to observe the terms of a bona fide seniority system or any bona fide employee benefit plan such as a retirement, pension or insurance plan, which is not a subterfuge to evade the purposes of this chapter. However, except as otherwise provided by law, no such employee benefit plan shall excuse the failure to hire any individual and no such seniority system or employee benefit plan shall require the involuntary retirement of any individual 18 years of age or older because of the age of such individual. [Formerly 659.028] 
+659A.321 Seniority systems and benefit plans not unlawful employment practices. It is not an unlawful employment practice for an employer, employment agency or labor organization to observe the terms of a bona fide seniority system or any bona fide employee benefit plan such as a retirement, pension or insurance plan, which is not a subterfuge to evade the purposes of this chapter. However, except as otherwise provided by law, no such employee benefit plan shall excuse the failure to hire any individual and no such seniority system or employee benefit plan shall require the involuntary retirement of any individual 18 years of age or older because of the age of such individual. [Formerly 659.028]
 
 ## Provenance & change history
 

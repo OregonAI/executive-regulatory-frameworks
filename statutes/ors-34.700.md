@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 34.700 — Judgment; liability for obedience to judgment; payment of attorne
 
 ## Full text
 
-34.700 Judgment; liability for obedience to judgment; payment of attorney fees.
+34.700 Judgment; liability for obedience to judgment; payment of attorney fees. (1) If it appears that the party detained is imprisoned or restrained illegally, judgment shall be given that the party be discharged forthwith; otherwise, judgment shall be given that the proceeding be dismissed and the party remanded. No officer or other person is liable to any action or proceeding for obeying such judgment of discharge.
 
-(1) If it appears that the party detained is imprisoned or restrained illegally, judgment shall be given that the party be discharged forthwith; otherwise, judgment shall be given that the proceeding be dismissed and the party remanded. No officer or other person is liable to any action or proceeding for obeying such judgment of discharge.
+(2) The court shall include in the judgment an order that the defendant pay the attorney fees incurred by the petition, not to exceed $100, if:
 
-(2) The court shall include in the judgment an order that the defendant pay the attorney fees incurred by the petition, not to exceed $100, if: (a) The court enters a judgment requiring that the plaintiff be discharged; and (b) The court finds that the allegations or defenses in the return were frivolous. [Amended by 1995 c.657 §9; 1999 c.114 §6] 
+(a) The court enters a judgment requiring that the plaintiff be discharged; and
+
+(b) The court finds that the allegations or defenses in the return were frivolous. [Amended by 1995 c.657 §9; 1999 c.114 §6]
 
 ## Provenance & change history
 

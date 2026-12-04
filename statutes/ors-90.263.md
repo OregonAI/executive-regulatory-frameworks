@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 90.263 — Vehicle tags. Chapter 90 (Residential Landlord and Tenant), 2025 
 
 ## Full text
 
-90.263 Vehicle tags. A landlord may not require that a tenant display a nonremovable tag, sticker or other device on a motor vehicle that might reveal or indicate to the public the premises where the tenant resides. [1999 c.397 §2] Note: 90.263 was added to and made a part of ORS chapter 90 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+90.263 Vehicle tags. A landlord may not require that a tenant display a nonremovable tag, sticker or other device on a motor vehicle that might reveal or indicate to the public the premises where the tenant resides. [1999 c.397 §2]
+
+Note: 90.263 was added to and made a part of ORS chapter 90 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

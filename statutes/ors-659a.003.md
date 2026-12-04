@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -55,7 +55,7 @@ ORS 659A.003 — Purpose of ORS chapter 659A. Chapter 659A (Chapter 659A), 2025 
 
 (2) An adequate remedy for persons aggrieved by certain acts of unlawful discrimination because of race, color, religion, sex, sexual orientation, gender identity, national origin, marital status, disability or familial status, or unreasonable acts of discrimination in employment based upon age.
 
-(3) An adequate administrative machinery for the orderly resolution of complaints of unlawful discrimination through a procedure involving investigation and conference, mediation, conciliation, persuasion or other alternative dispute resolution processes, to encourage the use in good faith of the machinery by all parties to a complaint of unlawful discrimination and to discourage unilateral action that makes moot the outcome of final administrative or judicial determination on the merits of the complaint. [Formerly 659.022; 2005 c.22 §467; 2007 c.100 §2; 2007 c.903 §1a; 2021 c.367 §33; 2025 c.22 §8] 
+(3) An adequate administrative machinery for the orderly resolution of complaints of unlawful discrimination through a procedure involving investigation and conference, mediation, conciliation, persuasion or other alternative dispute resolution processes, to encourage the use in good faith of the machinery by all parties to a complaint of unlawful discrimination and to discourage unilateral action that makes moot the outcome of final administrative or judicial determination on the merits of the complaint. [Formerly 659.022; 2005 c.22 §467; 2007 c.100 §2; 2007 c.903 §1a; 2021 c.367 §33; 2025 c.22 §8]
 
 ## Provenance & change history
 

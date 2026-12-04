@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 37.010 — Short title. Chapter 37 (Receivership), 2025 Edition.
 
 ## Full text
 
-37.010 Short title. ORS 37.020 to 37.410 may be cited as the Oregon Receivership Code. [2017 c.358 §1] 
+37.010 Short title. ORS 37.020 to 37.410 may be cited as the Oregon Receivership Code. [2017 c.358 §1]
 
 ## Provenance & change history
 

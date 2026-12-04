@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 308A.740 — Legislative policy. Chapter 308A (Chapter 308A), 2025 Edition.
 
 ## Full text
 
-308A.740 Legislative policy.
-
-(1) The Legislative Assembly finds that it is in the interests of the people of this state that certain private lands be managed in a sustainable manner for the purpose of maintaining the long-term ecological, economic and social values that these lands provide.
+308A.740 Legislative policy. (1) The Legislative Assembly finds that it is in the interests of the people of this state that certain private lands be managed in a sustainable manner for the purpose of maintaining the long-term ecological, economic and social values that these lands provide.
 
 (2) The Legislative Assembly declares that it is the policy of this state to encourage landowners to manage private lands in a sustainable manner through tax policy, land use planning, education and technical and financial incentives.
 
 (3) The Legislative Assembly further declares that it is the policy of this state not to impose additional taxes on property, commodities or income if a landowner voluntarily forgoes, limits or postpones economic uses of private land for conservation purposes.
 
-(4) As used in this section, “conservation” means the management of land, water and natural resources for the purpose of meeting human and ecological needs in a sustainable manner. [2001 c.708 §2] 
+(4) As used in this section, “conservation” means the management of land, water and natural resources for the purpose of meeting human and ecological needs in a sustainable manner. [2001 c.708 §2]
 
 ## Provenance & change history
 

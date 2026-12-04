@@ -23,7 +23,7 @@ enacted: 1953
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 52.120 — Persons authorized to serve summons; compensation; manner of serv
 
 ## Full text
 
-52.120 Persons authorized to serve summons; compensation; manner of service.
+52.120 Persons authorized to serve summons; compensation; manner of service. (1) The summons in an action in a justice court shall be served by a person authorized to serve summons, who shall be compensated for service of the summons, as provided for the service of summons in civil action in a circuit court.
 
-(1) The summons in an action in a justice court shall be served by a person authorized to serve summons, who shall be compensated for service of the summons, as provided for the service of summons in civil action in a circuit court.
-
-(2) The summons shall be served in the manner provided for the service of summons in a civil action in a circuit court. The summons shall be returned to the justice by whom it was issued by the person serving it, with proof of service or that the defendant cannot be found. [Amended by 1953 c.749 §4; 1973 c.827 §10; 1977 c.877 §11; 1979 c.284 §84] 
+(2) The summons shall be served in the manner provided for the service of summons in a civil action in a circuit court. The summons shall be returned to the justice by whom it was issued by the person serving it, with proof of service or that the defendant cannot be found. [Amended by 1953 c.749 §4; 1973 c.827 §10; 1977 c.877 §11; 1979 c.284 §84]
 
 ## Provenance & change history
 

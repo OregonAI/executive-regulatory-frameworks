@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 279C.340 — Contract negotiations. Chapter 279C (Public Contracting - Publi
 
 ## Full text
 
-279C.340 Contract negotiations. If a public improvement contract is competitively bid and all responsive bids from responsible bidders exceed the contracting agency’s cost estimate, the contracting agency, in accordance with rules adopted by the contracting agency, may negotiate with the lowest responsive, responsible bidder, prior to awarding the contract, in order to solicit value engineering and other options to attempt to bring the contract within the contracting agency’s cost estimate. A negotiation with the lowest responsive, responsible bidder under this section may not result in the award of the contract to that bidder if the scope of the project is significantly changed from the original bid proposal. Notwithstanding any other provision of law, the records of a bidder used in contract negotiation under this section are not subject to public inspection until after the negotiated contract has been awarded or the negotiation process has been terminated. [2003 c.794 §106] 
+279C.340 Contract negotiations. If a public improvement contract is competitively bid and all responsive bids from responsible bidders exceed the contracting agency’s cost estimate, the contracting agency, in accordance with rules adopted by the contracting agency, may negotiate with the lowest responsive, responsible bidder, prior to awarding the contract, in order to solicit value engineering and other options to attempt to bring the contract within the contracting agency’s cost estimate. A negotiation with the lowest responsive, responsible bidder under this section may not result in the award of the contract to that bidder if the scope of the project is significantly changed from the original bid proposal. Notwithstanding any other provision of law, the records of a bidder used in contract negotiation under this section are not subject to public inspection until after the negotiated contract has been awarded or the negotiation process has been terminated. [2003 c.794 §106]
 
 ## Provenance & change history
 

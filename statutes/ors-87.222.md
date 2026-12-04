@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,17 @@ ORS 87.222 — Logger’s, woodworker’s and timberland owner’s lien. Chapter
 
 ## Full text
 
-87.222 Logger’s, woodworker’s and timberland owner’s lien.
-
-(1) A person who performs labor on or assists in obtaining, handling, manufacturing or transporting timbers or wood products has a lien upon those timbers and those wood products for the reasonable or agreed value for this labor or services, when the labor is performed or services provided at the request of the owner of the timbers or wood products or an agent of the owner.
+87.222 Logger’s, woodworker’s and timberland owner’s lien. (1) A person who performs labor on or assists in obtaining, handling, manufacturing or transporting timbers or wood products has a lien upon those timbers and those wood products for the reasonable or agreed value for this labor or services, when the labor is performed or services provided at the request of the owner of the timbers or wood products or an agent of the owner.
 
 (2) A person who permits another to go on the land of the person and obtain timbers, has a lien upon the timbers, cut for the reasonable or agreed charge for that permission and stumpage.
 
-(3) Subject to the limitation in subsection
+(3) Subject to the limitation in subsection (4) of this section, if a person cuts or hires another to cut timbers on the land of the person and delivers or hires another to deliver the timbers to a purchaser, the person has a lien upon the timbers for the lesser of:
 
-(4) of this section, if a person cuts or hires another to cut timbers on the land of the person and delivers or hires another to deliver the timbers to a purchaser, the person has a lien upon the timbers for the lesser of: (a) The reasonable or agreed value of the timbers; or (b) $125,000.
+(a) The reasonable or agreed value of the timbers; or
 
-(4) A person described in subsection
+(b) $125,000.
 
-(3) of this section may not have outstanding at any one time more than one lien arising under subsection
-
-(3) of this section. [1975 c.648 §17; 1985 c.444 §1; 1999 c.940 §2] 
+(4) A person described in subsection (3) of this section may not have outstanding at any one time more than one lien arising under subsection (3) of this section. [1975 c.648 §17; 1985 c.444 §1; 1999 c.940 §2]
 
 ## Provenance & change history
 

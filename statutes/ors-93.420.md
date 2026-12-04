@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 93.420 — Execution of deed where personal representative, guardian or cons
 
 ## Full text
 
-93.420 Execution of deed where personal representative, guardian or conservator is unable or refuses to act. If any person is entitled to a deed from a personal representative, guardian or conservator who has died or resigned, has been discharged, disqualified or removed or refuses to execute it, the deed may be executed by the judge before whom the proceeding is pending or by the successor of the judge. [Amended by 1961 c.344 §104; 1969 c.591 §277] 
+93.420 Execution of deed where personal representative, guardian or conservator is unable or refuses to act. If any person is entitled to a deed from a personal representative, guardian or conservator who has died or resigned, has been discharged, disqualified or removed or refuses to execute it, the deed may be executed by the judge before whom the proceeding is pending or by the successor of the judge. [Amended by 1961 c.344 §104; 1969 c.591 §277]
 
 ## Provenance & change history
 

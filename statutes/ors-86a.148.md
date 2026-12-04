@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 86A.148 — Copies of documents; fees; rules; effect of certification. Chapt
 
 ## Full text
 
-86A.148 Copies of documents; fees; rules; effect of certification.
+86A.148 Copies of documents; fees; rules; effect of certification. (1) The Director of the Department of Consumer and Business Services shall furnish to any person, upon payment of a fee established by rule, copies of any document which is a matter of public record. Certified copies shall be furnished upon request. In a proceeding or prosecution under ORS 86A.095 to 86A.198, a copy so certified shall be prima facie evidence of the contents of the entry or document certified.
 
-(1) The Director of the Department of Consumer and Business Services shall furnish to any person, upon payment of a fee established by rule, copies of any document which is a matter of public record. Certified copies shall be furnished upon request. In a proceeding or prosecution under ORS 86A.095 to 86A.198, a copy so certified shall be prima facie evidence of the contents of the entry or document certified.
-
-(2) A certificate of the director as to compliance or noncompliance with licensing provisions of ORS 86A.095 to 86A.198 shall be taken and received in a civil or criminal proceeding in this state as prima facie evidence of the facts stated in the certificate. [Formerly 59.920] 
+(2) A certificate of the director as to compliance or noncompliance with licensing provisions of ORS 86A.095 to 86A.198 shall be taken and received in a civil or criminal proceeding in this state as prima facie evidence of the facts stated in the certificate. [Formerly 59.920]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 238A.470 — Contract rights under Oregon Public Service Retirement Plan. Ch
 
 ## Full text
 
-238A.470 Contract rights under Oregon Public Service Retirement Plan. The Legislative Assembly may change the benefits payable to persons who become members of the Public Employees Retirement System on or after August 29, 2003, as described in ORS 238A.025, as long as the change applies only to benefits attributable to service performed and salary earned on or after the date the change is made. [2003 c.733 §45] 
+238A.470 Contract rights under Oregon Public Service Retirement Plan. The Legislative Assembly may change the benefits payable to persons who become members of the Public Employees Retirement System on or after August 29, 2003, as described in ORS 238A.025, as long as the change applies only to benefits attributable to service performed and salary earned on or after the date the change is made. [2003 c.733 §45]
 
 ## Provenance & change history
 

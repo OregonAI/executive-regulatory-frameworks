@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 197A.216 — Removal of open spaces from buildable lands inventory. Chapter 
 
 ## Full text
 
-197A.216 Removal of open spaces from buildable lands inventory.
+197A.216 Removal of open spaces from buildable lands inventory. (1) At periodic review under ORS 197.633 next following approval of an application under ORS 308A.309, the local government shall remove any lot or parcel subject to the application from any inventory of buildable lands maintained by the local government. The local government shall compensate for the resulting reduction in available buildable lands either by increasing the development capacity of the remaining supply of buildable lands or by expanding the urban growth boundary.
 
-(1) At periodic review under ORS 197.633 next following approval of an application under ORS 308A.309, the local government shall remove any lot or parcel subject to the application from any inventory of buildable lands maintained by the local government. The local government shall compensate for the resulting reduction in available buildable lands either by increasing the development capacity of the remaining supply of buildable lands or by expanding the urban growth boundary.
-
-(2) A landowner who wishes to reapply for current open space use assessment under ORS 308A.306 following the end of the assessment period shall reapply with the local government as provided in ORS 308A.309. [Formerly 197.186] 
+(2) A landowner who wishes to reapply for current open space use assessment under ORS 308A.306 following the end of the assessment period shall reapply with the local government as provided in ORS 308A.309. [Formerly 197.186]
 
 ## Provenance & change history
 

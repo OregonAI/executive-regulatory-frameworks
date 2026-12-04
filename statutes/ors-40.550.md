@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 40.550 — Rule 1001. Definitions for ORS 40.550 to 40.585. Chapter 40 (Evid
 
 (3) “Photographs” includes still photographs, X-ray films, video tapes and motion pictures.
 
-(4) “Writings” and “recordings” mean letters, words or numbers, or their equivalent, set down by handwriting, typewriting, printing, photostating, photographing, magnetic impulse, optical imaging, mechanical or electronic recording or other form of data compilation. [1981 c.892 §71; 1991 c.857 §1; 1995 c.760 §1] 
+(4) “Writings” and “recordings” mean letters, words or numbers, or their equivalent, set down by handwriting, typewriting, printing, photostating, photographing, magnetic impulse, optical imaging, mechanical or electronic recording or other form of data compilation. [1981 c.892 §71; 1991 c.857 §1; 1995 c.760 §1]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,17 @@ ORS 459A.335 — Requirements for sale of covered electronic devices by retailer
 
 ## Full text
 
-459A.335 Requirements for sale of covered electronic devices by retailers; retailer’s duty to consumers regarding information about recycling covered electronic devices.
+459A.335 Requirements for sale of covered electronic devices by retailers; retailer’s duty to consumers regarding information about recycling covered electronic devices. (1) A retailer may not sell or offer for sale any covered electronic device, except for peripherals, in or for delivery into this state unless:
 
-(1) A retailer may not sell or offer for sale any covered electronic device, except for peripherals, in or for delivery into this state unless: (a) The covered electronic device is labeled with a brand and the label is permanently affixed and readily visible; (b) The brand is included on the list made publicly available by the Department of Environmental Quality pursuant to ORS 459A.340 (1); and (c) The list made publicly available by the department pursuant to ORS 459A.340
+(a) The covered electronic device is labeled with a brand and the label is permanently affixed and readily visible;
 
-(1) specifies that the manufacturer is in compliance with the requirements of ORS 459A.305 to 459A.355.
+(b) The brand is included on the list made publicly available by the Department of Environmental Quality pursuant to ORS 459A.340 (1); and
 
-(2) A retailer shall provide to a consumer at the time of the sale of a covered electronic device information from the department’s website that provides details about where and how a consumer can recycle covered electronic devices in Oregon. The information shall be provided in printed form for in-store sales and in printable form for Internet sales and other sales where the Internet is involved. [2007 c.302 §9; 2011 c.548 §7; 2023 c.259 §13] Note: See note under 459A.300. 
+(c) The list made publicly available by the department pursuant to ORS 459A.340 (1) specifies that the manufacturer is in compliance with the requirements of ORS 459A.305 to 459A.355.
+
+(2) A retailer shall provide to a consumer at the time of the sale of a covered electronic device information from the department’s website that provides details about where and how a consumer can recycle covered electronic devices in Oregon. The information shall be provided in printed form for in-store sales and in printable form for Internet sales and other sales where the Internet is involved. [2007 c.302 §9; 2011 c.548 §7; 2023 c.259 §13]
+
+Note: See note under 459A.300.
 
 ## Provenance & change history
 

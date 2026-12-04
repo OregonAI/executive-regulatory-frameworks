@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 72A.2200 — Effect of default on risk of loss. Chapter 72A (Leases), 2025 E
 
 ## Full text
 
-72A.2200 Effect of default on risk of loss.
+72A.2200 Effect of default on risk of loss. (1) Where risk of loss is to pass to the lessee and the time of passage is not stated:
 
-(1) Where risk of loss is to pass to the lessee and the time of passage is not stated: (a) If a tender or delivery of goods so fails to conform to the lease contract as to give a right of rejection, the risk of their loss remains with the lessor or, in the case of a finance lease, the supplier, until cure or acceptance. (b) If the lessee rightfully revokes acceptance, the lessee, to the extent of any deficiency in the lessee’s effective insurance coverage, may treat the risk of loss as having remained with the lessor from the beginning.
+(a) If a tender or delivery of goods so fails to conform to the lease contract as to give a right of rejection, the risk of their loss remains with the lessor or, in the case of a finance lease, the supplier, until cure or acceptance.
 
-(2) Whether or not risk of loss is to pass to the lessee, if the lessee as to conforming goods already identified to a lease contract repudiates or is otherwise in default under the lease contract, the lessor, or, in the case of a finance lease, the supplier, to the extent of any deficiency in the lessor’s or supplier’s effective insurance coverage may treat the risk of loss as resting on the lessee for a commercially reasonable time. [1989 c.676 §29] 
+(b) If the lessee rightfully revokes acceptance, the lessee, to the extent of any deficiency in the lessee’s effective insurance coverage, may treat the risk of loss as having remained with the lessor from the beginning.
+
+(2) Whether or not risk of loss is to pass to the lessee, if the lessee as to conforming goods already identified to a lease contract repudiates or is otherwise in default under the lease contract, the lessor, or, in the case of a finance lease, the supplier, to the extent of any deficiency in the lessor’s or supplier’s effective insurance coverage may treat the risk of loss as resting on the lessee for a commercially reasonable time. [1989 c.676 §29]
 
 ## Provenance & change history
 

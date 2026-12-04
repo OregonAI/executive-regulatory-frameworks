@@ -23,7 +23,7 @@ enacted: 1955
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 97.835 — Limitation of duties and liability of trustee. Chapter 97 (Rights
 
 ## Full text
 
-97.835 Limitation of duties and liability of trustee. The trustee shall have no duty whatsoever to operate, maintain or to supervise the general maintenance of any endowment fund cemetery, and the trustee shall have no duty whatsoever to enforce collection of any of the trust funds either from the purchasers of lots, or from the cemetery authority, and the trustee shall have no duty whatsoever to see to the application of the net income after payment of the net income to the cemetery authority. The trustee shall be entitled to rely without liability upon the affidavit of the cemetery authority showing the amount payable to the trustee as endowment care funds. [1955 c.545 §6] 
+97.835 Limitation of duties and liability of trustee. The trustee shall have no duty whatsoever to operate, maintain or to supervise the general maintenance of any endowment fund cemetery, and the trustee shall have no duty whatsoever to enforce collection of any of the trust funds either from the purchasers of lots, or from the cemetery authority, and the trustee shall have no duty whatsoever to see to the application of the net income after payment of the net income to the cemetery authority. The trustee shall be entitled to rely without liability upon the affidavit of the cemetery authority showing the amount payable to the trustee as endowment care funds. [1955 c.545 §6]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 84.067 — State Archivist duties. Chapter 84 (Electronic Transactions), 202
 
 ## Full text
 
-84.067 State Archivist duties. Nothing in ORS 84.049 limits or modifies the powers and duties of the State Archivist under ORS 192.005 to 192.170 and 357.805 to 357.895. [2001 c.535 §23] 
+84.067 State Archivist duties. Nothing in ORS 84.049 limits or modifies the powers and duties of the State Archivist under ORS 192.005 to 192.170 and 357.805 to 357.895. [2001 c.535 §23]
 
 ## Provenance & change history
 

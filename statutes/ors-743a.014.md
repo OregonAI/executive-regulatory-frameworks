@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 743A.014 — Payments for ambulance care and transportation. Chapter 743A (C
 
 ## Full text
 
-743A.014 Payments for ambulance care and transportation.
+743A.014 Payments for ambulance care and transportation. (1) As used in this section, “health benefit plan” has the meaning given that term in ORS 743B.005.
 
-(1) As used in this section, “health benefit plan” has the meaning given that term in ORS 743B.005.
+(2) Notwithstanding ORS 743.543, with respect to a health benefit plan or a Medicare supplement insurance policy that provides coverage for ambulance care and transportation, the insurer shall indemnify directly the provider of the ambulance care and transportation. [Formerly 743.718; 2013 c.91 §1; 2015 c.588 §4]
 
-(2) Notwithstanding ORS 743.543, with respect to a health benefit plan or a Medicare supplement insurance policy that provides coverage for ambulance care and transportation, the insurer shall indemnify directly the provider of the ambulance care and transportation. [Formerly 743.718; 2013 c.91 §1; 2015 c.588 §4] Note: See 743A.001. 
+Note: See 743A.001.
 
 ## Provenance & change history
 

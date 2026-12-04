@@ -23,7 +23,7 @@ enacted: 2022
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475C.847 — Establishment of school or other building after registration. C
 
 ## Full text
 
-475C.847 Establishment of school or other building after registration. If a building described in ORS 475C.833 (3)(d) that has not previously been attended by children is established within 1,000 feet of a medical marijuana dispensary, the medical marijuana dispensary may remain at its current location unless the Oregon Health Authority revokes the registration of the medical marijuana dispensary. [Formerly 475B.870; 2022 c.81 §27] 
+475C.847 Establishment of school or other building after registration. If a building described in ORS 475C.833 (3)(d) that has not previously been attended by children is established within 1,000 feet of a medical marijuana dispensary, the medical marijuana dispensary may remain at its current location unless the Oregon Health Authority revokes the registration of the medical marijuana dispensary. [Formerly 475B.870; 2022 c.81 §27]
 
 ## Provenance & change history
 

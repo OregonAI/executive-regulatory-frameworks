@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 86A.300 — Short title. Chapter 86A (Mortgage Lending), 2025 Edition.
 
 ## Full text
 
-86A.300 Short title. ORS 86A.303 to 86A.339 may be cited as the Mortgage Loan Servicer Practices Act. [2017 c.636 §1] 
+86A.300 Short title. ORS 86A.303 to 86A.339 may be cited as the Mortgage Loan Servicer Practices Act. [2017 c.636 §1]
 
 ## Provenance & change history
 

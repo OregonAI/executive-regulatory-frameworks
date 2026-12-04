@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 58.076 — Purposes for which professional corporation may be organized. Cha
 
 ## Full text
 
-58.076 Purposes for which professional corporation may be organized.
+58.076 Purposes for which professional corporation may be organized. (1) Except to the extent authorized by subsection (2) of this section, a corporation may elect professional corporation status under ORS 58.085 solely for the purpose of rendering professional service or services, including services ancillary to them, and solely within a single profession.
 
-(1) Except to the extent authorized by subsection
-
-(2) of this section, a corporation may elect professional corporation status under ORS 58.085 solely for the purpose of rendering professional service or services, including services ancillary to them, and solely within a single profession.
-
-(2) A corporation may elect professional corporation status under ORS 58.085 for the purpose of rendering professional service or services within two or more professions, and for the purpose of engaging in any lawful business authorized by ORS 60.074, to the extent the combination of professional purposes or of professional and business purposes is expressly authorized by the regulatory board in this state applicable to each profession in the combination. [1993 c.235 §26] 
+(2) A corporation may elect professional corporation status under ORS 58.085 for the purpose of rendering professional service or services within two or more professions, and for the purpose of engaging in any lawful business authorized by ORS 60.074, to the extent the combination of professional purposes or of professional and business purposes is expressly authorized by the regulatory board in this state applicable to each profession in the combination. [1993 c.235 §26]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 52.440 — Accounting for and disposition of trial fee. Chapter 52 (Civil Ac
 
 ## Full text
 
-52.440 Accounting for and disposition of trial fee. In a justice court, the trial fee is paid to the justice. The justice shall keep an account of such fees, and by whom paid, and distribute the amount among the jury in the particular case, in partial payment of their legal fees. (Trial and Judgment) 
+52.440 Accounting for and disposition of trial fee. In a justice court, the trial fee is paid to the justice. The justice shall keep an account of such fees, and by whom paid, and distribute the amount among the jury in the particular case, in partial payment of their legal fees.
+
+(Trial and Judgment)
 
 ## Provenance & change history
 

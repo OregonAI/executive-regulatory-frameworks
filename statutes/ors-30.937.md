@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,17 @@ ORS 30.937 — Immunity from private action based on farming or forest practice 
 
 ## Full text
 
-30.937 Immunity from private action based on farming or forest practice allowed as preexisting nonconforming use; exceptions.
+30.937 Immunity from private action based on farming or forest practice allowed as preexisting nonconforming use; exceptions. (1) No farming or forest practice allowed as a preexisting nonconforming use shall give rise to any private right of action or claim for relief based on nuisance or trespass.
 
-(1) No farming or forest practice allowed as a preexisting nonconforming use shall give rise to any private right of action or claim for relief based on nuisance or trespass.
+(2) Subsection (1) of this section shall not apply to a right of action or claim for relief for:
 
-(2) Subsection
+(a) Damage to commercial agricultural products; or
 
-(1) of this section shall not apply to a right of action or claim for relief for: (a) Damage to commercial agricultural products; or (b) Death or serious physical injury as defined in ORS 161.015.
+(b) Death or serious physical injury as defined in ORS 161.015.
 
-(3) Subsection
+(3) Subsection (1) of this section applies only where a farming or forest practice existed before the conflicting nonfarm or nonforest use of real property that gave rise to the right of action or claim for relief.
 
-(1) of this section applies only where a farming or forest practice existed before the conflicting nonfarm or nonforest use of real property that gave rise to the right of action or claim for relief.
-
-(4) Subsection
-
-(1) of this section applies only where a farming or forest practice has not significantly increased in size or intensity from November 4, 1993, or the date on which the applicable urban growth boundary is changed to include the subject farming or forest practice within its limits, whichever is later. [1993 c.792 §35; 1995 c.703 §4] 
+(4) Subsection (1) of this section applies only where a farming or forest practice has not significantly increased in size or intensity from November 4, 1993, or the date on which the applicable urban growth boundary is changed to include the subject farming or forest practice within its limits, whichever is later. [1993 c.792 §35; 1995 c.703 §4]
 
 ## Provenance & change history
 

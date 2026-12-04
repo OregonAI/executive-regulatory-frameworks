@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.630 — Negligent, excessive, dishonest or unlawful loans; civil liabil
 
 ## Full text
 
-708A.630 Negligent, excessive, dishonest or unlawful loans; civil liability of officer, director or employee. Any officer, director or employee of an institution who knowingly or negligently loans the funds of the institution in a dishonest or unlawful manner or permits the funds of the institution to be so loaned, is liable for the full amount of the loan and for all damages that the institution, its stockholders or any other person has sustained in consequence thereof. The liability for the loan continues until the loan, with interest, is paid in full without loss to the institution. The amount of the liability may be collected by suit or action without first attempting to collect from the debtor. [1997 c.631 §197a] 
+708A.630 Negligent, excessive, dishonest or unlawful loans; civil liability of officer, director or employee. Any officer, director or employee of an institution who knowingly or negligently loans the funds of the institution in a dishonest or unlawful manner or permits the funds of the institution to be so loaned, is liable for the full amount of the loan and for all damages that the institution, its stockholders or any other person has sustained in consequence thereof. The liability for the loan continues until the loan, with interest, is paid in full without loss to the institution. The amount of the liability may be collected by suit or action without first attempting to collect from the debtor. [1997 c.631 §197a]
 
 ## Provenance & change history
 

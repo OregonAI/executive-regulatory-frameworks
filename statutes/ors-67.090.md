@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 67.090 — Partner agent of partnership. Chapter 67 (Partnerships; Limited L
 
 ## Full text
 
-67.090 Partner agent of partnership.
+67.090 Partner agent of partnership. (1) Each partner is an agent of the partnership for the purpose of its business. An act of a partner, including the execution of an instrument in the name of the partnership, for apparently carrying on in the ordinary course the partnership business or business of the kind carried on by the partnership binds the partnership, unless the partner had no authority to act for the partnership in the particular matter and the person with whom the partner was dealing knew or had received a notification that the partner lacked authority.
 
-(1) Each partner is an agent of the partnership for the purpose of its business. An act of a partner, including the execution of an instrument in the name of the partnership, for apparently carrying on in the ordinary course the partnership business or business of the kind carried on by the partnership binds the partnership, unless the partner had no authority to act for the partnership in the particular matter and the person with whom the partner was dealing knew or had received a notification that the partner lacked authority.
-
-(2) An act of a partner that is not for apparently carrying on in the ordinary course the partnership business or business of the kind carried on by the partnership, binds the partnership only if the act was authorized by the other partners. [1997 c.775 §11] 
+(2) An act of a partner that is not for apparently carrying on in the ordinary course the partnership business or business of the kind carried on by the partnership, binds the partnership only if the act was authorized by the other partners. [1997 c.775 §11]
 
 ## Provenance & change history
 

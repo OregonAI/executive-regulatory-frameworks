@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 72A.2190 — Risk of loss. Chapter 72A (Leases), 2025 Edition.
 
 ## Full text
 
-72A.2190 Risk of loss.
+72A.2190 Risk of loss. (1) Except in the case of a finance lease, risk of loss is retained by the lessor and does not pass to the lessee. In the case of a finance lease, risk of loss passes to the lessee.
 
-(1) Except in the case of a finance lease, risk of loss is retained by the lessor and does not pass to the lessee. In the case of a finance lease, risk of loss passes to the lessee.
+(2) Subject to the provisions of ORS 72A.2200 on the effect of default on risk of loss, if risk of loss is to pass to the lessee and the time of passage is not stated, the following rules apply:
 
-(2) Subject to the provisions of ORS 72A.2200 on the effect of default on risk of loss, if risk of loss is to pass to the lessee and the time of passage is not stated, the following rules apply: (a) If the lease contract requires or authorizes the goods to be shipped by carrier, and it does not require delivery at a particular destination, the risk of loss passes to the lessee when the goods are duly delivered to the carrier; but if it does require delivery at a particular destination and the goods are there duly tendered while in the possession of the carrier, the risk of loss passes to the lessee when the goods are there duly so tendered as to enable the lessee to take delivery. (b) If the goods are held by a bailee to be delivered without being moved, the risk of loss passes to the lessee on acknowledgment by the bailee of the lessee’s right to possession of the goods. (c) In any case not described in paragraph (a) or (b) of this subsection, the risk of loss passes to the lessee on the lessee’s receipt of the goods if the lessor, or, in the case of a finance lease, the supplier, is a merchant, otherwise the risk passes to the lessee on tender of delivery. [1989 c.676 §28] 
+(a) If the lease contract requires or authorizes the goods to be shipped by carrier, and it does not require delivery at a particular destination, the risk of loss passes to the lessee when the goods are duly delivered to the carrier; but if it does require delivery at a particular destination and the goods are there duly tendered while in the possession of the carrier, the risk of loss passes to the lessee when the goods are there duly so tendered as to enable the lessee to take delivery.
+
+(b) If the goods are held by a bailee to be delivered without being moved, the risk of loss passes to the lessee on acknowledgment by the bailee of the lessee’s right to possession of the goods.
+
+(c) In any case not described in paragraph (a) or (b) of this subsection, the risk of loss passes to the lessee on the lessee’s receipt of the goods if the lessor, or, in the case of a finance lease, the supplier, is a merchant, otherwise the risk passes to the lessee on tender of delivery. [1989 c.676 §28]
 
 ## Provenance & change history
 

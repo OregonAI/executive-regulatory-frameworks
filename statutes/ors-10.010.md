@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 10.010 — Definitions. Chapter 10 (Juries), 2025 Edition.
 
 (2) “Juror” means any juror or prospective juror.
 
-(3) “Jury” means a body of persons temporarily selected from persons who live in a particular county or district, and invested with power to present or indict in respect to a crime or to try a question of fact. [Amended by 1985 c.703 §1; 1995 c.658 §22; 1995 c.781 §21; 1997 c.801 §121] 
+(3) “Jury” means a body of persons temporarily selected from persons who live in a particular county or district, and invested with power to present or indict in respect to a crime or to try a question of fact. [Amended by 1985 c.703 §1; 1995 c.658 §22; 1995 c.781 §21; 1997 c.801 §121]
 
 ## Provenance & change history
 

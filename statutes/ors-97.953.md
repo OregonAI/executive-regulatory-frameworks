@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,13 +52,25 @@ ORS 97.953 — Definitions for ORS 97.951 to 97.982. Chapter 97 (Rights and Duti
 
 (1) “Adult” means an individual who is 18 years of age or older.
 
-(2) “Agent” means: (a) A health care representative or an alternate health care representative appointed under ORS 127.510; or (b) An individual expressly authorized to make an anatomical gift on the principal’s behalf by any record signed by the principal.
+(2) “Agent” means:
+
+(a) A health care representative or an alternate health care representative appointed under ORS 127.510; or
+
+(b) An individual expressly authorized to make an anatomical gift on the principal’s behalf by any record signed by the principal.
 
 (3) “Anatomical gift” means a donation of all or part of a human body to take effect after the donor’s death for the purpose of transplantation, therapy, research or education.
 
 (4) “Body part” means an organ, an eye or tissue of a human being. The term does not include the whole body.
 
-(5) “Decedent” means a deceased individual whose body or body part is or may be the source of an anatomical gift, and includes a stillborn infant or a fetus. (6)(a) “Disinterested witness” means a witness other than: (A) A spouse, child, parent, sibling, grandchild, grandparent or guardian of the individual who makes, amends, revokes or refuses to make an anatomical gift; or (B) An adult who exhibited special care and concern for the individual. (b) “Disinterested witness” does not include a person to whom an anatomical gift could pass under ORS 97.969.
+(5) “Decedent” means a deceased individual whose body or body part is or may be the source of an anatomical gift, and includes a stillborn infant or a fetus.
+
+(6)(a) “Disinterested witness” means a witness other than:
+
+(A) A spouse, child, parent, sibling, grandchild, grandparent or guardian of the individual who makes, amends, revokes or refuses to make an anatomical gift; or
+
+(B) An adult who exhibited special care and concern for the individual.
+
+(b) “Disinterested witness” does not include a person to whom an anatomical gift could pass under ORS 97.969.
 
 (7) “Document of gift” means a donor card or other record used to make an anatomical gift. The term includes a statement, symbol or designation on a driver license, identification card or donor registry.
 
@@ -98,7 +110,11 @@ ORS 97.953 — Definitions for ORS 97.951 to 97.982. Chapter 97 (Rights and Duti
 
 (25) “Refusal” means a record that expressly states an intent to prohibit other persons from making an anatomical gift of an individual’s body or body part.
 
-(26) “Sign” means, with the present intent to authenticate or adopt a record: (a) To execute or adopt a tangible symbol; or (b) To attach to or logically associate with the record an electronic symbol, sound or process.
+(26) “Sign” means, with the present intent to authenticate or adopt a record:
+
+(a) To execute or adopt a tangible symbol; or
+
+(b) To attach to or logically associate with the record an electronic symbol, sound or process.
 
 (27) “State” means a state of the United States, the District of Columbia, Puerto Rico, the United States Virgin Islands or any territory or insular possession subject to the jurisdiction of the United States.
 
@@ -108,7 +124,9 @@ ORS 97.953 — Definitions for ORS 97.951 to 97.982. Chapter 97 (Rights and Duti
 
 (30) “Tissue bank” means a person that is licensed, accredited or regulated under federal or state law to engage in the recovery, screening, testing, processing, storage or distribution of tissue.
 
-(31) “Transplant hospital” means a hospital that furnishes organ transplants and other medical and surgical specialty services required for the care of transplant patients. [2007 c.681 §2; 2008 c.1 §33; 2017 c.409 §2; 2018 c.36 §24; 2019 c.701 §15] Note: See note under 97.951. 
+(31) “Transplant hospital” means a hospital that furnishes organ transplants and other medical and surgical specialty services required for the care of transplant patients. [2007 c.681 §2; 2008 c.1 §33; 2017 c.409 §2; 2018 c.36 §24; 2019 c.701 §15]
+
+Note: See note under 97.951.
 
 ## Provenance & change history
 

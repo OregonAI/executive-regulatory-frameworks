@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,15 @@ ORS 65.534 — Sale of assets other than in regular course of activities. Chapte
 
 ## Full text
 
-65.534 Sale of assets other than in regular course of activities.
+65.534 Sale of assets other than in regular course of activities. (1) A corporation may sell, lease, exchange or otherwise dispose of all or substantially all of the corporation’s property, with or without the goodwill, other than in the usual and regular course of the corporation’s activities, on the terms and conditions and for the consideration determined by the corporation’s board of directors if the proposed transaction is authorized by subsection (2) of this section.
 
-(1) A corporation may sell, lease, exchange or otherwise dispose of all or substantially all of the corporation’s property, with or without the goodwill, other than in the usual and regular course of the corporation’s activities, on the terms and conditions and for the consideration determined by the corporation’s board of directors if the proposed transaction is authorized by subsection
+(2) Unless this chapter, the articles of incorporation, bylaws or the board of directors or members, acting in accordance with subsection (4) of this section, require a greater vote or voting by class, the proposed transaction to be authorized must be approved:
 
-(2) of this section.
+(a) By the board of directors;
 
-(2) Unless this chapter, the articles of incorporation, bylaws or the board of directors or members, acting in accordance with subsection
+(b) By the members of a mutual benefit corporation entitled to vote on the transaction by at least two-thirds of the votes cast or a majority of the voting power, whichever is less, or by a majority of the votes cast, if the corporation is a public benefit corporation or religious corporation; and
 
-(4) of this section, require a greater vote or voting by class, the proposed transaction to be authorized must be approved: (a) By the board of directors; (b) By the members of a mutual benefit corporation entitled to vote on the transaction by at least two-thirds of the votes cast or a majority of the voting power, whichever is less, or by a majority of the votes cast, if the corporation is a public benefit corporation or religious corporation; and (c) In writing by any person or persons whose approval is required for an amendment to the articles of incorporation or bylaws by a provision of the articles of incorporation as authorized by ORS 65.467.
+(c) In writing by any person or persons whose approval is required for an amendment to the articles of incorporation or bylaws by a provision of the articles of incorporation as authorized by ORS 65.467.
 
 (3) If the corporation does not have members entitled to vote on the transaction, the board of directors must approve the transaction. In addition, the corporation shall provide notice of any board of directors’ meeting at which such approval is to be obtained in accordance with ORS 65.344 (2). The notice must also state that the purpose, or one of the purposes, of the meeting is to consider the sale, lease, exchange or other disposition of all or substantially all of the property of the corporation and must contain or be accompanied by a description of the transaction.
 

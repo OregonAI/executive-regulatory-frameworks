@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,15 @@ ORS 475C.874 — Authority to designate responsibility for site or dispensary to
 
 ## Full text
 
-475C.874 Authority to designate responsibility for site or dispensary to another person.
+475C.874 Authority to designate responsibility for site or dispensary to another person. (1) A person responsible for a marijuana processing site, or a person responsible for a medical marijuana dispensary, may designate that responsibility to another person.
 
-(1) A person responsible for a marijuana processing site, or a person responsible for a medical marijuana dispensary, may designate that responsibility to another person.
+(2) If a designation is made under this section, the designee must submit to the Oregon Health Authority proof that the designee meets the requirements and restrictions set forth in:
 
-(2) If a designation is made under this section, the designee must submit to the Oregon Health Authority proof that the designee meets the requirements and restrictions set forth in: (a) For marijuana processing sites, ORS 475C.815 (2)(d) and (4); or (b) For medical marijuana dispensaries, ORS 475C.833 (2)(d) and (4).
+(a) For marijuana processing sites, ORS 475C.815 (2)(d) and (4); or
 
-(3) The authority may prescribe the form and manner of submitting proof under subsection
+(b) For medical marijuana dispensaries, ORS 475C.833 (2)(d) and (4).
 
-(2) of this section. [Formerly 475B.898] 
+(3) The authority may prescribe the form and manner of submitting proof under subsection (2) of this section. [Formerly 475B.898]
 
 ## Provenance & change history
 

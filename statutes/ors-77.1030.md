@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 77.1030 — Relation of chapter to treaty or statute. Chapter 77 (Warehouse 
 
 ## Full text
 
-77.1030 Relation of chapter to treaty or statute.
-
-(1) This chapter is subject to any treaty or statute of the United States or regulatory statute of this state to the extent the treaty, statute or regulatory statute is applicable.
+77.1030 Relation of chapter to treaty or statute. (1) This chapter is subject to any treaty or statute of the United States or regulatory statute of this state to the extent the treaty, statute or regulatory statute is applicable.
 
 (2) This chapter does not modify or repeal any law prescribing the form or content of a document of title or the services or facilities to be afforded by a bailee, or otherwise regulating a bailee’s business in respects not specifically treated in this chapter. However, violation of such a law does not affect the status of a document of title that otherwise is within the definition of a document of title.
 
 (3) This chapter modifies, limits and supersedes the federal Electronic Signatures in Global and National Commerce Act, 15 U.S.C. 7001 et seq., except that nothing in this chapter modifies, limits or supercedes 7001(c) of that Act or authorizes electronic delivery of any of the notices described in section 7003(b) of that Act.
 
-(4) To the extent there is a conflict between the Uniform Electronic Transactions Act and this chapter, this chapter governs. [1961 c.726 §77.1030; 2009 c.181 §51] 
+(4) To the extent there is a conflict between the Uniform Electronic Transactions Act and this chapter, this chapter governs. [1961 c.726 §77.1030; 2009 c.181 §51]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 131A.275 — Special motion for release of property. Chapter 131A (Civil For
 
 ## Full text
 
-131A.275 Special motion for release of property.
+131A.275 Special motion for release of property. (1) Any claimant who is alleged to have engaged in prohibited conduct, and who has filed a responsive pleading or affidavit in the manner required by ORS 131A.235 or 131A.240, may file a special motion for the release of all or part of the property subject to the forfeiture action if a criminal action alleging the commission of a crime, as described in ORS 161.515, is not brought against any owner of the property within 90 days after the property is seized. The court shall grant the motion except upon good cause shown by the forfeiting agency. The release of the property does not affect the ability of the forfeiting agency to continue the action for the purpose of seeking forfeiture of the released property.
 
-(1) Any claimant who is alleged to have engaged in prohibited conduct, and who has filed a responsive pleading or affidavit in the manner required by ORS 131A.235 or 131A.240, may file a special motion for the release of all or part of the property subject to the forfeiture action if a criminal action alleging the commission of a crime, as described in ORS 161.515, is not brought against any owner of the property within 90 days after the property is seized. The court shall grant the motion except upon good cause shown by the forfeiting agency. The release of the property does not affect the ability of the forfeiting agency to continue the action for the purpose of seeking forfeiture of the released property.
+(2) A motion under this section may not be made for the release of any property that is held as evidence or for protective purposes. [2009 c.78 §36]
 
-(2) A motion under this section may not be made for the release of any property that is held as evidence or for protective purposes. [2009 c.78 §36] (Judgment) 
+(Judgment)
 
 ## Provenance & change history
 

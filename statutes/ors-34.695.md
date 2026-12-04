@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.695 — Conduct of hearing. Chapter 34 (Writs), 2025 Edition.
 
 ## Full text
 
-34.695 Conduct of hearing. If the matter proceeds to an evidentiary hearing, as described in ORS 34.670, the court shall decide the issues raised in the pleadings and may receive proof by affidavits, depositions, oral testimony or other competent evidence. [1991 c.884 §12] 
+34.695 Conduct of hearing. If the matter proceeds to an evidentiary hearing, as described in ORS 34.670, the court shall decide the issues raised in the pleadings and may receive proof by affidavits, depositions, oral testimony or other competent evidence. [1991 c.884 §12]
 
 ## Provenance & change history
 

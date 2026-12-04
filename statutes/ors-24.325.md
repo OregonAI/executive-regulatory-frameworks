@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 24.325 — Uniformity of application and construction. Chapter 24 (Enforceme
 
 ## Full text
 
-24.325 Uniformity of application and construction. ORS 24.260 to 24.335 shall be applied and construed to effectuate its general purpose to make uniform the law with respect to the subject of ORS 24.260 to 24.335 among states enacting it. [1991 c.202 §15] 
+24.325 Uniformity of application and construction. ORS 24.260 to 24.335 shall be applied and construed to effectuate its general purpose to make uniform the law with respect to the subject of ORS 24.260 to 24.335 among states enacting it. [1991 c.202 §15]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 36.222 — Admissibility and disclosure of mediation communications and agre
 
 ## Full text
 
-36.222 Admissibility and disclosure of mediation communications and agreements in subsequent adjudicatory proceedings.
-
-(1) Except as provided in ORS 36.220 to 36.238, mediation communications and mediation agreements that are confidential under ORS 36.220 to 36.238 are not admissible as evidence in any subsequent adjudicatory proceeding, and may not be disclosed by the parties or the mediator in any subsequent adjudicatory proceeding.
+36.222 Admissibility and disclosure of mediation communications and agreements in subsequent adjudicatory proceedings. (1) Except as provided in ORS 36.220 to 36.238, mediation communications and mediation agreements that are confidential under ORS 36.220 to 36.238 are not admissible as evidence in any subsequent adjudicatory proceeding, and may not be disclosed by the parties or the mediator in any subsequent adjudicatory proceeding.
 
 (2) A party may disclose confidential mediation communications or agreements in any subsequent adjudicative proceeding if all parties to the mediation agree in writing to the disclosure.
 
@@ -62,7 +60,7 @@ ORS 36.222 — Admissibility and disclosure of mediation communications and agre
 
 (6) A mediator may disclose confidential mediation communications directly related to child abuse or elder abuse if the mediator is a person who has a duty to report child abuse under ORS 419B.010 or elder abuse under ORS 124.050 to 124.095.
 
-(7) The limitations on admissibility and disclosure in subsequent adjudicatory proceedings imposed by this section apply to any subsequent judicial proceeding, administrative proceeding or arbitration proceeding. The limitations on disclosure imposed by this section include disclosure during any discovery conducted as part of a subsequent adjudicatory proceeding, and no person who is prohibited from disclosing information under the provisions of this section may be compelled to reveal confidential communications or agreements in any discovery proceeding conducted as part of a subsequent adjudicatory proceeding. Any confidential mediation communication or agreement that may be disclosed in a subsequent adjudicatory proceeding under the provisions of this section may be introduced into evidence in the subsequent adjudicatory proceeding. [1997 c.670 §2] 
+(7) The limitations on admissibility and disclosure in subsequent adjudicatory proceedings imposed by this section apply to any subsequent judicial proceeding, administrative proceeding or arbitration proceeding. The limitations on disclosure imposed by this section include disclosure during any discovery conducted as part of a subsequent adjudicatory proceeding, and no person who is prohibited from disclosing information under the provisions of this section may be compelled to reveal confidential communications or agreements in any discovery proceeding conducted as part of a subsequent adjudicatory proceeding. Any confidential mediation communication or agreement that may be disclosed in a subsequent adjudicatory proceeding under the provisions of this section may be introduced into evidence in the subsequent adjudicatory proceeding. [1997 c.670 §2]
 
 ## Provenance & change history
 

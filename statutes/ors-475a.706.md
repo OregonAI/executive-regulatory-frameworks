@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475A.706 — Applicability of tax laws to ORS 475A.658 to 475A.714. Chapter 
 
 ## Full text
 
-475A.706 Applicability of tax laws to ORS 475A.658 to 475A.714. Except as otherwise provided in ORS 475A.658 to 475A.714 or where the context requires otherwise, the provisions of ORS chapters 305 and 314 as to the audit and examination of returns, periods of limitation, determination of and notices of deficiencies, assessments, collections, liens, delinquencies, claims for refund and refunds, conferences, appeals to the Oregon Tax Court, stays of collection pending appeal, confidentiality of returns and the penalties relative thereto, and the procedures relating thereto, apply to the determinations of taxes, penalties and interest under ORS 475A.658 to 475A.714. [2021 c.1 §125] 
+475A.706 Applicability of tax laws to ORS 475A.658 to 475A.714. Except as otherwise provided in ORS 475A.658 to 475A.714 or where the context requires otherwise, the provisions of ORS chapters 305 and 314 as to the audit and examination of returns, periods of limitation, determination of and notices of deficiencies, assessments, collections, liens, delinquencies, claims for refund and refunds, conferences, appeals to the Oregon Tax Court, stays of collection pending appeal, confidentiality of returns and the penalties relative thereto, and the procedures relating thereto, apply to the determinations of taxes, penalties and interest under ORS 475A.658 to 475A.714. [2021 c.1 §125]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 468B.105 — Review of water quality standard affecting forest operations. C
 
 ## Full text
 
-468B.105 Review of water quality standard affecting forest operations. Upon request of the State Board of Forestry, the Environmental Quality Commission shall review any water quality standard that affects forest operations on forestlands. The commission’s review may be limited to or coordinated with the triennial or any other regularly scheduled review of the state’s water quality standards, consistent with ORS 468B.048 and 468B.110 and applicable federal law. [1991 c.919 §23] 
+468B.105 Review of water quality standard affecting forest operations. Upon request of the State Board of Forestry, the Environmental Quality Commission shall review any water quality standard that affects forest operations on forestlands. The commission’s review may be limited to or coordinated with the triennial or any other regularly scheduled review of the state’s water quality standards, consistent with ORS 468B.048 and 468B.110 and applicable federal law. [1991 c.919 §23]
 
 ## Provenance & change history
 

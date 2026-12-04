@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 67.680 — Interstate application. Chapter 67 (Partnerships; Limited Liabili
 
 ## Full text
 
-67.680 Interstate application.
-
-(1) A partnership, including a limited liability partnership, created pursuant to an agreement governed by the laws of this state, may conduct its business, carry on its operations and have and exercise the powers granted by this chapter in any state, territory, district or possession of the United States or in any foreign country.
+67.680 Interstate application. (1) A partnership, including a limited liability partnership, created pursuant to an agreement governed by the laws of this state, may conduct its business, carry on its operations and have and exercise the powers granted by this chapter in any state, territory, district or possession of the United States or in any foreign country.
 
 (2) It is the intent of the Legislative Assembly that the legal existence of limited liability partnerships governed by the laws of this state that are registered under ORS 67.603 be recognized outside the boundaries of this state and that the laws of this state governing such limited liability partnerships transacting business outside this state be granted the protection of full faith and credit under the Constitution of the United States. [1997 c.775 §67]
 

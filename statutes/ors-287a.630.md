@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,21 @@ ORS 287A.630 — Oregon Municipal Debt Advisory Commission; creation; term; comp
 
 ## Full text
 
-287A.630 Oregon Municipal Debt Advisory Commission; creation; term; compensation.
+287A.630 Oregon Municipal Debt Advisory Commission; creation; term; compensation. (1) The Oregon Municipal Debt Advisory Commission is hereby created, consisting of the following seven members:
 
-(1) The Oregon Municipal Debt Advisory Commission is hereby created, consisting of the following seven members: (a) The State Treasurer or the State Treasurer’s designee. (b) Three public body finance officers appointed by the Governor: (A) One of whom is an individual recommended by the Association of Oregon Counties. (B) One of whom is an individual recommended by the League of Oregon Cities. (C) One of whom is an individual recommended by the Oregon School Boards Association. (c) One representative of special districts appointed by the Governor. (d) Two public members not represented in the other categories of appointment, appointed by the Governor.
+(a) The State Treasurer or the State Treasurer’s designee.
+
+(b) Three public body finance officers appointed by the Governor:
+
+(A) One of whom is an individual recommended by the Association of Oregon Counties.
+
+(B) One of whom is an individual recommended by the League of Oregon Cities.
+
+(C) One of whom is an individual recommended by the Oregon School Boards Association.
+
+(c) One representative of special districts appointed by the Governor.
+
+(d) Two public members not represented in the other categories of appointment, appointed by the Governor.
 
 (2) The term of office of an appointed member is four years, but appointed members serve at the pleasure of the Governor. A member is eligible for reappointment for no more than one additional term.
 
@@ -58,7 +70,7 @@ ORS 287A.630 — Oregon Municipal Debt Advisory Commission; creation; term; comp
 
 (4) The Governor shall designate one of the appointed members to serve a one-year term as chairperson, subject to reappointment.
 
-(5) Appointed members of the commission are entitled to compensation and expenses as provided in ORS 292.495. [Formerly 287.030] 
+(5) Appointed members of the commission are entitled to compensation and expenses as provided in ORS 292.495. [Formerly 287.030]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2018
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 17.200 — Confidentiality of affidavit in support of petition for approval 
 
 ## Full text
 
-17.200 Confidentiality of affidavit in support of petition for approval of settlement.
+17.200 Confidentiality of affidavit in support of petition for approval of settlement. (1) As used in this section, “incapacitated” and “minor” have the meanings given those terms in ORS 125.005.
 
-(1) As used in this section, “incapacitated” and “minor” have the meanings given those terms in ORS 125.005.
-
-(2) An affidavit submitted to a court in support of a petition for approval of settlement of a personal injury claim of an incapacitated person, a minor or a decedent is confidential. The caption of the affidavit must state that the affidavit is confidential. The affidavit is not subject to inspection except pursuant to a court order entered after a showing of good cause. [2018 c.59 §1] 
+(2) An affidavit submitted to a court in support of a petition for approval of settlement of a personal injury claim of an incapacitated person, a minor or a decedent is confidential. The caption of the affidavit must state that the affidavit is confidential. The affidavit is not subject to inspection except pursuant to a court order entered after a showing of good cause. [2018 c.59 §1]
 
 ## Provenance & change history
 

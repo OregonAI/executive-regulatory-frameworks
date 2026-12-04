@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,7 @@ ORS 58.367 — Authority of regulatory board to establish rules affecting profes
 
 ## Full text
 
-58.367 Authority of regulatory board to establish rules affecting professional corporation. Except as otherwise provided by law, the regulatory board applicable to each professional service rendered by a professional corporation may establish rules and regulations affecting the corporation and its officers, directors and shareholders that are in addition to the provisions of this chapter. [1997 c.774 §4] 
+58.367 Authority of regulatory board to establish rules affecting professional corporation. Except as otherwise provided by law, the regulatory board applicable to each professional service rendered by a professional corporation may establish rules and regulations affecting the corporation and its officers, directors and shareholders that are in addition to the provisions of this chapter. [1997 c.774 §4]
 
 ## Provenance & change history
 

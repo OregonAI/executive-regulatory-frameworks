@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -70,7 +70,7 @@ ORS 475C.045 — Properties of license. Chapter 475C (Chapter 475C), 2025 Editio
 
 (8) Is not subject to attachment or execution.
 
-(9) Does not descend by the laws of testate or intestate devolution. [Formerly 475B.055; 2023 c.519 §9] 
+(9) Does not descend by the laws of testate or intestate devolution. [Formerly 475B.055; 2023 c.519 §9]
 
 ## Provenance & change history
 

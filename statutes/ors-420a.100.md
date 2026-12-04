@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -55,13 +55,19 @@ ORS 420A.100 — Authority to establish and operate; provision of personal hygie
 
 ## Full text
 
-420A.100 Authority to establish and operate; provision of personal hygiene products.
-
-(1) The Oregon Youth Authority may establish and operate youth correction facilities. If the youth authority establishes youth correction facilities, the youth authority shall site the facilities in accordance with applicable state and local laws.
+420A.100 Authority to establish and operate; provision of personal hygiene products. (1) The Oregon Youth Authority may establish and operate youth correction facilities. If the youth authority establishes youth correction facilities, the youth authority shall site the facilities in accordance with applicable state and local laws.
 
 (2) Youth correction facilities must be used for the confinement of adjudicated youths and others placed in the custody of the youth authority and for the development of those persons into productive members of society.
 
-(3) Youth correction facilities shall make available tampons, sanitary pads, postpartum pads and panty liners at no cost to all persons confined in a youth correction facility for use in connection with vaginal discharge. Youth correction facilities shall maintain a sufficient supply, which shall be stored, dispensed and disposed of in a sanitary manner. The supply of products available shall include at least the following: (a) Regular absorbent and super absorbent tampons; (b) Regular absorbent and super absorbent sanitary pads; (c) Postpartum pads; and (d) Regular absorbent panty liners. [1995 c.422 §13; 2019 c.489 §5; 2021 c.489 §143] 
+(3) Youth correction facilities shall make available tampons, sanitary pads, postpartum pads and panty liners at no cost to all persons confined in a youth correction facility for use in connection with vaginal discharge. Youth correction facilities shall maintain a sufficient supply, which shall be stored, dispensed and disposed of in a sanitary manner. The supply of products available shall include at least the following:
+
+(a) Regular absorbent and super absorbent tampons;
+
+(b) Regular absorbent and super absorbent sanitary pads;
+
+(c) Postpartum pads; and
+
+(d) Regular absorbent panty liners. [1995 c.422 §13; 2019 c.489 §5; 2021 c.489 §143]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,21 @@ ORS 646A.070 — Sale of telephonic equipment; disclosure requirements; enforcem
 
 ## Full text
 
-646A.070 Sale of telephonic equipment; disclosure requirements; enforcement; penalty.
+646A.070 Sale of telephonic equipment; disclosure requirements; enforcement; penalty. (1) Any person offering for sale or selling new or reconditioned telephone handsets or keysets, private branch exchanges or private automatic branch exchanges of not more than a 20-station capacity shall disclose clearly, in writing, when reasonable, before sale all of the following information:
 
-(1) Any person offering for sale or selling new or reconditioned telephone handsets or keysets, private branch exchanges or private automatic branch exchanges of not more than a 20-station capacity shall disclose clearly, in writing, when reasonable, before sale all of the following information: (a) Whether the equipment uses pulse, tone, pulse-or-tone or other signaling methods. (b) Whether the equipment can access tone generated services. (c) Whether the equipment is registered with the Federal Communications Commission under applicable federal regulations. (d) The person responsible for repair of the equipment. (e) Minimum charges, if any, for repairs, handling and shipping. (f) The terms of any written warranty offered with the equipment.
+(a) Whether the equipment uses pulse, tone, pulse-or-tone or other signaling methods.
 
-(2) A person who violates subsection
+(b) Whether the equipment can access tone generated services.
 
-(1) of this section commits an unlawful practice under ORS 646.608. The requirement under subsection
+(c) Whether the equipment is registered with the Federal Communications Commission under applicable federal regulations.
 
-(1) of this section is subject to enforcement and penalty as provided under ORS 336.184 and 646.605 to 646.652. [Formerly 646.850] 
+(d) The person responsible for repair of the equipment.
+
+(e) Minimum charges, if any, for repairs, handling and shipping.
+
+(f) The terms of any written warranty offered with the equipment.
+
+(2) A person who violates subsection (1) of this section commits an unlawful practice under ORS 646.608. The requirement under subsection (1) of this section is subject to enforcement and penalty as provided under ORS 336.184 and 646.605 to 646.652. [Formerly 646.850]
 
 ## Provenance & change history
 

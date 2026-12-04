@@ -23,7 +23,7 @@ enacted: 2016
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 98.045 — Applicability to unclaimed prepaid transportation cards. Chapter 
 
 ## Full text
 
-98.045 Applicability to unclaimed prepaid transportation cards.
+98.045 Applicability to unclaimed prepaid transportation cards. (1) The provisions of ORS 98.005, 98.015, 98.025 and 98.302 to 98.436 do not apply to prepaid transportation cards that are held or owing in the ordinary course of the holder’s business and that have remained unclaimed by the owner.
 
-(1) The provisions of ORS 98.005, 98.015, 98.025 and 98.302 to 98.436 do not apply to prepaid transportation cards that are held or owing in the ordinary course of the holder’s business and that have remained unclaimed by the owner.
+(2) As used in this section, “prepaid transportation card” means any prefunded record evidencing a promise that one or more units of state or local government of any state will provide to the owner or holder of the record, in the amount shown in the record, transportation services that may include but are not limited to the use of a transit system, road or bridge access, use of the transportation system of a transportation district and parking access. [2016 c.58 §1]
 
-(2) As used in this section, “prepaid transportation card” means any prefunded record evidencing a promise that one or more units of state or local government of any state will provide to the owner or holder of the record, in the amount shown in the record, transportation services that may include but are not limited to the use of a transit system, road or bridge access, use of the transportation system of a transportation district and parking access. [2016 c.58 §1] FINDER’S REPORTS 
+FINDER’S REPORTS
 
 ## Provenance & change history
 

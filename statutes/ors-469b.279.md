@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 469B.279 — Standards for energy conservation projects; rules. Chapter 469B
 
 (3) Standards for the determination of total project cost.
 
-(4) Standards for the application of third party review of research and development projects by a qualified third party selected by the Director of the State Department of Energy, as required in ORS 469B.285. [2011 c.730 §41] 
+(4) Standards for the application of third party review of research and development projects by a qualified third party selected by the Director of the State Department of Energy, as required in ORS 469B.285. [2011 c.730 §41]
 
 ## Provenance & change history
 

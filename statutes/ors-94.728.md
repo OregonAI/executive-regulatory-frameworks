@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,13 @@ ORS 94.728 — Taxation of lots and common property. Chapter 94 (Real Property D
 
 ## Full text
 
-94.728 Taxation of lots and common property.
-
-(1) Each lot in a planned community constitutes for all purposes a separate parcel of real estate and shall be separately taxed and assessed.
+94.728 Taxation of lots and common property. (1) Each lot in a planned community constitutes for all purposes a separate parcel of real estate and shall be separately taxed and assessed.
 
 (2) No separate tax or assessment may be levied against any common property which a declarant has reserved no right to develop into additional lots.
 
 (3) The declarant alone is liable for payment of taxes or assessments on any portion of the common property of a planned community in which the declarant has reserved the right to develop the property into additional lots, until the right terminates or expires, or is exercised, abandoned or relinquished.
 
-(4) If the right described under subsection
-
-(3) of this section terminates or expires or is abandoned or relinquished before July 1 of any year, no tax or assessment shall be imposed against the portion of the common property so affected for the next tax year beginning on July 1. [1981 c.782 §34] 
+(4) If the right described under subsection (3) of this section terminates or expires or is abandoned or relinquished before July 1 of any year, no tax or assessment shall be imposed against the portion of the common property so affected for the next tax year beginning on July 1. [1981 c.782 §34]
 
 ## Provenance & change history
 

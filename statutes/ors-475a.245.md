@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,19 +53,13 @@ ORS 475A.245 — Application process for all licensees; rules. Chapter 475A (Cha
 
 ## Full text
 
-475A.245 Application process for all licensees; rules.
-
-(1) Except as provided in subsection
-
-(2) of this section, an applicant for a license or renewal of a license issued under ORS 475A.210 to 475A.722 shall apply to the Oregon Health Authority in the form required by the authority by rule, showing the name and address of the applicant, location of the premises that is to be operated under the license and other pertinent information required by the authority. The authority may not issue or renew a license until the applicant has complied with the provisions of ORS 475A.210 to 475A.722 and rules adopted under ORS 475A.210 to 475A.722.
+475A.245 Application process for all licensees; rules. (1) Except as provided in subsection (2) of this section, an applicant for a license or renewal of a license issued under ORS 475A.210 to 475A.722 shall apply to the Oregon Health Authority in the form required by the authority by rule, showing the name and address of the applicant, location of the premises that is to be operated under the license and other pertinent information required by the authority. The authority may not issue or renew a license until the applicant has complied with the provisions of ORS 475A.210 to 475A.722 and rules adopted under ORS 475A.210 to 475A.722.
 
 (2) The authority may reject any application that is not submitted in the form required by the authority by rule. The authority shall give applicants an opportunity to be heard if an application is rejected. A hearing under this subsection is not subject to the requirements for contested case proceedings under ORS chapter 183.
 
-(3) Except as provided in subsection
+(3) Except as provided in subsection (2) of this section, a revocation of, or a refusal to issue or renew, a license issued under ORS 475A.210 to 475A.722 is subject to the requirements for contested case proceedings under ORS chapter 183.
 
-(2) of this section, a revocation of, or a refusal to issue or renew, a license issued under ORS 475A.210 to 475A.722 is subject to the requirements for contested case proceedings under ORS chapter 183.
-
-(4) An applicant for a facilitator license or renewal of a facilitator license issued under ORS 475A.325 need not show the location of any premises. [2021 c.1 §14] 
+(4) An applicant for a facilitator license or renewal of a facilitator license issued under ORS 475A.325 need not show the location of any premises. [2021 c.1 §14]
 
 ## Provenance & change history
 

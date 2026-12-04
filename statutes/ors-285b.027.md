@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,11 @@ ORS 285B.027 — Breach; default. Chapter 285B (Chapter 285B), 2025 Edition.
 
 ## Full text
 
-285B.027 Breach; default.
+285B.027 Breach; default. (1) If a project sponsor fails to comply with ORS 285B.003 to 285B.030 or an agreement entered into under ORS 285B.021, the Oregon Business Development Department may seek appropriate legal remedies to secure any repayment of obligations due from the project sponsor to the Industrial Lands Loan Fund.
 
-(1) If a project sponsor fails to comply with ORS 285B.003 to 285B.030 or an agreement entered into under ORS 285B.021, the Oregon Business Development Department may seek appropriate legal remedies to secure any repayment of obligations due from the project sponsor to the Industrial Lands Loan Fund. (2)(a) If a project sponsor defaults on payments of obligations to the fund under ORS 285B.003 to 285B.030, the State of Oregon may withhold any amounts otherwise due to the project sponsor to offset against the obligations. The department may waive this right to withhold. (b) Moneys withheld under paragraph (a) of this subsection shall be deposited in the fund and shall be used to repay any account in the fund from which moneys were expended to pay obligations upon which the project sponsor defaulted. [2023 c.25 §22] 
+(2)(a) If a project sponsor defaults on payments of obligations to the fund under ORS 285B.003 to 285B.030, the State of Oregon may withhold any amounts otherwise due to the project sponsor to offset against the obligations. The department may waive this right to withhold.
+
+(b) Moneys withheld under paragraph (a) of this subsection shall be deposited in the fund and shall be used to repay any account in the fund from which moneys were expended to pay obligations upon which the project sponsor defaulted. [2023 c.25 §22]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 9.370 — Compelling delivery when attorney claims lien. Chapter 9 (Oregon S
 
 (2) Summarily inquire into the facts on which the claim of a lien is founded, and determine the same; or
 
-(3) Direct the trial of the controversy by a jury, or refer it, and upon the verdict or report, determine the same as in other cases. [Amended by 1975 c.648 §70; 1991 c.67 §2; 2003 c.14 §9] 
+(3) Direct the trial of the controversy by a jury, or refer it, and upon the verdict or report, determine the same as in other cases. [Amended by 1975 c.648 §70; 1991 c.67 §2; 2003 c.14 §9]
 
 ## Provenance & change history
 

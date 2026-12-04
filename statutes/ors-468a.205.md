@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -64,13 +64,19 @@ ORS 468A.205 — Policy; greenhouse gas emissions reduction goals. Chapter 468A 
 
 ## Full text
 
-468A.205 Policy; greenhouse gas emissions reduction goals.
+468A.205 Policy; greenhouse gas emissions reduction goals. (1) The Legislative Assembly declares that it is the policy of this state to reduce greenhouse gas emissions in Oregon pursuant to the following greenhouse gas emissions reduction goals:
 
-(1) The Legislative Assembly declares that it is the policy of this state to reduce greenhouse gas emissions in Oregon pursuant to the following greenhouse gas emissions reduction goals: (a) By 2010, arrest the growth of Oregon’s greenhouse gas emissions and begin to reduce greenhouse gas emissions. (b) By 2020, achieve greenhouse gas levels that are 10 percent below 1990 levels. (c) By 2050, achieve greenhouse gas levels that are at least 75 percent below 1990 levels.
+(a) By 2010, arrest the growth of Oregon’s greenhouse gas emissions and begin to reduce greenhouse gas emissions.
+
+(b) By 2020, achieve greenhouse gas levels that are 10 percent below 1990 levels.
+
+(c) By 2050, achieve greenhouse gas levels that are at least 75 percent below 1990 levels.
 
 (2) The Legislative Assembly declares that it is the policy of this state for state and local governments, businesses, nonprofit organizations and individual residents to prepare for the effects of global warming and by doing so, prevent and reduce the social, economic and environmental effects of global warming.
 
-(3) This section does not create any additional regulatory authority for an agency of the executive department as defined in ORS 174.112. [2007 c.907 §2] Note: See note under 468A.200. 
+(3) This section does not create any additional regulatory authority for an agency of the executive department as defined in ORS 174.112. [2007 c.907 §2]
+
+Note: See note under 468A.200.
 
 ## Provenance & change history
 

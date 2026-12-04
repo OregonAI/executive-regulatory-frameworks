@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 94.575 — Applicability of subdivision law. Chapter 94 (Real Property Devel
 
 ## Full text
 
-94.575 Applicability of subdivision law. ORS 92.010 to 92.192 apply to a planned community established under ORS 94.550 to 94.783. [1981 c.782 §4; 2021 c.97 §9] 
+94.575 Applicability of subdivision law. ORS 92.010 to 92.192 apply to a planned community established under ORS 94.550 to 94.783. [1981 c.782 §4; 2021 c.97 §9]
 
 ## Provenance & change history
 

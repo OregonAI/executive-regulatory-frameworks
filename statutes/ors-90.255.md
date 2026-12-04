@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 90.255 — Attorney fees. Chapter 90 (Residential Landlord and Tenant), 2025
 
 ## Full text
 
-90.255 Attorney fees. In any action on a rental agreement or arising under this chapter, reasonable attorney fees at trial and on appeal may be awarded to the prevailing party together with costs and necessary disbursements, notwithstanding any agreement to the contrary. As used in this section, “prevailing party” means the party in whose favor final judgment is rendered. [Formerly 91.755] 
+90.255 Attorney fees. In any action on a rental agreement or arising under this chapter, reasonable attorney fees at trial and on appeal may be awarded to the prevailing party together with costs and necessary disbursements, notwithstanding any agreement to the contrary. As used in this section, “prevailing party” means the party in whose favor final judgment is rendered. [Formerly 91.755]
 
 ## Provenance & change history
 

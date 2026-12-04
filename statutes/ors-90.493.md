@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,21 @@ ORS 90.493 — Prohibited acts following notice of conversion to condominium; da
 
 ## Full text
 
-90.493 Prohibited acts following notice of conversion to condominium; damages.
+90.493 Prohibited acts following notice of conversion to condominium; damages. (1) The landlord of a building for which a declarant of a conversion condominium has issued the tenant a notice of conversion under ORS 100.305 may not:
 
-(1) The landlord of a building for which a declarant of a conversion condominium has issued the tenant a notice of conversion under ORS 100.305 may not: (a) Give the tenant a 30-day notice without stated cause that causes the tenancy to terminate on a date that is prior to the end of the 120-day period described in ORS 100.305 or the 60-day period described in ORS 100.310; or (b) Increase the rent for the dwelling unit in excess of: (A) Any scheduled increase provided for in a written rental agreement; or (B) A percentage equal to the percentage increase in the Consumer Price Index for All Urban Consumers, West Region (All Items), as published by the Bureau of Labor Statistics of the United States Department of Labor.
+(a) Give the tenant a 30-day notice without stated cause that causes the tenancy to terminate on a date that is prior to the end of the 120-day period described in ORS 100.305 or the 60-day period described in ORS 100.310; or
 
-(2) A tenant may bring an action against a landlord that violates subsection
+(b) Increase the rent for the dwelling unit in excess of:
 
-(1) of this section to recover the greater of: (a) Six times the monthly rent for the dwelling unit; or (b) Twice the actual damages to the tenant arising out of the termination. [2007 c.705 §5; 2019 c.57 §7] 
+(A) Any scheduled increase provided for in a written rental agreement; or
+
+(B) A percentage equal to the percentage increase in the Consumer Price Index for All Urban Consumers, West Region (All Items), as published by the Bureau of Labor Statistics of the United States Department of Labor.
+
+(2) A tenant may bring an action against a landlord that violates subsection (1) of this section to recover the greater of:
+
+(a) Six times the monthly rent for the dwelling unit; or
+
+(b) Twice the actual damages to the tenant arising out of the termination. [2007 c.705 §5; 2019 c.57 §7]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,23 @@ ORS 475C.718 — Department of Revenue tax rebate agreement with qualified India
 
 ## Full text
 
-475C.718 Department of Revenue tax rebate agreement with qualified Indian tribe.
-
-(1) The Department of Revenue may enter into an agreement with the governing body of a federally recognized Indian tribe that is qualified as described in this section for the purpose of making rebate payments for an estimate of the tax on marijuana items imposed under ORS 475C.674 as described in this section.
+475C.718 Department of Revenue tax rebate agreement with qualified Indian tribe. (1) The Department of Revenue may enter into an agreement with the governing body of a federally recognized Indian tribe that is qualified as described in this section for the purpose of making rebate payments for an estimate of the tax on marijuana items imposed under ORS 475C.674 as described in this section.
 
 (2) The governing body of a federally recognized Indian tribe is qualified to enter into an agreement under this section if the governing body has entered into an agreement with the Governor, or the Governor’s designee, pursuant to ORS 475C.521.
 
-(3) The department shall provide rebates under this section for: (a) Usable marijuana sold by a marijuana retailer that holds a license issued under ORS 475C.097 that is produced by a marijuana producer that is located on tribal trust land and licensed by the governing body of a federally recognized Indian tribe that has entered into an agreement with the Governor, or the Governor’s designee, pursuant to ORS 475C.521, provided that the licensing of the marijuana producer comports with the agreement; and (b) Cannabinoid concentrates, cannabinoid extracts or cannabinoid products sold by a marijuana retailer that holds a license issued under ORS 475C.097 that are processed by a marijuana processor that is located on tribal trust land and licensed by the governing body of a federally recognized Indian tribe that has entered into an agreement with the Governor, or the Governor’s designee, pursuant to ORS 475C.521, provided that the licensing of the marijuana processor comports with the agreement.
+(3) The department shall provide rebates under this section for:
 
-(4) Payments made by the department to a federally recognized Indian tribe should represent the department’s estimate of the amount of revenue generated under ORS 475C.674 attributable to marijuana items: (a) Produced by a marijuana producer that is located on tribal trust land and licensed by the governing body of a federally recognized Indian tribe that has entered into an agreement with the Governor, or the Governor’s designee, pursuant to ORS 475C.521, provided that the licensing of the marijuana producer comports with the agreement; or (b) Processed by a marijuana processor that is located on tribal trust land and licensed by the governing body of a federally recognized Indian tribe that has entered into an agreement with the Governor, or the Governor’s designee, pursuant to ORS 475C.521, provided that the licensing of the marijuana processor comports with the agreement.
+(a) Usable marijuana sold by a marijuana retailer that holds a license issued under ORS 475C.097 that is produced by a marijuana producer that is located on tribal trust land and licensed by the governing body of a federally recognized Indian tribe that has entered into an agreement with the Governor, or the Governor’s designee, pursuant to ORS 475C.521, provided that the licensing of the marijuana producer comports with the agreement; and
 
-(5) There is continuously appropriated from the suspense account established under ORS 475C.734 the amounts necessary to make rebates pursuant to an agreement entered into under this section. [Formerly 475B.752] 
+(b) Cannabinoid concentrates, cannabinoid extracts or cannabinoid products sold by a marijuana retailer that holds a license issued under ORS 475C.097 that are processed by a marijuana processor that is located on tribal trust land and licensed by the governing body of a federally recognized Indian tribe that has entered into an agreement with the Governor, or the Governor’s designee, pursuant to ORS 475C.521, provided that the licensing of the marijuana processor comports with the agreement.
+
+(4) Payments made by the department to a federally recognized Indian tribe should represent the department’s estimate of the amount of revenue generated under ORS 475C.674 attributable to marijuana items:
+
+(a) Produced by a marijuana producer that is located on tribal trust land and licensed by the governing body of a federally recognized Indian tribe that has entered into an agreement with the Governor, or the Governor’s designee, pursuant to ORS 475C.521, provided that the licensing of the marijuana producer comports with the agreement; or
+
+(b) Processed by a marijuana processor that is located on tribal trust land and licensed by the governing body of a federally recognized Indian tribe that has entered into an agreement with the Governor, or the Governor’s designee, pursuant to ORS 475C.521, provided that the licensing of the marijuana processor comports with the agreement.
+
+(5) There is continuously appropriated from the suspense account established under ORS 475C.734 the amounts necessary to make rebates pursuant to an agreement entered into under this section. [Formerly 475B.752]
 
 ## Provenance & change history
 

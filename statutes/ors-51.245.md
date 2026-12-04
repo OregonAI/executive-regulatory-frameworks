@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 51.245 — Continuing education. Chapter 51 (Justice Courts; Jurisdiction), 
 
 ## Full text
 
-51.245 Continuing education.
+51.245 Continuing education. (1) Each justice of the peace who is not a licensee of the Oregon State Bar shall attend or participate in a minimum of 30 hours of educational programs every two calendar years. The programs shall be those conducted and supervised or approved by the Chief Justice of the Supreme Court or designee.
 
-(1) Each justice of the peace who is not a licensee of the Oregon State Bar shall attend or participate in a minimum of 30 hours of educational programs every two calendar years. The programs shall be those conducted and supervised or approved by the Chief Justice of the Supreme Court or designee.
-
-(2) Each justice of the peace who is not a licensee of the Oregon State Bar shall submit a written annual report of the hours of educational programs referred to in subsection
-
-(1) of this section that are attended or participated in by the justice during each calendar year to the Oregon Justices of the Peace Association and shall submit a copy of that report to the governing body of the county in which the justice has been elected or appointed. The report and copy shall be submitted not later than March 1 of the year following the calendar year for which the report is applicable. [1989 c.1005 §1; 1993 c.742 §39; 2025 c.32 §76] 
+(2) Each justice of the peace who is not a licensee of the Oregon State Bar shall submit a written annual report of the hours of educational programs referred to in subsection (1) of this section that are attended or participated in by the justice during each calendar year to the Oregon Justices of the Peace Association and shall submit a copy of that report to the governing body of the county in which the justice has been elected or appointed. The report and copy shall be submitted not later than March 1 of the year following the calendar year for which the report is applicable. [1989 c.1005 §1; 1993 c.742 §39; 2025 c.32 §76]
 
 ## Provenance & change history
 

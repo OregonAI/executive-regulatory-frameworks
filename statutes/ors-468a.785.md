@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 468A.785 — Pilot programs. Chapter 468A (Chapter 468A), 2025 Edition.
 
 ## Full text
 
-468A.785 Pilot programs.
+468A.785 Pilot programs. (1) Upon the advice of the Indoor Air Pollution Task Force, the Environmental Quality Commission may establish a pilot program for any product designed for household or office use that is not adequately regulated by federal law that may be a threat to human health by contaminating indoor air.
 
-(1) Upon the advice of the Indoor Air Pollution Task Force, the Environmental Quality Commission may establish a pilot program for any product designed for household or office use that is not adequately regulated by federal law that may be a threat to human health by contaminating indoor air.
+(2) The Environmental Quality Commission may establish a voluntary product-labeling pilot program to identify products with a low potential for causing indoor air pollution. [Formerly 468.359]
 
-(2) The Environmental Quality Commission may establish a voluntary product-labeling pilot program to identify products with a low potential for causing indoor air pollution. [Formerly 468.359] Note: See note under 468A.775. AGRICULTURAL OPERATIONS AND EQUIPMENT 
+Note: See note under 468A.775.
+
+AGRICULTURAL OPERATIONS AND EQUIPMENT
 
 ## Provenance & change history
 

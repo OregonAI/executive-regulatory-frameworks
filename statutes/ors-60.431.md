@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 60.431 — Authority. Chapter 60 (Private Corporations), 2025 Edition.
 
 ## Full text
 
-60.431 Authority.
+60.431 Authority. (1) A corporation may amend its articles of incorporation at any time to add, change or delete any provision if the articles of incorporation as amended would be permitted under this chapter as of the effective date of the amendment.
 
-(1) A corporation may amend its articles of incorporation at any time to add, change or delete any provision if the articles of incorporation as amended would be permitted under this chapter as of the effective date of the amendment.
-
-(2) A shareholder of the corporation does not have a vested property right resulting from any provision in the articles of incorporation, including provisions relating to management, control, capital structure, dividend entitlement, purpose or duration of the corporation. [1987 c.52 §103] 
+(2) A shareholder of the corporation does not have a vested property right resulting from any provision in the articles of incorporation, including provisions relating to management, control, capital structure, dividend entitlement, purpose or duration of the corporation. [1987 c.52 §103]
 
 ## Provenance & change history
 

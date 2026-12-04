@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,13 +58,11 @@ ORS 419C.533 — Rules. Chapter 419C (Chapter 419C), 2025 Edition.
 
 ## Full text
 
-419C.533 Rules.
-
-(1) The Psychiatric Security Review Board, by rule pursuant to ORS 183.325 to 183.410 and not inconsistent with law, may implement its policies and set out its procedure and practice requirements and may promulgate such interpretive rules as the board deems necessary or appropriate to carry out its statutory responsibilities.
+419C.533 Rules. (1) The Psychiatric Security Review Board, by rule pursuant to ORS 183.325 to 183.410 and not inconsistent with law, may implement its policies and set out its procedure and practice requirements and may promulgate such interpretive rules as the board deems necessary or appropriate to carry out its statutory responsibilities.
 
 (2) The Psychiatric Security Review Board shall adopt rules defining the type of dangerous behavior that requires the temporary placement of a young person with mental retardation in a secure hospital or facility.
 
-(3) The Psychiatric Security Review Board shall consult with the Department of Human Services about proposed rules relating to developmental disabilities and the Oregon Health Authority about proposed rules relating to mental illness before issuing proposed rules for public comment and before adopting rules under this section. [2007 c.889 §6; 2009 c.595 §372; 2025 c.56 §6] 
+(3) The Psychiatric Security Review Board shall consult with the Department of Human Services about proposed rules relating to developmental disabilities and the Oregon Health Authority about proposed rules relating to mental illness before issuing proposed rules for public comment and before adopting rules under this section. [2007 c.889 §6; 2009 c.595 §372; 2025 c.56 §6]
 
 ## Provenance & change history
 

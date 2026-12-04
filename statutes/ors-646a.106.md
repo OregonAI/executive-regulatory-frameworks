@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 646A.106 — Circumstances in which going out of business sale prohibited. C
 
 ## Full text
 
-646A.106 Circumstances in which going out of business sale prohibited. A person may not conduct a going out of business sale if a person who has an ownership interest in the business or in the merchandise to be sold is subject to a court order resulting from a civil enforcement action under ORS 646.608 or 646A.100 to 646A.110. [2007 c.820 §4] 
+646A.106 Circumstances in which going out of business sale prohibited. A person may not conduct a going out of business sale if a person who has an ownership interest in the business or in the merchandise to be sold is subject to a court order resulting from a civil enforcement action under ORS 646.608 or 646A.100 to 646A.110. [2007 c.820 §4]
 
 ## Provenance & change history
 

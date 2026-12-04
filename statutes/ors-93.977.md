@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,61 @@ ORS 93.977 — URPTDA 17. Form of instrument revoking transfer on death deed. Ch
 
 ## Full text
 
-93.977 URPTDA 17. Form of instrument revoking transfer on death deed. ORS 93.948 to 93.979 govern the effect of an instrument used to revoke a transfer on death deed. The following form may be used to create an instrument revoking a transfer on death deed: ______________________________________________________________________________ INSTRUMENT REVOKING TRANSFER ON DEATH DEED NOTICE TO OWNER This instrument revoking a transfer on death deed must be recorded before you die or it will not be effective. This instrument is effective only as to the interests in the property of the owner who signs this instrument. IDENTIFYING INFORMATION Owner or Owners of Property Making This Instrument of Revocation: Printed name: _________ Mailing address: _________ Printed name: _________ Mailing address: _________ Legal description of the property: _______________ REVOCATION I hereby revoke all my previous transfers of this property by transfer on death deed. RETURN OF INSTRUMENT After recording, the county clerk shall return the instrument to: _________ SIGNATURE OF OWNER OR OWNERS MAKING THIS DEED Signature: _________ Date: _________ Signature: _________ Date: _________ State of _________ County of _________ This instrument was acknowledged before me on ___ (date) by _________. (name(s) of person(s)) _______________ (Signature of notarial officer) (Seal, if any) _______________ Title (and Rank) My commission expires: _________ ______________________________________________________________________________ [2011 c.212 §17] Note: See note under 93.948. 
+93.977 URPTDA 17. Form of instrument revoking transfer on death deed. ORS 93.948 to 93.979 govern the effect of an instrument used to revoke a transfer on death deed. The following form may be used to create an instrument revoking a transfer on death deed: ______________________________________________________________________________ INSTRUMENT REVOKING TRANSFER ON DEATH DEED
+
+NOTICE TO OWNER
+
+This instrument revoking a transfer on death deed must be recorded before you die or it will not be effective. This instrument is effective only as to the interests in the property of the owner who signs this instrument.
+
+IDENTIFYING INFORMATION
+
+Owner or Owners of Property Making This Instrument of Revocation:
+
+Printed name: _________
+
+Mailing address: _________
+
+Printed name: _________
+
+Mailing address: _________
+
+Legal description of the property:
+
+_______________
+
+REVOCATION
+
+I hereby revoke all my previous transfers of this property by transfer on death deed.
+
+RETURN OF INSTRUMENT
+
+After recording, the county clerk shall return the instrument to: _________
+
+SIGNATURE OF OWNER OR OWNERS MAKING THIS DEED
+
+Signature: _________ Date: _________
+
+Signature: _________ Date: _________
+
+State of _________
+
+County of _________
+
+This instrument was acknowledged before me on ___ (date) by _________. (name(s) of person(s))
+
+_______________
+
+(Signature of notarial officer)
+
+(Seal, if any)
+
+_______________
+
+Title (and Rank)
+
+My commission expires: _________ ______________________________________________________________________________ [2011 c.212 §17]
+
+Note: See note under 93.948.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 419C.094 — Jurisdiction attaches at time youth taken into custody. Chapter
 
 ## Full text
 
-419C.094 Jurisdiction attaches at time youth taken into custody. Except as otherwise provided in ORS 419C.103
-
-(3) and (4), the jurisdiction of the juvenile court of the county in which a youth is taken into custody under ORS 419C.080 and 419C.088 shall attach from the time the youth is taken into custody. [1993 c.33 §162; 1993 c.546 §62; 1997 c.727 §4; 1999 c.577 §9] 
+419C.094 Jurisdiction attaches at time youth taken into custody. Except as otherwise provided in ORS 419C.103 (3) and (4), the jurisdiction of the juvenile court of the county in which a youth is taken into custody under ORS 419C.080 and 419C.088 shall attach from the time the youth is taken into custody. [1993 c.33 §162; 1993 c.546 §62; 1997 c.727 §4; 1999 c.577 §9]
 
 ## Provenance & change history
 

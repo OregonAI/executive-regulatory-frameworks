@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 419C.555 — Authority to appoint guardian. Chapter 419C (Chapter 419C), 202
 
 ## Full text
 
-419C.555 Authority to appoint guardian. Except when the court grants legal custody to the Oregon Youth Authority, the court may grant guardianship of the adjudicated youth to a private institution or agency to which the adjudicated youth is committed or to some suitable person or entity if it appears necessary to do so in the interests of the adjudicated youth. [1993 c.33 §249; 2003 c.396 §126; 2021 c.489 §93] 
+419C.555 Authority to appoint guardian. Except when the court grants legal custody to the Oregon Youth Authority, the court may grant guardianship of the adjudicated youth to a private institution or agency to which the adjudicated youth is committed or to some suitable person or entity if it appears necessary to do so in the interests of the adjudicated youth. [1993 c.33 §249; 2003 c.396 §126; 2021 c.489 §93]
 
 ## Provenance & change history
 

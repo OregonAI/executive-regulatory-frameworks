@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,15 @@ ORS 60.327 — Removal of directors by judicial proceeding. Chapter 60 (Private 
 
 ## Full text
 
-60.327 Removal of directors by judicial proceeding.
+60.327 Removal of directors by judicial proceeding. (1) The circuit court of the county where a corporation’s principal office is located or if the principal office is not in this state where its registered office is or was last located, may remove a director of the corporation from office in a proceeding commenced either by the corporation or by its shareholders holding at least 10 percent of the outstanding shares of any class if the court finds that:
 
-(1) The circuit court of the county where a corporation’s principal office is located or if the principal office is not in this state where its registered office is or was last located, may remove a director of the corporation from office in a proceeding commenced either by the corporation or by its shareholders holding at least 10 percent of the outstanding shares of any class if the court finds that: (a) The director engaged in fraudulent or dishonest conduct or gross abuse of authority or discretion with respect to the corporation; and (b) Removal is in the best interest of the corporation.
+(a) The director engaged in fraudulent or dishonest conduct or gross abuse of authority or discretion with respect to the corporation; and
+
+(b) Removal is in the best interest of the corporation.
 
 (2) The court that removes a director may bar the director from reelection for a period prescribed by the court.
 
-(3) If shareholders commence a proceeding under subsection
-
-(1) of this section, they shall make the corporation a party defendant. [1987 c.52 §76] 
+(3) If shareholders commence a proceeding under subsection (1) of this section, they shall make the corporation a party defendant. [1987 c.52 §76]
 
 ## Provenance & change history
 

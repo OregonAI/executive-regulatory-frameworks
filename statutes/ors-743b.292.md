@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,9 +54,29 @@ ORS 743B.292 — Balance billing prohibited for ground ambulance services; healt
 
 ## Full text
 
-743B.292 Balance billing prohibited for ground ambulance services; health benefit plan reimbursement rate requirements; reporting and database of established local rate; rules; penalties.
+743B.292 Balance billing prohibited for ground ambulance services; health benefit plan reimbursement rate requirements; reporting and database of established local rate; rules; penalties. (1) As used in this section:
 
-(1) As used in this section: (a) “Enrollee” has the meaning given that term in ORS 743B.005. (b) “Established local rate” means the rate established where the health care services originated for the provision of ground ambulance services through a publicly accessible process that includes an analysis of the cost to provide the ground ambulance services by: (A) The local government entity if the ground ambulance services are provided by ground ambulance services organizations that are owned or operated by the local government entity; or (B) The contract between a privately owned or operated ground ambulance services organization and the local government entity if the ground ambulance services are provided by a privately owned or operated ground ambulance services organization. (c) “Ground ambulance services” means: (A) The rendering of medical treatment and care at the scene of a medical emergency or while transporting an individual from the scene to an appropriate health care facility when the services are provided by one or more ground ambulance vehicles designed for this purpose; and (B) Transport between health care facilities when the services are medically necessary and are provided by one or more ground ambulance vehicles designed for this purpose. (d) “Ground ambulance services organization” means a public or private organization licensed by the Oregon Health Authority pursuant to ORS 682.045 to provide ground ambulance services. (e) “Health benefit plan” has the meaning given that term in ORS 743B.005, except that “health benefit plan” does not include a coverage offered by the Public Employees’ Benefit Board or the Oregon Educators Benefit Board through a commercial insurer, a health care service contractor or a third party administrator. (f) “Health care facility” means a facility that provides health care services directly to patients, including but not limited to a hospital, clinic, health care provider’s office, health maintenance organization, diagnostic or treatment center, mental health facility, behavioral health service provider, emergency services provider or hospice or nursing home. (g) “In-network” has the meaning given that term in ORS 743B.275.
+(a) “Enrollee” has the meaning given that term in ORS 743B.005.
+
+(b) “Established local rate” means the rate established where the health care services originated for the provision of ground ambulance services through a publicly accessible process that includes an analysis of the cost to provide the ground ambulance services by:
+
+(A) The local government entity if the ground ambulance services are provided by ground ambulance services organizations that are owned or operated by the local government entity; or
+
+(B) The contract between a privately owned or operated ground ambulance services organization and the local government entity if the ground ambulance services are provided by a privately owned or operated ground ambulance services organization.
+
+(c) “Ground ambulance services” means:
+
+(A) The rendering of medical treatment and care at the scene of a medical emergency or while transporting an individual from the scene to an appropriate health care facility when the services are provided by one or more ground ambulance vehicles designed for this purpose; and
+
+(B) Transport between health care facilities when the services are medically necessary and are provided by one or more ground ambulance vehicles designed for this purpose.
+
+(d) “Ground ambulance services organization” means a public or private organization licensed by the Oregon Health Authority pursuant to ORS 682.045 to provide ground ambulance services.
+
+(e) “Health benefit plan” has the meaning given that term in ORS 743B.005, except that “health benefit plan” does not include a coverage offered by the Public Employees’ Benefit Board or the Oregon Educators Benefit Board through a commercial insurer, a health care service contractor or a third party administrator.
+
+(f) “Health care facility” means a facility that provides health care services directly to patients, including but not limited to a hospital, clinic, health care provider’s office, health maintenance organization, diagnostic or treatment center, mental health facility, behavioral health service provider, emergency services provider or hospice or nursing home.
+
+(g) “In-network” has the meaning given that term in ORS 743B.275.
 
 (2) A ground ambulance service may not bill an enrollee for covered ground ambulance services if the enrollee has paid the in-network cost-sharing amount specified in the enrollee’s health benefit plan.
 
@@ -74,13 +94,21 @@ ORS 743B.292 — Balance billing prohibited for ground ambulance services; healt
 
 (9) The department shall make rules to implement the provisions described in this section.
 
-(10) The department may impose civil penalties, as described in ORS 731.988, but may not exceed $1,000 for repeated violations of this section. [2025 c.614 §2] Note: 743B.292 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743B or any series therein. See Preface to Oregon Revised Statutes for further explanation. Note: Sections 3 and 4, chapter 614, Oregon Laws 2025, provide: Sec. 3. No later than September 15, 2026, the Department of Consumer and Business Services shall submit a report in the form and manner described in ORS 192.245 to the interim committees of the Legislative Assembly related to health. The report shall include:
+(10) The department may impose civil penalties, as described in ORS 731.988, but may not exceed $1,000 for repeated violations of this section. [2025 c.614 §2]
+
+Note: 743B.292 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743B or any series therein. See Preface to Oregon Revised Statutes for further explanation.
+
+Note: Sections 3 and 4, chapter 614, Oregon Laws 2025, provide:
+
+Sec. 3. No later than September 15, 2026, the Department of Consumer and Business Services shall submit a report in the form and manner described in ORS 192.245 to the interim committees of the Legislative Assembly related to health. The report shall include:
 
 (1) All consumer complaints received by the department concerning billing for services provided by ground ambulance services organizations both before and after the implementation of section 2 of this 2025 Act [743B.292].
 
 (2) The number of contracts ground ambulance services organizations and health benefit plans entered into on or after January 1, 2026.
 
-(3) Any effect on the premium rates for health benefit plans that occurred on or after January 1, 2026, and can be attributed to the implementation of section 2 of this 2025 Act. [2025 c.614 §3] Sec. 4. Section 3 of this 2025 Act is repealed on January 2, 2027. [2025 c.614 §4] SUBSTITUTION, RESCISSION, TERMINATION AND CONTINUATION (Substitution) 
+(3) Any effect on the premium rates for health benefit plans that occurred on or after January 1, 2026, and can be attributed to the implementation of section 2 of this 2025 Act. [2025 c.614 §3]
+
+Sec. 4. Section 3 of this 2025 Act is repealed on January 2, 2027. [2025 c.614 §4]
 
 ## Provenance & change history
 

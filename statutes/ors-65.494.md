@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -62,7 +62,7 @@ ORS 65.494 — Effect of merger. Chapter 65 (Nonprofit Corporations), 2025 Editi
 
 (6) The articles of incorporation and bylaws of the surviving corporation are amended to the extent provided in the plan of merger; and
 
-(7) The memberships or shares of each nonprofit corporation, domestic business corporation or foreign business corporation that was a party to the merger that are to be converted into memberships, obligations, shares or other securities of the surviving corporation or any other corporation or into cash or other property are converted and the former holders of the memberships or shares are entitled only to the rights provided in the articles of merger. [1989 c.1010 §122; 2019 c.174 §85] 
+(7) The memberships or shares of each nonprofit corporation, domestic business corporation or foreign business corporation that was a party to the merger that are to be converted into memberships, obligations, shares or other securities of the surviving corporation or any other corporation or into cash or other property are converted and the former holders of the memberships or shares are entitled only to the rights provided in the articles of merger. [1989 c.1010 §122; 2019 c.174 §85]
 
 ## Provenance & change history
 

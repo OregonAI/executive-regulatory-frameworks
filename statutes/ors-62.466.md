@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 62.466 — Mandatory indemnification of director. Chapter 62 (Cooperatives),
 
 ## Full text
 
-62.466 Mandatory indemnification of director. Unless limited by its articles of incorporation, a cooperative shall indemnify a director who was wholly successful, on the merits or otherwise, in the defense of any proceeding to which the director was a party because of being a director of the cooperative against reasonable expenses incurred by the director in connection with the proceeding. [1995 c.195 §17] 
+62.466 Mandatory indemnification of director. Unless limited by its articles of incorporation, a cooperative shall indemnify a director who was wholly successful, on the merits or otherwise, in the defense of any proceeding to which the director was a party because of being a director of the cooperative against reasonable expenses incurred by the director in connection with the proceeding. [1995 c.195 §17]
 
 ## Provenance & change history
 

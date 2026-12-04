@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 15.415 — Localization and other factual determinations. Chapter 15 (Choice
 
 (3) Where the injury occurred. If the same conduct causes injury in more than one state, the place of injury is in the state in which most of the injurious effects occurred or may occur. If different persons suffer injury in different states by reason of the same conduct, the place of injury is determined separately for each person. If a person suffers loss by reason of injury or death of another person, the place of injury is determined based on the injury to the other person.
 
-(4) Who suffered the injury. If a claim is made for loss caused by injury or death of another person, both the claimant and the other person are considered to be injured persons. [Formerly 31.862] 
+(4) Who suffered the injury. If a claim is made for loss caused by injury or death of another person, both the claimant and the other person are considered to be injured persons. [Formerly 31.862]
 
 ## Provenance & change history
 

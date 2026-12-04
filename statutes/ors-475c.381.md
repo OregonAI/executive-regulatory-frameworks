@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475C.381 — Immunity for person making report of violation. Chapter 475C (C
 
 ## Full text
 
-475C.381 Immunity for person making report of violation. A person who, in good faith, makes a report of a violation of ORS 475C.005 to 475C.525, and who has reasonable grounds for making the report, is immune from any civil or criminal liability that otherwise might be incurred or imposed with respect to making the report or to the content of the report. The person has the same immunity with respect to participating in a judicial proceeding resulting from the report. [Formerly 475B.385] 
+475C.381 Immunity for person making report of violation. A person who, in good faith, makes a report of a violation of ORS 475C.005 to 475C.525, and who has reasonable grounds for making the report, is immune from any civil or criminal liability that otherwise might be incurred or imposed with respect to making the report or to the content of the report. The person has the same immunity with respect to participating in a judicial proceeding resulting from the report. [Formerly 475B.385]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,19 @@ ORS 276A.233 — Information technology portfolio-based management; inventory; s
 
 ## Full text
 
-276A.233 Information technology portfolio-based management; inventory; standards; rules; exception.
+276A.233 Information technology portfolio-based management; inventory; standards; rules; exception. (1) The purposes of information technology portfolio-based management are to:
 
-(1) The purposes of information technology portfolio-based management are to: (a) Ensure that state agencies link the state agencies’ information technology investments with business plans; (b) Facilitate risk assessment of information technology projects and investments; (c) Ensure that state agencies justify information technology investments on the basis of sound business cases; (d) Ensure that state agencies facilitate development and review of information technology performance related to business operations; (e) Identify projects that can cross agency and program lines to leverage resources; and (f) Assist in state government-wide planning for common, shared information technology infrastructure.
+(a) Ensure that state agencies link the state agencies’ information technology investments with business plans;
+
+(b) Facilitate risk assessment of information technology projects and investments;
+
+(c) Ensure that state agencies justify information technology investments on the basis of sound business cases;
+
+(d) Ensure that state agencies facilitate development and review of information technology performance related to business operations;
+
+(e) Identify projects that can cross agency and program lines to leverage resources; and
+
+(f) Assist in state government-wide planning for common, shared information technology infrastructure.
 
 (2) The State Chief Information Officer shall integrate state agency strategic and business planning, technology planning and budgeting and project expenditure processes into the State Chief Information Officer’s portfolio-based management and oversight of state information technology resources.
 
@@ -58,7 +68,7 @@ ORS 276A.233 — Information technology portfolio-based management; inventory; s
 
 (4) The State Chief Information Officer shall ensure that state agencies implement portfolio-based management of information technology resources in accordance with this section and with rules, policies and standards that the State Chief Information Officer adopts.
 
-(5) Before adopting rules to implement the provisions of this section, the State Chief Information Officer shall present the proposed rules to the Joint Legislative Committee on Information Management and Technology. [Formerly 184.475] 
+(5) Before adopting rules to implement the provisions of this section, the State Chief Information Officer shall present the proposed rules to the Joint Legislative Committee on Information Management and Technology. [Formerly 184.475]
 
 ## Provenance & change history
 

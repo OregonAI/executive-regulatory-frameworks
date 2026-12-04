@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 475C.417 — Seizure of marijuana items by law enforcement personnel. Chapte
 
 ## Full text
 
-475C.417 Seizure of marijuana items by law enforcement personnel.
+475C.417 Seizure of marijuana items by law enforcement personnel. (1) When a law enforcement officer arrests a person for violating ORS 475C.005 to 475C.525, the law enforcement officer may take into possession all marijuana items and other property that the arrested person has in possession, or that is on the premises, that apparently is being used in violation of ORS 475C.005 to 475C.525.
 
-(1) When a law enforcement officer arrests a person for violating ORS 475C.005 to 475C.525, the law enforcement officer may take into possession all marijuana items and other property that the arrested person has in possession, or that is on the premises, that apparently is being used in violation of ORS 475C.005 to 475C.525.
+(2) If a person arrested as described in this section is convicted, and the court finds that the marijuana items and other property have been used in violation of ORS 475C.005 to 475C.525:
 
-(2) If a person arrested as described in this section is convicted, and the court finds that the marijuana items and other property have been used in violation of ORS 475C.005 to 475C.525: (a) The marijuana items must be forfeited to an appropriate state or local law enforcement agency and must be delivered by the court or law enforcement officer, at the direction of the court, to the law enforcement agency; and (b) Subject to any other applicable law, the other property must be forfeited to the Oregon Liquor and Cannabis Commission, and must be delivered by the court or law enforcement officer, at the direction of the court, to the commission.
+(a) The marijuana items must be forfeited to an appropriate state or local law enforcement agency and must be delivered by the court or law enforcement officer, at the direction of the court, to the law enforcement agency; and
 
-(3) The commission is authorized to destroy or otherwise dispose of any property the commission receives under subsection (2)(b) of this section, provided that if the commission elects to sell the property, including furniture, furnishings, and equipment and facilities for the storing, serving or using of marijuana items, the clear proceeds of the sale must be credited to the State Treasury and deposited in the Common School Fund. [Formerly 475B.436] 
+(b) Subject to any other applicable law, the other property must be forfeited to the Oregon Liquor and Cannabis Commission, and must be delivered by the court or law enforcement officer, at the direction of the court, to the commission.
+
+(3) The commission is authorized to destroy or otherwise dispose of any property the commission receives under subsection (2)(b) of this section, provided that if the commission elects to sell the property, including furniture, furnishings, and equipment and facilities for the storing, serving or using of marijuana items, the clear proceeds of the sale must be credited to the State Treasury and deposited in the Common School Fund. [Formerly 475B.436]
 
 ## Provenance & change history
 

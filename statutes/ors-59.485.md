@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,23 +48,25 @@ ORS 59.485 — Required reporting by certain securities professionals of suspect
 
 ## Full text
 
-59.485 Required reporting by certain securities professionals of suspected financial exploitation.
+59.485 Required reporting by certain securities professionals of suspected financial exploitation. (1) Except as provided in subsection (4) of this section, a qualified individual who has reasonable cause to believe that financial exploitation of a vulnerable person with whom the qualified individual comes into contact has occurred, has been attempted or is being attempted shall, as soon as is practicable, notify the Department of Consumer and Business Services, either orally or in writing.
 
-(1) Except as provided in subsection
+(2) A notification made under subsection (1) of this section must include the following information, if known:
 
-(4) of this section, a qualified individual who has reasonable cause to believe that financial exploitation of a vulnerable person with whom the qualified individual comes into contact has occurred, has been attempted or is being attempted shall, as soon as is practicable, notify the Department of Consumer and Business Services, either orally or in writing.
+(a) The identity and address of the vulnerable person;
 
-(2) A notification made under subsection
+(b) The identity of all persons that the qualified individual believes are responsible for the suspected or attempted financial exploitation; and
 
-(1) of this section must include the following information, if known: (a) The identity and address of the vulnerable person; (b) The identity of all persons that the qualified individual believes are responsible for the suspected or attempted financial exploitation; and (c) The nature and extent of the suspected or attempted financial exploitation.
+(c) The nature and extent of the suspected or attempted financial exploitation.
 
-(3) Upon receipt of a notification under subsection
+(3) Upon receipt of a notification under subsection (1) of this section, the department shall:
 
-(1) of this section, the department shall: (a) Immediately forward the notification to the Department of Human Services; (b) If it reasonably appears that a violation of the Oregon Securities Law or rules adopted thereunder has occurred or is occurring, promptly investigate the suspected or attempted financial exploitation; and (c) If it reasonably appears that a crime has been committed or attempted, promptly notify a law enforcement agency.
+(a) Immediately forward the notification to the Department of Human Services;
 
-(4) Subsection
+(b) If it reasonably appears that a violation of the Oregon Securities Law or rules adopted thereunder has occurred or is occurring, promptly investigate the suspected or attempted financial exploitation; and
 
-(1) of this section does not apply to a qualified individual who is employed by a financial institution or trust company. [2017 c.514 §3] 
+(c) If it reasonably appears that a crime has been committed or attempted, promptly notify a law enforcement agency.
+
+(4) Subsection (1) of this section does not apply to a qualified individual who is employed by a financial institution or trust company. [2017 c.514 §3]
 
 ## Provenance & change history
 

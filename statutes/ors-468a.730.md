@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,7 @@ ORS 468A.730 — Worker certificate required; qualifications; renewal applicatio
 
 ## Full text
 
-468A.730 Worker certificate required; qualifications; renewal application; suspension or revocation.
-
-(1) Except as provided in ORS 468A.707 (1)(c) and (3), after the Environmental Quality Commission adopts rules under ORS 468A.745, no worker shall work on an asbestos abatement project unless the person holds a certificate issued by the Department of Environmental Quality or the department’s authorized representative under subsection
-
-(2) of this section.
+468A.730 Worker certificate required; qualifications; renewal application; suspension or revocation. (1) Except as provided in ORS 468A.707 (1)(c) and (3), after the Environmental Quality Commission adopts rules under ORS 468A.745, no worker shall work on an asbestos abatement project unless the person holds a certificate issued by the Department of Environmental Quality or the department’s authorized representative under subsection (2) of this section.
 
 (2) The department or an authorized representative of the department shall issue an asbestos abatement certificate to a worker who successfully completes an accredited asbestos abatement training course approved by the department.
 
@@ -60,7 +56,7 @@ ORS 468A.730 — Worker certificate required; qualifications; renewal applicatio
 
 (4) A worker or the facility owner or operator shall submit an application for an asbestos abatement certificate and renewal of a certificate according to procedures established by rule by the Environmental Quality Commission.
 
-(5) The department may suspend or revoke a certificate if a worker fails to comply with applicable health and safety rules or standards. [Formerly 468.887] 
+(5) The department may suspend or revoke a certificate if a worker fails to comply with applicable health and safety rules or standards. [Formerly 468.887]
 
 ## Provenance & change history
 

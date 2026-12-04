@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 3.280 — Court services for circuit courts. Chapter 3 (Circuit Courts Gener
 
 ## Full text
 
-3.280 Court services for circuit courts.
+3.280 Court services for circuit courts. (1) The circuit court may obtain court services by using services available without charge or, with the prior approval of the governing body of each county in the judicial district, by:
 
-(1) The circuit court may obtain court services by using services available without charge or, with the prior approval of the governing body of each county in the judicial district, by: (a) Employing or contracting for personnel or services; or (b) Contracting or entering into agreements with public or private agencies or with private firms or individuals, or any of them.
+(a) Employing or contracting for personnel or services; or
 
-(2) Court services obtained under subsection
+(b) Contracting or entering into agreements with public or private agencies or with private firms or individuals, or any of them.
 
-(1) of this section shall be subject to the supervision of the circuit court.
+(2) Court services obtained under subsection (1) of this section shall be subject to the supervision of the circuit court.
 
 (3) The compensation and expenses of personnel performing or providing court services and the expenses of providing court services shall be determined by the circuit court and shall be subject to the approval of and be paid by the county or counties making up the judicial district, subject to the Local Budget Law. For purposes of retirement benefits, personnel employed by the court may be considered county employees. Personnel performing or providing court services are not state employees, and their compensation and expenses shall not be paid by the state. [1967 c.534 §6; 1981 s.s. c.3 §22]
 

@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,25 @@ ORS 197A.386 — Crisis stabilization centers. Chapter 197A (Chapter 197A), 2025
 
 ## Full text
 
-197A.386 Crisis stabilization centers.
+197A.386 Crisis stabilization centers. (1) Within an urban growth boundary, a local government shall allow a crisis stabilization center as defined in ORS 430.626 and licensed under ORS 430.627, and may not require a plan amendment, zone change or conditional use permit for the property on which the facility is sited if the property is:
 
-(1) Within an urban growth boundary, a local government shall allow a crisis stabilization center as defined in ORS 430.626 and licensed under ORS 430.627, and may not require a plan amendment, zone change or conditional use permit for the property on which the facility is sited if the property is: (a) Owned by a public body, as defined in ORS 174.109; and (b) Adjacent to where a mental or psychiatric hospital licensed under ORS 441.025 is or will be located as established by a pending development application.
+(a) Owned by a public body, as defined in ORS 174.109; and
 
-(2) Within an urban growth boundary, a local government shall allow a mental or psychiatric hospital licensed under ORS 441.025, and may not require a plan amendment, zone change or conditional use permit for the property on which the facility is sited if the property is: (a) Zoned for: (A) Commercial uses; (B) Employment uses; (C) Public lands, not including park land; or (D) Industrial uses; and (b) Adjacent to where a crisis stabilization center as defined in ORS 430.626 and licensed under ORS 430.627 is or will be located as established by a pending development application.
+(b) Adjacent to where a mental or psychiatric hospital licensed under ORS 441.025 is or will be located as established by a pending development application.
+
+(2) Within an urban growth boundary, a local government shall allow a mental or psychiatric hospital licensed under ORS 441.025, and may not require a plan amendment, zone change or conditional use permit for the property on which the facility is sited if the property is:
+
+(a) Zoned for:
+
+(A) Commercial uses;
+
+(B) Employment uses;
+
+(C) Public lands, not including park land; or
+
+(D) Industrial uses; and
+
+(b) Adjacent to where a crisis stabilization center as defined in ORS 430.626 and licensed under ORS 430.627 is or will be located as established by a pending development application.
 
 (3) This section does not apply on land where the local government determines that the facility cannot be adequately served by water, sewer, storm water drainage or streets, or will not be adequately served at the time that development on the property is complete.
 
@@ -60,7 +74,9 @@ ORS 197A.386 — Crisis stabilization centers. Chapter 197A (Chapter 197A), 2025
 
 (5) A decision made under this section is not a land use decision as defined in ORS 197.015 and is not subject to the jurisdiction of the Land Use Board of Appeals. A decision under this section may only be appealed by writ of review under ORS 34.010 to 34.100.
 
-(6) A local government shall issue a final decision under this section within 30 days after a completed application is filed with the local government. [2025 c.559 §60] (Housing Generally) 
+(6) A local government shall issue a final decision under this section within 30 days after a completed application is filed with the local government. [2025 c.559 §60]
+
+(Housing Generally)
 
 ## Provenance & change history
 

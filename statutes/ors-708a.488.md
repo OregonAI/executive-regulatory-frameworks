@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 708A.488 — Withdrawal or payment conditioned on advance notice. Chapter 70
 
 ## Full text
 
-708A.488 Withdrawal or payment conditioned on advance notice. If an insured institution conditions withdrawal or payment on advance notice, for purposes of ORS 708A.455 to 708A.515, a request for withdrawal or payment is immediately effective and a notice of intent to withdraw is a request for withdrawal. [2015 c.244 §55] Note: 708A.488 was added to and made a part of 708A.455 to 708A.515 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+708A.488 Withdrawal or payment conditioned on advance notice. If an insured institution conditions withdrawal or payment on advance notice, for purposes of ORS 708A.455 to 708A.515, a request for withdrawal or payment is immediately effective and a notice of intent to withdraw is a request for withdrawal. [2015 c.244 §55]
+
+Note: 708A.488 was added to and made a part of 708A.455 to 708A.515 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

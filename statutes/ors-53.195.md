@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 53.195 — Change of place of trial. Chapter 53 (Criminal Actions), 2025 Edi
 
 ## Full text
 
-53.195 Change of place of trial. Change of place of trial in criminal actions in justice courts is in all manners and respects governed as provided in ORS 131.305 to 131.415. [Formerly 156.100] 
+53.195 Change of place of trial. Change of place of trial in criminal actions in justice courts is in all manners and respects governed as provided in ORS 131.305 to 131.415. [Formerly 156.100]
 
 ## Provenance & change history
 

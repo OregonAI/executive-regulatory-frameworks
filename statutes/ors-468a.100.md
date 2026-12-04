@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 468A.100 — Definitions for ORS 468A.010 and 468A.100 to 468A.180. Chapter 
 
 (3) “Participating city” or “participating county” means a city or county or part of a county, or combination thereof, meeting the population requirements of ORS 468A.105 or having had such requirements waived under ORS 468A.110 that has joined with other eligible cities or counties or parts of counties to form a regional air quality control authority.
 
-(4) “Regional authority” means a regional air quality control authority established under the provisions of ORS 468A.105. [Formerly 449.850 and then 468.500] 
+(4) “Regional authority” means a regional air quality control authority established under the provisions of ORS 468A.105. [Formerly 449.850 and then 468.500]
 
 ## Provenance & change history
 

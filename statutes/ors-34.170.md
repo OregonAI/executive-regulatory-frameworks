@@ -23,7 +23,7 @@ enacted: 1979
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.170 — Answer or motion to dismiss by defendant. Chapter 34 (Writs), 202
 
 ## Full text
 
-34.170 Answer or motion to dismiss by defendant. On the return day of the alternative writ, or such further day as the court or judge thereof may allow, the defendant on whom the writ was served may show cause by motion to dismiss or answer to the writ, in the same manner as to a complaint in an action. [Amended by 1979 c.284 §70] 
+34.170 Answer or motion to dismiss by defendant. On the return day of the alternative writ, or such further day as the court or judge thereof may allow, the defendant on whom the writ was served may show cause by motion to dismiss or answer to the writ, in the same manner as to a complaint in an action. [Amended by 1979 c.284 §70]
 
 ## Provenance & change history
 

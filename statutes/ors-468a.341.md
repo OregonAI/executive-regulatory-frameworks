@@ -23,7 +23,7 @@ enacted: 2018
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 468A.341 — Clean Communities Fund; uses. Chapter 468A (Chapter 468A), 2025
 
 ## Full text
 
-468A.341 Clean Communities Fund; uses.
-
-(1) The Clean Communities Fund is established in the State Treasury, separate and distinct from the General Fund. Interest earned by the Clean Communities Fund shall be credited to the fund.
+468A.341 Clean Communities Fund; uses. (1) The Clean Communities Fund is established in the State Treasury, separate and distinct from the General Fund. Interest earned by the Clean Communities Fund shall be credited to the fund.
 
 (2) The Clean Communities Fund consists of moneys deposited in the fund pursuant to ORS 468A.339 and any other moneys deposited in the fund from any other public or private source.
 
-(3) Moneys in the Clean Communities Fund are continuously appropriated to the Department of Environmental Quality to be used for actions to reduce public health risks from toxic air contaminants emitted by air contamination sources located within the pilot program area designated by the department under ORS 468A.339. [2018 c.102 §5] 
+(3) Moneys in the Clean Communities Fund are continuously appropriated to the Department of Environmental Quality to be used for actions to reduce public health risks from toxic air contaminants emitted by air contamination sources located within the pilot program area designated by the department under ORS 468A.339. [2018 c.102 §5]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,17 @@ ORS 90.562 — Utility and service charges; limits. Chapter 90 (Residential Land
 
 ## Full text
 
-90.562 Utility and service charges; limits.
+90.562 Utility and service charges; limits. (1) Subject to the policies of the utility or service provider and ORS 90.560 to 90.584, a landlord may provide for utilities or services to tenants by one or more of the following billing methods:
 
-(1) Subject to the policies of the utility or service provider and ORS 90.560 to 90.584, a landlord may provide for utilities or services to tenants by one or more of the following billing methods: (a) Direct billing; (b) Rent-included billing; (c) Pro rata billing; (d) Submeter billing; and (e) Park specific billing.
+(a) Direct billing;
+
+(b) Rent-included billing;
+
+(c) Pro rata billing;
+
+(d) Submeter billing; and
+
+(e) Park specific billing.
 
 (2) A landlord may not use pro rata billing for garbage collection and disposal, unless the pro rata apportionment is based upon the number and size of the garbage receptacles used by the tenant.
 
@@ -60,11 +68,23 @@ ORS 90.562 — Utility and service charges; limits. Chapter 90 (Residential Land
 
 (5) The landlord is responsible for maintaining the utility or service system, including any submeter. After any installation or maintenance of the system or submeter on a tenant’s space, the landlord shall restore the space to a condition that is substantially the same as or better than the condition of the space before the installation or maintenance.
 
-(6) A landlord may not assess a utility or service charge for water unless the water is provided to the landlord by a: (a) Public utility as defined in ORS 757.005; (b) Municipal utility operating under ORS chapter 225; (c) People’s utility district organized under ORS chapter 261; (d) Cooperative organized under ORS chapter 62; (e) Domestic water supply district organized under ORS chapter 264; or (f) Water improvement district organized under ORS chapter 552.
+(6) A landlord may not assess a utility or service charge for water unless the water is provided to the landlord by a:
+
+(a) Public utility as defined in ORS 757.005;
+
+(b) Municipal utility operating under ORS chapter 225;
+
+(c) People’s utility district organized under ORS chapter 261;
+
+(d) Cooperative organized under ORS chapter 62;
+
+(e) Domestic water supply district organized under ORS chapter 264; or
+
+(f) Water improvement district organized under ORS chapter 552.
 
 (7) A landlord that provides utilities or services only to tenants of the landlord in compliance with ORS 90.560 to 90.584 is not a public utility for purposes of ORS chapter 757.
 
-(8) The authority of a utility or service provider to apply policy regarding the billing methods does not authorize the utility or service provider to dictate either the amount billed to tenants or the rate at which tenants are billed under ORS 90.560 to 90.584. [Formerly 90.532] 
+(8) The authority of a utility or service provider to apply policy regarding the billing methods does not authorize the utility or service provider to dictate either the amount billed to tenants or the rate at which tenants are billed under ORS 90.560 to 90.584. [Formerly 90.532]
 
 ## Provenance & change history
 

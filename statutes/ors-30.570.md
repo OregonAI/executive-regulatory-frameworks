@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.570 — Action to annul corporate existence on direction of Governor. Cha
 
 ## Full text
 
-30.570 Action to annul corporate existence on direction of Governor. An action may be maintained in the name of the state, whenever the Governor shall so direct, against a corporation either public or private, for the purpose of avoiding the Act of incorporation, or an Act renewing or modifying its corporate existence, on the ground that such Act was procured upon some fraudulent suggestion or concealment of a material fact by the persons incorporated, or some of them, or with their knowledge and consent; or for annulling the existence of a corporation formed under any general law of this state, on the ground that such incorporation, or any renewal or modification thereof, was procured in like manner. 
+30.570 Action to annul corporate existence on direction of Governor. An action may be maintained in the name of the state, whenever the Governor shall so direct, against a corporation either public or private, for the purpose of avoiding the Act of incorporation, or an Act renewing or modifying its corporate existence, on the ground that such Act was procured upon some fraudulent suggestion or concealment of a material fact by the persons incorporated, or some of them, or with their knowledge and consent; or for annulling the existence of a corporation formed under any general law of this state, on the ground that such incorporation, or any renewal or modification thereof, was procured in like manner.
 
 ## Provenance & change history
 

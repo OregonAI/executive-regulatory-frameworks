@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,13 +50,17 @@ ORS 181A.570 — Certification of full-time department employees. Chapter 181A (
 
 ## Full text
 
-181A.570 Certification of full-time department employees.
-
-(1) Notwithstanding any other provision of law, any full-time employee of the Department of Public Safety Standards and Training who possesses the requisite qualifications may be certified or recertified as a police officer, certified reserve officer, corrections officer, parole and probation officer, fire service professional, telecommunicator or emergency medical dispatcher.
+181A.570 Certification of full-time department employees. (1) Notwithstanding any other provision of law, any full-time employee of the Department of Public Safety Standards and Training who possesses the requisite qualifications may be certified or recertified as a police officer, certified reserve officer, corrections officer, parole and probation officer, fire service professional, telecommunicator or emergency medical dispatcher.
 
 (2) A department employee who is certified as a police, certified reserve, corrections or parole and probation officer may exercise the authority granted by law to such officers. This includes, but is not limited to, the authority to possess material that is otherwise contraband under the laws of this state in the performance of official duties and the authority to carry a firearm or other weapon concealed.
 
-(3) A department employee who is certified as a police, certified reserve, corrections or parole and probation officer, a fire service professional, a telecommunicator or an emergency medical dispatcher is considered to be employed as a full-time public safety officer in the discipline in which certification is held under this section for the following purposes: (a) Denying, suspending or revoking certification under ORS 181A.630, 181A.640 and 181A.650; (b) Determining eligibility to apply for benefits from the Public Safety Memorial Fund under ORS 243.954 to 243.974; and (c) Determining eligibility to be honored at the memorial created pursuant to section 1, chapter 508, Oregon Laws 1987. [Formerly 181.651] 
+(3) A department employee who is certified as a police, certified reserve, corrections or parole and probation officer, a fire service professional, a telecommunicator or an emergency medical dispatcher is considered to be employed as a full-time public safety officer in the discipline in which certification is held under this section for the following purposes:
+
+(a) Denying, suspending or revoking certification under ORS 181A.630, 181A.640 and 181A.650;
+
+(b) Determining eligibility to apply for benefits from the Public Safety Memorial Fund under ORS 243.954 to 243.974; and
+
+(c) Determining eligibility to be honored at the memorial created pursuant to section 1, chapter 508, Oregon Laws 1987. [Formerly 181.651]
 
 ## Provenance & change history
 

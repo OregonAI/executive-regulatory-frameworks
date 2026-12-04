@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,21 @@ ORS 81.248 — Requirements for effective financing statement; amendment; durati
 
 ## Full text
 
-81.248 Requirements for effective financing statement; amendment; duration; lapse; fee; rules.
+81.248 Requirements for effective financing statement; amendment; duration; lapse; fee; rules. (1) An effective financing statement for farm products as defined in ORS 81.230 is sufficient to register a security interest in a farm product if the statement:
 
-(1) An effective financing statement for farm products as defined in ORS 81.230 is sufficient to register a security interest in a farm product if the statement: (a) Contains the name and address of the secured party; (b) Contains the name and address of each person, whether or not a debtor, subjecting the farm products to the security interest; (c) Contains the approved unique identifier of each person described in paragraph (b) of this subsection; (d) Describes the farm products subject to the security interest created by the debtor, including the amount of the farm products when applicable, and identifies the county in this state in which the farm products are produced or located; (e) Is signed, authorized or otherwise authenticated by the debtor; (f) Is an original or reproduced copy of the original; and (g) Is accompanied by the required filing fee.
+(a) Contains the name and address of the secured party;
+
+(b) Contains the name and address of each person, whether or not a debtor, subjecting the farm products to the security interest;
+
+(c) Contains the approved unique identifier of each person described in paragraph (b) of this subsection;
+
+(d) Describes the farm products subject to the security interest created by the debtor, including the amount of the farm products when applicable, and identifies the county in this state in which the farm products are produced or located;
+
+(e) Is signed, authorized or otherwise authenticated by the debtor;
+
+(f) Is an original or reproduced copy of the original; and
+
+(g) Is accompanied by the required filing fee.
 
 (2) An effective financing statement must be amended in writing within three months, similarly signed, authorized or otherwise authenticated, and filed, to reflect material changes.
 
@@ -62,7 +74,7 @@ ORS 81.248 — Requirements for effective financing statement; amendment; durati
 
 (6) An effective financing statement is sufficient if it complies with this section even though it contains minor errors that are not seriously misleading.
 
-(7) The requirement under this section that a document be signed, authorized or otherwise authenticated by the debtor or the secured party is satisfied if the debtor has executed a security agreement granting a security interest in the farm products to the secured party. [Formerly 80.115] 
+(7) The requirement under this section that a document be signed, authorized or otherwise authenticated by the debtor or the secured party is satisfied if the debtor has executed a security agreement granting a security interest in the farm products to the secured party. [Formerly 80.115]
 
 ## Provenance & change history
 

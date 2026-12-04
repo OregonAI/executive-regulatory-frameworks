@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,9 +49,21 @@ ORS 92.430 — Notice to purchaser of cancellation rights; form. Chapter 92 (Sub
 
 ## Full text
 
-92.430 Notice to purchaser of cancellation rights; form.
+92.430 Notice to purchaser of cancellation rights; form. (1) Subject to ORS 92.427 (7), the first written real property sales contract signed by the purchaser for the sale of a lot, parcel or interest in a subdivision or series partition shall contain, either upon the first page of such contract or upon a separate sheet attached to such first page, the following notice in at least 8-point type: ______________________________________________________________________________ NOTICE TO PURCHASER
 
-(1) Subject to ORS 92.427 (7), the first written real property sales contract signed by the purchaser for the sale of a lot, parcel or interest in a subdivision or series partition shall contain, either upon the first page of such contract or upon a separate sheet attached to such first page, the following notice in at least 8-point type: ______________________________________________________________________________ NOTICE TO PURCHASER BY SIGNING THIS AGREEMENT YOU ARE INCURRING A CONTRACTUAL OBLIGATION TO PURCHASE AN INTEREST IN LAND. HOWEVER, YOU HAVE THREE BUSINESS DAYS AFTER SIGNING THIS AGREEMENT TO CANCEL THE AGREEMENT BY WRITTEN NOTICE TO THE SELLER OR THE SELLER’S AGENT AT THE FOLLOWING ADDRESS: ____________ ____________ ____________ ____________ ____________ BEFORE EXECUTING THIS AGREEMENT, OR BEFORE THE THREE-DAY CANCELLATION PERIOD ENDS, YOU SHOULD DO THE FOLLOWING:
+BY SIGNING THIS AGREEMENT YOU ARE INCURRING A CONTRACTUAL OBLIGATION TO PURCHASE AN INTEREST IN LAND. HOWEVER, YOU HAVE THREE BUSINESS DAYS AFTER SIGNING THIS AGREEMENT TO CANCEL THE AGREEMENT BY WRITTEN NOTICE TO THE SELLER OR THE SELLER’S AGENT AT THE FOLLOWING ADDRESS:
+
+____________
+
+____________
+
+____________
+
+____________
+
+____________
+
+BEFORE EXECUTING THIS AGREEMENT, OR BEFORE THE THREE-DAY CANCELLATION PERIOD ENDS, YOU SHOULD DO THE FOLLOWING:
 
 (1) CAREFULLY EXAMINE THE PUBLIC REPORT, IF ANY, ON THE SUBDIVISION OR SERIES PARTITION AND ANY ACCOMPANYING INFORMATION DELIVERED BY THE SELLER.
 
@@ -59,11 +71,7 @@ ORS 92.430 — Notice to purchaser of cancellation rights; form. Chapter 92 (Sub
 
 (3) INQUIRE OF THE SELLER AND THE LENDER WHAT THE AMOUNT OF THE CLOSING COSTS WILL BE. ______________________________________________________________________________
 
-(2) A copy of the notice set forth in subsection
-
-(1) of this section shall be given to each purchaser under a contract described in subsection
-
-(1) of this section at the time of or immediately following the purchaser’s signing of such contract, for the use of the purchaser. [1975 c.643 §17; 1983 c.570 §21] 
+(2) A copy of the notice set forth in subsection (1) of this section shall be given to each purchaser under a contract described in subsection (1) of this section at the time of or immediately following the purchaser’s signing of such contract, for the use of the purchaser. [1975 c.643 §17; 1983 c.570 §21]
 
 ## Provenance & change history
 

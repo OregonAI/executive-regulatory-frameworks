@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,23 +48,17 @@ ORS 36.695 — Remedies; fees and expenses of arbitration proceeding. Chapter 36
 
 ## Full text
 
-36.695 Remedies; fees and expenses of arbitration proceeding.
-
-(1) An arbitrator may award punitive damages or other exemplary relief if such an award is authorized by law in a civil action involving the same claim and the evidence produced at the hearing justifies the award under the legal standards otherwise applicable to the claim.
+36.695 Remedies; fees and expenses of arbitration proceeding. (1) An arbitrator may award punitive damages or other exemplary relief if such an award is authorized by law in a civil action involving the same claim and the evidence produced at the hearing justifies the award under the legal standards otherwise applicable to the claim.
 
 (2) An arbitrator may award reasonable attorney fees and other reasonable expenses of arbitration as may be specified in the arbitration agreement if such an award is authorized by law in a civil action involving the same claim or by the agreement of the parties to the arbitration proceeding.
 
-(3) As to all remedies other than those authorized by subsections
-
-(1) and
-
-(2) of this section, an arbitrator may order such remedies as the arbitrator considers just and appropriate under the circumstances of the arbitration proceeding. The fact that such a remedy could not or would not be granted by the court is not a ground for refusing to confirm an award under ORS 36.700 or for vacating an award under ORS 36.705.
+(3) As to all remedies other than those authorized by subsections (1) and (2) of this section, an arbitrator may order such remedies as the arbitrator considers just and appropriate under the circumstances of the arbitration proceeding. The fact that such a remedy could not or would not be granted by the court is not a ground for refusing to confirm an award under ORS 36.700 or for vacating an award under ORS 36.705.
 
 (4) An arbitrator’s expenses and fees, together with other expenses, must be paid as provided in the award.
 
-(5) If an arbitrator awards punitive damages or other exemplary relief under subsection
+(5) If an arbitrator awards punitive damages or other exemplary relief under subsection (1) of this section, the arbitrator shall specify in the award the basis in fact justifying and the basis in law authorizing the award and state separately the amount of the punitive damages or other exemplary relief. [2003 c.598 §21]
 
-(1) of this section, the arbitrator shall specify in the award the basis in fact justifying and the basis in law authorizing the award and state separately the amount of the punitive damages or other exemplary relief. [2003 c.598 §21] Note: See note under 36.600. 
+Note: See note under 36.600.
 
 ## Provenance & change history
 

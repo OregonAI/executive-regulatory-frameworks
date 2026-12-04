@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 19.240 — How appeal to Court of Appeals taken. Chapter 19 (Appeals), 2025 
 
 ## Full text
 
-19.240 How appeal to Court of Appeals taken.
+19.240 How appeal to Court of Appeals taken. (1) An appeal to the Court of Appeals shall be taken in the manner prescribed in this chapter.
 
-(1) An appeal to the Court of Appeals shall be taken in the manner prescribed in this chapter.
+(2) The appeal shall be taken by causing a notice of appeal, in the form prescribed by ORS 19.250, to be served:
 
-(2) The appeal shall be taken by causing a notice of appeal, in the form prescribed by ORS 19.250, to be served: (a) On all parties who have appeared in the action, suit or proceeding; (b) On the trial court administrator; and (c) On the trial court transcript coordinator, if applicable and if a transcript is designated in connection with the appeal.
+(a) On all parties who have appeared in the action, suit or proceeding;
 
-(3) The original of the notice with proof of service indorsed thereon or affixed thereto shall be filed with the Court of Appeals. [Formerly 19.023; 1999 c.367 §2; 2025 c.268 §30d] 
+(b) On the trial court administrator; and
+
+(c) On the trial court transcript coordinator, if applicable and if a transcript is designated in connection with the appeal.
+
+(3) The original of the notice with proof of service indorsed thereon or affixed thereto shall be filed with the Court of Appeals. [Formerly 19.023; 1999 c.367 §2; 2025 c.268 §30d]
 
 ## Provenance & change history
 

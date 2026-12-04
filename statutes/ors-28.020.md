@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 28.020 — Declarations as to writings and laws. Chapter 28 (Declaratory Jud
 
 ## Full text
 
-28.020 Declarations as to writings and laws. Any person interested under a deed, will, written contract or other writing constituting a contract, or whose rights, status or other legal relations are affected by a constitution, statute, municipal charter, ordinance, contract or franchise may have determined any question of construction or validity arising under any such instrument, constitution, statute, municipal charter, ordinance, contract or franchise and obtain a declaration of rights, status or other legal relations thereunder. 
+28.020 Declarations as to writings and laws. Any person interested under a deed, will, written contract or other writing constituting a contract, or whose rights, status or other legal relations are affected by a constitution, statute, municipal charter, ordinance, contract or franchise may have determined any question of construction or validity arising under any such instrument, constitution, statute, municipal charter, ordinance, contract or franchise and obtain a declaration of rights, status or other legal relations thereunder.
 
 ## Provenance & change history
 

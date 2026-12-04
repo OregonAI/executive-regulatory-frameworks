@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,15 +50,25 @@ ORS 475C.089 — Cannabinoid concentrate; kief. Chapter 475C (Chapter 475C), 202
 
 ## Full text
 
-475C.089 Cannabinoid concentrate; kief.
+475C.089 Cannabinoid concentrate; kief. (1) Notwithstanding ORS 475C.085, a marijuana producer that holds a license issued under ORS 475C.065 and has a mature marijuana plant grow canopy described in subsection (2) of this section may process marijuana into a cannabinoid concentrate if the process involves separating cannabinoids from marijuana by:
 
-(1) Notwithstanding ORS 475C.085, a marijuana producer that holds a license issued under ORS 475C.065 and has a mature marijuana plant grow canopy described in subsection
+(a) A mechanical process; or
 
-(2) of this section may process marijuana into a cannabinoid concentrate if the process involves separating cannabinoids from marijuana by: (a) A mechanical process; or (b) An extraction process using water as the solvent.
+(b) An extraction process using water as the solvent.
 
-(2) To be eligible to process marijuana into a cannabinoid concentrate under this section, a marijuana producer must have a mature marijuana plant grow canopy, as restricted by the Oregon Liquor and Cannabis Commission under ORS 475C.077, that does not exceed: (a) For marijuana grown outdoors, 5,000 square feet; or (b) For marijuana grown indoors, 1,250 square feet. (3)(a) A marijuana producer that holds a license issued under ORS 475C.065 and that has a plant grow canopy determined by rule by the commission, may produce and transfer kief. (b) For purposes of this subsection, “kief” means the resinous trichomes of marijuana that accumulate or fall off when marijuana flowers are sifted through a mesh screen or sieve.
+(2) To be eligible to process marijuana into a cannabinoid concentrate under this section, a marijuana producer must have a mature marijuana plant grow canopy, as restricted by the Oregon Liquor and Cannabis Commission under ORS 475C.077, that does not exceed:
 
-(4) The processing of marijuana under this section must comport with any reasonable condition adopted under ORS 475C.449 that is imposed on the manner in which a marijuana processor licensed under ORS 475C.085 may process marijuana. [Formerly 475B.096] (License to Sell Marijuana Items at Wholesale) 
+(a) For marijuana grown outdoors, 5,000 square feet; or
+
+(b) For marijuana grown indoors, 1,250 square feet.
+
+(3)(a) A marijuana producer that holds a license issued under ORS 475C.065 and that has a plant grow canopy determined by rule by the commission, may produce and transfer kief.
+
+(b) For purposes of this subsection, “kief” means the resinous trichomes of marijuana that accumulate or fall off when marijuana flowers are sifted through a mesh screen or sieve.
+
+(4) The processing of marijuana under this section must comport with any reasonable condition adopted under ORS 475C.449 that is imposed on the manner in which a marijuana processor licensed under ORS 475C.085 may process marijuana. [Formerly 475B.096]
+
+(License to Sell Marijuana Items at Wholesale)
 
 ## Provenance & change history
 

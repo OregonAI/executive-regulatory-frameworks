@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 431A.204 — Seizure and forfeiture of contraband products; appeal. Chapter 
 
 ## Full text
 
-431A.204 Seizure and forfeiture of contraband products; appeal.
-
-(1) For purposes of this section, a tobacco product or inhalant delivery system sold or held for sale at or from a premises for which a license has not been issued under ORS 431A.198 is a contraband tobacco product or contraband inhalant delivery system.
+431A.204 Seizure and forfeiture of contraband products; appeal. (1) For purposes of this section, a tobacco product or inhalant delivery system sold or held for sale at or from a premises for which a license has not been issued under ORS 431A.198 is a contraband tobacco product or contraband inhalant delivery system.
 
 (2) A contraband tobacco product or contraband inhalant delivery system found by the Department of Revenue or a law enforcement agency may be seized immediately by the department or agency and is subject to forfeiture. If seized and forfeited under this section, the contraband tobacco product or the contraband inhalant delivery system must be destroyed.
 
-(3) Notwithstanding ORS 305.280 or 323.416, a seizure and forfeiture made under this section may be appealed to the magistrate division of the Oregon Tax Court within 30 days of the date of the seizure in the manner provided in ORS 305.404 to 305.560. [2021 c.586 §9] 
+(3) Notwithstanding ORS 305.280 or 323.416, a seizure and forfeiture made under this section may be appealed to the magistrate division of the Oregon Tax Court within 30 days of the date of the seizure in the manner provided in ORS 305.404 to 305.560. [2021 c.586 §9]
 
 ## Provenance & change history
 

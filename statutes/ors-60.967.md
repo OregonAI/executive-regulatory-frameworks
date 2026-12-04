@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 60.967 — Corporations incorporated under special acts. Chapter 60 (Private
 
 ## Full text
 
-60.967 Corporations incorporated under special acts. The shareholders of any private incorporation incorporated by any special Act of the Legislative Assembly before December 31, 1953, may incorporate themselves under this chapter at any time after June 15, 1987, while the corporation exists for the purpose of carrying on the enterprise, business, pursuit or occupation for which they were specially incorporated. The filing of the articles of incorporation shall be deemed a surrender of the special incorporation, but not of any vested right thereunder, and thereafter the corporation shall have the powers and privileges, and be subject to the liabilities and limitations provided by this chapter and not otherwise. [1987 c.52 §179; 1989 c.1040 §35] 
+60.967 Corporations incorporated under special acts. The shareholders of any private incorporation incorporated by any special Act of the Legislative Assembly before December 31, 1953, may incorporate themselves under this chapter at any time after June 15, 1987, while the corporation exists for the purpose of carrying on the enterprise, business, pursuit or occupation for which they were specially incorporated. The filing of the articles of incorporation shall be deemed a surrender of the special incorporation, but not of any vested right thereunder, and thereafter the corporation shall have the powers and privileges, and be subject to the liabilities and limitations provided by this chapter and not otherwise. [1987 c.52 §179; 1989 c.1040 §35]
 
 ## Provenance & change history
 

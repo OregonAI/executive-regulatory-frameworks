@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -62,7 +62,11 @@ ORS 90.860 — Definitions for ORS 90.865 to 90.875. Chapter 90 (Residential Lan
 
 (6) “Secured party” has the meaning given that term in ORS 79.1050; and
 
-(7) “Seller” has the meaning given that term in ORS 72.1030. [2001 c.112 §1; 2005 c.22 §70] Note: 90.860 to 90.875 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 90 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. Note: 79.1050 and 79.1070 were repealed by section 187, chapter 445, Oregon Laws 2001. The text of 90.860 was not amended by enactment of the Legislative Assembly to reflect the repeal. Editorial adjustment of 90.860 for the repeal of 79.1050 and 79.1070 has not been made. 
+(7) “Seller” has the meaning given that term in ORS 72.1030. [2001 c.112 §1; 2005 c.22 §70]
+
+Note: 90.860 to 90.875 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 90 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
+
+Note: 79.1050 and 79.1070 were repealed by section 187, chapter 445, Oregon Laws 2001. The text of 90.860 was not amended by enactment of the Legislative Assembly to reflect the repeal. Editorial adjustment of 90.860 for the repeal of 79.1050 and 79.1070 has not been made.
 
 ## Provenance & change history
 

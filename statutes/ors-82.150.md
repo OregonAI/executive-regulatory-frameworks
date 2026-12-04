@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 82.150 — Definitions for ORS 82.160 and 82.170. Chapter 82 (Interest; Repa
 
 (1) “Loan” means a loan of money that is primarily for personal, family or household use made by a person who is regularly engaged in the business of lending money.
 
-(2) “Loan agreement” means the written document issued in connection with a loan that sets forth the terms upon which the loan is made. [1973 c.611 §3; 1987 c.716 §1] 
+(2) “Loan agreement” means the written document issued in connection with a loan that sets forth the terms upon which the loan is made. [1973 c.611 §3; 1987 c.716 §1]
 
 ## Provenance & change history
 

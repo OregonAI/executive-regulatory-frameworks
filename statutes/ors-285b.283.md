@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 285B.283 — Policy. Chapter 285B (Chapter 285B), 2025 Edition.
 
 (3) To emphasize industry development in those sectors of the economy in which Oregon firms face national and international competition.
 
-(4) To provide an adequate supply of industrial and traded sector sites that are available for immediate development. [Formerly 285.767; 2003 c.800 §22; 2009 c.830 §81] 
+(4) To provide an adequate supply of industrial and traded sector sites that are available for immediate development. [Formerly 285.767; 2003 c.800 §22; 2009 c.830 §81]
 
 ## Provenance & change history
 

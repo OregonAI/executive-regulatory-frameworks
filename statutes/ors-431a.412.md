@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,19 @@ ORS 431A.412 — Department of Human Services as lead state agency for clean air
 
 ## Full text
 
-431A.412 Department of Human Services as lead state agency for clean air shelter operations.
+431A.412 Department of Human Services as lead state agency for clean air shelter operations. (1) As used in this section:
 
-(1) As used in this section: (a) “Public education provider” has the meaning given that term in ORS 326.545. (b) “Support” includes, but is not limited to, providing technical expertise, equipment, staff assistance, training and general assistance.
+(a) “Public education provider” has the meaning given that term in ORS 326.545.
 
-(2) The Department of Human Services is the lead state agency for supporting operations for spaces that provide cleaner air, warming or cooling. The department shall: (a) Consult and collaborate with the Oregon Health Authority to align practices for voluntary evacuations and emergency sheltering operations. (b) Coordinate with the authority in setting priorities for awarding grants described in ORS 431A.410. (c) Provide support to the local agencies, public education providers, federally recognized Indian tribes in Oregon, nonprofits and faith-based organizations that take lead roles in operating and planning spaces that provide cleaner air, warming or cooling. [2021 c.592 §14a; 2022 c.86 §§31,31a; 2023 c.611 §7] 
+(b) “Support” includes, but is not limited to, providing technical expertise, equipment, staff assistance, training and general assistance.
+
+(2) The Department of Human Services is the lead state agency for supporting operations for spaces that provide cleaner air, warming or cooling. The department shall:
+
+(a) Consult and collaborate with the Oregon Health Authority to align practices for voluntary evacuations and emergency sheltering operations.
+
+(b) Coordinate with the authority in setting priorities for awarding grants described in ORS 431A.410.
+
+(c) Provide support to the local agencies, public education providers, federally recognized Indian tribes in Oregon, nonprofits and faith-based organizations that take lead roles in operating and planning spaces that provide cleaner air, warming or cooling. [2021 c.592 §14a; 2022 c.86 §§31,31a; 2023 c.611 §7]
 
 ## Provenance & change history
 

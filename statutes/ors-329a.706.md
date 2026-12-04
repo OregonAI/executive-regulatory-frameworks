@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,25 @@ ORS 329A.706 — Program implementation; tax credit certificates; rules. Chapter
 
 ## Full text
 
-329A.706 Program implementation; tax credit certificates; rules.
+329A.706 Program implementation; tax credit certificates; rules. (1) For the purpose of implementing the program established under ORS 329A.703, the Early Learning Council, in collaboration with the Department of Early Learning and Care, shall:
 
-(1) For the purpose of implementing the program established under ORS 329A.703, the Early Learning Council, in collaboration with the Department of Early Learning and Care, shall: (a) Adopt rules. (b) Identify child care goals that are consistent with the purposes provided in ORS 329A.703 (2). The goals identified under this paragraph shall take into account state resources and needs. (2)(a) The department shall issue tax credit certificates in the chronological order in which the contributions are received by the department. The department shall issue tax credit certificates to contributors until the total value of all certificates issued by the department for the calendar year equals $500,000. Each issued certificate shall state the value of the contribution being certified as eligible for the tax credit allowed under ORS 315.213. (b) The department may not issue a tax credit certificate to a taxpayer to the extent the credit value to be certified, when added to the total credit value previously certified by the department under paragraph (a) of this subsection for the calendar year exceeds $500,000. (c) Qualified contributions shall be deposited in the Child Care Fund.
+(a) Adopt rules.
+
+(b) Identify child care goals that are consistent with the purposes provided in ORS 329A.703 (2). The goals identified under this paragraph shall take into account state resources and needs.
+
+(2)(a) The department shall issue tax credit certificates in the chronological order in which the contributions are received by the department. The department shall issue tax credit certificates to contributors until the total value of all certificates issued by the department for the calendar year equals $500,000. Each issued certificate shall state the value of the contribution being certified as eligible for the tax credit allowed under ORS 315.213.
+
+(b) The department may not issue a tax credit certificate to a taxpayer to the extent the credit value to be certified, when added to the total credit value previously certified by the department under paragraph (a) of this subsection for the calendar year exceeds $500,000.
+
+(c) Qualified contributions shall be deposited in the Child Care Fund.
 
 (3) A taxpayer that receives a notice of denial of a tax credit certificate or that receives a tax credit certificate issued for an amount that is less than the amount contributed may request a refund for the amount contributed within 90 days of the denial or issuance of the certificate by the department. The department must send notice of a denial or changed amount and refund the amount for which a tax credit will not be granted within 30 days after receiving the request. The refund shall be made from the Child Care Fund.
 
 (4) The Early Learning Council may establish by rule any other provisions required to implement the program established under ORS 329A.700 to 329A.712.
 
-(5) The Department of Early Learning and Care shall provide information to the Department of Revenue about all tax credit certificates issued under subsection
+(5) The Department of Early Learning and Care shall provide information to the Department of Revenue about all tax credit certificates issued under subsection (2) of this section, if required by ORS 315.058. [Formerly 657A.706; 2015 c.701 §23; 2017 c.186 §2; 2019 c.483 §21; 2023 c.554 §39]
 
-(2) of this section, if required by ORS 315.058. [Formerly 657A.706; 2015 c.701 §23; 2017 c.186 §2; 2019 c.483 §21; 2023 c.554 §39] Note: See note under 329A.700. 
+Note: See note under 329A.700.
 
 ## Provenance & change history
 

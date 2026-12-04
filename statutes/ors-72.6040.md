@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 72.6040 — Buyer’s options as to salvage of rightfully rejected goods. Ch
 
 ## Full text
 
-72.6040 Buyer’s options as to salvage of rightfully rejected goods. Subject to the provisions of ORS 72.6030 on perishables if the seller gives no instructions within a reasonable time after notification of rejection the buyer may store the rejected goods for the seller’s account or reship them to the seller or resell them for the seller’s account with reimbursement as provided in ORS 72.6030. Such action is not acceptance or conversion. [1961 c.726 §72.6040] 
+72.6040 Buyer’s options as to salvage of rightfully rejected goods. Subject to the provisions of ORS 72.6030 on perishables if the seller gives no instructions within a reasonable time after notification of rejection the buyer may store the rejected goods for the seller’s account or reship them to the seller or resell them for the seller’s account with reimbursement as provided in ORS 72.6030. Such action is not acceptance or conversion. [1961 c.726 §72.6040]
 
 ## Provenance & change history
 

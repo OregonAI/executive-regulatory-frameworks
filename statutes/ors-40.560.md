@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 40.560 — Rule 1003. Admissibility of duplicates. Chapter 40 (Evidence Code
 
 (1) A genuine question is raised as to the authenticity of the original; or
 
-(2) In the circumstances it would be unfair to admit the duplicate in lieu of the original. [1981 c.892 §73] 
+(2) In the circumstances it would be unfair to admit the duplicate in lieu of the original. [1981 c.892 §73]
 
 ## Provenance & change history
 

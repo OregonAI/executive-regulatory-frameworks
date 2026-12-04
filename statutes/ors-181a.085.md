@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 181A.085 — Targeted enforcement program; rules. Chapter 181A (State Police
 
 ## Full text
 
-181A.085 Targeted enforcement program; rules.
-
-(1) The Department of State Police shall develop a targeted enforcement program for the purpose of improving public safety. The program shall be designed to reduce fatalities, physical injury and property damage by allocating patrol resources based on motor vehicle accident data compiled by the Department of Transportation.
+181A.085 Targeted enforcement program; rules. (1) The Department of State Police shall develop a targeted enforcement program for the purpose of improving public safety. The program shall be designed to reduce fatalities, physical injury and property damage by allocating patrol resources based on motor vehicle accident data compiled by the Department of Transportation.
 
 (2) The Department of Transportation shall provide motor vehicle accident data to the Department of State Police for use in the targeted enforcement program.
 
-(3) The Department of State Police may adopt rules to carry out the provisions of this section. [Formerly 181.045] Note: 181A.085 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 181A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(3) The Department of State Police may adopt rules to carry out the provisions of this section. [Formerly 181.045]
+
+Note: 181A.085 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 181A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

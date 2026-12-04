@@ -23,7 +23,7 @@ enacted: 1963
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 83.100 — Extra charges; miscellaneous provisions of contract. Chapter 83 (
 
 ## Full text
 
-83.100 Extra charges; miscellaneous provisions of contract.
+83.100 Extra charges; miscellaneous provisions of contract. (1) Except as provided in ORS 20.082, the holder of any retail installment contract or retail charge agreement may not collect any delinquency or collection charges, including any attorney’s fee and court costs and disbursements, unless the contract or charge agreement so provides. In such cases, the charges shall be reasonable, and no attorney’s fee may be recovered unless the contract or charge agreement is referred for collection to an attorney not a salaried employee of the holder.
 
-(1) Except as provided in ORS 20.082, the holder of any retail installment contract or retail charge agreement may not collect any delinquency or collection charges, including any attorney’s fee and court costs and disbursements, unless the contract or charge agreement so provides. In such cases, the charges shall be reasonable, and no attorney’s fee may be recovered unless the contract or charge agreement is referred for collection to an attorney not a salaried employee of the holder.
-
-(2) The contract or charge agreement may contain other provisions not inconsistent with the purposes of ORS 83.010 to 83.190, including but not limited to provisions relating to refinancing, transfer of the buyer’s equity, construction permits and title reports. [1963 c.489 §9; 2001 c.542 §7] 
+(2) The contract or charge agreement may contain other provisions not inconsistent with the purposes of ORS 83.010 to 83.190, including but not limited to provisions relating to refinancing, transfer of the buyer’s equity, construction permits and title reports. [1963 c.489 §9; 2001 c.542 §7]
 
 ## Provenance & change history
 

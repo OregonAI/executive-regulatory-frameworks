@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,19 @@ ORS 60.484 — Share exchange. Chapter 60 (Private Corporations), 2025 Edition.
 
 ## Full text
 
-60.484 Share exchange.
+60.484 Share exchange. (1) A corporation may acquire all of the outstanding shares of one or more classes or series of another corporation if the board of directors of each corporation adopts a plan of exchange and, if required by ORS 60.487, the shareholders of each corporation approve the exchange.
 
-(1) A corporation may acquire all of the outstanding shares of one or more classes or series of another corporation if the board of directors of each corporation adopts a plan of exchange and, if required by ORS 60.487, the shareholders of each corporation approve the exchange.
+(2) The plan of exchange must set forth:
 
-(2) The plan of exchange must set forth: (a) The name of the corporation whose shares will be acquired and the name of the acquiring corporation; (b) A summary of the material terms and conditions of the exchange; and (c) The manner and basis of exchanging the shares to be acquired for shares, obligations, or other securities of the acquiring or any other corporation or for cash or for other property in full or part.
+(a) The name of the corporation whose shares will be acquired and the name of the acquiring corporation;
+
+(b) A summary of the material terms and conditions of the exchange; and
+
+(c) The manner and basis of exchanging the shares to be acquired for shares, obligations, or other securities of the acquiring or any other corporation or for cash or for other property in full or part.
 
 (3) The plan of exchange may set forth other provisions relating to the exchange.
 
-(4) This section does not limit the power of a corporation to acquire all or part of the shares of one or more classes or series of another corporation through a voluntary exchange or otherwise. [1987 c.52 §116; 1989 c.171 §7; 1989 c.1040 §27; 2003 c.80 §17] 
+(4) This section does not limit the power of a corporation to acquire all or part of the shares of one or more classes or series of another corporation through a voluntary exchange or otherwise. [1987 c.52 §116; 1989 c.171 §7; 1989 c.1040 §27; 2003 c.80 §17]
 
 ## Provenance & change history
 

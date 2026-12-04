@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 285A.309 — Use of funds. Chapter 285A (Chapter 285A), 2025 Edition.
 
 ## Full text
 
-285A.309 Use of funds. All payments, receipts and interest from outstanding indebtedness shall be retained and accumulated in the Title I Bank Fund and used for the purposes specified in ORS 285A.303. [Formerly 285.687; 1999 c.509 §14] 
+285A.309 Use of funds. All payments, receipts and interest from outstanding indebtedness shall be retained and accumulated in the Title I Bank Fund and used for the purposes specified in ORS 285A.303. [Formerly 285.687; 1999 c.509 §14]
 
 ## Provenance & change history
 

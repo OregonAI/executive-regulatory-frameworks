@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 94.677 — Election to have ORS 94.645, 94.655 and 94.675 apply. Chapter 94 
 
 ## Full text
 
-94.677 Election to have ORS 94.645, 94.655 and 94.675 apply. Unless contrary to the covenants, conditions or restrictions of a recorded declaration or other similar instrument, or the bylaws of the association adopted in accordance with documents governing the association, the homeowners association board of directors of a subdivision described in ORS 94.673
-
-(1) may elect to be governed by ORS 94.645, 94.655 and 94.675, without further action by the association. [1983 c.206 §7] 
+94.677 Election to have ORS 94.645, 94.655 and 94.675 apply. Unless contrary to the covenants, conditions or restrictions of a recorded declaration or other similar instrument, or the bylaws of the association adopted in accordance with documents governing the association, the homeowners association board of directors of a subdivision described in ORS 94.673 (1) may elect to be governed by ORS 94.645, 94.655 and 94.675, without further action by the association. [1983 c.206 §7]
 
 ## Provenance & change history
 

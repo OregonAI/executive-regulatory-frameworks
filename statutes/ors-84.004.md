@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -83,7 +83,7 @@ ORS 84.004 — Definitions for ORS 84.001 to 84.061. Chapter 84 (Electronic Tran
 
 (15) “State” means a state of the United States, the District of Columbia, Puerto Rico, the United States Virgin Islands or any territory or insular possession subject to the jurisdiction of the United States. “State” includes an Indian tribe or band or an Alaska Native village that is recognized by federal law or formally acknowledged by a state.
 
-(16) “Transaction” means an action or set of actions occurring between two or more persons relating to the conduct of business, commercial or governmental affairs. [2001 c.535 §2; 2009 c.294 §10; 2021 c.97 §7] 
+(16) “Transaction” means an action or set of actions occurring between two or more persons relating to the conduct of business, commercial or governmental affairs. [2001 c.535 §2; 2009 c.294 §10; 2021 c.97 §7]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,11 +54,15 @@ ORS 79A.3010 — UCC 9-301. Law governing perfection and priority of security in
 
 (2) While collateral is located in a jurisdiction, the local law of that jurisdiction governs perfection, the effect of perfection or nonperfection, and the priority of a possessory security interest in that collateral.
 
-(3) Except as otherwise provided in subsection
+(3) Except as otherwise provided in subsection (4) of this section, while negotiable tangible documents, goods, instruments or tangible money is located in a jurisdiction, the local law of that jurisdiction governs:
 
-(4) of this section, while negotiable tangible documents, goods, instruments or tangible money is located in a jurisdiction, the local law of that jurisdiction governs: (a) Perfection of a security interest in the goods by filing a fixture filing; (b) Perfection of a security interest in timber to be cut; and (c) The effect of perfection or nonperfection and the priority of a nonpossessory security interest in the collateral.
+(a) Perfection of a security interest in the goods by filing a fixture filing;
 
-(4) The local law of the jurisdiction in which the wellhead or minehead is located governs perfection, the effect of perfection or nonperfection and the priority of a security interest in as-extracted collateral. [Formerly 79.0301] 
+(b) Perfection of a security interest in timber to be cut; and
+
+(c) The effect of perfection or nonperfection and the priority of a nonpossessory security interest in the collateral.
+
+(4) The local law of the jurisdiction in which the wellhead or minehead is located governs perfection, the effect of perfection or nonperfection and the priority of a security interest in as-extracted collateral. [Formerly 79.0301]
 
 ## Provenance & change history
 

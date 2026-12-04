@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 285B.449 — Effect of failure to comply or default. Chapter 285B (Chapter 2
 
 ## Full text
 
-285B.449 Effect of failure to comply or default.
+285B.449 Effect of failure to comply or default. (1) If a municipality fails to comply with a contract entered into under ORS 285B.410 to 285B.482, the Oregon Business Development Department may seek appropriate legal remedies to secure any repayment due the Special Public Works Fund. If any municipality defaults on payments due to the Special Public Works Fund under ORS 285B.410 to 285B.482, the State of Oregon may withhold any amounts otherwise due to the municipality to apply to the indebtedness. The department may waive this right to withhold.
 
-(1) If a municipality fails to comply with a contract entered into under ORS 285B.410 to 285B.482, the Oregon Business Development Department may seek appropriate legal remedies to secure any repayment due the Special Public Works Fund. If any municipality defaults on payments due to the Special Public Works Fund under ORS 285B.410 to 285B.482, the State of Oregon may withhold any amounts otherwise due to the municipality to apply to the indebtedness. The department may waive this right to withhold.
-
-(2) Moneys withheld under subsection
-
-(1) of this section shall be deposited in the Special Public Works Fund and shall be used to repay any account in the fund from which funds were expended to pay obligations upon which the municipality defaulted. [Formerly 285.727; 2009 c.830 §101] 
+(2) Moneys withheld under subsection (1) of this section shall be deposited in the Special Public Works Fund and shall be used to repay any account in the fund from which funds were expended to pay obligations upon which the municipality defaulted. [Formerly 285.727; 2009 c.830 §101]
 
 ## Provenance & change history
 

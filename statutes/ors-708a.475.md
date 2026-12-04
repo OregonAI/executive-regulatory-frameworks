@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.475 — Right of survivorship based on form of account; alteration of f
 
 ## Full text
 
-708A.475 Rights of survivorship based on form of account; alteration of form of account. The provisions of ORS 708A.470 as to rights of survivorship are determined by the form of the account at the death of a party. Subject to satisfaction of the requirements of the insured institution, the form of an account may be altered by written order given by a party to the insured institution if the party signs the order and the insured institution receives the order during the party’s lifetime, and if the party does not countermand the order with another written order during the party’s lifetime. [1997 c.631 §176; 2015 c.244 §58] 
+708A.475 Rights of survivorship based on form of account; alteration of form of account. The provisions of ORS 708A.470 as to rights of survivorship are determined by the form of the account at the death of a party. Subject to satisfaction of the requirements of the insured institution, the form of an account may be altered by written order given by a party to the insured institution if the party signs the order and the insured institution receives the order during the party’s lifetime, and if the party does not countermand the order with another written order during the party’s lifetime. [1997 c.631 §176; 2015 c.244 §58]
 
 ## Provenance & change history
 

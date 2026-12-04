@@ -23,7 +23,7 @@ enacted: 2016
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 30.863 — Action for impersonation; attorney fees. Chapter 30 (Actions and 
 
 ## Full text
 
-30.863 Action for impersonation; attorney fees.
+30.863 Action for impersonation; attorney fees. (1) A plaintiff has a cause of action for the recovery of compensatory damages from any person who violates ORS 165.815.
 
-(1) A plaintiff has a cause of action for the recovery of compensatory damages from any person who violates ORS 165.815.
-
-(2) In an action brought under subsection
-
-(1) of this section, the court may award the prevailing party costs and reasonable attorney fees. [2016 c.22 §2] 
+(2) In an action brought under subsection (1) of this section, the court may award the prevailing party costs and reasonable attorney fees. [2016 c.22 §2]
 
 ## Provenance & change history
 

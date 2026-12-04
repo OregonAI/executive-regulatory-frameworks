@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,9 @@ ORS 285A.145 — Sister State Committee authority. Chapter 285A (Chapter 285A), 
 
 (4) Work with representatives of sister states on joint projects; and
 
-(5) Take all actions necessary to facilitate and promote relations between the State of Oregon and sister states. [2001 c.284 §2; 2007 c.246 §2] Note: See note under 285A.143. 
+(5) Take all actions necessary to facilitate and promote relations between the State of Oregon and sister states. [2001 c.284 §2; 2007 c.246 §2]
+
+Note: See note under 285A.143.
 
 ## Provenance & change history
 

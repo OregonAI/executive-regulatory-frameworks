@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 31.270 — Payment and resolution. Chapter 31 (Tort Actions), 2025 Edition.
 
 ## Full text
 
-31.270 Payment and resolution.
+31.270 Payment and resolution. (1) A payment made to a patient under ORS 31.264 or as a result of a mediation under ORS 31.268 is not a payment resulting from a written claim or demand for payment.
 
-(1) A payment made to a patient under ORS 31.264 or as a result of a mediation under ORS 31.268 is not a payment resulting from a written claim or demand for payment.
-
-(2) A health care provider or health care facility may require the patient to execute all documents and obtain any necessary court approval to resolve an adverse health care incident. The parties shall negotiate the form of such documents or court approval as necessary. [2013 c.5 §6] 
+(2) A health care provider or health care facility may require the patient to execute all documents and obtain any necessary court approval to resolve an adverse health care incident. The parties shall negotiate the form of such documents or court approval as necessary. [2013 c.5 §6]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 74A.5030 — Injunction or restraining order with respect to funds transfer.
 
 ## Full text
 
-74A.5030 Injunction or restraining order with respect to funds transfer.
+74A.5030 Injunction or restraining order with respect to funds transfer. (1) For proper cause and in compliance with applicable law, a court may restrain:
 
-(1) For proper cause and in compliance with applicable law, a court may restrain: (a) A person from issuing a payment order to initiate a funds transfer; (b) An originator’s bank from executing the payment order of the originator; or (c) The beneficiary’s bank from releasing funds to the beneficiary or the beneficiary from withdrawing the funds.
+(a) A person from issuing a payment order to initiate a funds transfer;
 
-(2) A court may not otherwise restrain a person from issuing a payment order, paying or receiving payment of a payment order or otherwise acting with respect to a funds transfer. [1991 c.442 §34] 
+(b) An originator’s bank from executing the payment order of the originator; or
+
+(c) The beneficiary’s bank from releasing funds to the beneficiary or the beneficiary from withdrawing the funds.
+
+(2) A court may not otherwise restrain a person from issuing a payment order, paying or receiving payment of a payment order or otherwise acting with respect to a funds transfer. [1991 c.442 §34]
 
 ## Provenance & change history
 

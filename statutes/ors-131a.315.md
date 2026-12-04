@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,11 @@ ORS 131A.315 — Default judgment. Chapter 131A (Civil Forfeiture), 2025 Edition
 
 ## Full text
 
-131A.315 Default judgment.
+131A.315 Default judgment. (1) The court shall enter a judgment finding that a person who claims an interest in property that is the subject of a forfeiture action is in default, and provide for the forfeiture of the claimant’s interest without hearing, if:
 
-(1) The court shall enter a judgment finding that a person who claims an interest in property that is the subject of a forfeiture action is in default, and provide for the forfeiture of the claimant’s interest without hearing, if: (a) The person does not make a claim for the property under ORS 131A.165 or file a responsive pleading under ORS 131A.235; or (b) The person files a responsive pleading under ORS 131A.235 but is thereafter found to be in default in the forfeiture action.
+(a) The person does not make a claim for the property under ORS 131A.165 or file a responsive pleading under ORS 131A.235; or
+
+(b) The person files a responsive pleading under ORS 131A.235 but is thereafter found to be in default in the forfeiture action.
 
 (2) A default judgment may be entered under this section only if the forfeiting agency files an affidavit with the court showing that there was probable cause for seizure of the property. [2009 c.78 §40]
 

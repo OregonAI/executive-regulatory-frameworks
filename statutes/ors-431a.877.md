@@ -23,7 +23,7 @@ enacted: 2018
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,11 +49,9 @@ ORS 431A.877 — Duty to register; rules. Chapter 431A (Chapter 431A), 2025 Edit
 
 ## Full text
 
-431A.877 Duty to register; rules.
+431A.877 Duty to register; rules. (1) In order to ensure the development, administration and evaluation of best practices for prescribing opioids and opiates, a practitioner shall register with the electronic system established under ORS 431A.855.
 
-(1) In order to ensure the development, administration and evaluation of best practices for prescribing opioids and opiates, a practitioner shall register with the electronic system established under ORS 431A.855.
-
-(2) The Oregon Health Authority may adopt rules to administer this section. [2018 c.45 §7] 
+(2) The Oregon Health Authority may adopt rules to administer this section. [2018 c.45 §7]
 
 ## Provenance & change history
 

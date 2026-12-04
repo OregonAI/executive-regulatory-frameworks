@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 87.282 — Waiver of right to hearing before filing of petition. Chapter 87 
 
 (2) That there is no reason to believe that the waiver or agreement is invalid; and
 
-(3) That the lien debtor has voluntarily, intelligently and knowingly waived that right. [1975 c.648 §29] 
+(3) That the lien debtor has voluntarily, intelligently and knowingly waived that right. [1975 c.648 §29]
 
 ## Provenance & change history
 

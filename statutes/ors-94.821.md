@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -84,7 +84,7 @@ ORS 94.821 — Content of timeshare instrument. Chapter 94 (Real Property Develo
 
 (17) A description of the voting rights of a timeshare owner and the developer and other participation rights, if any, of a timeshare owner and the method for determining and allocating the voting rights; and
 
-(18) Provisions for notifying a timeshare owner of any authorized change in the owner’s voting or participation rights. [1983 c.530 §8; 1987 c.424 §4] 
+(18) Provisions for notifying a timeshare owner of any authorized change in the owner’s voting or participation rights. [1983 c.530 §8; 1987 c.424 §4]
 
 ## Provenance & change history
 

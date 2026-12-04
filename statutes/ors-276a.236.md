@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 276A.236 — Enterprise information resources management; adoption and imple
 
 ## Full text
 
-276A.236 Enterprise information resources management; adoption and implementation of strategy; state agency information technology initiatives costing more than $1 million.
-
-(1) The purpose of enterprise information resources management is to create a plan and implement a state government-wide approach for managing distributed information technology assets to minimize total ownership costs from acquisition through retirement, while realizing maximum benefits for transacting the state’s business and delivering services to the residents of this state.
+276A.236 Enterprise information resources management; adoption and implementation of strategy; state agency information technology initiatives costing more than $1 million. (1) The purpose of enterprise information resources management is to create a plan and implement a state government-wide approach for managing distributed information technology assets to minimize total ownership costs from acquisition through retirement, while realizing maximum benefits for transacting the state’s business and delivering services to the residents of this state.
 
 (2) With input and recommendations from state agencies, the State Chief Information Officer each biennium shall adopt an Enterprise Information Resources Management Strategy in accordance with ORS 276A.203. The Enterprise Information Resources Management Strategy must, among other functions, enable the State Chief Information Officer to manage and oversee distributed information technology assets throughout state government. The Enterprise Information Resources Management Strategy shall prescribe the state government-wide infrastructure and services for managing these assets. The State Chief Information Officer shall submit the Enterprise Information Resources Management Strategy to the Joint Legislative Committee on Information Management and Technology for review.
 
@@ -58,7 +56,7 @@ ORS 276A.236 — Enterprise information resources management; adoption and imple
 
 (4) State agencies shall participate in managing information technology assets in accordance with the Enterprise Information Resources Management Strategy and shall comply with the rules, policies and standards of the State Chief Information Officer.
 
-(5) A state agency that implements an information technology initiative, as defined in ORS 276A.223, that the State Chief Information Officer estimates will cost more than $1 million shall implement the information technology initiative under rules, policies and standards that the State Chief Information Officer develops, sets or adopts. The information technology initiative is subject to the State Chief Information Officer’s oversight and the State Chief Information Officer may require the state agency to obtain approval to implement the information technology initiative or may direct the state agency to stop or modify the implementation, cancel or modify a procurement related to the information technology initiative, modify the scope of the information technology initiative or take another action before awarding a public contract. After a state agency executes a public contract related to the information technology initiative, the State Chief Information Officer may direct the state agency to take any action in accordance with the terms and conditions of the public contract that the State Chief Information Officer deems necessary or advisable to administer and enforce the public contract, including directing the state agency to suspend performance or terminate the public contract in whole or in part. [Formerly 184.477] 
+(5) A state agency that implements an information technology initiative, as defined in ORS 276A.223, that the State Chief Information Officer estimates will cost more than $1 million shall implement the information technology initiative under rules, policies and standards that the State Chief Information Officer develops, sets or adopts. The information technology initiative is subject to the State Chief Information Officer’s oversight and the State Chief Information Officer may require the state agency to obtain approval to implement the information technology initiative or may direct the state agency to stop or modify the implementation, cancel or modify a procurement related to the information technology initiative, modify the scope of the information technology initiative or take another action before awarding a public contract. After a state agency executes a public contract related to the information technology initiative, the State Chief Information Officer may direct the state agency to take any action in accordance with the terms and conditions of the public contract that the State Chief Information Officer deems necessary or advisable to administer and enforce the public contract, including directing the state agency to suspend performance or terminate the public contract in whole or in part. [Formerly 184.477]
 
 ## Provenance & change history
 

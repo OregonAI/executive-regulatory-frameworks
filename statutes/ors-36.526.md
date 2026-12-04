@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 36.526 — Provisions to be interpreted in good faith. Chapter 36 (Mediation
 
 ## Full text
 
-36.526 Provisions to be interpreted in good faith. In construing ORS 36.454 to 36.524, a court or arbitral tribunal shall interpret those sections in good faith, in accordance with the ordinary meaning to be given to their terms in their context, and in light of their objects and purposes. Recourse may be had for these purposes, in addition to aids in interpretation ordinarily available under the laws of this state, to the documents of the United Nations Commission on International Trade Law and its working group respecting the preparation of the UNCITRAL Model Law on International Commercial Arbitration and shall give those documents the weight that is appropriate in the circumstances. [1991 c.405 §40] 
+36.526 Provisions to be interpreted in good faith. In construing ORS 36.454 to 36.524, a court or arbitral tribunal shall interpret those sections in good faith, in accordance with the ordinary meaning to be given to their terms in their context, and in light of their objects and purposes. Recourse may be had for these purposes, in addition to aids in interpretation ordinarily available under the laws of this state, to the documents of the United Nations Commission on International Trade Law and its working group respecting the preparation of the UNCITRAL Model Law on International Commercial Arbitration and shall give those documents the weight that is appropriate in the circumstances. [1991 c.405 §40]
 
 ## Provenance & change history
 

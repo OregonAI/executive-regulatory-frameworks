@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 65.381 — Resignation and removal of officers. Chapter 65 (Nonprofit Corpor
 
 ## Full text
 
-65.381 Resignation and removal of officers.
-
-(1) An officer may resign at any time by delivering notice to the corporation. A resignation is effective when the notice is effective under ORS 65.034 unless the notice specifies a later effective date. If a resignation specifies a later effective date and the corporation accepts the later effective date, the corporation’s board of directors or any other person authorized under the articles of incorporation or bylaws may fill the pending vacancy before the effective date if the board or any other person provides that the successor does not take office until the effective date.
+65.381 Resignation and removal of officers. (1) An officer may resign at any time by delivering notice to the corporation. A resignation is effective when the notice is effective under ORS 65.034 unless the notice specifies a later effective date. If a resignation specifies a later effective date and the corporation accepts the later effective date, the corporation’s board of directors or any other person authorized under the articles of incorporation or bylaws may fill the pending vacancy before the effective date if the board or any other person provides that the successor does not take office until the effective date.
 
 (2) A board of directors or any other person authorized under the articles of incorporation or bylaws to elect or appoint an officer may remove any officer the board or any other person is entitled to elect or appoint, at any time with or without cause.
 
-(3) Once delivered, a notice of resignation is irrevocable unless revocation is permitted by the board of directors. [1989 c.1010 §96; 1991 c.231 §8; 2019 c.174 §71] 
+(3) Once delivered, a notice of resignation is irrevocable unless revocation is permitted by the board of directors. [1989 c.1010 §96; 1991 c.231 §8; 2019 c.174 §71]
 
 ## Provenance & change history
 

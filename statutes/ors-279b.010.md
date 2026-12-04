@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -55,7 +55,7 @@ ORS 279B.010 — Policy. Chapter 279B (Public Contracting - Public Procurements)
 
 (2) Seek consistency in procurement practices between contracting agencies covered under the Public Contracting Code while preserving each contracting agency’s ability to adopt rules to maximize the contracting agency’s effectiveness; and
 
-(3) Apply innovative practices while maintaining quality and integrity. [2003 c.794 §48] 
+(3) Apply innovative practices while maintaining quality and integrity. [2003 c.794 §48]
 
 ## Provenance & change history
 

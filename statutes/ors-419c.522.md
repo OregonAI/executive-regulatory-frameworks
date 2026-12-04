@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 419C.522 — Qualifying mental disorder as affirmative defense. Chapter 419C
 
 ## Full text
 
-419C.522 Qualifying mental disorder as affirmative defense. Qualifying mental disorder constituting insanity under ORS 419C.411
-
-(2) is an affirmative defense. [2005 c.843 §4; 2017 c.634 §23] 
+419C.522 Qualifying mental disorder as affirmative defense. Qualifying mental disorder constituting insanity under ORS 419C.411 (2) is an affirmative defense. [2005 c.843 §4; 2017 c.634 §23]
 
 ## Provenance & change history
 

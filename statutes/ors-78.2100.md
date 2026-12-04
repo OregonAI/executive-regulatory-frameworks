@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,9 @@ ORS 78.2100 — Overissue. Chapter 78 (Investment Securities), 2025 Edition.
 
 ## Full text
 
-78.2100 Overissue.
+78.2100 Overissue. (1) In this section, “overissue” means the issue of securities in excess of the amount the issuer has corporate power to issue, but an overissue does not occur if appropriate action has cured the overissue.
 
-(1) In this section, “overissue” means the issue of securities in excess of the amount the issuer has corporate power to issue, but an overissue does not occur if appropriate action has cured the overissue.
-
-(2) Except as otherwise provided in subsections
-
-(3) and
-
-(4) of this section, the provisions of this chapter that validate a security or compel its issue or reissue do not apply to the extent that validation, issue or reissue would result in overissue.
+(2) Except as otherwise provided in subsections (3) and (4) of this section, the provisions of this chapter that validate a security or compel its issue or reissue do not apply to the extent that validation, issue or reissue would result in overissue.
 
 (3) If an identical security not constituting an overissue is reasonably available for purchase, a person entitled to issue or validation may compel the issuer to purchase the security and deliver it if certificated or register its transfer if uncertificated, against surrender of any security certificate the person holds.
 

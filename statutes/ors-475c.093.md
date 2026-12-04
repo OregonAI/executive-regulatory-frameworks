@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -76,17 +76,37 @@ ORS 475C.093 — Wholesale license; fees; rules. Chapter 475C (Chapter 475C), 20
 
 ## Full text
 
-475C.093 Wholesale license; fees; rules.
+475C.093 Wholesale license; fees; rules. (1) The wholesale sale of marijuana items is subject to regulation by the Oregon Liquor and Cannabis Commission.
 
-(1) The wholesale sale of marijuana items is subject to regulation by the Oregon Liquor and Cannabis Commission.
+(2) A marijuana wholesaler must have a wholesale license issued by the commission for the premises at which marijuana items are received, stored or delivered. To hold a wholesale license under this section, a marijuana wholesaler:
 
-(2) A marijuana wholesaler must have a wholesale license issued by the commission for the premises at which marijuana items are received, stored or delivered. To hold a wholesale license under this section, a marijuana wholesaler: (a) Must apply for a license in the manner described in ORS 475C.033; (b) Must provide proof that the applicant is 21 years of age or older; (c) May not be located in an area that is zoned exclusively for residential use; and (d) Must meet the requirements of any rule adopted by the commission under subsection
+(a) Must apply for a license in the manner described in ORS 475C.033;
 
-(3) of this section.
+(b) Must provide proof that the applicant is 21 years of age or older;
 
-(3) The commission shall adopt rules that: (a) Subject to ORS 475C.047, require a marijuana wholesaler to annually renew a license issued under this section; (b) Establish application, licensure and renewal of licensure fees for marijuana wholesalers; (c) Require marijuana items received, stored or delivered by a marijuana wholesaler to be tested in accordance with ORS 475C.544; (d) Allow a marijuana wholesaler registered under ORS 475C.145 to sell medical grade cannabinoid products, cannabinoid concentrates and cannabinoid extracts at wholesale in the same manner that rules adopted under ORS 475C.005 to 475C.525 allow a marijuana wholesaler to sell general use cannabinoid products, cannabinoid concentrates and cannabinoid extracts at wholesale, excepting those circumstances where differentiating between the sale of medical grade cannabinoid products, cannabinoid concentrates and cannabinoid extracts and the sale of general use cannabinoid products, cannabinoid concentrates and cannabinoid extracts is necessary to protect the public health and safety; and (e) Require a marijuana wholesaler to meet any public health and safety standards and industry best practices established by the commission by rule.
+(c) May not be located in an area that is zoned exclusively for residential use; and
 
-(4) Fees adopted under subsection (3)(b) of this section: (a) May not exceed, together with other fees collected under ORS 475C.005 to 475C.525, the cost of administering ORS 475C.005 to 475C.525; and (b) Shall be deposited in the Marijuana Control and Regulation Fund established under ORS 475C.297. [Formerly 475B.100; 2025 c.285 §7] (License to Sell Marijuana Items at Retail) 
+(d) Must meet the requirements of any rule adopted by the commission under subsection (3) of this section.
+
+(3) The commission shall adopt rules that:
+
+(a) Subject to ORS 475C.047, require a marijuana wholesaler to annually renew a license issued under this section;
+
+(b) Establish application, licensure and renewal of licensure fees for marijuana wholesalers;
+
+(c) Require marijuana items received, stored or delivered by a marijuana wholesaler to be tested in accordance with ORS 475C.544;
+
+(d) Allow a marijuana wholesaler registered under ORS 475C.145 to sell medical grade cannabinoid products, cannabinoid concentrates and cannabinoid extracts at wholesale in the same manner that rules adopted under ORS 475C.005 to 475C.525 allow a marijuana wholesaler to sell general use cannabinoid products, cannabinoid concentrates and cannabinoid extracts at wholesale, excepting those circumstances where differentiating between the sale of medical grade cannabinoid products, cannabinoid concentrates and cannabinoid extracts and the sale of general use cannabinoid products, cannabinoid concentrates and cannabinoid extracts is necessary to protect the public health and safety; and
+
+(e) Require a marijuana wholesaler to meet any public health and safety standards and industry best practices established by the commission by rule.
+
+(4) Fees adopted under subsection (3)(b) of this section:
+
+(a) May not exceed, together with other fees collected under ORS 475C.005 to 475C.525, the cost of administering ORS 475C.005 to 475C.525; and
+
+(b) Shall be deposited in the Marijuana Control and Regulation Fund established under ORS 475C.297. [Formerly 475B.100; 2025 c.285 §7]
+
+(License to Sell Marijuana Items at Retail)
 
 ## Provenance & change history
 

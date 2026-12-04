@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,7 @@ ORS 238A.195 — Cash out of small benefits. Chapter 238A (Chapter 238A), 2025 E
 
 ## Full text
 
-238A.195 Cash out of small benefits. If the monthly pension benefit payable to a member of the pension program under ORS 238A.180 is less than $200, or the monthly death benefit payable to the beneficiary of a deceased member under ORS 238A.230 is less than $200, the Public Employees Retirement Board shall convert the benefit into a lump sum that represents the actuarial equivalent of the present value of the pension or death benefit and pay that amount to the member or the deceased member’s beneficiary in lieu of a pension or death benefit under ORS 238A.100 to 238A.250. [2003 c.733 §21] 
+238A.195 Cash out of small benefits. If the monthly pension benefit payable to a member of the pension program under ORS 238A.180 is less than $200, or the monthly death benefit payable to the beneficiary of a deceased member under ORS 238A.230 is less than $200, the Public Employees Retirement Board shall convert the benefit into a lump sum that represents the actuarial equivalent of the present value of the pension or death benefit and pay that amount to the member or the deceased member’s beneficiary in lieu of a pension or death benefit under ORS 238A.100 to 238A.250. [2003 c.733 §21]
 
 ## Provenance & change history
 

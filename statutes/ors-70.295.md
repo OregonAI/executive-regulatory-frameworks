@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 70.295 — Rights of judgment creditor of partner. Chapter 70 (Limited Partn
 
 ## Full text
 
-70.295 Rights of judgment creditor of partner. On application to a court of competent jurisdiction by any judgment creditor of a partner, the court may charge the partnership interest of the partner with payment of the unsatisfied amount of the judgment with interest. To the extent so charged, the judgment creditor has only the rights of an assignee of the partnership interest. This chapter does not deprive any partner of the benefit of any exemption laws applicable to the partner’s partnership interest. [1985 c.677 §42] 
+70.295 Rights of judgment creditor of partner. On application to a court of competent jurisdiction by any judgment creditor of a partner, the court may charge the partnership interest of the partner with payment of the unsatisfied amount of the judgment with interest. To the extent so charged, the judgment creditor has only the rights of an assignee of the partnership interest. This chapter does not deprive any partner of the benefit of any exemption laws applicable to the partner’s partnership interest. [1985 c.677 §42]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,19 @@ ORS 73.0112 — Interest. Chapter 73 (Negotiable Instruments), 2025 Edition.
 
 ## Full text
 
-73.0112 Interest.
+73.0112 Interest. (1) Unless otherwise provided in the instrument:
 
-(1) Unless otherwise provided in the instrument: (a) An instrument is not payable with interest; and (b) Interest on an interest-bearing instrument is payable from the date of the instrument.
+(a) An instrument is not payable with interest; and
+
+(b) Interest on an interest-bearing instrument is payable from the date of the instrument.
 
 (2) Interest may be stated in an instrument as a fixed or variable amount of money or it may be expressed as a fixed or variable rate or rates. The amount or rate of interest may be stated or described in the instrument in any manner and may require reference to information not contained in the instrument. If an instrument provides for interest, but the amount of interest payable cannot be ascertained from the description, interest is payable at the judgment rate in effect at the place of payment of the instrument and at the time interest first accrues.
 
-(3) Nothing in subsection (1)(a) of this section shall affect any right of a holder of a check, draft or order that has been dishonored by nonacceptance or nonpayment or on which the maker or drawer has stopped payment without good cause: (a) To collect interest on the debt or obligation for which the check, draft or order was given, pursuant to ORS 82.010; or (b) To exercise the remedies provided in ORS 30.701. [1993 c.545 §15; 1999 c.707 §2] 
+(3) Nothing in subsection (1)(a) of this section shall affect any right of a holder of a check, draft or order that has been dishonored by nonacceptance or nonpayment or on which the maker or drawer has stopped payment without good cause:
+
+(a) To collect interest on the debt or obligation for which the check, draft or order was given, pursuant to ORS 82.010; or
+
+(b) To exercise the remedies provided in ORS 30.701. [1993 c.545 §15; 1999 c.707 §2]
 
 ## Provenance & change history
 

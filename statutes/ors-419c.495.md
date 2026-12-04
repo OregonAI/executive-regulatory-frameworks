@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,21 +50,13 @@ ORS 419C.495 — When commitment to youth correction facility authorized. Chapte
 
 ## Full text
 
-419C.495 When commitment to youth correction facility authorized.
-
-(1) An adjudicated youth placed in the legal custody of the Oregon Youth Authority may be placed in a youth correction facility or in a private institution operated as a facility for adjudicated youths requiring secure custody only when the juvenile court having jurisdiction so recommends.
+419C.495 When commitment to youth correction facility authorized. (1) An adjudicated youth placed in the legal custody of the Oregon Youth Authority may be placed in a youth correction facility or in a private institution operated as a facility for adjudicated youths requiring secure custody only when the juvenile court having jurisdiction so recommends.
 
 (2) An adjudicated youth who is admitted to a youth correction facility may be retained in the facility for the duration of the commitment period. In no case may an adjudicated youth be retained in a youth correction facility after the adjudicated youth has attained 25 years of age.
 
-(3) No adjudicated youth shall be transferred or returned after discharge to a facility described in subsection
+(3) No adjudicated youth shall be transferred or returned after discharge to a facility described in subsection (1) of this section, except upon court order under this chapter.
 
-(1) of this section, except upon court order under this chapter.
-
-(4) Nothing in subsection
-
-(3) of this section shall be deemed to prohibit return of an adjudicated youth to a facility described in subsection
-
-(1) of this section, in the discretion of the youth authority, if the adjudicated youth has been released from the facility on temporary or indefinite parole, or to prohibit transfer of an adjudicated youth from one such facility to another. [1993 c.33 §244; 1999 c.109 §2; 2021 c.489 §87] 
+(4) Nothing in subsection (3) of this section shall be deemed to prohibit return of an adjudicated youth to a facility described in subsection (1) of this section, in the discretion of the youth authority, if the adjudicated youth has been released from the facility on temporary or indefinite parole, or to prohibit transfer of an adjudicated youth from one such facility to another. [1993 c.33 §244; 1999 c.109 §2; 2021 c.489 §87]
 
 ## Provenance & change history
 

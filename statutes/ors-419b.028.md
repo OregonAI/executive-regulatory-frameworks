@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 419B.028 — Photographing child during investigation; photographs as record
 
 ## Full text
 
-419B.028 Photographing child during investigation; photographs as records.
+419B.028 Photographing child during investigation; photographs as records. (1) In carrying out its duties under ORS 419B.020, any law enforcement agency or the Department of Human Services may photograph or cause to have photographed any child subject of the investigation for purposes of preserving evidence of the child’s condition at the time of the investigation. Photographs of the anal or genital region may be taken only by medical personnel.
 
-(1) In carrying out its duties under ORS 419B.020, any law enforcement agency or the Department of Human Services may photograph or cause to have photographed any child subject of the investigation for purposes of preserving evidence of the child’s condition at the time of the investigation. Photographs of the anal or genital region may be taken only by medical personnel.
+(2) When a child is photographed pursuant to ORS 419B.023, the person taking the photographs or causing to have the photographs taken shall, within 48 hours or by the end of the next regular business day, whichever occurs later:
 
-(2) When a child is photographed pursuant to ORS 419B.023, the person taking the photographs or causing to have the photographs taken shall, within 48 hours or by the end of the next regular business day, whichever occurs later: (a) Provide hard copies or prints of the photographs and, if available, copies of the photographs in an electronic format to the designated medical professional described in ORS 418.747 (9); and (b) Place hard copies or prints of the photographs and, if available, copies of the photographs in an electronic format in any relevant files pertaining to the child maintained by the law enforcement agency or the department.
+(a) Provide hard copies or prints of the photographs and, if available, copies of the photographs in an electronic format to the designated medical professional described in ORS 418.747 (9); and
 
-(3) For purposes of ORS 419B.035, photographs taken under authority of this section shall be considered records. [1993 c.546 §18; 2007 c.674 §5] 
+(b) Place hard copies or prints of the photographs and, if available, copies of the photographs in an electronic format in any relevant files pertaining to the child maintained by the law enforcement agency or the department.
+
+(3) For purposes of ORS 419B.035, photographs taken under authority of this section shall be considered records. [1993 c.546 §18; 2007 c.674 §5]
 
 ## Provenance & change history
 

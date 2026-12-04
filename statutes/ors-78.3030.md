@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 78.3030 — “Protected purchaser”. Chapter 78 (Investment Securities), 2
 
 ## Full text
 
-78.3030 “Protected purchaser.”
+78.3030 “Protected purchaser.” (1) “Protected purchaser” means a purchaser of a certificated or uncertificated security, or of an interest therein, who:
 
-(1) “Protected purchaser” means a purchaser of a certificated or uncertificated security, or of an interest therein, who: (a) Gives value; (b) Does not have notice of any adverse claim to the security; and (c) Obtains control of the certificated or uncertificated security.
+(a) Gives value;
 
-(2) A protected purchaser acquires its interest in the security free of any adverse claim. [1961 c.726 §78.3030; 1985 c.676 §78.3030; 1995 c.328 §29; 2025 c.33 §43] 
+(b) Does not have notice of any adverse claim to the security; and
+
+(c) Obtains control of the certificated or uncertificated security.
+
+(2) A protected purchaser acquires its interest in the security free of any adverse claim. [1961 c.726 §78.3030; 1985 c.676 §78.3030; 1995 c.328 §29; 2025 c.33 §43]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 65.317 — Staggered terms for directors. Chapter 65 (Nonprofit Corporations
 
 ## Full text
 
-65.317 Staggered terms for directors. A corporation’s articles of incorporation or bylaws may provide for staggering the terms of directors by dividing the total number of directors into groups. The terms of office of the several groups need not be uniform. [1989 c.1010 §75; 2019 c.174 §54] 
+65.317 Staggered terms for directors. A corporation’s articles of incorporation or bylaws may provide for staggering the terms of directors by dividing the total number of directors into groups. The terms of office of the several groups need not be uniform. [1989 c.1010 §75; 2019 c.174 §54]
 
 ## Provenance & change history
 

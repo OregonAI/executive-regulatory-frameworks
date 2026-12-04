@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,19 @@ ORS 15.420 — Determining domicile. Chapter 15 (Choice of Laws), 2025 Edition.
 
 ## Full text
 
-15.420 Determining domicile. For the purposes of ORS 15.400 to 15.460: (1)(a) The domicile of a natural person is in the state in which the person resides with the intent to make it the person’s home for an indefinite period of time. (b) A domicile once established continues until it is superseded by the acquisition of a new domicile. If a person’s intent to change domicile is legally ineffective, the previously established domicile continues to be the person’s domicile. (c) If a person’s intent to have a domicile in a given state would be legally effective but cannot be ascertained, the state in which the person resides is the person’s domicile, and if the person resides in more than one state, the residence state that has the most pertinent connection to the disputed issue is deemed to be the domicile with regard to that issue.
+15.420 Determining domicile. For the purposes of ORS 15.400 to 15.460:
+
+(1)(a) The domicile of a natural person is in the state in which the person resides with the intent to make it the person’s home for an indefinite period of time.
+
+(b) A domicile once established continues until it is superseded by the acquisition of a new domicile. If a person’s intent to change domicile is legally ineffective, the previously established domicile continues to be the person’s domicile.
+
+(c) If a person’s intent to have a domicile in a given state would be legally effective but cannot be ascertained, the state in which the person resides is the person’s domicile, and if the person resides in more than one state, the residence state that has the most pertinent connection to the disputed issue is deemed to be the domicile with regard to that issue.
 
 (2) The domicile of a person other than a natural person is located in the state in which the person maintains its principal place of business. If the dispute arises from activities directed from another state in which the person maintains a place of business other than the principal place of business, either state may be considered as the domicile at the choice of the other party.
 
-(3) The domicile of a person is determined as of the date of the injury for which the noncontractual claim is made. [Formerly 31.865] (Claims Governed by Oregon Law) 
+(3) The domicile of a person is determined as of the date of the injury for which the noncontractual claim is made. [Formerly 31.865]
+
+(Claims Governed by Oregon Law)
 
 ## Provenance & change history
 

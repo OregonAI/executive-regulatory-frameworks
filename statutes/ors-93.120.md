@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 93.120 — Words of inheritance unnecessary to convey fee; conveyances deeme
 
 ## Full text
 
-93.120 Words of inheritance unnecessary to convey fee; conveyances deemed to convey all grantor’s estate. The term “heirs,” or other words of inheritance, is not necessary to create or convey an estate in fee simple. Any conveyance of real estate passes all the estate of the grantor, unless the intent to pass a lesser estate appears by express terms, or is necessarily implied in the terms of the grant. 
+93.120 Words of inheritance unnecessary to convey fee; conveyances deemed to convey all grantor’s estate. The term “heirs,” or other words of inheritance, is not necessary to create or convey an estate in fee simple. Any conveyance of real estate passes all the estate of the grantor, unless the intent to pass a lesser estate appears by express terms, or is necessarily implied in the terms of the grant.
 
 ## Provenance & change history
 

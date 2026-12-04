@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 91.070 — Tenancy from month to month. Chapter 91 (Tenancy), 2025 Edition.
 
 ## Full text
 
-91.070 Tenancy from month to month. One who holds the lands or tenements of another, under the demise of the other, and no certain time has been mentioned, but a monthly rental has been reserved, is considered a tenant from month to month. Except as otherwise provided by statute or agreement, such tenancy may only be terminated by either the landlord or tenant giving the other, at any time during the tenancy, not less than 30 days’ notice in writing prior to the date designated in the notice for the termination of the tenancy. The tenancy shall terminate on the date designated and without regard to the expiration of the period for which, by the terms of the tenancy and holding, rents are to be paid. 
+91.070 Tenancy from month to month. One who holds the lands or tenements of another, under the demise of the other, and no certain time has been mentioned, but a monthly rental has been reserved, is considered a tenant from month to month. Except as otherwise provided by statute or agreement, such tenancy may only be terminated by either the landlord or tenant giving the other, at any time during the tenancy, not less than 30 days’ notice in writing prior to the date designated in the notice for the termination of the tenancy. The tenancy shall terminate on the date designated and without regard to the expiration of the period for which, by the terms of the tenancy and holding, rents are to be paid.
 
 ## Provenance & change history
 

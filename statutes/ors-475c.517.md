@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 475C.517 — Certain information related to licenses and permits exempt from
 
 ## Full text
 
-475C.517 Certain information related to licenses and permits exempt from disclosure.
+475C.517 Certain information related to licenses and permits exempt from disclosure. (1) Subject to subsection (2) of this section, information is exempt from public disclosure under ORS 192.311 to 192.478 if the information is:
 
-(1) Subject to subsection
+(a) The address of a premises for which a license has been issued or for which an applicant has proposed licensure under ORS 475C.065, 475C.085, 475C.093 or 475C.548;
 
-(2) of this section, information is exempt from public disclosure under ORS 192.311 to 192.478 if the information is: (a) The address of a premises for which a license has been issued or for which an applicant has proposed licensure under ORS 475C.065, 475C.085, 475C.093 or 475C.548; (b) Related to the security plan or the operational plan for a premises for which a license has been issued or for which an applicant has proposed licensure under ORS 475C.005 to 475C.525 or 475C.548; (c) Related to any record that the Oregon Liquor and Cannabis Commission determines contains proprietary information of a licensee; or (d) The residential address or personal phone number of an individual who holds a permit issued under ORS 475C.273.
+(b) Related to the security plan or the operational plan for a premises for which a license has been issued or for which an applicant has proposed licensure under ORS 475C.005 to 475C.525 or 475C.548;
 
-(2) The exemption from public disclosure as provided by this section does not apply to a request for information if the request is made by a law enforcement agency. [Formerly 475B.541; 2023 c.519 §24; 2025 c.182 §1] 
+(c) Related to any record that the Oregon Liquor and Cannabis Commission determines contains proprietary information of a licensee; or
+
+(d) The residential address or personal phone number of an individual who holds a permit issued under ORS 475C.273.
+
+(2) The exemption from public disclosure as provided by this section does not apply to a request for information if the request is made by a law enforcement agency. [Formerly 475B.541; 2023 c.519 §24; 2025 c.182 §1]
 
 ## Provenance & change history
 

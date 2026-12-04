@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.585 — Claims and judgments as assets. Chapter 708A (Chapter 708A), 20
 
 ## Full text
 
-708A.585 Claims and judgments as assets. An institution may not carry claims against the estates of insolvent persons or deceased or incompetent persons and judgments against any person as an asset on the institution’s books for more than two years, unless the Director of the Department of Consumer and Business Services grants a written extension of time. This section does not apply to loans an institution makes to the personal representative, guardian, conservator or trustee of any estate. [1997 c.631 §192; 2015 c.244 §70] 
+708A.585 Claims and judgments as assets. An institution may not carry claims against the estates of insolvent persons or deceased or incompetent persons and judgments against any person as an asset on the institution’s books for more than two years, unless the Director of the Department of Consumer and Business Services grants a written extension of time. This section does not apply to loans an institution makes to the personal representative, guardian, conservator or trustee of any estate. [1997 c.631 §192; 2015 c.244 §70]
 
 ## Provenance & change history
 

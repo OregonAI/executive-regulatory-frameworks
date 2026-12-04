@@ -23,7 +23,7 @@ enacted: 1977
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 86.170 — Prohibited mortgage provisions. Chapter 86 (Mortgages; Trust Deed
 
 ## Full text
 
-86.170 Prohibited mortgage provisions. Any provision in a mortgage for a late charge except as authorized by ORS 86.160 to 86.185 shall be invalid. [1977 c.427 §3; 1997 c.631 §384] 
+86.170 Prohibited mortgage provisions. Any provision in a mortgage for a late charge except as authorized by ORS 86.160 to 86.185 shall be invalid. [1977 c.427 §3; 1997 c.631 §384]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,11 +53,19 @@ ORS 36.252 — Agricultural mediation services coordinated by State Department o
 
 ## Full text
 
-36.252 Agricultural mediation services coordinated by State Department of Agriculture; rules.
+36.252 Agricultural mediation services coordinated by State Department of Agriculture; rules. (1) The State Department of Agriculture shall coordinate agricultural mediation services for disputes directly related to activities of the department and agricultural issues under the jurisdiction of the department.
 
-(1) The State Department of Agriculture shall coordinate agricultural mediation services for disputes directly related to activities of the department and agricultural issues under the jurisdiction of the department.
+(2) The Director of Agriculture or a designee of the director shall serve as the agricultural mediation service coordinator. The coordinator shall establish rules necessary to implement ORS 36.252 to 36.268. The rules must include, but need not be limited to:
 
-(2) The Director of Agriculture or a designee of the director shall serve as the agricultural mediation service coordinator. The coordinator shall establish rules necessary to implement ORS 36.252 to 36.268. The rules must include, but need not be limited to: (a) Reasonable mediator training guidelines for persons providing agricultural mediation services under ORS 36.252 to 36.268. (b) Fees to be charged for agricultural mediation services. (c) Methods for advertising the availability of agricultural mediation services. (d) Procedures for accepting applications for agricultural mediation services and for notifying any other person who is identified in the request for mediation as a party to the dispute. [1989 c.967 §3; 2015 c.202 §2] Note: 36.252 to 36.268 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 36 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(a) Reasonable mediator training guidelines for persons providing agricultural mediation services under ORS 36.252 to 36.268.
+
+(b) Fees to be charged for agricultural mediation services.
+
+(c) Methods for advertising the availability of agricultural mediation services.
+
+(d) Procedures for accepting applications for agricultural mediation services and for notifying any other person who is identified in the request for mediation as a party to the dispute. [1989 c.967 §3; 2015 c.202 §2]
+
+Note: 36.252 to 36.268 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 36 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

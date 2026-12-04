@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -62,7 +62,7 @@ ORS 419B.502 — Termination upon finding of extreme conduct. Chapter 419B (Chap
 
 (6) Previous involuntary terminations of the parent’s rights to another child if the conditions giving rise to the previous action have not been ameliorated.
 
-(7) Conduct by the parent that knowingly exposes any child of the parent to the storage or production of methamphetamines from precursors. In determining whether extreme conduct exists under this subsection, the court shall consider the extent of the child or ward’s exposure and the potential harm to the physical health of the child or ward. [1993 c.33 §139; 1995 c.767 §1; 1997 c.873 §5; 1999 c.859 §16; 2001 c.575 §1; 2001 c.686 §23; 2003 c.396 §84] 
+(7) Conduct by the parent that knowingly exposes any child of the parent to the storage or production of methamphetamines from precursors. In determining whether extreme conduct exists under this subsection, the court shall consider the extent of the child or ward’s exposure and the potential harm to the physical health of the child or ward. [1993 c.33 §139; 1995 c.767 §1; 1997 c.873 §5; 1999 c.859 §16; 2001 c.575 §1; 2001 c.686 §23; 2003 c.396 §84]
 
 ## Provenance & change history
 

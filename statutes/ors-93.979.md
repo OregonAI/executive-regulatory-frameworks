@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 93.979 — Relation to Electronic Signatures in Global and National Commerce
 
 ## Full text
 
-93.979 Relation to Electronic Signatures in Global and National Commerce Act. ORS 93.948 to 93.979 modify, limit and supersede the federal Electronic Signatures in Global and National Commerce Act, 15 U.S.C. 7001, et seq., but do not modify, limit or supersede 15 U.S.C. 7001(c), or authorize electronic delivery of a notice described in 15 U.S.C. 7003(b). [2011 c.212 §18] Note: See note under 93.948. 
+93.979 Relation to Electronic Signatures in Global and National Commerce Act. ORS 93.948 to 93.979 modify, limit and supersede the federal Electronic Signatures in Global and National Commerce Act, 15 U.S.C. 7001, et seq., but do not modify, limit or supersede 15 U.S.C. 7001(c), or authorize electronic delivery of a notice described in 15 U.S.C. 7003(b). [2011 c.212 §18]
+
+Note: See note under 93.948.
 
 ## Provenance & change history
 

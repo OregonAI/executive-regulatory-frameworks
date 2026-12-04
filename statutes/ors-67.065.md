@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,21 @@ ORS 67.065 — When property is partnership property. Chapter 67 (Partnerships; 
 
 ## Full text
 
-67.065 When property is partnership property.
+67.065 When property is partnership property. (1) Property is partnership property if acquired in the name of:
 
-(1) Property is partnership property if acquired in the name of: (a) The partnership; or (b) One or more partners with an indication in the instrument transferring title to the property of the person’s capacity as a partner or of the existence of a partnership but without an indication of the name of the partnership.
+(a) The partnership; or
 
-(2) Property is acquired in the name of the partnership by a transfer to: (a) The partnership in its name; or (b) One or more partners in their capacity as partners in the partnership, if the name of the partnership is indicated in the instrument transferring title to the property.
+(b) One or more partners with an indication in the instrument transferring title to the property of the person’s capacity as a partner or of the existence of a partnership but without an indication of the name of the partnership.
+
+(2) Property is acquired in the name of the partnership by a transfer to:
+
+(a) The partnership in its name; or
+
+(b) One or more partners in their capacity as partners in the partnership, if the name of the partnership is indicated in the instrument transferring title to the property.
 
 (3) It is a rebuttable presumption that property is partnership property if purchased with partnership assets, even if not acquired in the name of the partnership or of one or more partners with an indication in the instrument transferring title to the property of the person’s capacity as a partner or of the existence of a partnership.
 
-(4) It is a rebuttable presumption that property acquired in the name of one or more of the partners, without an indication in the instrument transferring title to the property of the person’s capacity as a partner or of the existence of a partnership and without use of partnership assets, is separate property, even if used for partnership purposes. [1997 c.775 §9] 
+(4) It is a rebuttable presumption that property acquired in the name of one or more of the partners, without an indication in the instrument transferring title to the property of the person’s capacity as a partner or of the existence of a partnership and without use of partnership assets, is separate property, even if used for partnership purposes. [1997 c.775 §9]
 
 ## Provenance & change history
 

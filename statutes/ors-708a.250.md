@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.250 — Lending money. Chapter 708A (Chapter 708A), 2025 Edition.
 
 ## Full text
 
-708A.250 Lending money. Except as specifically limited by the Bank Act and other applicable law, Oregon commercial banks have the general power to loan money upon terms and conditions that are consistent with safe and sound banking practices. [1997 c.631 §138; 2015 c.244 §42] 
+708A.250 Lending money. Except as specifically limited by the Bank Act and other applicable law, Oregon commercial banks have the general power to loan money upon terms and conditions that are consistent with safe and sound banking practices. [1997 c.631 §138; 2015 c.244 §42]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2010
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,15 +49,13 @@ ORS 725A.032 — Business name and location. Chapter 725A (Short-Term Loans and 
 
 ## Full text
 
-725A.032 Business name and location.
-
-(1) A licensee may not conduct a business that is subject to ORS 725A.010 to 725A.092 and 725A.990 except under the name and at the place of business named in the license. The licensee at all times shall display the license conspicuously in the licensee’s place of business.
+725A.032 Business name and location. (1) A licensee may not conduct a business that is subject to ORS 725A.010 to 725A.092 and 725A.990 except under the name and at the place of business named in the license. The licensee at all times shall display the license conspicuously in the licensee’s place of business.
 
 (2) A licensee that changes the location at which the licensee conducts business as a payday loan lender or title loan lender shall notify the Director of the Department of Consumer and Business Services in writing and return the licensee’s license. The director shall amend the license to reflect the new location and return the amended license to the licensee.
 
 (3) The director may allow the licensee to change the location in which the licensee conducts business as a payday loan lender or title loan lender to a location outside the city named in the original license only if the director determines that the new location will serve substantially the same community that the location named in the original license served.
 
-(4) If the director disapproves the proposed new location, the director shall immediately notify the licensee of the disapproval and return the license unchanged to the licensee. [2010 c.23 §9] 
+(4) If the director disapproves the proposed new location, the director shall immediately notify the licensee of the disapproval and return the license unchanged to the licensee. [2010 c.23 §9]
 
 ## Provenance & change history
 

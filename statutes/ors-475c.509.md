@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 475C.509 — Oregon Liquor and Cannabis Commission hotline for verification 
 
 (2) A person designated by the Water Resources Department; and
 
-(3) A person designated by the watermaster of any water district. [Formerly 475B.537; 2023 c.519 §23] 
+(3) A person designated by the watermaster of any water district. [Formerly 475B.537; 2023 c.519 §23]
 
 ## Provenance & change history
 

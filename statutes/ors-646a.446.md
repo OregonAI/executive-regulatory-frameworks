@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 646A.446 — Prohibited conduct for warrantor. Chapter 646A (Chapter 646A), 
 
 ## Full text
 
-646A.446 Prohibited conduct for warrantor.
+646A.446 Prohibited conduct for warrantor. (1) A warrantor may not use in the warrantor’s name:
 
-(1) A warrantor may not use in the warrantor’s name: (a) “Casualty,” “surety,” “insurance,” “mutual” or any other word descriptive of the casualty, insurance or surety business; or (b) A name deceptively similar to the name or description of any insurance company, surety corporation or other warrantor.
+(a) “Casualty,” “surety,” “insurance,” “mutual” or any other word descriptive of the casualty, insurance or surety business; or
 
-(2) A warrantor may use the word “guaranty” or a similar word in the warrantor’s name. [2007 c.685 §9] 
+(b) A name deceptively similar to the name or description of any insurance company, surety corporation or other warrantor.
+
+(2) A warrantor may use the word “guaranty” or a similar word in the warrantor’s name. [2007 c.685 §9]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 72A.3095 — Fixture filing recorded and indexed as mortgage. Chapter 72A (L
 
 ## Full text
 
-72A.3095 Fixture filing recorded and indexed as mortgage.
+72A.3095 Fixture filing recorded and indexed as mortgage. (1) A financing statement filed as a fixture filing under ORS 72A.3090 shall be recorded and indexed as a mortgage on the real estate.
 
-(1) A financing statement filed as a fixture filing under ORS 72A.3090 shall be recorded and indexed as a mortgage on the real estate.
-
-(2) ORS 79A.5230 does not apply to a financing statement recorded and indexed as a mortgage under this section. [1999 c.715 §7; 2001 c.445 §145] 
+(2) ORS 79A.5230 does not apply to a financing statement recorded and indexed as a mortgage under this section. [1999 c.715 §7; 2001 c.445 §145]
 
 ## Provenance & change history
 

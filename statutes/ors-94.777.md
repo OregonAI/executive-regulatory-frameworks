@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 94.777 — Compliance with bylaws and other restrictions required; effect of
 
 ## Full text
 
-94.777 Compliance with bylaws and other restrictions required; effect of noncompliance. Each owner and the declarant shall comply with the bylaws, and with the administrative rules and regulations adopted pursuant thereto, and with the covenants, conditions and restrictions in the declaration or in the deed to the lot. Failure to comply therewith shall be grounds for an action maintainable by the homeowners association or by an aggrieved owner. [1999 c.677 §36] 
+94.777 Compliance with bylaws and other restrictions required; effect of noncompliance. Each owner and the declarant shall comply with the bylaws, and with the administrative rules and regulations adopted pursuant thereto, and with the covenants, conditions and restrictions in the declaration or in the deed to the lot. Failure to comply therewith shall be grounds for an action maintainable by the homeowners association or by an aggrieved owner. [1999 c.677 §36]
 
 ## Provenance & change history
 

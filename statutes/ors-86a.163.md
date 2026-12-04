@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -55,7 +55,7 @@ ORS 86A.163 — Prohibited advertisements. Chapter 86A (Mortgage Lending), 2025 
 
 (1) Contains any false, misleading or deceptive statement or representation; or
 
-(2) Identifies the mortgage banker or mortgage broker by any name other than the name listed on the license issued by the Director of the Department of Consumer and Business Services or an assumed business name registered under ORS chapter 648. [Formerly 59.945] 
+(2) Identifies the mortgage banker or mortgage broker by any name other than the name listed on the license issued by the Director of the Department of Consumer and Business Services or an assumed business name registered under ORS chapter 648. [Formerly 59.945]
 
 ## Provenance & change history
 

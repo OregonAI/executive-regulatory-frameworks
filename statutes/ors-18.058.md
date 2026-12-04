@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,7 @@ ORS 18.058 — Duty of court administrator with respect to form of judgment docu
 
 ## Full text
 
-18.058 Duty of court administrator with respect to form of judgment document.
-
-(1) Except as provided in subsection
-
-(2) of this section, the court administrator shall note in the register that a judgment document has been filed if the judgment document is signed by a judge of the court, or by the court administrator if the court administrator is authorized by law to sign the judgment document, and filed with the court administrator, whether or not the judgment document complies with the requirements of ORS 18.038, 18.042 and 18.048.
+18.058 Duty of court administrator with respect to form of judgment document. (1) Except as provided in subsection (2) of this section, the court administrator shall note in the register that a judgment document has been filed if the judgment document is signed by a judge of the court, or by the court administrator if the court administrator is authorized by law to sign the judgment document, and filed with the court administrator, whether or not the judgment document complies with the requirements of ORS 18.038, 18.042 and 18.048.
 
 (2) If the title of a document filed with the court administrator indicates that the document is a decree, or indicates that the document is a judgment but fails to indicate whether the judgment is a limited judgment, general judgment or supplemental judgment, the court administrator may not note in the register that a judgment document has been filed, and shall return the document to the judge, unless the judgment is exempt under ORS 18.038 (2).
 
@@ -60,7 +56,7 @@ ORS 18.058 — Duty of court administrator with respect to form of judgment docu
 
 (4) The court administrator may rely on the presence or absence of a separate section in the judgment document required by ORS 18.042 or 18.048 in determining whether a judgment contains a money award. The court administrator shall enter information in the register and in the judgment lien record only from the separate section unless otherwise ordered by the court.
 
-(5) This section does not apply to justice courts, municipal courts or county courts performing judicial functions. [2003 c.576 §8; 2007 c.339 §3] 
+(5) This section does not apply to justice courts, municipal courts or county courts performing judicial functions. [2003 c.576 §8; 2007 c.339 §3]
 
 ## Provenance & change history
 

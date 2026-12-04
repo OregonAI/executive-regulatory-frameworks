@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 21.025 — Motion fees in appellate courts; exceptions. Chapter 21 (State Co
 
 ## Full text
 
-21.025 Motion fees in appellate courts; exceptions.
+21.025 Motion fees in appellate courts; exceptions. (1) In any appeal or petition for review subject to a fee under ORS 21.010, a $53 fee must be paid by the party filing one of the following motions and by the party responding to the motion:
 
-(1) In any appeal or petition for review subject to a fee under ORS 21.010, a $53 fee must be paid by the party filing one of the following motions and by the party responding to the motion: (a) A motion to dismiss filed by a respondent. (b) A motion to determine jurisdiction. (c) A motion for continuance. (d) A motion for an extension of time for the filing of a brief or other document in the proceeding.
+(a) A motion to dismiss filed by a respondent.
 
-(2) The fees provided for in this section may not be collected from the state, a county, a city or a school district. [2011 c.595 §76; 2013 c.685 §28a; 2017 c.663 §11] 
+(b) A motion to determine jurisdiction.
+
+(c) A motion for continuance.
+
+(d) A motion for an extension of time for the filing of a brief or other document in the proceeding.
+
+(2) The fees provided for in this section may not be collected from the state, a county, a city or a school district. [2011 c.595 §76; 2013 c.685 §28a; 2017 c.663 §11]
 
 ## Provenance & change history
 

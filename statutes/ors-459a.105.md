@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 459A.105 — Policy. Chapter 459A (Chapter 459A), 2025 Edition.
 
 (3) The disposal in Oregon of domestic solid waste generated outside Oregon and within Oregon will add to the level of environmental risk associated with the transportation and disposal of those wastes; and
 
-(4) It is in the best interest of the public health, safety and welfare of the people of Oregon to reduce the amount of domestic solid waste being generated in Oregon in order to extend the useful life of existing domestic solid waste disposal sites and to reduce the environmental risks associated with receiving waste generated outside Oregon at those sites. [Formerly 459.293] 
+(4) It is in the best interest of the public health, safety and welfare of the people of Oregon to reduce the amount of domestic solid waste being generated in Oregon in order to extend the useful life of existing domestic solid waste disposal sites and to reduce the environmental risks associated with receiving waste generated outside Oregon at those sites. [Formerly 459.293]
 
 ## Provenance & change history
 

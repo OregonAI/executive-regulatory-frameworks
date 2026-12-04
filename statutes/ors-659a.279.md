@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 659A.279 — Required posting of summaries of statutes and rules. Chapter 65
 
 ## Full text
 
-659A.279 Required posting of summaries of statutes and rules. Every covered employer shall keep summaries of ORS 659A.270 to 659A.285 and summaries of all rules promulgated by the Commissioner of the Bureau of Labor and Industries for the enforcement of ORS 659A.270 to 659A.285 posted in a conspicuous and accessible place in or about the premises where the employees of the covered employer are employed. Employers may obtain the summaries from the website of the Bureau of Labor and Industries or upon request from the bureau, the first copy of which shall be furnished without charge. In addition, upon request, the bureau shall furnish the complete text of all rules promulgated pursuant to ORS 659A.270 to 659A.285 to any employer without charge. [2013 c.321 §2] 
+659A.279 Required posting of summaries of statutes and rules. Every covered employer shall keep summaries of ORS 659A.270 to 659A.285 and summaries of all rules promulgated by the Commissioner of the Bureau of Labor and Industries for the enforcement of ORS 659A.270 to 659A.285 posted in a conspicuous and accessible place in or about the premises where the employees of the covered employer are employed. Employers may obtain the summaries from the website of the Bureau of Labor and Industries or upon request from the bureau, the first copy of which shall be furnished without charge. In addition, upon request, the bureau shall furnish the complete text of all rules promulgated pursuant to ORS 659A.270 to 659A.285 to any employer without charge. [2013 c.321 §2]
 
 ## Provenance & change history
 

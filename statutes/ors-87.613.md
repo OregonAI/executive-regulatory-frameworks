@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 87.613 — Notice of lien required. Chapter 87 (Statutory Liens), 2025 Editi
 
 (1) Not later than 15 days after providing the ambulance services, file a notice of lien with the recording officer of the county in which the individual who received the ambulance services resides; and
 
-(2) Prior to the date of judgment, settlement or compromise, serve a certified copy of the notice of lien by registered or certified mail upon the insurer or health care service contractor which has agreed to indemnify or compensate the individual for any costs incurred for ambulance services. [1983 c.821 §4] 
+(2) Prior to the date of judgment, settlement or compromise, serve a certified copy of the notice of lien by registered or certified mail upon the insurer or health care service contractor which has agreed to indemnify or compensate the individual for any costs incurred for ambulance services. [1983 c.821 §4]
 
 ## Provenance & change history
 

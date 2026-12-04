@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,7 +60,7 @@ ORS 35.510 — Duties of public entities acquiring real property. Chapter 35 (Em
 
 (5) Share costs of providing payments and assistance with the federal government in the manner and to the extent required by sections 211 (a) and (b) of the Federal Act; and
 
-(6) Appoint such officers, enter into such contracts, utilize federal funds for planning and providing comparable replacement housing and take such other actions as may be necessary to comply with the conditions and requirements of the Federal Act. [Formerly 281.060] 
+(6) Appoint such officers, enter into such contracts, utilize federal funds for planning and providing comparable replacement housing and take such other actions as may be necessary to comply with the conditions and requirements of the Federal Act. [Formerly 281.060]
 
 ## Provenance & change history
 

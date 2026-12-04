@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 659A.093 — Employer required to provide leave; job protection; benefits; n
 
 ## Full text
 
-659A.093 Employer required to provide leave; job protection; benefits; notice to employer; use of accrued leave; rules.
-
-(1) During a period of military conflict, an employee who is a spouse of a member of the Armed Forces of the United States, the National Guard or the military reserve forces of the United States who has been notified of an impending call or order to active duty or who has been deployed is entitled to a total of 14 days of unpaid leave per deployment after the military spouse has been notified of an impending call or order to active duty and before deployment and when the military spouse is on leave from deployment.
+659A.093 Employer required to provide leave; job protection; benefits; notice to employer; use of accrued leave; rules. (1) During a period of military conflict, an employee who is a spouse of a member of the Armed Forces of the United States, the National Guard or the military reserve forces of the United States who has been notified of an impending call or order to active duty or who has been deployed is entitled to a total of 14 days of unpaid leave per deployment after the military spouse has been notified of an impending call or order to active duty and before deployment and when the military spouse is on leave from deployment.
 
 (2) An employee who takes leave authorized under this section is entitled to be restored to a position of employment and to the continuation of benefits as provided in ORS 659A.171.
 
@@ -60,7 +58,7 @@ ORS 659A.093 — Employer required to provide leave; job protection; benefits; n
 
 (5) Leave taken under this section shall be included in the total amount of leave authorized under ORS 659A.162.
 
-(6) The Bureau of Labor and Industries may adopt rules necessary for the implementation and administration of ORS 659A.090 to 659A.099. [2009 c.559 §4] 
+(6) The Bureau of Labor and Industries may adopt rules necessary for the implementation and administration of ORS 659A.090 to 659A.099. [2009 c.559 §4]
 
 ## Provenance & change history
 

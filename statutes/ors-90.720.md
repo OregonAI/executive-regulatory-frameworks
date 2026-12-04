@@ -3,7 +3,7 @@ schema_version: 1
 corpus: "executive-regulatory-frameworks"
 jurisdiction: "oregon"
 id: ors-90.720
-title: "Action to enjoin violation of ORS 90.750 or"
+title: "Action to enjoin violation of ORS 90.750 or 90.755"
 doc_type: statute
 citation: "ORS 90.720"
 authority_level: statute
@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -40,15 +40,17 @@ tags: ["ors", "chapter-90"]
 > published copy of the Oregon Revised Statutes. Verify against the official source:
 > <https://www.oregonlegislature.gov/bills_laws/ors/ors090.html> (retrieved 2026-07-26, 2025 Edition).
 
-# Action to enjoin violation of ORS 90.750 or (ORS 90.720)
+# Action to enjoin violation of ORS 90.750 or 90.755 (ORS 90.720)
 
 ## At a glance
 
-ORS 90.720 — Action to enjoin violation of ORS 90.750 or. Chapter 90 (Residential Landlord and Tenant), 2025 Edition.
+ORS 90.720 — Action to enjoin violation of ORS 90.750 or 90.755. Chapter 90 (Residential Landlord and Tenant), 2025 Edition.
 
 ## Full text
 
-90.720 Action to enjoin violation of ORS 90.750 or 90.755. In addition to the tenant’s cause of action under ORS 90.710, any tenant prevented from exercising the rights in ORS 90.750 or 90.755 may bring an action in the appropriate court having jurisdiction in the county in which the alleged infringement occurred, and upon favorable adjudication, the court shall enjoin the enforcement of any provision contained in any bylaw, rental agreement, regulation or rule, pertaining to a facility, which operates to deprive the tenant of these rights. [Formerly 91.930] (Landlord Rights and Obligations) 
+90.720 Action to enjoin violation of ORS 90.750 or 90.755. In addition to the tenant’s cause of action under ORS 90.710, any tenant prevented from exercising the rights in ORS 90.750 or 90.755 may bring an action in the appropriate court having jurisdiction in the county in which the alleged infringement occurred, and upon favorable adjudication, the court shall enjoin the enforcement of any provision contained in any bylaw, rental agreement, regulation or rule, pertaining to a facility, which operates to deprive the tenant of these rights. [Formerly 91.930]
+
+(Landlord Rights and Obligations)
 
 ## Provenance & change history
 

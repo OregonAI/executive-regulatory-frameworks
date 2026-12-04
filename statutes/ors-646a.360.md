@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 646A.360 — Unsolicited facsimile machine transmissions. Chapter 646A (Chap
 
 ## Full text
 
-646A.360 Unsolicited facsimile machine transmissions.
+646A.360 Unsolicited facsimile machine transmissions. (1) If a person receives on a facsimile machine any unsolicited and unwanted advertising material for the sale of any realty, goods or services, the person may give the sender of such material written notice to discontinue further such transmissions. No person who has received such a discontinuance notice shall use a facsimile machine to transmit unsolicited advertising material for the sale of realty, goods or services to the person who gave the discontinuance notice for a period of one calendar year from the date the notice was given.
 
-(1) If a person receives on a facsimile machine any unsolicited and unwanted advertising material for the sale of any realty, goods or services, the person may give the sender of such material written notice to discontinue further such transmissions. No person who has received such a discontinuance notice shall use a facsimile machine to transmit unsolicited advertising material for the sale of realty, goods or services to the person who gave the discontinuance notice for a period of one calendar year from the date the notice was given.
-
-(2) As used in this section, “facsimile machine” means a machine that electronically transmits or receives facsimiles of documents through connection with a telephone network. [Formerly 646.872] 
+(2) As used in this section, “facsimile machine” means a machine that electronically transmits or receives facsimiles of documents through connection with a telephone network. [Formerly 646.872]
 
 ## Provenance & change history
 

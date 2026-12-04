@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 94.895 — Trust irrevocable without alternative arrangement. Chapter 94 (Re
 
 ## Full text
 
-94.895 Trust irrevocable without alternative arrangement.
+94.895 Trust irrevocable without alternative arrangement. (1) Except as provided in subsection (2) of this section:
 
-(1) Except as provided in subsection
+(a) If a trust is established for timeshare property subject to timeshare licenses, the trust for the timeshare property shall be irrevocable during the time that any purchaser of a timeshare license has a right to the use of the timeshare property.
 
-(2) of this section: (a) If a trust is established for timeshare property subject to timeshare licenses, the trust for the timeshare property shall be irrevocable during the time that any purchaser of a timeshare license has a right to the use of the timeshare property. (b) If a trust is established for timeshare property subject to timeshare estates, the trust for the timeshare property shall be irrevocable until all blanket encumbrances are extinguished.
+(b) If a trust is established for timeshare property subject to timeshare estates, the trust for the timeshare property shall be irrevocable until all blanket encumbrances are extinguished.
 
-(2) The Real Estate Commissioner may approve an alternative arrangement that permits termination of the trust. [1983 c.530 §33] 
+(2) The Real Estate Commissioner may approve an alternative arrangement that permits termination of the trust. [1983 c.530 §33]
 
 ## Provenance & change history
 

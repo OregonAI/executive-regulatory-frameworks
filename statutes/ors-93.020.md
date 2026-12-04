@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 93.020 — Creating, transferring or declaring estates or interests in realt
 
 ## Full text
 
-93.020 Creating, transferring or declaring estates or interests in realty.
+93.020 Creating, transferring or declaring estates or interests in realty. (1) No estate or interest in real property, other than a lease for term not exceeding one year, nor any trust or power concerning such property, can be created, transferred or declared otherwise than by operation of law or by a conveyance or other instrument in writing, subscribed by the party creating, transferring or declaring it, or by the lawful agent of the party under written authority, and executed with such formalities as are required by law.
 
-(1) No estate or interest in real property, other than a lease for term not exceeding one year, nor any trust or power concerning such property, can be created, transferred or declared otherwise than by operation of law or by a conveyance or other instrument in writing, subscribed by the party creating, transferring or declaring it, or by the lawful agent of the party under written authority, and executed with such formalities as are required by law.
-
-(2) This section does not affect the power of a testator in the disposition of real property by a last will and testament, nor to prevent a trust from arising or being extinguished by implication or operation of law, nor to affect the power of a court to compel the specific performance of an agreement in relation to such property. 
+(2) This section does not affect the power of a testator in the disposition of real property by a last will and testament, nor to prevent a trust from arising or being extinguished by implication or operation of law, nor to affect the power of a court to compel the specific performance of an agreement in relation to such property.
 
 ## Provenance & change history
 

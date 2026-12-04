@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 468A.300 — Definitions. Chapter 468A (Chapter 468A), 2025 Edition.
 
 (4) “Major source” has the meaning given in section 501(2) of the Clean Air Act.
 
-(5) “Title V” means Title V of the Clean Air Act. [1991 c.752 §3; 2009 c.387 §15; 2018 c.102 §19] 
+(5) “Title V” means Title V of the Clean Air Act. [1991 c.752 §3; 2009 c.387 §15; 2018 c.102 §19]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 431A.475 — Oregon Health Authority duties. Chapter 431A (Chapter 431A), 20
 
 ## Full text
 
-431A.475 Oregon Health Authority duties.
+431A.475 Oregon Health Authority duties. (1) The Oregon Health Authority shall educate residents of this state about:
 
-(1) The Oregon Health Authority shall educate residents of this state about: (a) The need for bone marrow donors; (b) The procedures required to become registered as a potential bone marrow donor, including procedures for determining a person’s tissue type; and (c) The medical procedures a donor must undergo to donate bone marrow or other sources of blood stem cells.
+(a) The need for bone marrow donors;
 
-(2) The Oregon Health Authority shall make special efforts to educate and recruit citizens of Oregon with a special emphasis on minority populations to volunteer as potential bone marrow donors. Means of communication may include use of press, radio and television, and placement of educational materials in appropriate health care facilities, blood banks and state and local agencies. The Oregon Health Authority in conjunction with the Department of Transportation shall make educational materials available at all places where driver licenses are issued or renewed. [Formerly 431.270] 
+(b) The procedures required to become registered as a potential bone marrow donor, including procedures for determining a person’s tissue type; and
+
+(c) The medical procedures a donor must undergo to donate bone marrow or other sources of blood stem cells.
+
+(2) The Oregon Health Authority shall make special efforts to educate and recruit citizens of Oregon with a special emphasis on minority populations to volunteer as potential bone marrow donors. Means of communication may include use of press, radio and television, and placement of educational materials in appropriate health care facilities, blood banks and state and local agencies. The Oregon Health Authority in conjunction with the Department of Transportation shall make educational materials available at all places where driver licenses are issued or renewed. [Formerly 431.270]
 
 ## Provenance & change history
 

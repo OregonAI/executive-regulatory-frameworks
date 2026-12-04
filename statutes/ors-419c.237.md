@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419C.237 — Agreement may require mental health evaluation. Chapter 419C (C
 
 ## Full text
 
-419C.237 Agreement may require mental health evaluation. If a youth enters into a formal accountability agreement under ORS 419C.230, and a juvenile department counselor has probable cause to believe that the youth may be found to be within the jurisdiction of the juvenile court for an act that would be a violation of ORS 167.315, 167.320, 167.322 or 167.333 if done by an adult, the agreement may provide for the youth to undergo psychiatric, psychological or mental health evaluation and, if warranted by the mental condition of the youth, undergo appropriate care or treatment. [2001 c.926 §5] 
+419C.237 Agreement may require mental health evaluation. If a youth enters into a formal accountability agreement under ORS 419C.230, and a juvenile department counselor has probable cause to believe that the youth may be found to be within the jurisdiction of the juvenile court for an act that would be a violation of ORS 167.315, 167.320, 167.322 or 167.333 if done by an adult, the agreement may provide for the youth to undergo psychiatric, psychological or mental health evaluation and, if warranted by the mental condition of the youth, undergo appropriate care or treatment. [2001 c.926 §5]
 
 ## Provenance & change history
 

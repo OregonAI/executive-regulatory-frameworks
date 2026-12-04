@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,11 @@ ORS 468A.199 — Consultation with federally recognized Indian tribes. Chapter 4
 
 ## Full text
 
-468A.199 Consultation with federally recognized Indian tribes. The Oregon Climate Action Commission shall establish a process for consultation with representatives of federally recognized Indian tribes in this state to advise the commission on the performance of its duties under ORS 468A.183 to 468A.199, including the identification of opportunities to support indigenous practices and knowledge from tribal nations to sequester and store carbon on natural and working lands. [2023 c.442 §63] Note: See note under 468A.183. (Oregon Climate Action Commission) 
+468A.199 Consultation with federally recognized Indian tribes. The Oregon Climate Action Commission shall establish a process for consultation with representatives of federally recognized Indian tribes in this state to advise the commission on the performance of its duties under ORS 468A.183 to 468A.199, including the identification of opportunities to support indigenous practices and knowledge from tribal nations to sequester and store carbon on natural and working lands. [2023 c.442 §63]
+
+Note: See note under 468A.183.
+
+(Oregon Climate Action Commission)
 
 ## Provenance & change history
 

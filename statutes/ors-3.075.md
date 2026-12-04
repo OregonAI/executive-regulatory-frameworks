@@ -23,7 +23,7 @@ enacted: 1959
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 3.075 — Powers of judges to act in joint or separate session; testing proc
 
 (2) Each of them may proceed separately with and try, simultaneously in the judicial district, all causes, matters and proceedings brought before the court.
 
-(3) Process may be tested in the name of any of them. [1959 c.552 §9; 1995 c.781 §6; 2015 c.212 §12] 
+(3) Process may be tested in the name of any of them. [1959 c.552 §9; 1995 c.781 §6; 2015 c.212 §12]
 
 ## Provenance & change history
 

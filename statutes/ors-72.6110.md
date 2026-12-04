@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 72.6110 — Retraction of anticipatory repudiation. Chapter 72 (Sales), 2025
 
 ## Full text
 
-72.6110 Retraction of anticipatory repudiation.
-
-(1) Until the repudiating party’s next performance is due the repudiating party can retract the repudiation unless the aggrieved party has since the repudiation canceled or materially changed position or otherwise indicated that the aggrieved party considers the repudiation final.
+72.6110 Retraction of anticipatory repudiation. (1) Until the repudiating party’s next performance is due the repudiating party can retract the repudiation unless the aggrieved party has since the repudiation canceled or materially changed position or otherwise indicated that the aggrieved party considers the repudiation final.
 
 (2) Retraction may be by any method which clearly indicates to the aggrieved party that the repudiating party intends to perform, but must include any assurance justifiably demanded under the provisions of ORS 72.6090.
 
-(3) Retraction reinstates the repudiating party’s rights under the contract with due excuse and allowance to the aggrieved party for any delay occasioned by the repudiation. [1961 c.726 §72.6110] 
+(3) Retraction reinstates the repudiating party’s rights under the contract with due excuse and allowance to the aggrieved party for any delay occasioned by the repudiation. [1961 c.726 §72.6110]
 
 ## Provenance & change history
 

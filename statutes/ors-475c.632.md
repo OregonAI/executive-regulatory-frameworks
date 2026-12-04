@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 475C.632 — Authority of Oregon Health Authority to inspect. Chapter 475C (
 
 (1) A medical marijuana dispensary registered under ORS 475C.833; and
 
-(2) A person that processes marijuana to test cannabinoid products or cannabinoid concentrates or extracts for the purpose of transferring the cannabinoid products or cannabinoid concentrates or extracts to a medical marijuana dispensary registered under ORS 475C.833. [Formerly 475B.640] 
+(2) A person that processes marijuana to test cannabinoid products or cannabinoid concentrates or extracts for the purpose of transferring the cannabinoid products or cannabinoid concentrates or extracts to a medical marijuana dispensary registered under ORS 475C.833. [Formerly 475B.640]
 
 ## Provenance & change history
 

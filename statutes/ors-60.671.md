@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 60.671 — Judgment of dissolution. Chapter 60 (Private Corporations), 2025 
 
 ## Full text
 
-60.671 Judgment of dissolution.
+60.671 Judgment of dissolution. (1) If after a hearing the court determines that one or more grounds for judicial dissolution described in ORS 60.661 or 60.952 (2)(m) exist, it may enter a judgment dissolving the corporation and specifying the effective date of the dissolution. The clerk of the court shall deliver a certified copy of the judgment to the office for filing. The Secretary of State shall file the certified copy of the judgment.
 
-(1) If after a hearing the court determines that one or more grounds for judicial dissolution described in ORS 60.661 or 60.952 (2)(m) exist, it may enter a judgment dissolving the corporation and specifying the effective date of the dissolution. The clerk of the court shall deliver a certified copy of the judgment to the office for filing. The Secretary of State shall file the certified copy of the judgment.
+(2) After entering the judgment of dissolution, the court shall direct the winding up and liquidation of the corporation’s business and affairs in accordance with ORS 60.637 and the notification of claimants in accordance with ORS 60.641 and 60.644. [1987 c.52 §153; 2001 c.315 §63; 2003 c.576 §323]
 
-(2) After entering the judgment of dissolution, the court shall direct the winding up and liquidation of the corporation’s business and affairs in accordance with ORS 60.637 and the notification of claimants in accordance with ORS 60.641 and 60.644. [1987 c.52 §153; 2001 c.315 §63; 2003 c.576 §323] (Disposition of Assets) 
+(Disposition of Assets)
 
 ## Provenance & change history
 

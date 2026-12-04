@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 18.670 — Exceptions to garnishee’s duties. Chapter 18 (Judgments), 2025 
 
 ## Full text
 
-18.670 Exceptions to garnishee’s duties.
+18.670 Exceptions to garnishee’s duties. (1) A garnishee has no duty to hold or deliver any property under a writ of garnishment if the property has been released by a court order or a release of garnishment has been delivered to the garnishee under ORS 18.770.
 
-(1) A garnishee has no duty to hold or deliver any property under a writ of garnishment if the property has been released by a court order or a release of garnishment has been delivered to the garnishee under ORS 18.770.
-
-(2) The duty of a garnishee to hold or deliver any property under a writ of garnishment is not breached if the property is removed from the possession, control or custody of the garnishee before the garnishee can act to stop that removal through the exercise of reasonable care. [2001 c.249 §22] 
+(2) The duty of a garnishee to hold or deliver any property under a writ of garnishment is not breached if the property is removed from the possession, control or custody of the garnishee before the garnishee can act to stop that removal through the exercise of reasonable care. [2001 c.249 §22]
 
 ## Provenance & change history
 

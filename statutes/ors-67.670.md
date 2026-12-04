@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 67.670 — Appeal from denial of reinstatement. Chapter 67 (Partnerships; Li
 
 ## Full text
 
-67.670 Appeal from denial of reinstatement.
+67.670 Appeal from denial of reinstatement. (1) If the Secretary of State denies a limited liability partnership’s application for reinstatement following administrative revocation of its registration as a limited liability partnership, the Secretary of State shall give written notice to the limited liability partnership that explains the reason or reasons for denial.
 
-(1) If the Secretary of State denies a limited liability partnership’s application for reinstatement following administrative revocation of its registration as a limited liability partnership, the Secretary of State shall give written notice to the limited liability partnership that explains the reason or reasons for denial.
+(2) The limited liability partnership may appeal the denial of reinstatement pursuant to the provisions of ORS chapter 183. [1997 c.775 §66]
 
-(2) The limited liability partnership may appeal the denial of reinstatement pursuant to the provisions of ORS chapter 183. [1997 c.775 §66] (Interstate Application) 
+(Interstate Application)
 
 ## Provenance & change history
 

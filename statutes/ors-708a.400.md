@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.400 — Deposit accounts. Chapter 708A (Chapter 708A), 2025 Edition.
 
 ## Full text
 
-708A.400 Deposit accounts. Oregon commercial banks may, consistent with applicable law and safe and sound banking practices, offer deposit accounts upon such terms and conditions as they consider appropriate. [1997 c.631 §161] 
+708A.400 Deposit accounts. Oregon commercial banks may, consistent with applicable law and safe and sound banking practices, offer deposit accounts upon such terms and conditions as they consider appropriate. [1997 c.631 §161]
 
 ## Provenance & change history
 

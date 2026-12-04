@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,17 @@ ORS 60.331 — Vacancy on board. Chapter 60 (Private Corporations), 2025 Edition
 
 ## Full text
 
-60.331 Vacancy on board.
+60.331 Vacancy on board. (1) Unless the articles of incorporation provide otherwise, if a vacancy occurs on a board of directors, including a vacancy resulting from an increase in the number of directors:
 
-(1) Unless the articles of incorporation provide otherwise, if a vacancy occurs on a board of directors, including a vacancy resulting from an increase in the number of directors: (a) The shareholders may fill the vacancy; (b) The board of directors may fill the vacancy; or (c) If the directors remaining in office constitute fewer than a quorum of the board, they may fill the vacancy by the affirmative vote of a majority of all the directors remaining in office.
+(a) The shareholders may fill the vacancy;
+
+(b) The board of directors may fill the vacancy; or
+
+(c) If the directors remaining in office constitute fewer than a quorum of the board, they may fill the vacancy by the affirmative vote of a majority of all the directors remaining in office.
 
 (2) If the vacant office is filled by the shareholders and was held by a director elected by a voting group of shareholders, then only the holders of shares of that voting group are entitled to vote to fill the vacancy.
 
-(3) A vacancy that will occur at a specific later date, by reason of a resignation effective at later date under ORS 60.321
-
-(2) or otherwise may be filled before the vacancy occurs but the new director may not take office until the vacancy occurs. [1987 c.52 §77] 
+(3) A vacancy that will occur at a specific later date, by reason of a resignation effective at later date under ORS 60.321 (2) or otherwise may be filled before the vacancy occurs but the new director may not take office until the vacancy occurs. [1987 c.52 §77]
 
 ## Provenance & change history
 

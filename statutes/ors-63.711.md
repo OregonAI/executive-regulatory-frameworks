@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 63.711 — Amendment to application for authority. Chapter 63 (Limited Liabi
 
 ## Full text
 
-63.711 Amendment to application for authority.
+63.711 Amendment to application for authority. (1) A foreign limited liability company authorized to transact business in this state shall deliver an amendment to the application for authority to transact business in this state to the office for filing if it changes:
 
-(1) A foreign limited liability company authorized to transact business in this state shall deliver an amendment to the application for authority to transact business in this state to the office for filing if it changes: (a) Its name as shown on the records of the office; or (b) The period of its duration.
+(a) Its name as shown on the records of the office; or
 
-(2) The amendment to the application for authority to transact business in this state shall set forth its name shown on the records of the office and the new name or the new period of duration. The name as changed must satisfy the requirements of ORS 63.094. [1993 c.173 §78] 
+(b) The period of its duration.
+
+(2) The amendment to the application for authority to transact business in this state shall set forth its name shown on the records of the office and the new name or the new period of duration. The name as changed must satisfy the requirements of ORS 63.094. [1993 c.173 §78]
 
 ## Provenance & change history
 

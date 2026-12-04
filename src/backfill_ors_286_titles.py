@@ -116,6 +116,14 @@ FIXES = {
     "824.200": ("824", "Definitions for 824.200 to 824.256"),
     "97.933": ("97", "Certification of provider of prearrangement or preconstruction "
                       "sales; annual reports; rules; audits; fees"),
+    # #448: the two sections the anchor check still refused. The chapter-67 table of contents
+    # itself prints 'non- waivable' (a hyphen wrapped at the end of a line) and 'as limited
+    # liability partnership', and the section's own body prints 'nonwaivable' and 'as a
+    # limited liability partnership'. The body is what the document's `## Full text` carries
+    # and what `anchor_ok` reads, so the title follows it, as for 735.345 and 824.200 above.
+    "67.042": ("67", "Effect of partnership agreement; nonwaivable provisions"),
+    "67.600": ("67", "Eligibility for registration as a limited liability partnership; "
+                      "required vote"),
 }
 
 

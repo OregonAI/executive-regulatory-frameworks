@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,17 @@ ORS 55.170 — Filing and serving notice of appeal. Chapter 55 (Appeals), 2025 E
 
 ## Full text
 
-55.170 Filing and serving notice of appeal.
+55.170 Filing and serving notice of appeal. (1) The appellant shall:
 
-(1) The appellant shall: (a) File written notice of appeal with the justice court from which the appeal is taken with proof of service of a copy on the adverse party, or an acknowledgment of service signed by the adverse party; and (b) Serve a copy of the notice of appeal on the adverse party or, if the adverse party is represented by an attorney, the party’s attorney.
+(a) File written notice of appeal with the justice court from which the appeal is taken with proof of service of a copy on the adverse party, or an acknowledgment of service signed by the adverse party; and
 
-(2) In a case charging a misdemeanor or a violation, if the defendant is the appellant: (a) The defendant shall serve the county attorney if the case has been brought in the county’s name and the defendant did not serve the county attorney under subsection
+(b) Serve a copy of the notice of appeal on the adverse party or, if the adverse party is represented by an attorney, the party’s attorney.
 
-(1) of this section. (b) The defendant shall serve the district attorney if the case has been brought in the state’s name and the defendant did not serve the district attorney under subsection
+(2) In a case charging a misdemeanor or a violation, if the defendant is the appellant:
 
-(1) of this section. [2025 c.268 §10] 
+(a) The defendant shall serve the county attorney if the case has been brought in the county’s name and the defendant did not serve the county attorney under subsection (1) of this section.
+
+(b) The defendant shall serve the district attorney if the case has been brought in the state’s name and the defendant did not serve the district attorney under subsection (1) of this section. [2025 c.268 §10]
 
 ## Provenance & change history
 

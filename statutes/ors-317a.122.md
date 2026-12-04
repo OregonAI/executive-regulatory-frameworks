@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -57,7 +57,11 @@ ORS 317A.122 — Exclusion for subcontracting payments. Chapter 317A (Chapter 31
 
 (3) Is not allowed for payments between subcontractors; and
 
-(4) Shall be 15 percent of payments for labor by the general contractor. [2019 c.579 §58] Note: Section 59, chapter 579, Oregon Laws 2019, provides: Sec. 59. Section 58 of this 2019 Act [317A.122] applies to tax years beginning on or after January 1, 2020, and before January 1, 2026. [2019 c.579 §59] 
+(4) Shall be 15 percent of payments for labor by the general contractor. [2019 c.579 §58]
+
+Note: Section 59, chapter 579, Oregon Laws 2019, provides:
+
+Sec. 59. Section 58 of this 2019 Act [317A.122] applies to tax years beginning on or after January 1, 2020, and before January 1, 2026. [2019 c.579 §59]
 
 ## Provenance & change history
 

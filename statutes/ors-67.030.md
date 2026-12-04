@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,23 @@ ORS 67.030 — Certificate of existence or authorization. Chapter 67 (Partnershi
 
 ## Full text
 
-67.030 Certificate of existence or authorization.
+67.030 Certificate of existence or authorization. (1) Anyone may apply to the Secretary of State to furnish a certificate of existence for a limited liability partnership or a certificate of authorization for a foreign limited liability partnership.
 
-(1) Anyone may apply to the Secretary of State to furnish a certificate of existence for a limited liability partnership or a certificate of authorization for a foreign limited liability partnership.
+(2) A certificate of existence or authorization when issued means that:
 
-(2) A certificate of existence or authorization when issued means that: (a) The name of the limited liability partnership or the foreign limited liability partnership is registered in this state; (b) The limited liability partnership is duly registered under the laws of this state or the foreign limited liability partnership is authorized to transact business in this state; (c) All fees payable to the Secretary of State under this chapter have been paid, if nonpayment affects the existence or authorization of the limited liability partnership or foreign limited liability partnership; (d) An annual report required by ORS 67.645 has been filed by the Secretary of State within the preceding 14 months; and (e) A cancellation notice under ORS 67.606 or a withdrawal notice under ORS 67.740 has not been filed by the Secretary of State.
+(a) The name of the limited liability partnership or the foreign limited liability partnership is registered in this state;
 
-(3) Subject to any qualification stated in the certificate, a certificate of existence or authorization issued by the Secretary of State may be relied upon as conclusive evidence that the limited liability partnership or foreign limited liability partnership is registered or is authorized to transact business in this state. [Formerly 67.550] (Secretary of State) 
+(b) The limited liability partnership is duly registered under the laws of this state or the foreign limited liability partnership is authorized to transact business in this state;
+
+(c) All fees payable to the Secretary of State under this chapter have been paid, if nonpayment affects the existence or authorization of the limited liability partnership or foreign limited liability partnership;
+
+(d) An annual report required by ORS 67.645 has been filed by the Secretary of State within the preceding 14 months; and
+
+(e) A cancellation notice under ORS 67.606 or a withdrawal notice under ORS 67.740 has not been filed by the Secretary of State.
+
+(3) Subject to any qualification stated in the certificate, a certificate of existence or authorization issued by the Secretary of State may be relied upon as conclusive evidence that the limited liability partnership or foreign limited liability partnership is registered or is authorized to transact business in this state. [Formerly 67.550]
+
+(Secretary of State)
 
 ## Provenance & change history
 

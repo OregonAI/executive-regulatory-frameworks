@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 36.715 — Judgment on award; attorney fees and litigation expenses. Chapter
 
 ## Full text
 
-36.715 Judgment on award; attorney fees and litigation expenses.
-
-(1) Upon granting an order confirming, vacating without directing a rehearing, modifying or correcting an award, the court shall enter a judgment in conformity with the order. The judgment may be entered in the register and enforced as any other judgment in a civil action.
+36.715 Judgment on award; attorney fees and litigation expenses. (1) Upon granting an order confirming, vacating without directing a rehearing, modifying or correcting an award, the court shall enter a judgment in conformity with the order. The judgment may be entered in the register and enforced as any other judgment in a civil action.
 
 (2) A court may allow reasonable costs of the petition and subsequent judicial proceedings.
 
-(3) On application of a prevailing party to a contested judicial proceeding under ORS 36.700, 36.705 or 36.710, the court may add reasonable attorney fees incurred in a judicial proceeding after the award is made to a judgment confirming, vacating without directing a rehearing, modifying or correcting an award. [2003 c.598 §25] Note: See note under 36.600. 
+(3) On application of a prevailing party to a contested judicial proceeding under ORS 36.700, 36.705 or 36.710, the court may add reasonable attorney fees incurred in a judicial proceeding after the award is made to a judgment confirming, vacating without directing a rehearing, modifying or correcting an award. [2003 c.598 §25]
+
+Note: See note under 36.600.
 
 ## Provenance & change history
 

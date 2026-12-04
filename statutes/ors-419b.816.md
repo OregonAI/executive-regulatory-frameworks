@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 419B.816 — Notice to person contesting petition to establish jurisdiction.
 
 (4) Inform the person that, if the court has granted the person an exception in advance under ORS 419B.918, the person may appear in any manner permitted by the court under ORS 419B.918; and
 
-(5) Inform the person that, if the person fails to appear as ordered for any hearing related to the petition, the court may establish jurisdiction without further notice, either on the date specified in the summons or order or on a future date, and may take any other action that is authorized by law including, but not limited to, making the child a ward of the court and removing the child from the legal and physical custody of the parent or other person having legal or physical custody of the child. [2003 c.205 §10b; 2007 c.497 §4] 
+(5) Inform the person that, if the person fails to appear as ordered for any hearing related to the petition, the court may establish jurisdiction without further notice, either on the date specified in the summons or order or on a future date, and may take any other action that is authorized by law including, but not limited to, making the child a ward of the court and removing the child from the legal and physical custody of the parent or other person having legal or physical custody of the child. [2003 c.205 §10b; 2007 c.497 §4]
 
 ## Provenance & change history
 

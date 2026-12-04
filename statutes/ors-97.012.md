@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 97.012 — Exclusion of services and merchandise offered under transportatio
 
 ## Full text
 
-97.012 Exclusion of services and merchandise offered under transportation protection agreement. Services and merchandise offered under a transportation protection agreement shall not be considered funeral merchandise, funeral services, prearrangement sales or a prearrangement sales contract. [2025 c.242 §1] Note: 97.012 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 97 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+97.012 Exclusion of services and merchandise offered under transportation protection agreement. Services and merchandise offered under a transportation protection agreement shall not be considered funeral merchandise, funeral services, prearrangement sales or a prearrangement sales contract. [2025 c.242 §1]
+
+Note: 97.012 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 97 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

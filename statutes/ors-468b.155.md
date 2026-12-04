@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -62,7 +62,9 @@ ORS 468B.155 — State goal to prevent ground water contamination. Chapter 468B 
 
 ## Full text
 
-468B.155 State goal to prevent ground water contamination. The Legislative Assembly declares that it is the goal of the people of the State of Oregon to prevent contamination of Oregon’s ground water resource while striving to conserve and restore this resource and to maintain the high quality of Oregon’s ground water resource for present and future uses. [Formerly 468.692] Note: See note under 468B.150. 
+468B.155 State goal to prevent ground water contamination. The Legislative Assembly declares that it is the goal of the people of the State of Oregon to prevent contamination of Oregon’s ground water resource while striving to conserve and restore this resource and to maintain the high quality of Oregon’s ground water resource for present and future uses. [Formerly 468.692]
+
+Note: See note under 468B.150.
 
 ## Provenance & change history
 

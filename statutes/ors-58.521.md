@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 58.521 — Disqualification of physician; disposition of shares. Chapter 58 
 
 ## Full text
 
-58.521 Disqualification of physician; disposition of shares.
+58.521 Disqualification of physician; disposition of shares. (1) If a physician practicing medicine on behalf of a professional corporation is disqualified from practicing medicine for more than six months or assumes a public office, the duties of which prohibit practicing medicine for more than six months under the rules of the Oregon Medical Board or other law, the professional corporation shall have the right to redeem the shares of the physician within 60 days after the disqualification or prohibition occurs.
 
-(1) If a physician practicing medicine on behalf of a professional corporation is disqualified from practicing medicine for more than six months or assumes a public office, the duties of which prohibit practicing medicine for more than six months under the rules of the Oregon Medical Board or other law, the professional corporation shall have the right to redeem the shares of the physician within 60 days after the disqualification or prohibition occurs.
-
-(2) If a physician practicing medicine on behalf of a professional corporation is disqualified from practicing medicine for six months or less or assumes a public office, the duties of which prohibit practicing medicine for six months or less under the rules of the Oregon Medical Board or other law, the physician may retain ownership of the shares in the corporation and may remain a director and officer of the corporation during the period of disqualification, unless otherwise prohibited under the rules of the Oregon Medical Board or by law. [Formerly 58.385] 
+(2) If a physician practicing medicine on behalf of a professional corporation is disqualified from practicing medicine for six months or less or assumes a public office, the duties of which prohibit practicing medicine for six months or less under the rules of the Oregon Medical Board or other law, the physician may retain ownership of the shares in the corporation and may remain a director and officer of the corporation during the period of disqualification, unless otherwise prohibited under the rules of the Oregon Medical Board or by law. [Formerly 58.385]
 
 ## Provenance & change history
 

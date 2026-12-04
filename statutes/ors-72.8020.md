@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 72.8020 — Manufacturer’s implied warranty of merchantability. Chapter 72
 
 ## Full text
 
-72.8020 Manufacturer’s implied warranty of merchantability. Except if the manufacturer disclaims the warranty in the manner prescribed by ORS 72.8010 to 72.8200, the manufacturer of a consumer good to be sold at retail in this state gives, on sale or consignment for sale, the manufacturer’s implied warranty of merchantability. [1973 c.413 §3] Note: See note under 72.8010. 
+72.8020 Manufacturer’s implied warranty of merchantability. Except if the manufacturer disclaims the warranty in the manner prescribed by ORS 72.8010 to 72.8200, the manufacturer of a consumer good to be sold at retail in this state gives, on sale or consignment for sale, the manufacturer’s implied warranty of merchantability. [1973 c.413 §3]
+
+Note: See note under 72.8010.
 
 ## Provenance & change history
 

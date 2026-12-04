@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 7.250 — Use of paper printed on both sides; use of recycled paper. Chapter
 
 ## Full text
 
-7.250 Use of paper printed on both sides; use of recycled paper.
+7.250 Use of paper printed on both sides; use of recycled paper. (1) The State Court Administrator and the courts of this state shall encourage persons who make paper filings in the courts, including all pleadings, motions, copies and other documents, to use paper that has been printed on both sides of each sheet. The courts of this state may not decline to accept any paper filing because the filing is printed on both sides of each sheet of paper.
 
-(1) The State Court Administrator and the courts of this state shall encourage persons who make paper filings in the courts, including all pleadings, motions, copies and other documents, to use paper that has been printed on both sides of each sheet. The courts of this state may not decline to accept any paper filing because the filing is printed on both sides of each sheet of paper.
-
-(2) All paper filings in the courts of this state, including all pleadings, motions, copies and other documents, shall be printed on recycled paper if recycled paper is readily available at a reasonable price. The State Court Administrator and the courts of this state shall encourage persons who make paper filings in the courts to use recycled paper that has the highest available content of post-consumer waste, as defined in ORS 279A.010, and that is recyclable in office paper recycling programs in the community in which the filing is made. A court of this state may not decline to accept any paper filing because the paper does not comply with the requirements of this subsection. [1997 c.762 §2; 2003 c.794 §193; 2007 c.129 §6] 
+(2) All paper filings in the courts of this state, including all pleadings, motions, copies and other documents, shall be printed on recycled paper if recycled paper is readily available at a reasonable price. The State Court Administrator and the courts of this state shall encourage persons who make paper filings in the courts to use recycled paper that has the highest available content of post-consumer waste, as defined in ORS 279A.010, and that is recyclable in office paper recycling programs in the community in which the filing is made. A court of this state may not decline to accept any paper filing because the paper does not comply with the requirements of this subsection. [1997 c.762 §2; 2003 c.794 §193; 2007 c.129 §6]
 
 ## Provenance & change history
 

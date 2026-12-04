@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419B.157 — Jurisdiction attaches at time of custody. Chapter 419B (Chapter
 
 ## Full text
 
-419B.157 Jurisdiction attaches at time of custody. Except as otherwise provided in ORS 419B.168, 419C.094 and 419C.103, the jurisdiction of the juvenile court of the county in which a child is taken into protective custody shall attach from the time the child is taken into custody. [1993 c.33 §63; 1993 c.546 §29] 
+419B.157 Jurisdiction attaches at time of custody. Except as otherwise provided in ORS 419B.168, 419C.094 and 419C.103, the jurisdiction of the juvenile court of the county in which a child is taken into protective custody shall attach from the time the child is taken into custody. [1993 c.33 §63; 1993 c.546 §29]
 
 ## Provenance & change history
 

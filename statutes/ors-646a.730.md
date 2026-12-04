@@ -23,7 +23,7 @@ enacted: 2008
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 646A.730 — Persons that are not equity purchasers. Chapter 646A (Chapter 6
 
 (3) Any person whose employment with regard to a residential real property matter under the jurisdiction of the United States Bankruptcy Court is approved by order of the bankruptcy court.
 
-(4) A family or living trust in which the equity seller is the beneficiary or a member of the beneficiary. [2008 c.19 §10] 
+(4) A family or living trust in which the equity seller is the beneficiary or a member of the beneficiary. [2008 c.19 §10]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 72A.3070 — Priority of liens arising by attachment or levy on goods; prior
 
 ## Full text
 
-72A.3070 Priority of liens arising by attachment or levy on goods; priority of certain security interests in goods.
+72A.3070 Priority of liens arising by attachment or levy on goods; priority of certain security interests in goods. (1) Except as otherwise provided in ORS 72A.3060, a creditor of a lessee takes subject to the lease contract.
 
-(1) Except as otherwise provided in ORS 72A.3060, a creditor of a lessee takes subject to the lease contract.
+(2) Except as otherwise provided in subsection (3) of this section and in ORS 72A.3060 and 72A.3080, a creditor of a lessor takes subject to the lease contract unless the creditor holds a lien that attached to the goods before the lease contract became enforceable.
 
-(2) Except as otherwise provided in subsection
-
-(3) of this section and in ORS 72A.3060 and 72A.3080, a creditor of a lessor takes subject to the lease contract unless the creditor holds a lien that attached to the goods before the lease contract became enforceable.
-
-(3) Except as otherwise provided in ORS 79A.3170, 79A.3210 and 79A.3230, a lessee takes a leasehold interest subject to a security interest held by a creditor of the lessor. [1989 c.676 §37; 1993 c.646 §6; 2001 c.445 §143] 
+(3) Except as otherwise provided in ORS 79A.3170, 79A.3210 and 79A.3230, a lessee takes a leasehold interest subject to a security interest held by a creditor of the lessor. [1989 c.676 §37; 1993 c.646 §6; 2001 c.445 §143]
 
 ## Provenance & change history
 

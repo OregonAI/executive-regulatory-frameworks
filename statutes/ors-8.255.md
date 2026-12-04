@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 8.255 — Agreement between state and county to provide services with county
 
 ## Full text
 
-8.255 Agreement between state and county to provide services with county employees; payment to county; supervision of employees.
-
-(1) The State Court Administrator, on behalf of the state, and the governing body of a county, on behalf of the county, may enter into an agreement whereby services required to be provided by the state for the circuit court for the county are provided by employees of the county, instead of by state officers and employees, and the expenses of the county in providing those services are paid to the county by the state from funds available for the purpose.
+8.255 Agreement between state and county to provide services with county employees; payment to county; supervision of employees. (1) The State Court Administrator, on behalf of the state, and the governing body of a county, on behalf of the county, may enter into an agreement whereby services required to be provided by the state for the circuit court for the county are provided by employees of the county, instead of by state officers and employees, and the expenses of the county in providing those services are paid to the county by the state from funds available for the purpose.
 
 (2) County employees providing services under an agreement shall be under the supervision and control of the trial court administrator appointed under ORS 8.195. County employees providing services under an agreement are not thereby state employees. County employees providing services under an agreement shall not engage in the private practice of law.
 
-(3) With the prior approval of the State Court Administrator, a trial court administrator appointed under ORS 8.195, on behalf of the state, and the governing body of a county, on behalf of the county, may enter into an agreement under this section in respect to services for a circuit court for the county served by the trial court administrator. [1981 s.s. c.3 §16; 1995 c.781 §20; 1997 c.801 §120] 
+(3) With the prior approval of the State Court Administrator, a trial court administrator appointed under ORS 8.195, on behalf of the state, and the governing body of a county, on behalf of the county, may enter into an agreement under this section in respect to services for a circuit court for the county served by the trial court administrator. [1981 s.s. c.3 §16; 1995 c.781 §20; 1997 c.801 §120]
 
 ## Provenance & change history
 

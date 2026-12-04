@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 71.1060 — Use of singular and plural; gender. Chapter 71 (General Provisio
 
 (1) Words in the singular number include the plural, and those in the plural include the singular; and
 
-(2) Words of any gender also refer to any other gender. [1961 c.726 §71.1060; 2009 c.181 §5] 
+(2) Words of any gender also refer to any other gender. [1961 c.726 §71.1060; 2009 c.181 §5]
 
 ## Provenance & change history
 

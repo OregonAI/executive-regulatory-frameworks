@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 90.528 — Use of common areas or facilities. Chapter 90 (Residential Landlo
 
 ## Full text
 
-90.528 Use of common areas or facilities.
-
-(1) A landlord who rents a space for a manufactured dwelling may require a deposit for the use of common areas or facilities by a tenant or tenants. The amount of any deposit charged for the use of common areas or facilities shall be reasonably based on the potential cleaning cost or other costs associated with the use of the area or facility. Conditions for return of a deposit shall be stated in writing and made available to the tenant or tenants placing the deposit.
+90.528 Use of common areas or facilities. (1) A landlord who rents a space for a manufactured dwelling may require a deposit for the use of common areas or facilities by a tenant or tenants. The amount of any deposit charged for the use of common areas or facilities shall be reasonably based on the potential cleaning cost or other costs associated with the use of the area or facility. Conditions for return of a deposit shall be stated in writing and made available to the tenant or tenants placing the deposit.
 
 (2) No tenant shall be required to acquire a bond or insurance policy as a precondition for the use of common areas or facilities.
 
-(3) A landlord who rents a space for a manufactured dwelling shall not prohibit use of a common area or facility if the purpose of the prohibition is to prevent the use of the area or facility for tenant association meetings, tenant organizing meetings or other lawful tenant activities. [1997 c.303 §§3,4] Note: 90.528 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 90 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(3) A landlord who rents a space for a manufactured dwelling shall not prohibit use of a common area or facility if the purpose of the prohibition is to prevent the use of the area or facility for tenant association meetings, tenant organizing meetings or other lawful tenant activities. [1997 c.303 §§3,4]
+
+Note: 90.528 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 90 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

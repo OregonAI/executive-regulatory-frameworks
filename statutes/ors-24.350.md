@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,9 +50,15 @@ ORS 24.350 — Definitions for ORS 24.350 to 24.400. Chapter 24 (Enforcement and
 
 24.350 Definitions for ORS 24.350 to 24.400. As used in ORS 24.350 to 24.400:
 
-(1) “Foreign country” means a government other than: (a) The United States; (b) A state, district, commonwealth, territory or insular possession of the United States; or (c) Any other government with regard to which the decision in this state as to whether to recognize a judgment of that government’s courts is initially subject to determination under the Full Faith and Credit Clause of the United States Constitution.
+(1) “Foreign country” means a government other than:
 
-(2) “Foreign-country judgment” means a judgment of a court of a foreign country. [2009 c.48 §1] 
+(a) The United States;
+
+(b) A state, district, commonwealth, territory or insular possession of the United States; or
+
+(c) Any other government with regard to which the decision in this state as to whether to recognize a judgment of that government’s courts is initially subject to determination under the Full Faith and Credit Clause of the United States Constitution.
+
+(2) “Foreign-country judgment” means a judgment of a court of a foreign country. [2009 c.48 §1]
 
 ## Provenance & change history
 

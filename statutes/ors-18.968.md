@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 18.968 — Setoff for rents, income and profits realized by certificate hold
 
 ## Full text
 
-18.968 Setoff for rents, income and profits realized by certificate holder; certificate holder’s lien for crops and amounts expended to prevent waste.
+18.968 Setoff for rents, income and profits realized by certificate holder; certificate holder’s lien for crops and amounts expended to prevent waste. (1) A judgment debtor is entitled to a setoff against the amounts required to redeem property sold at an execution sale for all rents, income and profits realized by the certificate holder from the property.
 
-(1) A judgment debtor is entitled to a setoff against the amounts required to redeem property sold at an execution sale for all rents, income and profits realized by the certificate holder from the property.
-
-(2) If the real property sold at an execution sale is farmland, the certificate holder has a lien on the first crops sown or grown after the sale and for all sums reasonably expended by the certificate holder in plowing, cultivating or seeding the property. The lien of the certificate holder is superior to all other liens except the liens provided by law for payment of wages for work in cultivating the land or harvesting the crops grown on the property. If the real property is not farmland, the certificate holder has a lien on the profits accruing from the property during the period that the certificate holder held the land for sums necessarily expended by the certificate holder to prevent waste. [2005 c.542 §43] 
+(2) If the real property sold at an execution sale is farmland, the certificate holder has a lien on the first crops sown or grown after the sale and for all sums reasonably expended by the certificate holder in plowing, cultivating or seeding the property. The lien of the certificate holder is superior to all other liens except the liens provided by law for payment of wages for work in cultivating the land or harvesting the crops grown on the property. If the real property is not farmland, the certificate holder has a lien on the profits accruing from the property during the period that the certificate holder held the land for sums necessarily expended by the certificate holder to prevent waste. [2005 c.542 §43]
 
 ## Provenance & change history
 

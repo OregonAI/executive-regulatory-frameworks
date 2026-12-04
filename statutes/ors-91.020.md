@@ -23,7 +23,7 @@ enacted: 1969
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 91.020 — Tenancies classified. Chapter 91 (Tenancy), 2025 Edition.
 
 ## Full text
 
-91.020 Tenancies classified. Tenancies are as follows: Tenancy at sufferance, tenancy at will, tenancy for years, tenancy from year to year, tenancy from month to month, tenancy by entirety and tenancy for life. The times and conditions of the holdings shall determine the nature and character of the tenancy. [Amended by 1969 c.591 §273] 
+91.020 Tenancies classified. Tenancies are as follows: Tenancy at sufferance, tenancy at will, tenancy for years, tenancy from year to year, tenancy from month to month, tenancy by entirety and tenancy for life. The times and conditions of the holdings shall determine the nature and character of the tenancy. [Amended by 1969 c.591 §273]
 
 ## Provenance & change history
 

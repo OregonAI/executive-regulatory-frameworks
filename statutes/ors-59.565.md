@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 59.565 — Ownership on death of owner. Chapter 59 (Securities Regulation), 
 
 ## Full text
 
-59.565 Ownership on death of owner. On death of a sole owner or the last to die of all multiple owners, ownership of securities registered in beneficiary form passes to the beneficiary or beneficiaries who survive all owners. On proof of death of all owners and compliance with any applicable requirements of the registering entity, a security registered in beneficiary form may be reregistered in the name of the beneficiary or beneficiaries who survived the death of all owners. Until division of the security after the death of all owners, multiple beneficiaries surviving the death of all owners hold their interests as tenants in common. If no beneficiary survives the death of all owners, the security belongs to the estate of the deceased sole owner or the estate of the last to die of all multiple owners. [1991 c.306 §7] 
+59.565 Ownership on death of owner. On death of a sole owner or the last to die of all multiple owners, ownership of securities registered in beneficiary form passes to the beneficiary or beneficiaries who survive all owners. On proof of death of all owners and compliance with any applicable requirements of the registering entity, a security registered in beneficiary form may be reregistered in the name of the beneficiary or beneficiaries who survived the death of all owners. Until division of the security after the death of all owners, multiple beneficiaries surviving the death of all owners hold their interests as tenants in common. If no beneficiary survives the death of all owners, the security belongs to the estate of the deceased sole owner or the estate of the last to die of all multiple owners. [1991 c.306 §7]
 
 ## Provenance & change history
 

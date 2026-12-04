@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.635 — Written policies regarding reporting to and obtaining approval 
 
 ## Full text
 
-708A.635 Written policies regarding reporting to and obtaining approval of board; duty to report. Institutions shall develop written policies regarding the types of matters that shall be reported to and approved by the institution’s board of directors. An officer, director or employee of an institution shall not conceal from or fail to report to the board of directors of the institution any such matter. [1997 c.631 §198] 
+708A.635 Written policies regarding reporting to and obtaining approval of board; duty to report. Institutions shall develop written policies regarding the types of matters that shall be reported to and approved by the institution’s board of directors. An officer, director or employee of an institution shall not conceal from or fail to report to the board of directors of the institution any such matter. [1997 c.631 §198]
 
 ## Provenance & change history
 

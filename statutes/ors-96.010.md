@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 96.010 — Sharing expenses of partition fence. Chapter 96 (Line and Partiti
 
 ## Full text
 
-96.010 Sharing expenses of partition fence. Whenever there is a fence that is in all respects such as a good husbandman ought to keep on the line of any land, and the person owning or holding a lease for one or more years of the land adjoining thereto makes or has an enclosure on the opposite side of such fence, so that such fence answers the purpose of enclosing the latter’s field, meadow, lot or other enclosure, the latter shall pay the owner of such fence already erected, one-half of the value of so much thereof as serves as a partition fence, such value to be determined by the parties. If they cannot agree, the party aggrieved and entitled to compensation for constructing or repairing the partition fence shall be entitled to recover from the other in a civil action the value of one-half of such fence or half of the value of repairing it before any court having competent jurisdiction in the name of and for the use of the owner or lessee of such fence, together with disbursements and costs of action. The prevailing party shall also recover attorney fees at trial and on appeal, to be adjudged by the court. [Amended by 1981 c.897 §30] 
+96.010 Sharing expenses of partition fence. Whenever there is a fence that is in all respects such as a good husbandman ought to keep on the line of any land, and the person owning or holding a lease for one or more years of the land adjoining thereto makes or has an enclosure on the opposite side of such fence, so that such fence answers the purpose of enclosing the latter’s field, meadow, lot or other enclosure, the latter shall pay the owner of such fence already erected, one-half of the value of so much thereof as serves as a partition fence, such value to be determined by the parties. If they cannot agree, the party aggrieved and entitled to compensation for constructing or repairing the partition fence shall be entitled to recover from the other in a civil action the value of one-half of such fence or half of the value of repairing it before any court having competent jurisdiction in the name of and for the use of the owner or lessee of such fence, together with disbursements and costs of action. The prevailing party shall also recover attorney fees at trial and on appeal, to be adjudged by the court. [Amended by 1981 c.897 §30]
 
 ## Provenance & change history
 

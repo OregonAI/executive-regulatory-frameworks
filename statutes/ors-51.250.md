@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 51.250 — Time when term begins; filing certificate of election, oath of of
 
 (2) An oath of office, by the person subscribed, to the effect that the person will support the Constitution of the United States and the Constitution of Oregon and will faithfully and honestly perform the duties of the office.
 
-(3) Also an official undertaking, duly approved by the county court or board of county commissioners in the penal sum of $2,500; provided, that the official undertaking of a justice of the peace in any district in which is located the county seat, or any part thereof, shall be in such greater penal sum, not exceeding $10,000, as the court or board shall designate. [Amended by 1987 c.158 §7] 
+(3) Also an official undertaking, duly approved by the county court or board of county commissioners in the penal sum of $2,500; provided, that the official undertaking of a justice of the peace in any district in which is located the county seat, or any part thereof, shall be in such greater penal sum, not exceeding $10,000, as the court or board shall designate. [Amended by 1987 c.158 §7]
 
 ## Provenance & change history
 

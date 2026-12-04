@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,17 @@ ORS 25.327 — Service of medical support notice. Chapter 25 (Child Support Serv
 
 ## Full text
 
-25.327 Service of medical support notice.
+25.327 Service of medical support notice. (1) The enforcing agency shall serve the medical support notice on the providing party’s employer as a withholder. The notice may be served upon the withholder or the withholder’s registered agent, corporate officer, bookkeeper, accountant, person responsible for payroll or local office manager by:
 
-(1) The enforcing agency shall serve the medical support notice on the providing party’s employer as a withholder. The notice may be served upon the withholder or the withholder’s registered agent, corporate officer, bookkeeper, accountant, person responsible for payroll or local office manager by: (a) Personal service; (b) Any type of mail that is calculated to give actual notice and is addressed to one of the persons listed in this subsection; or (c) Electronic means if the employer has the ability to receive the medical support notice in that manner.
+(a) Personal service;
+
+(b) Any type of mail that is calculated to give actual notice and is addressed to one of the persons listed in this subsection; or
+
+(c) Electronic means if the employer has the ability to receive the medical support notice in that manner.
 
 (2) Service of a medical support notice constitutes receipt of a medical child support order.
 
-(3) The enforcing agency shall, as provided in ORS 25.333, notify the parties that the medical support notice has been served on the providing party’s employer. [2003 c.637 §5; 2007 c.878 §8] 
+(3) The enforcing agency shall, as provided in ORS 25.333, notify the parties that the medical support notice has been served on the providing party’s employer. [2003 c.637 §5; 2007 c.878 §8]
 
 ## Provenance & change history
 

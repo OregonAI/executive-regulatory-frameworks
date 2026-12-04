@@ -23,7 +23,7 @@ enacted: 1965
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 12.070 — Action on judgment, decree or sealed instrument. Chapter 12 (Limi
 
 ## Full text
 
-12.070 Action on judgment, decree or sealed instrument.
+12.070 Action on judgment, decree or sealed instrument. (1) An action upon a judgment or decree of any court of the United States, or of any state or territory within the United States; or
 
-(1) An action upon a judgment or decree of any court of the United States, or of any state or territory within the United States; or
+(2) An action upon a sealed instrument entered into before August 13, 1965,
 
-(2) An action upon a sealed instrument entered into before August 13, 1965, shall be commenced within 10 years. [Amended by 1965 c.502 §3] 
+shall be commenced within 10 years. [Amended by 1965 c.502 §3]
 
 ## Provenance & change history
 

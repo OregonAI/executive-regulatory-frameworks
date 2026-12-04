@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419C.176 — Conditional release by court. Chapter 419C (Chapter 419C), 2025
 
 ## Full text
 
-419C.176 Conditional release by court. If the court finds that release of the youth on the youth’s own recognizance is unwarranted and if probable cause exists to believe that the youth may be detained under ORS 419A.063, 419C.145 or 419C.453, the court may make a conditional release of the youth subject to such conditions as will protect the safety of the youth, the victim, other persons and the community and insure the youth’s appearance in court. [1993 c.33 §180; 2007 c.609 §18] 
+419C.176 Conditional release by court. If the court finds that release of the youth on the youth’s own recognizance is unwarranted and if probable cause exists to believe that the youth may be detained under ORS 419A.063, 419C.145 or 419C.453, the court may make a conditional release of the youth subject to such conditions as will protect the safety of the youth, the victim, other persons and the community and insure the youth’s appearance in court. [1993 c.33 §180; 2007 c.609 §18]
 
 ## Provenance & change history
 

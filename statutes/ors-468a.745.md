@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -77,7 +77,7 @@ ORS 468A.745 — Rules; variances; training; standards; procedures. Chapter 468A
 
 (8) Establish work practice standards, compatible with standards of the Department of Consumer and Business Services, for the abatement of asbestos hazards and the handling and disposal of waste materials containing asbestos.
 
-(9) Provide for asbestos abatement training courses that satisfy the requirements for contractor licensing under ORS 468A.720 or worker certification under ORS 468A.730. [Formerly 468.893; 1993 c.744 §229; 2003 c.794 §294] 
+(9) Provide for asbestos abatement training courses that satisfy the requirements for contractor licensing under ORS 468A.720 or worker certification under ORS 468A.730. [Formerly 468.893; 1993 c.744 §229; 2003 c.794 §294]
 
 ## Provenance & change history
 

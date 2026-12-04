@@ -23,7 +23,7 @@ enacted: 2014
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,25 @@ ORS 90.850 — Owner affidavit certifying compliance with requirements for sale 
 
 ## Full text
 
-90.850 Owner affidavit certifying compliance with requirements for sale of facility; reliance of parties on affidavit.
+90.850 Owner affidavit certifying compliance with requirements for sale of facility; reliance of parties on affidavit. (1) A facility owner may present for recordation, in the County Clerk Lien Record of the county in which the facility is located, an affidavit in which the owner certifies that:
 
-(1) A facility owner may present for recordation, in the County Clerk Lien Record of the county in which the facility is located, an affidavit in which the owner certifies that: (a) The owner has complied with the requirements of ORS 90.842, 90.844 and 90.846 with reference to an offer by the owner for the sale or transfer of the facility. (b) The owner has complied with the requirements of ORS 90.842, 90.844 and 90.846 with reference to an offer received by the owner for the purchase or transfer of the facility or to a counteroffer the owner has made or intends to make. (c) The owner has not entered into a contract for the sale or transfer of the facility to an entity formed by or associated with the tenants. (d) ORS 90.842, 90.844 and 90.846 do not apply to a particular sale or transfer of the facility pursuant to ORS 90.848.
+(a) The owner has complied with the requirements of ORS 90.842, 90.844 and 90.846 with reference to an offer by the owner for the sale or transfer of the facility.
 
-(2) The following parties have an absolute right to rely on the truth and accuracy of all statements appearing in the affidavit and are not obligated to inquire further as to any matter or fact relating to the owner’s compliance with ORS 90.842, 90.844 and 90.846: (a) A party that acquires an interest in a facility. (b) A title insurance company, or an attorney, that prepares, furnishes or examines evidence of title.
+(b) The owner has complied with the requirements of ORS 90.842, 90.844 and 90.846 with reference to an offer received by the owner for the purchase or transfer of the facility or to a counteroffer the owner has made or intends to make.
 
-(3) The purpose and intention of this section is to preserve the marketability of title to facilities. Accordingly, the provisions of this section must be liberally construed in order that all persons may rely on the record title to facilities. [2014 c.89 §5; 2019 c.625 §31] (Dealer Sales of Manufactured Dwellings) 
+(c) The owner has not entered into a contract for the sale or transfer of the facility to an entity formed by or associated with the tenants.
+
+(d) ORS 90.842, 90.844 and 90.846 do not apply to a particular sale or transfer of the facility pursuant to ORS 90.848.
+
+(2) The following parties have an absolute right to rely on the truth and accuracy of all statements appearing in the affidavit and are not obligated to inquire further as to any matter or fact relating to the owner’s compliance with ORS 90.842, 90.844 and 90.846:
+
+(a) A party that acquires an interest in a facility.
+
+(b) A title insurance company, or an attorney, that prepares, furnishes or examines evidence of title.
+
+(3) The purpose and intention of this section is to preserve the marketability of title to facilities. Accordingly, the provisions of this section must be liberally construed in order that all persons may rely on the record title to facilities. [2014 c.89 §5; 2019 c.625 §31]
+
+(Dealer Sales of Manufactured Dwellings)
 
 ## Provenance & change history
 

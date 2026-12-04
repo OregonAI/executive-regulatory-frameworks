@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,7 +60,7 @@ ORS 34.610 — Grounds for discharge of prisoner in custody under order or civil
 
 (5) The person having the custody of the prisoner under such order or process is not the person empowered by law to detain the prisoner.
 
-(6) The order or process is not authorized by any judgment of any court, nor by any provision of law. [Amended by 2003 c.576 §315] 
+(6) The order or process is not authorized by any judgment of any court, nor by any provision of law. [Amended by 2003 c.576 §315]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 60.144 — Subscription for shares before incorporation. Chapter 60 (Private
 
 ## Full text
 
-60.144 Subscription for shares before incorporation.
-
-(1) A subscription for shares entered into before incorporation is irrevocable for six months unless the subscription agreement provides a longer or shorter period or all the subscribers agree to revocation.
+60.144 Subscription for shares before incorporation. (1) A subscription for shares entered into before incorporation is irrevocable for six months unless the subscription agreement provides a longer or shorter period or all the subscribers agree to revocation.
 
 (2) The board of directors may determine the payment term of subscriptions for shares that were entered into before incorporation unless the subscription agreement specifies the payment term. A call for payment by the board of directors must be uniform so far as practicable as to all shares of the same class or series, unless the subscription agreement specifies otherwise.
 
@@ -58,7 +56,7 @@ ORS 60.144 — Subscription for shares before incorporation. Chapter 60 (Private
 
 (4) If a subscriber defaults in payment of money or property under a subscription agreement entered into before incorporation, the corporation may collect the amount owed as any other debt. Alternatively, unless the subscription agreement provides otherwise, the corporation may rescind the agreement if the debt remains unpaid more than 20 days after the corporation sends a written demand for payment to the subscriber.
 
-(5) A subscription agreement entered into after incorporation is a contract between the subscriber and the corporation subject to ORS 60.147. [1987 c.52 §37; 2017 c.55 §7] 
+(5) A subscription agreement entered into after incorporation is a contract between the subscriber and the corporation subject to ORS 60.147. [1987 c.52 §37; 2017 c.55 §7]
 
 ## Provenance & change history
 

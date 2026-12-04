@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -55,15 +55,17 @@ ORS 279C.345 — Specifications for contracts; exemptions. Chapter 279C (Public 
 
 ## Full text
 
-279C.345 Specifications for contracts; exemptions.
+279C.345 Specifications for contracts; exemptions. (1) Specifications for public improvement contracts may not expressly or implicitly require any product by any brand name or mark, nor the product of any particular manufacturer or seller unless the product is exempt under subsection (2) of this section.
 
-(1) Specifications for public improvement contracts may not expressly or implicitly require any product by any brand name or mark, nor the product of any particular manufacturer or seller unless the product is exempt under subsection
+(2) The Director of the Oregon Department of Administrative Services, a local contract review board or, for contracts described in ORS 279A.050 (3)(b), the Director of Transportation may exempt certain products or classes of products from subsection (1) of this section upon any of the following findings:
 
-(2) of this section.
+(a) It is unlikely that the exemption will encourage favoritism in the awarding of public improvement contracts or substantially diminish competition for public improvement contracts;
 
-(2) The Director of the Oregon Department of Administrative Services, a local contract review board or, for contracts described in ORS 279A.050 (3)(b), the Director of Transportation may exempt certain products or classes of products from subsection
+(b) The specification of a product by brand name or mark, or the product of a particular manufacturer or seller, would result in substantial cost savings to the contracting agency;
 
-(1) of this section upon any of the following findings: (a) It is unlikely that the exemption will encourage favoritism in the awarding of public improvement contracts or substantially diminish competition for public improvement contracts; (b) The specification of a product by brand name or mark, or the product of a particular manufacturer or seller, would result in substantial cost savings to the contracting agency; (c) There is only one manufacturer or seller of the product of the quality required; or (d) Efficient utilization of existing equipment or supplies requires the acquisition of compatible equipment or supplies. [2003 c.794 §107; 2007 c.764 §19] 
+(c) There is only one manufacturer or seller of the product of the quality required; or
+
+(d) Efficient utilization of existing equipment or supplies requires the acquisition of compatible equipment or supplies. [2003 c.794 §107; 2007 c.764 §19]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 181A.683 — Form for reports; forwarding of reports to law enforcement unit
 
 ## Full text
 
-181A.683 Form for reports; forwarding of reports to law enforcement unit.
+181A.683 Form for reports; forwarding of reports to law enforcement unit. (1) The Department of Public Safety Standards and Training shall establish and maintain a form for reports under ORS 181A.681 of misconduct or violation of the minimum standards for physical, emotional, intellectual and moral fitness for public safety personnel established under ORS 181A.410. The form must be available on the department’s website.
 
-(1) The Department of Public Safety Standards and Training shall establish and maintain a form for reports under ORS 181A.681 of misconduct or violation of the minimum standards for physical, emotional, intellectual and moral fitness for public safety personnel established under ORS 181A.410. The form must be available on the department’s website.
+(2) When the department receives a report of misconduct or violation of the minimum standards for physical, emotional, intellectual and moral fitness for public safety personnel established under ORS 181A.410 directly from a police officer or reserve officer under ORS 181A.681 (3)(a)(C), the department shall forward the report to the law enforcement unit employing the subject of the report for investigation. [2021 c.238 §2]
 
-(2) When the department receives a report of misconduct or violation of the minimum standards for physical, emotional, intellectual and moral fitness for public safety personnel established under ORS 181A.410 directly from a police officer or reserve officer under ORS 181A.681 (3)(a)(C), the department shall forward the report to the law enforcement unit employing the subject of the report for investigation. [2021 c.238 §2] Note: 181A.683 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 181A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+Note: 181A.683 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 181A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

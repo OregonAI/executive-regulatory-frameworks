@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 40.335 — Rule 606. Competency of juror as witness. Chapter 40 (Evidence Co
 
 ## Full text
 
-40.335 Rule 606. Competency of juror as witness. A member of the jury may not testify as a witness before that jury in the trial of the case in which the member has been sworn to sit as a juror. If the juror is called so to testify, the opposing party shall be afforded an opportunity to object out of the presence of the jury. [1981 c.892 §49] 
+40.335 Rule 606. Competency of juror as witness. A member of the jury may not testify as a witness before that jury in the trial of the case in which the member has been sworn to sit as a juror. If the juror is called so to testify, the opposing party shall be afforded an opportunity to object out of the presence of the jury. [1981 c.892 §49]
 
 ## Provenance & change history
 

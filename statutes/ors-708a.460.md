@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.460 — Application of ORS 708A.465 to 708A.475; liability and setoff r
 
 ## Full text
 
-708A.460 Application of ORS 708A.465 to 708A.475; liability and setoff rights of financial institutions. The provisions of ORS 708A.465 to 708A.475 concerning beneficial ownership as between parties, or as between parties and P.O.D. payees or beneficiaries of multiple-party accounts, apply only to controversies between the parties, the P.O.D. payees or the beneficiaries and the creditors and other successors of the parties, P.O.D. payees or beneficiaries, and do not apply to the power of withdrawal that a party, P.O.D. payee or beneficiary has under the terms of account contracts. The provisions of ORS 708A.485 to 708A.510 govern the liability of insured institutions that make payments under ORS 708A.485 to 708A.510, and an insured institution’s setoff rights. [1997 c.631 §173; 2015 c.244 §56] 
+708A.460 Application of ORS 708A.465 to 708A.475; liability and setoff rights of financial institutions. The provisions of ORS 708A.465 to 708A.475 concerning beneficial ownership as between parties, or as between parties and P.O.D. payees or beneficiaries of multiple-party accounts, apply only to controversies between the parties, the P.O.D. payees or the beneficiaries and the creditors and other successors of the parties, P.O.D. payees or beneficiaries, and do not apply to the power of withdrawal that a party, P.O.D. payee or beneficiary has under the terms of account contracts. The provisions of ORS 708A.485 to 708A.510 govern the liability of insured institutions that make payments under ORS 708A.485 to 708A.510, and an insured institution’s setoff rights. [1997 c.631 §173; 2015 c.244 §56]
 
 ## Provenance & change history
 

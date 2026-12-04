@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 646A.160 — Service contract obligor as agent of insurer; indemnification o
 
 ## Full text
 
-646A.160 Service contract obligor as agent of insurer; indemnification or subrogation rights of insurer.
+646A.160 Service contract obligor as agent of insurer; indemnification or subrogation rights of insurer. (1) An obligor is considered to be the agent of the insurer that issued the reimbursement insurance policy. If a service contract seller acts as an obligor and enlists other service contract sellers, the service contract seller acting as the obligor shall notify the insurer of the existence and identities of the other service contract sellers.
 
-(1) An obligor is considered to be the agent of the insurer that issued the reimbursement insurance policy. If a service contract seller acts as an obligor and enlists other service contract sellers, the service contract seller acting as the obligor shall notify the insurer of the existence and identities of the other service contract sellers.
-
-(2) An insurer that issues a reimbursement insurance policy may seek indemnification or subrogation against a service contract seller if the issuer pays or is obligated to pay the service contract holder sums that the service contract seller was obligated to pay pursuant to the provisions of the service contract or under a contractual agreement. [Formerly 646.273] 
+(2) An insurer that issues a reimbursement insurance policy may seek indemnification or subrogation against a service contract seller if the issuer pays or is obligated to pay the service contract holder sums that the service contract seller was obligated to pay pursuant to the provisions of the service contract or under a contractual agreement. [Formerly 646.273]
 
 ## Provenance & change history
 

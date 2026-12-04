@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -55,7 +55,7 @@ ORS 459A.515 — Annual report to department; content. Chapter 459A (Chapter 459
 
 (2) The amount of recycled-content newsprint used in short tons; and
 
-(3) The aggregate recycled content of the newsprint used as a percent. [1991 c.385 §29; 1993 c.560 §91; 2003 c.14 §292] 
+(3) The aggregate recycled content of the newsprint used as a percent. [1991 c.385 §29; 1993 c.560 §91; 2003 c.14 §292]
 
 ## Provenance & change history
 

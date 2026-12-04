@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 98.354 — Records of ownership or issuance of instruments to be maintained.
 
 ## Full text
 
-98.354 Records of ownership or issuance of instruments to be maintained.
+98.354 Records of ownership or issuance of instruments to be maintained. (1) Every holder required to file a report under ORS 98.352 as to any property for which the holder has obtained an address of the owner, shall maintain a record of the name and last-known address of the owner and such signature cards and other evidence that would assist in the identification of the owner for three years after the property has been remitted to the State Treasurer.
 
-(1) Every holder required to file a report under ORS 98.352 as to any property for which the holder has obtained an address of the owner, shall maintain a record of the name and last-known address of the owner and such signature cards and other evidence that would assist in the identification of the owner for three years after the property has been remitted to the State Treasurer.
-
-(2) Any business association that sells in this state traveler’s checks, money orders or other similar written instruments, other than third party bank checks on which the business association is directly liable, or that provides such instruments to others for sale in this state, shall maintain a record of those instruments while they remain outstanding, indicating the state and date of issue, for five years after the date the property has been remitted to the State Treasurer. [1983 c.716 §38; 1993 c.694 §7; 1995 c.219 §1; 2001 c.302 §8; 2019 c.678 §12] 
+(2) Any business association that sells in this state traveler’s checks, money orders or other similar written instruments, other than third party bank checks on which the business association is directly liable, or that provides such instruments to others for sale in this state, shall maintain a record of those instruments while they remain outstanding, indicating the state and date of issue, for five years after the date the property has been remitted to the State Treasurer. [1983 c.716 §38; 1993 c.694 §7; 1995 c.219 §1; 2001 c.302 §8; 2019 c.678 §12]
 
 ## Provenance & change history
 

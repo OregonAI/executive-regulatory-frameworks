@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,11 +51,9 @@ ORS 469A.050 — Applicable standard. Chapter 469A (Chapter 469A), 2025 Edition.
 
 ## Full text
 
-469A.050 Applicable standard.
+469A.050 Applicable standard. (1) Electric utilities must comply with the applicable renewable portfolio standard described in ORS 469A.052 or 469A.055.
 
-(1) Electric utilities must comply with the applicable renewable portfolio standard described in ORS 469A.052 or 469A.055.
-
-(2) Electricity service suppliers must comply with the renewable portfolio standard established under ORS 469A.065. [2007 c.301 §5] 
+(2) Electricity service suppliers must comply with the renewable portfolio standard established under ORS 469A.065. [2007 c.301 §5]
 
 ## Provenance & change history
 

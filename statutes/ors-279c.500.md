@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 279C.500 — “Person” defined. Chapter 279C (Public Contracting - Public
 
 ## Full text
 
-279C.500 “Person” defined. As used in ORS 279C.500 to 279C.530, unless the context otherwise requires, “person” includes the State Accident Insurance Fund Corporation and the Department of Revenue. [2003 c.794 §137] 
+279C.500 “Person” defined. As used in ORS 279C.500 to 279C.530, unless the context otherwise requires, “person” includes the State Accident Insurance Fund Corporation and the Department of Revenue. [2003 c.794 §137]
 
 ## Provenance & change history
 

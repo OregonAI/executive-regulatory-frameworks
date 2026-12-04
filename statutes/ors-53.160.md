@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 53.160 — Form and sufficiency of complaint. Chapter 53 (Criminal Actions),
 
 ## Full text
 
-53.160 Form and sufficiency of complaint. The form of the complaint and the sufficiency thereof shall be as provided in ORS 133.007 and 133.015. [Formerly 156.030] 
+53.160 Form and sufficiency of complaint. The form of the complaint and the sufficiency thereof shall be as provided in ORS 133.007 and 133.015. [Formerly 156.030]
 
 ## Provenance & change history
 

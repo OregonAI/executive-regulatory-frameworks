@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,7 @@ ORS 79A.1100 — UCC 9-110. Security interests arising under ORS chapter 72 or 7
 
 ## Full text
 
-79A.1100 UCC 9-110. Security interests arising under ORS chapter 72 or 72A. A security interest arising under ORS 72.4010, 72.5050, 72.7110
-
-(3) or 72A.5080
-
-(5) is subject to this chapter. However, until the debtor obtains possession of the goods:
+79A.1100 UCC 9-110. Security interests arising under ORS chapter 72 or 72A. A security interest arising under ORS 72.4010, 72.5050, 72.7110 (3) or 72A.5080 (5) is subject to this chapter. However, until the debtor obtains possession of the goods:
 
 (1) The security interest is enforceable, even if ORS 79A.2030 (2)(c) has not been satisfied;
 

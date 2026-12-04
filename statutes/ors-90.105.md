@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 90.105 — Short title. Chapter 90 (Residential Landlord and Tenant), 2025 E
 
 ## Full text
 
-90.105 Short title. This chapter shall be known and may be cited as the “Residential Landlord and Tenant Act.” [Formerly 91.700] 
+90.105 Short title. This chapter shall be known and may be cited as the “Residential Landlord and Tenant Act.” [Formerly 91.700]
 
 ## Provenance & change history
 

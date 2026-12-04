@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 19.265 — Payment of filing fee. Chapter 19 (Appeals), 2025 Edition.
 
 ## Full text
 
-19.265 Payment of filing fee. At the time the notice of appeal is filed as provided in ORS 19.240, the appellant shall deposit with the State Court Administrator the amount of the appropriate filing fee. The timely deposit of such fee is not jurisdictional, but omission to do so shall be cause for dismissal of the appeal, subject to the provisions of ORS 19.270 (3). [Formerly 19.035] (Jurisdiction of Appellate Court and Trial Court) 
+19.265 Payment of filing fee. At the time the notice of appeal is filed as provided in ORS 19.240, the appellant shall deposit with the State Court Administrator the amount of the appropriate filing fee. The timely deposit of such fee is not jurisdictional, but omission to do so shall be cause for dismissal of the appeal, subject to the provisions of ORS 19.270 (3). [Formerly 19.035]
+
+(Jurisdiction of Appellate Court and Trial Court)
 
 ## Provenance & change history
 

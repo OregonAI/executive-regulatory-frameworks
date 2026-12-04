@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 659A.049 — Rights of reinstatement and reemployment protected. Chapter 659
 
 ## Full text
 
-659A.049 Rights of reinstatement and reemployment protected. The rights of reinstatement afforded by ORS 659A.043 and 659A.046 shall not be forfeited if the worker refuses to return to the worker’s regular or other offered employment without release to such employment by the worker’s attending physician or a nurse practitioner authorized to provide compensable medical services under ORS 656.245. [Formerly 659.417; 2003 c.811 §§25,26; 2007 c.365 §13] 
+659A.049 Rights of reinstatement and reemployment protected. The rights of reinstatement afforded by ORS 659A.043 and 659A.046 shall not be forfeited if the worker refuses to return to the worker’s regular or other offered employment without release to such employment by the worker’s attending physician or a nurse practitioner authorized to provide compensable medical services under ORS 656.245. [Formerly 659.417; 2003 c.811 §§25,26; 2007 c.365 §13]
 
 ## Provenance & change history
 

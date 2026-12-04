@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 78.4060 — Obligation to notify issuer of lost, destroyed or wrongfully tak
 
 ## Full text
 
-78.4060 Obligation to notify issuer of lost, destroyed or wrongfully taken security certificate. If a security certificate has been lost, apparently destroyed or wrongfully taken, and the owner fails to notify the issuer of that fact within a reasonable time after the owner has notice of it and the issuer registers a transfer of the security before receiving notification, the owner may not assert against the issuer a claim for registering the transfer under ORS 78.4040 or a claim to a new security certificate under ORS 78.4050. [1961 c.726 §78.4060; 1985 c.676 §78.4060; 1995 c.328 §39] 
+78.4060 Obligation to notify issuer of lost, destroyed or wrongfully taken security certificate. If a security certificate has been lost, apparently destroyed or wrongfully taken, and the owner fails to notify the issuer of that fact within a reasonable time after the owner has notice of it and the issuer registers a transfer of the security before receiving notification, the owner may not assert against the issuer a claim for registering the transfer under ORS 78.4040 or a claim to a new security certificate under ORS 78.4050. [1961 c.726 §78.4060; 1985 c.676 §78.4060; 1995 c.328 §39]
 
 ## Provenance & change history
 

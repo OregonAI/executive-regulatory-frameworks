@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,11 +50,13 @@ ORS 98.853 — Tower obligations prior to and during tow; release of vehicle. Ch
 
 ## Full text
 
-98.853 Tower obligations prior to and during tow; release of vehicle.
+98.853 Tower obligations prior to and during tow; release of vehicle. (1) Prior to towing a motor vehicle pursuant to ORS 98.812, a tower shall take at least one photograph of the motor vehicle and record the time and date of the photograph. The photograph must show the motor vehicle as it was left or parked at the time the tower arrived to conduct the tow. The tower shall maintain for at least two years, in electronic or printed form, each photograph taken along with the date and time of the photograph. Upon request, the tower shall provide a copy of any photographs to the owner or operator of the motor vehicle at no additional charge.
 
-(1) Prior to towing a motor vehicle pursuant to ORS 98.812, a tower shall take at least one photograph of the motor vehicle and record the time and date of the photograph. The photograph must show the motor vehicle as it was left or parked at the time the tower arrived to conduct the tow. The tower shall maintain for at least two years, in electronic or printed form, each photograph taken along with the date and time of the photograph. Upon request, the tower shall provide a copy of any photographs to the owner or operator of the motor vehicle at no additional charge. (2)(a) If the owner or operator of the motor vehicle is present at the time of the tow, the tower shall release the motor vehicle at no charge unless the hookup is complete. If the hookup is complete, the tower shall release the motor vehicle and may charge the owner or operator of the motor vehicle a fee that does not exceed the charge to hook up for that type of tow as listed in a written statement described in ORS 98.856. (b) For purposes of this subsection, a hookup is complete if the motor vehicle to be towed has been loaded onto a tow vehicle, or if any part of the motor vehicle has been placed on or connected to an assembly that is part of a tow vehicle, such that the tow vehicle is capable of being in motion with the motor vehicle in tow.
+(2)(a) If the owner or operator of the motor vehicle is present at the time of the tow, the tower shall release the motor vehicle at no charge unless the hookup is complete. If the hookup is complete, the tower shall release the motor vehicle and may charge the owner or operator of the motor vehicle a fee that does not exceed the charge to hook up for that type of tow as listed in a written statement described in ORS 98.856.
 
-(3) A tower who controls or has access to multiple storage facilities must tow a motor vehicle to the tower’s storage facility with available space that is located in the same county as and is closest to where the motor vehicle was hooked up to the tow vehicle. [2017 c.480 §9; 2025 c.416 §1] 
+(b) For purposes of this subsection, a hookup is complete if the motor vehicle to be towed has been loaded onto a tow vehicle, or if any part of the motor vehicle has been placed on or connected to an assembly that is part of a tow vehicle, such that the tow vehicle is capable of being in motion with the motor vehicle in tow.
+
+(3) A tower who controls or has access to multiple storage facilities must tow a motor vehicle to the tower’s storage facility with available space that is located in the same county as and is closest to where the motor vehicle was hooked up to the tow vehicle. [2017 c.480 §9; 2025 c.416 §1]
 
 ## Provenance & change history
 

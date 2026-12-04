@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 65.717 — Corporate name of foreign corporation. Chapter 65 (Nonprofit Corp
 
 ## Full text
 
-65.717 Corporate name of foreign corporation.
-
-(1) Except as provided in subsection
-
-(2) of this section, the Secretary of State may not authorize a foreign corporation to transact business in this state unless the corporate name of the foreign corporation satisfies the requirements of ORS 65.094.
+65.717 Corporate name of foreign corporation. (1) Except as provided in subsection (2) of this section, the Secretary of State may not authorize a foreign corporation to transact business in this state unless the corporate name of the foreign corporation satisfies the requirements of ORS 65.094.
 
 (2) If a corporate name, professional corporate name, business corporate name, cooperative name, limited partnership name, business trust name, reserved name, registered corporate name or assumed business name of active record with the Secretary of State is not distinguishable on the Secretary of State’s records from the corporate name of the applicant foreign corporation, the Secretary of State may not authorize the applicant to transact business in this state unless the foreign corporation states the corporate name on the application for authority to transact business in this state under ORS 65.707 as “(name under which incorporated), a corporation of (place of incorporation),” the entirety of which must be the real and true name of the corporation under ORS chapter 648.
 
-(3) If a foreign corporation authorized to transact business in this state changes the foreign corporation’s corporate name to a name that does not satisfy the requirements of ORS 65.094, the foreign corporation may not transact business in this state under the changed name until the foreign corporation adopts a name that satisfies the requirements of ORS 65.094 and delivers to the Secretary of State for filing an amendment to the application for authority under ORS 65.711. [1989 c.1010 §152; 2019 c.174 §101] 
+(3) If a foreign corporation authorized to transact business in this state changes the foreign corporation’s corporate name to a name that does not satisfy the requirements of ORS 65.094, the foreign corporation may not transact business in this state under the changed name until the foreign corporation adopts a name that satisfies the requirements of ORS 65.094 and delivers to the Secretary of State for filing an amendment to the application for authority under ORS 65.711. [1989 c.1010 §152; 2019 c.174 §101]
 
 ## Provenance & change history
 

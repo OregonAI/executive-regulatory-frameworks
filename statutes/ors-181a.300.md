@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 181A.300 — Establishment and maintenance of missing persons clearinghouse.
 
 ## Full text
 
-181A.300 Establishment and maintenance of missing persons clearinghouse.
-
-(1) The Oregon State Police shall establish and maintain a missing children and adults clearinghouse that receives from and distributes to local law enforcement agencies, school districts, state and federal agencies and the general public information regarding missing children and adults.
+181A.300 Establishment and maintenance of missing persons clearinghouse. (1) The Oregon State Police shall establish and maintain a missing children and adults clearinghouse that receives from and distributes to local law enforcement agencies, school districts, state and federal agencies and the general public information regarding missing children and adults.
 
 (2) The information shall include technical and logistical assistance, pictures, bulletins, training sessions, reports and biographical materials that assist local efforts to locate missing children and adults.
 
-(3) The Oregon State Police shall maintain a regularly updated computerized link with national and other statewide missing person reporting systems or clearinghouses. [Formerly 181.505] 
+(3) The Oregon State Police shall maintain a regularly updated computerized link with national and other statewide missing person reporting systems or clearinghouses. [Formerly 181.505]
 
 ## Provenance & change history
 

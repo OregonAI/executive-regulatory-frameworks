@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 543A.300 — Decommissioning; rules. Chapter 543A (Chapter 543A), 2025 Editi
 
 ## Full text
 
-543A.300 Decommissioning; rules.
+543A.300 Decommissioning; rules. (1) If any person operating a hydroelectric project fails to advise the Water Resources Department within 60 days of the time established in ORS 543A.030 or 543A.075, the Water Resources Commission may order the decommissioning of the project.
 
-(1) If any person operating a hydroelectric project fails to advise the Water Resources Department within 60 days of the time established in ORS 543A.030 or 543A.075, the Water Resources Commission may order the decommissioning of the project.
-
-(2) The Water Resources Commission shall adopt by rule procedures for ordering a decommissioning of a project and standards for conducting a decommissioning in a manner that ensures the protection of the public health and safety and the environment. The rules shall include a provision for establishing a Hydroelectric Application Review Team for the project to coordinate the activities of all state agencies involved in the decommissioning process. [1997 c.449 §30] 
+(2) The Water Resources Commission shall adopt by rule procedures for ordering a decommissioning of a project and standards for conducting a decommissioning in a manner that ensures the protection of the public health and safety and the environment. The rules shall include a provision for establishing a Hydroelectric Application Review Team for the project to coordinate the activities of all state agencies involved in the decommissioning process. [1997 c.449 §30]
 
 ## Provenance & change history
 

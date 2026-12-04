@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -78,7 +78,7 @@ ORS 197A.300 — Definition of “serviceable”. Chapter 197A (Chapter 197A), 2
 
 (1) Adequate sewer, water and transportation capacity for planned urban development is available or can be either provided or made subject to committed financing; or
 
-(2) Committed financing can be in place to provide adequate sewer, water and transportation capacity for planned urban development. [2013 c.575 §1; 2023 c.13 §92; 2024 c.102 §40] 
+(2) Committed financing can be in place to provide adequate sewer, water and transportation capacity for planned urban development. [2013 c.575 §1; 2023 c.13 §92; 2024 c.102 §40]
 
 ## Provenance & change history
 

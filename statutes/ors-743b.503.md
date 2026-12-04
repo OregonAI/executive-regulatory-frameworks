@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 743B.503 — Additional requirements for third party contracts. Chapter 743B
 
 ## Full text
 
-743B.503 Additional requirements for third party contracts.
+743B.503 Additional requirements for third party contracts. (1) A contract between a third party and a contracting entity or between two third parties with respect to a provider network contract must comply with this section and ORS 743B.502.
 
-(1) A contract between a third party and a contracting entity or between two third parties with respect to a provider network contract must comply with this section and ORS 743B.502. (2)(a) A third party shall inform the contracting entity and providers under a contracting entity’s provider network contract of a website, toll-free number or other readily available mechanism to identify the names of all third parties to which the third party provides access to the health care services and discounted rates of a provider under the provider network contract. (b) The third party shall update the website described in paragraph (a) of this subsection at least every 90 days to reflect all third parties currently provided access. Upon request, the third party shall make the information available to a provider via telephone or through direct notification.
+(2)(a) A third party shall inform the contracting entity and providers under a contracting entity’s provider network contract of a website, toll-free number or other readily available mechanism to identify the names of all third parties to which the third party provides access to the health care services and discounted rates of a provider under the provider network contract.
 
-(3) A provider may refuse to accept as payment in full a discounted payment made by a third party under the terms of a provider network contract if there is no valid contractual basis for the discount or the discount is taken in violation of this section or ORS 743B.502. [Formerly 743.086] Note: See note under 743B.500. 
+(b) The third party shall update the website described in paragraph (a) of this subsection at least every 90 days to reflect all third parties currently provided access. Upon request, the third party shall make the information available to a provider via telephone or through direct notification.
+
+(3) A provider may refuse to accept as payment in full a discounted payment made by a third party under the terms of a provider network contract if there is no valid contractual basis for the discount or the discount is taken in violation of this section or ORS 743B.502. [Formerly 743.086]
+
+Note: See note under 743B.500.
 
 ## Provenance & change history
 

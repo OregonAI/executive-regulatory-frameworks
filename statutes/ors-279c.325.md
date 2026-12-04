@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 279C.325 — Limitation on contracting agency awarding contract to nonreside
 
 ## Full text
 
-279C.325 Limitation on contracting agency awarding contract to nonresident education service district. A contracting agency may not award a public improvement contract, a contract for a public works, as defined in ORS 279C.800, or a contract for personal services, as defined in ORS 279C.100, to a nonresident bidder, as defined in ORS 279A.120, that is an education service district. [2005 c.413 §2] (Competitive Bidding; Contract Specifications; Exceptions; Exemptions) 
+279C.325 Limitation on contracting agency awarding contract to nonresident education service district. A contracting agency may not award a public improvement contract, a contract for a public works, as defined in ORS 279C.800, or a contract for personal services, as defined in ORS 279C.100, to a nonresident bidder, as defined in ORS 279A.120, that is an education service district. [2005 c.413 §2]
+
+(Competitive Bidding; Contract Specifications; Exceptions; Exemptions)
 
 ## Provenance & change history
 

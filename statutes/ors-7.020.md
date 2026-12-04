@@ -23,7 +23,7 @@ enacted: 1971
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -55,7 +55,7 @@ ORS 7.020 — Register. Chapter 7 (Records and Files of Courts), 2025 Edition.
 
 (2) The date of making, filing and entry of any order, judgment, ruling or other direction of the court in or concerning such action, suit or proceeding.
 
-(3) Any other information required by statute, court order or rule. [Amended by 1971 c.193 §12; 1975 c.588 §4; 1985 c.540 §2; 1989 c.768 §3; 2007 c.129 §3] 
+(3) Any other information required by statute, court order or rule. [Amended by 1971 c.193 §12; 1975 c.588 §4; 1985 c.540 §2; 1989 c.768 §3; 2007 c.129 §3]
 
 ## Provenance & change history
 

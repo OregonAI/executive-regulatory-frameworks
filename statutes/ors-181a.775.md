@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,9 +54,17 @@ ORS 181A.775 — Definitions for ORS 181A.775 to 181A.805. Chapter 181A (State P
 
 (2) “Law enforcement agency” means the Department of State Police, the Department of Justice, a district attorney, a political subdivision of the State of Oregon, a municipal corporation of the State of Oregon, a tribal government and a university, that maintains a law enforcement unit as defined in ORS 181A.355 (12)(a)(A).
 
-(3) “Police officer” means a person who is: (a) A police officer or reserve officer as defined in ORS 181A.355; and (b) Employed by a law enforcement agency to enforce the criminal laws of this state.
+(3) “Police officer” means a person who is:
 
-(4) “Tribal government” means a tribal government as defined in ORS 181A.940: (a) With land that is contiguous to the county in which the deadly physical force planning authority is created; and (b) That has adopted the provision of tribal law described in ORS 181A.942 (1)(d)(C)(i). [Formerly 181.781; 2021 c.408 §2] 
+(a) A police officer or reserve officer as defined in ORS 181A.355; and
+
+(b) Employed by a law enforcement agency to enforce the criminal laws of this state.
+
+(4) “Tribal government” means a tribal government as defined in ORS 181A.940:
+
+(a) With land that is contiguous to the county in which the deadly physical force planning authority is created; and
+
+(b) That has adopted the provision of tribal law described in ORS 181A.942 (1)(d)(C)(i). [Formerly 181.781; 2021 c.408 §2]
 
 ## Provenance & change history
 

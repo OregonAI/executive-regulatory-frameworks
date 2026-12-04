@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475A.315 — Establishment of school after issuance of license. Chapter 475A
 
 ## Full text
 
-475A.315 Establishment of school after issuance of license. If a school described in ORS 475A.305 (2)(e) that has not previously been attended by children is established within 1,000 feet of a premises for which a license has been issued under ORS 475A.305, the psilocybin service center operator located at that premises may remain at that location unless the Oregon Health Authority revokes the license of the psilocybin service center operator under ORS 475A.477. [2021 c.1 §28] 
+475A.315 Establishment of school after issuance of license. If a school described in ORS 475A.305 (2)(e) that has not previously been attended by children is established within 1,000 feet of a premises for which a license has been issued under ORS 475A.305, the psilocybin service center operator located at that premises may remain at that location unless the Oregon Health Authority revokes the license of the psilocybin service center operator under ORS 475A.477. [2021 c.1 §28]
 
 ## Provenance & change history
 

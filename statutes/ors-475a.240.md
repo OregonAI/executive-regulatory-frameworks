@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475A.240 — Authority to purchase, possess, seize, transfer to licensee or 
 
 ## Full text
 
-475A.240 Authority to purchase, possess, seize, transfer to licensee or dispose of psilocybin products. Subject to any applicable provision of ORS chapter 183, the Oregon Health Authority may purchase, possess, seize, transfer to a licensee or dispose of psilocybin products as is necessary for the authority to ensure compliance with and enforce the provisions of ORS 475A.210 to 475A.722 and any rule adopted under ORS 475A.210 to 475A.722. [2021 c.1 §9] 
+475A.240 Authority to purchase, possess, seize, transfer to licensee or dispose of psilocybin products. Subject to any applicable provision of ORS chapter 183, the Oregon Health Authority may purchase, possess, seize, transfer to a licensee or dispose of psilocybin products as is necessary for the authority to ensure compliance with and enforce the provisions of ORS 475A.210 to 475A.722 and any rule adopted under ORS 475A.210 to 475A.722. [2021 c.1 §9]
 
 ## Provenance & change history
 

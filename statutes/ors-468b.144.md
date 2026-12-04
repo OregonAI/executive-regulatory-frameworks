@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,9 @@ ORS 468B.144 — Moneys received under ORS 468B.142; disposition. Chapter 468B (
 
 ## Full text
 
-468B.144 Moneys received under ORS 468B.142; disposition. All moneys received by the Department of Environmental Quality under ORS 468B.142 shall be deposited to the credit of the Persistent Pollutant Control Account established under ORS 468B.143. [2007 c.696 §8] (Ground Water) 
+468B.144 Moneys received under ORS 468B.142; disposition. All moneys received by the Department of Environmental Quality under ORS 468B.142 shall be deposited to the credit of the Persistent Pollutant Control Account established under ORS 468B.143. [2007 c.696 §8]
+
+(Ground Water)
 
 ## Provenance & change history
 

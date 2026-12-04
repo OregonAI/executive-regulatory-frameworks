@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 41.415 — Photograph of victim in prosecution for criminal homicide. Chapte
 
 ## Full text
 
-41.415 Photograph of victim in prosecution for criminal homicide. In a prosecution for any criminal homicide, a photograph of the victim while alive shall be admissible evidence when offered by the district attorney to show the general appearance and condition of the victim while alive. [1987 c.2 §8] 
+41.415 Photograph of victim in prosecution for criminal homicide. In a prosecution for any criminal homicide, a photograph of the victim while alive shall be admissible evidence when offered by the district attorney to show the general appearance and condition of the victim while alive. [1987 c.2 §8]
 
 ## Provenance & change history
 

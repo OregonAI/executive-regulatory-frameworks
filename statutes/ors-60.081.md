@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,25 @@ ORS 60.081 — Emergency powers. Chapter 60 (Private Corporations), 2025 Edition
 
 ## Full text
 
-60.081 Emergency powers.
+60.081 Emergency powers. (1) In anticipation of or during an emergency defined in subsection (4) of this section, the board of directors of a corporation may:
 
-(1) In anticipation of or during an emergency defined in subsection
+(a) Modify lines of succession to accommodate the incapacity of any director, officer, employee or agent; and
 
-(4) of this section, the board of directors of a corporation may: (a) Modify lines of succession to accommodate the incapacity of any director, officer, employee or agent; and (b) Relocate the principal office, designate alternative principal offices or regional offices or authorize the officers to do so.
+(b) Relocate the principal office, designate alternative principal offices or regional offices or authorize the officers to do so.
 
-(2) During an emergency defined in subsection
+(2) During an emergency defined in subsection (4) of this section, unless emergency bylaws provide otherwise:
 
-(4) of this section, unless emergency bylaws provide otherwise: (a) Notice of a meeting of the board of directors need be given only to those directors whom it is practicable to reach and may be given in any practicable manner, including by publication and radio. (b) One or more officers of the corporation present at a meeting of the board of directors may be deemed to be directors for the meeting, in order of the officer’s rank and within the same rank in order of seniority, as necessary to achieve a quorum.
+(a) Notice of a meeting of the board of directors need be given only to those directors whom it is practicable to reach and may be given in any practicable manner, including by publication and radio.
 
-(3) Corporate action taken in good faith during an emergency under this section to further the ordinary business affairs of the corporation: (a) Binds the corporation; and (b) May not be used to impose liability on a corporate director, officer, employee or agent.
+(b) One or more officers of the corporation present at a meeting of the board of directors may be deemed to be directors for the meeting, in order of the officer’s rank and within the same rank in order of seniority, as necessary to achieve a quorum.
 
-(4) An emergency exists for purposes of this section if a quorum of the corporation’s directors cannot readily be assembled because of some catastrophic event. [1987 c.52 §24] 
+(3) Corporate action taken in good faith during an emergency under this section to further the ordinary business affairs of the corporation:
+
+(a) Binds the corporation; and
+
+(b) May not be used to impose liability on a corporate director, officer, employee or agent.
+
+(4) An emergency exists for purposes of this section if a quorum of the corporation’s directors cannot readily be assembled because of some catastrophic event. [1987 c.52 §24]
 
 ## Provenance & change history
 

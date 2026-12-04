@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 420A.200 — Duration of custody of Oregon Youth Authority. Chapter 420A (Ch
 
 ## Full text
 
-420A.200 Duration of custody of Oregon Youth Authority.
+420A.200 Duration of custody of Oregon Youth Authority. (1) A person may not continue in the legal or physical custody of the Oregon Youth Authority after the person attains 25 years of age.
 
-(1) A person may not continue in the legal or physical custody of the Oregon Youth Authority after the person attains 25 years of age.
-
-(2) Except as otherwise provided in ORS 137.124 and 420.011, when a person in the physical custody of the Oregon Youth Authority under ORS 137.124 attains 24 years and 11 months of age and if the person will not complete the term of imprisonment imposed before the person attains 25 years of age, the Oregon Youth Authority shall transfer the person to the physical custody of the Department of Corrections. [1995 c.422 §52] 
+(2) Except as otherwise provided in ORS 137.124 and 420.011, when a person in the physical custody of the Oregon Youth Authority under ORS 137.124 attains 24 years and 11 months of age and if the person will not complete the term of imprisonment imposed before the person attains 25 years of age, the Oregon Youth Authority shall transfer the person to the physical custody of the Department of Corrections. [1995 c.422 §52]
 
 ## Provenance & change history
 

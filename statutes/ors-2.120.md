@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 2.120 — Rules, generally. Chapter 2 (Supreme Court; Court of Appeals), 202
 
 ## Full text
 
-2.120 Rules, generally. The Supreme Court shall have power to make and enforce all rules necessary for the prompt and orderly dispatch of the business of the court, and the remanding of causes to the court below. 
+2.120 Rules, generally. The Supreme Court shall have power to make and enforce all rules necessary for the prompt and orderly dispatch of the business of the court, and the remanding of causes to the court below.
 
 ## Provenance & change history
 

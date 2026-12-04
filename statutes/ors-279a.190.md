@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,25 @@ ORS 279A.190 — Transfers of fire protection equipment between fire departments
 
 ## Full text
 
-279A.190 Transfers of fire protection equipment between fire departments.
+279A.190 Transfers of fire protection equipment between fire departments. (1) As used in this section:
 
-(1) As used in this section: (a) “Fire protection equipment” has the meaning given that term in ORS 476.005. (b) “Public contract” includes a sale at no cost. (c) “Regularly organized fire department” has the meaning given that term in ORS 652.050.
+(a) “Fire protection equipment” has the meaning given that term in ORS 476.005.
 
-(2) Notwithstanding any other provision of the Public Contracting Code, transfers of fire protection equipment under public contracts between regularly organized fire departments may be made without competitive sealed bidding, competitive sealed proposals or other competition required in ORS 279B.050 to 279B.085, provided: (a) The recipient regularly organized fire department makes a written request for the fire protection equipment to the transferor regularly organized fire department; (b) The fire protection equipment is surplus to or unusable by the transferor; (c) The total fair market value of fire protection equipment received by the recipient does not exceed $50,000 per calendar year; and (d) The transferor holds a public hearing, with hearing notice published in at least one trade newspaper of general statewide circulation a minimum of 14 days before the hearing, and finds that the public contract is in the public’s interest. [2003 c.794 §24] (Cooperative Procurement) 
+(b) “Public contract” includes a sale at no cost.
+
+(c) “Regularly organized fire department” has the meaning given that term in ORS 652.050.
+
+(2) Notwithstanding any other provision of the Public Contracting Code, transfers of fire protection equipment under public contracts between regularly organized fire departments may be made without competitive sealed bidding, competitive sealed proposals or other competition required in ORS 279B.050 to 279B.085, provided:
+
+(a) The recipient regularly organized fire department makes a written request for the fire protection equipment to the transferor regularly organized fire department;
+
+(b) The fire protection equipment is surplus to or unusable by the transferor;
+
+(c) The total fair market value of fire protection equipment received by the recipient does not exceed $50,000 per calendar year; and
+
+(d) The transferor holds a public hearing, with hearing notice published in at least one trade newspaper of general statewide circulation a minimum of 14 days before the hearing, and finds that the public contract is in the public’s interest. [2003 c.794 §24]
+
+(Cooperative Procurement)
 
 ## Provenance & change history
 

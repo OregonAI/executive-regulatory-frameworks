@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 459A.712 — Liability of manufacturer, distributor and importer for failure
 
 ## Full text
 
-459A.712 Liability of manufacturer, distributor and importer for failure to pay refund value of beverage containers. Any manufacturer, distributor or importer that fails to pay to a dealer or redemption center the refund value of beverage containers and to collect beverage containers as required by ORS 459A.710
-
-(3) is liable to the dealer or redemption center for treble the unpaid refund value and treble the collection costs incurred by the dealer or redemption center for any beverage containers that were not collected as required. [2007 c.303 §7] 
+459A.712 Liability of manufacturer, distributor and importer for failure to pay refund value of beverage containers. Any manufacturer, distributor or importer that fails to pay to a dealer or redemption center the refund value of beverage containers and to collect beverage containers as required by ORS 459A.710 (3) is liable to the dealer or redemption center for treble the unpaid refund value and treble the collection costs incurred by the dealer or redemption center for any beverage containers that were not collected as required. [2007 c.303 §7]
 
 ## Provenance & change history
 

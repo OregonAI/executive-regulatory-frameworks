@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 708A.165 — Membership in Federal Reserve System; member bank, officers, di
 
 ## Full text
 
-708A.165 Membership in Federal Reserve System; member bank, officers, directors and shareholders subject to duties and liabilities imposed by laws of this state.
-
-(1) An Oregon commercial bank may subscribe to the capital stock and become a member of a Federal Reserve Bank.
+708A.165 Membership in Federal Reserve System; member bank, officers, directors and shareholders subject to duties and liabilities imposed by laws of this state. (1) An Oregon commercial bank may subscribe to the capital stock and become a member of a Federal Reserve Bank.
 
 (2) An Oregon commercial bank that is a member of a Federal Reserve Bank is subject to supervision and examination under the laws of this state. The Federal Reserve Board may also examine the Oregon commercial bank. The authorities of this state that have supervisory authority over an Oregon commercial bank may disclose to the Federal Reserve Board, or to examiners that the Federal Reserve Board appoints, all information the authorities of this state have about the affairs of any Oregon commercial bank that has become, or desires to become, a member of a Federal Reserve Bank.
 
-(3) An Oregon commercial bank that is a member bank and the directors, principal officers and stockholders of the Oregon commercial bank are subject to all liabilities and duties that the laws of this state impose upon directors, officers and stockholders of Oregon commercial banks. [1997 c.631 §128; 2015 c.244 §39] 
+(3) An Oregon commercial bank that is a member bank and the directors, principal officers and stockholders of the Oregon commercial bank are subject to all liabilities and duties that the laws of this state impose upon directors, officers and stockholders of Oregon commercial banks. [1997 c.631 §128; 2015 c.244 §39]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,17 @@ ORS 86A.139 — Notice of orders; hearings on orders. Chapter 86A (Mortgage Lend
 
 ## Full text
 
-86A.139 Notice of orders; hearings on orders.
+86A.139 Notice of orders; hearings on orders. (1) Except as provided in ORS 183.745, upon the entry of an order under ORS 86A.095 to 86A.198, the Director of the Department of Consumer and Business Services shall promptly give appropriate notice of the order as provided in this subsection. The notice shall state that a hearing will be held on the order if a written demand for hearing is filed with the director within 20 days after the date of service of the order. The notice shall be given to:
 
-(1) Except as provided in ORS 183.745, upon the entry of an order under ORS 86A.095 to 86A.198, the Director of the Department of Consumer and Business Services shall promptly give appropriate notice of the order as provided in this subsection. The notice shall state that a hearing will be held on the order if a written demand for hearing is filed with the director within 20 days after the date of service of the order. The notice shall be given to: (a) The applicant or licensee, with respect to orders entered pursuant to ORS 86A.115; or (b) An interested person, with respect to orders entered pursuant to any other provision of ORS 86A.095 to 86A.198.
+(a) The applicant or licensee, with respect to orders entered pursuant to ORS 86A.115; or
+
+(b) An interested person, with respect to orders entered pursuant to any other provision of ORS 86A.095 to 86A.198.
 
 (2) If a person entitled to notice of the order files a timely demand for a hearing, the director shall hold a hearing on the order as provided by ORS chapter 183. In the absence of a timely demand for a hearing, a person is not entitled to judicial review of the order.
 
 (3) After the hearing, the director shall enter a final order vacating, modifying or affirming the order.
 
-(4) The director may enter a final order revoking a license notwithstanding the fact that the license has expired, if the initial order of revocation was issued before the license or registration expired. [Formerly 59.905] 
+(4) The director may enter a final order revoking a license notwithstanding the fact that the license has expired, if the initial order of revocation was issued before the license or registration expired. [Formerly 59.905]
 
 ## Provenance & change history
 

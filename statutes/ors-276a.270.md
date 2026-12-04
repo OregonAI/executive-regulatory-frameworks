@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 276A.270 — Definitions. Chapter 276A (Information Technology), 2025 Editio
 
 (3) “Portal provider fee” means a fee for using an electronic government portal or governmental services available by means of an electronic government portal that the State Chief Information Officer charges, or authorizes an electronic government portal provider to charge, under ORS 276A.276 (3).
 
-(4) “State agency” means the executive department, as defined in ORS 174.112. [Formerly 182.126] 
+(4) “State agency” means the executive department, as defined in ORS 174.112. [Formerly 182.126]
 
 ## Provenance & change history
 

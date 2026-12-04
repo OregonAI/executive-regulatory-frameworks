@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,21 @@ ORS 63.434 — Amendment to articles of organization. Chapter 63 (Limited Liabil
 
 ## Full text
 
-63.434 Amendment to articles of organization.
-
-(1) Consistent with the provisions of this chapter, a limited liability company may amend its articles of organization at any time to add, change or delete any provision, provided that the articles of organization as amended contain only such provisions as are required or permitted in initial articles of organization under this chapter as of the effective date of the amendment.
+63.434 Amendment to articles of organization. (1) Consistent with the provisions of this chapter, a limited liability company may amend its articles of organization at any time to add, change or delete any provision, provided that the articles of organization as amended contain only such provisions as are required or permitted in initial articles of organization under this chapter as of the effective date of the amendment.
 
 (2) A limited liability company amending its articles of organization shall deliver articles of amendment to the office for filing.
 
-(3) Articles of amendment shall contain: (a) The name of the limited liability company; (b) The text of each amendment adopted; (c) The date of each amendment’s adoption; (d) If an amendment was adopted by the managers without member action, a statement to that effect and a statement that member action was not required; and (e) If an amendment was approved by the members, a statement that the member approval required under ORS 63.444, the articles of organization or any operating agreement has been obtained and a statement of the percentage of such members’ approval. [1993 c.173 §71] 
+(3) Articles of amendment shall contain:
+
+(a) The name of the limited liability company;
+
+(b) The text of each amendment adopted;
+
+(c) The date of each amendment’s adoption;
+
+(d) If an amendment was adopted by the managers without member action, a statement to that effect and a statement that member action was not required; and
+
+(e) If an amendment was approved by the members, a statement that the member approval required under ORS 63.444, the articles of organization or any operating agreement has been obtained and a statement of the percentage of such members’ approval. [1993 c.173 §71]
 
 ## Provenance & change history
 

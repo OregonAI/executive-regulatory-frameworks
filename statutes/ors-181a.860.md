@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 181A.860 — Application procedure. Chapter 181A (State Police; Public Safet
 
 ## Full text
 
-181A.860 Application procedure. An applicant for certification or licensure as a private security provider shall submit a written application to the Department of Public Safety Standards and Training. The application must be on a form approved by the department, contain all the information required by the department and be made under oath to the department. [Formerly 181.876; 2017 c.228 §1] 
+181A.860 Application procedure. An applicant for certification or licensure as a private security provider shall submit a written application to the Department of Public Safety Standards and Training. The application must be on a form approved by the department, contain all the information required by the department and be made under oath to the department. [Formerly 181.876; 2017 c.228 §1]
 
 ## Provenance & change history
 

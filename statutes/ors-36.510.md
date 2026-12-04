@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 36.510 — Decision of arbitral tribunal. Chapter 36 (Mediation and Arbitrat
 
 ## Full text
 
-36.510 Decision of arbitral tribunal. Unless otherwise agreed by the parties, any decision of the arbitral tribunal in arbitral proceedings with more than one arbitrator shall be made by a majority of all its members. However, the parties or all members of the arbitral tribunal may authorize a presiding arbitrator to decide questions of procedure. [1991 c.405 §32; 1993 c.244 §9] 
+36.510 Decision of arbitral tribunal. Unless otherwise agreed by the parties, any decision of the arbitral tribunal in arbitral proceedings with more than one arbitrator shall be made by a majority of all its members. However, the parties or all members of the arbitral tribunal may authorize a presiding arbitrator to decide questions of procedure. [1991 c.405 §32; 1993 c.244 §9]
 
 ## Provenance & change history
 

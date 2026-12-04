@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 51.100 — Where action may be commenced in civil cases. Chapter 51 (Justice
 
 ## Full text
 
-51.100 Where action may be commenced in civil cases.
-
-(1) Except as provided in this section, a civil action subject to the jurisdiction of a justice court must be commenced in the county where one of the parties resides.
+51.100 Where action may be commenced in civil cases. (1) Except as provided in this section, a civil action subject to the jurisdiction of a justice court must be commenced in the county where one of the parties resides.
 
 (2) If a defendant in a civil action subject to the jurisdiction of a justice court does not reside in this state, the action may be commenced in any justice district of this state.
 
 (3) If all parties reside in the same justice district, a civil action may be brought only in the justice court for that justice district.
 
-(4) Motions for change of venue in justice courts are subject to the same laws governing change of venue in circuit court. [Amended by 1999 c.605 §2] 
+(4) Motions for change of venue in justice courts are subject to the same laws governing change of venue in circuit court. [Amended by 1999 c.605 §2]
 
 ## Provenance & change history
 

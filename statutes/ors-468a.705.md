@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,7 +60,7 @@ ORS 468A.705 — Legislative findings. Chapter 468A (Chapter 468A), 2025 Edition
 
 (5) If improperly performed, an asbestos abatement project creates unnecessary health and safety hazards that are detrimental to citizens and to the state in terms of health, family life, preservation of human resources, wage loss, insurance, medical expenses and disability compensation payments.
 
-(6) It is in the public interest to reduce exposure to asbestos caused by improperly performed asbestos abatement projects through the upgrading of contractor and worker knowledge, skill and competence. [Formerly 468.877] 
+(6) It is in the public interest to reduce exposure to asbestos caused by improperly performed asbestos abatement projects through the upgrading of contractor and worker knowledge, skill and competence. [Formerly 468.877]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,9 +49,19 @@ ORS 276A.239 — Portfolio-based management of information technology resources 
 
 ## Full text
 
-276A.239 Portfolio-based management of information technology resources for Secretary of State.
+276A.239 Portfolio-based management of information technology resources for Secretary of State. (1) The Secretary of State shall implement portfolio-based management of information technology resources, as described in this section, to:
 
-(1) The Secretary of State shall implement portfolio-based management of information technology resources, as described in this section, to: (a) Ensure that the Office of the Secretary of State links its information technology investments with business plans; (b) Facilitate risk assessment of information technology projects and investments; (c) Ensure that the office justifies information technology investments on the basis of sound business cases; (d) Ensure that the office facilitates development and review of information technology performance related to business operations; (e) Identify projects that can cross agency and program lines to leverage resources; and (f) Assist in state government-wide planning for common, shared information technology infrastructure.
+(a) Ensure that the Office of the Secretary of State links its information technology investments with business plans;
+
+(b) Facilitate risk assessment of information technology projects and investments;
+
+(c) Ensure that the office justifies information technology investments on the basis of sound business cases;
+
+(d) Ensure that the office facilitates development and review of information technology performance related to business operations;
+
+(e) Identify projects that can cross agency and program lines to leverage resources; and
+
+(f) Assist in state government-wide planning for common, shared information technology infrastructure.
 
 (2) The Secretary of State shall integrate strategic and business planning, technology planning and budgeting and project expenditure processes into the Secretary of State’s information technology portfolio-based management.
 
@@ -59,7 +69,7 @@ ORS 276A.239 — Portfolio-based management of information technology resources 
 
 (4) The Secretary of State shall develop and implement standards, processes and procedures for the required inventory and for the management of the information technology portfolio.
 
-(5) As used in this section, “information technology” has the meaning given that term in ORS 276A.230. [Formerly 177.200] 
+(5) As used in this section, “information technology” has the meaning given that term in ORS 276A.230. [Formerly 177.200]
 
 ## Provenance & change history
 

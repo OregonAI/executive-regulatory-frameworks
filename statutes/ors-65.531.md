@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 65.531 — Sale of assets in regular course of activities; mortgage of asset
 
 ## Full text
 
-65.531 Sale of assets in regular course of activities; mortgage of assets.
+65.531 Sale of assets in regular course of activities; mortgage of assets. (1) A corporation may, on the terms and conditions and for the consideration determined by the board of directors:
 
-(1) A corporation may, on the terms and conditions and for the consideration determined by the board of directors: (a) Sell, lease, exchange or otherwise dispose of all or substantially all of its property in the usual and regular course of its activities; or (b) Mortgage, pledge, dedicate to the repayment of indebtedness, whether with or without recourse, or otherwise encumber any or all of its property whether or not in the usual and regular course of its activities.
+(a) Sell, lease, exchange or otherwise dispose of all or substantially all of its property in the usual and regular course of its activities; or
 
-(2) Unless required by the articles of incorporation, approval by the members or any other person of a transaction described in subsection
+(b) Mortgage, pledge, dedicate to the repayment of indebtedness, whether with or without recourse, or otherwise encumber any or all of its property whether or not in the usual and regular course of its activities.
 
-(1) of this section is not required. [1989 c.1010 §126] 
+(2) Unless required by the articles of incorporation, approval by the members or any other person of a transaction described in subsection (1) of this section is not required. [1989 c.1010 §126]
 
 ## Provenance & change history
 

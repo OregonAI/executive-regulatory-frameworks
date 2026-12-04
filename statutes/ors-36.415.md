@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 36.415 — Arbitration after waiver of amount of claim exceeding $50,000; mo
 
 ## Full text
 
-36.415 Arbitration after waiver of amount of claim exceeding $50,000; motion for referral to arbitration.
+36.415 Arbitration after waiver of amount of claim exceeding $50,000; motion for referral to arbitration. (1) In a civil action in a circuit court where all parties have appeared, where the only relief claimed is recovery of money or damages, where a party asserts a claim for money or general and special damages in an amount exceeding $50,000, exclusive of attorney fees, costs and disbursements and interest on judgment, and where all parties asserting those claims waive the amounts of those claims that exceed $50,000, the court shall refer the action to arbitration under ORS 36.400 to 36.425. A waiver of an amount of a claim under this section shall be for the purpose of arbitration under ORS 36.400 to 36.425 only and shall not restrict assertion of a larger claim in a trial de novo under ORS 36.425.
 
-(1) In a civil action in a circuit court where all parties have appeared, where the only relief claimed is recovery of money or damages, where a party asserts a claim for money or general and special damages in an amount exceeding $50,000, exclusive of attorney fees, costs and disbursements and interest on judgment, and where all parties asserting those claims waive the amounts of those claims that exceed $50,000, the court shall refer the action to arbitration under ORS 36.400 to 36.425. A waiver of an amount of a claim under this section shall be for the purpose of arbitration under ORS 36.400 to 36.425 only and shall not restrict assertion of a larger claim in a trial de novo under ORS 36.425.
-
-(2) In a civil action in a circuit court where all parties have appeared, where the only relief claimed is recovery of money or damages and where a party asserts a claim for money or general and special damages in an amount exceeding $50,000, exclusive of attorney fees, costs and disbursements and interest on judgment, any party against whom the claim is made may file a motion with the court requesting that the matter be referred to arbitration. After hearing upon the motion, the court shall refer the matter to arbitration under ORS 36.400 to 36.425 if the defendant establishes by affidavits and other documentation that no objectively reasonable juror could return a verdict in favor of the claimant in excess of $50,000, exclusive of attorney fees, costs and disbursements and interest on judgment. [Formerly 33.380; 1995 c.618 §13; 1995 c.658 §33; 2005 c.274 §4] 
+(2) In a civil action in a circuit court where all parties have appeared, where the only relief claimed is recovery of money or damages and where a party asserts a claim for money or general and special damages in an amount exceeding $50,000, exclusive of attorney fees, costs and disbursements and interest on judgment, any party against whom the claim is made may file a motion with the court requesting that the matter be referred to arbitration. After hearing upon the motion, the court shall refer the matter to arbitration under ORS 36.400 to 36.425 if the defendant establishes by affidavits and other documentation that no objectively reasonable juror could return a verdict in favor of the claimant in excess of $50,000, exclusive of attorney fees, costs and disbursements and interest on judgment. [Formerly 33.380; 1995 c.618 §13; 1995 c.658 §33; 2005 c.274 §4]
 
 ## Provenance & change history
 

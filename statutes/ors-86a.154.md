@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 86A.154 — Fraud and deceit with respect to mortgage banker or mortgage bro
 
 (3) To engage in any act, practice or course of business which operates or would operate as a fraud or deceit upon any person; or
 
-(4) To make or file, or cause to be made or filed, to or with the Director of the Department of Consumer and Business Services any statement, report or document which is known to be false in any material respect or matter. [Formerly 59.930] 
+(4) To make or file, or cause to be made or filed, to or with the Director of the Department of Consumer and Business Services any statement, report or document which is known to be false in any material respect or matter. [Formerly 59.930]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 72A.4040 — Substituted performance. Chapter 72A (Leases), 2025 Edition.
 
 ## Full text
 
-72A.4040 Substituted performance.
+72A.4040 Substituted performance. (1) If without fault of the lessee, the lessor and the supplier, the agreed berthing, loading or unloading facilities fail or the agreed type of carrier becomes unavailable or the agreed manner of delivery otherwise becomes commercially impracticable, but a commercially reasonable substitute is available, the substitute performance must be tendered and accepted.
 
-(1) If without fault of the lessee, the lessor and the supplier, the agreed berthing, loading or unloading facilities fail or the agreed type of carrier becomes unavailable or the agreed manner of delivery otherwise becomes commercially impracticable, but a commercially reasonable substitute is available, the substitute performance must be tendered and accepted.
+(2) If the agreed means or manner of payment fails because of domestic or foreign governmental regulation:
 
-(2) If the agreed means or manner of payment fails because of domestic or foreign governmental regulation: (a) The lessor may withhold or stop delivery or cause the supplier to withhold or stop delivery unless the lessee provides a means or manner of payment that is commercially a substantial equivalent; and (b) If delivery has already been taken, payment by the means or in the manner provided by the regulation discharges the lessee’s obligation unless the regulation is discriminatory, oppressive or predatory. [1989 c.676 §44] 
+(a) The lessor may withhold or stop delivery or cause the supplier to withhold or stop delivery unless the lessee provides a means or manner of payment that is commercially a substantial equivalent; and
+
+(b) If delivery has already been taken, payment by the means or in the manner provided by the regulation discharges the lessee’s obligation unless the regulation is discriminatory, oppressive or predatory. [1989 c.676 §44]
 
 ## Provenance & change history
 

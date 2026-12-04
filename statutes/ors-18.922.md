@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,13 @@ ORS 18.922 — Expedited sale of perishable personal property; expedited sale to
 
 ## Full text
 
-18.922 Expedited sale of perishable personal property; expedited sale to prevent loss of value.
+18.922 Expedited sale of perishable personal property; expedited sale to prevent loss of value. (1) Notwithstanding ORS 18.920, if perishable personal property is levied on by a sheriff:
 
-(1) Notwithstanding ORS 18.920, if perishable personal property is levied on by a sheriff: (a) The notices required by ORS 18.920
+(a) The notices required by ORS 18.920 (2) must be mailed by express mail not less than 48 hours before the execution sale is conducted; and
 
-(2) must be mailed by express mail not less than 48 hours before the execution sale is conducted; and (b) The sheriff shall post notice of the sale in the manner required by ORS 18.920
+(b) The sheriff shall post notice of the sale in the manner required by ORS 18.920 (4) or (5) not less than 48 hours before the execution sale is conducted.
 
-(4) or
-
-(5) not less than 48 hours before the execution sale is conducted.
-
-(2) In lieu of conducting an expedited sale under subsection
-
-(1) of this section, a judgment creditor or a sheriff may seek an ex parte order from the court directing the manner of conducting an expedited sale to prevent loss of value. An order issued under this section may modify or eliminate any of the requirements of ORS 18.920. If an ex parte order is entered under this subsection at the request of the judgment creditor, the judgment creditor must provide a copy of the order to the sheriff. [2005 c.542 §22] 
+(2) In lieu of conducting an expedited sale under subsection (1) of this section, a judgment creditor or a sheriff may seek an ex parte order from the court directing the manner of conducting an expedited sale to prevent loss of value. An order issued under this section may modify or eliminate any of the requirements of ORS 18.920. If an ex parte order is entered under this subsection at the request of the judgment creditor, the judgment creditor must provide a copy of the order to the sheriff. [2005 c.542 §22]
 
 ## Provenance & change history
 

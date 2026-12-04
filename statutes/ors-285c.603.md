@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,7 @@ ORS 285C.603 — Legislative purpose. Chapter 285C (Chapter 285C), 2025 Edition.
 
 ## Full text
 
-285C.603 Legislative purpose. The Legislative Assembly declares that a significant purpose of the strategic investment program established in ORS 285C.600 to 285C.635 and 307.123 is to improve employment in areas where eligible projects are to be located and urges business firms that will benefit from an eligible project to hire employees from the region in which the eligible project is to be located whenever practicable. [2003 c.800 §5; 2005 c.237 §2] 
+285C.603 Legislative purpose. The Legislative Assembly declares that a significant purpose of the strategic investment program established in ORS 285C.600 to 285C.635 and 307.123 is to improve employment in areas where eligible projects are to be located and urges business firms that will benefit from an eligible project to hire employees from the region in which the eligible project is to be located whenever practicable. [2003 c.800 §5; 2005 c.237 §2]
 
 ## Provenance & change history
 

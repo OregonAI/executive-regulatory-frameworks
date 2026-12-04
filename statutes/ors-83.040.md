@@ -23,7 +23,7 @@ enacted: 1963
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 83.040 — Subsequent purchases under original contract. Chapter 83 (Retail 
 
 ## Full text
 
-83.040 Subsequent purchases under original contract. A retail installment contract may be contained in more than one document, provided that one such document shall be an original document signed by the retail buyer, stated to be applicable to purchases of goods or services to be made by the retail buyer from time to time. In such case such document, together with the sales slip, account book or other written statement relating to each purchase, shall set forth all of the information required by ORS 83.030 and shall constitute the retail installment contract for each purchase. On each succeeding purchase pursuant to such original document, the sales slip, account book or other written statement may at the option of the seller constitute the memorandum required by ORS 83.140. [1963 c.489 §5] 
+83.040 Subsequent purchases under original contract. A retail installment contract may be contained in more than one document, provided that one such document shall be an original document signed by the retail buyer, stated to be applicable to purchases of goods or services to be made by the retail buyer from time to time. In such case such document, together with the sales slip, account book or other written statement relating to each purchase, shall set forth all of the information required by ORS 83.030 and shall constitute the retail installment contract for each purchase. On each succeeding purchase pursuant to such original document, the sales slip, account book or other written statement may at the option of the seller constitute the memorandum required by ORS 83.140. [1963 c.489 §5]
 
 ## Provenance & change history
 

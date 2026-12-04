@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.480 — Proof of service. Chapter 34 (Writs), 2025 Edition.
 
 ## Full text
 
-34.480 Proof of service. The proof of service of the writ shall be the same as in the service of a summons, except that the same shall be indorsed upon a copy of the writ made by the officer or person serving it, and returned to the clerk who issued the writ. 
+34.480 Proof of service. The proof of service of the writ shall be the same as in the service of a summons, except that the same shall be indorsed upon a copy of the writ made by the officer or person serving it, and returned to the clerk who issued the writ.
 
 ## Provenance & change history
 

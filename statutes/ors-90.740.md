@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -57,7 +57,27 @@ ORS 90.740 — Tenant obligations. Chapter 90 (Residential Landlord and Tenant),
 
 (3) Behave, and require persons on the premises with the consent of the tenant to behave, in compliance with the rental agreement and with any laws or ordinances that relate to the tenant’s behavior as a tenant.
 
-(4) Except as provided by the rental agreement: (a) Use the rented space and the facility common areas in a reasonable manner considering the purposes for which they were designed and intended; (b) Keep the rented space in every part free from all accumulations of debris, filth, rubbish, garbage, rodents and vermin as the condition of the rented space permits and to the extent that the tenant is responsible for causing the problem. The tenant shall cooperate to a reasonable extent in assisting the landlord in any reasonable effort to remedy the problem; (c) Keep the dwelling or home, and the rented space, safe from the hazards of fire; (d) Install and maintain in the dwelling or home a smoke alarm approved under applicable law; (e) Install and maintain storm water drains on the roof of the dwelling or home and connect the drains to the drainage system, if any; (f) Use electrical, water, storm water drainage and sewage disposal systems in a reasonable manner and maintain the connections to those systems; (g) Refrain from deliberately or negligently destroying, defacing, damaging, impairing or removing any part of the facility, other than the tenant’s own dwelling or home, or knowingly permitting any person to do so; (h) Maintain, water and mow or prune any shrubbery or grass on the rented space; (i) Maintain and water trees, including cleanup and removal of fallen branches and leaves, on the rented space for a manufactured dwelling except for hazard trees as provided in ORS 90.727; and (j) Behave, and require persons on the premises with the consent of the tenant to behave, in a manner that does not disturb the peaceful enjoyment of the premises by neighbors. [1999 c.676 §3; 2013 c.443 §3] 
+(4) Except as provided by the rental agreement:
+
+(a) Use the rented space and the facility common areas in a reasonable manner considering the purposes for which they were designed and intended;
+
+(b) Keep the rented space in every part free from all accumulations of debris, filth, rubbish, garbage, rodents and vermin as the condition of the rented space permits and to the extent that the tenant is responsible for causing the problem. The tenant shall cooperate to a reasonable extent in assisting the landlord in any reasonable effort to remedy the problem;
+
+(c) Keep the dwelling or home, and the rented space, safe from the hazards of fire;
+
+(d) Install and maintain in the dwelling or home a smoke alarm approved under applicable law;
+
+(e) Install and maintain storm water drains on the roof of the dwelling or home and connect the drains to the drainage system, if any;
+
+(f) Use electrical, water, storm water drainage and sewage disposal systems in a reasonable manner and maintain the connections to those systems;
+
+(g) Refrain from deliberately or negligently destroying, defacing, damaging, impairing or removing any part of the facility, other than the tenant’s own dwelling or home, or knowingly permitting any person to do so;
+
+(h) Maintain, water and mow or prune any shrubbery or grass on the rented space;
+
+(i) Maintain and water trees, including cleanup and removal of fallen branches and leaves, on the rented space for a manufactured dwelling except for hazard trees as provided in ORS 90.727; and
+
+(j) Behave, and require persons on the premises with the consent of the tenant to behave, in a manner that does not disturb the peaceful enjoyment of the premises by neighbors. [1999 c.676 §3; 2013 c.443 §3]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.340 — Obligations secured by documents covering livestock. Chapter 70
 
 ## Full text
 
-708A.340 Obligations secured by documents covering livestock. In addition to obligations permitted under ORS 708A.295, an Oregon commercial bank may make loans to and acquire other obligations of a person, not to exceed 15 percent of the Oregon commercial bank’s capital, secured by documents of title covering livestock if the principal amount of the obligation is not more than 80 percent of the market value of the livestock. Turkeys are considered livestock within the meaning of this section. [1997 c.631 §153] 
+708A.340 Obligations secured by documents covering livestock. In addition to obligations permitted under ORS 708A.295, an Oregon commercial bank may make loans to and acquire other obligations of a person, not to exceed 15 percent of the Oregon commercial bank’s capital, secured by documents of title covering livestock if the principal amount of the obligation is not more than 80 percent of the market value of the livestock. Turkeys are considered livestock within the meaning of this section. [1997 c.631 §153]
 
 ## Provenance & change history
 

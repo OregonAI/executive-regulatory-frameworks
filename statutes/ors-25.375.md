@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 25.375 — Priority of withholding. Chapter 25 (Child Support Services), 202
 
 ## Full text
 
-25.375 Priority of withholding. Except as provided in ORS 25.339, withholding under ORS 25.378 has priority over any other legal process under Oregon law against the same income. [Formerly 25.722; 2003 c.637 §16] 
+25.375 Priority of withholding. Except as provided in ORS 25.339, withholding under ORS 25.378 has priority over any other legal process under Oregon law against the same income. [Formerly 25.722; 2003 c.637 §16]
 
 ## Provenance & change history
 

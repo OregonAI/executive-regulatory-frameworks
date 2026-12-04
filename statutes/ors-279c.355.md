@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,31 @@ ORS 279C.355 — Evaluation of public improvement projects not contracted by com
 
 ## Full text
 
-279C.355 Evaluation of public improvement projects not contracted by competitive bidding.
+279C.355 Evaluation of public improvement projects not contracted by competitive bidding. (1) Upon completion of and final payment for any public improvement contract, or class of public improvement contracts, in excess of $100,000 for which the contracting agency did not use the competitive bidding process, the contracting agency shall prepare and deliver to the Director of the Oregon Department of Administrative Services, the local contract review board or, for public improvement contracts described in ORS 279A.050 (3)(b), the Director of Transportation an evaluation of the public improvement contract or the class of public improvement contracts.
 
-(1) Upon completion of and final payment for any public improvement contract, or class of public improvement contracts, in excess of $100,000 for which the contracting agency did not use the competitive bidding process, the contracting agency shall prepare and deliver to the Director of the Oregon Department of Administrative Services, the local contract review board or, for public improvement contracts described in ORS 279A.050 (3)(b), the Director of Transportation an evaluation of the public improvement contract or the class of public improvement contracts.
+(2) The evaluation must include but is not limited to the following matters:
 
-(2) The evaluation must include but is not limited to the following matters: (a) The actual project cost as compared with original project estimates; (b) The amount of any guaranteed maximum price; (c) The number of project change orders issued by the contracting agency; (d) A narrative description of successes and failures during the design, engineering and construction of the project; and (e) An objective assessment of the use of the alternative contracting process as compared to the findings required by ORS 279C.335.
+(a) The actual project cost as compared with original project estimates;
 
-(3) The evaluations required by this section: (a) Must be made available for public inspection; and (b) Must be completed within 30 days of the date the contracting agency accepts: (A) The public improvement project; or (B) The last public improvement project if the project falls within a class of public improvement contracts. [2003 c.794 §111; 2003 c.794 §112; 2007 c.764 §§22,23] (Solicitation; Contract Award; Rejection) 
+(b) The amount of any guaranteed maximum price;
+
+(c) The number of project change orders issued by the contracting agency;
+
+(d) A narrative description of successes and failures during the design, engineering and construction of the project; and
+
+(e) An objective assessment of the use of the alternative contracting process as compared to the findings required by ORS 279C.335.
+
+(3) The evaluations required by this section:
+
+(a) Must be made available for public inspection; and
+
+(b) Must be completed within 30 days of the date the contracting agency accepts:
+
+(A) The public improvement project; or
+
+(B) The last public improvement project if the project falls within a class of public improvement contracts. [2003 c.794 §111; 2003 c.794 §112; 2007 c.764 §§22,23]
+
+(Solicitation; Contract Award; Rejection)
 
 ## Provenance & change history
 

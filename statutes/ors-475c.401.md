@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475C.401 — Authority to issue subpoenas. Chapter 475C (Chapter 475C), 2025
 
 ## Full text
 
-475C.401 Authority to issue subpoenas. For purposes of ORS 475C.005 to 475C.525, the provisions of ORS 183.440 apply to subpoenas issued by the Oregon Liquor and Cannabis Commission and to subpoenas issued by an authorized agent of the commission. [Formerly 475B.409] 
+475C.401 Authority to issue subpoenas. For purposes of ORS 475C.005 to 475C.525, the provisions of ORS 183.440 apply to subpoenas issued by the Oregon Liquor and Cannabis Commission and to subpoenas issued by an authorized agent of the commission. [Formerly 475B.409]
 
 ## Provenance & change history
 

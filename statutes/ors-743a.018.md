@@ -23,7 +23,7 @@ enacted: 2018
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,19 @@ ORS 743A.018 — Services provided by osteopathic physician. Chapter 743A (Chapt
 
 ## Full text
 
-743A.018 Services provided by osteopathic physician.
+743A.018 Services provided by osteopathic physician. (1) As used in this section:
 
-(1) As used in this section: (a) “Health benefit plan” has the meaning given that term in ORS 743B.005. (b) “Osteopathic physician” means a person who holds a degree of Doctor of Osteopathic Medicine and is licensed under ORS 677.100 to 677.228.
+(a) “Health benefit plan” has the meaning given that term in ORS 743B.005.
+
+(b) “Osteopathic physician” means a person who holds a degree of Doctor of Osteopathic Medicine and is licensed under ORS 677.100 to 677.228.
 
 (2) An insurer that offers a health benefit plan that reimburses the cost of an osteopathic manipulative treatment provided by an osteopathic physician shall reimburse the cost of the evaluation conducted by the osteopathic physician that resulted in the osteopathic manipulative treatment.
 
-(3) An insurer may not deny reimbursement for an osteopathic manipulative treatment or an evaluation described in subsection
+(3) An insurer may not deny reimbursement for an osteopathic manipulative treatment or an evaluation described in subsection (2) of this section on the basis that the evaluation is conducted on the same date that the osteopathic manipulative treatment is provided. [2018 c.31 §2]
 
-(2) of this section on the basis that the evaluation is conducted on the same date that the osteopathic manipulative treatment is provided. [2018 c.31 §2] Note: See 743A.001. Note: 743A.018 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743A or any series therein. See Preface to Oregon Revised Statutes for further explanation. 
+Note: See 743A.001.
+
+Note: 743A.018 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743A or any series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

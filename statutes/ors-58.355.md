@@ -23,7 +23,7 @@ enacted: 1969
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 58.355 — Suspension, revocation or refusal of certificate of registration.
 
 ## Full text
 
-58.355 Suspension, revocation or refusal of certificate of registration.
+58.355 Suspension, revocation or refusal of certificate of registration. (1) The regulatory board may suspend, revoke or refuse to issue or renew any certificate of registration for any of the following reasons:
 
-(1) The regulatory board may suspend, revoke or refuse to issue or renew any certificate of registration for any of the following reasons: (a) The revocation or suspension of the license of any officer, director, shareholder or employee not promptly suspended or discharged by the corporation; (b) The death of the last remaining shareholder; or (c) Upon finding that the holder of or applicant for a certificate has failed to comply with the provisions of this chapter or the regulations prescribed by the regulatory board pursuant to this chapter.
+(a) The revocation or suspension of the license of any officer, director, shareholder or employee not promptly suspended or discharged by the corporation;
+
+(b) The death of the last remaining shareholder; or
+
+(c) Upon finding that the holder of or applicant for a certificate has failed to comply with the provisions of this chapter or the regulations prescribed by the regulatory board pursuant to this chapter.
 
 (2) Before any certificate of registration is denied, suspended or revoked by the regulatory board, notice and hearing shall be provided in accordance with ORS 183.413 to 183.470.
 
-(3) Except as provided in ORS 58.365, any corporation may appeal from the final order of the regulatory board as provided in ORS 183.480. [1969 c.592 §26; 1973 c.612 §8; 1993 c.235 §22; 2007 c.288 §6] 
+(3) Except as provided in ORS 58.365, any corporation may appeal from the final order of the regulatory board as provided in ORS 183.480. [1969 c.592 §26; 1973 c.612 §8; 1993 c.235 §22; 2007 c.288 §6]
 
 ## Provenance & change history
 

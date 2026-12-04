@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 475A.574 — Regulation of psilocybin products as food or other commodity su
 
 ## Full text
 
-475A.574 Regulation of psilocybin products as food or other commodity subject to regulation by State Department of Agriculture.
+475A.574 Regulation of psilocybin products as food or other commodity subject to regulation by State Department of Agriculture. (1) Notwithstanding the authority granted to the State Department of Agriculture under ORS chapters 571, 618 and 633 and ORS 632.275 to 632.290, 632.450 to 632.490, 632.516 to 632.625, 632.705 to 632.815, 632.835 to 632.849 and 632.900 to 632.985, the department may not exercise authority over psilocybin products or a licensee, except that ORS 618.121 to 618.161, 618.991, 618.995, 633.311 to 633.479, 633.992 and 633.994 apply to psilocybin products or to a licensee.
 
-(1) Notwithstanding the authority granted to the State Department of Agriculture under ORS chapters 571, 618 and 633 and ORS 632.275 to 632.290, 632.450 to 632.490, 632.516 to 632.625, 632.705 to 632.815, 632.835 to 632.849 and 632.900 to 632.985, the department may not exercise authority over psilocybin products or a licensee, except that ORS 618.121 to 618.161, 618.991, 618.995, 633.311 to 633.479, 633.992 and 633.994 apply to psilocybin products or to a licensee.
+(2) In exercising its authority under ORS chapter 616, the department may not:
 
-(2) In exercising its authority under ORS chapter 616, the department may not: (a) Establish standards for psilocybin products as a food additive, as defined in ORS 616.205; (b) Consider psilocybin products to be an adulterant, unless the concentration of a psilocybin product exceeds acceptable levels established by the Oregon Health Authority by rule; or (c) Apply ORS 616.256, 616.265, 616.270 or 616.275 to psilocybin products or enforce ORS 616.256, 616.265, 616.270 or 616.275 with respect to psilocybin products. [2021 c.1 §92] 
+(a) Establish standards for psilocybin products as a food additive, as defined in ORS 616.205;
+
+(b) Consider psilocybin products to be an adulterant, unless the concentration of a psilocybin product exceeds acceptable levels established by the Oregon Health Authority by rule; or
+
+(c) Apply ORS 616.256, 616.265, 616.270 or 616.275 to psilocybin products or enforce ORS 616.256, 616.265, 616.270 or 616.275 with respect to psilocybin products. [2021 c.1 §92]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,17 @@ ORS 646A.140 — Definitions for ORS 646A.140 and 646A.142. Chapter 646A (Chapte
 
 646A.140 Definitions for ORS 646A.140 and 646A.142. As used in this section and ORS 646A.142:
 
-(1) “Authorized driver” means: (a) The person renting the vehicle; (b) The spouse of the person renting the vehicle, if the spouse is a licensed driver and meets any minimum age requirements contained in the rental agreement; (c) The employer or coworker of the person renting the vehicle if the employer or coworker is engaged in a business activity with the person renting the vehicle and the employer or coworker meets any minimum age requirements contained in the rental agreement; (d) Any person driving the vehicle during an emergency; and (e) Any person expressly listed by the rental company on the rental agreement as an authorized driver.
+(1) “Authorized driver” means:
+
+(a) The person renting the vehicle;
+
+(b) The spouse of the person renting the vehicle, if the spouse is a licensed driver and meets any minimum age requirements contained in the rental agreement;
+
+(c) The employer or coworker of the person renting the vehicle if the employer or coworker is engaged in a business activity with the person renting the vehicle and the employer or coworker meets any minimum age requirements contained in the rental agreement;
+
+(d) Any person driving the vehicle during an emergency; and
+
+(e) Any person expressly listed by the rental company on the rental agreement as an authorized driver.
 
 (2) “Collision damage waiver” means an agreement between the renter and the rental company in which the company waives its right to impose a financial obligation on the renter or authorized driver if the vehicle is returned with physical damage.
 
@@ -62,7 +72,7 @@ ORS 646A.140 — Definitions for ORS 646A.140 and 646A.142. Chapter 646A (Chapte
 
 (6) “Rental company” means any person engaged in the business of renting private passenger automobiles to the public.
 
-(7) “Renter” means any person or organization obtaining the use of a private passenger automobile from a rental company under the terms of a rental agreement. [Formerly 646.857] 
+(7) “Renter” means any person or organization obtaining the use of a private passenger automobile from a rental company under the terms of a rental agreement. [Formerly 646.857]
 
 ## Provenance & change history
 

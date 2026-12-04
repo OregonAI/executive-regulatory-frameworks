@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,29 @@ ORS 90.514 — Disclosure to prospective tenant of improvements required under r
 
 ## Full text
 
-90.514 Disclosure to prospective tenant of improvements required under rental agreement; limitations on requirements.
+90.514 Disclosure to prospective tenant of improvements required under rental agreement; limitations on requirements. (1) Before a prospective tenant signs a rental agreement for space in a manufactured dwelling park or for a converted rental space, the landlord must provide the prospective tenant with a written statement that discloses the improvements that the landlord will require under the rental agreement. The written statement must be in the format developed by the Attorney General pursuant to ORS 90.516 and include at least the following:
 
-(1) Before a prospective tenant signs a rental agreement for space in a manufactured dwelling park or for a converted rental space, the landlord must provide the prospective tenant with a written statement that discloses the improvements that the landlord will require under the rental agreement. The written statement must be in the format developed by the Attorney General pursuant to ORS 90.516 and include at least the following: (a) A notice that the tenant may select and contract directly with a contractor to be the provider of an improvement. (b) Separately stated and identifiable information for each required improvement that specifies: (A) The dimensions, materials and finish for improvements to be constructed or repaired; (B) The installation fees imposed by government agencies; and (C) The site preparation requirements and restrictions, including, but not limited to, requirements and restrictions on the use of plants and landscaping. (c) Identification of the improvements that belong to the tenant and the improvements that must remain with the space.
+(a) A notice that the tenant may select and contract directly with a contractor to be the provider of an improvement.
 
-(2) A landlord may not require as part of the improvements under the rental agreement that a tenant: (a) Pay any fee to the landlord for improvements. (b) Pay any system development charges. (c) Construct or repair an improvement that cannot be reasonably removed and owned by the tenant at the termination of the tenancy, except for porches, stairs, decks, awnings, carports, sheds or vegetative landscaping on the site or any other improvements necessary for the safe and lawful installation of the manufactured dwelling.
+(b) Separately stated and identifiable information for each required improvement that specifies:
 
-(3) Except as provided in ORS 41.740, a written statement provided under this section is considered to contain all of the terms relating to improvements that a prospective tenant must make under the rental agreement. There may be no evidence of the terms of the written statement other than the contents of the written statement. [2001 c.282 §3; 2005 c.41 §4; 2023 c.334 §1] 
+(A) The dimensions, materials and finish for improvements to be constructed or repaired;
+
+(B) The installation fees imposed by government agencies; and
+
+(C) The site preparation requirements and restrictions, including, but not limited to, requirements and restrictions on the use of plants and landscaping.
+
+(c) Identification of the improvements that belong to the tenant and the improvements that must remain with the space.
+
+(2) A landlord may not require as part of the improvements under the rental agreement that a tenant:
+
+(a) Pay any fee to the landlord for improvements.
+
+(b) Pay any system development charges.
+
+(c) Construct or repair an improvement that cannot be reasonably removed and owned by the tenant at the termination of the tenancy, except for porches, stairs, decks, awnings, carports, sheds or vegetative landscaping on the site or any other improvements necessary for the safe and lawful installation of the manufactured dwelling.
+
+(3) Except as provided in ORS 41.740, a written statement provided under this section is considered to contain all of the terms relating to improvements that a prospective tenant must make under the rental agreement. There may be no evidence of the terms of the written statement other than the contents of the written statement. [2001 c.282 §3; 2005 c.41 §4; 2023 c.334 §1]
 
 ## Provenance & change history
 

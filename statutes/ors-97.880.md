@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 97.880 — Resolution declaring a nuisance. Chapter 97 (Rights and Duties Re
 
 ## Full text
 
-97.880 Resolution declaring a nuisance. The governing board of a cemetery authority described in ORS 97.870 may adopt a resolution declaring such unused and unimproved portion of its cemetery as is described in ORS 97.870 a common nuisance and an abandoned and unused portion of such cemetery, and may direct its officers to file the complaint described in ORS 97.890. [Amended by 1983 c.740 §9] 
+97.880 Resolution declaring a nuisance. The governing board of a cemetery authority described in ORS 97.870 may adopt a resolution declaring such unused and unimproved portion of its cemetery as is described in ORS 97.870 a common nuisance and an abandoned and unused portion of such cemetery, and may direct its officers to file the complaint described in ORS 97.890. [Amended by 1983 c.740 §9]
 
 ## Provenance & change history
 

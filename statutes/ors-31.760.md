@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 31.760 — Evidence of nonuse of safety belt or harness to mitigate damages.
 
 ## Full text
 
-31.760 Evidence of nonuse of safety belt or harness to mitigate damages.
+31.760 Evidence of nonuse of safety belt or harness to mitigate damages. (1) In an action brought to recover damages for personal injuries arising out of a motor vehicle accident, evidence of the nonuse of a safety belt or harness may be admitted only to mitigate the injured party’s damages. The mitigation shall not exceed five percent of the amount to which the injured party would otherwise be entitled.
 
-(1) In an action brought to recover damages for personal injuries arising out of a motor vehicle accident, evidence of the nonuse of a safety belt or harness may be admitted only to mitigate the injured party’s damages. The mitigation shall not exceed five percent of the amount to which the injured party would otherwise be entitled.
+(2) Subsection (1) of this section shall not apply to:
 
-(2) Subsection
+(a) Actions brought under ORS 30.900 to 30.920; or
 
-(1) of this section shall not apply to: (a) Actions brought under ORS 30.900 to 30.920; or (b) Actions to recover damages for personal injuries arising out of a motor vehicle accident when nonuse of a safety belt or harness is a substantial contributing cause of the accident itself. [Formerly 18.590] (Calculation of Future Earning Potential) 
+(b) Actions to recover damages for personal injuries arising out of a motor vehicle accident when nonuse of a safety belt or harness is a substantial contributing cause of the accident itself. [Formerly 18.590]
+
+(Calculation of Future Earning Potential)
 
 ## Provenance & change history
 

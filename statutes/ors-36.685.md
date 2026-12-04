@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 36.685 — Award. Chapter 36 (Mediation and Arbitration), 2025 Edition.
 
 ## Full text
 
-36.685 Award.
+36.685 Award. (1) An arbitrator shall make a record of an award. The record must be signed or otherwise authenticated by any arbitrator who concurs with the award. If the award requires the payment of money, including but not limited to payment of costs or attorney fees, the award must be accompanied by a separate statement that contains the information required by ORS 18.042 for judgments that include money awards. The arbitrator or the arbitration organization shall give notice of the award, including a copy of the award, to each party to the arbitration proceeding.
 
-(1) An arbitrator shall make a record of an award. The record must be signed or otherwise authenticated by any arbitrator who concurs with the award. If the award requires the payment of money, including but not limited to payment of costs or attorney fees, the award must be accompanied by a separate statement that contains the information required by ORS 18.042 for judgments that include money awards. The arbitrator or the arbitration organization shall give notice of the award, including a copy of the award, to each party to the arbitration proceeding.
+(2) An award must be made within the time specified by the agreement to arbitrate or, if not specified therein, within the time ordered by the court. The court may extend or the parties to the arbitration proceeding may agree in a record to extend the time. The court or the parties may extend the time within or after the time specified or ordered. A party waives any objection that an award was not timely made unless the party gives notice of the objection to the arbitrator before receiving notice of the award. [2003 c.598 §19; 2003 c.576 §169a]
 
-(2) An award must be made within the time specified by the agreement to arbitrate or, if not specified therein, within the time ordered by the court. The court may extend or the parties to the arbitration proceeding may agree in a record to extend the time. The court or the parties may extend the time within or after the time specified or ordered. A party waives any objection that an award was not timely made unless the party gives notice of the objection to the arbitrator before receiving notice of the award. [2003 c.598 §19; 2003 c.576 §169a] Note: See note under 36.600. 
+Note: See note under 36.600.
 
 ## Provenance & change history
 

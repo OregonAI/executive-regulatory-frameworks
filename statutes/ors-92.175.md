@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 92.175 — Methods by which certain land may be provided for public purposes
 
 ## Full text
 
-92.175 Methods by which certain land may be provided for public purposes.
+92.175 Methods by which certain land may be provided for public purposes. (1) Land for property dedicated for public purposes may be provided to the city or county having jurisdiction over the land by any of the following methods:
 
-(1) Land for property dedicated for public purposes may be provided to the city or county having jurisdiction over the land by any of the following methods: (a) By dedication on the land subdivision plat; (b) By dedication on the partition plat, provided that the city or county indicates acceptance of the dedication on the face of the plat; or (c) By a separate dedication or donation document on the form provided by the city or county having jurisdiction over the area of land to be dedicated.
+(a) By dedication on the land subdivision plat;
 
-(2) Notwithstanding subsection
+(b) By dedication on the partition plat, provided that the city or county indicates acceptance of the dedication on the face of the plat; or
 
-(1) of this section, utility easements in partition and condominium plats may be granted for public, private and other regulated utility purposes without an acceptance from the governing body having jurisdiction. [1989 c.772 §3; 1997 c.489 §7; 2007 c.652 §4] 
+(c) By a separate dedication or donation document on the form provided by the city or county having jurisdiction over the area of land to be dedicated.
+
+(2) Notwithstanding subsection (1) of this section, utility easements in partition and condominium plats may be granted for public, private and other regulated utility purposes without an acceptance from the governing body having jurisdiction. [1989 c.772 §3; 1997 c.489 §7; 2007 c.652 §4]
 
 ## Provenance & change history
 

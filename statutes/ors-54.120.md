@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 54.120 — Manner of drawing jury panel; making and signing list of names fo
 
 ## Full text
 
-54.120 Manner of drawing jury panel; making and signing list of names for panel. When a jury is to be selected from the jury list of the district, the justice shall draw from the box in the presence of the parties, or select by means of electronic equipment, 12 ballots or names, or any greater number, if necessary, until the names of 12 persons, who are deemed able to attend at the time and place required, are obtained. The justice must make and sign a list of the 12 names thus drawn. [Amended by 1983 c.673 §17] 
+54.120 Manner of drawing jury panel; making and signing list of names for panel. When a jury is to be selected from the jury list of the district, the justice shall draw from the box in the presence of the parties, or select by means of electronic equipment, 12 ballots or names, or any greater number, if necessary, until the names of 12 persons, who are deemed able to attend at the time and place required, are obtained. The justice must make and sign a list of the 12 names thus drawn. [Amended by 1983 c.673 §17]
 
 ## Provenance & change history
 

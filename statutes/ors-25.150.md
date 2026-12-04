@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,7 @@ ORS 25.150 — Department to collect fees for services. Chapter 25 (Child Suppor
 
 ## Full text
 
-25.150 Department to collect fees for services. The Department of Justice shall assess and collect any fees for establishment, enforcement, collection, accounting and disbursement services required by state law or administrative rule or by federal law or regulation, including the annual fee required under Title IV-D of the Social Security Act. [Formerly 23.815; 1997 c.704 §21; 1999 c.80 §81; 2007 c.878 §2] 
+25.150 Department to collect fees for services. The Department of Justice shall assess and collect any fees for establishment, enforcement, collection, accounting and disbursement services required by state law or administrative rule or by federal law or regulation, including the annual fee required under Title IV-D of the Social Security Act. [Formerly 23.815; 1997 c.704 §21; 1999 c.80 §81; 2007 c.878 §2]
 
 ## Provenance & change history
 

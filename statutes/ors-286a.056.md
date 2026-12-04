@@ -23,7 +23,7 @@ enacted: 2012
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 286A.056 — Cancellation or postponement of scheduled issuance of bonds. Ch
 
 ## Full text
 
-286A.056 Cancellation or postponement of scheduled issuance of bonds.
+286A.056 Cancellation or postponement of scheduled issuance of bonds. (1) If the State Treasurer or Director of the Oregon Department of Administrative Services determines that the treasurer or director will cancel or postpone an issuance of general obligation bonds or lottery bonds that was authorized by law and previously scheduled, the treasurer or director shall provide written notice to the President of the Senate, the Speaker of the House of Representatives and the Legislative Fiscal Officer.
 
-(1) If the State Treasurer or Director of the Oregon Department of Administrative Services determines that the treasurer or director will cancel or postpone an issuance of general obligation bonds or lottery bonds that was authorized by law and previously scheduled, the treasurer or director shall provide written notice to the President of the Senate, the Speaker of the House of Representatives and the Legislative Fiscal Officer.
-
-(2) The treasurer or director shall provide the notice not later than 30 days after the date the issuance of the bonds was scheduled. [2012 c.107 §3] 
+(2) The treasurer or director shall provide the notice not later than 30 days after the date the issuance of the bonds was scheduled. [2012 c.107 §3]
 
 ## Provenance & change history
 

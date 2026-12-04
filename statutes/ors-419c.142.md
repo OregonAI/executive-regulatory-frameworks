@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 419C.142 — Notice of detention hearing. Chapter 419C (Chapter 419C), 2025 
 
 ## Full text
 
-419C.142 Notice of detention hearing.
+419C.142 Notice of detention hearing. (1) Whenever a hearing concerning the detention of a youth under this chapter is held, notice of the hearing shall be given to:
 
-(1) Whenever a hearing concerning the detention of a youth under this chapter is held, notice of the hearing shall be given to: (a) The youth; (b) If any can be found, to a parent or guardian of the youth or to any other person responsible for the youth; and (c) If the victim requests notice, the victim.
+(a) The youth;
 
-(2) The notice shall state the time, place and purpose of the hearing. If a parent, guardian or other person cannot be found and personally notified prior to the hearing, a written notice of the hearing shall be left at the residence, if known, of a parent, guardian or other person. [1993 c.33 §172; 2007 c.609 §14] 
+(b) If any can be found, to a parent or guardian of the youth or to any other person responsible for the youth; and
+
+(c) If the victim requests notice, the victim.
+
+(2) The notice shall state the time, place and purpose of the hearing. If a parent, guardian or other person cannot be found and personally notified prior to the hearing, a written notice of the hearing shall be left at the residence, if known, of a parent, guardian or other person. [1993 c.33 §172; 2007 c.609 §14]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,25 +48,17 @@ ORS 459A.780 — Prohibition against purchase or use of nonbiodegradable and non
 
 ## Full text
 
-459A.780 Prohibition against purchase or use of nonbiodegradable and nonrecyclable food packaging; exemptions.
-
-(1) A state agency may not purchase any product to be used for packaging food if the product is composed of material that is not either biodegradable or recyclable through an existing effective recycling program.
+459A.780 Prohibition against purchase or use of nonbiodegradable and nonrecyclable food packaging; exemptions. (1) A state agency may not purchase any product to be used for packaging food if the product is composed of material that is not either biodegradable or recyclable through an existing effective recycling program.
 
 (2) A vendor who leases space from a state agency shall not sell food in, or use for food packaging, any product containing or composed of material that is not either biodegradable or recyclable through an existing, effective recycling program.
 
-(3) Notwithstanding subsections
+(3) Notwithstanding subsections (1) and (2) of this section, the Environmental Quality Commission may exempt specific products from the requirements of subsections (1) and (2) of this section if the applicant for the exemption demonstrates:
 
-(1) and
+(a) There is no acceptable alternative for the product; and
 
-(2) of this section, the Environmental Quality Commission may exempt specific products from the requirements of subsections
+(b) Compliance with the conditions of subsections (1) and (2) of this section would cause undue hardship. [Formerly 468.968]
 
-(1) and
-
-(2) of this section if the applicant for the exemption demonstrates: (a) There is no acceptable alternative for the product; and (b) Compliance with the conditions of subsections
-
-(1) and
-
-(2) of this section would cause undue hardship. [Formerly 468.968] Note: See note under 459A.775. 
+Note: See note under 459A.775.
 
 ## Provenance & change history
 

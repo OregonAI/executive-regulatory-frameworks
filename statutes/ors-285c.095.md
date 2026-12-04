@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,15 +53,13 @@ ORS 285C.095 — Designation for electronic commerce; revocation; positive deter
 
 ## Full text
 
-285C.095 Designation for electronic commerce; revocation; positive determination by department required.
-
-(1) A sponsor of an existing enterprise zone may designate the zone for electronic commerce under this section by resolution of the governing body of the sponsor.
+285C.095 Designation for electronic commerce; revocation; positive determination by department required. (1) A sponsor of an existing enterprise zone may designate the zone for electronic commerce under this section by resolution of the governing body of the sponsor.
 
 (2) There may be designated at any time no more than 15 zones for electronic commerce.
 
 (3) The sponsor may by resolution revoke an electronic commerce designation made under this section. If an election is revoked, the sponsor may not subsequently seek reinstatement of electronic commerce designation.
 
-(4) Designation of a zone for electronic commerce under this section is not final until a positive determination has been made in favor of the zone by the Oregon Business Development Department under ORS 285C.102. [Formerly 285B.672; 2005 c.667 §1; 2014 c.53 §1; 2015 c.648 §11] 
+(4) Designation of a zone for electronic commerce under this section is not final until a positive determination has been made in favor of the zone by the Oregon Business Development Department under ORS 285C.102. [Formerly 285B.672; 2005 c.667 §1; 2014 c.53 §1; 2015 c.648 §11]
 
 ## Provenance & change history
 

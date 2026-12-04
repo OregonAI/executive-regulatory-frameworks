@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,19 @@ ORS 62.815 — Prohibited actions. Chapter 62 (Cooperatives), 2025 Edition.
 
 ## Full text
 
-62.815 Prohibited actions.
+62.815 Prohibited actions. (1) As used in this section, “business entity” has the meaning given that term in ORS 62.605.
 
-(1) As used in this section, “business entity” has the meaning given that term in ORS 62.605.
+(2) A manufactured dwelling park nonprofit cooperative may not:
 
-(2) A manufactured dwelling park nonprofit cooperative may not: (a) Issue stock in the cooperative. (b) Apportion, distribute or pay net proceeds or savings to members. (c) Make payments in redemption or refund of capital credits or retains to an heir of a member. (d) Merge with a business entity other than another manufactured dwelling park nonprofit cooperative. (e) Convert to another type of business entity. [2007 c.607 §7; 2009 c.609 §7]
+(a) Issue stock in the cooperative.
+
+(b) Apportion, distribute or pay net proceeds or savings to members.
+
+(c) Make payments in redemption or refund of capital credits or retains to an heir of a member.
+
+(d) Merge with a business entity other than another manufactured dwelling park nonprofit cooperative.
+
+(e) Convert to another type of business entity. [2007 c.607 §7; 2009 c.609 §7]
 
 ## Provenance & change history
 

@@ -166,9 +166,7 @@ def extract_chapter_title(raw_text, ch):
 # same subsection-cite shape could in principle trail any number in a chain, not only the
 # one right after "ORS " -- measured against every xref chain in the corpus, only 757.015
 # needs it, but the chain shape itself doesn't privilege one position over another.
-XREF_RE = re.compile(
-    r"\bORS\s+\d{1,3}[A-Z]?\.\d{3,4}(?:\s*\([0-9a-zA-Z., ]+\))*"
-    r"(?:\s*(?:,|and|to)\s*\d{1,3}[A-Z]?\.\d{3,4}(?:\s*\([0-9a-zA-Z., ]+\))*)*\b")
+# (XREF_RE, the citation pattern this once masked, is gone: see `_mark_entry_starts`.)
 # ^ Chapter of any width, section tail of 3-4 digits (UCC chapters 71-80 print 72.1010). It was
 # `\d{3}[A-Z]?\.\d{3}`: a citation INSIDE a catchline to a chapter below 100 ("Definitions for
 # ORS 24.350 to 24.400.") went unmasked and 24.350's title was cut at 'ORS'.
@@ -451,8 +449,26 @@ def _catchline_end(tail: str) -> int:
 _SLASH_SPACE_RE = re.compile(r"/\s+")
 
 
+# #447: THE PAGE MARKS WHERE A TOC ENTRY STARTS -- it is a paragraph that opens with its number
+# (table-of-contents entry, repealed-section stub or body heading; a number inside a catchline
+# never opens a paragraph). `ws_only` collapses that away, so the paragraph-initial numbers are
+# marked first with a character `ws_only` keeps, and `parse_toc` takes only a marked number as
+# an entry boundary. Before this, an in-catchline number was a boundary unless a pattern knew
+# it was a citation: 'Definitions for 184.911 to 184.925' (no 'ORS'), 'ORS 675.070 or 675.085'
+# ('or' was not a join word) cut 44 titles at the number, and 'Distribution of ORS' / 171.325
+# lost its next entry's number to the citation pattern because the number follows 'ORS'.
+_ENTRY_MARK = "\x00"
+_PARA_NUMBER_RE = re.compile(
+    r"(?P<pre>(?:\A|\n[ \xa0\t\r]*\n)[ \t\r\n\xa0]*)(?P<num>\d{1,3}[A-Za-z]?\.\d{3,4}\b)")
+
+
+def _mark_entry_starts(raw_text):
+    return _PARA_NUMBER_RE.sub(lambda m: m.group("pre") + _ENTRY_MARK + m.group("num"), raw_text)
+
+
 def parse_toc(raw_text, ch):
-    t = ws_only(raw_text)
+    marked = _mark_entry_starts(raw_text)
+    t = ws_only(marked)
     # Wide enough for any chapter's real TOC (the largest, ORS 656, has ~220 entries) --
     # the old fixed 30,000-char window plus a first-match-of-"(1)"/"means" boundary was too
     # small AND too fragile for large chapters: it broke whenever an early section's own
@@ -466,26 +482,15 @@ def parse_toc(raw_text, ch):
     if chunk is None:
         return []
     heading_phrases = _toc_heading_phrases(raw_text)
-    xref_spans = [m.span() for m in XREF_RE.finditer(chunk)]
-    # #412 (569.995): a `Note` paragraph's OWN text can itself list a run of the
-    # chapter's own bare section numbers with no `ORS` prefix ("Note: 569.010, 569.020,
-    # ..., 569.160, all relating to lime manufacture and distribution, repealed by 1953
-    # c.41 §2."), because it is naming sections repealed out of THIS chapter, not citing
-    # another one -- XREF_RE never matches these (it requires the literal `ORS ` the
-    # source only prints before a cross-CHAPTER citation), so without this exclusion
-    # `num_re` below mistakes the first bare number inside the Note for a new TOC-entry
-    # boundary and truncates the entry the Note is glued to right at the Note's own
-    # opening words, before `_strip_glued_headings` ever gets a complete phrase to match
-    # against. Excluded the same way `xref_spans` already is: every Note phrase this
-    # chapter's `_toc_heading_phrases` collected is exact, structurally-sourced text (see
-    # `_NOTE_UNIT_RE`), so its own span in `chunk` -- found by searching for that literal
-    # text, not guessed -- is furniture, never a real TOC-entry boundary.
-    note_spans = [m.span() for p in heading_phrases if _NOTE_UNIT_RE.match(p)
-                  for m in re.finditer(re.escape(p), chunk)]
+    # A number is an entry boundary only where the page starts a paragraph with it
+    # (`_mark_entry_starts`). This replaced a pattern list of the in-catchline citations that
+    # were NOT boundaries (`XREF_RE`: "ORS 24.350 to 24.400", "ORS 757.105 (1) and 757.495")
+    # and of a Note paragraph's own bare numbers (#412), which could not know every wording
+    # ("ORS 675.070 or 675.085", "Definitions for 184.911 to 184.925") and mistook a real
+    # entry's number for a citation when it followed the word "ORS" (#447).
 
     def real_boundary(m):
-        return (not any(a <= m.start() < b for a, b in xref_spans)
-                and not any(a <= m.start() < b for a, b in note_spans))
+        return m.start() > 0 and chunk[m.start() - 1] == _ENTRY_MARK
 
     # The UCC chapters (71-80) number sections with FOUR digits after the point --
     # 72.1010, not 72.101 -- so a hard \d{3}\b matched nothing and silently yielded an
@@ -526,7 +531,7 @@ def parse_toc(raw_text, ch):
     else:
         toc = chunk[:last.start() + _catchline_end(chunk[last.start():])]
         bounds = [m.start() for m in all_matches[:cut]] + [last.start()]
-    parts = [toc[b:(bounds[i + 1] if i + 1 < len(bounds) else len(toc))]
+    parts = [toc[b:(bounds[i + 1] if i + 1 < len(bounds) else len(toc))].replace(_ENTRY_MARK, "")
              for i, b in enumerate(bounds)]
     out, seen = [], set()
     for p in parts:
@@ -754,9 +759,11 @@ def _selftest() -> int:
               "thousand character boundary this fixture means to reach, so the "
               "fallback this proof pins is the cap itself and not the tail's own "
               "natural end, repeating some more harmless words to be sure of it, ") * 20
-    raw999 = ("SOME PREAMBLE TEXT 2025 EDITION "
-              "999.010 First entry title. "
-              "999.020 Second entry title. "
+    # (Each entry opens its own paragraph, as the page prints them: #447 reads an entry's
+    # start from the paragraph, not from the number.)
+    raw999 = ("SOME PREAMBLE TEXT 2025 EDITION \n\n"
+              "999.010 First entry title. \n\n"
+              "999.020 Second entry title. \n\n"
               "999.030 " + literal_title + filler)
     s999 = {s["number"]: s["title"] for s in parse_toc(raw999, "999")}
     ck("a synthetic chapter whose recovered last entry carries neither marker within "
@@ -1120,6 +1127,27 @@ def _selftest() -> int:
     s77 = secs("77")
     ck("77.3090 (colon heading) carries no glued heading text",
        s77.get("77.3090") == "Duty of care; contractual limitation of carrier’s liability")
+
+    # #447: A TOC ENTRY IS A PARAGRAPH THAT OPENS WITH ITS NUMBER. A number inside a catchline
+    # ('Definitions for 184.911 to 184.925', 'ORS 675.070 or 675.085') is not an entry, whether
+    # or not it follows 'ORS' and whatever joins it to the next number ('to', 'and', 'or'),
+    # and a number that does open a paragraph is one even right after the word 'ORS'
+    # ('Distribution of ORS' / 171.325 ...). 44 titles were cut at such a number and 2 had
+    # the next entry glued on.
+    ck("184.911 keeps the range its catchline prints", secs("184").get("184.911")
+       == "Definitions for 184.911 to 184.925")
+    ck("409.025 keeps 'and 409.027'", secs("409").get("409.025") == "Definitions for 409.025 and 409.027")
+    ck("468B.203 keeps its range", secs("468B").get("468B.203") == "Applicability of 468B.200 to 468B.230")
+    ck("675.075 keeps 'or 675.085' (a chain joined by 'or')",
+       secs("675").get("675.075") == "Confidentiality of information obtained under ORS 675.070 or 675.085")
+    ck("1.440 keeps 'or 1.425'", secs("1").get("1.440") == "Status of records of proceedings under ORS 1.420 or 1.425")
+    ck("171.315 is 'Distribution of ORS' (the next entry's number after 'ORS' opens a paragraph)",
+       secs("171").get("171.315") == "Distribution of ORS")
+    ck("171.325 does not carry the heading 'RECORDS' that follows it",
+       secs("171").get("171.325") == "Certified copy of statute or rule of civil procedure published "
+                                      "in Oregon Revised Statutes; form; fee")
+    ck("the entry the xref chain used to swallow is still its own row",
+       "171.325" in secs("171") and "1.425" in secs("1"))
 
     return ck.report("catalog-ors selftest")
 

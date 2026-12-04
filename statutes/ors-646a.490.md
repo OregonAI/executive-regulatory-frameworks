@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,19 @@ ORS 646A.490 — Additional prohibited actions; reassembly required; copies. Cha
 
 ## Full text
 
-646A.490 Additional prohibited actions; reassembly required; copies.
+646A.490 Additional prohibited actions; reassembly required; copies. (1) A vehicle repair shop may not:
 
-(1) A vehicle repair shop may not: (a) Charge a person for work not performed on a motor vehicle even if the work is shown on an estimate for which the vehicle repair shop has obtained an authorization from the owner or the owner’s designee. (b) Provide or install used parts or any component system composed of new and used parts if an estimate prepared under ORS 646A.482 indicates that the vehicle repair shop will use new parts or component systems in work performed on the motor vehicle. (c) Knowingly provide or install, without disclosing to the owner or the owner’s designee, a used or reconditioned part.
+(a) Charge a person for work not performed on a motor vehicle even if the work is shown on an estimate for which the vehicle repair shop has obtained an authorization from the owner or the owner’s designee.
 
-(2) A vehicle repair shop shall: (a) Reassemble, if all necessary parts are available, approximately within the time indicated on an estimate prepared under ORS 646A.482 (2), a motor vehicle that the vehicle repair shop has disassembled or from which the vehicle repair shop has removed parts in order to evaluate the condition of the motor vehicle. (b) Maintain for not less than one year, in electronic or printed form, legible copies of all documents required or provided under ORS 646A.480 to 646A.495. [2009 c.133 §4] 
+(b) Provide or install used parts or any component system composed of new and used parts if an estimate prepared under ORS 646A.482 indicates that the vehicle repair shop will use new parts or component systems in work performed on the motor vehicle.
+
+(c) Knowingly provide or install, without disclosing to the owner or the owner’s designee, a used or reconditioned part.
+
+(2) A vehicle repair shop shall:
+
+(a) Reassemble, if all necessary parts are available, approximately within the time indicated on an estimate prepared under ORS 646A.482 (2), a motor vehicle that the vehicle repair shop has disassembled or from which the vehicle repair shop has removed parts in order to evaluate the condition of the motor vehicle.
+
+(b) Maintain for not less than one year, in electronic or printed form, legible copies of all documents required or provided under ORS 646A.480 to 646A.495. [2009 c.133 §4]
 
 ## Provenance & change history
 

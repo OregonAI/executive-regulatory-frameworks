@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 659A.275 — Undue hardship. Chapter 659A (Chapter 659A), 2025 Edition.
 
 ## Full text
 
-659A.275 Undue hardship.
+659A.275 Undue hardship. (1) As used in this section, “undue hardship” means a significant difficulty and expense to a covered employer’s business and includes consideration of the size of the employer’s business and the employer’s critical need for the eligible employee.
 
-(1) As used in this section, “undue hardship” means a significant difficulty and expense to a covered employer’s business and includes consideration of the size of the employer’s business and the employer’s critical need for the eligible employee.
-
-(2) A covered employer may limit the amount of leave an eligible employee takes under ORS 659A.272 if the employee’s leave creates an undue hardship on the employer’s business. [2007 c.180 §4] 
+(2) A covered employer may limit the amount of leave an eligible employee takes under ORS 659A.272 if the employee’s leave creates an undue hardship on the employer’s business. [2007 c.180 §4]
 
 ## Provenance & change history
 

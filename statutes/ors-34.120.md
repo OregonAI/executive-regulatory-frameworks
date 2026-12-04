@@ -23,7 +23,7 @@ enacted: 1965
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 34.120 — Courts having jurisdiction. Chapter 34 (Writs), 2025 Edition.
 
 ## Full text
 
-34.120 Courts having jurisdiction.
+34.120 Courts having jurisdiction. (1) Except as provided in subsection (2) of this section, the circuit court or judge of the circuit court of the county in which the defendant, if a public officer or body, exercises functions, or if a private person or corporation, in which such person resides or may be found, or such private corporation might be sued in an action, shall have exclusive jurisdiction of mandamus proceedings, including proceedings under ORS 215.429 and 227.179.
 
-(1) Except as provided in subsection
-
-(2) of this section, the circuit court or judge of the circuit court of the county in which the defendant, if a public officer or body, exercises functions, or if a private person or corporation, in which such person resides or may be found, or such private corporation might be sued in an action, shall have exclusive jurisdiction of mandamus proceedings, including proceedings under ORS 215.429 and 227.179.
-
-(2) The regular division of the Oregon Tax Court shall have jurisdiction in mandamus proceedings in all cases within its jurisdiction as described in ORS 305.410, and the Supreme Court may take original jurisdiction in mandamus proceedings as provided in section 2 of amended Article VII of the Oregon Constitution. [Amended by 1965 c.6 §10; 1999 c.340 §6; 1999 c.533 §1; 2024 c.52 §30] 
+(2) The regular division of the Oregon Tax Court shall have jurisdiction in mandamus proceedings in all cases within its jurisdiction as described in ORS 305.410, and the Supreme Court may take original jurisdiction in mandamus proceedings as provided in section 2 of amended Article VII of the Oregon Constitution. [Amended by 1965 c.6 §10; 1999 c.340 §6; 1999 c.533 §1; 2024 c.52 §30]
 
 ## Provenance & change history
 

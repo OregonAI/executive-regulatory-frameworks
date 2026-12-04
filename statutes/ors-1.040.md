@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 1.040 — Sittings of court to be public; when may be private. Chapter 1 (Co
 
 ## Full text
 
-1.040 Sittings of court to be public; when may be private. The sittings of every court of justice are public, except that upon the agreement of the parties to a civil action, suit or proceeding, filed with the clerk or entered in the appropriate record, the court may direct the trial, or any other proceeding therein, to be private; upon such order being made, all persons shall be excluded, except the officers of the court, the parties, their witnesses and counsel. [Amended by 1985 c.540 §18] 
+1.040 Sittings of court to be public; when may be private. The sittings of every court of justice are public, except that upon the agreement of the parties to a civil action, suit or proceeding, filed with the clerk or entered in the appropriate record, the court may direct the trial, or any other proceeding therein, to be private; upon such order being made, all persons shall be excluded, except the officers of the court, the parties, their witnesses and counsel. [Amended by 1985 c.540 §18]
 
 ## Provenance & change history
 

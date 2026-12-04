@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 94.839 — Notice of cancellation right. Chapter 94 (Real Property Developme
 
 ## Full text
 
-94.839 Notice of cancellation right.
+94.839 Notice of cancellation right. (1) The first written agreement for the sale of a timeshare to a purchaser signed by the purchaser shall contain, either upon the first page of the agreement or on a separate sheet attached to the first page, the following notice in at least 8-point type: ______________________________________________________________________________ NOTICE TO PURCHASER
 
-(1) The first written agreement for the sale of a timeshare to a purchaser signed by the purchaser shall contain, either upon the first page of the agreement or on a separate sheet attached to the first page, the following notice in at least 8-point type: ______________________________________________________________________________ NOTICE TO PURCHASER BY SIGNING THIS AGREEMENT YOU ARE INCURRING A CONTRACTUAL OBLIGATION TO PURCHASE A TIMESHARE. HOWEVER, YOU HAVE FIVE CALENDAR DAYS AFTER SIGNING THIS AGREEMENT TO CANCEL THE AGREEMENT BY WRITTEN NOTICE TO THE DEVELOPER OR THE DEVELOPER’S AGENT AT THE FOLLOWING ADDRESS: ______________________________________________________________________________ ______________________________________________________________________________ ______________________________________________________________________________ ______________________________________________________________________________ ______________________________________________________________________________ BEFORE EXECUTING THIS AGREEMENT, OR BEFORE THE FIVE-DAY CANCELLATION PERIOD ENDS, YOU SHOULD CAREFULLY EXAMINE THE PUBLIC REPORT ON THE TIMESHARE PLAN AND ANY ACCOMPANYING INFORMATION DELIVERED BY THE DEVELOPER. ______________________________________________________________________________
+BY SIGNING THIS AGREEMENT YOU ARE INCURRING A CONTRACTUAL OBLIGATION TO PURCHASE A TIMESHARE. HOWEVER, YOU HAVE FIVE CALENDAR DAYS AFTER SIGNING THIS AGREEMENT TO CANCEL THE AGREEMENT BY WRITTEN NOTICE TO THE DEVELOPER OR THE DEVELOPER’S AGENT AT THE FOLLOWING ADDRESS: ______________________________________________________________________________ ______________________________________________________________________________ ______________________________________________________________________________ ______________________________________________________________________________ ______________________________________________________________________________
 
-(2) A copy of the notice set forth in subsection
+BEFORE EXECUTING THIS AGREEMENT, OR BEFORE THE FIVE-DAY CANCELLATION PERIOD ENDS, YOU SHOULD CAREFULLY EXAMINE THE PUBLIC REPORT ON THE TIMESHARE PLAN AND ANY ACCOMPANYING INFORMATION DELIVERED BY THE DEVELOPER. ______________________________________________________________________________
 
-(1) of this section shall be given to each purchaser under an agreement described in subsection
-
-(1) of this section at the time or immediately after the purchaser signs the agreement. [1983 c.530 §27] 
+(2) A copy of the notice set forth in subsection (1) of this section shall be given to each purchaser under an agreement described in subsection (1) of this section at the time or immediately after the purchaser signs the agreement. [1983 c.530 §27]
 
 ## Provenance & change history
 

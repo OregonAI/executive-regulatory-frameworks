@@ -23,7 +23,7 @@ enacted: 1971
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.740 — Right of gambling loser to recover double losses. Chapter 30 (Act
 
 ## Full text
 
-30.740 Right of gambling loser to recover double losses. All persons losing money or anything of value at or on any unlawful game described in ORS 167.117, 167.122 and 167.127 shall have a cause of action to recover from the dealer winning the same, or proprietor for whose benefit such game was played or dealt, or such money or thing of value won, twice the amount of the money or double the value of the thing so lost. [Amended by 1971 c.743 §308; 1977 c.850 §4] 
+30.740 Right of gambling loser to recover double losses. All persons losing money or anything of value at or on any unlawful game described in ORS 167.117, 167.122 and 167.127 shall have a cause of action to recover from the dealer winning the same, or proprietor for whose benefit such game was played or dealt, or such money or thing of value won, twice the amount of the money or double the value of the thing so lost. [Amended by 1971 c.743 §308; 1977 c.850 §4]
 
 ## Provenance & change history
 

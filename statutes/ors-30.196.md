@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 30.196 — Amount recoverable; attorney fees. Chapter 30 (Actions and Suits 
 
 ## Full text
 
-30.196 Amount recoverable; attorney fees.
+30.196 Amount recoverable; attorney fees. (1) In addition to any other penalty provided by law, a cable operator who prevails on a claim under ORS 30.195 may recover the amount of $3,000.
 
-(1) In addition to any other penalty provided by law, a cable operator who prevails on a claim under ORS 30.195 may recover the amount of $3,000. (2)(a) A court may increase an award under subsection
+(2)(a) A court may increase an award under subsection (1) of this section to an amount not to exceed $50,000 if the court determines that the violation was committed for purposes of commercial advantage.
 
-(1) of this section to an amount not to exceed $50,000 if the court determines that the violation was committed for purposes of commercial advantage. (b) As used in this subsection, “commercial advantage” does not include any monetary gain realized by a person’s private use of unauthorized cable services.
+(b) As used in this subsection, “commercial advantage” does not include any monetary gain realized by a person’s private use of unauthorized cable services.
 
 (3) The prevailing party in an action brought under ORS 30.195 shall be awarded reasonable court costs and attorney fees and all costs including but not limited to the cost of investigation, disconnection or reconnection, service calls, labor, equipment and expert testimony. [1999 c.705 §4]
 

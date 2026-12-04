@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,29 @@ ORS 77.4030 — Obligation of bailee to deliver; excuse. Chapter 77 (Warehouse R
 
 ## Full text
 
-77.4030 Obligation of bailee to deliver; excuse.
+77.4030 Obligation of bailee to deliver; excuse. (1) A bailee shall deliver the goods to a person entitled under a document of title if the person complies with subsections (2) and (3) of this section unless and to the extent that the bailee establishes any of the following:
 
-(1) A bailee shall deliver the goods to a person entitled under a document of title if the person complies with subsections
+(a) Delivery of the goods to a person whose receipt was rightful as against the claimant;
 
-(2) and
+(b) Damage to or delay, loss or destruction of the goods for which the bailee is not liable;
 
-(3) of this section unless and to the extent that the bailee establishes any of the following: (a) Delivery of the goods to a person whose receipt was rightful as against the claimant; (b) Damage to or delay, loss or destruction of the goods for which the bailee is not liable; (c) Previous sale or other disposition of the goods in lawful enforcement of a lien or on a warehouse’s lawful termination of storage; (d) The exercise by a seller of its right to stop delivery pursuant to ORS 72.7050 or by a lessor of its right to stop delivery pursuant to ORS 72A.5260; (e) A diversion, reconsignment or other disposition pursuant to ORS 77.3030; (f) Release, satisfaction or any other personal defense against the claimant; or (g) Any other lawful excuse.
+(c) Previous sale or other disposition of the goods in lawful enforcement of a lien or on a warehouse’s lawful termination of storage;
+
+(d) The exercise by a seller of its right to stop delivery pursuant to ORS 72.7050 or by a lessor of its right to stop delivery pursuant to ORS 72A.5260;
+
+(e) A diversion, reconsignment or other disposition pursuant to ORS 77.3030;
+
+(f) Release, satisfaction or any other personal defense against the claimant; or
+
+(g) Any other lawful excuse.
 
 (2) A person claiming goods covered by a document of title shall satisfy the bailee’s lien if the bailee so requests or if the bailee is prohibited by law from delivering the goods until the charges are paid.
 
-(3) Unless a person claiming the goods is a person against which the document of title does not confer a right under ORS 77.5030 (1): (a) The person claiming under the document shall surrender possession or control of any outstanding negotiable document covering the goods for cancellation or indication of partial deliveries; and (b) The bailee shall cancel the document or conspicuously indicate in the document the partial delivery or the bailee is liable to any person to which the document is duly negotiated. [1961 c.726 §77.4030; 2009 c.181 §75] 
+(3) Unless a person claiming the goods is a person against which the document of title does not confer a right under ORS 77.5030 (1):
+
+(a) The person claiming under the document shall surrender possession or control of any outstanding negotiable document covering the goods for cancellation or indication of partial deliveries; and
+
+(b) The bailee shall cancel the document or conspicuously indicate in the document the partial delivery or the bailee is liable to any person to which the document is duly negotiated. [1961 c.726 §77.4030; 2009 c.181 §75]
 
 ## Provenance & change history
 

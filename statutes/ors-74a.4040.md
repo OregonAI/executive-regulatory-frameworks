@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,11 @@ ORS 74A.4040 — Obligation of beneficiary’s bank to pay and give notice to be
 
 ## Full text
 
-74A.4040 Obligation of beneficiary’s bank to pay and give notice to beneficiary.
-
-(1) Subject to ORS 74A.2110
-
-(5) and 74A.4050
-
-(4) and (5), if a beneficiary’s bank accepts a payment order, the bank is obliged to pay the amount of the order to the beneficiary of the order. Payment is due on the payment date of the order, but if acceptance occurs on the payment date after the close of the funds-transfer business day of the bank, payment is due on the next funds-transfer business day. If the bank refuses to pay after demand by the beneficiary and receipt of notice of particular circumstances that will give rise to consequential damages as a result of nonpayment, the beneficiary may recover damages resulting from the refusal to pay to the extent the bank had notice of the damages, unless the bank proves that it did not pay because of a reasonable doubt concerning the right of the beneficiary to payment.
+74A.4040 Obligation of beneficiary’s bank to pay and give notice to beneficiary. (1) Subject to ORS 74A.2110 (5) and 74A.4050 (4) and (5), if a beneficiary’s bank accepts a payment order, the bank is obliged to pay the amount of the order to the beneficiary of the order. Payment is due on the payment date of the order, but if acceptance occurs on the payment date after the close of the funds-transfer business day of the bank, payment is due on the next funds-transfer business day. If the bank refuses to pay after demand by the beneficiary and receipt of notice of particular circumstances that will give rise to consequential damages as a result of nonpayment, the beneficiary may recover damages resulting from the refusal to pay to the extent the bank had notice of the damages, unless the bank proves that it did not pay because of a reasonable doubt concerning the right of the beneficiary to payment.
 
 (2) If a payment order accepted by the beneficiary’s bank instructs payment to an account of the beneficiary, the bank is obliged to notify the beneficiary of receipt of the order before midnight of the next funds-transfer business day following the payment date. If the payment order does not instruct payment to an account of the beneficiary, the bank is required to notify the beneficiary only if notice is required by the order. Notice may be given by first class mail or any other means reasonable in the circumstances. If the bank fails to give the required notice, the bank is obliged to pay interest to the beneficiary on the amount of the payment order from the day notice should have been given until the day the beneficiary learned of receipt of the payment order by the bank. No other damages are recoverable. The court may award reasonable attorney fees to the prevailing party in an action to recover interest owing by reason of the provisions of this subsection.
 
-(3) The right of a beneficiary to receive payment and damages as stated in subsection
-
-(1) of this section may not be varied by agreement or a funds-transfer system rule. The right of a beneficiary to be notified as stated in subsection
-
-(2) of this section may be varied by agreement of the beneficiary or by a funds-transfer system rule if the beneficiary is notified of the rule before initiation of the funds transfer. [1991 c.442 §29; 1995 c.618 §45] 
+(3) The right of a beneficiary to receive payment and damages as stated in subsection (1) of this section may not be varied by agreement or a funds-transfer system rule. The right of a beneficiary to be notified as stated in subsection (2) of this section may be varied by agreement of the beneficiary or by a funds-transfer system rule if the beneficiary is notified of the rule before initiation of the funds transfer. [1991 c.442 §29; 1995 c.618 §45]
 
 ## Provenance & change history
 

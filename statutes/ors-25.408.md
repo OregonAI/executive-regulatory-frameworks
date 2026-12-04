@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 25.408 — Withholding is continuing obligation. Chapter 25 (Child Support S
 
 ## Full text
 
-25.408 Withholding is continuing obligation. The withholding required by the order is a continuing obligation. The notice and the withholding required by the order remain in effect and are binding upon the withholder until further notice from the court or the entity issuing the notice. [Formerly 25.359] 
+25.408 Withholding is continuing obligation. The withholding required by the order is a continuing obligation. The notice and the withholding required by the order remain in effect and are binding upon the withholder until further notice from the court or the entity issuing the notice. [Formerly 25.359]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 15.455 — Agreements on applicable foreign law. Chapter 15 (Choice of Laws)
 
 ## Full text
 
-15.455 Agreements on applicable foreign law. Notwithstanding ORS 15.440, 15.445 and 15.450, but subject to ORS 15.300 to 15.380, an agreement providing that an issue or issues falling within the scope of ORS 15.400 to 15.460 will be governed by the law of a state other than Oregon is enforceable in Oregon if the agreement was entered into after the parties had knowledge of the events giving rise to the dispute. [Formerly 31.885] 
+15.455 Agreements on applicable foreign law. Notwithstanding ORS 15.440, 15.445 and 15.450, but subject to ORS 15.300 to 15.380, an agreement providing that an issue or issues falling within the scope of ORS 15.400 to 15.460 will be governed by the law of a state other than Oregon is enforceable in Oregon if the agreement was entered into after the parties had knowledge of the events giving rise to the dispute. [Formerly 31.885]
 
 ## Provenance & change history
 

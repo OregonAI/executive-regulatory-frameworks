@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 93.940 — Effect of seller’s foreclosure or other action on interest, lie
 
 ## Full text
 
-93.940 Effect of seller’s foreclosure or other action on interest, lien or claim. The recorded interest, lien or claim of a person with respect to the real property, by virtue of an assignment, conveyance, contract, mortgage, trust deed or other lien or claim from or through a purchaser whose interest arises under a contract for conveyance of real property, shall be not affected by the seller’s foreclosure or other action on the contract unless such person is made a party to the action brought by the seller to enforce or foreclose the contract. In such action, such person shall be entitled to the same rights and opportunities to cure the purchaser’s default or satisfy the purchaser’s obligations as are granted the purchaser. [1985 c.718 §8; 1987 c.225 §4] 
+93.940 Effect of seller’s foreclosure or other action on interest, lien or claim. The recorded interest, lien or claim of a person with respect to the real property, by virtue of an assignment, conveyance, contract, mortgage, trust deed or other lien or claim from or through a purchaser whose interest arises under a contract for conveyance of real property, shall be not affected by the seller’s foreclosure or other action on the contract unless such person is made a party to the action brought by the seller to enforce or foreclose the contract. In such action, such person shall be entitled to the same rights and opportunities to cure the purchaser’s default or satisfy the purchaser’s obligations as are granted the purchaser. [1985 c.718 §8; 1987 c.225 §4]
 
 ## Provenance & change history
 

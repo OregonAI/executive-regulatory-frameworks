@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 65.704 — Consequences of transacting business without authority. Chapter 6
 
 ## Full text
 
-65.704 Consequences of transacting business without authority.
-
-(1) A foreign corporation transacting business in this state without authorization from the Secretary of State may not maintain a proceeding in any court in this state until it obtains authorization from the Secretary of State to transact business in this state.
+65.704 Consequences of transacting business without authority. (1) A foreign corporation transacting business in this state without authorization from the Secretary of State may not maintain a proceeding in any court in this state until it obtains authorization from the Secretary of State to transact business in this state.
 
 (2) The successor to or assignee of a foreign corporation that transacted business in this state without authority to do so may not maintain a proceeding on its cause of action in any court in this state until the foreign corporation or its successor obtains authorization from the Secretary of State to transact business in this state.
 
@@ -58,11 +56,7 @@ ORS 65.704 — Consequences of transacting business without authority. Chapter 6
 
 (4) A foreign corporation that transacts business in this state without authority shall be liable to this state for the years or parts thereof during which it transacted business in this state without authority in an amount equal to all fees that would have been imposed by this chapter upon such corporation had it duly applied for and received authority to transact business in this state as required by this chapter and thereafter filed all reports required by this chapter.
 
-(5) Notwithstanding subsections
-
-(1) and
-
-(2) of this section, the failure of a foreign corporation to obtain authority to transact business in this state does not impair the validity of its corporate acts or prevent it from defending any proceeding in this state. [1989 c.1010 §148] 
+(5) Notwithstanding subsections (1) and (2) of this section, the failure of a foreign corporation to obtain authority to transact business in this state does not impair the validity of its corporate acts or prevent it from defending any proceeding in this state. [1989 c.1010 §148]
 
 ## Provenance & change history
 

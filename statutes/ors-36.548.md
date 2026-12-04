@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 36.548 — Costs of conciliation proceedings. Chapter 36 (Mediation and Arbi
 
 (4) The cost of any expert advice requested by the conciliator or conciliators with the consent of the parties.
 
-(5) The cost of any court. [1991 c.405 §51] 
+(5) The cost of any court. [1991 c.405 §51]
 
 ## Provenance & change history
 

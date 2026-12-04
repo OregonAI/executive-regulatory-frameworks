@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 28.030 — Construction of contract before or after breach. Chapter 28 (Decl
 
 ## Full text
 
-28.030 Construction of contract before or after breach. A contract may be construed either before or after there has been a breach thereof. 
+28.030 Construction of contract before or after breach. A contract may be construed either before or after there has been a breach thereof.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1974
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 92.475 — False or misleading advertising prohibited; liability. Chapter 92
 
 ## Full text
 
-92.475 False or misleading advertising prohibited; liability. It shall be unlawful for any owner, subdivider, developer, series partitioner, agent or employee of such persons or other person, who with intent, directly or indirectly, to sell or lease subdivided or series partitioned lands or lots, parcels or interests therein, to authorize, use, direct or aid in the publication, distribution or circularization of any advertisement, radio broadcast or telecast concerning subdivided or series partitioned lands, which contains any statement, pictorial representation or sketch which is false or misleading. Nothing in this section shall be construed to hold the publisher or employee of any newspaper, any job printer, broadcaster or telecaster liable for any publication referred to in ORS 92.305 to 92.495 unless the publisher, employee, printer, broadcaster or telecaster has actual knowledge of the falsity thereof or has an interest in the subdivided or series partitioned lands advertised or the sale thereof. [1974 c.1 §17; 1975 c.643 §12; 1983 c.570 §26] 
+92.475 False or misleading advertising prohibited; liability. It shall be unlawful for any owner, subdivider, developer, series partitioner, agent or employee of such persons or other person, who with intent, directly or indirectly, to sell or lease subdivided or series partitioned lands or lots, parcels or interests therein, to authorize, use, direct or aid in the publication, distribution or circularization of any advertisement, radio broadcast or telecast concerning subdivided or series partitioned lands, which contains any statement, pictorial representation or sketch which is false or misleading. Nothing in this section shall be construed to hold the publisher or employee of any newspaper, any job printer, broadcaster or telecaster liable for any publication referred to in ORS 92.305 to 92.495 unless the publisher, employee, printer, broadcaster or telecaster has actual knowledge of the falsity thereof or has an interest in the subdivided or series partitioned lands advertised or the sale thereof. [1974 c.1 §17; 1975 c.643 §12; 1983 c.570 §26]
 
 ## Provenance & change history
 

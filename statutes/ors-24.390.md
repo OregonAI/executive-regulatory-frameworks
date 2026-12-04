@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 24.390 — Uniformity of interpretation. Chapter 24 (Enforcement and Recogni
 
 ## Full text
 
-24.390 Uniformity of interpretation. In applying and construing ORS 24.350 to 24.400, consideration must be given to the need to promote uniformity of the law with respect to its subject matter among states that enact it. [2009 c.48 §9] 
+24.390 Uniformity of interpretation. In applying and construing ORS 24.350 to 24.400, consideration must be given to the need to promote uniformity of the law with respect to its subject matter among states that enact it. [2009 c.48 §9]
 
 ## Provenance & change history
 

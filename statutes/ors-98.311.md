@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 98.311 — Service charge on unclaimed property. Chapter 98 (Lost, Unclaimed
 
 (2) The service charge or fee is imposed uniformly on all accounts; and
 
-(3) Three months’ written notice is given by first class mail to the last-known address of all owners before the charge or fee is levied. [1993 c.694 §45; 2007 c.539 §2] 
+(3) Three months’ written notice is given by first class mail to the last-known address of all owners before the charge or fee is levied. [1993 c.694 §45; 2007 c.539 §2]
 
 ## Provenance & change history
 

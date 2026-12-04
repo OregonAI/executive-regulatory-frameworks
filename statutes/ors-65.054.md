@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 65.054 — Liability for preincorporation transactions. Chapter 65 (Nonprofi
 
 ## Full text
 
-65.054 Liability for preincorporation transactions. All persons purporting to act as or on behalf of a corporation organized or subject to the authority of this chapter, knowing there was no incorporation under this chapter at the relevant time, may be held to be jointly and severally liable for all liabilities created while so acting if, under the circumstances, it is equitable to do so. [1989 c.1010 §23] 
+65.054 Liability for preincorporation transactions. All persons purporting to act as or on behalf of a corporation organized or subject to the authority of this chapter, knowing there was no incorporation under this chapter at the relevant time, may be held to be jointly and severally liable for all liabilities created while so acting if, under the circumstances, it is equitable to do so. [1989 c.1010 §23]
 
 ## Provenance & change history
 

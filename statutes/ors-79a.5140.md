@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,17 @@ ORS 79A.5140 — UCC 9-514. Assignment of powers of secured party of record. Cha
 
 ## Full text
 
-79A.5140 UCC 9-514. Assignment of powers of secured party of record.
+79A.5140 UCC 9-514. Assignment of powers of secured party of record. (1) Except as otherwise provided in subsection (3) of this section, an initial financing statement may reflect an assignment of all of the secured party’s power to authorize an amendment to the financing statement by providing the name and mailing address of the assignee as the name and address of the secured party.
 
-(1) Except as otherwise provided in subsection
+(2) Except as otherwise provided in subsection (3) of this section, a secured party of record may assign of record all or part of its power to authorize an amendment to a financing statement by filing in the filing office an amendment of the financing statement which:
 
-(3) of this section, an initial financing statement may reflect an assignment of all of the secured party’s power to authorize an amendment to the financing statement by providing the name and mailing address of the assignee as the name and address of the secured party.
+(a) Identifies, by its file number, the initial financing statement to which it relates;
 
-(2) Except as otherwise provided in subsection
+(b) Provides the name of the assignor; and
 
-(3) of this section, a secured party of record may assign of record all or part of its power to authorize an amendment to a financing statement by filing in the filing office an amendment of the financing statement which: (a) Identifies, by its file number, the initial financing statement to which it relates; (b) Provides the name of the assignor; and (c) Provides the name and mailing address of the assignee.
+(c) Provides the name and mailing address of the assignee.
 
-(3) An assignment of record of a security interest in a fixture covered by a record of a mortgage which is effective as a financing statement filed as a fixture filing under ORS 79A.5020
-
-(3) may be made only by an assignment of record of the mortgage in the manner provided by law of this state other than the Uniform Commercial Code. [Formerly 79.0514] 
+(3) An assignment of record of a security interest in a fixture covered by a record of a mortgage which is effective as a financing statement filed as a fixture filing under ORS 79A.5020 (3) may be made only by an assignment of record of the mortgage in the manner provided by law of this state other than the Uniform Commercial Code. [Formerly 79.0514]
 
 ## Provenance & change history
 

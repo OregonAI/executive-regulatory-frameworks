@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 70.225 — Form of contribution. Chapter 70 (Limited Partnerships), 2025 Edi
 
 ## Full text
 
-70.225 Form of contribution. The contribution of a partner may be in cash, property or services rendered, or a promissory note or other obligation to contribute cash or property or to perform services. [1985 c.677 §28] 
+70.225 Form of contribution. The contribution of a partner may be in cash, property or services rendered, or a promissory note or other obligation to contribute cash or property or to perform services. [1985 c.677 §28]
 
 ## Provenance & change history
 

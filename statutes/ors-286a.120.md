@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,21 @@ ORS 286A.120 — Credit enhancement devices. Chapter 286A (Chapter 286A), 2025 E
 
 ## Full text
 
-286A.120 Credit enhancement devices.
+286A.120 Credit enhancement devices. (1) In addition to authority conferred by law other than this section, a related agency, with the approval of the State Treasurer, or the State Treasurer may:
 
-(1) In addition to authority conferred by law other than this section, a related agency, with the approval of the State Treasurer, or the State Treasurer may: (a) Enter into a credit enhancement device agreement in order to provide liquidity or security for bonds or for an agreement for exchange of interest rates. The credit enhancement device may be secured only by moneys that the State of Oregon may legally commit to secure payment of the bonds that are secured by the credit enhancement device or related to the agreement for exchange of interest rates. (b) Obtain a credit enhancement device providing additional security for: (A) The payment of all or a portion of amounts owing under bonds; (B) The purpose of funding, in lieu of cash, all or a portion of a debt service reserve established with respect to bonds; or (C) The payment of amounts owing under an agreement for exchange of interest rates.
+(a) Enter into a credit enhancement device agreement in order to provide liquidity or security for bonds or for an agreement for exchange of interest rates. The credit enhancement device may be secured only by moneys that the State of Oregon may legally commit to secure payment of the bonds that are secured by the credit enhancement device or related to the agreement for exchange of interest rates.
+
+(b) Obtain a credit enhancement device providing additional security for:
+
+(A) The payment of all or a portion of amounts owing under bonds;
+
+(B) The purpose of funding, in lieu of cash, all or a portion of a debt service reserve established with respect to bonds; or
+
+(C) The payment of amounts owing under an agreement for exchange of interest rates.
 
 (2) The related agency, with the approval of the State Treasurer, or the State Treasurer may pledge as security for the obligations of the State of Oregon arising under or with respect to a credit enhancement device all or a portion of revenues pledged to the payment of the bonds related to the credit enhancement device.
 
-(3) The State Treasurer may issue a bond to the provider of a credit enhancement device to secure the obligations of the State of Oregon to pay amounts due to the provider. [2007 c.783 §8] 
+(3) The State Treasurer may issue a bond to the provider of a credit enhancement device to secure the obligations of the State of Oregon to pay amounts due to the provider. [2007 c.783 §8]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 25.792 — Confidentiality. Chapter 25 (Child Support Services), 2025 Editio
 
 ## Full text
 
-25.792 Confidentiality. Information received under ORS 25.790 is confidential and exempt from public disclosure, except that the Division of Child Support of the Department of Justice shall provide information to other public agencies, upon request, as required by law. [1993 c.753 §2; 1999 c.80 §19] 
+25.792 Confidentiality. Information received under ORS 25.790 is confidential and exempt from public disclosure, except that the Division of Child Support of the Department of Justice shall provide information to other public agencies, upon request, as required by law. [1993 c.753 §2; 1999 c.80 §19]
 
 ## Provenance & change history
 

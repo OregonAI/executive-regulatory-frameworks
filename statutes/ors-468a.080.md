@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 468A.080 — Air and water pollution control permit for geothermal well dril
 
 ## Full text
 
-468A.080 Air and water pollution control permit for geothermal well drilling and operation; enforcement authority of director.
+468A.080 Air and water pollution control permit for geothermal well drilling and operation; enforcement authority of director. (1) Upon issuance of a permit pursuant to ORS 522.115, the Director of the Department of Environmental Quality shall accept applications for such appropriate permits under air and water pollution control laws as are necessary for the drilling of a geothermal well for which the permit has been issued and shall, within 30 days, act upon such application.
 
-(1) Upon issuance of a permit pursuant to ORS 522.115, the Director of the Department of Environmental Quality shall accept applications for such appropriate permits under air and water pollution control laws as are necessary for the drilling of a geothermal well for which the permit has been issued and shall, within 30 days, act upon such application.
-
-(2) The director shall continue to exercise enforcement authority over a permit issued pursuant to this section; and shall have primary responsibility in carrying out the policy set forth in ORS 468A.010, 468B.015 and rules adopted pursuant to ORS 468B.030, for air and water pollution control at geothermal wells which have been unlawfully abandoned, unlawfully suspended, or completed. [Formerly 468.350] 
+(2) The director shall continue to exercise enforcement authority over a permit issued pursuant to this section; and shall have primary responsibility in carrying out the policy set forth in ORS 468A.010, 468B.015 and rules adopted pursuant to ORS 468B.030, for air and water pollution control at geothermal wells which have been unlawfully abandoned, unlawfully suspended, or completed. [Formerly 468.350]
 
 ## Provenance & change history
 

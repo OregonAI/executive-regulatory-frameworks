@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419C.065 — Transportation of youth whose case is transferred. Chapter 419C
 
 ## Full text
 
-419C.065 Transportation of youth whose case is transferred. If the youth who is the subject of the proceeding is, at the time of the transfer or temporary transfer provided for in ORS 419C.053, 419C.056 or 419C.059, in detention or shelter care or for other reason needs transportation to the other county, the county in which the youth resides shall make such order or provision for the transportation and safekeeping of the youth as is appropriate in the circumstances, including an order directing any peace officer of the county in which the youth resides to transfer the youth in the manner directed. [1993 c.33 §157] 
+419C.065 Transportation of youth whose case is transferred. If the youth who is the subject of the proceeding is, at the time of the transfer or temporary transfer provided for in ORS 419C.053, 419C.056 or 419C.059, in detention or shelter care or for other reason needs transportation to the other county, the county in which the youth resides shall make such order or provision for the transportation and safekeeping of the youth as is appropriate in the circumstances, including an order directing any peace officer of the county in which the youth resides to transfer the youth in the manner directed. [1993 c.33 §157]
 
 ## Provenance & change history
 

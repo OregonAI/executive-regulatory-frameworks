@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,13 +52,25 @@ ORS 475C.738 — Definitions for ORS 475C.738 to 475C.758. Chapter 475C (Chapter
 
 (1) “Deliver” has the meaning given that term in ORS 475.005.
 
-(2) “Financial institution” means: (a) A financial institution as defined in ORS 706.008. (b) A trust company as defined in ORS 706.008. (c) A money transmission business licensed under ORS 717.200 to 717.320, 717.900 and 717.905. (d) An affiliate of an entity described in paragraph (a), (b) or (c) of this subsection. (e) An employee or agent of an entity described in paragraph (a), (b) or (c) of this subsection.
+(2) “Financial institution” means:
+
+(a) A financial institution as defined in ORS 706.008.
+
+(b) A trust company as defined in ORS 706.008.
+
+(c) A money transmission business licensed under ORS 717.200 to 717.320, 717.900 and 717.905.
+
+(d) An affiliate of an entity described in paragraph (a), (b) or (c) of this subsection.
+
+(e) An employee or agent of an entity described in paragraph (a), (b) or (c) of this subsection.
 
 (3) “Manufacture” has the meaning given that term in ORS 475.005.
 
 (4) “Marijuana” has the meaning given that term in ORS 475.005.
 
-(5) “Marijuana-derived product” means cannabinoid products, cannabinoid concentrates and cannabinoid extracts, all as defined in ORS 475C.009. [Formerly 475B.763] Note: Amendments to 475.005 by section 22, chapter 21, Oregon Laws 2017, deleted the definition of marijuana. The text of 475C.738 was not amended by enactment of the Legislative Assembly to reflect the deletion. Editorial adjustment of 475C.738 for the deletion of the definition of marijuana has not been made. 
+(5) “Marijuana-derived product” means cannabinoid products, cannabinoid concentrates and cannabinoid extracts, all as defined in ORS 475C.009. [Formerly 475B.763]
+
+Note: Amendments to 475.005 by section 22, chapter 21, Oregon Laws 2017, deleted the definition of marijuana. The text of 475C.738 was not amended by enactment of the Legislative Assembly to reflect the deletion. Editorial adjustment of 475C.738 for the deletion of the definition of marijuana has not been made.
 
 ## Provenance & change history
 

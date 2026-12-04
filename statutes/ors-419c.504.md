@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419C.504 — Duration of probation. Chapter 419C (Chapter 419C), 2025 Editio
 
 ## Full text
 
-419C.504 Duration of probation. In any case under ORS 419C.005 the court, notwithstanding ORS 419C.501, may place the adjudicated youth on probation to the court for a period not to exceed five years. However, the period of probation shall not extend beyond the date on which the adjudicated youth becomes 23 years of age. [1993 c.33 §247; 1995 c.422 §86; 2021 c.489 §90] 
+419C.504 Duration of probation. In any case under ORS 419C.005 the court, notwithstanding ORS 419C.501, may place the adjudicated youth on probation to the court for a period not to exceed five years. However, the period of probation shall not extend beyond the date on which the adjudicated youth becomes 23 years of age. [1993 c.33 §247; 1995 c.422 §86; 2021 c.489 §90]
 
 ## Provenance & change history
 

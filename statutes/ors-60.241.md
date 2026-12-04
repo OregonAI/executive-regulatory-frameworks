@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,15 @@ ORS 60.241 — Quorum and voting requirements for voting groups. Chapter 60 (Pri
 
 ## Full text
 
-60.241 Quorum and voting requirements for voting groups.
-
-(1) Shares entitled to vote as a separate voting group may take action on a matter at a meeting only if a quorum of those shares exists with respect to that matter. Unless the articles of incorporation or this chapter provide for a lesser or greater number in accordance with ORS 60.247, a majority of the votes entitled to be cast on the matter by the voting group constitutes a quorum of that voting group for action on that matter.
+60.241 Quorum and voting requirements for voting groups. (1) Shares entitled to vote as a separate voting group may take action on a matter at a meeting only if a quorum of those shares exists with respect to that matter. Unless the articles of incorporation or this chapter provide for a lesser or greater number in accordance with ORS 60.247, a majority of the votes entitled to be cast on the matter by the voting group constitutes a quorum of that voting group for action on that matter.
 
 (2) Once a share is represented for any purpose at a meeting, it is deemed present for quorum purposes for the remainder of the meeting and for any adjournment of that meeting unless a new record date is or must be set for that adjourned meeting.
 
 (3) If a quorum exists, action on a matter, other than the election of directors, by a voting group is approved if the votes cast within the voting group favoring the action exceed the votes cast opposing the action, unless the articles of incorporation or this chapter require a greater number of affirmative votes.
 
-(4) An amendment of articles of incorporation adding, changing or deleting a quorum or voting requirement for a voting group greater than specified in subsection
+(4) An amendment of articles of incorporation adding, changing or deleting a quorum or voting requirement for a voting group greater than specified in subsection (2) or (3) of this section is governed by ORS 60.247.
 
-(2) or
-
-(3) of this section is governed by ORS 60.247.
-
-(5) The election of directors is governed by ORS 60.251. [1987 c.52 §61] 
+(5) The election of directors is governed by ORS 60.251. [1987 c.52 §61]
 
 ## Provenance & change history
 

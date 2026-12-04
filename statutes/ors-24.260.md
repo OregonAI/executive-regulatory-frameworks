@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,13 @@ ORS 24.260 — Definitions for ORS 24.260 to 24.335. Chapter 24 (Enforcement and
 
 (2) “Bank-offered spot rate” means the spot rate of exchange at which a bank will sell foreign money at a spot rate.
 
-(3) “Conversion date” means the banking day next preceding the date on which money, in accordance with ORS 24.260 to 24.335, is: (a) Paid to a claimant in an action or distribution proceeding; (b) Paid to the official designated by law to enforce a judgment or award on behalf of a claimant; or (c) Used to recoup, setoff or counterclaim in different moneys in an action or distribution proceeding.
+(3) “Conversion date” means the banking day next preceding the date on which money, in accordance with ORS 24.260 to 24.335, is:
+
+(a) Paid to a claimant in an action or distribution proceeding;
+
+(b) Paid to the official designated by law to enforce a judgment or award on behalf of a claimant; or
+
+(c) Used to recoup, setoff or counterclaim in different moneys in an action or distribution proceeding.
 
 (4) “Distribution proceeding” means a judicial or nonjudicial proceeding for the distribution of a fund in which one or more foreign-money claims is asserted and includes an accounting, an assignment for the benefit of creditors, a foreclosure, the liquidation or rehabilitation of a corporation or other entity, and the distribution of an estate, trust or other fund.
 
@@ -72,7 +78,7 @@ ORS 24.260 — Definitions for ORS 24.260 to 24.335. Chapter 24 (Enforcement and
 
 (11) “Spot rate” means the rate of exchange at which foreign money is sold by a bank or other dealer in foreign exchange for immediate or next day availability or for settlement by immediate payment in cash or equivalent, by charge to an account, or by an agreed delayed settlement not exceeding two days.
 
-(12) “State” means a state of the United States, the District of Columbia, the Commonwealth of Puerto Rico or a territory or insular possession subject to the jurisdiction of the United States. [1991 c.202 §2; 2009 c.294 §1] 
+(12) “State” means a state of the United States, the District of Columbia, the Commonwealth of Puerto Rico or a territory or insular possession subject to the jurisdiction of the United States. [1991 c.202 §2; 2009 c.294 §1]
 
 ## Provenance & change history
 

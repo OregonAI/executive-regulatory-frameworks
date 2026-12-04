@@ -23,7 +23,7 @@ enacted: 1971
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 35.335 — Effect of condemner’s abandonment of action. Chapter 35 (Eminen
 
 ## Full text
 
-35.335 Effect of condemner’s abandonment of action.
-
-(1) If an action is abandoned by the condemner, the court shall enter judgment in favor of the defendant for costs and disbursements in the action and for reasonable attorney fees and reasonable expenses as determined by the court.
+35.335 Effect of condemner’s abandonment of action. (1) If an action is abandoned by the condemner, the court shall enter judgment in favor of the defendant for costs and disbursements in the action and for reasonable attorney fees and reasonable expenses as determined by the court.
 
 (2) Expenses mean costs of appraisals and fees for experts incurred in preparing and conducting the defense to the action.
 
-(3) An action is considered abandoned if, at any time after filing a complaint, the case is dismissed or terminated or the condemner files an election not to take the property. If an election is not filed within 60 days after the verdict, the condemner is considered to have elected to take the property. [1971 c.741 §17] 
+(3) An action is considered abandoned if, at any time after filing a complaint, the case is dismissed or terminated or the condemner files an election not to take the property. If an election is not filed within 60 days after the verdict, the condemner is considered to have elected to take the property. [1971 c.741 §17]
 
 ## Provenance & change history
 

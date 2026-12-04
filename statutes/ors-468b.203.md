@@ -3,7 +3,7 @@ schema_version: 1
 corpus: "executive-regulatory-frameworks"
 jurisdiction: "oregon"
 id: ors-468b.203
-title: "Applicability of"
+title: "Applicability of 468B.200 to 468B.230"
 doc_type: statute
 citation: "ORS 468B.203"
 authority_level: statute
@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -40,15 +40,15 @@ tags: ["ors", "chapter-468b"]
 > published copy of the Oregon Revised Statutes. Verify against the official source:
 > <https://www.oregonlegislature.gov/bills_laws/ors/ors468B.html> (retrieved 2026-07-20, 2025 Edition).
 
-# Applicability of (ORS 468B.203)
+# Applicability of 468B.200 to 468B.230 (ORS 468B.203)
 
 ## At a glance
 
-ORS 468B.203 — Applicability of. Chapter 468B (Chapter 468B), 2025 Edition.
+ORS 468B.203 — Applicability of 468B.200 to 468B.230. Chapter 468B (Chapter 468B), 2025 Edition.
 
 ## Full text
 
-468B.203 Applicability of 468B.200 to 468B.230. The provisions of ORS 468B.200 to 468B.230 apply to animal feeding operations regulated under 33 U.S.C. 1342 only to the extent that the operation of the provisions of ORS 468B.200 to 468B.230 is consistent with federal law, regulations or guidelines issued pursuant to the Federal Water Pollution Control Act, P.L. 92-500, as amended. [2001 c.248 §6] 
+468B.203 Applicability of 468B.200 to 468B.230. The provisions of ORS 468B.200 to 468B.230 apply to animal feeding operations regulated under 33 U.S.C. 1342 only to the extent that the operation of the provisions of ORS 468B.200 to 468B.230 is consistent with federal law, regulations or guidelines issued pursuant to the Federal Water Pollution Control Act, P.L. 92-500, as amended. [2001 c.248 §6]
 
 ## Provenance & change history
 

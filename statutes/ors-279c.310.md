@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 279C.310 — Limitation on contracting agency constructing public improvemen
 
 ## Full text
 
-279C.310 Limitation on contracting agency constructing public improvement. If a contracting agency fails to adopt and apply a cost accounting system that substantially complies with the model cost accounting guidelines developed by the Oregon Department of Administrative Services pursuant to section 3, chapter 869, Oregon Laws 1979, as determined by an accountant qualified to perform audits required by ORS 297.210 and 297.405 to 297.555 (Municipal Audit Law), the contracting agency may not construct a public improvement with the contracting agency’s own equipment or personnel if the cost exceeds $5,000. [2003 c.794 §99] 
+279C.310 Limitation on contracting agency constructing public improvement. If a contracting agency fails to adopt and apply a cost accounting system that substantially complies with the model cost accounting guidelines developed by the Oregon Department of Administrative Services pursuant to section 3, chapter 869, Oregon Laws 1979, as determined by an accountant qualified to perform audits required by ORS 297.210 and 297.405 to 297.555 (Municipal Audit Law), the contracting agency may not construct a public improvement with the contracting agency’s own equipment or personnel if the cost exceeds $5,000. [2003 c.794 §99]
 
 ## Provenance & change history
 

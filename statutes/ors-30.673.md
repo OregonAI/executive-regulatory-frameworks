@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,23 @@ ORS 30.673 — Limitations on liability of agri-tourism professional; exceptions
 
 ## Full text
 
-30.673 Limitations on liability of agri-tourism professional; exceptions.
+30.673 Limitations on liability of agri-tourism professional; exceptions. (1) Except as provided in subsections (2) and (3) of this section, an agri-tourism professional that posts the notices required under ORS 30.677 is not liable for an injury to or the death of a participant arising from the inherent risks of an agri-tourism activity.
 
-(1) Except as provided in subsections
+(2) Subsection (1) of this section does not limit the liability of an agri-tourism professional if the agri-tourism professional:
 
-(2) and
+(a) Commits an act or omission that constitutes negligence or willful or wanton disregard for the safety of the participant, and that act or omission is a cause of injury to the participant;
 
-(3) of this section, an agri-tourism professional that posts the notices required under ORS 30.677 is not liable for an injury to or the death of a participant arising from the inherent risks of an agri-tourism activity.
+(b) Intentionally injures the participant;
 
-(2) Subsection
+(c) Provides equipment to the participant and fails to make reasonable inspection of the equipment, and that failure is a cause of the injury to the participant;
 
-(1) of this section does not limit the liability of an agri-tourism professional if the agri-tourism professional: (a) Commits an act or omission that constitutes negligence or willful or wanton disregard for the safety of the participant, and that act or omission is a cause of injury to the participant; (b) Intentionally injures the participant; (c) Provides equipment to the participant and fails to make reasonable inspection of the equipment, and that failure is a cause of the injury to the participant; (d) Fails to make reasonable inspection of the property on which the agri-tourism activity occurs, and that failure is a cause of the injury to the participant; (e) Has actual knowledge or reasonably should have known of a dangerous condition on the land or in the facilities or equipment used in the activity, or of the dangerous propensity of a particular animal used in the activity, and does not make the danger known to the participant, and the danger causes injury, damage or death to the participant; or (f) Fails to obtain necessary authorization for the agri-tourism activity under ORS 215.213 or 215.283.
+(d) Fails to make reasonable inspection of the property on which the agri-tourism activity occurs, and that failure is a cause of the injury to the participant;
 
-(3) Subsection
+(e) Has actual knowledge or reasonably should have known of a dangerous condition on the land or in the facilities or equipment used in the activity, or of the dangerous propensity of a particular animal used in the activity, and does not make the danger known to the participant, and the danger causes injury, damage or death to the participant; or
 
-(1) of this section does not limit the liability of an agri-tourism professional under the product liability provisions of ORS 30.900 to 30.920. [2015 c.535 §2] 
+(f) Fails to obtain necessary authorization for the agri-tourism activity under ORS 215.213 or 215.283.
+
+(3) Subsection (1) of this section does not limit the liability of an agri-tourism professional under the product liability provisions of ORS 30.900 to 30.920. [2015 c.535 §2]
 
 ## Provenance & change history
 

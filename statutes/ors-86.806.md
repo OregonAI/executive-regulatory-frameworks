@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 86.806 — Requests for copies of notice of default or notice of sale. Chapt
 
 ## Full text
 
-86.806 Requests for copies of notice of default or notice of sale. At any time subsequent to the recordation of a trust deed and prior to a recording of notice of default under the deed, any person desiring a copy of any notice of default or any notice of sale under a trust deed as provided in ORS 86.764
-
-(1) may cause to be filed for record in the county clerk’s office of the county or counties in which any part or parcel of the real property is situated, a duly acknowledged request for a copy of any notice of sale or default where service is made upon the trustee. The request shall contain the name and address of the person requesting copies of the notice or notices and shall identify the trust deed by stating the names of the parties to the deed, the date of recordation of the deed and the book and page where the deed is recorded. The county clerk shall immediately make a cross-reference of the request to the trust deed, either on the margin of the page where the trust deed is recorded or in some other suitable place. No request, statement or notation placed on the record pursuant to this section shall affect title to the property or be deemed notice to any person that any person so recording the request has any right, title, interest in, lien or charge upon the property referred to in the trust deed. [Formerly 86.785] 
+86.806 Requests for copies of notice of default or notice of sale. At any time subsequent to the recordation of a trust deed and prior to a recording of notice of default under the deed, any person desiring a copy of any notice of default or any notice of sale under a trust deed as provided in ORS 86.764 (1) may cause to be filed for record in the county clerk’s office of the county or counties in which any part or parcel of the real property is situated, a duly acknowledged request for a copy of any notice of sale or default where service is made upon the trustee. The request shall contain the name and address of the person requesting copies of the notice or notices and shall identify the trust deed by stating the names of the parties to the deed, the date of recordation of the deed and the book and page where the deed is recorded. The county clerk shall immediately make a cross-reference of the request to the trust deed, either on the margin of the page where the trust deed is recorded or in some other suitable place. No request, statement or notation placed on the record pursuant to this section shall affect title to the property or be deemed notice to any person that any person so recording the request has any right, title, interest in, lien or charge upon the property referred to in the trust deed. [Formerly 86.785]
 
 ## Provenance & change history
 

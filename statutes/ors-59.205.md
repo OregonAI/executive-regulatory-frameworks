@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -97,13 +97,27 @@ ORS 59.205 — Grounds for denying, suspending, revoking or imposing condition o
 
 (10) Is the subject of an order of the director conditioning, restricting, denying, suspending or revoking a license as a broker-dealer, state investment adviser, investment adviser representative or salesperson.
 
-(11) Is the subject of an order of the director under: (a) ORS chapter 645 involving a violation of any provision of the Oregon Commodity Code or any rule or order of the director adopted or entered under ORS chapter 645; or (b) ORS 86A.095 to 86A.198 involving a violation of any provision of ORS 86A.095 to 86A.198 or any rule or order of the director adopted or entered under ORS 86A.095 to 86A.198.
+(11) Is the subject of an order of the director under:
 
-(12) Is the subject of any of the following orders that are currently effective and were issued within the last five years: (a) An order by the securities agency or administrator of another state or Canadian province or territory, or by the Securities and Exchange Commission, entered after notice and opportunity for hearing, denying, suspending or revoking the person’s registration or license as a broker-dealer, federal covered investment adviser, state investment adviser, investment adviser representative or salesperson, or the substantial equivalent of those terms as defined in the Oregon Securities Law; (b) A suspension or expulsion from membership in or association with a member of a self-regulatory organization registered under the Securities Exchange Act of 1934, as amended, the Commodity Exchange Act or the Investment Advisers Act of 1940, as amended; (c) A United States Postal Service fraud order; (d) A cease and desist order entered after notice and opportunity for hearing by the director, the securities agency or administrator of another state or a Canadian province or territory, the Securities and Exchange Commission or the Commodity Futures Trading Commission; or (e) An order by the Commodity Futures Trading Commission denying, suspending or revoking registration under the Commodity Exchange Act.
+(a) ORS chapter 645 involving a violation of any provision of the Oregon Commodity Code or any rule or order of the director adopted or entered under ORS chapter 645; or
+
+(b) ORS 86A.095 to 86A.198 involving a violation of any provision of ORS 86A.095 to 86A.198 or any rule or order of the director adopted or entered under ORS 86A.095 to 86A.198.
+
+(12) Is the subject of any of the following orders that are currently effective and were issued within the last five years:
+
+(a) An order by the securities agency or administrator of another state or Canadian province or territory, or by the Securities and Exchange Commission, entered after notice and opportunity for hearing, denying, suspending or revoking the person’s registration or license as a broker-dealer, federal covered investment adviser, state investment adviser, investment adviser representative or salesperson, or the substantial equivalent of those terms as defined in the Oregon Securities Law;
+
+(b) A suspension or expulsion from membership in or association with a member of a self-regulatory organization registered under the Securities Exchange Act of 1934, as amended, the Commodity Exchange Act or the Investment Advisers Act of 1940, as amended;
+
+(c) A United States Postal Service fraud order;
+
+(d) A cease and desist order entered after notice and opportunity for hearing by the director, the securities agency or administrator of another state or a Canadian province or territory, the Securities and Exchange Commission or the Commodity Futures Trading Commission; or
+
+(e) An order by the Commodity Futures Trading Commission denying, suspending or revoking registration under the Commodity Exchange Act.
 
 (13) Has failed, reasonably to supervise the salespersons or investment adviser representatives of the applicant or licensee.
 
-(14) Has failed to comply with the requirements of ORS 59.195 to make and keep records prescribed by rule or order of the director, to produce such records required by the director or to file any financial reports or other information the director by rule or order may require. [1967 c.537 §20(1); 1969 c.137 §6; 1985 c.349 §21; 1987 c.603 §14; 1989 c.197 §12; 1993 c.508 §34; 1997 c.772 §19; 2001 c.32 §3; 2003 c.270 §7] 
+(14) Has failed to comply with the requirements of ORS 59.195 to make and keep records prescribed by rule or order of the director, to produce such records required by the director or to file any financial reports or other information the director by rule or order may require. [1967 c.537 §20(1); 1969 c.137 §6; 1985 c.349 §21; 1987 c.603 §14; 1989 c.197 §12; 1993 c.508 §34; 1997 c.772 §19; 2001 c.32 §3; 2003 c.270 §7]
 
 ## Provenance & change history
 

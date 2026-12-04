@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 36.500 — Oral hearing; notice; discovery. Chapter 36 (Mediation and Arbitr
 
 ## Full text
 
-36.500 Oral hearing; notice; discovery.
-
-(1) Unless otherwise agreed by the parties, the arbitral tribunal shall decide whether to hold oral hearings for the presentation of evidence or for oral argument or whether the proceedings shall be conducted on the basis of documents and other materials.
+36.500 Oral hearing; notice; discovery. (1) Unless otherwise agreed by the parties, the arbitral tribunal shall decide whether to hold oral hearings for the presentation of evidence or for oral argument or whether the proceedings shall be conducted on the basis of documents and other materials.
 
 (2) Unless the parties have agreed that no oral hearings shall be held, the arbitral tribunal shall hold oral hearings at an appropriate stage of the proceedings, if so requested by a party.
 
@@ -58,7 +56,7 @@ ORS 36.500 — Oral hearing; notice; discovery. Chapter 36 (Mediation and Arbitr
 
 (4) All statements, documents or other information supplied to, or applications made to, the arbitral tribunal by one party shall be communicated to the other party. Any expert report or evidentiary document on which the arbitral tribunal may rely in making its decision shall be communicated to the parties.
 
-(5) Unless otherwise agreed by the parties, all oral hearings and meetings in arbitral proceedings shall be held in camera. [1991 c.405 §27; 1993 c.244 §6] 
+(5) Unless otherwise agreed by the parties, all oral hearings and meetings in arbitral proceedings shall be held in camera. [1991 c.405 §27; 1993 c.244 §6]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 657B.900 — Criminal penalties. Chapter 657B (Family and Medical Leave Insu
 
 ## Full text
 
-657B.900 Criminal penalties.
-
-(1) In addition to any penalties otherwise prescribed under this chapter, violation of any provision of this chapter is a Class A misdemeanor.
+657B.900 Criminal penalties. (1) In addition to any penalties otherwise prescribed under this chapter, violation of any provision of this chapter is a Class A misdemeanor.
 
 (2) If an offending employer is a corporation, the president, secretary and the treasurer, or officers exercising corresponding functions, are subject to the penalties in this section in respect to any duties of which they respectively had knowledge or in the proper exercise of their duties ought to have had knowledge.
 
-(3) Subject to ORS 153.022, willful violation of this chapter or of any order issued or rule adopted under this chapter, the violation of which is made unlawful or the compliance with which is required under this chapter, and for which a penalty is neither prescribed in this section nor provided by any other applicable statute, is a Class C misdemeanor. Each day the violation continues is considered a separate offense. [2019 c.700 §30] 
+(3) Subject to ORS 153.022, willful violation of this chapter or of any order issued or rule adopted under this chapter, the violation of which is made unlawful or the compliance with which is required under this chapter, and for which a penalty is neither prescribed in this section nor provided by any other applicable statute, is a Class C misdemeanor. Each day the violation continues is considered a separate offense. [2019 c.700 §30]
 
 ## Provenance & change history
 

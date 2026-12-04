@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,11 @@ ORS 63.265 — Cessation of membership. Chapter 63 (Limited Liability Companies)
 
 63.265 Cessation of membership. Except as otherwise provided in the articles of organization or any operating agreement:
 
-(1) A member shall cease to be a member in a limited liability company upon the member’s death, incompetency, bankruptcy, dissolution, withdrawal, expulsion or assignment of the member’s entire membership interest. (2)(a) Except as otherwise provided in paragraph (b) of this subsection, following the cessation of the member’s interest, the holder of the former member’s interest shall be considered an assignee of such interest and shall have all the rights, duties and obligations of an assignee under this chapter. (b) If the member who ceases to be a member is the only member of the limited liability company, the holder of the former member’s interest shall become a member simultaneously with and upon the cessation of the former member’s interest. [1993 c.173 §53; 1995 c.93 §15; 1997 c.646 §7] 
+(1) A member shall cease to be a member in a limited liability company upon the member’s death, incompetency, bankruptcy, dissolution, withdrawal, expulsion or assignment of the member’s entire membership interest.
+
+(2)(a) Except as otherwise provided in paragraph (b) of this subsection, following the cessation of the member’s interest, the holder of the former member’s interest shall be considered an assignee of such interest and shall have all the rights, duties and obligations of an assignee under this chapter.
+
+(b) If the member who ceases to be a member is the only member of the limited liability company, the holder of the former member’s interest shall become a member simultaneously with and upon the cessation of the former member’s interest. [1993 c.173 §53; 1995 c.93 §15; 1997 c.646 §7]
 
 ## Provenance & change history
 

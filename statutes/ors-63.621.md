@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,7 +60,7 @@ ORS 63.621 — Dissolution. Chapter 63 (Limited Liability Companies), 2025 Editi
 
 (5) Upon administrative dissolution by the Secretary of State under ORS 63.651.
 
-(6) Upon entry of a judgment of judicial dissolution under ORS 63.671. [1993 c.173 §54; 1995 c.93 §18; 1997 c.646 §10; 2003 c.576 §327] 
+(6) Upon entry of a judgment of judicial dissolution under ORS 63.671. [1993 c.173 §54; 1995 c.93 §18; 1997 c.646 §10; 2003 c.576 §327]
 
 ## Provenance & change history
 

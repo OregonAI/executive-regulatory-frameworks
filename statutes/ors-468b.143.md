@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 468B.143 — Persistent Pollutant Control Account; establishment; uses. Chap
 
 ## Full text
 
-468B.143 Persistent Pollutant Control Account; establishment; uses. The Persistent Pollutant Control Account is established, separate and distinct from the General Fund. Moneys may be credited to the account from any public or private source. Moneys in the account are continuously appropriated to the Department of Environmental Quality and may be used only for the purposes described in ORS 468B.139 to 468B.142. [2007 c.696 §7] 
+468B.143 Persistent Pollutant Control Account; establishment; uses. The Persistent Pollutant Control Account is established, separate and distinct from the General Fund. Moneys may be credited to the account from any public or private source. Moneys in the account are continuously appropriated to the Department of Environmental Quality and may be used only for the purposes described in ORS 468B.139 to 468B.142. [2007 c.696 §7]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 475A.534 — No local tax or fee. Chapter 475A (Chapter 475A), 2025 Edition.
 
 ## Full text
 
-475A.534 No local tax or fee.
+475A.534 No local tax or fee. (1) The authority to impose a tax or fee on the manufacturing or sale of psilocybin products in this state, or on the provision of psilocybin services in this state, is vested solely in the Legislative Assembly.
 
-(1) The authority to impose a tax or fee on the manufacturing or sale of psilocybin products in this state, or on the provision of psilocybin services in this state, is vested solely in the Legislative Assembly.
+(2) A county, city or other municipal corporation or district may not adopt or enact ordinances imposing a tax or fee on the manufacturing or sale of psilocybin products in this state or on the provision of psilocybin services in this state. [2021 c.1 §82]
 
-(2) A county, city or other municipal corporation or district may not adopt or enact ordinances imposing a tax or fee on the manufacturing or sale of psilocybin products in this state or on the provision of psilocybin services in this state. [2021 c.1 §82] Note: As originally enacted by the people, the leadline to ORS 475A.534 read “Local tax or fee; referral to electors for approval.” The leadline was changed by editorial action. 
+Note: As originally enacted by the people, the leadline to ORS 475A.534 read “Local tax or fee; referral to electors for approval.” The leadline was changed by editorial action.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 25.240 — Order to pay support by parent with legal custody of minor. Chapt
 
 ## Full text
 
-25.240 Order to pay support by parent with legal custody of minor. Notwithstanding any other law, when a court or the administrator has the authority under ORS chapter 107, 108, 109 or 110 or ORS 25.501 to 25.556 or 419B.400 to 419B.406 to require a parent without legal custody to pay support for a minor child, the court or administrator may require a parent with legal custody to pay support for the child as long as that parent does not have physical custody of the child or is not providing the child with the necessities of life, including but not limited to lodging, food and clothing. [1985 c.610 §11; 1993 c.33 §368; 1995 c.608 §28; 2001 c.455 §5; 2019 c.13 §13; 2021 c.597 §48] 
+25.240 Order to pay support by parent with legal custody of minor. Notwithstanding any other law, when a court or the administrator has the authority under ORS chapter 107, 108, 109 or 110 or ORS 25.501 to 25.556 or 419B.400 to 419B.406 to require a parent without legal custody to pay support for a minor child, the court or administrator may require a parent with legal custody to pay support for the child as long as that parent does not have physical custody of the child or is not providing the child with the necessities of life, including but not limited to lodging, food and clothing. [1985 c.610 §11; 1993 c.33 §368; 1995 c.608 §28; 2001 c.455 §5; 2019 c.13 §13; 2021 c.597 §48]
 
 ## Provenance & change history
 

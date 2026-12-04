@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,25 @@ ORS 308A.359 — Standards and criteria for exemption; determination; exemption 
 
 ## Full text
 
-308A.359 Standards and criteria for exemption; determination; exemption limited to certain lands; application withdrawal.
+308A.359 Standards and criteria for exemption; determination; exemption limited to certain lands; application withdrawal. (1) The State Department of Fish and Wildlife shall develop standards and criteria for the designation of land as riparian. Upon the receipt of an application referred to it by the county assessor, the department shall determine if the land described in the application is qualified for designation as riparian.
 
-(1) The State Department of Fish and Wildlife shall develop standards and criteria for the designation of land as riparian. Upon the receipt of an application referred to it by the county assessor, the department shall determine if the land described in the application is qualified for designation as riparian.
+(2) The department shall review riparian management plans submitted by applicants to assure compliance with the intent of ORS 308A.353. Standards and criteria to be used to determine consistency with the intent of ORS 308A.350 to 308A.383 shall be developed by the department and shall be reviewed by the department annually. These criteria shall be in addition to the following provisions limiting participation under ORS 308A.350 to 308A.383:
 
-(2) The department shall review riparian management plans submitted by applicants to assure compliance with the intent of ORS 308A.353. Standards and criteria to be used to determine consistency with the intent of ORS 308A.350 to 308A.383 shall be developed by the department and shall be reviewed by the department annually. These criteria shall be in addition to the following provisions limiting participation under ORS 308A.350 to 308A.383: (a)(A) Subject to subparagraph (B) of this paragraph, and except as provided in subparagraph (C) of this paragraph, only lands planned and zoned as forest or agricultural lands, including rangeland, in compliance with the statewide planning goals adopted under ORS 197.240 and outside adopted urban growth boundaries shall qualify. (B) Lands that, as of July 1, 1997, are outside adopted urban growth boundaries and also as of that date are planned and zoned as forest or agricultural lands, including rangeland, in compliance with the statewide planning goals adopted under ORS 197.240 qualify, for tax years beginning on or after July 1, 1998, for riparian designation if they are managed in the manner provided for designated riparian lands and are otherwise eligible for riparian designation under ORS 308A.350 to 308A.383 even though the lands are no longer outside adopted urban growth boundaries or planned or zoned as forest or agriculture. (C) Lands within the boundaries of a city and an urban growth boundary, if the city and county governing bodies have authorized the exemption under ORS 308A.360, may qualify if the lands are managed in the manner provided for riparian designation under ORS 308A.350 to 308A.383. (b) Land management activities permitted within designated riparian lands shall be consistent with the intent of ORS 308A.350 to 308A.383.
+(a)(A) Subject to subparagraph (B) of this paragraph, and except as provided in subparagraph (C) of this paragraph, only lands planned and zoned as forest or agricultural lands, including rangeland, in compliance with the statewide planning goals adopted under ORS 197.240 and outside adopted urban growth boundaries shall qualify.
 
-(3) Land that the State Department of Fish and Wildlife determines may qualify for designation as riparian shall be approved by the department for designation and exemption under ORS 308A.350 to 308A.383 only if the owner of the land has developed and implemented, in accordance with the standards adopted under subsections
+(B) Lands that, as of July 1, 1997, are outside adopted urban growth boundaries and also as of that date are planned and zoned as forest or agricultural lands, including rangeland, in compliance with the statewide planning goals adopted under ORS 197.240 qualify, for tax years beginning on or after July 1, 1998, for riparian designation if they are managed in the manner provided for designated riparian lands and are otherwise eligible for riparian designation under ORS 308A.350 to 308A.383 even though the lands are no longer outside adopted urban growth boundaries or planned or zoned as forest or agriculture.
 
-(1) and
+(C) Lands within the boundaries of a city and an urban growth boundary, if the city and county governing bodies have authorized the exemption under ORS 308A.360, may qualify if the lands are managed in the manner provided for riparian designation under ORS 308A.350 to 308A.383.
 
-(2) of this section, adequate measures for: (a) The continued protection of the land; or (b) Techniques for rehabilitation of the riparian land and those measures or techniques are approved by the department.
+(b) Land management activities permitted within designated riparian lands shall be consistent with the intent of ORS 308A.350 to 308A.383.
 
-(4) The department may approve the application for designation of land as riparian with respect to only part of the land that is the subject of the application, but if any part of the application is denied, the applicant may withdraw the entire application. [Formerly 308.795; 2001 c.925 §7] 
+(3) Land that the State Department of Fish and Wildlife determines may qualify for designation as riparian shall be approved by the department for designation and exemption under ORS 308A.350 to 308A.383 only if the owner of the land has developed and implemented, in accordance with the standards adopted under subsections (1) and (2) of this section, adequate measures for:
+
+(a) The continued protection of the land; or
+
+(b) Techniques for rehabilitation of the riparian land and those measures or techniques are approved by the department.
+
+(4) The department may approve the application for designation of land as riparian with respect to only part of the land that is the subject of the application, but if any part of the application is denied, the applicant may withdraw the entire application. [Formerly 308.795; 2001 c.925 §7]
 
 ## Provenance & change history
 

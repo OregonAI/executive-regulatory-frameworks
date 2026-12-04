@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 63.014 — Correcting filed document. Chapter 63 (Limited Liability Companie
 
 ## Full text
 
-63.014 Correcting filed document.
+63.014 Correcting filed document. (1) A domestic or foreign limited liability company may correct a document filed by the Secretary of State, other than an annual report, if the document contains an incorrect statement or was defectively executed, attested, sealed, verified or acknowledged.
 
-(1) A domestic or foreign limited liability company may correct a document filed by the Secretary of State, other than an annual report, if the document contains an incorrect statement or was defectively executed, attested, sealed, verified or acknowledged.
+(2) A domestic or foreign limited liability company shall correct a document by delivering articles of correction to the office. The articles shall include the following:
 
-(2) A domestic or foreign limited liability company shall correct a document by delivering articles of correction to the office. The articles shall include the following: (a) A description of the document, including its filing date, or a copy of the document. (b) The incorrect statement and the reason it is incorrect, or a description of the manner in which the execution, attestation, seal, verification or acknowledgment is defective. (c) A correction of the incorrect statement or defective execution, attestation, seal, verification or acknowledgment.
+(a) A description of the document, including its filing date, or a copy of the document.
 
-(3) Articles of correction are effective on the effective date of the document they correct except as to persons relying on the uncorrected document and adversely affected by the correction. As to those persons, articles of correction are effective when filed. [1993 c.173 §6] 
+(b) The incorrect statement and the reason it is incorrect, or a description of the manner in which the execution, attestation, seal, verification or acknowledgment is defective.
+
+(c) A correction of the incorrect statement or defective execution, attestation, seal, verification or acknowledgment.
+
+(3) Articles of correction are effective on the effective date of the document they correct except as to persons relying on the uncorrected document and adversely affected by the correction. As to those persons, articles of correction are effective when filed. [1993 c.173 §6]
 
 ## Provenance & change history
 

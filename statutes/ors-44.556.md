@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,9 @@ ORS 44.556 — Prepayment of expenses in certain cases required. Chapter 44 (Wit
 
 ## Full text
 
-44.556 Prepayment of expenses in certain cases required. A police officer or an employee of the Department of State Police who is called as an expert witness in a civil case may demand the payment specified in ORS 44.554
+44.556 Prepayment of expenses in certain cases required. A police officer or an employee of the Department of State Police who is called as an expert witness in a civil case may demand the payment specified in ORS 44.554 (2) for one day, in advance, and when so demanded may not be compelled to attend until the payment is tendered. [1991 c.550 §4; 2011 c.547 §24]
 
-(2) for one day, in advance, and when so demanded may not be compelled to attend until the payment is tendered. [1991 c.550 §4; 2011 c.547 §24] Note: See note under 44.550. 
+Note: See note under 44.550.
 
 ## Provenance & change history
 

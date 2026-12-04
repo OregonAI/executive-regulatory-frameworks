@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 286A.750 — Terms and conditions of pension liability bonds. Chapter 286A (
 
 ## Full text
 
-286A.750 Terms and conditions of pension liability bonds.
-
-(1) In accordance with the applicable provisions of this chapter, the State Treasurer, after consulting with the Director of the Oregon Department of Administrative Services, may issue Article XI-O bonds from time to time for the purposes described in ORS 286A.735 (2).
+286A.750 Terms and conditions of pension liability bonds. (1) In accordance with the applicable provisions of this chapter, the State Treasurer, after consulting with the Director of the Oregon Department of Administrative Services, may issue Article XI-O bonds from time to time for the purposes described in ORS 286A.735 (2).
 
 (2) Article XI-O bonds may be issued and sold as provided in this chapter.
 
-(3) Subject to the approval of the State Treasurer, the Director of the Oregon Department of Administrative Services may: (a) Enter into agreements with a trustee or escrow agent regarding the use and application of the amounts held in the Article XI-O Bond Fund or the Article XI-O Bond Administration Fund; and (b) Transfer amounts credited to the bond fund or the bond administration fund to a trustee or escrow agent. [Formerly 286.750] SEISMIC REHABILITATION BONDS (Public Education Buildings) 
+(3) Subject to the approval of the State Treasurer, the Director of the Oregon Department of Administrative Services may:
+
+(a) Enter into agreements with a trustee or escrow agent regarding the use and application of the amounts held in the Article XI-O Bond Fund or the Article XI-O Bond Administration Fund; and
+
+(b) Transfer amounts credited to the bond fund or the bond administration fund to a trustee or escrow agent. [Formerly 286.750]
 
 ## Provenance & change history
 

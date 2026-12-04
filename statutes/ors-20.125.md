@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 20.125 — Assessment of costs and attorney fees against attorney causing mi
 
 ## Full text
 
-20.125 Assessment of costs and attorney fees against attorney causing mistrial. In the case of a mistrial in a civil or criminal action, if the court determines that the mistrial was caused by the deliberate misconduct of an attorney, the court, upon motion by the opposing party or upon motion of the court, shall assess against the attorney causing the mistrial costs and disbursements, as defined in ORCP 68, and reasonable attorney fees incurred by the opposing party as a result of the misconduct. [1985 c.556 §1; 1995 c.618 §3] 
+20.125 Assessment of costs and attorney fees against attorney causing mistrial. In the case of a mistrial in a civil or criminal action, if the court determines that the mistrial was caused by the deliberate misconduct of an attorney, the court, upon motion by the opposing party or upon motion of the court, shall assess against the attorney causing the mistrial costs and disbursements, as defined in ORCP 68, and reasonable attorney fees incurred by the opposing party as a result of the misconduct. [1985 c.556 §1; 1995 c.618 §3]
 
 ## Provenance & change history
 

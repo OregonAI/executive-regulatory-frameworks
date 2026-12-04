@@ -23,7 +23,7 @@ enacted: 1977
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 86.160 — Definitions for ORS 86.160 to 86.185. Chapter 86 (Mortgages; Trus
 
 (3) “Mortgage” includes a deed of trust.
 
-(4) “Residential real property” means a single-family, owner-occupied dwelling and appurtenances. [1977 c.427 §1] 
+(4) “Residential real property” means a single-family, owner-occupied dwelling and appurtenances. [1977 c.427 §1]
 
 ## Provenance & change history
 

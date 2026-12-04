@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 92.055 — Requirements for unsurveyed and unmonumented parcels on plats. Ch
 
 ## Full text
 
-92.055 Requirements for unsurveyed and unmonumented parcels on plats.
+92.055 Requirements for unsurveyed and unmonumented parcels on plats. (1) A parcel larger than 10 acres that is created outside an urban growth boundary is not required to be surveyed and monumented and shall comply with the following:
 
-(1) A parcel larger than 10 acres that is created outside an urban growth boundary is not required to be surveyed and monumented and shall comply with the following: (a) The approximate acreage of each unsurveyed parcel shall be shown; and (b) Any unsurveyed parcel shall have the words “unsurveyed” placed in bold letters adjacent to the parcel number.
+(a) The approximate acreage of each unsurveyed parcel shall be shown; and
 
-(2) Unsurveyed parcels need not comply with ORS 92.050 (5),
+(b) Any unsurveyed parcel shall have the words “unsurveyed” placed in bold letters adjacent to the parcel number.
 
-(7) and (8). [1995 c.382 §2; 1999 c.1018 §2; 2005 c.399 §6] Note: 92.055 was added to and made a part of 92.010 to 92.192 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(2) Unsurveyed parcels need not comply with ORS 92.050 (5), (7) and (8). [1995 c.382 §2; 1999 c.1018 §2; 2005 c.399 §6]
+
+Note: 92.055 was added to and made a part of 92.010 to 92.192 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

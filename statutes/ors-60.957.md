@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 60.957 — Application to existing domestic corporation. Chapter 60 (Private
 
 ## Full text
 
-60.957 Application to existing domestic corporation. This chapter applies to all domestic corporations in existence on June 15, 1987, that were incorporated under any general statute of this state providing for incorporation of corporations for profit if power to amend or repeal the statute under which the corporation was incorporated was reserved. [1987 c.52 §176] 
+60.957 Application to existing domestic corporation. This chapter applies to all domestic corporations in existence on June 15, 1987, that were incorporated under any general statute of this state providing for incorporation of corporations for profit if power to amend or repeal the statute under which the corporation was incorporated was reserved. [1987 c.52 §176]
 
 ## Provenance & change history
 

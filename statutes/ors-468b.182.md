@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 468B.182 — Alternative appointment of ground water management committee. C
 
 ## Full text
 
-468B.182 Alternative appointment of ground water management committee.
+468B.182 Alternative appointment of ground water management committee. (1) After the declaration of a ground water quality management area, the lead agency designated under ORS 468B.184 shall appoint a ground water management committee for the affected area if a ground water management committee has not already been appointed under ORS 468B.179. A ground water management committee appointed under this section must include two homeowners or tenants that rely on a domestic well in the area for drinking water that has been affected by a contaminant of concern. If the affected area had previously been designated a ground water quality concern area, the same ground water management committee appointed under ORS 468B.179 shall continue to advise the interagency team.
 
-(1) After the declaration of a ground water quality management area, the lead agency designated under ORS 468B.184 shall appoint a ground water management committee for the affected area if a ground water management committee has not already been appointed under ORS 468B.179. A ground water management committee appointed under this section must include two homeowners or tenants that rely on a domestic well in the area for drinking water that has been affected by a contaminant of concern. If the affected area had previously been designated a ground water quality concern area, the same ground water management committee appointed under ORS 468B.179 shall continue to advise the interagency team.
+(2) A ground water management committee appointed under this section or ORS 468B.179 shall act solely to advise state agencies and the interagency team on the development and implementation of local elements of the action plan developed under ORS 468B.184. [Formerly 536.153; 2025 c.605 §10]
 
-(2) A ground water management committee appointed under this section or ORS 468B.179 shall act solely to advise state agencies and the interagency team on the development and implementation of local elements of the action plan developed under ORS 468B.184. [Formerly 536.153; 2025 c.605 §10] Note: See note under 468B.150. 
+Note: See note under 468B.150.
 
 ## Provenance & change history
 

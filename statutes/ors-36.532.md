@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 36.532 — Manner of conducting conciliation proceedings. Chapter 36 (Mediat
 
 ## Full text
 
-36.532 Manner of conducting conciliation proceedings. The conciliator or conciliators may conduct the conciliation proceedings in such a manner as they consider appropriate, taking into account the circumstances of the case, the wishes of the parties and the desirability of a speedy settlement of the dispute. Except as otherwise provided in ORS 36.450 to 36.558, no provision of the Oregon Rules of Civil Procedure nor any other provision of the Oregon Revised Statutes governing procedural matters shall apply to any conciliation proceeding brought under ORS 36.450 to 36.558. [1991 c.405 §43] 
+36.532 Manner of conducting conciliation proceedings. The conciliator or conciliators may conduct the conciliation proceedings in such a manner as they consider appropriate, taking into account the circumstances of the case, the wishes of the parties and the desirability of a speedy settlement of the dispute. Except as otherwise provided in ORS 36.450 to 36.558, no provision of the Oregon Rules of Civil Procedure nor any other provision of the Oregon Revised Statutes governing procedural matters shall apply to any conciliation proceeding brought under ORS 36.450 to 36.558. [1991 c.405 §43]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,9 @@ ORS 459A.580 — Prohibited disposal of used oil. Chapter 459A (Chapter 459A), 2
 
 ## Full text
 
-459A.580 Prohibited disposal of used oil. Unless permitted pursuant to ORS 468B.050, no person shall dispose of used oil by discharge into sewers, drainage systems or the waters of this state as defined by ORS 468B.005, or by incineration other than for energy generating purposes. [Formerly 468.865; 2003 c.469 §3] Note: See note under 459A.552. 
+459A.580 Prohibited disposal of used oil. Unless permitted pursuant to ORS 468B.050, no person shall dispose of used oil by discharge into sewers, drainage systems or the waters of this state as defined by ORS 468B.005, or by incineration other than for energy generating purposes. [Formerly 468.865; 2003 c.469 §3]
+
+Note: See note under 459A.552.
 
 ## Provenance & change history
 

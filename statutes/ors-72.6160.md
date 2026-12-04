@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,11 @@ ORS 72.6160 — Procedure on notice claiming excuse. Chapter 72 (Sales), 2025 Ed
 
 ## Full text
 
-72.6160 Procedure on notice claiming excuse.
+72.6160 Procedure on notice claiming excuse. (1) Where the buyer receives notification of a material or indefinite delay or an allocation justified under ORS 72.6150 the buyer may by written notification to the seller as to any delivery concerned, and where the prospective deficiency substantially impairs the value of the whole contract under the provisions of ORS 72.6120 relating to breach of installment contracts, then also as to the whole:
 
-(1) Where the buyer receives notification of a material or indefinite delay or an allocation justified under ORS 72.6150 the buyer may by written notification to the seller as to any delivery concerned, and where the prospective deficiency substantially impairs the value of the whole contract under the provisions of ORS 72.6120 relating to breach of installment contracts, then also as to the whole: (a) Terminate and thereby discharge any unexecuted portion of the contract; or (b) Modify the contract by agreeing to take the available quota in substitution.
+(a) Terminate and thereby discharge any unexecuted portion of the contract; or
+
+(b) Modify the contract by agreeing to take the available quota in substitution.
 
 (2) If after receipt of such notification from the seller the buyer fails so to modify the contract within a reasonable time not exceeding 30 days the contract lapses with respect to any deliveries affected.
 

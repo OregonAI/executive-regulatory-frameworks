@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,11 +49,9 @@ ORS 659A.164 — Meaning of “one-year period” for purposes of determining am
 
 ## Full text
 
-659A.164 Meaning of “one-year period” for purposes of determining amount of leave available to eligible employee; rules.
+659A.164 Meaning of “one-year period” for purposes of determining amount of leave available to eligible employee; rules. (1) For purposes of determining the amount of family leave that an eligible employee is entitled to take within a given one-year period, “one-year period” means a period of 52 consecutive weeks beginning on the Sunday immediately preceding the date on which family leave commences.
 
-(1) For purposes of determining the amount of family leave that an eligible employee is entitled to take within a given one-year period, “one-year period” means a period of 52 consecutive weeks beginning on the Sunday immediately preceding the date on which family leave commences.
-
-(2) The Commissioner of the Bureau of Labor and Industries may adopt any rules necessary to implement and administer this section. [2023 c.203 §2; 2023 c.203 §3] 
+(2) The Commissioner of the Bureau of Labor and Industries may adopt any rules necessary to implement and administer this section. [2023 c.203 §2; 2023 c.203 §3]
 
 ## Provenance & change history
 

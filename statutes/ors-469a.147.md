@@ -23,7 +23,7 @@ enacted: 2014
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,11 @@ ORS 469A.147 — Exemption from limitation on use of unbundled certificates for 
 
 ## Full text
 
-469A.147 Exemption from limitation on use of unbundled certificates for consumer-owned utilities. Unless the exemption provided by ORS 469A.055
-
-(1) terminated for the consumer-owned utility pursuant to ORS 469A.055 (5), a consumer-owned utility described in ORS 469A.052
-
-(2) that is subject to the large utility renewable portfolio standard described in ORS 469A.052
-
-(3) may use, notwithstanding ORS 469A.145 (1), unbundled renewable energy certificates, including banked unbundled renewable energy certificates, to meet:
+469A.147 Exemption from limitation on use of unbundled certificates for consumer-owned utilities. Unless the exemption provided by ORS 469A.055 (1) terminated for the consumer-owned utility pursuant to ORS 469A.055 (5), a consumer-owned utility described in ORS 469A.052 (2) that is subject to the large utility renewable portfolio standard described in ORS 469A.052 (3) may use, notwithstanding ORS 469A.145 (1), unbundled renewable energy certificates, including banked unbundled renewable energy certificates, to meet:
 
 (1) Up to 100 percent of the standard described in ORS 469A.052 (3)(a); and
 
-(2) Up to 75 percent of the standard described in ORS 469A.052 (3)(b) or (c). [2014 c.100 §2] 
+(2) Up to 75 percent of the standard described in ORS 469A.052 (3)(b) or (c). [2014 c.100 §2]
 
 ## Provenance & change history
 

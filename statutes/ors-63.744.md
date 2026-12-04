@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 63.744 — Appeal from revocation. Chapter 63 (Limited Liability Companies),
 
 ## Full text
 
-63.744 Appeal from revocation. In addition to any other legal remedy which may be available, a foreign limited liability company shall have the right to appeal the Secretary of State’s revocation of its authority to transact business in this state pursuant to the provisions of ORS chapter 183. [1993 c.173 §88] 
+63.744 Appeal from revocation. In addition to any other legal remedy which may be available, a foreign limited liability company shall have the right to appeal the Secretary of State’s revocation of its authority to transact business in this state pursuant to the provisions of ORS chapter 183. [1993 c.173 §88]
 
 ## Provenance & change history
 

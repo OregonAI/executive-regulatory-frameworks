@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 285A.711 — Use of fund proceeds. Chapter 285A (Chapter 285A), 2025 Edition
 
 ## Full text
 
-285A.711 Use of fund proceeds. All payments, receipts and interest from outstanding indebtedness shall be retained in the Oregon Port Revolving Fund and accumulated for new project disbursal, and repayment of funds allocated pursuant to section 25, chapter 838, Oregon Laws 1977. All interest earnings of the fund from whatever source shall be retained and accumulated in the Oregon Port Revolving Fund and shall be used for projects, and repayment of funds allocated pursuant to section 25, chapter 838, Oregon Laws 1977. [Formerly 285.920; 2001 c.883 §20] 
+285A.711 Use of fund proceeds. All payments, receipts and interest from outstanding indebtedness shall be retained in the Oregon Port Revolving Fund and accumulated for new project disbursal, and repayment of funds allocated pursuant to section 25, chapter 838, Oregon Laws 1977. All interest earnings of the fund from whatever source shall be retained and accumulated in the Oregon Port Revolving Fund and shall be used for projects, and repayment of funds allocated pursuant to section 25, chapter 838, Oregon Laws 1977. [Formerly 285.920; 2001 c.883 §20]
 
 ## Provenance & change history
 

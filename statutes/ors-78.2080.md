@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 78.2080 — Effect of signature of authenticating trustee, registrar or tran
 
 ## Full text
 
-78.2080 Effect of signature of authenticating trustee, registrar or transfer agent.
+78.2080 Effect of signature of authenticating trustee, registrar or transfer agent. (1) A person signing a security certificate as authenticating trustee, registrar, transfer agent or the like, warrants to a purchaser for value of the certificated security, if the purchaser is without notice of a particular defect, that:
 
-(1) A person signing a security certificate as authenticating trustee, registrar, transfer agent or the like, warrants to a purchaser for value of the certificated security, if the purchaser is without notice of a particular defect, that: (a) The certificate is genuine; (b) The person’s own participation in the issue of the security is within the person’s capacity and within the scope of the authority received by the person from the issuer; and (c) The person has reasonable grounds to believe that the certificated security is in the form and within the amount the issuer is authorized to issue.
+(a) The certificate is genuine;
 
-(2) Unless otherwise agreed, a person signing under subsection
+(b) The person’s own participation in the issue of the security is within the person’s capacity and within the scope of the authority received by the person from the issuer; and
 
-(1) of this section does not assume responsibility for the validity of the security in other respects. [1961 c.726 §78.2080; 1985 c.676 §78.2080; 1995 c.328 §24] 
+(c) The person has reasonable grounds to believe that the certificated security is in the form and within the amount the issuer is authorized to issue.
+
+(2) Unless otherwise agreed, a person signing under subsection (1) of this section does not assume responsibility for the validity of the security in other respects. [1961 c.726 §78.2080; 1985 c.676 §78.2080; 1995 c.328 §24]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.180 — Acquisition of personal property for leasing purposes. Chapter 
 
 ## Full text
 
-708A.180 Acquisition of personal property for leasing purposes. An Oregon commercial bank may acquire and lease personal property at the request of a lessee that wishes to lease the personal property upon terms that require paying rents. Rents may include residual values, the payment of which a responsible third party guarantees. [1997 c.631 §132; 2015 c.244 §40] 
+708A.180 Acquisition of personal property for leasing purposes. An Oregon commercial bank may acquire and lease personal property at the request of a lessee that wishes to lease the personal property upon terms that require paying rents. Rents may include residual values, the payment of which a responsible third party guarantees. [1997 c.631 §132; 2015 c.244 §40]
 
 ## Provenance & change history
 

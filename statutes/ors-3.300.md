@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 3.300 — Establishment and termination of panel for disposition of civil ac
 
 ## Full text
 
-3.300 Establishment and termination of panel for disposition of civil actions in circuit court; eligibility for panel; limitation on powers.
-
-(1) Subject to the approval of the Chief Justice of the Supreme Court, the presiding judge for a judicial district may establish, and may terminate, the use of a panel of reference judges for the trial and disposition of civil actions in the circuit court under ORS 3.300 to 3.321.
+3.300 Establishment and termination of panel for disposition of civil actions in circuit court; eligibility for panel; limitation on powers. (1) Subject to the approval of the Chief Justice of the Supreme Court, the presiding judge for a judicial district may establish, and may terminate, the use of a panel of reference judges for the trial and disposition of civil actions in the circuit court under ORS 3.300 to 3.321.
 
 (2) The Supreme Court, upon motion of the Chief Justice and the presiding judge may appoint any eligible person as a reference judge on the panel established under this section. A person is eligible for appointment as a reference judge if the person is a licensee in good standing of the Oregon State Bar. An eligible person need not reside within the judicial district for which use of the panel is established.
 
@@ -58,7 +56,7 @@ ORS 3.300 — Establishment and termination of panel for disposition of civil ac
 
 (4) A person appointed as a reference judge on a panel is subject to the jurisdiction of the Commission on Judicial Fitness and Disability and the Supreme Court under ORS 1.420 and 1.430 in the same manner as a judge of the circuit court.
 
-(5) A person appointed as a reference judge on a panel shall not be considered to be, or to have the judicial powers, duties, jurisdiction and authority of, a judge of the circuit court except to the extent provided in ORS 3.300 to 3.321. [1983 c.704 §1; 1995 c.781 §10; 2025 c.32 §66] 
+(5) A person appointed as a reference judge on a panel shall not be considered to be, or to have the judicial powers, duties, jurisdiction and authority of, a judge of the circuit court except to the extent provided in ORS 3.300 to 3.321. [1983 c.704 §1; 1995 c.781 §10; 2025 c.32 §66]
 
 ## Provenance & change history
 

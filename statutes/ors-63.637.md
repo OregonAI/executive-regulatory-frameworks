@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,21 @@ ORS 63.637 — Effect of dissolution; winding up. Chapter 63 (Limited Liability 
 
 ## Full text
 
-63.637 Effect of dissolution; winding up.
+63.637 Effect of dissolution; winding up. (1) A dissolved limited liability company continues its existence, but may not carry on any business except that which is appropriate to wind up and liquidate its business and affairs, including the actions specified in ORS 60.637 for a dissolved corporation. The limitation on personal liability otherwise provided in this chapter for members and managers shall continue following dissolution for actions appropriate to the winding up and liquidation.
 
-(1) A dissolved limited liability company continues its existence, but may not carry on any business except that which is appropriate to wind up and liquidate its business and affairs, including the actions specified in ORS 60.637 for a dissolved corporation. The limitation on personal liability otherwise provided in this chapter for members and managers shall continue following dissolution for actions appropriate to the winding up and liquidation.
+(2) Dissolution of a limited liability company does not:
 
-(2) Dissolution of a limited liability company does not: (a) Transfer title to the limited liability company’s property; (b) Subject its members, managers or employees to standards of conduct different from those prescribed in this chapter; (c) Prevent commencement of a proceeding by or against the limited liability company in its limited liability company name; (d) Abate or suspend a proceeding by or against the limited liability company on the effective date of the dissolution; or (e) Terminate the authority of the registered agent of the limited liability company.
+(a) Transfer title to the limited liability company’s property;
 
-(3) Except as otherwise provided in the articles of organization or any operating agreement, the manager or managers or, if the articles of organization do not provide for managers, the members who have not wrongfully dissolved a limited liability company may wind up the limited liability company’s affairs. However, the circuit court, upon cause shown, may wind up the limited liability company’s affairs upon application of any member or the member’s legal representative or assignee. [1993 c.173 §55; 1995 c.93 §21] 
+(b) Subject its members, managers or employees to standards of conduct different from those prescribed in this chapter;
+
+(c) Prevent commencement of a proceeding by or against the limited liability company in its limited liability company name;
+
+(d) Abate or suspend a proceeding by or against the limited liability company on the effective date of the dissolution; or
+
+(e) Terminate the authority of the registered agent of the limited liability company.
+
+(3) Except as otherwise provided in the articles of organization or any operating agreement, the manager or managers or, if the articles of organization do not provide for managers, the members who have not wrongfully dissolved a limited liability company may wind up the limited liability company’s affairs. However, the circuit court, upon cause shown, may wind up the limited liability company’s affairs upon application of any member or the member’s legal representative or assignee. [1993 c.173 §55; 1995 c.93 §21]
 
 ## Provenance & change history
 

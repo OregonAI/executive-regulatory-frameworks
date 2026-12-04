@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 25.680 — Effect of lien; priority. Chapter 25 (Child Support Services), 20
 
 ## Full text
 
-25.680 Effect of lien; priority.
-
-(1) Whenever a notice of claim of lien has been recorded under ORS 25.670 (2), the owner of the personal property may not release, sell, transfer, pay over, encumber or convey the personal property that is the subject of the lien until the Department of Justice or person to whom the support is or was owed or, if services are being provided under ORS 25.080, the enforcing agency of this or any other state releases the lien, the lien has been satisfied or a court has ordered release of the lien on the basis that no debt exists or that the debt has been satisfied. The limitations of this subsection do not apply to transfers or conveyances of the property by the owner to the holder of a security interest that was in existence at the time the notice of claim of lien was filed.
+25.680 Effect of lien; priority. (1) Whenever a notice of claim of lien has been recorded under ORS 25.670 (2), the owner of the personal property may not release, sell, transfer, pay over, encumber or convey the personal property that is the subject of the lien until the Department of Justice or person to whom the support is or was owed or, if services are being provided under ORS 25.080, the enforcing agency of this or any other state releases the lien, the lien has been satisfied or a court has ordered release of the lien on the basis that no debt exists or that the debt has been satisfied. The limitations of this subsection do not apply to transfers or conveyances of the property by the owner to the holder of a security interest that was in existence at the time the notice of claim of lien was filed.
 
 (2) The rights of bona fide purchasers for value or persons with a security interest in the personal property are not affected by the creation or the existence of the lien.
 
-(3) Liens filed under ORS 25.670 do not have priority over previously perfected security interests. [1985 c.671 §48; 1999 c.80 §35; 2003 c.73 §39] 
+(3) Liens filed under ORS 25.670 do not have priority over previously perfected security interests. [1985 c.671 §48; 1999 c.80 §35; 2003 c.73 §39]
 
 ## Provenance & change history
 

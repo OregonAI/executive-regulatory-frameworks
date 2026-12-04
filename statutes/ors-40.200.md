@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 40.200 — Rule 410. Withdrawn plea or statement not admissible. Chapter 40 
 
 ## Full text
 
-40.200 Rule 410. Withdrawn plea or statement not admissible.
+40.200 Rule 410. Withdrawn plea or statement not admissible. (1) A plea of guilty or no contest which is not accepted or has been withdrawn shall not be received against the defendant in any criminal proceeding.
 
-(1) A plea of guilty or no contest which is not accepted or has been withdrawn shall not be received against the defendant in any criminal proceeding.
-
-(2) No statement or admission made by a defendant or a defendant’s attorney during any proceeding relating to a plea of guilty or no contest which is not accepted or has been withdrawn shall be received against the defendant in any criminal proceeding. [1981 c.892 §29a] 
+(2) No statement or admission made by a defendant or a defendant’s attorney during any proceeding relating to a plea of guilty or no contest which is not accepted or has been withdrawn shall be received against the defendant in any criminal proceeding. [1981 c.892 §29a]
 
 ## Provenance & change history
 

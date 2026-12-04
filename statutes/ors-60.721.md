@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,13 @@ ORS 60.721 — Registered office and registered agent of foreign corporation. Ch
 
 (1) A registered office that may be, but need not be, the same as any of its places of business; and
 
-(2) A registered agent who may be: (a) An individual who resides in this state and whose business office is identical to the registered office; (b) A domestic corporation, domestic limited liability company, domestic professional corporation or domestic nonprofit corporation whose business office is identical to the registered office; or (c) A foreign corporation, foreign limited liability company, foreign professional corporation or foreign nonprofit corporation authorized to transact business in this state whose business office is identical to the registered office. [1987 c.52 §161; 2001 c.315 §25] 
+(2) A registered agent who may be:
+
+(a) An individual who resides in this state and whose business office is identical to the registered office;
+
+(b) A domestic corporation, domestic limited liability company, domestic professional corporation or domestic nonprofit corporation whose business office is identical to the registered office; or
+
+(c) A foreign corporation, foreign limited liability company, foreign professional corporation or foreign nonprofit corporation authorized to transact business in this state whose business office is identical to the registered office. [1987 c.52 §161; 2001 c.315 §25]
 
 ## Provenance & change history
 

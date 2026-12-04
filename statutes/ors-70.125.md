@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,21 @@ ORS 70.125 — Date person becomes limited partner; admission of additional limi
 
 ## Full text
 
-70.125 Date person becomes limited partner; admission of additional limited partner.
+70.125 Date person becomes limited partner; admission of additional limited partner. (1) A person becomes a limited partner on the later of:
 
-(1) A person becomes a limited partner on the later of: (a) The date the original certificate of limited partnership is filed; or (b) The date stated in the records of the limited partnership as the date that person becomes a limited partner.
+(a) The date the original certificate of limited partnership is filed; or
 
-(2) After the filing of a limited partnership’s original certificate of limited partnership, a person may be admitted as an additional limited partner as follows: (a) In the case of a person acquiring a partnership interest directly from the limited partnership, upon compliance with the partnership agreement or, if the partnership agreement does not so provide, upon the written consent of all partners. (b) In the case of an assignee of a partnership interest, upon the occurrence of either of the following: (A) Upon the exercise by the assignor of a power provided in ORS 70.300, to grant to the assignee the right to become a limited partner, and upon compliance with any conditions limiting the grant or exercise of the power; or (B) Upon the consent of all partners other than the assignor. [1985 c.677 §18; 1987 c.543 §14] 
+(b) The date stated in the records of the limited partnership as the date that person becomes a limited partner.
+
+(2) After the filing of a limited partnership’s original certificate of limited partnership, a person may be admitted as an additional limited partner as follows:
+
+(a) In the case of a person acquiring a partnership interest directly from the limited partnership, upon compliance with the partnership agreement or, if the partnership agreement does not so provide, upon the written consent of all partners.
+
+(b) In the case of an assignee of a partnership interest, upon the occurrence of either of the following:
+
+(A) Upon the exercise by the assignor of a power provided in ORS 70.300, to grant to the assignee the right to become a limited partner, and upon compliance with any conditions limiting the grant or exercise of the power; or
+
+(B) Upon the consent of all partners other than the assignor. [1985 c.677 §18; 1987 c.543 §14]
 
 ## Provenance & change history
 

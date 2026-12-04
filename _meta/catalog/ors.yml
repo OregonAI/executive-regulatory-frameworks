@@ -292,11 +292,11 @@ chapters:
     status: ingested
     path: statutes/ors-1.430.md
   - number: '1.440'
-    title: Status of records of proceedings under ORS 1.420 or
+    title: Status of records of proceedings under ORS 1.420 or 1.425
     status: ingested
     path: statutes/ors-1.440.md
   - number: '1.450'
-    title: Status of testimony in proceedings under ORS 1.420 or
+    title: Status of testimony in proceedings under ORS 1.420 or 1.425
     status: ingested
     path: statutes/ors-1.450.md
   - number: '1.460'
@@ -562,9 +562,8 @@ chapters:
     path: statutes/ors-100.005.md
   - number: '100.010'
     title: Short title
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-100.010.md
   - number: '100.015'
     title: Regulation by Real Estate Commissioner; rules
     status: ingested
@@ -3596,18 +3595,16 @@ chapters:
     path: statutes/ors-109.834.md
   - number: '109.990'
     title: Penalty
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-109.990.md
 - chapter: '110'
   title: Uniform Interstate Family Support Act
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors110.html
   sections:
   - number: '110.500'
     title: Short title
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-110.500.md
   - number: '110.503'
     title: Definitions
     status: ingested
@@ -3795,9 +3792,8 @@ chapters:
     path: statutes/ors-110.608.md
   - number: '110.611'
     title: Choice of law
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-110.611.md
   - number: '110.614'
     title: Notice of registration of order
     status: ingested
@@ -4600,18 +4596,16 @@ chapters:
     path: statutes/ors-114.441.md
   - number: '114.444'
     title: Application
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-114.444.md
   - number: '114.447'
     title: Court approval of settlement of personal injury claim or wrongful death claim
     status: ingested
     path: statutes/ors-114.447.md
   - number: '114.450'
     title: Deferral of requirements
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-114.450.md
   - number: '114.453'
     title: Petition for appointment of personal representative
     status: ingested
@@ -4698,9 +4692,8 @@ chapters:
     path: statutes/ors-114.555.md
   - number: '114.560'
     title: Exclusive remedy
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-114.560.md
   - number: '114.600'
     title: Elective share generally
     status: ingested
@@ -6075,9 +6068,8 @@ chapters:
     path: statutes/ors-125.725.md
   - number: '125.730'
     title: Fees prohibited
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-125.730.md
   - number: '125.800'
     title: Short title
     status: ingested
@@ -6561,109 +6553,89 @@ chapters:
     path: statutes/ors-127.765.md
   - number: '127.800'
     title: Definitions
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-127.800.md
   - number: '127.805'
     title: Who may initiate a written request for medication
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-127.805.md
   - number: '127.810'
     title: Form of the written request
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-127.810.md
   - number: '127.815'
     title: Attending physician responsibilities
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-127.815.md
   - number: '127.820'
     title: Consulting physician confirmation
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-127.820.md
   - number: '127.825'
     title: Counseling referral
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-127.825.md
   - number: '127.830'
     title: Informed decision
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-127.830.md
   - number: '127.835'
     title: Family notification
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-127.835.md
   - number: '127.840'
     title: Written and oral requests
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-127.840.md
   - number: '127.845'
     title: Right to rescind request
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-127.845.md
   - number: '127.850'
     title: Waiting periods
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-127.850.md
   - number: '127.855'
     title: Medical record documentation requirements
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-127.855.md
   - number: '127.865'
     title: Reporting requirements
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-127.865.md
   - number: '127.870'
     title: Effect on construction of wills, contracts and statutes
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-127.870.md
   - number: '127.875'
     title: Insurance or annuity policies
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-127.875.md
   - number: '127.880'
     title: Construction of Act
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-127.880.md
   - number: '127.885'
     title: Immunities; basis for prohibiting health care provider from participation; notification; permissible
       sanctions
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-127.885.md
   - number: '127.890'
     title: Liabilities
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-127.890.md
   - number: '127.892'
     title: Claims by governmental entity for costs incurred
     status: ingested
     path: statutes/ors-127.892.md
   - number: '127.895'
     title: Severability
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-127.895.md
   - number: '127.897'
     title: Form of the request
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-127.897.md
   - number: '127.899'
     title: Short title
     status: ingested
@@ -7119,9 +7091,8 @@ chapters:
   sections:
   - number: '130.001'
     title: UTC 101. Short title
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-130.001.md
   - number: '130.005'
     title: UTC 102. Scope
     status: ingested
@@ -8006,9 +7977,8 @@ chapters:
     path: statutes/ors-131.908.md
   - number: '131.909'
     title: Moneys received
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-131.909.md
   - number: '131.915'
     title: Definitions
     status: ingested
@@ -8572,9 +8542,8 @@ chapters:
     path: statutes/ors-133.408.md
   - number: '133.410'
     title: Short title
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-133.410.md
   - number: '133.420'
     title: Definitions for ORS 133.410 to 133.440
     status: ingested
@@ -9986,7 +9955,7 @@ chapters:
     status: ingested
     path: statutes/ors-136.685.md
   - number: '136.695'
-    title: Evidence obtained in violation of ORS 136.675 or
+    title: Evidence obtained in violation of ORS 136.675 or 136.685 inadmissible
     status: ingested
     path: statutes/ors-136.695.md
   - number: '136.760'
@@ -11525,9 +11494,8 @@ chapters:
     path: statutes/ors-144.617.md
   - number: '144.620'
     title: Short title
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-144.620.md
   - number: '144.622'
     title: “Parole” and “parolee” defined for Uniform Act for Out-of-State Supervision
     status: ingested
@@ -12196,9 +12164,8 @@ chapters:
     path: statutes/ors-15.300.md
   - number: '15.305'
     title: Applicability
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-15.305.md
   - number: '15.320'
     title: Specific types of contracts governed by Oregon law
     status: ingested
@@ -12213,9 +12180,8 @@ chapters:
     path: statutes/ors-15.330.md
   - number: '15.335'
     title: Consent
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-15.335.md
   - number: '15.350'
     title: Choice of law made by parties
     status: ingested
@@ -13259,9 +13225,8 @@ chapters:
     path: statutes/ors-162.415.md
   - number: '162.425'
     title: Misuse of confidential information
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-162.425.md
   - number: '162.455'
     title: Interfering with legislative operations
     status: ingested
@@ -14225,7 +14190,7 @@ chapters:
     path: statutes/ors-164.845.md
   - number: '164.855'
     title: Seizure of trees or special forest products cut or transported in violation of ORS 164.813
-      or
+      or 164.825
     status: ingested
     path: statutes/ors-164.855.md
   - number: '164.857'
@@ -14738,7 +14703,7 @@ chapters:
     status: ingested
     path: statutes/ors-166.260.md
   - number: '166.262'
-    title: Limitation on peace officer’s authority to arrest for violating ORS 166.250 or
+    title: Limitation on peace officer’s authority to arrest for violating ORS 166.250 or 166.370
     status: ingested
     path: statutes/ors-166.262.md
   - number: '166.263'
@@ -15795,9 +15760,8 @@ chapters:
     path: statutes/ors-169.770.md
   - number: '169.800'
     title: Detention of juveniles before conviction and execution of sentence
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-169.800.md
   - number: '169.810'
     title: Assumption of duties by regional correctional facility constitutes assumption by public employer;
       rights of transferred employees
@@ -15991,13 +15955,12 @@ chapters:
     status: ingested
     path: statutes/ors-171.305.md
   - number: '171.315'
-    title: Distribution of ORS 171.325 Certified copy of statute or rule of civil procedure published
-      in Oregon Revised Statutes; form; fee
+    title: Distribution of ORS
     status: ingested
     path: statutes/ors-171.315.md
   - number: '171.325'
     title: Certified copy of statute or rule of civil procedure published in Oregon Revised Statutes;
-      form; fee RECORDS
+      form; fee
     status: ingested
     path: statutes/ors-171.325.md
   - number: '171.405'
@@ -17842,9 +17805,8 @@ chapters:
     path: statutes/ors-18.735.md
   - number: '18.736'
     title: Processing fee
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-18.736.md
   - number: '18.738'
     title: Acceptance or rejection of payments by court administrator
     status: ingested
@@ -17859,9 +17821,8 @@ chapters:
     path: statutes/ors-18.742.md
   - number: '18.745'
     title: Excess payments
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-18.745.md
   - number: '18.750'
     title: Application of ORS 18.750 to 18.760
     status: ingested
@@ -17884,9 +17845,8 @@ chapters:
     path: statutes/ors-18.760.md
   - number: '18.770'
     title: Release of garnishment
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-18.770.md
   - number: '18.775'
     title: Liability of garnishee
     status: ingested
@@ -18291,9 +18251,8 @@ chapters:
   sections:
   - number: '180.010'
     title: Office of Attorney General
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-180.010.md
   - number: '180.020'
     title: Election; term of office
     status: ingested
@@ -18371,9 +18330,8 @@ chapters:
     path: statutes/ors-180.140.md
   - number: '180.150'
     title: Clerks
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-180.150.md
   - number: '180.160'
     title: Charges for services to public agencies; rules
     status: ingested
@@ -19511,9 +19469,8 @@ chapters:
     path: statutes/ors-181a.946.md
   - number: 181A.970
     title: Short title
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-181a.970.md
   - number: 181A.972
     title: Requirements for special campus security providers and private security providers on campuses
       of institutions of higher education
@@ -19521,9 +19478,8 @@ chapters:
     path: statutes/ors-181a.972.md
   - number: 181A.990
     title: Penalties
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-181a.990.md
   - number: 181A.995
     title: Penalties relating to regulation of private security; criminal and civil
     status: ingested
@@ -19952,9 +19908,8 @@ chapters:
     path: statutes/ors-183.497.md
   - number: '183.500'
     title: Appeals
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-183.500.md
   - number: '183.502'
     title: Authority of agencies to use alternative means of dispute resolution; model rules; amendment
       of agreements and forms; agency alternative dispute resolution programs
@@ -20138,9 +20093,8 @@ chapters:
     path: statutes/ors-184.365.md
   - number: '184.370'
     title: Training program
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-184.370.md
   - number: '184.400'
     title: Definitions for ORS 184.400 to 184.408; rules
     status: ingested
@@ -20523,9 +20477,8 @@ chapters:
     path: statutes/ors-184.882.md
   - number: '184.884'
     title: Reports
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-184.884.md
   - number: '184.888'
     title: “Metropolitan planning organization” defined
     status: ingested
@@ -20559,7 +20512,7 @@ chapters:
     status: ingested
     path: statutes/ors-184.906.md
   - number: '184.911'
-    title: Definitions for
+    title: Definitions for 184.911 to 184.925
     status: ingested
     path: statutes/ors-184.911.md
   - number: '184.916'
@@ -20572,9 +20525,8 @@ chapters:
     path: statutes/ors-184.920.md
   - number: '184.925'
     title: Rules
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-184.925.md
 - chapter: '185'
   title: Oregon Disabilities Commission; Commissions on Hispanic Affairs, Black Affairs, and Asian and
     Pacific Islander Affairs; Commission for Women
@@ -20744,7 +20696,8 @@ chapters:
     path: statutes/ors-186.510.md
   - number: '186.520'
     title: Compact provisions
-    status: not_ingested
+    status: ingested
+    path: statutes/ors-186.520.md
 - chapter: '187'
   title: Holidays; Standard of Time; Commemorations
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors187.html
@@ -20771,9 +20724,8 @@ chapters:
     path: statutes/ors-187.203.md
   - number: '187.206'
     title: Minoru Yasui Day
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-187.206.md
   - number: '187.210'
     title: Asian American Heritage Month
     status: ingested
@@ -20820,9 +20772,8 @@ chapters:
     path: statutes/ors-187.236.md
   - number: '187.239'
     title: Lupus Awareness Month
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-187.239.md
   - number: '187.240'
     title: Holodomor Remembrance Day
     status: ingested
@@ -20873,9 +20824,8 @@ chapters:
     path: statutes/ors-187.266.md
   - number: '187.267'
     title: Bracero Program Day
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-187.267.md
   - number: '187.269'
     title: Independent Media Week
     status: ingested
@@ -20902,14 +20852,12 @@ chapters:
     path: statutes/ors-187.284.md
   - number: '187.287'
     title: ALS Awareness Month
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-187.287.md
   - number: '187.290'
     title: PANDAS/PANS Awareness Day
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-187.290.md
   - number: '187.293'
     title: Crater Lake National Park Day
     status: ingested
@@ -20932,9 +20880,8 @@ chapters:
     path: statutes/ors-187.305.md
   - number: '187.308'
     title: Oregon Adoption Day
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-187.308.md
   - number: '187.311'
     title: Oregon Youth Suicide Awareness Day
     status: ingested
@@ -20949,14 +20896,12 @@ chapters:
     path: statutes/ors-187.317.md
   - number: '187.320'
     title: Oregon Truffle Month
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-187.320.md
   - number: '187.323'
     title: Nowruz Day
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-187.323.md
 - chapter: '188'
   title: Congressional and Legislative Districts; Reapportionment
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors188.html
@@ -21011,9 +20956,8 @@ chapters:
   sections:
   - number: '19.005'
     title: Definitions
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-19.005.md
   - number: '19.205'
     title: Appealable judgments and orders
     status: ingested
@@ -22845,9 +22789,8 @@ chapters:
     path: statutes/ors-196.550.md
   - number: '196.555'
     title: Reporting; rules
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-196.555.md
   - number: '196.565'
     title: Oregon Ocean Science Trust; members; terms; compensation and expenses; rules
     status: ingested
@@ -23009,9 +22952,8 @@ chapters:
     path: statutes/ors-196.688.md
   - number: '196.692'
     title: Rules
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-196.692.md
   - number: '196.795'
     title: Streamlining process for administering state removal or fill permits; application for state
       program general permit; periodic reports to legislative committee
@@ -23147,9 +23089,8 @@ chapters:
     path: statutes/ors-196.917.md
   - number: '196.919'
     title: Memoranda of understanding
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-196.919.md
   - number: '196.921'
     title: Applicability; rules
     status: ingested
@@ -23197,9 +23138,8 @@ chapters:
     path: statutes/ors-197.020.md
   - number: '197.022'
     title: Policy regarding ORS 215.433 and 227.184
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-197.022.md
   - number: '197.030'
     title: Land Conservation and Development Commission; members; appointment; confirmation; term; vacancies
     status: ingested
@@ -24763,9 +24703,8 @@ chapters:
     path: statutes/ors-199.705.md
   - number: '199.710'
     title: Short title
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-199.710.md
   - number: '199.715'
     title: City-county consolidation authorized
     status: ingested
@@ -25650,9 +25589,8 @@ chapters:
     path: statutes/ors-205.140.md
   - number: '205.150'
     title: Seal of clerk
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-205.150.md
   - number: '205.160'
     title: Indexes kept by county clerk; use of alternative recording method allowed
     status: ingested
@@ -25866,9 +25804,8 @@ chapters:
     path: statutes/ors-206.355.md
   - number: '206.991'
     title: Penalties
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-206.991.md
 - chapter: '208'
   title: County Treasurers
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors208.html
@@ -27642,9 +27579,8 @@ chapters:
   sections:
   - number: '223.001'
     title: Definitions
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-223.001.md
   - number: '223.005'
     title: Appropriation and condemnation for public use within and without city limits
     status: ingested
@@ -29017,9 +28953,8 @@ chapters:
     path: statutes/ors-236.640.md
   - number: '236.990'
     title: Penalties
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-236.990.md
 - chapter: '237'
   title: PUBLIC EMPLOYEE RETIREMENT GENERALLY
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors237.html
@@ -29027,13 +28962,13 @@ chapters:
   - number: '237.007'
     title: and amending
     status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    note: the chapter page prints this number only as the bracket stub of a repealed or renumbered section;
+      no section in force is printed under it; not ingested
   - number: '237.201'
     title: and
     status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    note: the chapter page prints this number only as the bracket stub of a repealed or renumbered section;
+      no section in force is printed under it; not ingested
   - number: '237.350'
     title: Definitions for ORS 237.350 to 237.380
     status: ingested
@@ -30243,9 +30178,8 @@ chapters:
   sections:
   - number: '240.005'
     title: Short title
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-240.005.md
   - number: '240.010'
     title: Purpose of chapter
     status: ingested
@@ -30548,9 +30482,8 @@ chapters:
     path: statutes/ors-241.055.md
   - number: '241.990'
     title: Penalties; jurisdiction
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-241.990.md
   - number: '241.065'
     title: County civil service commission; members; compensation
     status: ingested
@@ -30779,9 +30712,8 @@ chapters:
     path: statutes/ors-242.050.md
   - number: '242.310'
     title: Short title
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-242.310.md
   - number: '242.320'
     title: Definitions for ORS 242.310 to 242.640
     status: ingested
@@ -30884,9 +30816,8 @@ chapters:
     path: statutes/ors-242.635.md
   - number: '242.640'
     title: Prohibited conduct
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-242.640.md
   - number: '242.702'
     title: Definitions for ORS 242.702 to 242.824
     status: ingested
@@ -33000,9 +32931,8 @@ chapters:
     path: statutes/ors-25.424.md
   - number: '25.427'
     title: Rules
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-25.427.md
   - number: '25.501'
     title: Definitions for ORS 25.501 to 25.556
     status: ingested
@@ -33838,7 +33768,7 @@ chapters:
     status: ingested
     path: statutes/ors-254.095.md
   - number: '254.098'
-    title: Expenses for change in information filed under ORS 254.085 or
+    title: Expenses for change in information filed under ORS 254.085 or 254.095
     status: ingested
     path: statutes/ors-254.098.md
   - number: '254.103'
@@ -34718,9 +34648,8 @@ chapters:
   sections:
   - number: '261.005'
     title: Short title
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-261.005.md
   - number: '261.007'
     title: Policy
     status: ingested
@@ -36366,9 +36295,8 @@ chapters:
     path: statutes/ors-271.530.md
   - number: '271.540'
     title: County or city operation of industrial facility; exception
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-271.540.md
   - number: '271.600'
     title: Use of term “squaw”; exceptions
     status: ingested
@@ -37678,9 +37606,8 @@ chapters:
   sections:
   - number: '276.001'
     title: Definitions
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-276.001.md
   - number: '276.002'
     title: Control of State Capitol; disposition of rentals
     status: ingested
@@ -38484,9 +38411,8 @@ chapters:
   sections:
   - number: 279A.005
     title: Short title
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-279a.005.md
   - number: 279A.010
     title: Definitions for Public Contracting Code
     status: ingested
@@ -38529,9 +38455,8 @@ chapters:
     path: statutes/ors-279a.070.md
   - number: 279A.075
     title: Delegation
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-279a.075.md
   - number: 279A.100
     title: Affirmative action; limited competition permitted
     status: ingested
@@ -38782,9 +38707,8 @@ chapters:
     path: statutes/ors-279b.080.md
   - number: 279B.085
     title: Special procurements
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-279b.085.md
   - number: 279B.100
     title: Cancellation, rejection, delay of invitations for bids or requests for proposals
     status: ingested
@@ -38914,9 +38838,8 @@ chapters:
     path: statutes/ors-279c.005.md
   - number: 279C.010
     title: Applicability
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-279c.010.md
   - number: 279C.100
     title: Definitions for ORS 279C.100 to 279C.125
     status: ingested
@@ -40293,9 +40216,8 @@ chapters:
     path: statutes/ors-285a.106.md
   - number: 285A.108
     title: Rules
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-285a.108.md
   - number: 285A.116
     title: Regions for job development; economic innovation coordination
     status: ingested
@@ -41683,9 +41605,8 @@ chapters:
     path: statutes/ors-285c.420.md
   - number: 285C.495
     title: Short title
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-285c.495.md
   - number: 285C.500
     title: Definitions for ORS 285C.500 to 285C.506
     status: ingested
@@ -44677,9 +44598,8 @@ chapters:
     path: statutes/ors-297.765.md
   - number: '297.990'
     title: Penalties
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-297.990.md
 - chapter: '3'
   title: Circuit Courts Generally
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors003.html
@@ -45035,9 +44955,8 @@ chapters:
     path: statutes/ors-30.240.md
   - number: '30.250'
     title: Amount of judgment
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-30.250.md
   - number: '30.260'
     title: Definitions for ORS 30.260 to 30.300
     status: ingested
@@ -46155,9 +46074,8 @@ chapters:
     path: statutes/ors-305.480.md
   - number: '305.485'
     title: Records
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-305.485.md
   - number: '305.487'
     title: Findings and policy
     status: ingested
@@ -46500,9 +46418,8 @@ chapters:
     path: statutes/ors-305.845.md
   - number: '305.850'
     title: Use of collection agency
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-305.850.md
   - number: '305.860'
     title: Statement of rights of taxpayers; distribution
     status: ingested
@@ -46639,7 +46556,8 @@ chapters:
     path: statutes/ors-306.805.md
   - number: '306.815'
     title: Tax on transfer of real property prohibited; exceptions
-    status: not_ingested
+    status: ingested
+    path: statutes/ors-306.815.md
 - chapter: '307'
   title: Property Subject to Taxation; Exemptions
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors307.html
@@ -46777,7 +46695,7 @@ chapters:
     status: ingested
     path: statutes/ors-307.150.md
   - number: '307.155'
-    title: When land exempt under ORS 97.660, 307.140 or
+    title: When land exempt under ORS 97.660, 307.140 or 307.150 taxable; lien
     status: ingested
     path: statutes/ors-307.155.md
   - number: '307.158'
@@ -46846,9 +46764,8 @@ chapters:
     path: statutes/ors-307.197.md
   - number: '307.200'
     title: Public ways
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-307.200.md
   - number: '307.203'
     title: Mobile home or manufactured dwelling parks financed by Housing and Community Services Department
       revenue bonds
@@ -47396,9 +47313,8 @@ chapters:
     path: statutes/ors-307.831.md
   - number: '307.835'
     title: Cargo containers
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-307.835.md
   - number: '307.841'
     title: Definitions for ORS 307.841 to 307.867
     status: ingested
@@ -48089,9 +48005,8 @@ chapters:
   sections:
   - number: 308A.050
     title: Legislative intent
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-308a.050.md
   - number: 308A.053
     title: Definitions for ORS 308A.050 to 308A.128
     status: ingested
@@ -48900,14 +48815,12 @@ chapters:
     path: statutes/ors-310.204.md
   - number: '310.206'
     title: 1997-1998 tax certification notice
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-310.206.md
   - number: '310.208'
     title: 1997-1998 urban renewal certification
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-310.208.md
   - number: '310.210'
     title: Measure 5 imposed tax estimate
     status: ingested
@@ -48975,9 +48888,8 @@ chapters:
     path: statutes/ors-310.240.md
   - number: '310.242'
     title: 1997-1998 compression of consolidated rates
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-310.242.md
   - number: '310.244'
     title: Adjustment of city’s post-compression tax rate under certain circumstances
     status: ingested
@@ -49868,7 +49780,7 @@ chapters:
     status: ingested
     path: statutes/ors-312.290.md
   - number: '312.300'
-    title: Effect of irregularities and omissions on sales made pursuant to ORS 312.270 or
+    title: Effect of irregularities and omissions on sales made pursuant to ORS 312.270 or 312.290
     status: ingested
     path: statutes/ors-312.300.md
   - number: '312.310'
@@ -50642,9 +50554,7 @@ chapters:
     status: ingested
     path: statutes/ors-315.063.md
   - number: '315.068'
-    title: Claim of right income repayment adjustments (Temporary provisions relating to personal income
-      tax credit allowed based on payment of pass-through business alternative income tax are compiled
-      as notes following
+    title: Claim of right income repayment adjustments
     status: ingested
     path: statutes/ors-315.068.md
   - number: '315.104'
@@ -51021,9 +50931,8 @@ chapters:
   sections:
   - number: '316.002'
     title: Short title
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-316.002.md
   - number: '316.003'
     title: Goals
     status: ingested
@@ -51316,9 +51225,8 @@ chapters:
     path: statutes/ors-316.218.md
   - number: '316.219'
     title: Rules
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-316.219.md
   - number: '316.220'
     title: Alternative withholding requirements for qualifying film production compensation; rules; refund
       prohibition
@@ -51614,9 +51522,8 @@ chapters:
     path: statutes/ors-316.787.md
   - number: '316.792'
     title: Military pay
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-316.792.md
   - number: '316.795'
     title: Exemption for payments to tenants of manufactured dwelling parks upon termination of rental
       agreement
@@ -51754,9 +51661,8 @@ chapters:
   sections:
   - number: '317.005'
     title: Short title
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-317.005.md
   - number: '317.010'
     title: Definitions
     status: ingested
@@ -52463,9 +52369,8 @@ chapters:
     path: statutes/ors-319.420.md
   - number: '319.510'
     title: Short title
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-319.510.md
   - number: '319.520'
     title: Definitions for ORS 319.510 to 319.880
     status: ingested
@@ -53310,9 +53215,8 @@ chapters:
   sections:
   - number: '323.005'
     title: Short title
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-323.005.md
   - number: '323.010'
     title: Definitions for ORS 323.005 to 323.482
     status: ingested
@@ -57315,9 +57219,8 @@ chapters:
     path: statutes/ors-339.520.md
   - number: '339.650'
     title: “Traffic patrol” defined for ORS 339.650 to 339.665
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-339.650.md
   - number: '339.655'
     title: Traffic patrols authorized; medical benefits; rules
     status: ingested
@@ -57827,9 +57730,8 @@ chapters:
     path: statutes/ors-341.022.md
   - number: '341.024'
     title: Rules
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-341.024.md
   - number: '341.025'
     title: Petition for formation of district
     status: ingested
@@ -58291,9 +58193,8 @@ chapters:
   sections:
   - number: '342.120'
     title: Definitions for chapter
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-342.120.md
   - number: '342.121'
     title: Teacher and administrator licensing; certification
     status: ingested
@@ -59344,9 +59245,8 @@ chapters:
     path: statutes/ors-345.995.md
   - number: '345.997'
     title: Civil penalty credited to General Fund
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-345.997.md
 - chapter: '346'
   title: Programs for Persons Who Are Deaf, Hard of Hearing, Deaf-Blind or Blind
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors346.html
@@ -59404,9 +59304,8 @@ chapters:
     path: statutes/ors-346.080.md
   - number: '346.090'
     title: Short title
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-346.090.md
   - number: '346.091'
     title: Legislative findings; school district responsibilities related to children who are deaf, hard
       of hearing or deaf-blind
@@ -61684,9 +61583,8 @@ chapters:
     path: statutes/ors-357.975.md
   - number: '357.990'
     title: Penalties
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-357.990.md
 - chapter: '358'
   title: Oregon Historical and Heritage Agencies, Programs and Tax Provisions; Museums; Local Symphonies
     and Bands; Archaeological Objects and Sites
@@ -62298,9 +62196,8 @@ chapters:
     path: statutes/ors-359.250.md
   - number: '359.255'
     title: Attorney fees
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-359.255.md
   - number: '359.300'
     title: Definitions for ORS 359.300 to 359.315
     status: ingested
@@ -64935,7 +64832,7 @@ chapters:
     status: ingested
     path: statutes/ors-374.430.md
   - number: '374.990'
-    title: Penalty for violation of ORS 374.305 or rule adopted under ORS 374.309 or
+    title: Penalty for violation of ORS 374.305 or rule adopted under ORS 374.309 or 374.310
     status: ingested
     path: statutes/ors-374.990.md
 - chapter: '376'
@@ -65074,9 +64971,8 @@ chapters:
     path: statutes/ors-376.505.md
   - number: '376.507'
     title: Definition of “transportation of the raw products of the forest”
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-376.507.md
   - number: '376.510'
     title: Right to acquire and condemn land for logging road
     status: ingested
@@ -66192,9 +66088,8 @@ chapters:
     path: statutes/ors-384.435.md
   - number: '384.440'
     title: Free ferry operation
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-384.440.md
   - number: '384.445'
     title: Ferry between Umatilla, Oregon, and Plymouth, Washington
     status: ingested
@@ -68006,9 +67901,8 @@ chapters:
     path: statutes/ors-401.234.md
   - number: '401.236'
     title: Rules
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-401.236.md
   - number: '401.239'
     title: Critical service providers; credentialing; rules
     status: ingested
@@ -68288,9 +68182,8 @@ chapters:
     path: statutes/ors-402.020.md
   - number: '402.100'
     title: Short title
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-402.100.md
   - number: '402.105'
     title: Emergency Management Assistance Compact
     status: ingested
@@ -68362,18 +68255,16 @@ chapters:
   - number: '403.115'
     title: 9-1-1 as primary emergency number; participation in emergency communications system; telephone
       book emergency listings; requirements
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-403.115.md
   - number: '403.120'
     title: Oregon Department of Emergency Management duties and powers; rules
     status: ingested
     path: statutes/ors-403.120.md
   - number: '403.130'
     title: 9-1-1 jurisdiction plan; requirements; review; revised plans
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-403.130.md
   - number: '403.132'
     title: Provision of location of cellular device to law enforcement agency; rules
     status: ingested
@@ -68717,9 +68608,8 @@ chapters:
     path: statutes/ors-404.130.md
   - number: '404.135'
     title: Investigative subpoena
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-404.135.md
   - number: '404.200'
     title: Definitions for ORS 404.200 to 404.215
     status: ingested
@@ -69508,7 +69398,7 @@ chapters:
     status: ingested
     path: statutes/ors-409.010.md
   - number: '409.025'
-    title: Definitions for
+    title: Definitions for 409.025 and 409.027
     status: ingested
     path: statutes/ors-409.025.md
   - number: '409.027'
@@ -70238,9 +70128,8 @@ chapters:
     path: statutes/ors-410.855.md
   - number: '410.890'
     title: Civil penalty
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-410.890.md
 - chapter: '411'
   title: Public Assistance and Medical Assistance
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors411.html
@@ -70712,9 +70601,8 @@ chapters:
     path: statutes/ors-411.970.md
   - number: '411.990'
     title: Penalties
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-411.990.md
 - chapter: '412'
   title: Temporary Assistance for Needy Families
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors412.html
@@ -71364,7 +71252,7 @@ chapters:
     status: ingested
     path: statutes/ors-414.135.md
   - number: '414.145'
-    title: Implementation of ORS 414.115, 414.125 or
+    title: Implementation of ORS 414.115, 414.125 or 414.135
     status: ingested
     path: statutes/ors-414.145.md
   - number: '414.150'
@@ -71422,9 +71310,8 @@ chapters:
     path: statutes/ors-414.318.md
   - number: '414.320'
     title: Rules
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-414.320.md
   - number: '414.324'
     title: Prohibition on requiring prior authorization or step therapy for human immunodeficiency virus
       drugs
@@ -72017,7 +71904,7 @@ chapters:
     status: ingested
     path: statutes/ors-415.057.md
   - number: '415.061'
-    title: Definitions for
+    title: Definitions for 415.061 to 415.067
     status: ingested
     path: statutes/ors-415.061.md
   - number: '415.062'
@@ -72222,9 +72109,8 @@ chapters:
     path: statutes/ors-415.512.md
   - number: '415.900'
     title: Civil penalties
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-415.900.md
 - chapter: '416'
   title: Recovery and Reimbursement of Aid
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors416.html
@@ -72985,7 +72871,7 @@ chapters:
     status: ingested
     path: statutes/ors-418.345.md
   - number: '418.351'
-    title: Definitions for
+    title: Definitions for 418.351 to 418.357
     status: ingested
     path: statutes/ors-418.351.md
   - number: '418.353'
@@ -73097,9 +72983,8 @@ chapters:
     path: statutes/ors-418.595.md
   - number: '418.598'
     title: Rules
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-418.598.md
   - number: '418.606'
     title: Definitions
     status: ingested
@@ -76848,9 +76733,8 @@ chapters:
     path: statutes/ors-427.107.md
   - number: '427.109'
     title: Complaint procedures
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-427.109.md
   - number: '427.115'
     title: Assessment of service needs and determination of service rate; rules
     status: ingested
@@ -77330,9 +77214,8 @@ chapters:
     path: statutes/ors-430.380.md
   - number: '430.381'
     title: Construction
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-430.381.md
   - number: '430.383'
     title: Findings and policy
     status: ingested
@@ -77538,9 +77421,8 @@ chapters:
     path: statutes/ors-430.620.md
   - number: '430.624'
     title: 9-8-8 Trust Fund
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-430.624.md
   - number: '430.626'
     title: Definitions
     status: ingested
@@ -77798,9 +77680,8 @@ chapters:
     path: statutes/ors-431.001.md
   - number: '431.003'
     title: Definitions
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-431.003.md
   - number: '431.035'
     title: Power of Director of Oregon Health Authority to delegate functions; Public Health Director;
       appointment; duties
@@ -78071,9 +77952,8 @@ chapters:
     path: statutes/ors-431.760.md
   - number: '431.990'
     title: Penalties
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-431.990.md
 - chapter: 431A
   title: Public Health Programs and Activities
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors431A.html
@@ -78290,7 +78170,7 @@ chapters:
     status: ingested
     path: statutes/ors-431a.273.md
   - number: 431A.275
-    title: Civil penalty for violation of ORS 431A.258, 431A.260 or
+    title: Civil penalty for violation of ORS 431A.258, 431A.260 or 431A.263
     status: ingested
     path: statutes/ors-431a.275.md
   - number: 431A.278
@@ -78318,7 +78198,7 @@ chapters:
     status: ingested
     path: statutes/ors-431a.345.md
   - number: 431A.349
-    title: Civil penalty for violation of ORS 431A.340 or
+    title: Civil penalty for violation of ORS 431A.340 or 431A.345; rules; statements of compliance
     status: ingested
     path: statutes/ors-431a.349.md
   - number: 431A.350
@@ -78342,7 +78222,7 @@ chapters:
     status: ingested
     path: statutes/ors-431a.360.md
   - number: 431A.363
-    title: Civil penalty for violation of ORS 431A.355 or
+    title: Civil penalty for violation of ORS 431A.355 or 431A.358; hearing
     status: ingested
     path: statutes/ors-431a.363.md
   - number: 431A.365
@@ -79289,9 +79169,8 @@ chapters:
     path: statutes/ors-433.767.md
   - number: '433.770'
     title: Enforcement
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-433.770.md
   - number: '433.800'
     title: Definitions for ORS 433.800 to 433.830
     status: ingested
@@ -79424,7 +79303,7 @@ chapters:
     status: ingested
     path: statutes/ors-435.130.md
   - number: '435.190'
-    title: Definitions for
+    title: Definitions for 435.190 to 435.245
     status: ingested
     path: statutes/ors-435.190.md
   - number: '435.205'
@@ -80474,9 +80353,8 @@ chapters:
     path: statutes/ors-441.690.md
   - number: '441.695'
     title: Conduct of investigation
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-441.695.md
   - number: '441.697'
     title: Prescribed drug supply for unscheduled therapeutic leave from long term care facility; dispensing
       of drugs by registered nurse
@@ -80665,7 +80543,7 @@ chapters:
     status: ingested
     path: statutes/ors-441.991.md
   - number: '441.992'
-    title: Civil penalty for violation of ORS 441.048 or
+    title: Civil penalty for violation of ORS 441.048 or 441.049
     status: ingested
     path: statutes/ors-441.992.md
   - number: '441.993'
@@ -81374,9 +81252,8 @@ chapters:
     path: statutes/ors-443.455.md
   - number: '443.460'
     title: Exemptions
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-443.460.md
   - number: '443.465'
     title: Secure residential treatment homes and facilities; rules
     status: ingested
@@ -81855,7 +81732,7 @@ chapters:
     status: ingested
     path: statutes/ors-446.260.md
   - number: '446.271'
-    title: Civil penalty for violation of ORS 446.003 to 446.200 or
+    title: Civil penalty for violation of ORS 446.003 to 446.200 or 446.225 to 446.285 or related rules
     status: ingested
     path: statutes/ors-446.271.md
   - number: '446.280'
@@ -82468,9 +82345,8 @@ chapters:
     path: statutes/ors-448.273.md
   - number: '448.277'
     title: Authority as administrator
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-448.277.md
   - number: '448.278'
     title: Program for regulating cross-connections and backflow assemblies; fees
     status: ingested
@@ -82691,7 +82567,7 @@ chapters:
     status: ingested
     path: statutes/ors-45.400.md
   - number: '45.900'
-    title: Penalty for violation of ORS 45.135 or
+    title: Penalty for violation of ORS 45.135 or 45.138
     status: ingested
     path: statutes/ors-45.900.md
 - chapter: '450'
@@ -83195,9 +83071,8 @@ chapters:
     path: statutes/ors-450.989.md
   - number: '450.990'
     title: Penalties
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-450.990.md
 - chapter: '451'
   title: County Service Facilities
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors451.html
@@ -83535,9 +83410,8 @@ chapters:
     path: statutes/ors-453.175.md
   - number: '453.185'
     title: False representation by purchaser prohibited
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-453.185.md
   - number: '453.205'
     title: Definitions for ORS 453.205 to 453.275
     status: ingested
@@ -83569,9 +83443,8 @@ chapters:
     path: statutes/ors-453.265.md
   - number: '453.275'
     title: Civil penalty
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-453.275.md
   - number: '453.307'
     title: Definitions for ORS 453.307 to 453.414
     status: ingested
@@ -84770,9 +84643,8 @@ chapters:
     path: statutes/ors-455.450.md
   - number: '455.453'
     title: Additional prohibitions
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-455.453.md
   - number: '455.455'
     title: Building inspection and plan review; license required; exception
     status: ingested
@@ -86100,9 +85972,8 @@ chapters:
     path: statutes/ors-458.525.md
   - number: '458.528'
     title: Policy on homelessness
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-458.528.md
   - number: '458.530'
     title: Policy on hunger
     status: ingested
@@ -86220,9 +86091,8 @@ chapters:
     path: statutes/ors-458.735.md
   - number: '458.740'
     title: Project facilitation
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-458.740.md
 - chapter: '459'
   title: Solid Waste Management
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors459.html
@@ -87005,9 +86875,8 @@ chapters:
     path: statutes/ors-459a.335.md
   - number: 459A.340
     title: Duties of department
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-459a.340.md
   - number: 459A.345
     title: Rules
     status: ingested
@@ -87363,9 +87232,8 @@ chapters:
     path: statutes/ors-459a.860.md
   - number: 459A.863
     title: Definitions
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-459a.863.md
   - number: 459A.866
     title: Determining producers of covered products
     status: ingested
@@ -87508,9 +87376,8 @@ chapters:
     path: statutes/ors-459a.968.md
   - number: 459A.975
     title: Rules
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-459a.975.md
 - chapter: '46'
   title: Small Claims Department of Circuit Court
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors046.html
@@ -88012,7 +87879,8 @@ chapters:
     status: ingested
     path: statutes/ors-462.062.md
   - number: '462.065'
-    title: Security for association receiving payments under ORS 462.057 or
+    title: Security for association receiving payments under ORS 462.057 or 462.062; fee charged by association
+      receiving payments under ORS 462.140
     status: ingested
     path: statutes/ors-462.065.md
   - number: '462.067'
@@ -89542,9 +89410,8 @@ chapters:
     path: statutes/ors-466.994.md
   - number: '466.995'
     title: Criminal penalties
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-466.995.md
 - chapter: '467'
   title: Noise Control
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors467.html
@@ -91040,9 +90907,8 @@ chapters:
     path: statutes/ors-468b.116.md
   - number: 468B.118
     title: Fees
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-468b.118.md
   - number: 468B.120
     title: Definitions for ORS 468B.120 to 468B.135
     status: ingested
@@ -91184,7 +91050,7 @@ chapters:
     status: ingested
     path: statutes/ors-468b.200.md
   - number: 468B.203
-    title: Applicability of
+    title: Applicability of 468B.200 to 468B.230
     status: ingested
     path: statutes/ors-468b.203.md
   - number: 468B.205
@@ -91268,9 +91134,8 @@ chapters:
     path: statutes/ors-468b.335.md
   - number: 468B.337
     title: Liquefied natural gas
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-468b.337.md
   - number: 468B.340
     title: Legislative findings and intent
     status: ingested
@@ -91372,9 +91237,8 @@ chapters:
     path: statutes/ors-468b.435.md
   - number: 468B.437
     title: Rules
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-468b.437.md
   - number: 468B.450
     title: Willful or negligent discharge of oil; civil penalty; authority of director to mitigate
     status: ingested
@@ -91401,9 +91265,8 @@ chapters:
     path: statutes/ors-468b.495.md
   - number: 468B.500
     title: Contents of plan
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-468b.500.md
   - number: 468B.510
     title: Seismic vulnerability assessment required for bulk oils or liquid fuels terminal; rules
     status: ingested
@@ -91458,9 +91321,8 @@ chapters:
     path: statutes/ors-469.010.md
   - number: '469.020'
     title: Definitions
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-469.020.md
   - number: '469.030'
     title: State Department of Energy; duties
     status: ingested
@@ -91899,9 +91761,8 @@ chapters:
     path: statutes/ors-469.582.md
   - number: '469.583'
     title: Rules
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-469.583.md
   - number: '469.584'
     title: Findings
     status: ingested
@@ -91995,9 +91856,8 @@ chapters:
     path: statutes/ors-469.623.md
   - number: '469.626'
     title: Rulemaking authority
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-469.626.md
   - number: '469.629'
     title: Contract labor standards for offshore wind energy and port development projects; workforce
       development agreement; use of public moneys; compliance; rules
@@ -92378,9 +92238,8 @@ chapters:
     path: statutes/ors-469a.185.md
   - number: 469A.200
     title: Penalty
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-469a.200.md
   - number: 469A.205
     title: Green power rate
     status: ingested
@@ -92716,9 +92575,8 @@ chapters:
   sections:
   - number: '470.050'
     title: Definitions
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-470.050.md
   - number: '470.060'
     title: Application for financing; content; fee
     status: ingested
@@ -95338,7 +95196,7 @@ chapters:
     status: ingested
     path: statutes/ors-475c.245.md
   - number: 475C.249
-    title: Purpose of license issued under ORS 475C.005 to 475C.525 or
+    title: Purpose of license issued under ORS 475C.005 to 475C.525 or 475C.548
     status: ingested
     path: statutes/ors-475c.249.md
   - number: 475C.253
@@ -95887,9 +95745,8 @@ chapters:
     path: statutes/ors-475c.770.md
   - number: 475C.773
     title: Short title
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-475c.773.md
   - number: 475C.777
     title: Definitions for ORS 475C.770 to 475C.919
     status: ingested
@@ -96322,9 +96179,8 @@ chapters:
     path: statutes/ors-476.396.md
   - number: '476.398'
     title: Annual reports
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-476.398.md
   - number: '476.410'
     title: Standard thread hose couplings and hydrant fittings required
     status: ingested
@@ -96347,9 +96203,8 @@ chapters:
     path: statutes/ors-476.445.md
   - number: '476.510'
     title: Short title
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-476.510.md
   - number: '476.515'
     title: Other officers authorized to act when Governor unavailable
     status: ingested
@@ -98098,9 +97953,8 @@ chapters:
   sections:
   - number: '496.002'
     title: Short title
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-496.002.md
   - number: '496.004'
     title: Definitions
     status: ingested
@@ -98291,8 +98145,7 @@ chapters:
     status: ingested
     path: statutes/ors-496.252.md
   - number: '496.254'
-    title: Oregon Conservation and Recreation Advisory Committee PRIVATE FOREST ACCORD MITIGATION (Temporary
-      provisions relating to the Private Forest Accord are compiled as notes preceding
+    title: Oregon Conservation and Recreation Advisory Committee
     status: ingested
     path: statutes/ors-496.254.md
   - number: '496.257'
@@ -98383,9 +98236,8 @@ chapters:
     path: statutes/ors-496.350.md
   - number: '496.375'
     title: “Nongame wildlife” defined
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-496.375.md
   - number: '496.385'
     title: Nongame Wildlife Fund
     status: ingested
@@ -98639,9 +98491,8 @@ chapters:
     path: statutes/ors-497.026.md
   - number: '497.032'
     title: Duplicate licenses, tags and permits; fees
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-497.032.md
   - number: '497.036'
     title: Inspection of licenses, tags, permits and wildlife
     status: ingested
@@ -99702,9 +99553,8 @@ chapters:
     path: statutes/ors-508.460.md
   - number: '508.465'
     title: Licenses nontransferable
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-508.465.md
   - number: '508.470'
     title: When licenses expire; renewal
     status: ingested
@@ -100222,9 +100072,8 @@ chapters:
     path: statutes/ors-509.375.md
   - number: '509.385'
     title: Exceptions
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-509.385.md
   - number: '509.415'
     title: Gear used in taking crab; selling crabs unlawfully taken
     status: ingested
@@ -100504,9 +100353,8 @@ chapters:
     path: statutes/ors-516.010.md
   - number: '516.020'
     title: Creation of department
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-516.020.md
   - number: '516.030'
     title: Duties of department
     status: ingested
@@ -100754,9 +100602,8 @@ chapters:
     path: statutes/ors-517.735.md
   - number: '517.740'
     title: Rules
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-517.740.md
   - number: '517.750'
     title: Definitions for ORS 517.702 to 517.989
     status: ingested
@@ -101824,9 +101671,8 @@ chapters:
   sections:
   - number: '526.005'
     title: Definitions
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-526.005.md
   - number: '526.008'
     title: State Forestry Department
     status: ingested
@@ -102429,9 +102275,8 @@ chapters:
     path: statutes/ors-527.360.md
   - number: '527.370'
     title: Disposition of receipts
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-527.370.md
   - number: '527.610'
     title: Short title
     status: ingested
@@ -102964,9 +102809,8 @@ chapters:
     path: statutes/ors-530.255.md
   - number: '530.280'
     title: State Forestry General Obligation Bond Fund
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-530.280.md
   - number: '530.460'
     title: Lands suited for growing forest products to be designated Common School Forest Lands and withdrawn
       from sale
@@ -103477,9 +103321,8 @@ chapters:
     path: statutes/ors-537.101.md
   - number: '537.110'
     title: Public ownership of waters
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-537.110.md
   - number: '537.120'
     title: Right of appropriation; vested rights protected
     status: ingested
@@ -103846,9 +103689,8 @@ chapters:
     path: statutes/ors-537.515.md
   - number: '537.525'
     title: Policy
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-537.525.md
   - number: '537.531'
     title: Legislative findings
     status: ingested
@@ -103885,7 +103727,8 @@ chapters:
     status: ingested
     path: statutes/ors-537.595.md
   - number: '537.605'
-    title: Registration of right to appropriate ground water claimed under ORS 537.585 or
+    title: Registration of right to appropriate ground water claimed under ORS 537.585 or 537.595; registration
+      statement
     status: ingested
     path: statutes/ors-537.605.md
   - number: '537.610'
@@ -104103,7 +103946,7 @@ chapters:
     status: ingested
     path: statutes/ors-537.791.md
   - number: '537.793'
-    title: Effect of failure to comply with ORS 537.789 or
+    title: Effect of failure to comply with ORS 537.789 or 537.791
     status: ingested
     path: statutes/ors-537.793.md
   - number: '537.795'
@@ -105519,9 +105362,8 @@ chapters:
     path: statutes/ors-541.989.md
   - number: '541.990'
     title: Penalties
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-541.990.md
 - chapter: '542'
   title: Water Resource Surveys and Projects; Compacts
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors542.html
@@ -106061,9 +105903,8 @@ chapters:
   sections:
   - number: '545.001'
     title: Short title
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-545.001.md
   - number: '545.002'
     title: Definitions
     status: ingested
@@ -107254,9 +107095,8 @@ chapters:
     path: statutes/ors-547.755.md
   - number: '547.990'
     title: Penalties
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-547.990.md
 - chapter: '548'
   title: Provisions Applicable Both to Drainage Districts and to Irrigation
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors548.html
@@ -109416,9 +109256,8 @@ chapters:
   sections:
   - number: '564.010'
     title: Definition
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-564.010.md
   - number: '564.020'
     title: Wildflower protection
     status: ingested
@@ -110052,9 +109891,8 @@ chapters:
     path: statutes/ors-568.900.md
   - number: '568.903'
     title: “Landowner” defined
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-568.903.md
   - number: '568.906'
     title: Plan implementation to involve local agencies
     status: ingested
@@ -110132,8 +109970,9 @@ chapters:
   - number: '569.150'
     title: and
     status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    note: 'no section in force and no repealed-section stub is printed under this number: no paragraph
+      of the chapter page opens with it, so it occurs only in the table of contents or inside other text;
+      not ingested'
   - number: '569.175'
     title: Definitions for ORS 569.175 to 569.195
     status: ingested
@@ -112071,9 +111910,8 @@ chapters:
     path: statutes/ors-586.720.md
   - number: '586.730'
     title: Violation of provisions or noncompliance with order prohibited
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-586.730.md
   - number: '586.990'
     title: Penalties
     status: ingested
@@ -113796,9 +113634,8 @@ chapters:
   sections:
   - number: '601.010'
     title: Definitions
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-601.010.md
   - number: '601.020'
     title: Applicability of dead animal provisions
     status: ingested
@@ -114303,9 +114140,8 @@ chapters:
     path: statutes/ors-609.015.md
   - number: '609.020'
     title: Dogs as personal property
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-609.020.md
   - number: '609.030'
     title: Establishing dog control district; appointment of supervisors; enforcement; county governing
       body as supervisors; dog control officer
@@ -114752,9 +114588,8 @@ chapters:
     path: statutes/ors-616.315.md
   - number: '616.320'
     title: Short title
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-616.320.md
   - number: '616.325'
     title: Consumer commodity labeling requirements; restrictions on consumer commodity distribution;
       rulemaking; conformance to federal standards
@@ -114785,7 +114620,7 @@ chapters:
     status: ingested
     path: statutes/ors-616.350.md
   - number: '616.355'
-    title: Enforcement procedure for violation of ORS 616.341, 616.345 or
+    title: Enforcement procedure for violation of ORS 616.341, 616.345 or 616.350
     status: ingested
     path: statutes/ors-616.355.md
   - number: '616.360'
@@ -114945,9 +114780,8 @@ chapters:
     path: statutes/ors-616.790.md
   - number: '616.800'
     title: Short title
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-616.800.md
   - number: '616.805'
     title: Definitions for ORS 616.800 to 616.835 and 616.994
     status: ingested
@@ -116490,7 +116324,7 @@ chapters:
     status: ingested
     path: statutes/ors-624.570.md
   - number: '624.610'
-    title: Application of ORS 624.010 to 624.121 or
+    title: Application of ORS 624.010 to 624.121 or 624.310 to 624.430 to certain food service
     status: ingested
     path: statutes/ors-624.610.md
   - number: '624.630'
@@ -118130,9 +117964,8 @@ chapters:
     path: statutes/ors-645.310.md
   - number: '645.315'
     title: Short title
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-645.315.md
   - number: '645.320'
     title: Effect of chapter on Oregon Securities Law
     status: ingested
@@ -118277,9 +118110,8 @@ chapters:
     path: statutes/ors-646.557.md
   - number: '646.559'
     title: Rules
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-646.559.md
   - number: '646.561'
     title: Definitions for ORS 646.561 to 646.565
     status: ingested
@@ -118568,9 +118400,8 @@ chapters:
     path: statutes/ors-646.923.md
   - number: '646.925'
     title: Enforcement; rules
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-646.925.md
   - number: '646.930'
     title: Motor vehicle fuel prices; requirements for display
     status: ingested
@@ -118700,9 +118531,8 @@ chapters:
     path: statutes/ors-646a.052.md
   - number: 646A.054
     title: Rules
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-646a.054.md
   - number: 646A.060
     title: Purchase of used goods; records; application to pawnbrokers
     status: ingested
@@ -118935,9 +118765,8 @@ chapters:
     path: statutes/ors-646a.204.md
   - number: 646A.206
     title: Rules
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-646a.206.md
   - number: 646A.210
     title: Requiring credit card number as condition for accepting check or share draft prohibited; exceptions
     status: ingested
@@ -119008,7 +118837,7 @@ chapters:
     status: ingested
     path: statutes/ors-646a.286.md
   - number: 646A.288
-    title: Presumptions in cause of action brought under ORS 646A.284 or
+    title: Presumptions in cause of action brought under ORS 646A.284 or 646A.286
     status: ingested
     path: statutes/ors-646a.288.md
   - number: 646A.290
@@ -119299,9 +119128,8 @@ chapters:
     path: statutes/ors-646a.500.md
   - number: 646A.502
     title: Short title
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-646a.502.md
   - number: 646A.504
     title: Definitions for ORS 646A.500 to 646A.514
     status: ingested
@@ -119353,9 +119181,8 @@ chapters:
     path: statutes/ors-646a.544.md
   - number: 646A.550
     title: Short title
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-646a.550.md
   - number: 646A.555
     title: License to engage in business activity not required for individual under 17 years of age
     status: ingested
@@ -119472,9 +119299,8 @@ chapters:
     path: statutes/ors-646a.626.md
   - number: 646A.628
     title: Allocation of moneys
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-646a.628.md
   - number: 646A.640
     title: Definitions
     status: ingested
@@ -120162,9 +119988,8 @@ chapters:
     path: statutes/ors-65.117.md
   - number: '65.121'
     title: Service on the corporation
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-65.121.md
   - number: '65.131'
     title: Admission
     status: ingested
@@ -120215,9 +120040,8 @@ chapters:
     path: statutes/ors-65.174.md
   - number: '65.177'
     title: Delegates
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-65.177.md
   - number: '65.201'
     title: Annual and regular meetings
     status: ingested
@@ -120944,7 +120768,7 @@ chapters:
     status: ingested
     path: statutes/ors-650.165.md
   - number: '650.167'
-    title: Violation of ORS 650.140 or
+    title: Violation of ORS 650.140 or 650.150 as irreparable injury
     status: ingested
     path: statutes/ors-650.167.md
   - number: '650.170'
@@ -121126,9 +120950,8 @@ chapters:
     path: statutes/ors-651.090.md
   - number: '651.100'
     title: Advisory opinions
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-651.100.md
   - number: '651.110'
     title: Assistance and cooperation in enforcement of Fair Labor Standards Act of 1938
     status: ingested
@@ -123810,7 +123633,7 @@ chapters:
     status: ingested
     path: statutes/ors-657.530.md
   - number: '657.535'
-    title: Liens under ORS 657.525 or
+    title: Liens under ORS 657.525 or 657.530; priority; filing statement of lien; foreclosure
     status: ingested
     path: statutes/ors-657.535.md
   - number: '657.540'
@@ -124150,9 +123973,8 @@ chapters:
     path: statutes/ors-657b.005.md
   - number: 657B.010
     title: Definitions
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-657b.010.md
   - number: 657B.015
     title: Benefit eligibility
     status: ingested
@@ -124375,9 +124197,8 @@ chapters:
     path: statutes/ors-657b.440.md
   - number: 657B.460
     title: Construction of chapter
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-657b.460.md
   - number: 657B.470
     title: Preemption of local laws relating to paid family and medical leave
     status: ingested
@@ -124870,9 +124691,8 @@ chapters:
     path: statutes/ors-659a.033.md
   - number: 659A.036
     title: Short title
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-659a.036.md
   - number: 659A.040
     title: Discrimination against worker applying for or inquiring about workers’ compensation benefits
       prohibited
@@ -125123,9 +124943,8 @@ chapters:
     path: statutes/ors-659a.196.md
   - number: 659A.198
     title: Use of paid leave
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-659a.198.md
   - number: 659A.199
     title: Prohibited conduct by employer
     status: ingested
@@ -125743,9 +125562,8 @@ chapters:
     path: statutes/ors-660.367.md
   - number: '660.370'
     title: Payment of costs
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-660.370.md
   - number: '660.380'
     title: Prosperity 10,000 Program; requirements for local workforce development boards; wage standards
       for program participants; incorporation into SNAP Employment and Training Program
@@ -126300,12 +126118,9 @@ chapters:
     status: ingested
     path: statutes/ors-67.040.md
   - number: '67.042'
-    title: Effect of partnership agreement; non- waivable provisions
-    status: not_sliceable
-    note: 'catalog title does not match this section''s own printed catchline at the anchor point; not
-      ingested (verify the catalog title against the source before re-running). Catalog title: ''Effect
-      of partnership agreement; non- waivable provisions''. Catchline words found at the anchor: ''effect
-      of partnership agreement nonwaivable provisions''.'
+    title: Effect of partnership agreement; nonwaivable provisions
+    status: ingested
+    path: statutes/ors-67.042.md
   - number: '67.044'
     title: Supplemental principles of law
     status: ingested
@@ -126487,12 +126302,9 @@ chapters:
     status: ingested
     path: statutes/ors-67.365.md
   - number: '67.600'
-    title: Eligibility for registration as limited liability partnership; required vote
-    status: not_sliceable
-    note: 'catalog title does not match this section''s own printed catchline at the anchor point; not
-      ingested (verify the catalog title against the source before re-running). Catalog title: ''Eligibility
-      for registration as limited liability partnership; required vote''. Catchline words found at the
-      anchor: ''eligibility for registration as a limited liability partnership required vote''.'
+    title: Eligibility for registration as a limited liability partnership; required vote
+    status: ingested
+    path: statutes/ors-67.600.md
   - number: '67.603'
     title: Application for registration; effective date; fee; duration of status as limited liability
       partnership
@@ -127125,7 +126937,7 @@ chapters:
     status: ingested
     path: statutes/ors-671.760.md
   - number: '671.990'
-    title: Penalties for violations of ORS 671.010 to 671.220 or
+    title: Penalties for violations of ORS 671.010 to 671.220 or 671.530
     status: ingested
     path: statutes/ors-671.990.md
   - number: '671.992'
@@ -127389,9 +127201,8 @@ chapters:
     path: statutes/ors-672.705.md
   - number: '672.991'
     title: Penalties
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-672.991.md
 - chapter: '673'
   title: Accountants; Other Tax Professionals
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors673.html
@@ -127890,7 +127701,7 @@ chapters:
     status: ingested
     path: statutes/ors-675.070.md
   - number: '675.075'
-    title: Confidentiality of information obtained under ORS 675.070 or
+    title: Confidentiality of information obtained under ORS 675.070 or 675.085
     status: ingested
     path: statutes/ors-675.075.md
   - number: '675.085'
@@ -128029,9 +127840,8 @@ chapters:
     path: statutes/ors-675.336.md
   - number: '675.340'
     title: Enforcement procedure
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-675.340.md
   - number: '675.365'
     title: Definitions for ORS 675.365 to 675.410
     status: ingested
@@ -129566,9 +129376,8 @@ chapters:
     path: statutes/ors-678.820.md
   - number: '678.990'
     title: Penalties
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-678.990.md
 - chapter: '679'
   title: Dentists
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors679.html
@@ -129782,9 +129591,8 @@ chapters:
     path: statutes/ors-679.624.md
   - number: '679.627'
     title: Discipline
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-679.627.md
   - number: '679.630'
     title: Rules
     status: ingested
@@ -129814,7 +129622,7 @@ chapters:
     status: ingested
     path: statutes/ors-679.730.md
   - number: '679.991'
-    title: Penalties for violations of ORS 679.020, 679.025, 679.170 or
+    title: Penalties for violations of ORS 679.020, 679.025, 679.170 or 679.176
     status: ingested
     path: statutes/ors-679.991.md
   - number: '679.994'
@@ -130140,9 +129948,8 @@ chapters:
     path: statutes/ors-681.758.md
   - number: '681.991'
     title: Penalty
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-681.991.md
 - chapter: '682'
   title: Ambulance Services; Emergency Medical Services
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors682.html
@@ -130669,9 +130476,8 @@ chapters:
     path: statutes/ors-684.200.md
   - number: '684.990'
     title: Penalties
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-684.990.md
 - chapter: '685'
   title: Naturopathic Physicians
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors685.html
@@ -131065,9 +130871,8 @@ chapters:
     path: statutes/ors-687.123.md
   - number: '687.250'
     title: Enforcement; penalty
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-687.250.md
   - number: '687.405'
     title: “Direct entry midwifery” defined
     status: ingested
@@ -131532,9 +131337,8 @@ chapters:
     path: statutes/ors-689.025.md
   - number: '689.035'
     title: Short title
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-689.035.md
   - number: '689.045'
     title: Severability
     status: ingested
@@ -131961,9 +131765,8 @@ chapters:
     path: statutes/ors-690.207.md
   - number: '690.225'
     title: Inspections
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-690.225.md
   - number: '690.350'
     title: Definitions for ORS 690.350 to 690.410
     status: ingested
@@ -132012,9 +131815,8 @@ chapters:
     path: statutes/ors-690.410.md
   - number: '690.992'
     title: Criminal penalties
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-690.992.md
 - chapter: '691'
   title: Dietitians
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors691.html
@@ -132271,7 +132073,7 @@ chapters:
     status: ingested
     path: statutes/ors-693.992.md
   - number: '693.994'
-    title: Civil penalty for violations of ORS 447.065 or
+    title: Civil penalty for violations of ORS 447.065 or 693.111
     status: ingested
     path: statutes/ors-693.994.md
 - chapter: '694'
@@ -132838,11 +132640,11 @@ chapters:
     status: ingested
     path: statutes/ors-696.990.md
   - number: '696.995'
-    title: Civil penalties for violation of ORS 696.603, 696.606 or
+    title: Civil penalties for violation of ORS 696.603, 696.606 or 696.612
     status: ingested
     path: statutes/ors-696.995.md
   - number: '696.997'
-    title: Penalties for violation of ORS 696.653, 696.662 or
+    title: Penalties for violation of ORS 696.653, 696.662 or 696.665
     status: ingested
     path: statutes/ors-696.997.md
 - chapter: '697'
@@ -134133,9 +133935,8 @@ chapters:
     path: statutes/ors-701.600.md
   - number: '701.605'
     title: Recording of written warranty agreement
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-701.605.md
   - number: '701.620'
     title: Definitions for ORS 701.620 to 701.640
     status: ingested
@@ -134164,8 +133965,8 @@ chapters:
   - number: '701.900'
     title: and renumbered
     status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    note: the chapter page prints this number only as the bracket stub of a repealed or renumbered section;
+      no section in force is printed under it; not ingested
   - number: '701.990'
     title: Criminal penalties
     status: ingested
@@ -134818,7 +134619,7 @@ chapters:
     status: ingested
     path: statutes/ors-707.010.md
   - number: '707.020'
-    title: Violation of ORS 707.005 or
+    title: Violation of ORS 707.005 or 707.010; investigation; injunction
     status: ingested
     path: statutes/ors-707.020.md
   - number: '707.025'
@@ -134929,9 +134730,8 @@ chapters:
     path: statutes/ors-707.230.md
   - number: '707.242'
     title: Bylaws
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-707.242.md
   - number: '707.244'
     title: Amendment of articles of incorporation; purposes for amendment
     status: ingested
@@ -136430,9 +136230,8 @@ chapters:
     path: statutes/ors-714.315.md
   - number: '714.992'
     title: Criminal penalty
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-714.992.md
   - number: '714.995'
     title: Civil penalty
     status: ingested
@@ -137684,9 +137483,8 @@ chapters:
     path: statutes/ors-723.496.md
   - number: '723.498'
     title: Designation of agent for account; powers of agent
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-723.498.md
   - number: '723.502'
     title: Purposes; terms
     status: ingested
@@ -139100,9 +138898,8 @@ chapters:
     path: statutes/ors-731.106.md
   - number: '731.112'
     title: “Judgment”
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-731.112.md
   - number: '731.114'
     title: “Limited benefit coverage”
     status: ingested
@@ -140183,9 +139980,8 @@ chapters:
   - number: '732.596'
     title: Request by insurance holding company system for determination or acknowledgement of group-wide
       supervisor
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-732.596.md
   - number: '732.600'
     title: Definitions for ORS 732.600 to 732.630
     status: ingested
@@ -140470,7 +140266,7 @@ chapters:
     path: statutes/ors-733.320.md
   - number: '733.322'
     title: Calculation of reserves for plans for which minimum reserves cannot be determined under ORS
-      733.312, 733.314 or
+      733.312, 733.314 or 733.320; rules
     status: ingested
     path: statutes/ors-733.322.md
   - number: '733.325'
@@ -141723,9 +141519,8 @@ chapters:
     path: statutes/ors-74.1110.md
   - number: '74.1120'
     title: Electronic presentment
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-74.1120.md
   - number: '74.2010'
     title: Status of collecting bank as agent and provisional status of credits; applicability of chapter;
       item indorsed “pay any bank”
@@ -145872,9 +145667,8 @@ chapters:
   sections:
   - number: '756.010'
     title: Definitions
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-756.010.md
   - number: '756.014'
     title: Public Utility Commission; appointment; confirmation; term; removal
     status: ingested
@@ -147405,7 +147199,7 @@ chapters:
     status: ingested
     path: statutes/ors-759.056.md
   - number: '759.058'
-    title: Commission action on petition under ORS 759.052, 759.054 or
+    title: Commission action on petition under ORS 759.052, 759.054 or 759.056
     status: ingested
     path: statutes/ors-759.058.md
   - number: '759.060'
@@ -148661,9 +148455,8 @@ chapters:
     path: statutes/ors-777.590.md
   - number: '777.605'
     title: Special elections
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-777.605.md
   - number: '777.705'
     title: Definitions for ORS 777.705 to 777.725
     status: ingested
@@ -149968,9 +149761,8 @@ chapters:
     path: statutes/ors-79a.6230.md
   - number: 79A.6240
     title: UCC 9-624. Waiver
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-79a.6240.md
   - number: 79A.6250
     title: UCC 9-625. Remedies for secured party’s failure to comply with article
     status: ingested
@@ -150232,9 +150024,8 @@ chapters:
     path: statutes/ors-80.1060.md
   - number: '80.1070'
     title: UCC 12.107. Governing law
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-80.1070.md
 - chapter: '801'
   title: General Provisions and Definitions for Oregon Vehicle Code
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors801.html
@@ -150353,9 +150144,8 @@ chapters:
     path: statutes/ors-801.163.md
   - number: '801.165'
     title: “Bus trailer”
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-801.165.md
   - number: '801.170'
     title: “Business district”
     status: ingested
@@ -150426,9 +150216,8 @@ chapters:
     path: statutes/ors-801.210.md
   - number: '801.215'
     title: “Commission”
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-801.215.md
   - number: '801.217'
     title: “Converter dolly”
     status: ingested
@@ -150439,9 +150228,8 @@ chapters:
     path: statutes/ors-801.220.md
   - number: '801.225'
     title: “Department”
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-801.225.md
   - number: '801.230'
     title: “Director”
     status: ingested
@@ -150644,9 +150432,8 @@ chapters:
     path: statutes/ors-801.380.md
   - number: '801.385'
     title: “Pedestrian”
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-801.385.md
   - number: '801.387'
     title: “Person with a disability”
     status: ingested
@@ -150881,9 +150668,8 @@ chapters:
     path: statutes/ors-801.592.md
   - number: '801.595'
     title: “Vehicle code”
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-801.595.md
   - number: '801.600'
     title: “Vehicle identification number”
     status: ingested
@@ -150898,9 +150684,8 @@ chapters:
     path: statutes/ors-801.608.md
   - number: '801.610'
     title: “Worker transport bus”
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-801.610.md
 - chapter: '802'
   title: Administrative Provisions
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors802.html
@@ -153726,7 +153511,7 @@ chapters:
     status: ingested
     path: statutes/ors-811.705.md
   - number: '811.706'
-    title: Money damages resulting from violation of ORS 811.700 or
+    title: Money damages resulting from violation of ORS 811.700 or 811.705
     status: ingested
     path: statutes/ors-811.706.md
   - number: '811.707'
@@ -155252,7 +155037,7 @@ chapters:
     status: ingested
     path: statutes/ors-82.020.md
   - number: '82.025'
-    title: Exemptions from application of ORS 82.010 (3) and (4) and
+    title: Exemptions from application of ORS 82.010 (3) and (4) and 82.020
     status: ingested
     path: statutes/ors-82.025.md
   - number: '82.150'
@@ -155530,7 +155315,7 @@ chapters:
     status: ingested
     path: statutes/ors-821.203.md
   - number: '821.204'
-    title: Issuance of citation for violation of ORS 821.202 or
+    title: Issuance of citation for violation of ORS 821.202 or 821.203
     status: ingested
     path: statutes/ors-821.204.md
   - number: '821.210'
@@ -156159,9 +155944,8 @@ chapters:
     path: statutes/ors-824.068.md
   - number: '824.080'
     title: “Hazardous materials” defined
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-824.080.md
   - number: '824.082'
     title: Notice of movement of hazardous materials; confidentiality of notice information
     status: ingested
@@ -157689,9 +157473,8 @@ chapters:
     path: statutes/ors-830.652.md
   - number: '830.655'
     title: Suspension
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-830.655.md
   - number: '830.700'
     title: Definitions for ORS 830.060 to 830.140 and 830.700 to 830.870
     status: ingested
@@ -160954,7 +160737,7 @@ chapters:
     status: ingested
     path: statutes/ors-90.710.md
   - number: '90.720'
-    title: Action to enjoin violation of ORS 90.750 or
+    title: Action to enjoin violation of ORS 90.750 or 90.755
     status: ingested
     path: statutes/ors-90.720.md
   - number: '90.725'
@@ -161521,9 +161304,8 @@ chapters:
     path: statutes/ors-92.845.md
   - number: '92.990'
     title: Penalties
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-92.990.md
 - chapter: '93'
   title: Conveyancing and Recording
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors093.html
@@ -162332,9 +162114,8 @@ chapters:
     path: statutes/ors-94.783.md
   - number: '94.785'
     title: Short title
-    status: not_sliceable
-    note: no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference
-      artifact); not ingested
+    status: ingested
+    path: statutes/ors-94.785.md
   - number: '94.803'
     title: Definitions for ORS 94.803 and 94.807 to 94.945
     status: ingested

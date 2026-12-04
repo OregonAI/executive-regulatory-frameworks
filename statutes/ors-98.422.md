@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 98.422 — Rules. Chapter 98 (Lost, Unclaimed or Abandoned Property; Vehicle
 
 ## Full text
 
-98.422 Rules. The State Treasurer is authorized to adopt necessary rules to carry out the provisions of ORS 98.302 to 98.436 and 98.992. [1957 c.670 §27; 1983 c.716 §25; 2019 c.678 §27] 
+98.422 Rules. The State Treasurer is authorized to adopt necessary rules to carry out the provisions of ORS 98.302 to 98.436 and 98.992. [1957 c.670 §27; 1983 c.716 §25; 2019 c.678 §27]
 
 ## Provenance & change history
 

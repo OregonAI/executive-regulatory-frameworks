@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 79A.5270 — UCC 9-527. Duty to report. Chapter 79A (Secured Transactions), 
 
 ## Full text
 
-79A.5270 UCC 9-527. Duty to report. The Secretary of State shall report to the Legislative Assembly on or before January 15 of each odd-numbered year regarding the operation of the filing office. The report must contain a statement of the extent to which the filing-office rules are not in harmony with the most recent version of the Model Rules promulgated by the International Association of Corporate Administrators, or any successor organization, and the reasons for these variations. [Formerly 79.0527] 
+79A.5270 UCC 9-527. Duty to report. The Secretary of State shall report to the Legislative Assembly on or before January 15 of each odd-numbered year regarding the operation of the filing office. The report must contain a statement of the extent to which the filing-office rules are not in harmony with the most recent version of the Model Rules promulgated by the International Association of Corporate Administrators, or any successor organization, and the reasons for these variations. [Formerly 79.0527]
 
 ## Provenance & change history
 

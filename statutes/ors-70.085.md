@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 70.085 — Cancellation of certificate. Chapter 70 (Limited Partnerships), 2
 
 (3) The effective date of cancellation, which shall be a date certain, if the cancellation is not to be effective upon the submission of the certificate.
 
-(4) Any other information the general partners submitting the certificate for filing decide to include in the certificate. [1985 c.677 §11] 
+(4) Any other information the general partners submitting the certificate for filing decide to include in the certificate. [1985 c.677 §11]
 
 ## Provenance & change history
 

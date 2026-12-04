@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 70.175 — Admission of additional general partners. Chapter 70 (Limited Par
 
 ## Full text
 
-70.175 Admission of additional general partners. After the filing of a limited partnership’s original certificate of limited partnership, additional general partners may be admitted as provided in writing in the partnership agreement or, if the partnership agreement does not provide in writing for the admission of additional general partners, with the written consent of all partners. [1985 c.677 §23; 1987 c.543 §17] 
+70.175 Admission of additional general partners. After the filing of a limited partnership’s original certificate of limited partnership, additional general partners may be admitted as provided in writing in the partnership agreement or, if the partnership agreement does not provide in writing for the admission of additional general partners, with the written consent of all partners. [1985 c.677 §23; 1987 c.543 §17]
 
 ## Provenance & change history
 

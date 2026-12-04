@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.580 — Inquiry into cause of imprisonment. Chapter 34 (Writs), 2025 Edit
 
 ## Full text
 
-34.580 Inquiry into cause of imprisonment. The court or judge before whom the party is brought on the writ shall, immediately after the return thereof, proceed to examine into the facts contained in the return, and into the cause of the imprisonment or restraint of such party. 
+34.580 Inquiry into cause of imprisonment. The court or judge before whom the party is brought on the writ shall, immediately after the return thereof, proceed to examine into the facts contained in the return, and into the cause of the imprisonment or restraint of such party.
 
 ## Provenance & change history
 

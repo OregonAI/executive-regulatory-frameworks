@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 67.265 — Continued use of partnership name. Chapter 67 (Partnerships; Limi
 
 ## Full text
 
-67.265 Continued use of partnership name. Continued use of a partnership name, or a dissociated partner’s name as part thereof, by partners continuing the business does not of itself make the dissociated partner liable for an obligation of the partners or the partnership continuing the business. [1997 c.775 §33] (Winding Up Partnership Business) 
+67.265 Continued use of partnership name. Continued use of a partnership name, or a dissociated partner’s name as part thereof, by partners continuing the business does not of itself make the dissociated partner liable for an obligation of the partners or the partnership continuing the business. [1997 c.775 §33]
+
+(Winding Up Partnership Business)
 
 ## Provenance & change history
 

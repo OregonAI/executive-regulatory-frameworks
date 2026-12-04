@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 286A.570 — Lottery Bond Fund; purposes. Chapter 286A (Chapter 286A), 2025 
 
 ## Full text
 
-286A.570 Lottery Bond Fund; purposes.
-
-(1) The Lottery Bond Fund is established in the State Treasury, separate and distinct from the General Fund. The amounts of unobligated net lottery proceeds described in ORS 286A.576 (2)(a) and (b) and any appropriated funds and investment earnings of the Lottery Bond Fund shall be credited to the Lottery Bond Fund. The State Treasurer may establish reserves for lottery bonds as provided in ORS 286A.580 (6). The reserves shall be credited to such account in the Lottery Bond Fund as the State Treasurer may designate.
+286A.570 Lottery Bond Fund; purposes. (1) The Lottery Bond Fund is established in the State Treasury, separate and distinct from the General Fund. The amounts of unobligated net lottery proceeds described in ORS 286A.576 (2)(a) and (b) and any appropriated funds and investment earnings of the Lottery Bond Fund shall be credited to the Lottery Bond Fund. The State Treasurer may establish reserves for lottery bonds as provided in ORS 286A.580 (6). The reserves shall be credited to such account in the Lottery Bond Fund as the State Treasurer may designate.
 
 (2) The amounts credited to the Lottery Bond Fund are continuously appropriated only for the purpose of paying, when due, the principal of and the interest and premium, if any, on outstanding lottery bonds, funding lottery bond reserves and paying amounts due in connection with any instrument authorized by ORS 286A.580 (6).
 
-(3) The moneys in the Lottery Bond Fund shall be used and applied solely to pay, when due, the principal of and the interest and premium, if any, on any lottery bonds, to fund reserves and to pay amounts due under instruments authorized by ORS 286A.580 (6). [Formerly 286.570] 
+(3) The moneys in the Lottery Bond Fund shall be used and applied solely to pay, when due, the principal of and the interest and premium, if any, on any lottery bonds, to fund reserves and to pay amounts due under instruments authorized by ORS 286A.580 (6). [Formerly 286.570]
 
 ## Provenance & change history
 

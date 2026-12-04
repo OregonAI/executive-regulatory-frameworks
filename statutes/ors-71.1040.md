@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 71.1040 — Construction against implied repeal. Chapter 71 (General Provisi
 
 ## Full text
 
-71.1040 Construction against implied repeal. The Uniform Commercial Code being a general law intended as a unified coverage of its subject matter, no part of it shall be deemed to be impliedly repealed by subsequent legislation if such construction can reasonably be avoided. [1961 c.726 §71.1040] 
+71.1040 Construction against implied repeal. The Uniform Commercial Code being a general law intended as a unified coverage of its subject matter, no part of it shall be deemed to be impliedly repealed by subsequent legislation if such construction can reasonably be avoided. [1961 c.726 §71.1040]
 
 ## Provenance & change history
 

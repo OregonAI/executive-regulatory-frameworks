@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,17 @@ ORS 431A.700 — Oregon Health Authority to disseminate information. Chapter 431
 
 ## Full text
 
-431A.700 Oregon Health Authority to disseminate information.
+431A.700 Oregon Health Authority to disseminate information. (1) The Oregon Health Authority shall compile information on the following:
 
-(1) The Oregon Health Authority shall compile information on the following: (a) The dangers associated with adrenal insufficiency; (b) How to identify a person suffering an adrenal crisis; and (c) The types of medications that treat adrenal insufficiency.
+(a) The dangers associated with adrenal insufficiency;
 
-(2) The authority shall disseminate the information described in subsection
+(b) How to identify a person suffering an adrenal crisis; and
 
-(1) of this section to health care professionals and the public for the purpose of educating health care professionals and the public about adrenal insufficiency. The authority may disseminate the information through print or electronic publications, through video productions or by any other method determined to be cost-effective by the authority.
+(c) The types of medications that treat adrenal insufficiency.
 
-(3) In disseminating the information described in subsection
+(2) The authority shall disseminate the information described in subsection (1) of this section to health care professionals and the public for the purpose of educating health care professionals and the public about adrenal insufficiency. The authority may disseminate the information through print or electronic publications, through video productions or by any other method determined to be cost-effective by the authority.
 
-(1) of this section, the authority shall consider the most effective means of providing the information to emergency medical services providers licensed under ORS chapter 682 and health care professionals who work in a hospital emergency department. [2015 c.501 §1]
+(3) In disseminating the information described in subsection (1) of this section, the authority shall consider the most effective means of providing the information to emergency medical services providers licensed under ORS chapter 682 and health care professionals who work in a hospital emergency department. [2015 c.501 §1]
 
 ## Provenance & change history
 

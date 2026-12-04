@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,11 @@ ORS 743A.140 — Bilateral cochlear implants. Chapter 743A (Chapter 743A), 2025 
 
 ## Full text
 
-743A.140 Bilateral cochlear implants.
+743A.140 Bilateral cochlear implants. (1) A health benefit plan, as defined in ORS 743B.005, shall reimburse the cost of:
 
-(1) A health benefit plan, as defined in ORS 743B.005, shall reimburse the cost of: (a) Bilateral cochlear implants if medically appropriate for the treatment of hearing loss; and (b) The fitting, programming and reprogramming of bilateral or unilateral cochlear implants or other assistive listening devices performed by licensed audiologists.
+(a) Bilateral cochlear implants if medically appropriate for the treatment of hearing loss; and
+
+(b) The fitting, programming and reprogramming of bilateral or unilateral cochlear implants or other assistive listening devices performed by licensed audiologists.
 
 (2) For purposes of ORS 746.230, a reasonable investigation of a claim for bilateral cochlear implants must include a request to the treating surgeon for a written recommendation based on peer-reviewed medical literature and for the medical findings that support the recommendation.
 
@@ -62,7 +64,9 @@ ORS 743A.140 — Bilateral cochlear implants. Chapter 743A (Chapter 743A), 2025 
 
 (6) Coverage under this section may not be subject to a deductible, except as provided in ORS 742.008.
 
-(7) The provisions of this section are exempt from ORS 743A.001. [2007 c.504 §2; 2018 c.9 §1; 2023 c.424 §3] Note: 743A.140 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743A or any series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(7) The provisions of this section are exempt from ORS 743A.001. [2007 c.504 §2; 2018 c.9 §1; 2023 c.424 §3]
+
+Note: 743A.140 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743A or any series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

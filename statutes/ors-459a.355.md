@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,9 @@ ORS 459A.355 — Covered Electronic Devices Account; interest; uses. Chapter 459
 
 ## Full text
 
-459A.355 Covered Electronic Devices Account; interest; uses. The Covered Electronic Devices Account is established separate and distinct from the General Fund. Interest earned by the account shall be credited to the account. Moneys in the account are continuously appropriated to the Department of Environmental Quality and may be used only to pay the costs of administering, implementing and enforcing ORS 459A.305 to 459A.355 and enforcing the prohibition in ORS 459.247 relating to disposal of covered electronic devices. [2007 c.302 §13; 2023 c.259 §18] Note: See note under 459A.300. 
+459A.355 Covered Electronic Devices Account; interest; uses. The Covered Electronic Devices Account is established separate and distinct from the General Fund. Interest earned by the account shall be credited to the account. Moneys in the account are continuously appropriated to the Department of Environmental Quality and may be used only to pay the costs of administering, implementing and enforcing ORS 459A.305 to 459A.355 and enforcing the prohibition in ORS 459.247 relating to disposal of covered electronic devices. [2007 c.302 §13; 2023 c.259 §18]
+
+Note: See note under 459A.300.
 
 ## Provenance & change history
 

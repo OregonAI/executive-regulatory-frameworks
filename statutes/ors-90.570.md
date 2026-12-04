@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 90.570 — Public service charge pro rata apportionment. Chapter 90 (Residen
 
 ## Full text
 
-90.570 Public service charge pro rata apportionment. A landlord, upon 60 days’ written notice to a tenant, may unilaterally amend a rental agreement to require a tenant to pay to the landlord, as part of the utility or service charge, a pro rata proportion of any new or increased public service charge billed to the landlord by a utility or service provider or a local government for a public service provided directly or indirectly to the tenant’s dwelling unit or to the facility common areas. [2019 c.625 §41] 
+90.570 Public service charge pro rata apportionment. A landlord, upon 60 days’ written notice to a tenant, may unilaterally amend a rental agreement to require a tenant to pay to the landlord, as part of the utility or service charge, a pro rata proportion of any new or increased public service charge billed to the landlord by a utility or service provider or a local government for a public service provided directly or indirectly to the tenant’s dwelling unit or to the facility common areas. [2019 c.625 §41]
 
 ## Provenance & change history
 

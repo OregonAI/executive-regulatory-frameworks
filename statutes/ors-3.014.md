@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,19 @@ ORS 3.014 — Special provisions for fourth judicial district (Multnomah County)
 
 ## Full text
 
-3.014 Special provisions for fourth judicial district (Multnomah County).
+3.014 Special provisions for fourth judicial district (Multnomah County). (1) One of the judges of the fourth judicial district shall hold court in the City of Gresham, Multnomah County, as directed by the Chief Justice of the Supreme Court but in no event less than one day a week. All proceedings resulting from alleged state misdemeanor traffic offenses, traffic violations or other misdemeanors or violations occurring east of 122nd Avenue extended to the north and south boundaries of Multnomah County shall be conducted in the court in Gresham unless the accused at first appearance in each action requests trial in Portland.
 
-(1) One of the judges of the fourth judicial district shall hold court in the City of Gresham, Multnomah County, as directed by the Chief Justice of the Supreme Court but in no event less than one day a week. All proceedings resulting from alleged state misdemeanor traffic offenses, traffic violations or other misdemeanors or violations occurring east of 122nd Avenue extended to the north and south boundaries of Multnomah County shall be conducted in the court in Gresham unless the accused at first appearance in each action requests trial in Portland.
+(2) A proceeding to be conducted in Gresham as provided in subsection (1) of this section shall, unless good cause is shown, be transferred without further order of the court to a court facility in Portland for all purposes if:
 
-(2) A proceeding to be conducted in Gresham as provided in subsection
+(a) The accused person is in the custody of a county sheriff or the Department of Corrections at the time set for any proceeding;
 
-(1) of this section shall, unless good cause is shown, be transferred without further order of the court to a court facility in Portland for all purposes if: (a) The accused person is in the custody of a county sheriff or the Department of Corrections at the time set for any proceeding; (b) The accused person is, during the pendency of the case, charged in Multnomah County with any felony; or (c) A circuit court in the fourth judicial district issues a bench warrant or a warrant of arrest against the accused for any criminal action pending before the court.
+(b) The accused person is, during the pendency of the case, charged in Multnomah County with any felony; or
 
-(3) Notwithstanding subsection
+(c) A circuit court in the fourth judicial district issues a bench warrant or a warrant of arrest against the accused for any criminal action pending before the court.
 
-(2) of this section, upon motion of any party, the proceeding shall, unless good cause is shown, be returned to the court in Gresham if the accused person is not in custody and all warrants issued by a circuit court in the fourth judicial district for the accused have been vacated or executed.
+(3) Notwithstanding subsection (2) of this section, upon motion of any party, the proceeding shall, unless good cause is shown, be returned to the court in Gresham if the accused person is not in custody and all warrants issued by a circuit court in the fourth judicial district for the accused have been vacated or executed.
 
-(4) Multnomah County shall provide facilities in the City of Gresham for a court judge to hold court as described under subsection
-
-(1) of this section. [Formerly 46.010; 2005 c.275 §1; 2021 c.77 §1] 
+(4) Multnomah County shall provide facilities in the City of Gresham for a court judge to hold court as described under subsection (1) of this section. [Formerly 46.010; 2005 c.275 §1; 2021 c.77 §1]
 
 ## Provenance & change history
 

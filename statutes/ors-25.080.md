@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -85,51 +85,61 @@ ORS 25.080 — Entity primarily responsible for child support services; duties; 
 
 ## Full text
 
-25.080 Entity primarily responsible for child support services; duties; application fees; rules.
+25.080 Entity primarily responsible for child support services; duties; application fees; rules. (1) The following entity is primarily responsible for providing the child support services described in subsection (4) of this section when an application as described in ORS 25.084 is made, or when an assignment of support rights is made to the state:
 
-(1) The following entity is primarily responsible for providing the child support services described in subsection
+(a) The Division of Child Support of the Department of Justice:
 
-(4) of this section when an application as described in ORS 25.084 is made, or when an assignment of support rights is made to the state: (a) The Division of Child Support of the Department of Justice: (A) If support rights are, or were within the past five months, assigned to this or another state; or (B) In any case where arrearage under a support order is assigned or owed to or the right to recover back support or state debt is held by this state or another state. (b) Except as provided in subsection
+(A) If support rights are, or were within the past five months, assigned to this or another state; or
 
-(6) of this section, the district attorney in cases other than those described in paragraph (a) of this subsection if an application as described in ORS 25.084 is made by the obligee, by the obligor, by a person having physical custody of a minor child or by a child attending school, as defined in ORS 107.108.
+(B) In any case where arrearage under a support order is assigned or owed to or the right to recover back support or state debt is held by this state or another state.
 
-(2) The provisions of this section apply to child support services for any order or judgment that is or could be entered under ORS 25.501 to 25.556 or 419B.400 or ORS chapter 107, 108, 109 or 110. The entity specified in subsection
+(b) Except as provided in subsection (6) of this section, the district attorney in cases other than those described in paragraph (a) of this subsection if an application as described in ORS 25.084 is made by the obligee, by the obligor, by a person having physical custody of a minor child or by a child attending school, as defined in ORS 107.108.
 
-(1) of this section shall provide the child support services on behalf of the State of Oregon and not on behalf of any other party or on behalf of a parent. The Department of Justice shall adopt rules addressing the provision of child support services when the purposes of the state in providing those services may be contradictory in individual cases.
+(2) The provisions of this section apply to child support services for any order or judgment that is or could be entered under ORS 25.501 to 25.556 or 419B.400 or ORS chapter 107, 108, 109 or 110. The entity specified in subsection (1) of this section shall provide the child support services on behalf of the State of Oregon and not on behalf of any other party or on behalf of a parent. The Department of Justice shall adopt rules addressing the provision of child support services when the purposes of the state in providing those services may be contradictory in individual cases.
 
-(3) Notwithstanding the division of responsibility for providing child support services between the Division of Child Support and the district attorney as described in subsection
+(3) Notwithstanding the division of responsibility for providing child support services between the Division of Child Support and the district attorney as described in subsection (1) of this section, provision of child support services may not be challenged on the basis that the entity providing the services in a particular case is not the entity responsible for the case under subsection (1) of this section.
 
-(1) of this section, provision of child support services may not be challenged on the basis that the entity providing the services in a particular case is not the entity responsible for the case under subsection
+(4) When responsible for providing child support services and there is sufficient evidence available to support the action to be taken, the entity described in subsection (1) of this section:
 
-(1) of this section.
+(a) Shall establish and enforce any child support obligation;
 
-(4) When responsible for providing child support services and there is sufficient evidence available to support the action to be taken, the entity described in subsection
+(b) Shall establish genetic parentage;
 
-(1) of this section: (a) Shall establish and enforce any child support obligation; (b) Shall establish genetic parentage; (c) Shall enforce spousal support when the obligee is living with the obligor’s child for whom child support services are being provided and those services are funded in part by federal moneys; (d) May enforce any other order or judgment for spousal support; (e) Shall, on behalf of the state, initiate and respond to child support modification proceedings based upon a substantial change of circumstances; (f) Shall, on behalf of the state, initiate and respond to child support modification proceedings based upon a modification conducted under ORS 25.287 concerning existing child support orders; (g) Shall establish and enforce obligations to provide medical insurance coverage for dependent children; (h) Shall ensure compliance with the provisions of 42 U.S.C. 651 to 669 and 45 C.F.R. Chapter III as authorized by state law; (i) Shall carry out the policy of the State of Oregon regarding child support obligations as expressed in ORS 25.502; and (j) Shall ensure that child support orders are in compliance with the formula established by this chapter.
+(c) Shall enforce spousal support when the obligee is living with the obligor’s child for whom child support services are being provided and those services are funded in part by federal moneys;
 
-(5) In any proceeding under subsection
+(d) May enforce any other order or judgment for spousal support;
 
-(4) of this section, the parties are those described in ORS 25.503.
+(e) Shall, on behalf of the state, initiate and respond to child support modification proceedings based upon a substantial change of circumstances;
 
-(6) The district attorney of any county and the Department of Justice may provide by agreement for assumption by the Division of Child Support of the functions of the district attorney under subsection
+(f) Shall, on behalf of the state, initiate and respond to child support modification proceedings based upon a modification conducted under ORS 25.287 concerning existing child support orders;
 
-(1) of this section or for redistribution between the district attorney and the Division of Child Support of all or any portion of the duties, responsibilities and functions set forth in subsections
+(g) Shall establish and enforce obligations to provide medical insurance coverage for dependent children;
 
-(1) and
+(h) Shall ensure compliance with the provisions of 42 U.S.C. 651 to 669 and 45 C.F.R. Chapter III as authorized by state law;
 
-(4) of this section.
+(i) Shall carry out the policy of the State of Oregon regarding child support obligations as expressed in ORS 25.502; and
 
-(7) All county governing bodies and all district attorneys shall enter into child support cooperative agreements with the Department of Justice. The following apply to this subsection: (a) The agreements must contain appropriate terms and conditions sufficient for the state to comply with all child support service requirements under federal law; and (b) If this state loses any federal funds due to the failure of a county governing body or district attorney to either enter into an agreement under this subsection or to provide sufficient child support services, the county shall be liable to the department for, and the liability shall be limited to, the amount of money the state determines it lost because of the failure. The state shall offset the loss from any moneys the state is holding for or owes the county or from any moneys the state would pay to the county for any purpose.
+(j) Shall ensure that child support orders are in compliance with the formula established by this chapter.
 
-(8) The Department of Justice shall enter into an agreement with the Oregon District Attorneys Association to establish a position or positions to act as a liaison between the Division of Child Support and those district attorneys who provide child support services under this section. The department shall fund the position or positions. The Oregon District Attorneys Association shall administer the liaison position or positions under the agreement. The liaison shall work to: (a) Enhance the participation and interaction of the district attorneys in the development and implementation of the policies of and services provided by the Oregon Child Support Program; and (b) Increase the effectiveness of child support services provided by the district attorneys.
+(5) In any proceeding under subsection (4) of this section, the parties are those described in ORS 25.503.
 
-(9) The district attorney or the Division of Child Support, whichever is appropriate, shall provide the child support services specified in subsections
+(6) The district attorney of any county and the Department of Justice may provide by agreement for assumption by the Division of Child Support of the functions of the district attorney under subsection (1) of this section or for redistribution between the district attorney and the Division of Child Support of all or any portion of the duties, responsibilities and functions set forth in subsections (1) and (4) of this section.
 
-(1) and
+(7) All county governing bodies and all district attorneys shall enter into child support cooperative agreements with the Department of Justice. The following apply to this subsection:
 
-(4) of this section to any applicant, but may in their discretion, upon a determination and notice to the applicant that the prospect of successful recovery from the obligor of a portion of the delinquency or future payments is remote, require payment to the district attorney or the Division of Child Support of an application fee, in accordance with an application fee schedule established by rule by the Department of Justice. If service performed results in the district attorney or the Division of Child Support recovering any support enforcement fees, the fees shall be paid to the applicant in an amount equal to the amount of the application fee.
+(a) The agreements must contain appropriate terms and conditions sufficient for the state to comply with all child support service requirements under federal law; and
 
-(10) An obligee may request the Division of Child Support or a district attorney to cease all collection efforts if it is anticipated that physical or emotional harm will be caused to the parent or caretaker relative or the child for whom support was to have been paid. The Department of Justice, by rule, shall set out the circumstances under which such requests shall be honored. [Formerly 23.790; 1991 c.758 §1; 1993 c.33 §367; 1995 c.608 §9; 1997 c.704 §16; 2001 c.900 §236; 2003 c.73 §20; 2003 c.576 §295; 2005 c.560 §2; 2009 c.352 §4; 2019 c.13 §8; 2021 c.597 §44; 2025 c.99 §9; 2025 c.592 §89] 
+(b) If this state loses any federal funds due to the failure of a county governing body or district attorney to either enter into an agreement under this subsection or to provide sufficient child support services, the county shall be liable to the department for, and the liability shall be limited to, the amount of money the state determines it lost because of the failure. The state shall offset the loss from any moneys the state is holding for or owes the county or from any moneys the state would pay to the county for any purpose.
+
+(8) The Department of Justice shall enter into an agreement with the Oregon District Attorneys Association to establish a position or positions to act as a liaison between the Division of Child Support and those district attorneys who provide child support services under this section. The department shall fund the position or positions. The Oregon District Attorneys Association shall administer the liaison position or positions under the agreement. The liaison shall work to:
+
+(a) Enhance the participation and interaction of the district attorneys in the development and implementation of the policies of and services provided by the Oregon Child Support Program; and
+
+(b) Increase the effectiveness of child support services provided by the district attorneys.
+
+(9) The district attorney or the Division of Child Support, whichever is appropriate, shall provide the child support services specified in subsections (1) and (4) of this section to any applicant, but may in their discretion, upon a determination and notice to the applicant that the prospect of successful recovery from the obligor of a portion of the delinquency or future payments is remote, require payment to the district attorney or the Division of Child Support of an application fee, in accordance with an application fee schedule established by rule by the Department of Justice. If service performed results in the district attorney or the Division of Child Support recovering any support enforcement fees, the fees shall be paid to the applicant in an amount equal to the amount of the application fee.
+
+(10) An obligee may request the Division of Child Support or a district attorney to cease all collection efforts if it is anticipated that physical or emotional harm will be caused to the parent or caretaker relative or the child for whom support was to have been paid. The Department of Justice, by rule, shall set out the circumstances under which such requests shall be honored. [Formerly 23.790; 1991 c.758 §1; 1993 c.33 §367; 1995 c.608 §9; 1997 c.704 §16; 2001 c.900 §236; 2003 c.73 §20; 2003 c.576 §295; 2005 c.560 §2; 2009 c.352 §4; 2019 c.13 §8; 2021 c.597 §44; 2025 c.99 §9; 2025 c.592 §89]
 
 ## Provenance & change history
 

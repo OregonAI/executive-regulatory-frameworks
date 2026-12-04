@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 72A.3080 — Special rights of creditors. Chapter 72A (Leases), 2025 Edition
 
 ## Full text
 
-72A.3080 Special rights of creditors.
+72A.3080 Special rights of creditors. (1) A creditor of a lessor in possession of goods subject to a lease contract may treat the lease contract as void if as against the creditor retention of possession by the lessor is fraudulent under any statute or rule of law, but retention of possession in good faith and current course of trade by the lessor for a commercially reasonable time after the lease contract becomes enforceable is not fraudulent.
 
-(1) A creditor of a lessor in possession of goods subject to a lease contract may treat the lease contract as void if as against the creditor retention of possession by the lessor is fraudulent under any statute or rule of law, but retention of possession in good faith and current course of trade by the lessor for a commercially reasonable time after the lease contract becomes enforceable is not fraudulent.
+(2) Nothing in this chapter impairs the rights of creditors of a lessor if the lease contract:
 
-(2) Nothing in this chapter impairs the rights of creditors of a lessor if the lease contract: (a) Becomes enforceable, not in current course of trade but in satisfaction of or as security for a preexisting claim for money, security or the like; and (b) Is made under circumstances which under any statute or rule of law apart from this chapter would constitute the transaction a fraudulent transfer or voidable preference.
+(a) Becomes enforceable, not in current course of trade but in satisfaction of or as security for a preexisting claim for money, security or the like; and
 
-(3) A creditor of a seller may treat a sale or an identification of goods to a contract for sale as void if as against the creditor retention of possession by the seller is fraudulent under any statute or rule of law, but retention of possession of the goods pursuant to a lease contract entered into by the seller as lessee and the buyer as lessor in connection with the sale or identification of the goods is not fraudulent if the buyer bought for value and in good faith. [1989 c.676 §38] 
+(b) Is made under circumstances which under any statute or rule of law apart from this chapter would constitute the transaction a fraudulent transfer or voidable preference.
+
+(3) A creditor of a seller may treat a sale or an identification of goods to a contract for sale as void if as against the creditor retention of possession by the seller is fraudulent under any statute or rule of law, but retention of possession of the goods pursuant to a lease contract entered into by the seller as lessee and the buyer as lessor in connection with the sale or identification of the goods is not fraudulent if the buyer bought for value and in good faith. [1989 c.676 §38]
 
 ## Provenance & change history
 

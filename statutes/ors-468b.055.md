@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -68,13 +68,9 @@ ORS 468B.055 — Plans and specifications for disposal, treatment and sewerage s
 
 ## Full text
 
-468B.055 Plans and specifications for disposal, treatment and sewerage systems.
+468B.055 Plans and specifications for disposal, treatment and sewerage systems. (1) The Department of Environmental Quality may require that plans and specifications for the construction, installation or modification of disposal systems, treatment works and sewerage systems be submitted to the department for its approval or rejection.
 
-(1) The Department of Environmental Quality may require that plans and specifications for the construction, installation or modification of disposal systems, treatment works and sewerage systems be submitted to the department for its approval or rejection.
-
-(2) If the department requires that plans and specifications be submitted under subsection
-
-(1) of this section, construction, installation or modification may not be commenced until the plans and specifications submitted to the department are approved. If the disposal or discharge is for a mining operation, as defined in ORS 517.952, departmental review and approval shall be included as part of the consolidated application process under ORS 517.952 to 517.989. Any construction, installation or modification must be in accordance with the plans and specifications approved by the department. [Formerly 468.742; 2005 c.523 §7; 2013 c.371 §28] 
+(2) If the department requires that plans and specifications be submitted under subsection (1) of this section, construction, installation or modification may not be commenced until the plans and specifications submitted to the department are approved. If the disposal or discharge is for a mining operation, as defined in ORS 517.952, departmental review and approval shall be included as part of the consolidated application process under ORS 517.952 to 517.989. Any construction, installation or modification must be in accordance with the plans and specifications approved by the department. [Formerly 468.742; 2005 c.523 §7; 2013 c.371 §28]
 
 ## Provenance & change history
 

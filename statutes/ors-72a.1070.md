@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 72A.1070 — Waiver or renunciation of claim or right after default. Chapter
 
 ## Full text
 
-72A.1070 Waiver or renunciation of claim or right after default. Any claim or right arising out of an alleged default or breach of warranty may be discharged in whole or in part without consideration by a waiver or renunciation in a signed record delivered by the aggrieved party. [1989 c.676 §7; 2025 c.33 §16] 
+72A.1070 Waiver or renunciation of claim or right after default. Any claim or right arising out of an alleged default or breach of warranty may be discharged in whole or in part without consideration by a waiver or renunciation in a signed record delivered by the aggrieved party. [1989 c.676 §7; 2025 c.33 §16]
 
 ## Provenance & change history
 

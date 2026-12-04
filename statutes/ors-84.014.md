@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 84.014 — Consent for conducting transaction with governmental agency. Chap
 
 ## Full text
 
-84.014 Consent for conducting transaction with governmental agency. Notwithstanding the provisions of ORS 84.013, a governmental agency does not require an individual’s agreement or consent to conduct a transaction by electronic means or create or retain an electronic record of a transaction if the governmental agency conducts transactions by electronic means or creates, sends, accepts, generates, communicates, stores, processes, uses or relies on electronic records of transactions regularly and in the course of the governmental agency’s ordinary business. [2011 c.39 §2] 
+84.014 Consent for conducting transaction with governmental agency. Notwithstanding the provisions of ORS 84.013, a governmental agency does not require an individual’s agreement or consent to conduct a transaction by electronic means or create or retain an electronic record of a transaction if the governmental agency conducts transactions by electronic means or creates, sends, accepts, generates, communicates, stores, processes, uses or relies on electronic records of transactions regularly and in the course of the governmental agency’s ordinary business. [2011 c.39 §2]
 
 ## Provenance & change history
 

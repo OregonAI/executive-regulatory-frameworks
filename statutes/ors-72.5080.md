@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 72.5080 — Cure by seller of improper tender or delivery; replacement. Chap
 
 ## Full text
 
-72.5080 Cure by seller of improper tender or delivery; replacement.
+72.5080 Cure by seller of improper tender or delivery; replacement. (1) Where any tender or delivery by the seller is rejected because nonconforming and the time for performance has not yet expired, the seller may seasonably notify the buyer of the seller’s intention to cure and may then within the contract time make a conforming delivery.
 
-(1) Where any tender or delivery by the seller is rejected because nonconforming and the time for performance has not yet expired, the seller may seasonably notify the buyer of the seller’s intention to cure and may then within the contract time make a conforming delivery.
-
-(2) Where the buyer rejects a nonconforming tender which the seller had reasonable grounds to believe would be acceptable with or without money allowance the seller may if the seller seasonably notifies the buyer have a further reasonable time to substitute a conforming tender. [1961 c.726 §72.5080] 
+(2) Where the buyer rejects a nonconforming tender which the seller had reasonable grounds to believe would be acceptable with or without money allowance the seller may if the seller seasonably notifies the buyer have a further reasonable time to substitute a conforming tender. [1961 c.726 §72.5080]
 
 ## Provenance & change history
 

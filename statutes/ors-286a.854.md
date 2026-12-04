@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,21 @@ ORS 286A.854 — Article XI-G Bond Fund; purposes. Chapter 286A (Chapter 286A), 
 
 ## Full text
 
-286A.854 Article XI-G Bond Fund; purposes.
+286A.854 Article XI-G Bond Fund; purposes. (1) The Article XI-G Bond Fund is established in the State Treasury, separate and distinct from the General Fund, or with a third party under contract with the Oregon Department of Administrative Services and approved by the State Treasurer. Moneys in the Article XI-G Bond Fund may be invested as provided in ORS 286A.025 and 293.701 to 293.857, and interest earned on the fund must be credited to the fund. Moneys credited to the Article XI-G Bond Fund are continuously appropriated to the department for the purpose of paying, when due, the principal of, the interest on and the premium, if any, on outstanding Article XI-G bonds. The department shall deposit in the fund:
 
-(1) The Article XI-G Bond Fund is established in the State Treasury, separate and distinct from the General Fund, or with a third party under contract with the Oregon Department of Administrative Services and approved by the State Treasurer. Moneys in the Article XI-G Bond Fund may be invested as provided in ORS 286A.025 and 293.701 to 293.857, and interest earned on the fund must be credited to the fund. Moneys credited to the Article XI-G Bond Fund are continuously appropriated to the department for the purpose of paying, when due, the principal of, the interest on and the premium, if any, on outstanding Article XI-G bonds. The department shall deposit in the fund: (a) Capitalized or accrued interest on Article XI-G bonds; (b) Moneys appropriated or otherwise provided by the Legislative Assembly for deposit in the fund; (c) Reserves, if any, established for the payment of Article XI-G bonds; (d) Moneys transferred from a project fund under ORS 286A.848 (4); (e) Moneys received from ad valorem taxes levied pursuant to ORS 291.445; and (f) Moneys provided by the Legislative Assembly in lieu of ad valorem taxes levied under ORS 291.445.
+(a) Capitalized or accrued interest on Article XI-G bonds;
 
-(2) At the request of the department, the State Treasurer may create or cause to be created separate accounts in the fund for reserves and debt service for each series of Article XI-G bonds. [2015 c.828 §10] 
+(b) Moneys appropriated or otherwise provided by the Legislative Assembly for deposit in the fund;
+
+(c) Reserves, if any, established for the payment of Article XI-G bonds;
+
+(d) Moneys transferred from a project fund under ORS 286A.848 (4);
+
+(e) Moneys received from ad valorem taxes levied pursuant to ORS 291.445; and
+
+(f) Moneys provided by the Legislative Assembly in lieu of ad valorem taxes levied under ORS 291.445.
+
+(2) At the request of the department, the State Treasurer may create or cause to be created separate accounts in the fund for reserves and debt service for each series of Article XI-G bonds. [2015 c.828 §10]
 
 ## Provenance & change history
 

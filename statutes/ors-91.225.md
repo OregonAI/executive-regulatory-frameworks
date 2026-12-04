@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,9 @@ ORS 91.225 — Local rent control prohibited; exclusions; exceptions. Chapter 91
 
 ## Full text
 
-91.225 Local rent control prohibited; exclusions; exceptions.
+91.225 Local rent control prohibited; exclusions; exceptions. (1) The Legislative Assembly finds that there is a social and economic need to insure an adequate supply of affordable housing for Oregonians. The Legislative Assembly also finds that the imposition of general restrictions on housing rents will disrupt an orderly housing market, increase deferred maintenance of existing housing stock, lead to abandonment of existing rental units and create a property tax shift from rental-owned to owner-occupied housing. Therefore, the Legislative Assembly declares that the imposition of rent control on housing in the State of Oregon is a matter of statewide concern.
 
-(1) The Legislative Assembly finds that there is a social and economic need to insure an adequate supply of affordable housing for Oregonians. The Legislative Assembly also finds that the imposition of general restrictions on housing rents will disrupt an orderly housing market, increase deferred maintenance of existing housing stock, lead to abandonment of existing rental units and create a property tax shift from rental-owned to owner-occupied housing. Therefore, the Legislative Assembly declares that the imposition of rent control on housing in the State of Oregon is a matter of statewide concern.
-
-(2) Except as provided in subsections
-
-(3) to
-
-(5) of this section, a city or county shall not enact any ordinance or resolution which controls the rent that may be charged for the rental of any dwelling unit.
+(2) Except as provided in subsections (3) to (5) of this section, a city or county shall not enact any ordinance or resolution which controls the rent that may be charged for the rental of any dwelling unit.
 
 (3) This section does not impair the right of any state agency, city, county or urban renewal agency as defined by ORS 457.035 to reserve to itself the right to approve rent increases, establish base rents or establish limitations on rents on any residential property for which it has entered into a contract under which certain benefits are applied to the property for the expressed purpose of providing reduced rents for low income tenants. Such benefits include, but are not limited to, property tax exemptions, long-term financing, rent subsidies, code enforcement procedures and zoning density bonuses.
 

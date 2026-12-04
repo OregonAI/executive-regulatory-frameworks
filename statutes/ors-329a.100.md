@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -59,7 +59,7 @@ ORS 329A.100 — “Resource and referral system” defined for ORS 329A.100 to 
 
 (2) Provide training and technical assistance to existing and prospective child care providers; or
 
-(3) Recruit qualified individuals to meet the child care needs of a community. [Formerly 657A.100; 2017 c.187 §2] 
+(3) Recruit qualified individuals to meet the child care needs of a community. [Formerly 657A.100; 2017 c.187 §2]
 
 ## Provenance & change history
 

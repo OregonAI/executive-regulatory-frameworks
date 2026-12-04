@@ -23,7 +23,7 @@ enacted: 1977
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 1.550 — Private counsel for judges. Chapter 1 (Courts and Judicial Officer
 
 ## Full text
 
-1.550 Private counsel for judges. Whenever, pursuant to ORS chapter 180, the Attorney General is requested to represent a judge of the Supreme Court, Court of Appeals, Oregon Tax Court or circuit court and declines to do so, the judge may, subject to the provisions of ORS 30.260 to 30.300 and 30.310 to 30.400, employ private counsel as provided under ORS 1.560. [1977 c.79 §2] 
+1.550 Private counsel for judges. Whenever, pursuant to ORS chapter 180, the Attorney General is requested to represent a judge of the Supreme Court, Court of Appeals, Oregon Tax Court or circuit court and declines to do so, the judge may, subject to the provisions of ORS 30.260 to 30.300 and 30.310 to 30.400, employ private counsel as provided under ORS 1.560. [1977 c.79 §2]
 
 ## Provenance & change history
 

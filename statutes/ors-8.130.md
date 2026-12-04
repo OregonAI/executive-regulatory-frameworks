@@ -23,7 +23,7 @@ enacted: 1971
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 8.130 — Fees payable to State Treasurer. Chapter 8 (Court Officers and Dis
 
 ## Full text
 
-8.130 Fees payable to State Treasurer. Unless otherwise provided by law, all fees and other moneys collected by the State Court Administrator shall be paid to the State Treasurer promptly, and shall be deposited in the General Fund available for general governmental expenses. [Amended by 1971 c.193 §3; 1981 s.s. c.1 §16] 
+8.130 Fees payable to State Treasurer. Unless otherwise provided by law, all fees and other moneys collected by the State Court Administrator shall be paid to the State Treasurer promptly, and shall be deposited in the General Fund available for general governmental expenses. [Amended by 1971 c.193 §3; 1981 s.s. c.1 §16]
 
 ## Provenance & change history
 

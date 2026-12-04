@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,7 +51,7 @@ ORS 329A.450 — Assistance to staff of facility. Chapter 329A (Chapter 329A), 2
 
 ## Full text
 
-329A.450 Assistance to staff of facility. The Department of Early Learning and Care may consult with, advise or train the staffs of child care facilities or other interested persons concerning child care programs. [Formerly 657A.450; 2023 c.554 §34] 
+329A.450 Assistance to staff of facility. The Department of Early Learning and Care may consult with, advise or train the staffs of child care facilities or other interested persons concerning child care programs. [Formerly 657A.450; 2023 c.554 §34]
 
 ## Provenance & change history
 

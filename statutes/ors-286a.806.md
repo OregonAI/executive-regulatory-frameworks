@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,7 @@ ORS 286A.806 — School Capital Matching Fund; purposes. Chapter 286A (Chapter 2
 
 ## Full text
 
-286A.806 School Capital Matching Fund; purposes. Pursuant to section 4, Article XI-P of the Oregon Constitution, the School Capital Matching Fund is established in the State Treasury, separate and distinct from the General Fund. Amounts in the School Capital Matching Fund may be invested as provided in ORS 286A.025 (2)(g), and interest earned on moneys in the fund must be credited to the fund. The School Capital Matching Fund consists of net proceeds of Article XI-P bonds issued under ORS 286A.796 to 286A.806, moneys from the repayment of loans by school districts and other moneys made available by the Legislative Assembly for purposes described in ORS 286A.798
-
-(1) and the budget authorization for bond issuance established under ORS 286A.035 for the Department of Education. Moneys in the fund are continuously appropriated to the Department of Education for the purposes described in ORS 286A.798
-
-(1) and the budget authorization. [2011 c.699 §6; 2013 c.722 §38] 
+286A.806 School Capital Matching Fund; purposes. Pursuant to section 4, Article XI-P of the Oregon Constitution, the School Capital Matching Fund is established in the State Treasury, separate and distinct from the General Fund. Amounts in the School Capital Matching Fund may be invested as provided in ORS 286A.025 (2)(g), and interest earned on moneys in the fund must be credited to the fund. The School Capital Matching Fund consists of net proceeds of Article XI-P bonds issued under ORS 286A.796 to 286A.806, moneys from the repayment of loans by school districts and other moneys made available by the Legislative Assembly for purposes described in ORS 286A.798 (1) and the budget authorization for bond issuance established under ORS 286A.035 for the Department of Education. Moneys in the fund are continuously appropriated to the Department of Education for the purposes described in ORS 286A.798 (1) and the budget authorization. [2011 c.699 §6; 2013 c.722 §38]
 
 ## Provenance & change history
 

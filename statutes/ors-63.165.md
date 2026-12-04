@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 63.165 — Liability of members and managers. Chapter 63 (Limited Liability 
 
 ## Full text
 
-63.165 Liability of members and managers.
+63.165 Liability of members and managers. (1) The debts, obligations and liabilities of a limited liability company, whether arising in contract, tort or otherwise, are solely the debts, obligations and liabilities of the limited liability company. A member or manager is not personally liable for a debt, obligation or liability of the limited liability company solely by reason of being or acting as a member or manager.
 
-(1) The debts, obligations and liabilities of a limited liability company, whether arising in contract, tort or otherwise, are solely the debts, obligations and liabilities of the limited liability company. A member or manager is not personally liable for a debt, obligation or liability of the limited liability company solely by reason of being or acting as a member or manager.
-
-(2) The failure of a limited liability company to observe the usual limited liability company formalities or requirements relating to the exercise of its limited liability company powers or management of its business is not a ground for imposing personal liability on the members or managers for liabilities of the limited liability company. [1993 c.173 §35; 1999 c.86 §10] 
+(2) The failure of a limited liability company to observe the usual limited liability company formalities or requirements relating to the exercise of its limited liability company powers or management of its business is not a ground for imposing personal liability on the members or managers for liabilities of the limited liability company. [1993 c.173 §35; 1999 c.86 §10]
 
 ## Provenance & change history
 

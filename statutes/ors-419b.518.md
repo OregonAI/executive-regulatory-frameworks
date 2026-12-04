@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 419B.518 — Appointment of counsel for parents. Chapter 419B (Chapter 419B)
 
 ## Full text
 
-419B.518 Appointment of counsel for parents.
+419B.518 Appointment of counsel for parents. (1) If the parents are determined to be financially eligible, and request the assistance of appointed counsel, the court shall appoint an attorney to represent them at state expense. Appointment of counsel under this section is subject to ORS 135.055, 151.216 and 151.219.
 
-(1) If the parents are determined to be financially eligible, and request the assistance of appointed counsel, the court shall appoint an attorney to represent them at state expense. Appointment of counsel under this section is subject to ORS 135.055, 151.216 and 151.219.
-
-(2) The court may not substitute one appointed counsel for another except pursuant to the policies, procedures, standards and guidelines adopted under ORS 151.216. [1993 c.33 §144; 2001 c.962 §55; 2005 c.449 §4] 
+(2) The court may not substitute one appointed counsel for another except pursuant to the policies, procedures, standards and guidelines adopted under ORS 151.216. [1993 c.33 §144; 2001 c.962 §55; 2005 c.449 §4]
 
 ## Provenance & change history
 

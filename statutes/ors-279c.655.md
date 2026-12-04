@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,7 @@ ORS 279C.655 — Extension and compensation when work suspended. Chapter 279C (P
 
 ## Full text
 
-279C.655 Extension and compensation when work suspended. If a public contract is not terminated but work under the contract is suspended by an order of a contracting agency for any reason considered to be in the public interest other than a labor dispute or any third-party judicial proceeding relating to the work other than a suit or action filed in regards to a labor dispute, the contractor is entitled to a reasonable extension of the contract time and reasonable compensation for all costs resulting from the suspension plus a reasonable allowance for overhead with respect to such costs. [2003 c.794 §161] 
+279C.655 Extension and compensation when work suspended. If a public contract is not terminated but work under the contract is suspended by an order of a contracting agency for any reason considered to be in the public interest other than a labor dispute or any third-party judicial proceeding relating to the work other than a suit or action filed in regards to a labor dispute, the contractor is entitled to a reasonable extension of the contract time and reasonable compensation for all costs resulting from the suspension plus a reasonable allowance for overhead with respect to such costs. [2003 c.794 §161]
 
 ## Provenance & change history
 

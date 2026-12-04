@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 65.439 — Amendment of articles of incorporation of public benefit corporat
 
 (1) The board first notifies any known members and posts a notice on the public benefit corporation’s website or otherwise gives comparable notice to the public of the proposed amendment to the articles of incorporation; and
 
-(2) The board does not receive an objection from any member within 30 days after the date of the notice. [2019 c.174 §6] 
+(2) The board does not receive an objection from any member within 30 days after the date of the notice. [2019 c.174 §6]
 
 ## Provenance & change history
 

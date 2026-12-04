@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -55,21 +55,29 @@ ORS 285A.224 — Business Retention Fund; purpose; administration; uses; rules. 
 
 ## Full text
 
-285A.224 Business Retention Fund; purpose; administration; uses; rules.
+285A.224 Business Retention Fund; purpose; administration; uses; rules. (1) It is the purpose of the Business Retention Fund to assist businesses, communities and workers affected by significant business transitions, economic dislocation or the possibility of economic dislocations to evaluate and implement alternative business or community opportunities and to focus on the long term survivability of businesses.
 
-(1) It is the purpose of the Business Retention Fund to assist businesses, communities and workers affected by significant business transitions, economic dislocation or the possibility of economic dislocations to evaluate and implement alternative business or community opportunities and to focus on the long term survivability of businesses.
+(2) The Business Retention Fund is created separate and distinct from the General Fund. The fund shall be administered by the Oregon Business Development Department. The fund may be credited with contributions of moneys from public and private sources and with repayments as provided in this section. Interest earned by the fund shall be credited to the fund.
 
-(2) The Business Retention Fund is created separate and distinct from the General Fund. The fund shall be administered by the Oregon Business Development Department. The fund may be credited with contributions of moneys from public and private sources and with repayments as provided in this section. Interest earned by the fund shall be credited to the fund. (3)(a) The department may allocate moneys in the fund for the following purposes: (A) Business retention service; (B) Employee ownership; (C) Community response to plant closures or community distress, or both; and (D) Feasibility studies, transition plans or restructuring plans. (b) The department shall establish the maximum percentage of the fund that may be allocated for the purposes described in paragraph (a) of this subsection and a minimum match requirement, if any.
+(3)(a) The department may allocate moneys in the fund for the following purposes:
+
+(A) Business retention service;
+
+(B) Employee ownership;
+
+(C) Community response to plant closures or community distress, or both; and
+
+(D) Feasibility studies, transition plans or restructuring plans.
+
+(b) The department shall establish the maximum percentage of the fund that may be allocated for the purposes described in paragraph (a) of this subsection and a minimum match requirement, if any.
 
 (4) The department may grant, expend or loan moneys in the fund for financial assistance, feasibility studies, transition plans, restructuring plans, technical assistance and management consulting services for business firms in transition, troubled firms that may close without assistance, for troubled firms that are experiencing major layoffs or firms that have actually closed or announced closure, and for communities that are experiencing distress due to the business closures, under such terms and conditions as the department may determine.
 
-(5) The department shall provide that firms receiving assistance repay to the Business Retention Fund any assistance provided under subsection
-
-(4) of this section. When the department sets repayment terms for a firm receiving assistance, the department shall consider the financial ability of the firm to repay assistance.
+(5) The department shall provide that firms receiving assistance repay to the Business Retention Fund any assistance provided under subsection (4) of this section. When the department sets repayment terms for a firm receiving assistance, the department shall consider the financial ability of the firm to repay assistance.
 
 (6) In providing assistance from the Business Retention Fund, the department may give preference to Oregon’s rural and distressed areas and its traditional agriculture, forestry and fishing industries. The department may also give priority to areas including but not limited to emerging industries and industry clusters with high potential for job retention and creation and market growth, as well as traded sector firms competing in markets for which regional, national or international competition exists.
 
-(7) The department shall adopt by rule specific criteria for expenditure of moneys from the Business Retention Fund. [Formerly 285.120; 1999 c.509 §11; 2003 c.773 §4; 2007 c.804 §12; 2009 c.830 §27] 
+(7) The department shall adopt by rule specific criteria for expenditure of moneys from the Business Retention Fund. [Formerly 285.120; 1999 c.509 §11; 2003 c.773 §4; 2007 c.804 §12; 2009 c.830 §27]
 
 ## Provenance & change history
 

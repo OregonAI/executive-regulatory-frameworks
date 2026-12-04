@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -75,7 +75,7 @@ ORS 468A.700 — Definitions for ORS 468A.700 to 468A.760. Chapter 468A (Chapter
 
 (10) “Trained worker” means a person who has successfully completed specified training in and can demonstrate knowledge of the health and safety aspects of working with asbestos.
 
-(11) “Worker” means an employee or agent of a contractor or facility owner or operator. [Formerly 468.875] 
+(11) “Worker” means an employee or agent of a contractor or facility owner or operator. [Formerly 468.875]
 
 ## Provenance & change history
 

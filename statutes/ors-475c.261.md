@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475C.261 — Schedule of violations; rules. Chapter 475C (Chapter 475C), 202
 
 ## Full text
 
-475C.261 Schedule of violations; rules. The Oregon Liquor and Cannabis Commission shall establish by rule a schedule outlining the numbers and types of violations described in ORS 475C.265 that, if committed within a two-year period by an applicant for a license issued under ORS 475C.005 to 475C.525 or 475C.548 or a licensee indicate a disregard for the law or a failure to control the premises for which a license has been issued under ORS 475C.005 to 475C.525 or 475C.548. The schedule adopted under this section must include a definition of the categories of violations, elements of the violations and a method by which to apply any aggravating or mitigating circumstances to the violations. [2021 c.397 §5; 2023 c.519 §16] 
+475C.261 Schedule of violations; rules. The Oregon Liquor and Cannabis Commission shall establish by rule a schedule outlining the numbers and types of violations described in ORS 475C.265 that, if committed within a two-year period by an applicant for a license issued under ORS 475C.005 to 475C.525 or 475C.548 or a licensee indicate a disregard for the law or a failure to control the premises for which a license has been issued under ORS 475C.005 to 475C.525 or 475C.548. The schedule adopted under this section must include a definition of the categories of violations, elements of the violations and a method by which to apply any aggravating or mitigating circumstances to the violations. [2021 c.397 §5; 2023 c.519 §16]
 
 ## Provenance & change history
 

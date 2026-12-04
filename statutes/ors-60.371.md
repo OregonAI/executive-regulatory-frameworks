@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 60.371 — Required officers. Chapter 60 (Private Corporations), 2025 Editio
 
 ## Full text
 
-60.371 Required officers.
-
-(1) A corporation has the officers described in its bylaws or appointed by the board of directors in accordance with the bylaws which shall include a president and a secretary.
+60.371 Required officers. (1) A corporation has the officers described in its bylaws or appointed by the board of directors in accordance with the bylaws which shall include a president and a secretary.
 
 (2) A duly appointed officer may appoint one or more officers or assistant officers if such appointment is authorized by the bylaws or the board of directors.
 
 (3) The secretary shall have the responsibility for preparing minutes of the directors’ and shareholders’ meetings and for authenticating records of the corporation.
 
-(4) The same individual may simultaneously hold more than one office in a corporation. [1987 c.52 §89] 
+(4) The same individual may simultaneously hold more than one office in a corporation. [1987 c.52 §89]
 
 ## Provenance & change history
 

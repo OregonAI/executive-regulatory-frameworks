@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,11 @@ ORS 646A.370 — Definitions for ORS 646A.370 to 646A.374. Chapter 646A (Chapter
 
 (1) “Automatic dialing and announcing device” means an automated device that selects and dials telephone numbers and that, working alone or in conjunction with a person or another device, disseminates a prerecorded or synthesized voice or text message to the telephone number that the device calls.
 
-(2) “Call” means an attempt made to contact or a contact made with a subscriber by means of: (a) A call on a telephone or telephone line; or (b) A text message.
+(2) “Call” means an attempt made to contact or a contact made with a subscriber by means of:
+
+(a) A call on a telephone or telephone line; or
+
+(b) A text message.
 
 (3) “Caller” means a person that attempts to contact or that contacts a subscriber by using a telephone or telephone line.
 
@@ -62,7 +66,7 @@ ORS 646A.370 — Definitions for ORS 646A.370 to 646A.374. Chapter 646A (Chapter
 
 (6) “Established business relationship” means a previous transaction or series of transactions between a caller and a subscriber that occurred within the 18 months preceding a call.
 
-(7) “Subscriber” means an individual who has obtained residential or wireless telephone services from a telecommunications provider, or a person who resides with the individual. [2007 c.823 §1; 2015 c.561 §1; 2025 c.580 §3] 
+(7) “Subscriber” means an individual who has obtained residential or wireless telephone services from a telecommunications provider, or a person who resides with the individual. [2007 c.823 §1; 2015 c.561 §1; 2025 c.580 §3]
 
 ## Provenance & change history
 

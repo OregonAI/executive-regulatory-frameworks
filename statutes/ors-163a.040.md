@@ -23,7 +23,7 @@ enacted: 2016
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,29 +54,53 @@ ORS 163A.040 — Failure to report as sex offender; defense. Chapter 163A (Chapt
 
 ## Full text
 
-163A.040 Failure to report as sex offender; defense.
+163A.040 Failure to report as sex offender; defense. (1) A person who is required to report as a sex offender in accordance with the applicable provisions of ORS 163A.010, 163A.015, 163A.020 or 163A.025 and who has knowledge of the reporting requirement commits the crime of failure to report as a sex offender if the person:
 
-(1) A person who is required to report as a sex offender in accordance with the applicable provisions of ORS 163A.010, 163A.015, 163A.020 or 163A.025 and who has knowledge of the reporting requirement commits the crime of failure to report as a sex offender if the person: (a) Fails to make the initial report to an agency; (b) Fails to report when the person works at, carries on a vocation at or attends an institution of higher education; (c) Fails to report following a change of school enrollment or employment status, including enrollment, employment or vocation status at an institution of higher education; (d) Moves to a new residence and fails to report the move and the person’s new address; (e) Fails to report a legal change of name; (f) Fails to make an annual report; (g) Fails to provide complete and accurate information; (h) Fails to sign the sex offender registration form as required; (i) Fails or refuses to participate in a sex offender risk assessment as directed by the State Board of Parole and Post-Prison Supervision, Psychiatric Security Review Board, Oregon Health Authority or supervisory authority; (j) Fails to submit to fingerprinting or to having a photograph taken of the person’s face, identifying scars, marks or tattoos; or (k) Fails to report prior to any intended travel outside of the United States. (2)(a) It is an affirmative defense to a charge of failure to report under subsection (1)(d) of this section by a person required to report under ORS 163A.010 (3)(a)(B), 163A.015 (4)(a)(B) or 163A.025 (3)(a) that the person reported, in person, within 10 days of a change of residence to the Department of State Police, a city police department or a county sheriff’s office, in the county of the person’s new residence, if the person otherwise complied with all reporting requirements. (b) It is an affirmative defense to a charge of failure to report under subsection (1)(a) of this section by a person required to report under ORS 163A.025 (2)(b)(A)(i) that the person reported, in person, to the Department of State Police in Marion County, Oregon, within 10 days of moving into this state. (c) It is an affirmative defense to a charge of failure to report under subsection (1)(a) of this section by a person required to report under ORS 163A.025 (2)(b)(B)(i) that the person reported, in person, to the Department of State Police in Marion County, Oregon, within six months of moving into this state. (d) It is an affirmative defense to a charge of failure to report under subsection
+(a) Fails to make the initial report to an agency;
 
-(1) of this section by a person required to report under ORS 163A.025 (2)(b)(A)(ii) or (B)(ii) that the person reported, in person, to the Department of State Police in Marion County, Oregon, if the person otherwise complied with all reporting requirements. (e) It is an affirmative defense to a charge of failure to report under subsection
+(b) Fails to report when the person works at, carries on a vocation at or attends an institution of higher education;
 
-(1) of this section by a person required to report under ORS 163A.025
+(c) Fails to report following a change of school enrollment or employment status, including enrollment, employment or vocation status at an institution of higher education;
 
-(3) that the person reported, in person, to the Department of State Police, a city police department or a county sheriff’s office, in the county of the person’s residence, if the person otherwise complied with all reporting requirements. (f) It is an affirmative defense to a charge of failure to report under subsection
+(d) Moves to a new residence and fails to report the move and the person’s new address;
 
-(1) of this section by a person required to report under ORS 163A.010
+(e) Fails to report a legal change of name;
 
-(3) that the person reported to the Oregon Youth Authority if the person establishes that the authority registered the person under ORS 163A.010 (3)(c). (g) It is an affirmative defense to a charge of failure to report under subsection
+(f) Fails to make an annual report;
 
-(1) of this section by a person required to report under ORS 163A.025
+(g) Fails to provide complete and accurate information;
 
-(2) or
+(h) Fails to sign the sex offender registration form as required;
 
-(3) that the person reported to the Oregon Youth Authority or a county juvenile department if the person establishes that the authority or department registered the person under ORS 163A.025 (8). (3)(a) Except as otherwise provided in paragraph (b) of this subsection, failure to report as a sex offender is a Class A misdemeanor. (b) Failure to report as a sex offender is a Class C felony if the person violates: (A) Subsection (1)(a) of this section; or (B) Subsection (1)(b), (c), (d), (e) or (h) of this section and the crime for which the person is required to report is a felony.
+(i) Fails or refuses to participate in a sex offender risk assessment as directed by the State Board of Parole and Post-Prison Supervision, Psychiatric Security Review Board, Oregon Health Authority or supervisory authority;
 
-(4) A person who fails to sign and return an address verification form as required by ORS 163A.035
+(j) Fails to submit to fingerprinting or to having a photograph taken of the person’s face, identifying scars, marks or tattoos; or
 
-(4) commits a violation. [Formerly 181.812; 2016 c.95 §4a; 2017 c.418 §§1,2; 2019 c.430 §§15,16] 
+(k) Fails to report prior to any intended travel outside of the United States.
+
+(2)(a) It is an affirmative defense to a charge of failure to report under subsection (1)(d) of this section by a person required to report under ORS 163A.010 (3)(a)(B), 163A.015 (4)(a)(B) or 163A.025 (3)(a) that the person reported, in person, within 10 days of a change of residence to the Department of State Police, a city police department or a county sheriff’s office, in the county of the person’s new residence, if the person otherwise complied with all reporting requirements.
+
+(b) It is an affirmative defense to a charge of failure to report under subsection (1)(a) of this section by a person required to report under ORS 163A.025 (2)(b)(A)(i) that the person reported, in person, to the Department of State Police in Marion County, Oregon, within 10 days of moving into this state.
+
+(c) It is an affirmative defense to a charge of failure to report under subsection (1)(a) of this section by a person required to report under ORS 163A.025 (2)(b)(B)(i) that the person reported, in person, to the Department of State Police in Marion County, Oregon, within six months of moving into this state.
+
+(d) It is an affirmative defense to a charge of failure to report under subsection (1) of this section by a person required to report under ORS 163A.025 (2)(b)(A)(ii) or (B)(ii) that the person reported, in person, to the Department of State Police in Marion County, Oregon, if the person otherwise complied with all reporting requirements.
+
+(e) It is an affirmative defense to a charge of failure to report under subsection (1) of this section by a person required to report under ORS 163A.025 (3) that the person reported, in person, to the Department of State Police, a city police department or a county sheriff’s office, in the county of the person’s residence, if the person otherwise complied with all reporting requirements.
+
+(f) It is an affirmative defense to a charge of failure to report under subsection (1) of this section by a person required to report under ORS 163A.010 (3) that the person reported to the Oregon Youth Authority if the person establishes that the authority registered the person under ORS 163A.010 (3)(c).
+
+(g) It is an affirmative defense to a charge of failure to report under subsection (1) of this section by a person required to report under ORS 163A.025 (2) or (3) that the person reported to the Oregon Youth Authority or a county juvenile department if the person establishes that the authority or department registered the person under ORS 163A.025 (8).
+
+(3)(a) Except as otherwise provided in paragraph (b) of this subsection, failure to report as a sex offender is a Class A misdemeanor.
+
+(b) Failure to report as a sex offender is a Class C felony if the person violates:
+
+(A) Subsection (1)(a) of this section; or
+
+(B) Subsection (1)(b), (c), (d), (e) or (h) of this section and the crime for which the person is required to report is a felony.
+
+(4) A person who fails to sign and return an address verification form as required by ORS 163A.035 (4) commits a violation. [Formerly 181.812; 2016 c.95 §4a; 2017 c.418 §§1,2; 2019 c.430 §§15,16]
 
 ## Provenance & change history
 

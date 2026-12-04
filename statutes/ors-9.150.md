@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 9.150 — Termination of delegate’s term. Chapter 9 (Oregon State Bar; Att
 
 (3) Takes office as a member of the board of governors, as a chairperson of a state bar section or as a county bar association president; or
 
-(4) Is recalled pursuant to ORS 9.155. [1995 c.302 §12; 2001 c.297 §4; 2025 c.32 §15] 
+(4) Is recalled pursuant to ORS 9.155. [1995 c.302 §12; 2001 c.297 §4; 2025 c.32 §15]
 
 ## Provenance & change history
 

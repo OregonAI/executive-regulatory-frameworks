@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 197A.218 — Availability of urban facilities and services. Chapter 197A (Ch
 
 ## Full text
 
-197A.218 Availability of urban facilities and services.
+197A.218 Availability of urban facilities and services. (1) Lands within urban growth boundaries shall be available for urban development concurrent with the provision of key urban facilities and services in accordance with locally adopted development standards.
 
-(1) Lands within urban growth boundaries shall be available for urban development concurrent with the provision of key urban facilities and services in accordance with locally adopted development standards.
+(2) Notwithstanding subsection (1) of this section, lands not needed for urban uses during the planning period may be designated for agricultural, forest or other nonurban uses. [Formerly 197.752]
 
-(2) Notwithstanding subsection
-
-(1) of this section, lands not needed for urban uses during the planning period may be designated for agricultural, forest or other nonurban uses. [Formerly 197.752] (Urban and Rural Reserves) 
+(Urban and Rural Reserves)
 
 ## Provenance & change history
 

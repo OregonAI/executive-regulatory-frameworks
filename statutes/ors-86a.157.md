@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,9 +52,7 @@ ORS 86A.157 — Clients’ Trust Account; examination; deposit of funds; interes
 
 ## Full text
 
-86A.157 Clients’ Trust Account; examination; deposit of funds; interest; rules.
-
-(1) Each mortgage banker or mortgage broker shall maintain in this state one or more separate bank accounts that shall be designated a Clients’ Trust Account in which all trust funds received or handled by the mortgage banker or mortgage broker shall be deposited unless, pursuant to written agreement of all parties having an interest in the trust funds, the trust funds are immediately placed in a neutral escrow depository in this state.
+86A.157 Clients’ Trust Account; examination; deposit of funds; interest; rules. (1) Each mortgage banker or mortgage broker shall maintain in this state one or more separate bank accounts that shall be designated a Clients’ Trust Account in which all trust funds received or handled by the mortgage banker or mortgage broker shall be deposited unless, pursuant to written agreement of all parties having an interest in the trust funds, the trust funds are immediately placed in a neutral escrow depository in this state.
 
 (2) Each mortgage banker or mortgage broker shall file with the Director of the Department of Consumer and Business Services, on forms approved by the director, a statement identifying the name of the bank or banks, account number or account numbers, and name of account or accounts for each Clients’ Trust Account maintained.
 
@@ -64,15 +62,13 @@ ORS 86A.157 — Clients’ Trust Account; examination; deposit of funds; interes
 
 (5) Trust funds received by a mortgage banker or mortgage broker may be placed by the mortgage banker or mortgage broker in a federally insured interest-bearing bank account, designated a Clients’ Trust Account, but only with the prior written approval of all parties having an interest in the trust funds. The earnings of such interest-bearing account shall not inure to the benefit of the mortgage banker or mortgage broker unless expressly approved in writing before deposit of the trust funds by all parties having an interest in the trust funds.
 
-(6) A mortgage banker or mortgage broker is not entitled to any part of any interest earnings on trust funds deposited under subsection
-
-(5) of this section or to any part of the earnest money or other money paid to the mortgage banker or mortgage broker in connection with any real estate transaction as part or all of the mortgage banker’s or mortgage broker’s commission or fee until the transaction has been completed or terminated. The question of the disposition of forfeited earnest money shall be negotiated between a mortgage banker or mortgage broker and a client at the time of executing any earnest money agreement. The result of such negotiation shall be filled in on the agreement form at the time of signing by the client and either separately initialed by the client or placed immediately above the signature of the client.
+(6) A mortgage banker or mortgage broker is not entitled to any part of any interest earnings on trust funds deposited under subsection (5) of this section or to any part of the earnest money or other money paid to the mortgage banker or mortgage broker in connection with any real estate transaction as part or all of the mortgage banker’s or mortgage broker’s commission or fee until the transaction has been completed or terminated. The question of the disposition of forfeited earnest money shall be negotiated between a mortgage banker or mortgage broker and a client at the time of executing any earnest money agreement. The result of such negotiation shall be filled in on the agreement form at the time of signing by the client and either separately initialed by the client or placed immediately above the signature of the client.
 
 (7) Clients’ Trust Account funds are not subject to execution or attachment on any claim against the mortgage banker or mortgage broker.
 
 (8) No person shall knowingly keep or cause to be kept any funds or money in any bank under the heading of Clients’ Trust Account or any other name designating such funds or money as belonging to the clients of any mortgage banker or mortgage broker, except actual trust funds deposited with the banker or broker.
 
-(9) The director may provide by rule for other records to be maintained and for the manner in which trust funds are deposited, held and disbursed. [Formerly 59.935] 
+(9) The director may provide by rule for other records to be maintained and for the manner in which trust funds are deposited, held and disbursed. [Formerly 59.935]
 
 ## Provenance & change history
 

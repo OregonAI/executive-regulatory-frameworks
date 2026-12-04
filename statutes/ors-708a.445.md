@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.445 — Checks of intoxicated, drugged or financially exploited persons
 
 ## Full text
 
-708A.445 Checks of intoxicated, drugged or financially exploited persons. An insured institution may refuse to pay any check, draft or order drawn upon the insured institution if the officers or employees of the insured institution have reason to believe that the person signing or indorsing the instrument was the victim of financial exploitation, as defined in ORS 124.050, or was so under the influence of liquor, drugs or controlled substances or otherwise so incapacitated as to make it reasonably doubtful whether the person was capable of transacting business at the time of signing or indorsing the check, draft or order. [1997 c.631 §170; 2015 c.244 §52] 
+708A.445 Checks of intoxicated, drugged or financially exploited persons. An insured institution may refuse to pay any check, draft or order drawn upon the insured institution if the officers or employees of the insured institution have reason to believe that the person signing or indorsing the instrument was the victim of financial exploitation, as defined in ORS 124.050, or was so under the influence of liquor, drugs or controlled substances or otherwise so incapacitated as to make it reasonably doubtful whether the person was capable of transacting business at the time of signing or indorsing the check, draft or order. [1997 c.631 §170; 2015 c.244 §52]
 
 ## Provenance & change history
 

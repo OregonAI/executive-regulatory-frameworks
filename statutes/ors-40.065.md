@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 40.065 — Rule 201(b). Kinds of facts. Chapter 40 (Evidence Code), 2025 Edi
 
 (1) Generally known within the territorial jurisdiction of the trial court; or
 
-(2) Capable of accurate and ready determination by resort to sources whose accuracy cannot reasonably be questioned. [1981 c.892 §8] 
+(2) Capable of accurate and ready determination by resort to sources whose accuracy cannot reasonably be questioned. [1981 c.892 §8]
 
 ## Provenance & change history
 

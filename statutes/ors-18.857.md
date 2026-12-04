@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 18.857 — Notice of garnishment issued by county tax collector. Chapter 18 
 
 ## Full text
 
-18.857 Notice of garnishment issued by county tax collector.
-
-(1) A notice of garnishment issued by a county tax collector must name the circuit court for the county that employs the tax collector as the court whose authority is invoked.
+18.857 Notice of garnishment issued by county tax collector. (1) A notice of garnishment issued by a county tax collector must name the circuit court for the county that employs the tax collector as the court whose authority is invoked.
 
 (2) At least 15 days before any county tax collector issues a notice of garnishment, the tax collector must mail to the debtor by certified mail, return receipt requested, at the debtor’s last-known address, a notification of all amounts owing to the county, a statement that further collection enforcement actions may be taken by the county to collect those amounts, and a statement that those enforcement actions may include seizing any real property owned by the debtor, imposing a lien against any real property owned by the debtor, or garnishing bank accounts, wages and other property owned by the debtor. Only one such notification shall be required and any number of garnishments may be issued after the notification is mailed.
 
@@ -60,9 +58,17 @@ ORS 18.857 — Notice of garnishment issued by county tax collector. Chapter 18 
 
 (5) Notwithstanding ORS 18.700, a debtor who wishes to make a challenge to a notice of garnishment issued by a county tax collector must deliver the challenge in person or by first class mail to the county tax collector within the time specified by ORS 18.700 (2). Upon receiving a challenge, the county tax collector shall provide notice of the challenge in the manner provided by ORS 18.702. Upon a sheriff receiving notice under ORS 18.702, the sheriff shall proceed as provided in ORS 18.760.
 
-(6) Within 14 days after receipt of a challenge to a garnishment under subsection
+(6) Within 14 days after receipt of a challenge to a garnishment under subsection (5) of this section, the county tax collector must either:
 
-(5) of this section, the county tax collector must either: (a) Release all property claimed as exempt from or not subject to garnishment under the challenge to the garnishment; or (b) File with the clerk of the court a response to the challenge, attaching copies of the notice of garnishment and the garnishee response, and any supporting documentation necessary or helpful to the court in making its determination on the challenge to the garnishment. [Formerly 18.905; 2009 c.835 §8] Note: See note under 18.854. WRITS OF EXECUTION (Function and Form of Writ) 
+(a) Release all property claimed as exempt from or not subject to garnishment under the challenge to the garnishment; or
+
+(b) File with the clerk of the court a response to the challenge, attaching copies of the notice of garnishment and the garnishee response, and any supporting documentation necessary or helpful to the court in making its determination on the challenge to the garnishment. [Formerly 18.905; 2009 c.835 §8]
+
+Note: See note under 18.854.
+
+WRITS OF EXECUTION
+
+(Function and Form of Writ)
 
 ## Provenance & change history
 

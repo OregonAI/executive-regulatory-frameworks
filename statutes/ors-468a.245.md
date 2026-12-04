@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 468A.245 — Outreach strategy. Chapter 468A (Chapter 468A), 2025 Edition.
 
 ## Full text
 
-468A.245 Outreach strategy. The Oregon Climate Action Commission shall develop an outreach strategy to educate Oregonians about the scientific aspects and economic impacts of global warming and to inform Oregonians of ways to reduce greenhouse gas emissions and ways to prepare for the effects of global warming. The commission, at a minimum, shall work with state and local governments, the State Department of Energy, the Department of Education, the Higher Education Coordinating Commission and businesses to implement the outreach strategy. [2007 c.907 §11; 2013 c.768 §143c; 2023 c.442 §46] Note: See note under 468A.200. 
+468A.245 Outreach strategy. The Oregon Climate Action Commission shall develop an outreach strategy to educate Oregonians about the scientific aspects and economic impacts of global warming and to inform Oregonians of ways to reduce greenhouse gas emissions and ways to prepare for the effects of global warming. The commission, at a minimum, shall work with state and local governments, the State Department of Energy, the Department of Education, the Higher Education Coordinating Commission and businesses to implement the outreach strategy. [2007 c.907 §11; 2013 c.768 §143c; 2023 c.442 §46]
+
+Note: See note under 468A.200.
 
 ## Provenance & change history
 

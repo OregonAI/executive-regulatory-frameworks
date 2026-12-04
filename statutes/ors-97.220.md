@@ -23,7 +23,7 @@ enacted: 1977
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,17 @@ ORS 97.220 — Disinterment. Chapter 97 (Rights and Duties Relating to Cemeterie
 
 ## Full text
 
-97.220 Disinterment.
+97.220 Disinterment. (1) Except as provided in ORS 97.223, the remains of a deceased person interred in a plot in a cemetery may be removed from the plot with the consent of the cemetery authority and written consent of:
 
-(1) Except as provided in ORS 97.223, the remains of a deceased person interred in a plot in a cemetery may be removed from the plot with the consent of the cemetery authority and written consent of: (a) The person under ORS 97.130 (2)(a), (b) or (c) who has the authority to direct disposition of the remains of the deceased person; or (b) If the remains are cremated or reduced remains, the person who had possession of the cremated or reduced remains and authorized the interment of the cremated or reduced remains.
+(a) The person under ORS 97.130 (2)(a), (b) or (c) who has the authority to direct disposition of the remains of the deceased person; or
 
-(2) If the consent of a person described in subsection
+(b) If the remains are cremated or reduced remains, the person who had possession of the cremated or reduced remains and authorized the interment of the cremated or reduced remains.
 
-(1) of this section or of the cemetery authority cannot be obtained, permission by the county court of the county where the cemetery is situated is sufficient. Notice of application to the court for such permission must be given at least 60 days prior thereto, personally or by mail, to the cemetery authority, to the person not consenting and to every other person or authority on whom service of notice is required by the county court.
+(2) If the consent of a person described in subsection (1) of this section or of the cemetery authority cannot be obtained, permission by the county court of the county where the cemetery is situated is sufficient. Notice of application to the court for such permission must be given at least 60 days prior thereto, personally or by mail, to the cemetery authority, to the person not consenting and to every other person or authority on whom service of notice is required by the county court.
 
 (3) If the payment for the purchase of an interment space is past due for a period of 90 days or more, this section does not apply to or prohibit the removal of any remains from one plot to another in the same cemetery or the removal of remains by the cemetery authority from a plot to some other suitable place.
 
-(4) This section does not apply to the disinterment of remains upon order of court or if ordered under the provisions of ORS 146.045 (3)(e). [Amended by 1977 c.582 §3; 2007 c.661 §2; 2011 c.164 §3; 2019 c.241 §3; 2021 c.296 §10] 
+(4) This section does not apply to the disinterment of remains upon order of court or if ordered under the provisions of ORS 146.045 (3)(e). [Amended by 1977 c.582 §3; 2007 c.661 §2; 2011 c.164 §3; 2019 c.241 §3; 2021 c.296 §10]
 
 ## Provenance & change history
 

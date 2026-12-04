@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -57,7 +57,7 @@ ORS 285A.666 — Definitions for ORS 285A.666 to 285A.732. Chapter 285A (Chapter
 
 (3) “Port district” means any port formed pursuant to ORS 777.005 to 777.725 and 777.915 to 777.953 or ORS chapter 778.
 
-(4) “Project” means a project authorized under ORS 777.105 to 777.258, including engineering, acquisition, improvement, rehabilitation, construction, operation, maintenance or preproject planning necessary to carry out the project. [Formerly 285.870; 2001 c.883 §8; 2003 c.773 §11; 2003 c.802 §156; 2007 c.804 §29] 
+(4) “Project” means a project authorized under ORS 777.105 to 777.258, including engineering, acquisition, improvement, rehabilitation, construction, operation, maintenance or preproject planning necessary to carry out the project. [Formerly 285.870; 2001 c.883 §8; 2003 c.773 §11; 2003 c.802 §156; 2007 c.804 §29]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 43.150 — When parties the same. Chapter 43 (Public Writings), 2025 Edition
 
 ## Full text
 
-43.150 When parties the same. The parties are the same when those between whom the evidence is offered were adverse in the former case, and a judgment, decree or other determination could have been made between them alone, though other parties were joined. 
+43.150 When parties the same. The parties are the same when those between whom the evidence is offered were adverse in the former case, and a judgment, decree or other determination could have been made between them alone, though other parties were joined.
 
 ## Provenance & change history
 

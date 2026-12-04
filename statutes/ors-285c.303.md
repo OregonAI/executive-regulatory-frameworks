@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 285C.303 — Legislative findings. Chapter 285C (Chapter 285C), 2025 Edition
 
 ## Full text
 
-285C.303 Legislative findings. The Legislative Assembly finds that the welfare of the residents of the rural Indian reservations of this state is acutely dependent upon the growth, development and expansion of employment and business opportunities within reservation boundaries. Geographic and other obstacles have made it difficult for rural Indian reservations to attract and retain private business investment. The tax systems of this state, by subjecting businesses located within reservation boundaries to state taxation in addition to any taxation imposed by the reservations themselves, has heightened the economic isolation of this state’s rural reservations and impeded the efforts of Indian tribes to develop sufficient tax bases to fund essential governmental services on their reservations. The Legislative Assembly further finds that it is in the best interests of this state to create equality that will enable rural Indian reservations to attract and retain private business investment. The Legislative Assembly declares that it is the purpose of ORS 285C.300 to 285C.320 to remove the tax disincentives that currently inhibit private business and industry from locating and operating enterprises within the boundaries of the rural Indian reservations of this state. [Formerly 285B.767] 
+285C.303 Legislative findings. The Legislative Assembly finds that the welfare of the residents of the rural Indian reservations of this state is acutely dependent upon the growth, development and expansion of employment and business opportunities within reservation boundaries. Geographic and other obstacles have made it difficult for rural Indian reservations to attract and retain private business investment. The tax systems of this state, by subjecting businesses located within reservation boundaries to state taxation in addition to any taxation imposed by the reservations themselves, has heightened the economic isolation of this state’s rural reservations and impeded the efforts of Indian tribes to develop sufficient tax bases to fund essential governmental services on their reservations. The Legislative Assembly further finds that it is in the best interests of this state to create equality that will enable rural Indian reservations to attract and retain private business investment. The Legislative Assembly declares that it is the purpose of ORS 285C.300 to 285C.320 to remove the tax disincentives that currently inhibit private business and industry from locating and operating enterprises within the boundaries of the rural Indian reservations of this state. [Formerly 285B.767]
 
 ## Provenance & change history
 

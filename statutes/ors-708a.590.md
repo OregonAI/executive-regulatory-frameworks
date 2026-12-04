@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 708A.590 — Charging off real estate assets; use of generally accepted acco
 
 ## Full text
 
-708A.590 Charging off real estate assets; use of generally accepted accounting principles.
+708A.590 Charging off real estate assets; use of generally accepted accounting principles. (1) An institution that owns or holds any real estate other than as permitted in the Bank Act shall immediately charge the book value of the real estate to profit and loss or otherwise remove the real estate from the institution’s books.
 
-(1) An institution that owns or holds any real estate other than as permitted in the Bank Act shall immediately charge the book value of the real estate to profit and loss or otherwise remove the real estate from the institution’s books.
-
-(2) An institution shall at all times value and record on the institution’s books and records, in accordance with generally accepted accounting principles, real estate that the institution owns or holds in accordance with ORS 708A.175
-
-(3) or (4). [1997 c.631 §193; 2011 c.478 §1] 
+(2) An institution shall at all times value and record on the institution’s books and records, in accordance with generally accepted accounting principles, real estate that the institution owns or holds in accordance with ORS 708A.175 (3) or (4). [1997 c.631 §193; 2011 c.478 §1]
 
 ## Provenance & change history
 

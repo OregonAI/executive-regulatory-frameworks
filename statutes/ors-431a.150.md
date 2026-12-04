@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,11 @@ ORS 431A.150 — Smoking cessation program reimbursement; rules. Chapter 431A (C
 
 ## Full text
 
-431A.150 Smoking cessation program reimbursement; rules.
+431A.150 Smoking cessation program reimbursement; rules. (1) The Oregon Health Authority shall develop a program to reimburse smoking cessation program providers for services provided to residents of this state who are not insured for smoking cessation costs.
 
-(1) The Oregon Health Authority shall develop a program to reimburse smoking cessation program providers for services provided to residents of this state who are not insured for smoking cessation costs.
+(2) The authority shall adopt rules for the program established under subsection (1) of this section that include but are not limited to criteria for provider and participant eligibility and other program specifications. The rules shall establish a maximum reimbursement limit for each participant.
 
-(2) The authority shall adopt rules for the program established under subsection
-
-(1) of this section that include but are not limited to criteria for provider and participant eligibility and other program specifications. The rules shall establish a maximum reimbursement limit for each participant.
-
-(3) Costs for smoking cessation programs funded under subsection
-
-(1) of this section are eligible for reimbursement from funds received by the State of Oregon from tobacco products manufacturers under the Master Settlement Agreement of 1998. [Formerly 431.831] 
+(3) Costs for smoking cessation programs funded under subsection (1) of this section are eligible for reimbursement from funds received by the State of Oregon from tobacco products manufacturers under the Master Settlement Agreement of 1998. [Formerly 431.831]
 
 ## Provenance & change history
 

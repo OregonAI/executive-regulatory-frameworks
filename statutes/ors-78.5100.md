@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,19 @@ ORS 78.5100 — Rights of purchaser of security entitlement from entitlement hol
 
 ## Full text
 
-78.5100 Rights of purchaser of security entitlement from entitlement holder.
-
-(1) In a case not covered by the priority rules in ORS chapter 79A or the rules stated in subsection
-
-(3) of this section, an action based on an adverse claim to a financial asset or security entitlement, whether framed in conversion, replevin, constructive trust, equitable lien or other theory, may not be asserted against a person who purchases a security entitlement, or an interest therein, from an entitlement holder if the purchaser gives value, does not have notice of the adverse claim and obtains control.
+78.5100 Rights of purchaser of security entitlement from entitlement holder. (1) In a case not covered by the priority rules in ORS chapter 79A or the rules stated in subsection (3) of this section, an action based on an adverse claim to a financial asset or security entitlement, whether framed in conversion, replevin, constructive trust, equitable lien or other theory, may not be asserted against a person who purchases a security entitlement, or an interest therein, from an entitlement holder if the purchaser gives value, does not have notice of the adverse claim and obtains control.
 
 (2) If an adverse claim could not have been asserted against an entitlement holder under ORS 78.5020, the adverse claim cannot be asserted against a person who purchases a security entitlement, or an interest therein, from the entitlement holder.
 
-(3) In a case not covered by the priority rules in ORS chapter 79A, a purchaser for value of a security entitlement, or an interest therein, who obtains control has priority over a purchaser of a security entitlement, or an interest therein, who does not obtain control. Except as otherwise provided in subsection
+(3) In a case not covered by the priority rules in ORS chapter 79A, a purchaser for value of a security entitlement, or an interest therein, who obtains control has priority over a purchaser of a security entitlement, or an interest therein, who does not obtain control. Except as otherwise provided in subsection (4) of this section, purchasers who have control rank according to priority in time of:
 
-(4) of this section, purchasers who have control rank according to priority in time of: (a) The purchaser’s becoming the person for whom the securities account, in which the security entitlement is carried, is maintained, if the purchaser obtained control under ORS 78.1060 (4)(a); (b) The securities intermediary’s agreement to comply with the purchaser’s entitlement orders with respect to security entitlements carried or to be carried in the securities account in which the security entitlement is carried, if the purchaser obtained control under ORS 78.1060 (4)(b); or (c) If the purchaser obtained control through another person under ORS 78.1060 (4)(c), the time on which priority would be based under this subsection if the other person were the secured party.
+(a) The purchaser’s becoming the person for whom the securities account, in which the security entitlement is carried, is maintained, if the purchaser obtained control under ORS 78.1060 (4)(a);
 
-(4) A securities intermediary as purchaser has priority over a conflicting purchaser who has control unless otherwise agreed by the securities intermediary. [1995 c.328 §50; 2001 c.445 §156] 
+(b) The securities intermediary’s agreement to comply with the purchaser’s entitlement orders with respect to security entitlements carried or to be carried in the securities account in which the security entitlement is carried, if the purchaser obtained control under ORS 78.1060 (4)(b); or
+
+(c) If the purchaser obtained control through another person under ORS 78.1060 (4)(c), the time on which priority would be based under this subsection if the other person were the secured party.
+
+(4) A securities intermediary as purchaser has priority over a conflicting purchaser who has control unless otherwise agreed by the securities intermediary. [1995 c.328 §50; 2001 c.445 §156]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,19 @@ ORS 65.327 — Removal of directors by judicial proceeding. Chapter 65 (Nonprofi
 
 ## Full text
 
-65.327 Removal of directors by judicial proceeding.
+65.327 Removal of directors by judicial proceeding. (1) The circuit court of the county where a corporation’s principal office is located, or, if the principal office is not in this state, where the corporation’s registered office was last located, may remove any director of the corporation from office in a proceeding commenced by the corporation, by at least 10 percent of the members of any class entitled to vote for directors, or by the Attorney General in the case of a public benefit corporation if the court finds that:
 
-(1) The circuit court of the county where a corporation’s principal office is located, or, if the principal office is not in this state, where the corporation’s registered office was last located, may remove any director of the corporation from office in a proceeding commenced by the corporation, by at least 10 percent of the members of any class entitled to vote for directors, or by the Attorney General in the case of a public benefit corporation if the court finds that: (a) The director engaged in fraudulent or dishonest conduct, or gross abuse of authority or discretion, with respect to the corporation, or the director has violated a duty set forth in ORS 65.357 to 65.367 or 65.377; and (b) Removal is in the best interest of the corporation.
+(a) The director engaged in fraudulent or dishonest conduct, or gross abuse of authority or discretion, with respect to the corporation, or the director has violated a duty set forth in ORS 65.357 to 65.367 or 65.377; and
+
+(b) Removal is in the best interest of the corporation.
 
 (2) The court that removes a director may bar the director from serving on the board of directors for a period prescribed by the court.
 
-(3) If members or the Attorney General commences a proceeding under subsection
+(3) If members or the Attorney General commences a proceeding under subsection (1) of this section, the corporation must be made a party defendant.
 
-(1) of this section, the corporation must be made a party defendant.
+(4) A public benefit corporation or the members of the public benefit corporation who commence a proceeding under subsection (1) of this section shall give the Attorney General written notice of the proceeding.
 
-(4) A public benefit corporation or the members of the public benefit corporation who commence a proceeding under subsection
-
-(1) of this section shall give the Attorney General written notice of the proceeding.
-
-(5) The articles of incorporation or bylaws of a religious corporation may limit or prohibit the application of this section. [1989 c.1010 §79; 2019 c.174 §56] 
+(5) The articles of incorporation or bylaws of a religious corporation may limit or prohibit the application of this section. [1989 c.1010 §79; 2019 c.174 §56]
 
 ## Provenance & change history
 

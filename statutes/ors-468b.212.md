@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,13 @@ ORS 468B.212 — Land use compatibility statement; permitted or conditional use 
 
 ## Full text
 
-468B.212 Land use compatibility statement; permitted or conditional use required.
-
-(1) Prior to applying for a permit under ORS 468B.050, an applicant for a proposed confined animal feeding operation shall request, from the city or county in which the confined animal feeding operation is proposed to be located, a land use compatibility statement that authorizes the land use.
+468B.212 Land use compatibility statement; permitted or conditional use required. (1) Prior to applying for a permit under ORS 468B.050, an applicant for a proposed confined animal feeding operation shall request, from the city or county in which the confined animal feeding operation is proposed to be located, a land use compatibility statement that authorizes the land use.
 
 (2) The land use compatibility statement must demonstrate that the requested permit pertains to a land use that is allowable as a permitted or conditional use within the given zoning designation where the land is located.
 
-(3) The Department of Environmental Quality or the State Department of Agriculture may not issue the permit under ORS 468B.050 if the land use compatibility statement demonstrates that the proposed land use is prohibited in the applicable zone. [2023 c.465 §14] Note: 468B.212 and 468B.213 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 468B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(3) The Department of Environmental Quality or the State Department of Agriculture may not issue the permit under ORS 468B.050 if the land use compatibility statement demonstrates that the proposed land use is prohibited in the applicable zone. [2023 c.465 §14]
+
+Note: 468B.212 and 468B.213 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 468B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

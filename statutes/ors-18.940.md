@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 18.940 — Bill of sale for personal property. Chapter 18 (Judgments), 2025 
 
 ## Full text
 
-18.940 Bill of sale for personal property.
+18.940 Bill of sale for personal property. (1) If a sheriff sells personal property at an execution sale, upon receipt of the purchase money the sheriff shall give a bill of sale to the purchaser for any intangible property or other property not in the possession of the sheriff. The sheriff shall deliver personal property in the possession of the sheriff to the purchaser, but shall give the purchaser a bill of sale for that property only if the purchaser requests it.
 
-(1) If a sheriff sells personal property at an execution sale, upon receipt of the purchase money the sheriff shall give a bill of sale to the purchaser for any intangible property or other property not in the possession of the sheriff. The sheriff shall deliver personal property in the possession of the sheriff to the purchaser, but shall give the purchaser a bill of sale for that property only if the purchaser requests it.
-
-(2) If the sheriff has secured property in the manner provided by ORS 18.880 and the judgment debtor refuses to make the property available to the purchaser, without further court order the sheriff shall use all reasonable force necessary to allow the purchaser to access the property at the place where the property was located when the sheriff secured the property. [2005 c.542 §30] 
+(2) If the sheriff has secured property in the manner provided by ORS 18.880 and the judgment debtor refuses to make the property available to the purchaser, without further court order the sheriff shall use all reasonable force necessary to allow the purchaser to access the property at the place where the property was located when the sheriff secured the property. [2005 c.542 §30]
 
 ## Provenance & change history
 

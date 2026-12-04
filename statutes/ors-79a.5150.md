@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,43 +48,33 @@ ORS 79A.5150 — UCC 9-515. Duration and effectiveness of financing statement; e
 
 ## Full text
 
-79A.5150 UCC 9-515. Duration and effectiveness of financing statement; effect of lapsed financing statement; renewal notice; rules.
+79A.5150 UCC 9-515. Duration and effectiveness of financing statement; effect of lapsed financing statement; renewal notice; rules. (1) Except as otherwise provided in subsections (2), (5), (6) and (7) of this section, a filed financing statement is effective for a period of five years after the date of filing.
 
-(1) Except as otherwise provided in subsections (2), (5),
+(2) Except as otherwise provided in subsections (5), (6) and (7) of this section, an initial financing statement filed in connection with a public-finance transaction is effective for a period of 30 years after the date of filing if it indicates that it is filed in connection with a public-finance transaction.
 
-(6) and
+(3) The effectiveness of a filed financing statement lapses on the expiration of the period of its effectiveness unless before the lapse a continuation statement is filed pursuant to subsection (4) of this section. Upon lapse, a financing statement ceases to be effective and any security interest or agricultural lien that was perfected by the financing statement becomes unperfected, unless the security interest is perfected otherwise. If the security interest or agricultural lien becomes unperfected upon lapse, it is deemed never to have been perfected as against a purchaser of the collateral for value.
 
-(7) of this section, a filed financing statement is effective for a period of five years after the date of filing.
+(4) A continuation statement may be filed only within six months before the expiration of the five-year period specified in subsection (1) of this section or the 30-year period specified in subsection (2) of this section, whichever is applicable.
 
-(2) Except as otherwise provided in subsections (5),
-
-(6) and
-
-(7) of this section, an initial financing statement filed in connection with a public-finance transaction is effective for a period of 30 years after the date of filing if it indicates that it is filed in connection with a public-finance transaction.
-
-(3) The effectiveness of a filed financing statement lapses on the expiration of the period of its effectiveness unless before the lapse a continuation statement is filed pursuant to subsection
-
-(4) of this section. Upon lapse, a financing statement ceases to be effective and any security interest or agricultural lien that was perfected by the financing statement becomes unperfected, unless the security interest is perfected otherwise. If the security interest or agricultural lien becomes unperfected upon lapse, it is deemed never to have been perfected as against a purchaser of the collateral for value.
-
-(4) A continuation statement may be filed only within six months before the expiration of the five-year period specified in subsection
-
-(1) of this section or the 30-year period specified in subsection
-
-(2) of this section, whichever is applicable.
-
-(5) Except as otherwise provided in ORS 79A.5100, upon timely filing of a continuation statement, the effectiveness of the initial financing statement continues for a period of five years commencing on the day on which the financing statement would have become ineffective in the absence of the filing. Upon the expiration of the five-year period, the financing statement lapses in the same manner as provided in subsection
-
-(3) of this section, unless, before the lapse, another continuation statement is filed pursuant to subsection
-
-(4) of this section. Succeeding continuation statements may be filed in the same manner to continue the effectiveness of the initial financing statement.
+(5) Except as otherwise provided in ORS 79A.5100, upon timely filing of a continuation statement, the effectiveness of the initial financing statement continues for a period of five years commencing on the day on which the financing statement would have become ineffective in the absence of the filing. Upon the expiration of the five-year period, the financing statement lapses in the same manner as provided in subsection (3) of this section, unless, before the lapse, another continuation statement is filed pursuant to subsection (4) of this section. Succeeding continuation statements may be filed in the same manner to continue the effectiveness of the initial financing statement.
 
 (6) If a debtor is a transmitting utility and a filed initial financing statement so indicates, the financing statement is effective until a termination statement is filed.
 
-(7) A record of a mortgage that is effective as a financing statement filed as a fixture filing under ORS 79A.5020
+(7) A record of a mortgage that is effective as a financing statement filed as a fixture filing under ORS 79A.5020 (3) remains effective as a financing statement filed as a fixture filing until the mortgage is released or satisfied of record or its effectiveness otherwise terminates as to the real property.
 
-(3) remains effective as a financing statement filed as a fixture filing until the mortgage is released or satisfied of record or its effectiveness otherwise terminates as to the real property.
+(8) The Secretary of State upon request shall provide a renewal notice report to a secured party by electronic mail or other electronic means. The renewal notice report must include:
 
-(8) The Secretary of State upon request shall provide a renewal notice report to a secured party by electronic mail or other electronic means. The renewal notice report must include: (a) The file number and expiration date for each financing statement or effective financing statement, as defined in ORS 81.230, or a continuation of the financing statement or effective financing statement, that: (A) Lists the secured party; and (B) Will expire within a period that begins 90 days after the date of the notice and ends one year after the date of the notice; (b) The name of the debtor; (c) A statement that to continue the financing statement or effective financing statement, the secured party may file a continuation statement or an initial financing statement under section 191 or 192, chapter 445, Oregon Laws 2001; and (d) Other information that the Secretary of State specifies by rule. [Formerly 79.0515] 
+(a) The file number and expiration date for each financing statement or effective financing statement, as defined in ORS 81.230, or a continuation of the financing statement or effective financing statement, that:
+
+(A) Lists the secured party; and
+
+(B) Will expire within a period that begins 90 days after the date of the notice and ends one year after the date of the notice;
+
+(b) The name of the debtor;
+
+(c) A statement that to continue the financing statement or effective financing statement, the secured party may file a continuation statement or an initial financing statement under section 191 or 192, chapter 445, Oregon Laws 2001; and
+
+(d) Other information that the Secretary of State specifies by rule. [Formerly 79.0515]
 
 ## Provenance & change history
 

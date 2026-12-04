@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 93.950 — URPTDA 3. Applicability. Chapter 93 (Conveyancing and Recording),
 
 ## Full text
 
-93.950 URPTDA 3. Applicability. ORS 93.948 to 93.979 apply to a transfer on death deed made before, on or after January 1, 2012, by a transferor dying on or after January 1, 2012. [2011 c.212 §3] Note: See note under 93.948. 
+93.950 URPTDA 3. Applicability. ORS 93.948 to 93.979 apply to a transfer on death deed made before, on or after January 1, 2012, by a transferor dying on or after January 1, 2012. [2011 c.212 §3]
+
+Note: See note under 93.948.
 
 ## Provenance & change history
 

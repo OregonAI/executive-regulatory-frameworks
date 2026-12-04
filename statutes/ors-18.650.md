@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,19 @@ ORS 18.650 — Items required to be delivered to garnishee. Chapter 18 (Judgment
 
 ## Full text
 
-18.650 Items required to be delivered to garnishee.
+18.650 Items required to be delivered to garnishee. (1) All of the following items must be delivered to a garnishee:
 
-(1) All of the following items must be delivered to a garnishee: (a) The original writ of garnishment in substantially the form provided by ORS 18.830 or a copy of the writ. (b) A garnishee response form in substantially the form provided by ORS 18.835. (c) An instructions to garnishee form in substantially the form provided by ORS 18.838. (d) A wage exemption calculation form in substantially the form provided by ORS 18.840. (e) Any search fee required by ORS 18.790.
+(a) The original writ of garnishment in substantially the form provided by ORS 18.830 or a copy of the writ.
 
-(2) If any of the items described in subsection
+(b) A garnishee response form in substantially the form provided by ORS 18.835.
 
-(1) of this section is not delivered to the garnishee, the garnishment is not effective to garnish any property of the debtor, the garnishee is not required to respond to the garnishment and the garnishee may proceed to deal with any property of the debtor as though the writ of garnishment had not been issued. [2001 c.249 §16; 2003 c.85 §5] 
+(c) An instructions to garnishee form in substantially the form provided by ORS 18.838.
+
+(d) A wage exemption calculation form in substantially the form provided by ORS 18.840.
+
+(e) Any search fee required by ORS 18.790.
+
+(2) If any of the items described in subsection (1) of this section is not delivered to the garnishee, the garnishment is not effective to garnish any property of the debtor, the garnishee is not required to respond to the garnishment and the garnishee may proceed to deal with any property of the debtor as though the writ of garnishment had not been issued. [2001 c.249 §16; 2003 c.85 §5]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 36.556 — Severability. Chapter 36 (Mediation and Arbitration), 2025 Editio
 
 ## Full text
 
-36.556 Severability. If any provision of ORS 36.450 to 36.558 or its application to any person or circumstance is held to be invalid, the invalidity does not affect the other provisions or applications of ORS 36.450 to 36.558 which can be given effect without the invalid provision or application and to this end the provisions of ORS 36.450 to 36.558 are severable. [1991 c.405 §55] 
+36.556 Severability. If any provision of ORS 36.450 to 36.558 or its application to any person or circumstance is held to be invalid, the invalidity does not affect the other provisions or applications of ORS 36.450 to 36.558 which can be given effect without the invalid provision or application and to this end the provisions of ORS 36.450 to 36.558 are severable. [1991 c.405 §55]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,9 @@ ORS 279A.161 — Review and verification of advice and recommendations concernin
 
 ## Full text
 
-279A.161 Review and verification of advice and recommendations concerning procurements; delegation.
+279A.161 Review and verification of advice and recommendations concerning procurements; delegation. (1) Before a state contracting agency executes a public contract with a contract price that exceeds $150,000, the director or other head of the state contracting agency shall review, and shall verify that the person that will administer the public contract for the state contracting agency has read and understands, all advice and recommendations that the Oregon Department of Administrative Services, the Department of Justice or other legal counsel gave to the state contracting agency with respect to the public contract and the procurement that resulted in the public contract. The director or other head of the state contracting agency shall sign and retain in the state contracting agency’s records a statement that acknowledges that the director or other head of the state contracting agency reviewed the advice and recommendations and made the verification described in this subsection.
 
-(1) Before a state contracting agency executes a public contract with a contract price that exceeds $150,000, the director or other head of the state contracting agency shall review, and shall verify that the person that will administer the public contract for the state contracting agency has read and understands, all advice and recommendations that the Oregon Department of Administrative Services, the Department of Justice or other legal counsel gave to the state contracting agency with respect to the public contract and the procurement that resulted in the public contract. The director or other head of the state contracting agency shall sign and retain in the state contracting agency’s records a statement that acknowledges that the director or other head of the state contracting agency reviewed the advice and recommendations and made the verification described in this subsection.
-
-(2) The director or other head of a state contracting agency that enters into more than 12 public contracts during a calendar year may delegate to a qualified employee of the state contracting agency all or a portion of the duties the director or other head of the state contracting agency has under subsection
-
-(1) of this section. [2015 c.646 §4] 
+(2) The director or other head of a state contracting agency that enters into more than 12 public contracts during a calendar year may delegate to a qualified employee of the state contracting agency all or a portion of the duties the director or other head of the state contracting agency has under subsection (1) of this section. [2015 c.646 §4]
 
 ## Provenance & change history
 

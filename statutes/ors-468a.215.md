@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,27 @@ ORS 468A.215 — Oregon Climate Action Commission; appointment; term; vacancies;
 
 ## Full text
 
-468A.215 Oregon Climate Action Commission; appointment; term; vacancies; expenses of members.
+468A.215 Oregon Climate Action Commission; appointment; term; vacancies; expenses of members. (1) There is created the Oregon Climate Action Commission. The commission shall consist of 35 members, including 13 voting members appointed by the Governor under this section and 22 nonvoting members specified in ORS 468A.220.
 
-(1) There is created the Oregon Climate Action Commission. The commission shall consist of 35 members, including 13 voting members appointed by the Governor under this section and 22 nonvoting members specified in ORS 468A.220.
+(2) Members of the commission appointed under this section shall be appointed so as to be representative of the social, environmental, cultural and economic diversity of the state and to be representative of the policy, science, education and implementation elements of the efforts to reduce greenhouse gas emissions and to prepare Oregon for the effects of global warming. Of the members appointed by the Governor under this section:
 
-(2) Members of the commission appointed under this section shall be appointed so as to be representative of the social, environmental, cultural and economic diversity of the state and to be representative of the policy, science, education and implementation elements of the efforts to reduce greenhouse gas emissions and to prepare Oregon for the effects of global warming. Of the members appointed by the Governor under this section: (a) One member shall have significant experience in manufacturing; (b) One member shall have significant experience in energy; (c) One member shall have significant experience in transportation; (d) One member shall have significant experience in forestry; (e) One member shall have significant experience in agriculture; (f) One member shall have significant experience in environmental policy; (g) One member shall have significant experience in environmental justice; (h) One member shall be appointed as a youth representative, who must be at least 16 but no more than 24 years of age when appointed; and (i) One member shall have significant experience in the fishing industry.
+(a) One member shall have significant experience in manufacturing;
+
+(b) One member shall have significant experience in energy;
+
+(c) One member shall have significant experience in transportation;
+
+(d) One member shall have significant experience in forestry;
+
+(e) One member shall have significant experience in agriculture;
+
+(f) One member shall have significant experience in environmental policy;
+
+(g) One member shall have significant experience in environmental justice;
+
+(h) One member shall be appointed as a youth representative, who must be at least 16 but no more than 24 years of age when appointed; and
+
+(i) One member shall have significant experience in the fishing industry.
 
 (3) The Governor shall select a chairperson and a vice chairperson from among the members appointed under this section.
 
@@ -60,7 +76,9 @@ ORS 468A.215 — Oregon Climate Action Commission; appointment; term; vacancies;
 
 (5) The members of the commission appointed under this section must be residents of this state. Failure of a member to maintain compliance with the eligibility requirements related to the member’s appointment shall result in disqualification from serving on the commission.
 
-(6) Voting members of the commission appointed under this section are entitled to expenses as provided in ORS 292.495 (2). [2007 c.907 §4; 2023 c.442 §40] Note: See note under 468A.200. 
+(6) Voting members of the commission appointed under this section are entitled to expenses as provided in ORS 292.495 (2). [2007 c.907 §4; 2023 c.442 §40]
+
+Note: See note under 468A.200.
 
 ## Provenance & change history
 

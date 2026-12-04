@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.505 — Payment for referring claims resulting from personal injury or dea
 
 ## Full text
 
-9.505 Payment for referring claims resulting from personal injury or death. No person shall offer or promise payment of money or other consideration, or accept any offer or promise of payment of money or other consideration, nor shall any person pay or accept money or other consideration, for referring to an attorney any claim for damage resulting from personal injury or death. [1961 c.561 §1] 
+9.505 Payment for referring claims resulting from personal injury or death. No person shall offer or promise payment of money or other consideration, or accept any offer or promise of payment of money or other consideration, nor shall any person pay or accept money or other consideration, for referring to an attorney any claim for damage resulting from personal injury or death. [1961 c.561 §1]
 
 ## Provenance & change history
 

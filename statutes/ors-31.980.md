@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 31.980 — Action for alienation of affections abolished. Chapter 31 (Tort A
 
 ## Full text
 
-31.980 Action for alienation of affections abolished. There shall be no civil cause of action for alienation of affections. [Formerly 30.840] 
+31.980 Action for alienation of affections abolished. There shall be no civil cause of action for alienation of affections. [Formerly 30.840]
 
 ## Provenance & change history
 

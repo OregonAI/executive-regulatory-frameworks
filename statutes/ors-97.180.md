@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 97.180 — Period within which body may not be used or dismembered. Chapter 
 
 ## Full text
 
-97.180 Period within which body may not be used or dismembered. An institution that receives a body pursuant to ORS 97.170 and that intends to use the body for ongoing research may properly preserve the body upon receipt for anatomical purposes, but may not use or dismember the body for at least 30 days after receipt. If a relative or friend of the deceased person claims the body within the 30 days specified in this section, the institution with custody of the body shall release the body to a funeral establishment licensed under ORS 692.146 on behalf of the relative or friend. [Amended by 2015 c.651 §2] 
+97.180 Period within which body may not be used or dismembered. An institution that receives a body pursuant to ORS 97.170 and that intends to use the body for ongoing research may properly preserve the body upon receipt for anatomical purposes, but may not use or dismember the body for at least 30 days after receipt. If a relative or friend of the deceased person claims the body within the 30 days specified in this section, the institution with custody of the body shall release the body to a funeral establishment licensed under ORS 692.146 on behalf of the relative or friend. [Amended by 2015 c.651 §2]
 
 ## Provenance & change history
 

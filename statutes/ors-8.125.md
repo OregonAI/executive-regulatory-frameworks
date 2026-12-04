@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,15 @@ ORS 8.125 — Duties to assist Chief Justice and other courts. Chapter 8 (Court 
 
 (1) Assist the Chief Justice in exercising administrative authority and supervision under ORS 1.002.
 
-(2) Consistent with applicable provisions of law and rules made thereunder: (a) Supervise the personnel plan for officers, other than judges, and employees of the courts of this state who are state officers or employees. (b) Prescribe the form and content and supervise the preparation of consolidated budgets, for submission to the Legislative Assembly, applicable to expenditures made and revenues received by the state in respect to the courts of this state. (c) Supervise an accounting system for the recording, monitoring and auditing of expenditures made and revenues received by the state in respect to the courts of this state. (d) Establish and maintain inventory records of property of the state in the custody or control of the courts of this state or any judge, other officer or employee thereof.
+(2) Consistent with applicable provisions of law and rules made thereunder:
+
+(a) Supervise the personnel plan for officers, other than judges, and employees of the courts of this state who are state officers or employees.
+
+(b) Prescribe the form and content and supervise the preparation of consolidated budgets, for submission to the Legislative Assembly, applicable to expenditures made and revenues received by the state in respect to the courts of this state.
+
+(c) Supervise an accounting system for the recording, monitoring and auditing of expenditures made and revenues received by the state in respect to the courts of this state.
+
+(d) Establish and maintain inventory records of property of the state in the custody or control of the courts of this state or any judge, other officer or employee thereof.
 
 (3) Conduct a continuing survey of the administrative methods and activities, records, business and facilities of the courts of this state and make recommendations to the Chief Justice based on the survey.
 
@@ -70,11 +78,9 @@ ORS 8.125 — Duties to assist Chief Justice and other courts. Chapter 8 (Court 
 
 (10) Enter into contracts on behalf of the Judicial Department, including but not limited to financing agreements entered into pursuant to ORS 283.087.
 
-(11) Prescribe minimum retention schedules and standards for all records of the state courts and the administrative offices of the state courts, including but not limited to minimum retention schedules and standards for registers, dockets, indexes, files, citations, notes, audio records, video records, stenographic records, exhibits, jury records and fiscal and administrative documents, whether maintained in paper, micrographic, electronic or other storage form. The State Court Administrator shall ensure that the minimum record retention schedules and standards prescribed under this subsection conform with policies and standards established by the State Archivist under ORS 192.105, 357.825 and 357.835
+(11) Prescribe minimum retention schedules and standards for all records of the state courts and the administrative offices of the state courts, including but not limited to minimum retention schedules and standards for registers, dockets, indexes, files, citations, notes, audio records, video records, stenographic records, exhibits, jury records and fiscal and administrative documents, whether maintained in paper, micrographic, electronic or other storage form. The State Court Administrator shall ensure that the minimum record retention schedules and standards prescribed under this subsection conform with policies and standards established by the State Archivist under ORS 192.105, 357.825 and 357.835 (1) for public records valued for legal, administrative, fiscal, tribal cultural, historical or research purposes.
 
-(1) for public records valued for legal, administrative, fiscal, tribal cultural, historical or research purposes.
-
-(12) Implement curriculum and training opportunities for county circuit court, tax court, Court of Appeals and Supreme Court judges to meet the minimum continuing education requirements established by the Chief Justice under ORS 1.002 (1)(k). [1981 s.s. c.1 §15; 1985 c.308 §1; 1991 c.790 §19; 1995 c.244 §1; 1999 c.787 §2; 2001 c.779 §5; 2011 c.224 §6; 2011 c.595 §106; 2023 c.35 §9; 2025 c.88 §2] 
+(12) Implement curriculum and training opportunities for county circuit court, tax court, Court of Appeals and Supreme Court judges to meet the minimum continuing education requirements established by the Chief Justice under ORS 1.002 (1)(k). [1981 s.s. c.1 §15; 1985 c.308 §1; 1991 c.790 §19; 1995 c.244 §1; 1999 c.787 §2; 2001 c.779 §5; 2011 c.224 §6; 2011 c.595 §106; 2023 c.35 §9; 2025 c.88 §2]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,11 @@ ORS 419C.510 — Advisory committee to study dispositions; recommendations. Chap
 
 (2) The accountability of the offender; and
 
-(3) The competency of the offender. [1995 c.422 §127] Note: 419C.510 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 419C or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. QUALIFYING MENTAL DISORDER 
+(3) The competency of the offender. [1995 c.422 §127]
+
+Note: 419C.510 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 419C or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
+
+QUALIFYING MENTAL DISORDER
 
 ## Provenance & change history
 

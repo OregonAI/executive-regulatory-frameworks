@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,9 @@ ORS 475A.513 — Civil penalty for violating ORS 475A.210 to 475A.722. Chapter 4
 
 ## Full text
 
-475A.513 Civil penalty for violating ORS 475A.210 to 475A.722. In addition to any other liability or penalty provided by law, the Oregon Health Authority may impose for each violation of a provision of ORS 475A.210 to 475A.722 or a rule adopted under ORS 475A.210 to 475A.722 a civil penalty that does not exceed $5,000 for each violation. The authority shall impose civil penalties under this section in the manner provided by ORS 183.745. Moneys collected under this section shall be deposited in the Psilocybin Control and Regulation Fund established under ORS 475A.492. [2021 c.1 §75] (Criminal Enforcement of ORS 475A.210 to 475A.722) 
+475A.513 Civil penalty for violating ORS 475A.210 to 475A.722. In addition to any other liability or penalty provided by law, the Oregon Health Authority may impose for each violation of a provision of ORS 475A.210 to 475A.722 or a rule adopted under ORS 475A.210 to 475A.722 a civil penalty that does not exceed $5,000 for each violation. The authority shall impose civil penalties under this section in the manner provided by ORS 183.745. Moneys collected under this section shall be deposited in the Psilocybin Control and Regulation Fund established under ORS 475A.492. [2021 c.1 §75]
+
+(Criminal Enforcement of ORS 475A.210 to 475A.722)
 
 ## Provenance & change history
 

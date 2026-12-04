@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 59.451 — Prohibition against filing false statement by person under invest
 
 ## Full text
 
-59.451 Prohibition against filing false statement by person under investigation or examination. It is unlawful for any person who is the subject of an investigation under ORS 59.245 or examination under ORS 59.235, directly or indirectly, to make or file or cause to be made or filed with the Director of the Department of Consumer and Business Services any statement, report or document which is false in any material respect or manner. [1985 c.349 §25] (Financial Exploitation of Vulnerable Persons) 
+59.451 Prohibition against filing false statement by person under investigation or examination. It is unlawful for any person who is the subject of an investigation under ORS 59.245 or examination under ORS 59.235, directly or indirectly, to make or file or cause to be made or filed with the Director of the Department of Consumer and Business Services any statement, report or document which is false in any material respect or manner. [1985 c.349 §25]
+
+(Financial Exploitation of Vulnerable Persons)
 
 ## Provenance & change history
 

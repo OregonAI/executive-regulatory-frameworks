@@ -23,7 +23,7 @@ enacted: 1959
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 2.045 — Chief Justice. Chapter 2 (Supreme Court; Court of Appeals), 2025 E
 
 ## Full text
 
-2.045 Chief Justice.
-
-(1) The Chief Justice of the Supreme Court shall be a judge of the court selected by vote of a majority of the judges of the court. The judges of the court shall endeavor to select a judge who is well qualified to act as the administrative head of the judicial department of government in this state.
+2.045 Chief Justice. (1) The Chief Justice of the Supreme Court shall be a judge of the court selected by vote of a majority of the judges of the court. The judges of the court shall endeavor to select a judge who is well qualified to act as the administrative head of the judicial department of government in this state.
 
 (2) The Chief Justice may be removed from the office of Chief Justice by vote of a majority of the judges of the court when the Chief Justice fails to perform adequately the functions of the office.
 
@@ -58,7 +56,7 @@ ORS 2.045 — Chief Justice. Chapter 2 (Supreme Court; Court of Appeals), 2025 E
 
 (4) If there is a vacancy for any cause in the office of Chief Justice, a successor Chief Justice shall be selected by vote of a majority of the judges of the court.
 
-(5) The Chief Justice may designate another judge of the court to perform the functions of the office of Chief Justice when the Chief Justice is temporarily unable to perform those functions. [1959 c.384 §2 (enacted in lieu of 2.050); 1981 s.s. c.1 §1] 
+(5) The Chief Justice may designate another judge of the court to perform the functions of the office of Chief Justice when the Chief Justice is temporarily unable to perform those functions. [1959 c.384 §2 (enacted in lieu of 2.050); 1981 s.s. c.1 §1]
 
 ## Provenance & change history
 

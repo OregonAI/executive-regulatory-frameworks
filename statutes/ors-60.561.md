@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 60.561 — Notice of dissenters’ rights. Chapter 60 (Private Corporations)
 
 ## Full text
 
-60.561 Notice of dissenters’ rights.
+60.561 Notice of dissenters’ rights. (1) If a proposed corporate action that creates dissenters’ rights under ORS 60.554 is submitted to a vote at a shareholders’ meeting, the meeting notice must state that shareholders are or may be entitled to assert dissenters’ rights under ORS 60.551 to 60.594 and a copy of ORS 60.551 to 60.594 must accompany the notice.
 
-(1) If a proposed corporate action that creates dissenters’ rights under ORS 60.554 is submitted to a vote at a shareholders’ meeting, the meeting notice must state that shareholders are or may be entitled to assert dissenters’ rights under ORS 60.551 to 60.594 and a copy of ORS 60.551 to 60.594 must accompany the notice.
-
-(2) If a corporate action that creates dissenters’ rights under ORS 60.554 is taken without approval of the shareholders, the corporation shall notify in writing all shareholders entitled to assert dissenters’ rights that the action was taken and send the shareholders entitled to assert dissenters’ rights the dissenters’ notice described in ORS 60.567. [1987 c.52 §127; 2015 c.28 §6] 
+(2) If a corporate action that creates dissenters’ rights under ORS 60.554 is taken without approval of the shareholders, the corporation shall notify in writing all shareholders entitled to assert dissenters’ rights that the action was taken and send the shareholders entitled to assert dissenters’ rights the dissenters’ notice described in ORS 60.567. [1987 c.52 §127; 2015 c.28 §6]
 
 ## Provenance & change history
 

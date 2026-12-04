@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,23 @@ ORS 431A.402 — Healthy Homes Repair Fund. Chapter 431A (Chapter 431A), 2025 Ed
 
 ## Full text
 
-431A.402 Healthy Homes Repair Fund.
+431A.402 Healthy Homes Repair Fund. (1) There is established in the State Treasury the Healthy Homes Repair Fund, separate and distinct from the General Fund. Interest earned by the Healthy Homes Repair Fund is credited to the fund. The purpose of the fund is to:
 
-(1) There is established in the State Treasury the Healthy Homes Repair Fund, separate and distinct from the General Fund. Interest earned by the Healthy Homes Repair Fund is credited to the fund. The purpose of the fund is to: (a) Fund grants to eligible entities under the Healthy Homes Program established under ORS 431A.400; and (b) Pay for the administrative expenses of the Oregon Health Authority in establishing, implementing and administering the Healthy Homes Program under ORS 431A.400.
+(a) Fund grants to eligible entities under the Healthy Homes Program established under ORS 431A.400; and
 
-(2) The fund consists of: (a) Money appropriated to the fund by the Legislative Assembly; (b) Grant funds repaid under ORS 431A.400 (6); (c) Moneys transferred to the fund from the federal or state government; (d) Application fees received under ORS 431A.400, if any; and (e) Gifts, grants and donations received from any source. [2021 c.622 §2]
+(b) Pay for the administrative expenses of the Oregon Health Authority in establishing, implementing and administering the Healthy Homes Program under ORS 431A.400.
+
+(2) The fund consists of:
+
+(a) Money appropriated to the fund by the Legislative Assembly;
+
+(b) Grant funds repaid under ORS 431A.400 (6);
+
+(c) Moneys transferred to the fund from the federal or state government;
+
+(d) Application fees received under ORS 431A.400, if any; and
+
+(e) Gifts, grants and donations received from any source. [2021 c.622 §2]
 
 ## Provenance & change history
 

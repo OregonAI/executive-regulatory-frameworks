@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,11 +51,29 @@ ORS 468A.085 — Residential open burning of vegetative debris; rules; local gov
 
 ## Full text
 
-468A.085 Residential open burning of vegetative debris; rules; local government authority.
+468A.085 Residential open burning of vegetative debris; rules; local government authority. (1) The Environmental Quality Commission shall establish by rule periods during which open burning of vegetative debris from residential yard cleanup shall be allowed or disallowed based on daily air quality and meteorological conditions as determined by the Department of Environmental Quality.
 
-(1) The Environmental Quality Commission shall establish by rule periods during which open burning of vegetative debris from residential yard cleanup shall be allowed or disallowed based on daily air quality and meteorological conditions as determined by the Department of Environmental Quality.
+(2) After June 30, 1982, the commission may prohibit residential open burning in areas of the state if the commission finds:
 
-(2) After June 30, 1982, the commission may prohibit residential open burning in areas of the state if the commission finds: (a) Such prohibition is necessary in the area affected to meet air quality standards; and (b) Alternate disposal methods are reasonably available to a substantial majority of the population in the affected area. (3)(a) Nothing in this section prevents a local government from taking any of the following actions if that governmental entity otherwise has the power to do so: (A) Prohibiting residential open burning; (B) Allowing residential open burning on fewer days than the number of days on which residential open burning is authorized by the commission; or (C) Taking other action that is more restrictive of residential open burning than a rule adopted by the commission under this section. (b) Nothing in this section affects any local government ordinance, rule, regulation or provision that: (A) Is more restrictive of residential open burning than a rule adopted by the commission under this section; and (B) Is in effect on August 21, 1981. (c) As used in this subsection, “local government” means a city, county, other local governmental subdivision or a regional air quality control authority established under ORS 468A.105. [Formerly 468.355] 
+(a) Such prohibition is necessary in the area affected to meet air quality standards; and
+
+(b) Alternate disposal methods are reasonably available to a substantial majority of the population in the affected area.
+
+(3)(a) Nothing in this section prevents a local government from taking any of the following actions if that governmental entity otherwise has the power to do so:
+
+(A) Prohibiting residential open burning;
+
+(B) Allowing residential open burning on fewer days than the number of days on which residential open burning is authorized by the commission; or
+
+(C) Taking other action that is more restrictive of residential open burning than a rule adopted by the commission under this section.
+
+(b) Nothing in this section affects any local government ordinance, rule, regulation or provision that:
+
+(A) Is more restrictive of residential open burning than a rule adopted by the commission under this section; and
+
+(B) Is in effect on August 21, 1981.
+
+(c) As used in this subsection, “local government” means a city, county, other local governmental subdivision or a regional air quality control authority established under ORS 468A.105. [Formerly 468.355]
 
 ## Provenance & change history
 

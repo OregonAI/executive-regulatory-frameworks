@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 543A.150 — Modification of time limits. Chapter 543A (Chapter 543A), 2025 
 
 ## Full text
 
-543A.150 Modification of time limits.
-
-(1) The Water Resources Department may extend the time limits set forth in ORS 543A.005 to 543A.145 and 543A.300 for a reasonable period of time if the time limits are incompatible with the substantive requirements applicable to applications to reauthorize a water right for the use of water for hydroelectric purposes.
+543A.150 Modification of time limits. (1) The Water Resources Department may extend the time limits set forth in ORS 543A.005 to 543A.145 and 543A.300 for a reasonable period of time if the time limits are incompatible with the substantive requirements applicable to applications to reauthorize a water right for the use of water for hydroelectric purposes.
 
 (2) The expiration date of the water right for any project that begins the reauthorization process under ORS 543A.005 to 543A.410 before the expiration date shall be extended by the department if necessary to allow for completion of the reauthorization process. [1997 c.449 §31]
 

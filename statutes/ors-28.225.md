@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 28.225 — Procedure in certification matters. Chapter 28 (Declaratory Judgm
 
 ## Full text
 
-28.225 Procedure in certification matters. Proceedings in the Supreme Court shall be those provided in rules of appellate procedure and statutes governing briefs and arguments. [1983 c.103 §6] Note: See note under 28.200. 
+28.225 Procedure in certification matters. Proceedings in the Supreme Court shall be those provided in rules of appellate procedure and statutes governing briefs and arguments. [1983 c.103 §6]
+
+Note: See note under 28.200.
 
 ## Provenance & change history
 

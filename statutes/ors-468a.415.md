@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 468A.415 — Legislative findings. Chapter 468A (Chapter 468A), 2025 Edition
 
 ## Full text
 
-468A.415 Legislative findings. The Legislative Assembly finds that extending additional statewide controls and fees on industrial and motor vehicle sources of air pollution may not be sufficient to attain and maintain desired air quality standards in the Portland-Vancouver air quality maintenance area. Additional approaches are needed to address growth in vehicle miles of travel that satisfy mobility needs and allow for economic growth while meeting the air quality goals for the region. [1991 c.752 §13] 
+468A.415 Legislative findings. The Legislative Assembly finds that extending additional statewide controls and fees on industrial and motor vehicle sources of air pollution may not be sufficient to attain and maintain desired air quality standards in the Portland-Vancouver air quality maintenance area. Additional approaches are needed to address growth in vehicle miles of travel that satisfy mobility needs and allow for economic growth while meeting the air quality goals for the region. [1991 c.752 §13]
 
 ## Provenance & change history
 

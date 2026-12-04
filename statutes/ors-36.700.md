@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 36.700 — Confirmation of award. Chapter 36 (Mediation and Arbitration), 20
 
 ## Full text
 
-36.700 Confirmation of award.
+36.700 Confirmation of award. (1) After a party to an arbitration proceeding receives notice of an award, the party may make a petition to the court for an order confirming the award. The party filing the petition must serve a copy of the petition on all other parties to the proceedings. The court shall issue a confirming order unless within 20 days after the petition is served on the other parties:
 
-(1) After a party to an arbitration proceeding receives notice of an award, the party may make a petition to the court for an order confirming the award. The party filing the petition must serve a copy of the petition on all other parties to the proceedings. The court shall issue a confirming order unless within 20 days after the petition is served on the other parties: (a) A party requests that the arbitrator modify or correct the award under ORS 36.690; or (b) A party petitions the court to vacate, modify or correct the award under ORS 36.705 or 36.710.
+(a) A party requests that the arbitrator modify or correct the award under ORS 36.690; or
 
-(2) If a party requests that the arbitrator modify or correct the award under ORS 36.690, or petitions the court to vacate, modify or correct the award under ORS 36.705 or 36.710, the court may stay entry of an order on a petition filed under this section until a final decision is made on the request or petition. [2003 c.598 §22] Note: See note under 36.600. 
+(b) A party petitions the court to vacate, modify or correct the award under ORS 36.705 or 36.710.
+
+(2) If a party requests that the arbitrator modify or correct the award under ORS 36.690, or petitions the court to vacate, modify or correct the award under ORS 36.705 or 36.710, the court may stay entry of an order on a petition filed under this section until a final decision is made on the request or petition. [2003 c.598 §22]
+
+Note: See note under 36.600.
 
 ## Provenance & change history
 

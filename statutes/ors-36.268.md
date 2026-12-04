@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,9 @@ ORS 36.268 — Provision of mediation services contingent on funding. Chapter 36
 
 ## Full text
 
-36.268 Provision of mediation services contingent on funding. The duty of the State Department of Agriculture and the Director of Agriculture to provide mediation services under ORS 36.252 to 36.268 is contingent upon the existence and the level of funding specifically made available to carry out that duty. Should continuation of mediation services be threatened for lack of funding, the department shall proceed with all diligence to secure additional funds, including but not limited to requesting an additional allocation of funds from the Emergency Board. [1993 c.163 §2] Note: See note under 36.252. 
+36.268 Provision of mediation services contingent on funding. The duty of the State Department of Agriculture and the Director of Agriculture to provide mediation services under ORS 36.252 to 36.268 is contingent upon the existence and the level of funding specifically made available to carry out that duty. Should continuation of mediation services be threatened for lack of funding, the department shall proceed with all diligence to secure additional funds, including but not limited to requesting an additional allocation of funds from the Emergency Board. [1993 c.163 §2]
+
+Note: See note under 36.252.
 
 ## Provenance & change history
 

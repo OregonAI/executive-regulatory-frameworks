@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 35.620 — Acquisition of land adjoining road boundaries declared necessary.
 
 ## Full text
 
-35.620 Acquisition of land adjoining road boundaries declared necessary. The purchase, acquisition, entering upon and appropriation of lands and property immediately adjoining the boundaries of roads, streets or highways, as defined and limited in, and to the extent authorized by, ORS 35.600 to 35.625 is declared to be necessary for the development and welfare of the state and its inhabitants and to be a public use. [Formerly 281.540] 
+35.620 Acquisition of land adjoining road boundaries declared necessary. The purchase, acquisition, entering upon and appropriation of lands and property immediately adjoining the boundaries of roads, streets or highways, as defined and limited in, and to the extent authorized by, ORS 35.600 to 35.625 is declared to be necessary for the development and welfare of the state and its inhabitants and to be a public use. [Formerly 281.540]
 
 ## Provenance & change history
 

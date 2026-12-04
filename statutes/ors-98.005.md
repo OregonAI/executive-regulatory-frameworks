@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 98.005 — Rights and duties of finder of money or goods. Chapter 98 (Lost, 
 
 ## Full text
 
-98.005 Rights and duties of finder of money or goods.
+98.005 Rights and duties of finder of money or goods. (1) If any person finds money or goods valued at $250 or more, and if the owner of the money or goods is unknown, such person, within 10 days after the date of the finding, shall give notice of the finding in writing to the county clerk of the county in which the money or goods was found. Within 20 days after the date of the finding, the finder of the money or goods shall cause to be published in a newspaper of general circulation in the county a notice of the finding once each week for two consecutive weeks. Each such notice shall state the general description of the money or goods found, the name and address of the finder and final date before which such goods may be claimed.
 
-(1) If any person finds money or goods valued at $250 or more, and if the owner of the money or goods is unknown, such person, within 10 days after the date of the finding, shall give notice of the finding in writing to the county clerk of the county in which the money or goods was found. Within 20 days after the date of the finding, the finder of the money or goods shall cause to be published in a newspaper of general circulation in the county a notice of the finding once each week for two consecutive weeks. Each such notice shall state the general description of the money or goods found, the name and address of the finder and final date before which such goods may be claimed.
-
-(2) If no person appears and establishes ownership of the money or goods prior to the expiration of three months after the date of the notice to the county clerk under subsection
-
-(1) of this section, the finder shall be the owner of the money or goods. [1973 c.642 §1; 1989 c.522 §1; 2013 c.220 §1] 
+(2) If no person appears and establishes ownership of the money or goods prior to the expiration of three months after the date of the notice to the county clerk under subsection (1) of this section, the finder shall be the owner of the money or goods. [1973 c.642 §1; 1989 c.522 §1; 2013 c.220 §1]
 
 ## Provenance & change history
 

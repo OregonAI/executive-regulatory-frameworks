@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,15 +49,19 @@ ORS 285A.070 — Oregon Business Development Department; organization; director;
 
 ## Full text
 
-285A.070 Oregon Business Development Department; organization; director; confirmation; duties and powers; rules.
-
-(1) The Oregon Business Development Department is established.
+285A.070 Oregon Business Development Department; organization; director; confirmation; duties and powers; rules. (1) The Oregon Business Development Department is established.
 
 (2) The department shall be under the supervision of the Director of the Oregon Business Development Department, who shall be appointed by and shall hold office at the pleasure of the Governor.
 
 (3) The appointment of the director shall be subject to confirmation by the Senate in the manner provided by ORS 171.562 and 171.565.
 
-(4) Subject to policy direction by the Oregon Business Development Commission, the director shall: (a) Be the administrative head of the department; (b) Administer the laws of the state relating to economic development; and (c) Intervene, as authorized by the commission, pursuant to the rules of practice and procedure, in the proceedings of state and federal agencies that may substantially affect economic development within Oregon.
+(4) Subject to policy direction by the Oregon Business Development Commission, the director shall:
+
+(a) Be the administrative head of the department;
+
+(b) Administer the laws of the state relating to economic development; and
+
+(c) Intervene, as authorized by the commission, pursuant to the rules of practice and procedure, in the proceedings of state and federal agencies that may substantially affect economic development within Oregon.
 
 (5) In addition to duties otherwise required by law, and subject to policy direction by the commission, the director shall prescribe rules for the government of the department, the conduct of its employees, the assignment and performance of its business and the custody, use and preservation of its records, papers and property, based on best managerial practices as determined by the director and in a manner consistent with applicable law.
 
@@ -69,7 +73,7 @@ ORS 285A.070 — Oregon Business Development Department; organization; director;
 
 (9) The director may require a fidelity bond of any officer or employee of the department who has charge of, handles or has access to any state money or property, and who is not otherwise required by law to give a bond. The director shall fix the amount of the bond, except as otherwise provided by law, and approve the sureties. The department shall pay the premiums on the bond.
 
-(10) The commission shall report periodically to the Governor on the director’s performance and make appropriate recommendations. [Formerly 285.033; 1999 c.509 §7; 2007 c.804 §7; 2009 c.830 §15] 
+(10) The commission shall report periodically to the Governor on the director’s performance and make appropriate recommendations. [Formerly 285.033; 1999 c.509 §7; 2007 c.804 §7; 2009 c.830 §15]
 
 ## Provenance & change history
 

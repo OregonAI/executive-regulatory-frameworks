@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 37.190 — Creditor list and inventory. Chapter 37 (Receivership), 2025 Edit
 
 ## Full text
 
-37.190 Creditor list and inventory.
+37.190 Creditor list and inventory. (1) Within 60 days after appointment, or within such other time as the court may specify, a receiver shall file with the court a schedule of all known creditors of the owner, their last known mailing addresses, the amount and nature of their claims and whether their claims are disputed.
 
-(1) Within 60 days after appointment, or within such other time as the court may specify, a receiver shall file with the court a schedule of all known creditors of the owner, their last known mailing addresses, the amount and nature of their claims and whether their claims are disputed.
+(2) If the court concludes that the estate is unlikely to be sufficient to make material distributions to unsecured creditors, the court may order that the receiver need not file a schedule as described in subsection (1) of this section. The court may order the receiver to file a schedule of any appropriate subset of creditors.
 
-(2) If the court concludes that the estate is unlikely to be sufficient to make material distributions to unsecured creditors, the court may order that the receiver need not file a schedule as described in subsection
-
-(1) of this section. The court may order the receiver to file a schedule of any appropriate subset of creditors.
-
-(3) Within 60 days after appointment, or within such other time as the court may specify, a receiver shall file with the court a true inventory of all estate property of which the receiver has taken possession, custody or control, except that the inventory need not include legal claims that are estate property. [2017 c.358 §19] 
+(3) Within 60 days after appointment, or within such other time as the court may specify, a receiver shall file with the court a true inventory of all estate property of which the receiver has taken possession, custody or control, except that the inventory need not include legal claims that are estate property. [2017 c.358 §19]
 
 ## Provenance & change history
 

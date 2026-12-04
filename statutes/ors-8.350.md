@@ -23,7 +23,7 @@ enacted: 1955
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 8.350 — Transcript of testimony. Chapter 8 (Court Officers and District At
 
 ## Full text
 
-8.350 Transcript of testimony. When a report of the proceedings, or any part thereof, has been made in any case as provided in ORS 8.340, if the court or either party to the suit or action or the party’s attorney requests transcription of the notes or audio records into longhand, the official reporter shall cause full and accurate typewritten transcripts to be made of the testimony or other proceedings, which shall, when certified to as provided in ORS 8.360, be filed with the clerk of the court where the cause was tried or heard, for the use of the court or parties. [Amended by 1955 c.497 §3; 1985 c.496 §10; 1985 c.540 §43; 2009 c.11 §3] 
+8.350 Transcript of testimony. When a report of the proceedings, or any part thereof, has been made in any case as provided in ORS 8.340, if the court or either party to the suit or action or the party’s attorney requests transcription of the notes or audio records into longhand, the official reporter shall cause full and accurate typewritten transcripts to be made of the testimony or other proceedings, which shall, when certified to as provided in ORS 8.360, be filed with the clerk of the court where the cause was tried or heard, for the use of the court or parties. [Amended by 1955 c.497 §3; 1985 c.496 §10; 1985 c.540 §43; 2009 c.11 §3]
 
 ## Provenance & change history
 

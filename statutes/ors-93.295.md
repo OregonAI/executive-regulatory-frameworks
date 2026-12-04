@@ -23,7 +23,7 @@ enacted: 1955
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 93.295 — Construction of ORS 93.290 to 93.300. Chapter 93 (Conveyancing an
 
 ## Full text
 
-93.295 Construction of ORS 93.290 to 93.300. ORS 93.290 to 93.300 shall be so interpreted and construed as to effectuate their general purpose to make uniform the law of those states which enact the Uniform Vendor and Purchaser Risk Act. [1955 c.144 §2] 
+93.295 Construction of ORS 93.290 to 93.300. ORS 93.290 to 93.300 shall be so interpreted and construed as to effectuate their general purpose to make uniform the law of those states which enact the Uniform Vendor and Purchaser Risk Act. [1955 c.144 §2]
 
 ## Provenance & change history
 

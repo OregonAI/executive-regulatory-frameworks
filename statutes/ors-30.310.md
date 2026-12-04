@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 30.310 — Actions and suits by governmental units. Chapter 30 (Actions and 
 
 (3) To recover a penalty or forfeiture given to the public corporation.
 
-(4) To recover damages for injury to the corporate rights or property of the public corporation. 
+(4) To recover damages for injury to the corporate rights or property of the public corporation.
 
 ## Provenance & change history
 

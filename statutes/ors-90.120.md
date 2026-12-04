@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,31 @@ ORS 90.120 — Applicability of other statutory lien, tenancy and rent provision
 
 ## Full text
 
-90.120 Applicability of other statutory lien, tenancy and rent provisions; applicability of ORS 90.100 to 90.465 and 90.505 to 90.850.
-
-(1) The provisions of ORS 87.152 to 87.212, 91.010 to 91.110, 91.130, 91.210 and 91.220 do not apply to the rights and obligations of landlords and tenants governed by this chapter.
+90.120 Applicability of other statutory lien, tenancy and rent provisions; applicability of ORS 90.100 to 90.465 and 90.505 to 90.850. (1) The provisions of ORS 87.152 to 87.212, 91.010 to 91.110, 91.130, 91.210 and 91.220 do not apply to the rights and obligations of landlords and tenants governed by this chapter.
 
 (2) Any provisions of this chapter that reasonably apply only to the structure that is used as a home, residence or sleeping place do not apply to a manufactured dwelling, recreational vehicle or floating home where the tenant owns the manufactured dwelling, recreational vehicle or floating home but rents the space on which it is located.
 
-(3) The provisions of ORS 90.505 to 90.850: (a) Do not apply to recreational vehicles located inside or outside of a facility. (b) Apply only if: (A) The tenant owns the manufactured dwelling or floating home; (B) The tenant rents the space on which the dwelling or home is located; and (C) Except as provided in subsection
+(3) The provisions of ORS 90.505 to 90.850:
 
-(4) of this section, the space is in a facility.
+(a) Do not apply to recreational vehicles located inside or outside of a facility.
+
+(b) Apply only if:
+
+(A) The tenant owns the manufactured dwelling or floating home;
+
+(B) The tenant rents the space on which the dwelling or home is located; and
+
+(C) Except as provided in subsection (4) of this section, the space is in a facility.
 
 (4) ORS 90.512, 90.514, 90.516 and 90.518 apply to a converted rental space as defined in ORS 90.512 regardless of whether the converted rental space is in a facility.
 
-(5) Residential tenancies not subject to ORS 90.505 to 90.850 under subsection
+(5) Residential tenancies not subject to ORS 90.505 to 90.850 under subsection (3) of this section are subject to ORS 90.100 to 90.465. Tenancies described in this subsection include tenancies for:
 
-(3) of this section are subject to ORS 90.100 to 90.465. Tenancies described in this subsection include tenancies for: (a) Any recreational vehicle; (b) A manufactured dwelling or floating home, located inside or outside of a facility, if the tenant rents both the dwelling or home and the space; and (c) A manufactured dwelling or floating home, located outside a facility, if the tenant owns the dwelling or home and rents the space. [Formerly 91.720; 1991 c.844 §28; 1995 c.559 §5; 1997 c.577 §2a; 1999 c.676 §8; 2005 c.41 §2; 2023 c.250 §2] 
+(a) Any recreational vehicle;
+
+(b) A manufactured dwelling or floating home, located inside or outside of a facility, if the tenant rents both the dwelling or home and the space; and
+
+(c) A manufactured dwelling or floating home, located outside a facility, if the tenant owns the dwelling or home and rents the space. [Formerly 91.720; 1991 c.844 §28; 1995 c.559 §5; 1997 c.577 §2a; 1999 c.676 §8; 2005 c.41 §2; 2023 c.250 §2]
 
 ## Provenance & change history
 

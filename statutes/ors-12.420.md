@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 12.420 — Purpose. Chapter 12 (Limitations of Actions and Suits), 2025 Edit
 
 ## Full text
 
-12.420 Purpose. ORS 12.410 to 12.480 shall be applied and construed to effectuate its general purpose to make uniform the law with respect to the subject of ORS 12.410 to 12.480 among states enacting it. [1987 c.536 §6] Note: See note under 12.410. 
+12.420 Purpose. ORS 12.410 to 12.480 shall be applied and construed to effectuate its general purpose to make uniform the law with respect to the subject of ORS 12.410 to 12.480 among states enacting it. [1987 c.536 §6]
+
+Note: See note under 12.410.
 
 ## Provenance & change history
 

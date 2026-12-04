@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,19 @@ ORS 475C.453 — Local tax or fee; referral to electors for approval. Chapter 47
 
 ## Full text
 
-475C.453 Local tax or fee; referral to electors for approval. (1)(a) Except as expressly authorized by this section, the authority to impose a tax or fee on the production, processing or sale of marijuana items in this state is vested solely in the Legislative Assembly. (b) Except as expressly authorized by this section, a county, city or other municipal corporation or district may not adopt or enact ordinances imposing a tax or fee on the production, processing or sale of marijuana items in this state.
+475C.453 Local tax or fee; referral to electors for approval. (1)(a) Except as expressly authorized by this section, the authority to impose a tax or fee on the production, processing or sale of marijuana items in this state is vested solely in the Legislative Assembly.
 
-(2) Subject to subsection
+(b) Except as expressly authorized by this section, a county, city or other municipal corporation or district may not adopt or enact ordinances imposing a tax or fee on the production, processing or sale of marijuana items in this state.
 
-(4) of this section, the governing body of a city or county may adopt an ordinance to be referred to the electors of the city or county as described in subsection
-
-(3) of this section that imposes a tax or a fee on the sale of marijuana items that are sold in the area subject to the jurisdiction of the city or the unincorporated area subject to the jurisdiction of a county by a marijuana retailer that holds a license issued under ORS 475C.097.
+(2) Subject to subsection (4) of this section, the governing body of a city or county may adopt an ordinance to be referred to the electors of the city or county as described in subsection (3) of this section that imposes a tax or a fee on the sale of marijuana items that are sold in the area subject to the jurisdiction of the city or the unincorporated area subject to the jurisdiction of a county by a marijuana retailer that holds a license issued under ORS 475C.097.
 
 (3) If the governing body of a city or county adopts an ordinance under this section, the governing body shall refer the measure of the ordinance to the electors of the city or county for approval at the next statewide general election.
 
-(4) An ordinance adopted under this section may not impose a tax or fee: (a) In excess of three percent; or (b) On a registry identification cardholder or on a designated primary caregiver who is purchasing a marijuana item for a registry identification cardholder. [Formerly 475B.491] 
+(4) An ordinance adopted under this section may not impose a tax or fee:
+
+(a) In excess of three percent; or
+
+(b) On a registry identification cardholder or on a designated primary caregiver who is purchasing a marijuana item for a registry identification cardholder. [Formerly 475B.491]
 
 ## Provenance & change history
 

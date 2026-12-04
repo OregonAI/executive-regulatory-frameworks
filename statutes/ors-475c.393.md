@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 475C.393 — Affirmative defense. Chapter 475C (Chapter 475C), 2025 Edition.
 
 (3) The license had lapsed or had been suspended or revoked; and
 
-(4) The defendant reasonably believed that the license had not lapsed or had not been suspended or revoked. [Formerly 475B.398] 
+(4) The defendant reasonably believed that the license had not lapsed or had not been suspended or revoked. [Formerly 475B.398]
 
 ## Provenance & change history
 

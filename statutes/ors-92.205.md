@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 92.205 — Policy. Chapter 92 (Subdivisions and Partitions), 2025 Edition.
 
 ## Full text
 
-92.205 Policy.
+92.205 Policy. (1) The Legislative Assembly finds that many subdivisions for which plats have been approved and recorded have not been developed and that many such subdivisions were approved prior to the adoption of a comprehensive plan, zoning regulations and ordinances and modern subdivision control standards by the jurisdiction within which the lands described in the subdivision plats are situated.
 
-(1) The Legislative Assembly finds that many subdivisions for which plats have been approved and recorded have not been developed and that many such subdivisions were approved prior to the adoption of a comprehensive plan, zoning regulations and ordinances and modern subdivision control standards by the jurisdiction within which the lands described in the subdivision plats are situated.
-
-(2) The Legislative Assembly finds, therefore, that it is necessary for the protection of the public health, safety and welfare to provide for the review of undeveloped subdivisions for the purpose of modifying such subdivisions, if necessary, to comply with the current comprehensive plan, zoning ordinances and regulations and modern subdivision control standards, or, if such modification is not feasible, of vacating the nonconforming, undeveloped subdivisions and to vacate any lands dedicated for public use that are described in the plat of each such vacated subdivision. [1973 c.569 §1] 
+(2) The Legislative Assembly finds, therefore, that it is necessary for the protection of the public health, safety and welfare to provide for the review of undeveloped subdivisions for the purpose of modifying such subdivisions, if necessary, to comply with the current comprehensive plan, zoning ordinances and regulations and modern subdivision control standards, or, if such modification is not feasible, of vacating the nonconforming, undeveloped subdivisions and to vacate any lands dedicated for public use that are described in the plat of each such vacated subdivision. [1973 c.569 §1]
 
 ## Provenance & change history
 

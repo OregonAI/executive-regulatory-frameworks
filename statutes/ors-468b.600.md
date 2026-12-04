@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,25 @@ ORS 468B.600 — Harmful algal bloom monitoring and response strategy; data; det
 
 ## Full text
 
-468B.600 Harmful algal bloom monitoring and response strategy; data; determination of causes.
+468B.600 Harmful algal bloom monitoring and response strategy; data; determination of causes. (1) The Department of Environmental Quality, in coordination with the Oregon Health Authority, shall:
 
-(1) The Department of Environmental Quality, in coordination with the Oregon Health Authority, shall: (a) Develop and maintain a coordinated state agency harmful algal bloom monitoring and response strategy. (b) Develop a system for the regular monitoring and testing of water bodies determined to be susceptible to harmful algal blooms or that are downstream of or influenced by water bodies that are susceptible to harmful algal blooms. (c) Produce timely and high-quality data that allow the authority to determine the level of risk of harm or injury to public health by the occurrence of harmful algal blooms. (d) Maintain a publicly accessible clearinghouse or database of water quality samples collected to characterize freshwater harmful algal blooms. (e) Identify sources of pollutants that contribute to the occurrences of harmful algal blooms. (f) Develop and implement strategies for reducing pollutants that contribute to the occurrences of harmful algal blooms and the frequency and severity of harmful algal blooms. (g) Monitor and evaluate the effectiveness of strategies implemented for reducing pollutants that contribute to the occurrences of harmful algal blooms. (2)(a) As part of the state agency harmful algal bloom monitoring and response strategy developed by the department under subsection
+(a) Develop and maintain a coordinated state agency harmful algal bloom monitoring and response strategy.
 
-(1) of this section, the department shall make efforts to determine the causes of harmful algal blooms and to identify any point sources or nonpoint sources that contribute to the susceptibility of specific bodies of water to harmful algal blooms. (b) The department shall work with persons to develop pollution reduction plans for point sources and nonpoint sources identified under paragraph (a) of this subsection. [2023 c.442 §85]
+(b) Develop a system for the regular monitoring and testing of water bodies determined to be susceptible to harmful algal blooms or that are downstream of or influenced by water bodies that are susceptible to harmful algal blooms.
+
+(c) Produce timely and high-quality data that allow the authority to determine the level of risk of harm or injury to public health by the occurrence of harmful algal blooms.
+
+(d) Maintain a publicly accessible clearinghouse or database of water quality samples collected to characterize freshwater harmful algal blooms.
+
+(e) Identify sources of pollutants that contribute to the occurrences of harmful algal blooms.
+
+(f) Develop and implement strategies for reducing pollutants that contribute to the occurrences of harmful algal blooms and the frequency and severity of harmful algal blooms.
+
+(g) Monitor and evaluate the effectiveness of strategies implemented for reducing pollutants that contribute to the occurrences of harmful algal blooms.
+
+(2)(a) As part of the state agency harmful algal bloom monitoring and response strategy developed by the department under subsection (1) of this section, the department shall make efforts to determine the causes of harmful algal blooms and to identify any point sources or nonpoint sources that contribute to the susceptibility of specific bodies of water to harmful algal blooms.
+
+(b) The department shall work with persons to develop pollution reduction plans for point sources and nonpoint sources identified under paragraph (a) of this subsection. [2023 c.442 §85]
 
 ## Provenance & change history
 

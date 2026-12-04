@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,27 @@ ORS 743A.114 — Perimenopause, menopause and postmenopause. Chapter 743A (Chapt
 
 ## Full text
 
-743A.114 Perimenopause, menopause and postmenopause.
+743A.114 Perimenopause, menopause and postmenopause. (1) All health benefit plans, as defined in ORS 743B.005, shall include coverage of the treatment of perimenopause, menopause and postmenopause, including but not limited to the following:
 
-(1) All health benefit plans, as defined in ORS 743B.005, shall include coverage of the treatment of perimenopause, menopause and postmenopause, including but not limited to the following: (a) Hormone therapy including combination estrogen and hormone medicines, combination estrogen and progesterone medicines and estrogen-only medicines; (b) SSRIs and SNRIs; (c) Vaginal estrogen; (d) Medications to prevent or treat osteoporosis; (e) Neurokinin B antagonists; (f) Topical hormone therapy; and (g) Bioidentical hormones.
+(a) Hormone therapy including combination estrogen and hormone medicines, combination estrogen and progesterone medicines and estrogen-only medicines;
+
+(b) SSRIs and SNRIs;
+
+(c) Vaginal estrogen;
+
+(d) Medications to prevent or treat osteoporosis;
+
+(e) Neurokinin B antagonists;
+
+(f) Topical hormone therapy; and
+
+(g) Bioidentical hormones.
 
 (2) The coverage required in this section is limited to drugs that have been approved by the United States Food and Drug Administration.
 
-(3) This section is exempt from ORS 743A.001. [2025 c.500 §2] Note: 743A.114 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743A or any series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(3) This section is exempt from ORS 743A.001. [2025 c.500 §2]
+
+Note: 743A.114 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743A or any series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

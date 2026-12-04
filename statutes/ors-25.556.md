@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,7 @@ ORS 25.556 — Expeditious court hearings. Chapter 25 (Child Support Services), 
 
 ## Full text
 
-25.556 Expeditious court hearings. The Supreme Court by administrative order shall provide, where necessary, for expeditious hearings on all matters referred to the circuit court pursuant to ORS 25.542 or 25.552. [Formerly 416.460] 
+25.556 Expeditious court hearings. The Supreme Court by administrative order shall provide, where necessary, for expeditious hearings on all matters referred to the circuit court pursuant to ORS 25.542 or 25.552. [Formerly 416.460]
 
 ## Provenance & change history
 

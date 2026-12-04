@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 28.250 — Construction. Chapter 28 (Declaratory Judgments; Certification of
 
 ## Full text
 
-28.250 Construction. ORS 28.200 to 28.255 shall be so construed as to effectuate its general purpose to make uniform the law of those states which enact it. [1983 c.103 §11] Note: See note under 28.200. 
+28.250 Construction. ORS 28.200 to 28.255 shall be so construed as to effectuate its general purpose to make uniform the law of those states which enact it. [1983 c.103 §11]
+
+Note: See note under 28.200.
 
 ## Provenance & change history
 

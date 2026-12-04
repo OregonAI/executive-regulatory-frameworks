@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 431A.196 — Exempted premises. Chapter 431A (Chapter 431A), 2025 Edition.
 
 ## Full text
 
-431A.196 Exempted premises. Notwithstanding ORS 431A.194, ORS 431A.190 to 431A.216 do not apply to a person making a retail sale of an inhalant delivery system at a medical marijuana dispensary registered under ORS 475C.833 or at a premises for which a license has been issued under ORS 475C.097, unless the person makes a retail sale of an inhalant delivery system that contains nicotine. [2021 c.586 §4] 
+431A.196 Exempted premises. Notwithstanding ORS 431A.194, ORS 431A.190 to 431A.216 do not apply to a person making a retail sale of an inhalant delivery system at a medical marijuana dispensary registered under ORS 475C.833 or at a premises for which a license has been issued under ORS 475C.097, unless the person makes a retail sale of an inhalant delivery system that contains nicotine. [2021 c.586 §4]
 
 ## Provenance & change history
 

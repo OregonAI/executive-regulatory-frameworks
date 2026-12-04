@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 708A.310 — Obligations of indorser of discounted commercial paper. Chapter
 
 ## Full text
 
-708A.310 Obligations of indorser of discounted commercial paper.
+708A.310 Obligations of indorser of discounted commercial paper. (1) In addition to obligations permitted under ORS 708A.295, an Oregon commercial bank may acquire obligations of a person without regard to amount as an indorser, arising out of the discount of commercial or business paper owned by the person negotiating the paper.
 
-(1) In addition to obligations permitted under ORS 708A.295, an Oregon commercial bank may acquire obligations of a person without regard to amount as an indorser, arising out of the discount of commercial or business paper owned by the person negotiating the paper.
-
-(2) As used in this section, “commercial or business paper” means negotiable notes, drafts, acceptances or bills of exchange having a maturity of not more than six months, that have been given by one person to another in settlement of a commercial or business transaction involving the purchase of goods, and upon which both parties to the transaction are liable either as maker, drawer, acceptor or indorser. [1997 c.631 §147] 
+(2) As used in this section, “commercial or business paper” means negotiable notes, drafts, acceptances or bills of exchange having a maturity of not more than six months, that have been given by one person to another in settlement of a commercial or business transaction involving the purchase of goods, and upon which both parties to the transaction are liable either as maker, drawer, acceptor or indorser. [1997 c.631 §147]
 
 ## Provenance & change history
 

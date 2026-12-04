@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 475C.670 — Definitions for ORS 475C.670 to 475C.734. Chapter 475C (Chapter
 
 (2) “Retail sale” means any transfer, exchange, gift or barter of a marijuana item by any person to a consumer.
 
-(3) “Retail sales price” means the price paid for a marijuana item, excluding tax, to a marijuana retailer by or on behalf of a consumer of the marijuana item. [Formerly 475B.700] 
+(3) “Retail sales price” means the price paid for a marijuana item, excluding tax, to a marijuana retailer by or on behalf of a consumer of the marijuana item. [Formerly 475B.700]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 22.010 — State, county or city not required to furnish any bond in any act
 
 ## Full text
 
-22.010 State, county or city not required to furnish any bond in any action. The state, or any county or incorporated city, shall not be required to furnish any bond or undertaking upon appeal or otherwise in any action or proceeding in any court in this state in which it is a party or interested. 
+22.010 State, county or city not required to furnish any bond in any action. The state, or any county or incorporated city, shall not be required to furnish any bond or undertaking upon appeal or otherwise in any action or proceeding in any court in this state in which it is a party or interested.
 
 ## Provenance & change history
 

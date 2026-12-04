@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 33.096 — Summary imposition of sanction. Chapter 33 (Special Proceedings a
 
 ## Full text
 
-33.096 Summary imposition of sanction. A court may summarily impose a sanction upon a person who commits a contempt of court in the immediate view and presence of the court. The sanction may be imposed for the purpose of preserving order in the court or protecting the authority and dignity of the court. The provisions of ORS 33.055 and 33.065 do not apply to summary imposition of sanctions under this section. [1991 c.724 §8] 
+33.096 Summary imposition of sanction. A court may summarily impose a sanction upon a person who commits a contempt of court in the immediate view and presence of the court. The sanction may be imposed for the purpose of preserving order in the court or protecting the authority and dignity of the court. The provisions of ORS 33.055 and 33.065 do not apply to summary imposition of sanctions under this section. [1991 c.724 §8]
 
 ## Provenance & change history
 

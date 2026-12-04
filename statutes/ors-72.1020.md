@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,19 @@ ORS 72.1020 — Scope; certain security and other transactions excluded from cha
 
 ## Full text
 
-72.1020 Scope; certain security and other transactions excluded from chapter.
+72.1020 Scope; certain security and other transactions excluded from chapter. (1) Unless the context otherwise requires, and except as provided in subsection (3) of this section, this chapter applies to transactions in goods and, in the case of a hybrid transaction as defined in ORS 72.1060, it applies to the extent provided in subsection (2) of this section.
 
-(1) Unless the context otherwise requires, and except as provided in subsection
+(2) In a hybrid transaction:
 
-(3) of this section, this chapter applies to transactions in goods and, in the case of a hybrid transaction as defined in ORS 72.1060, it applies to the extent provided in subsection
+(a) If the sale-of-goods aspects do not predominate, only the provisions of this chapter that relate primarily to the sale-of-goods aspects of the transaction apply and the provisions that relate primarily to the transaction as a whole do not apply.
 
-(2) of this section.
+(b) If the sale-of-goods aspects predominate, this chapter applies to the transaction but does not preclude application, in appropriate circumstances, of other law to aspects of the transaction that do not relate to the sale of goods.
 
-(2) In a hybrid transaction: (a) If the sale-of-goods aspects do not predominate, only the provisions of this chapter that relate primarily to the sale-of-goods aspects of the transaction apply and the provisions that relate primarily to the transaction as a whole do not apply. (b) If the sale-of-goods aspects predominate, this chapter applies to the transaction but does not preclude application, in appropriate circumstances, of other law to aspects of the transaction that do not relate to the sale of goods.
+(3) This chapter does not:
 
-(3) This chapter does not: (a) Apply to a transaction that, even though in the form of an unconditional contract to sell or present sale, operates only to create a security interest; or (b) Impair or repeal a statute regulating sales to consumers, farmers or other specified classes of buyers. [1961 c.726 §72.1020; 2025 c.33 §6] 
+(a) Apply to a transaction that, even though in the form of an unconditional contract to sell or present sale, operates only to create a security interest; or
+
+(b) Impair or repeal a statute regulating sales to consumers, farmers or other specified classes of buyers. [1961 c.726 §72.1020; 2025 c.33 §6]
 
 ## Provenance & change history
 

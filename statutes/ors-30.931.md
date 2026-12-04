@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.931 — Transport or movement of equipment, device, vehicle or livestock 
 
 ## Full text
 
-30.931 Transport or movement of equipment, device, vehicle or livestock as farming or forest practice. Notwithstanding ORS 30.930, if the activities are conducted in a reasonable and prudent manner, the transport or movement of any equipment, device or vehicle used in conjunction with a farming practice or a forest practice on a public road or movement of livestock on a public road is a farming or forest practice under ORS 30.930 to 30.947. [1995 c.703 §9] 
+30.931 Transport or movement of equipment, device, vehicle or livestock as farming or forest practice. Notwithstanding ORS 30.930, if the activities are conducted in a reasonable and prudent manner, the transport or movement of any equipment, device or vehicle used in conjunction with a farming practice or a forest practice on a public road or movement of livestock on a public road is a farming or forest practice under ORS 30.930 to 30.947. [1995 c.703 §9]
 
 ## Provenance & change history
 

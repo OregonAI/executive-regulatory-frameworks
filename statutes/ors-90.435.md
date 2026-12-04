@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 90.435 — Limitation on recovery of possession of premises. Chapter 90 (Res
 
 ## Full text
 
-90.435 Limitation on recovery of possession of premises. A landlord may not recover or take possession of the dwelling unit by action or otherwise, including willful diminution of services to the tenant by interrupting or causing the interruption of heat, running water, hot water, electricity or other essential service to the tenant, except in case of abandonment or relinquishment, or as permitted in this chapter in the manner provided in ORS 105.100 to 105.168. [Formerly 91.850; 1999 c.603 §30; 2003 c.378 §16] 
+90.435 Limitation on recovery of possession of premises. A landlord may not recover or take possession of the dwelling unit by action or otherwise, including willful diminution of services to the tenant by interrupting or causing the interruption of heat, running water, hot water, electricity or other essential service to the tenant, except in case of abandonment or relinquishment, or as permitted in this chapter in the manner provided in ORS 105.100 to 105.168. [Formerly 91.850; 1999 c.603 §30; 2003 c.378 §16]
 
 ## Provenance & change history
 

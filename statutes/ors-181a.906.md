@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 181A.906 — Firearm training. Chapter 181A (State Police; Public Safety Sta
 
 ## Full text
 
-181A.906 Firearm training. A private security entity that employs armed private security professionals must ensure that training requirements imposed by the Department of Public Safety Standards and Training involving a firearm required for certification are successfully completed with a firearm that matches the make, model and caliber of the firearm that will be possessed by or available to the armed private security professional while performing private security services. [2021 c.618 §5] 
+181A.906 Firearm training. A private security entity that employs armed private security professionals must ensure that training requirements imposed by the Department of Public Safety Standards and Training involving a firearm required for certification are successfully completed with a firearm that matches the make, model and caliber of the firearm that will be possessed by or available to the armed private security professional while performing private security services. [2021 c.618 §5]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2012
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 93.779 — Definitions for ORS 93.779 to 93.802. Chapter 93 (Conveyancing an
 
 (1) “Master form instrument” means an instrument containing a form or forms of covenants, conditions, obligations, powers and other clauses of a mortgage, a trust deed or an instrument creating affordable housing covenants.
 
-(2) “Short form instrument” means a short form mortgage, a short form trust deed or any instrument that documents a real estate transaction that incorporates by reference and applies all or any affordable housing covenants created in a recorded master form instrument into the transaction. [2012 c.6 §2] 
+(2) “Short form instrument” means a short form mortgage, a short form trust deed or any instrument that documents a real estate transaction that incorporates by reference and applies all or any affordable housing covenants created in a recorded master form instrument into the transaction. [2012 c.6 §2]
 
 ## Provenance & change history
 

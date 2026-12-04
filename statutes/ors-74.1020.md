@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 74.1020 — Applicability. Chapter 74 (Bank Deposits and Collections), 2025 
 
 ## Full text
 
-74.1020 Applicability.
+74.1020 Applicability. (1) To the extent that items within this chapter are also within ORS chapters 73 and 78, they are subject to those chapters. If there is conflict, this chapter and ORS chapter 78 govern ORS chapter 73.
 
-(1) To the extent that items within this chapter are also within ORS chapters 73 and 78, they are subject to those chapters. If there is conflict, this chapter and ORS chapter 78 govern ORS chapter 73.
-
-(2) The liability of a bank for action or nonaction with respect to an item handled by it for purposes of presentment, payment or collection is governed by the law of the place where the bank is located. In the case of action or nonaction by or at a branch or separate office of a bank, its liability is governed by the law of the place where the branch or separate office is located. [1961 c.726 §74.1020; 1993 c.545 §73; 1995 c.79 §25] 
+(2) The liability of a bank for action or nonaction with respect to an item handled by it for purposes of presentment, payment or collection is governed by the law of the place where the bank is located. In the case of action or nonaction by or at a branch or separate office of a bank, its liability is governed by the law of the place where the branch or separate office is located. [1961 c.726 §74.1020; 1993 c.545 §73; 1995 c.79 §25]
 
 ## Provenance & change history
 

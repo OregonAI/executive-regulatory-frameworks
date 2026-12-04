@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 53.180 — Reading complaint to defendant; defendant to plead. Chapter 53 (C
 
 ## Full text
 
-53.180 Reading complaint to defendant; defendant to plead. When the defendant is brought before the justice, the complaint shall be read to the defendant and the defendant shall plead thereto. [Formerly 156.070] 
+53.180 Reading complaint to defendant; defendant to plead. When the defendant is brought before the justice, the complaint shall be read to the defendant and the defendant shall plead thereto. [Formerly 156.070]
 
 ## Provenance & change history
 

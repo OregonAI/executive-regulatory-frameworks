@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,11 @@ ORS 18.964 — Time for redemption. Chapter 18 (Judgments), 2025 Edition.
 
 ## Full text
 
-18.964 Time for redemption.
+18.964 Time for redemption. (1) Except as otherwise provided in ORS 18.960 to 18.985, the ability of a judgment debtor to redeem property sold at an execution sale expires unless the judgment debtor redeems the property within 180 days after the date of sale.
 
-(1) Except as otherwise provided in ORS 18.960 to 18.985, the ability of a judgment debtor to redeem property sold at an execution sale expires unless the judgment debtor redeems the property within 180 days after the date of sale.
+(2) Except as provided in subsection (3) of this section, the ability of a lien claimant to redeem property sold at an execution sale expires unless the lien claimant redeems the property within 60 days after the date of sale.
 
-(2) Except as provided in subsection
-
-(3) of this section, the ability of a lien claimant to redeem property sold at an execution sale expires unless the lien claimant redeems the property within 60 days after the date of sale.
-
-(3) If any lien claimant redeems property within the time provided by subsection
-
-(2) of this section, any other lien claimant may redeem the property from the redemptioner. The subsequent redemption must be made within 60 days after the redemption amount specified in ORS 18.966 or 18.967 is paid to the sheriff. Other lien claimants may thereafter redeem from a preceding redemptioner, in the same manner, as long as each redemption is made within 60 days after the previous redemption. [2005 c.542 §40] 
+(3) If any lien claimant redeems property within the time provided by subsection (2) of this section, any other lien claimant may redeem the property from the redemptioner. The subsequent redemption must be made within 60 days after the redemption amount specified in ORS 18.966 or 18.967 is paid to the sheriff. Other lien claimants may thereafter redeem from a preceding redemptioner, in the same manner, as long as each redemption is made within 60 days after the previous redemption. [2005 c.542 §40]
 
 ## Provenance & change history
 

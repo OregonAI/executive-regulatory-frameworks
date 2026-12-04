@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 72.7090 — Action for the price. Chapter 72 (Sales), 2025 Edition.
 
 ## Full text
 
-72.7090 Action for the price.
+72.7090 Action for the price. (1) When the buyer fails to pay the price as it becomes due the seller may recover, together with any incidental damages under ORS 72.7100, the price:
 
-(1) When the buyer fails to pay the price as it becomes due the seller may recover, together with any incidental damages under ORS 72.7100, the price: (a) Of goods accepted or of conforming goods lost or damaged within a commercially reasonable time after risk of their loss has passed to the buyer; and (b) Of goods identified to the contract if the seller is unable after reasonable effort to resell them at a reasonable price or the circumstances reasonably indicate that such effort will be unavailing.
+(a) Of goods accepted or of conforming goods lost or damaged within a commercially reasonable time after risk of their loss has passed to the buyer; and
+
+(b) Of goods identified to the contract if the seller is unable after reasonable effort to resell them at a reasonable price or the circumstances reasonably indicate that such effort will be unavailing.
 
 (2) Where the seller sues for the price the seller must hold for the buyer any goods which have been identified to the contract and are still in the control of the seller except that if resale becomes possible the seller may resell them at any time prior to the collection of the judgment. The net proceeds of any such resale must be credited to the buyer and payment of the judgment entitles the buyer to any goods not resold.
 
-(3) After the buyer has wrongfully rejected or revoked acceptance of the goods or has failed to make a payment due or has repudiated as provided in ORS 72.6100, a seller who is held not entitled to the price under this section shall nevertheless be awarded damages for nonacceptance under ORS 72.7080. [1961 c.726 §72.7090; 1973 c.352 §1] 
+(3) After the buyer has wrongfully rejected or revoked acceptance of the goods or has failed to make a payment due or has repudiated as provided in ORS 72.6100, a seller who is held not entitled to the price under this section shall nevertheless be awarded damages for nonacceptance under ORS 72.7080. [1961 c.726 §72.7090; 1973 c.352 §1]
 
 ## Provenance & change history
 

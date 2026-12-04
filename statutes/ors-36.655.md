@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 36.655 — Action by majority. Chapter 36 (Mediation and Arbitration), 2025 
 
 ## Full text
 
-36.655 Action by majority. If there is more than one arbitrator, the powers of an arbitrator must be exercised by a majority of the arbitrators, but all of them shall conduct the hearing under ORS 36.665 (3). [2003 c.598 §13] Note: See note under 36.600. 
+36.655 Action by majority. If there is more than one arbitrator, the powers of an arbitrator must be exercised by a majority of the arbitrators, but all of them shall conduct the hearing under ORS 36.665 (3). [2003 c.598 §13]
+
+Note: See note under 36.600.
 
 ## Provenance & change history
 

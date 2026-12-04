@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 285B.350 — Method of issuing bonds. Chapter 285B (Chapter 285B), 2025 Edit
 
 ## Full text
 
-285B.350 Method of issuing bonds. Bonds authorized under ORS 285B.320 to 285B.371 shall be issued in accordance with the provisions of ORS chapter 286A. [Formerly 285.360; 2007 c.783 §100] 
+285B.350 Method of issuing bonds. Bonds authorized under ORS 285B.320 to 285B.371 shall be issued in accordance with the provisions of ORS chapter 286A. [Formerly 285.360; 2007 c.783 §100]
 
 ## Provenance & change history
 

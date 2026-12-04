@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -95,7 +95,27 @@ ORS 468A.363 — Purpose of ORS 468A.363, 468A.365, 468A.400 and 815.300. Chapte
 
 (3) Insure that the Department of Environmental Quality is able to submit an approvable air quality maintenance plan for the Portland area through the year 2006 to the Environmental Protection Agency as soon as possible so that area can again be designated as an attainment area and impediments to industrial growth imposed in the Clean Air Act can be removed.
 
-(4) Direct the Environmental Quality Commission to use existing authority to incorporate the following programs for emission reduction credits into the air quality maintenance plan for the Portland area: (a) California or United States Environmental Protection Agency emission standards for new lawn and garden equipment sold in the Portland area. (b) Transportation-efficient land use requirements of the transportation planning rule adopted by the Land Conservation and Development Commission. (c) Improvements in the vehicle inspection program as authorized in ORS 468A.350 to 468A.400, including emission reduction from on-road vehicles resulting from enhanced testing, elimination of exemptions for 1974 and later model year vehicles, and expansion of inspection program boundaries. (d) An employer trip reduction program that provides an emission reduction from on-road vehicles. (e) A parking ratio program that limits the construction of new parking spaces for employment, retail and commercial locations. (f) Emission reductions resulting from any new federal motor vehicle fuel tax. (g) State and federal alternative fuel vehicles fleet programs that result in emission reductions. (h) Installation of maximum achievable control technology by major sources of hazardous air pollutants as required by the federal Clean Air Act, as amended, resulting in emission reductions. (i) As a safety margin, or as a substitute in whole or in part for other elements of the plan, emission reductions resulting from any new state gasoline tax or for any new vehicle registration fee that allows use of revenue for air quality improvement purposes. [1993 c.791 §2] Note: 468A.363 was added to and made a part of 468A.350 to 468A.400 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(4) Direct the Environmental Quality Commission to use existing authority to incorporate the following programs for emission reduction credits into the air quality maintenance plan for the Portland area:
+
+(a) California or United States Environmental Protection Agency emission standards for new lawn and garden equipment sold in the Portland area.
+
+(b) Transportation-efficient land use requirements of the transportation planning rule adopted by the Land Conservation and Development Commission.
+
+(c) Improvements in the vehicle inspection program as authorized in ORS 468A.350 to 468A.400, including emission reduction from on-road vehicles resulting from enhanced testing, elimination of exemptions for 1974 and later model year vehicles, and expansion of inspection program boundaries.
+
+(d) An employer trip reduction program that provides an emission reduction from on-road vehicles.
+
+(e) A parking ratio program that limits the construction of new parking spaces for employment, retail and commercial locations.
+
+(f) Emission reductions resulting from any new federal motor vehicle fuel tax.
+
+(g) State and federal alternative fuel vehicles fleet programs that result in emission reductions.
+
+(h) Installation of maximum achievable control technology by major sources of hazardous air pollutants as required by the federal Clean Air Act, as amended, resulting in emission reductions.
+
+(i) As a safety margin, or as a substitute in whole or in part for other elements of the plan, emission reductions resulting from any new state gasoline tax or for any new vehicle registration fee that allows use of revenue for air quality improvement purposes. [1993 c.791 §2]
+
+Note: 468A.363 was added to and made a part of 468A.350 to 468A.400 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

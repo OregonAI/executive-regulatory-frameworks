@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 22.040 — Filing duplicate receipt. Chapter 22 (Bonds and Other Security De
 
 ## Full text
 
-22.040 Filing duplicate receipt. The filing of one of such duplicate receipts with the court, board or commission with which such bond or security deposit is required or permitted to be filed shall have the same effect as the furnishing of such bond or security deposit and shall be taken and accepted by the court, board or commission or by the chief clerk in lieu of such bond or security deposit. [Amended by 1973 c.836 §318; 1999 c.1051 §238] 
+22.040 Filing duplicate receipt. The filing of one of such duplicate receipts with the court, board or commission with which such bond or security deposit is required or permitted to be filed shall have the same effect as the furnishing of such bond or security deposit and shall be taken and accepted by the court, board or commission or by the chief clerk in lieu of such bond or security deposit. [Amended by 1973 c.836 §318; 1999 c.1051 §238]
 
 ## Provenance & change history
 

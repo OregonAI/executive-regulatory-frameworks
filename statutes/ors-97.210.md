@@ -23,7 +23,7 @@ enacted: 1977
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 97.210 — Exceptions to application of ORS 97.170 to 97.200; rules. Chapter
 
 ## Full text
 
-97.210 Exceptions to application of ORS 97.170 to 97.200; rules. The body of any person who died of smallpox, diphtheria, scarlet fever or other disease that the Oregon Health Authority, by rule, may prescribe, shall not be subject to the provisions of ORS 97.170 to 97.200. [Amended by 1977 c.582 §2; 2009 c.595 §62] 
+97.210 Exceptions to application of ORS 97.170 to 97.200; rules. The body of any person who died of smallpox, diphtheria, scarlet fever or other disease that the Oregon Health Authority, by rule, may prescribe, shall not be subject to the provisions of ORS 97.170 to 97.200. [Amended by 1977 c.582 §2; 2009 c.595 §62]
 
 ## Provenance & change history
 

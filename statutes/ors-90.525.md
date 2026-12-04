@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 90.525 — Unreasonable conditions of rental or occupancy prohibited; notice
 
 ## Full text
 
-90.525 Unreasonable conditions of rental or occupancy prohibited; notice of rights.
-
-(1) A landlord may not impose conditions of rental or occupancy which unreasonably restrict the tenant or prospective tenant in choosing a fuel supplier, furnishings, goods, services or accessories.
+90.525 Unreasonable conditions of rental or occupancy prohibited; notice of rights. (1) A landlord may not impose conditions of rental or occupancy which unreasonably restrict the tenant or prospective tenant in choosing a fuel supplier, furnishings, goods, services or accessories.
 
 (2) A landlord may not prohibit a tenant from engaging a real estate agent or a licensed manufactured structure dealer of the tenant’s choice to facilitate the sale or sublease allowed under ORS 90.555 of the tenant’s manufactured dwelling or floating home.
 
@@ -60,7 +58,7 @@ ORS 90.525 — Unreasonable conditions of rental or occupancy prohibited; notice
 
 (5) A manufactured dwelling or floating home dealer may not, as a condition of sale, require a purchaser to rent a space for a manufactured dwelling or floating home in a particular facility or one of a group of facilities, except that a dealer who is a landlord of a facility may require a purchaser of a dwelling or home from the landlord to rent a space for the dwelling or home in the landlord’s facility.
 
-(6) At the time of evaluating an applicant under ORS 90.303 or a prospective purchaser under ORS 90.680 (10)(a) or upon the execution of a rental agreement, whichever is earlier, the landlord of a facility shall provide the applicant, purchaser or tenant a copy of an informational handout regarding rights of tenants and landlords when a tenant is selling a manufactured dwelling or floating home in a facility, in a form prescribed by the Housing and Community Services Department. [Formerly 91.895; 1991 c.844 §7; 2019 c.268 §2] 
+(6) At the time of evaluating an applicant under ORS 90.303 or a prospective purchaser under ORS 90.680 (10)(a) or upon the execution of a rental agreement, whichever is earlier, the landlord of a facility shall provide the applicant, purchaser or tenant a copy of an informational handout regarding rights of tenants and landlords when a tenant is selling a manufactured dwelling or floating home in a facility, in a form prescribed by the Housing and Community Services Department. [Formerly 91.895; 1991 c.844 §7; 2019 c.268 §2]
 
 ## Provenance & change history
 

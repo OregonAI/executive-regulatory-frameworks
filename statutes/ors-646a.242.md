@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 646A.242 — “Creditor” defined. Chapter 646A (Chapter 646A), 2025 Editi
 
 ## Full text
 
-646A.242 “Creditor” defined. As used in ORS 646A.240 to 646A.244, “creditor” means a person who, in the ordinary course of the person’s business, regularly permits debtors to defer payment of their debts, or to incur debt and defer the payment thereof, and in either case, to pay the same with a finance charge or in more than four installments. [Formerly 646.863] 
+646A.242 “Creditor” defined. As used in ORS 646A.240 to 646A.244, “creditor” means a person who, in the ordinary course of the person’s business, regularly permits debtors to defer payment of their debts, or to incur debt and defer the payment thereof, and in either case, to pay the same with a finance charge or in more than four installments. [Formerly 646.863]
 
 ## Provenance & change history
 

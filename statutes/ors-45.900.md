@@ -3,7 +3,7 @@ schema_version: 1
 corpus: "executive-regulatory-frameworks"
 jurisdiction: "oregon"
 id: ors-45.900
-title: "Penalty for violation of ORS 45.135 or"
+title: "Penalty for violation of ORS 45.135 or 45.138"
 doc_type: statute
 citation: "ORS 45.900"
 authority_level: statute
@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -40,15 +40,15 @@ tags: ["ors", "chapter-45"]
 > published copy of the Oregon Revised Statutes. Verify against the official source:
 > <https://www.oregonlegislature.gov/bills_laws/ors/ors045.html> (retrieved 2026-07-26, 2025 Edition).
 
-# Penalty for violation of ORS 45.135 or (ORS 45.900)
+# Penalty for violation of ORS 45.135 or 45.138 (ORS 45.900)
 
 ## At a glance
 
-ORS 45.900 — Penalty for violation of ORS 45.135 or. Chapter 45 (Testimony Generally), 2025 Edition.
+ORS 45.900 — Penalty for violation of ORS 45.135 or 45.138. Chapter 45 (Testimony Generally), 2025 Edition.
 
 ## Full text
 
-45.900 Penalty for violation of ORS 45.135 or 45.138. Violation of ORS 45.135 or 45.138 is a Class B violation. [1999 c.942 §3; 1999 c.1051 §322d; 2011 c.597 §152] 
+45.900 Penalty for violation of ORS 45.135 or 45.138. Violation of ORS 45.135 or 45.138 is a Class B violation. [1999 c.942 §3; 1999 c.1051 §322d; 2011 c.597 §152]
 
 ## Provenance & change history
 

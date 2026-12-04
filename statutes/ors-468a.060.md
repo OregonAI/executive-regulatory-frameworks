@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 468A.060 — Duty to comply with laws, rules and standards. Chapter 468A (Ch
 
 ## Full text
 
-468A.060 Duty to comply with laws, rules and standards. Any person who complies with the provisions of ORS 468A.055 and receives notification that construction may proceed in accordance therewith is not thereby relieved from complying with any other applicable law, rule or standard. [Formerly 449.739 and then 468.330] 
+468A.060 Duty to comply with laws, rules and standards. Any person who complies with the provisions of ORS 468A.055 and receives notification that construction may proceed in accordance therewith is not thereby relieved from complying with any other applicable law, rule or standard. [Formerly 449.739 and then 468.330]
 
 ## Provenance & change history
 

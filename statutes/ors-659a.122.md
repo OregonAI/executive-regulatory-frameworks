@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,9 @@ ORS 659A.122 — Definitions for ORS 659A.124, 659A.127 and 659A.130. Chapter 65
 
 (1) “Drug” means a controlled substance, as classified in schedules I through V of section 202 of the federal Controlled Substances Act, as amended, and as modified under ORS 475.035.
 
-(2) “Illegal use of drugs” means any use of drugs, the possession or distribution of which is unlawful under state law or under the federal Controlled Substances Act, as amended, but does not include the use of a drug taken under supervision of a licensed health care professional, or other uses authorized under the Controlled Substances Act or under other provisions of state or federal law. [Formerly 659A.100] Note: 659A.122 was made a part of 659A.103 to 659A.145 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(2) “Illegal use of drugs” means any use of drugs, the possession or distribution of which is unlawful under state law or under the federal Controlled Substances Act, as amended, but does not include the use of a drug taken under supervision of a licensed health care professional, or other uses authorized under the Controlled Substances Act or under other provisions of state or federal law. [Formerly 659A.100]
+
+Note: 659A.122 was made a part of 659A.103 to 659A.145 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419B.387 — Parent participation in treatment or training. Chapter 419B (Ch
 
 ## Full text
 
-419B.387 Parent participation in treatment or training. If the court finds in an evidentiary hearing that treatment or training is needed by a parent to correct the circumstances that resulted in wardship or to prepare the parent to resume the care of the ward, the court may order the parent to participate in the treatment or training if the participation is in the ward’s best interests. [1993 c.546 §55 (enacted in lieu of 1993 c.33 §§119 and 120); 2003 c.396 §69] 
+419B.387 Parent participation in treatment or training. If the court finds in an evidentiary hearing that treatment or training is needed by a parent to correct the circumstances that resulted in wardship or to prepare the parent to resume the care of the ward, the court may order the parent to participate in the treatment or training if the participation is in the ward’s best interests. [1993 c.546 §55 (enacted in lieu of 1993 c.33 §§119 and 120); 2003 c.396 §69]
 
 ## Provenance & change history
 

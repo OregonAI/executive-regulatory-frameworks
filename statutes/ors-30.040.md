@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.040 — Apportionment among dependents upon settlement. Chapter 30 (Actio
 
 ## Full text
 
-30.040 Apportionment among dependents upon settlement. Except when all beneficiaries otherwise agree, if settlement, with or without action, is effected and there is more than one beneficiary, the amount to be distributed to each beneficiary as recovery for loss described in ORS 30.020 (2)(d) shall be apportioned by the probate court to each beneficiary in accordance with the beneficiary’s loss. [Amended by 1973 c.718 §4] 
+30.040 Apportionment among dependents upon settlement. Except when all beneficiaries otherwise agree, if settlement, with or without action, is effected and there is more than one beneficiary, the amount to be distributed to each beneficiary as recovery for loss described in ORS 30.020 (2)(d) shall be apportioned by the probate court to each beneficiary in accordance with the beneficiary’s loss. [Amended by 1973 c.718 §4]
 
 ## Provenance & change history
 

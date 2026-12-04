@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 60.057 — Organization of corporation. Chapter 60 (Private Corporations), 2
 
 ## Full text
 
-60.057 Organization of corporation.
-
-(1) After incorporation, if initial directors are named in the articles of incorporation, the initial directors shall hold an organizational meeting at the call of a majority of the directors to complete the organization of the corporation by appointing officers, adopting bylaws and carrying on any other business brought before the meeting.
+60.057 Organization of corporation. (1) After incorporation, if initial directors are named in the articles of incorporation, the initial directors shall hold an organizational meeting at the call of a majority of the directors to complete the organization of the corporation by appointing officers, adopting bylaws and carrying on any other business brought before the meeting.
 
 (2) After incorporation, if initial directors are not named in the articles, the incorporator or incorporators shall hold an organizational meeting at the call of a majority of the incorporators to elect directors and complete the organization of the corporation or to elect a board of directors who shall complete the organization of the corporation.
 
 (3) Action required or permitted by this chapter to be taken by incorporators at an organizational meeting may be taken without a meeting if the action taken is evidenced by one or more written consents describing the action taken and signed by each incorporator.
 
-(4) An organizational meeting may be held in or out of this state. [1987 c.52 §19] 
+(4) An organizational meeting may be held in or out of this state. [1987 c.52 §19]
 
 ## Provenance & change history
 

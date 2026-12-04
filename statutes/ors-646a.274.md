@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,13 @@ ORS 646A.274 — Definitions for ORS 646A.276 and 646A.278. Chapter 646A (Chapte
 
 ## Full text
 
-646A.274 Definitions for ORS 646A.276 and 646A.278. As used in ORS 646A.276 and 646A.278: (1)(a) “Gift card” means a prefunded record evidencing a promise that the issuer will provide goods or services to the owner of the record in the amount shown in the record. (b) “Gift card” does not mean prepaid telephone calling cards, prepaid commercial mobile radio services as defined in 47 C.F.R. 20.3, any gift card usable with more than one seller of goods or services or prepaid transportation cards.
+646A.274 Definitions for ORS 646A.276 and 646A.278. As used in ORS 646A.276 and 646A.278:
 
-(2) “Prepaid transportation card” means any prefunded record evidencing a promise that one or more units of state or local government of any state will provide to the owner or holder of the record, in the amount shown in the record, transportation services that may include but are not limited to the use of a transit system, road or bridge access, use of the transportation system of a transportation district and parking access. [2007 c.772 §1; 2016 c.58 §2] 
+(1)(a) “Gift card” means a prefunded record evidencing a promise that the issuer will provide goods or services to the owner of the record in the amount shown in the record.
+
+(b) “Gift card” does not mean prepaid telephone calling cards, prepaid commercial mobile radio services as defined in 47 C.F.R. 20.3, any gift card usable with more than one seller of goods or services or prepaid transportation cards.
+
+(2) “Prepaid transportation card” means any prefunded record evidencing a promise that one or more units of state or local government of any state will provide to the owner or holder of the record, in the amount shown in the record, transportation services that may include but are not limited to the use of a transit system, road or bridge access, use of the transportation system of a transportation district and parking access. [2007 c.772 §1; 2016 c.58 §2]
 
 ## Provenance & change history
 

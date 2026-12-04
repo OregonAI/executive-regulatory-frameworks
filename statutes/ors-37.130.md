@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 37.130 — Turnover of property. Chapter 37 (Receivership), 2025 Edition.
 
 ## Full text
 
-37.130 Turnover of property.
-
-(1) Upon demand by a receiver, a person shall turn over to the receiver any estate property within the possession, custody or control of the person.
+37.130 Turnover of property. (1) Upon demand by a receiver, a person shall turn over to the receiver any estate property within the possession, custody or control of the person.
 
 (2) If a bona fide dispute exists over whether property is estate property, the court in which the receivership is pending shall resolve the dispute.
 
 (3) A receiver may not demand a turnover of residential property without specific judicial approval, which the court may grant only in case of waste, destruction, obstruction of marketing of the property, enforcement of an order in a domestic relations suit or other good cause shown.
 
-(4) If a creditor has possession or control of estate property and the validity, perfection or priority of the creditor’s lien depends on the creditor’s possession or control, the creditor may retain possession or control of the property until the court orders adequate protection of the creditor’s lien. [2017 c.358 §13] 
+(4) If a creditor has possession or control of estate property and the validity, perfection or priority of the creditor’s lien depends on the creditor’s possession or control, the creditor may retain possession or control of the property until the court orders adequate protection of the creditor’s lien. [2017 c.358 §13]
 
 ## Provenance & change history
 

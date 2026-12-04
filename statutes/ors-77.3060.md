@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 77.3060 — Altered bills of lading. Chapter 77 (Warehouse Receipts, Bills o
 
 ## Full text
 
-77.3060 Altered bills of lading. An unauthorized alteration or filling in of a blank in a bill of lading leaves the bill enforceable according to its original tenor. [1961 c.726 §77.3060] 
+77.3060 Altered bills of lading. An unauthorized alteration or filling in of a blank in a bill of lading leaves the bill enforceable according to its original tenor. [1961 c.726 §77.3060]
 
 ## Provenance & change history
 

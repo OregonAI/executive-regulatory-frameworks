@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -62,7 +62,7 @@ ORS 60.551 — Definitions for ORS 60.551 to 60.594. Chapter 60 (Private Corpora
 
 (6) “Record shareholder” means the person in whose name shares are registered in the records of a corporation or the beneficial owner of shares to the extent of the rights granted by a nominee certificate on file with a corporation.
 
-(7) “Shareholder” means the record shareholder or the beneficial shareholder. [1987 c.52 §124; 1989 c.1040 §30] 
+(7) “Shareholder” means the record shareholder or the beneficial shareholder. [1987 c.52 §124; 1989 c.1040 §30]
 
 ## Provenance & change history
 

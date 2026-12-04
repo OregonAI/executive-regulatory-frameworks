@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 468B.075 — Definitions for ORS 468B.080. Chapter 468B (Chapter 468B), 2025
 
 (2) “Garbage” means putrescible animal and vegetable wastes resulting from the handling, preparation, cooking and serving of food.
 
-(3) “Sewage” means human excreta as well as kitchen, bath and laundry wastes. [Formerly 449.140 and then 468.765; 2005 c.22 §341] 
+(3) “Sewage” means human excreta as well as kitchen, bath and laundry wastes. [Formerly 449.140 and then 468.765; 2005 c.22 §341]
 
 ## Provenance & change history
 

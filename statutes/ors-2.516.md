@@ -23,7 +23,7 @@ enacted: 1977
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 2.516 — Jurisdiction of all appeals exclusive; exceptions. Chapter 2 (Supr
 
 ## Full text
 
-2.516 Jurisdiction of all appeals exclusive; exceptions. Except where original jurisdiction is conferred on the Supreme Court by the Oregon Constitution or by statute and except as provided in ORS 19.405 and 138.255, the Court of Appeals shall have exclusive jurisdiction of all appeals. [1977 c.158 §2; 1981 c.550 §5] 
+2.516 Jurisdiction of all appeals exclusive; exceptions. Except where original jurisdiction is conferred on the Supreme Court by the Oregon Constitution or by statute and except as provided in ORS 19.405 and 138.255, the Court of Appeals shall have exclusive jurisdiction of all appeals. [1977 c.158 §2; 1981 c.550 §5]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,23 @@ ORS 468A.191 — Report to Legislative Assembly. Chapter 468A (Chapter 468A), 20
 
 ## Full text
 
-468A.191 Report to Legislative Assembly.
+468A.191 Report to Legislative Assembly. (1) No later than December 1 of each even-numbered year, the Oregon Climate Action Commission, in consultation with the State Department of Energy, the State Department of Agriculture, the State Forestry Department, the State Department of Fish and Wildlife and the Oregon Watershed Enhancement Board, shall submit a report, in the manner provided by ORS 192.245, to the interim committees of the Legislative Assembly related to the environment and the Governor. The report shall include:
 
-(1) No later than December 1 of each even-numbered year, the Oregon Climate Action Commission, in consultation with the State Department of Energy, the State Department of Agriculture, the State Forestry Department, the State Department of Fish and Wildlife and the Oregon Watershed Enhancement Board, shall submit a report, in the manner provided by ORS 192.245, to the interim committees of the Legislative Assembly related to the environment and the Governor. The report shall include: (a) A list of projects funded by the Natural and Working Lands Fund during the previous 24 months and the amount expended for each project. (b) A summary of state, federal and private sources of funding for natural climate solutions projects funded by the Natural and Working Lands Fund established under ORS 468A.187. (c) An assessment of projects described in paragraphs (a) and (b) of this subsection in light of the baseline and metrics adopted under ORS 468A.193. (d) A list of projects, grants or other activities that are planned for the upcoming calendar year. (e) A list of projects deployed in environmental justice communities.
+(a) A list of projects funded by the Natural and Working Lands Fund during the previous 24 months and the amount expended for each project.
 
-(2) Before finalizing the report under subsection
+(b) A summary of state, federal and private sources of funding for natural climate solutions projects funded by the Natural and Working Lands Fund established under ORS 468A.187.
 
-(1) of this section, the commission shall solicit public comment on the report and include a summary of comments received in the final version of the report submitted to the Legislative Assembly and Governor.
+(c) An assessment of projects described in paragraphs (a) and (b) of this subsection in light of the baseline and metrics adopted under ORS 468A.193.
 
-(3) The State Department of Energy shall provide staff support to the commission for the purpose of preparing the report under this section. The department may contract with a third party to provide staff support services described in this subsection. [2023 c.442 §57] Note: See note under 468A.183. 
+(d) A list of projects, grants or other activities that are planned for the upcoming calendar year.
+
+(e) A list of projects deployed in environmental justice communities.
+
+(2) Before finalizing the report under subsection (1) of this section, the commission shall solicit public comment on the report and include a summary of comments received in the final version of the report submitted to the Legislative Assembly and Governor.
+
+(3) The State Department of Energy shall provide staff support to the commission for the purpose of preparing the report under this section. The department may contract with a third party to provide staff support services described in this subsection. [2023 c.442 §57]
+
+Note: See note under 468A.183.
 
 ## Provenance & change history
 

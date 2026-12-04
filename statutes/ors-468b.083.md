@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,19 @@ ORS 468B.083 — When motor vehicle parts may be placed in waters of state; rule
 
 ## Full text
 
-468B.083 When motor vehicle parts may be placed in waters of state; rules.
+468B.083 When motor vehicle parts may be placed in waters of state; rules. (1) The Environmental Quality Commission shall adopt rules as to the beneficial use of chassis, bodies, shells, and tires of motor vehicles in the waters of the state, including the means and methods of placing them in the waters of the state. In adopting such rules the commission shall consider, among other things:
 
-(1) The Environmental Quality Commission shall adopt rules as to the beneficial use of chassis, bodies, shells, and tires of motor vehicles in the waters of the state, including the means and methods of placing them in the waters of the state. In adopting such rules the commission shall consider, among other things: (a) The possibility of pollution; (b) The aesthetics of such use; (c) The utility of such use in reclamation projects; (d) The degradation of the waters, stream beds or banks; and (e) The nature of the waters such as tidewater, slough or running stream.
+(a) The possibility of pollution;
 
-(2) In the manner described in ORS 468.065, the commission may issue a permit to an applicant to place chassis, bodies, shells or tires of motor vehicles in the waters of this state subject to the rules adopted under this section. [Formerly 468B.065] 
+(b) The aesthetics of such use;
+
+(c) The utility of such use in reclamation projects;
+
+(d) The degradation of the waters, stream beds or banks; and
+
+(e) The nature of the waters such as tidewater, slough or running stream.
+
+(2) In the manner described in ORS 468.065, the commission may issue a permit to an applicant to place chassis, bodies, shells or tires of motor vehicles in the waters of this state subject to the rules adopted under this section. [Formerly 468B.065]
 
 ## Provenance & change history
 

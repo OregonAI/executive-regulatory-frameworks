@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 41.945 — Application of ORS 41.930 and ORCP 55 H. Chapter 41 (Evidence Gen
 
 ## Full text
 
-41.945 Application of ORS 41.930 and ORCP 55 H. ORS 41.930 and ORCP 55 H apply in any proceedings in which testimony may be compelled. [1973 c.263 §8; 1979 c.284 §78] Note: ORCP 55 was repealed and replaced by the Council on Court Procedures Amendments promulgated on December 8, 2018, and effective January 1, 2020. The text of 41.945 was not amended by enactment of the Legislative Assembly to reflect the repeal. Editorial adjustment of 41.945 for the repeal of ORCP 55 has not been made. See the ORCP 55 Cross-Reference Chart available from the Council on Court Procedures. 
+41.945 Application of ORS 41.930 and ORCP 55 H. ORS 41.930 and ORCP 55 H apply in any proceedings in which testimony may be compelled. [1973 c.263 §8; 1979 c.284 §78]
+
+Note: ORCP 55 was repealed and replaced by the Council on Court Procedures Amendments promulgated on December 8, 2018, and effective January 1, 2020. The text of 41.945 was not amended by enactment of the Legislative Assembly to reflect the repeal. Editorial adjustment of 41.945 for the repeal of ORCP 55 has not been made. See the ORCP 55 Cross-Reference Chart available from the Council on Court Procedures.
 
 ## Provenance & change history
 

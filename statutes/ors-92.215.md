@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 92.215 — Review authorized; manner. Chapter 92 (Subdivisions and Partition
 
 ## Full text
 
-92.215 Review authorized; manner.
+92.215 Review authorized; manner. (1) Each agency or body authorized to approve subdivision plats under ORS 92.040 may:
 
-(1) Each agency or body authorized to approve subdivision plats under ORS 92.040 may: (a) Review each subdivision approved on or after October 5, 1973, after the expiration of 10 years after the date of such approval. (b) Review each subdivision plat approved more than 10 years prior to October 5, 1973.
+(a) Review each subdivision approved on or after October 5, 1973, after the expiration of 10 years after the date of such approval.
 
-(2) Each review conducted pursuant to subsection
+(b) Review each subdivision plat approved more than 10 years prior to October 5, 1973.
 
-(1) of this section shall be conducted in the manner and subject to the conditions prescribed in ORS 92.225. [1973 c.569 §2] 
+(2) Each review conducted pursuant to subsection (1) of this section shall be conducted in the manner and subject to the conditions prescribed in ORS 92.225. [1973 c.569 §2]
 
 ## Provenance & change history
 

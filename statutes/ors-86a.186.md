@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,15 +50,15 @@ ORS 86A.186 — Mortgage loan originator criminal records checks; rules. Chapter
 
 ## Full text
 
-86A.186 Mortgage loan originator criminal records checks; rules.
+86A.186 Mortgage loan originator criminal records checks; rules. (1) A person that employs or intends to employ an individual as a mortgage loan originator shall conduct a state criminal records check of the individual.
 
-(1) A person that employs or intends to employ an individual as a mortgage loan originator shall conduct a state criminal records check of the individual.
+(2) A person that employs or intends to employ an individual as a mortgage loan originator shall report to the Director of the Department of Consumer and Business Services the results of each state criminal records check conducted under subsection (1) of this section.
 
-(2) A person that employs or intends to employ an individual as a mortgage loan originator shall report to the Director of the Department of Consumer and Business Services the results of each state criminal records check conducted under subsection
+(3) The director shall adopt rules to:
 
-(1) of this section.
+(a) Implement and administer state criminal records checks required under this section; and
 
-(3) The director shall adopt rules to: (a) Implement and administer state criminal records checks required under this section; and (b) Specify crimes and categories of crimes for which a conviction will prevent a person from acting as a mortgage loan originator under ORS 86A.183. [Formerly 59.972] 
+(b) Specify crimes and categories of crimes for which a conviction will prevent a person from acting as a mortgage loan originator under ORS 86A.183. [Formerly 59.972]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 88.020 — Joinder of foreclosure suit involving real property with suit to 
 
 ## Full text
 
-88.020 Joinder of foreclosure suit involving real property with suit to quiet title. Any cause of suit involving real property provided for in ORS 88.010 may be joined with any cause of suit provided for in ORS 105.605 in the same complaint or cross-complaint, if both causes of suit involve the same real property or some part thereof and are separately stated. Any person may be joined as a party who is a proper party to either cause of suit. The court, in event of such joinder, may render a judgment that will, among other things, determine the paramount title to the real property involved or any part thereof. [Amended by 2003 c.576 §346] 
+88.020 Joinder of foreclosure suit involving real property with suit to quiet title. Any cause of suit involving real property provided for in ORS 88.010 may be joined with any cause of suit provided for in ORS 105.605 in the same complaint or cross-complaint, if both causes of suit involve the same real property or some part thereof and are separately stated. Any person may be joined as a party who is a proper party to either cause of suit. The court, in event of such joinder, may render a judgment that will, among other things, determine the paramount title to the real property involved or any part thereof. [Amended by 2003 c.576 §346]
 
 ## Provenance & change history
 

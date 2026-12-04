@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,19 @@ ORS 74.2020 — Responsibility for collection; when action timely. Chapter 74 (B
 
 ## Full text
 
-74.2020 Responsibility for collection; when action timely.
+74.2020 Responsibility for collection; when action timely. (1) A collecting bank must exercise ordinary care in:
 
-(1) A collecting bank must exercise ordinary care in: (a) Presenting an item or sending it for presentment; (b) Sending notice of dishonor or nonpayment or returning an item other than a documentary draft to the bank’s transferor after learning that the item has not been paid or accepted, as the case may be; (c) Settling for an item when the bank receives final settlement; and (d) Notifying its transferor of any loss or delay in transit within a reasonable time after discovery thereof.
+(a) Presenting an item or sending it for presentment;
 
-(2) A collecting bank exercises ordinary care under subsection
+(b) Sending notice of dishonor or nonpayment or returning an item other than a documentary draft to the bank’s transferor after learning that the item has not been paid or accepted, as the case may be;
 
-(1) of this section by taking proper action before its midnight deadline following receipt of an item, notice or settlement. Taking proper action within a reasonably longer time may constitute the exercise of ordinary care, but the bank has the burden of establishing timeliness.
+(c) Settling for an item when the bank receives final settlement; and
 
-(3) Subject to subsection (1)(a) of this section, a bank is not liable for the insolvency, neglect, misconduct, mistake or default of another bank or person or for loss or destruction of an item in the possession of others or in transit. [1961 c.726 §74.2020; 1993 c.545 §85] 
+(d) Notifying its transferor of any loss or delay in transit within a reasonable time after discovery thereof.
+
+(2) A collecting bank exercises ordinary care under subsection (1) of this section by taking proper action before its midnight deadline following receipt of an item, notice or settlement. Taking proper action within a reasonably longer time may constitute the exercise of ordinary care, but the bank has the burden of establishing timeliness.
+
+(3) Subject to subsection (1)(a) of this section, a bank is not liable for the insolvency, neglect, misconduct, mistake or default of another bank or person or for loss or destruction of an item in the possession of others or in transit. [1961 c.726 §74.2020; 1993 c.545 §85]
 
 ## Provenance & change history
 

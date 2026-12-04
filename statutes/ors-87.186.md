@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 87.186 — Location of foreclosure sale. Chapter 87 (Statutory Liens), 2025 
 
 ## Full text
 
-87.186 Location of foreclosure sale. Foreclosure of liens created by ORS 87.152 to 87.162 by public sale shall occur in the county in which the lien claimant obtained possession of the chattel subject to the lien from the lien debtor. [1975 c.648 §11] 
+87.186 Location of foreclosure sale. Foreclosure of liens created by ORS 87.152 to 87.162 by public sale shall occur in the county in which the lien claimant obtained possession of the chattel subject to the lien from the lien debtor. [1975 c.648 §11]
 
 ## Provenance & change history
 

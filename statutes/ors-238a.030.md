@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,11 @@ ORS 238A.030 — Information technology system. Chapter 238A (Chapter 238A), 202
 
 ## Full text
 
-238A.030 Information technology system. Subject to such direction and oversight as may be provided by the Legislative Assembly, the Public Employees Retirement Board shall take all steps necessary to develop and implement a dedicated information technology system to manage the Oregon Public Service Retirement Plan established by ORS chapter 238A. The board shall ensure that the essential record keeping components of the information technology system are in operation as soon as practicable. The board shall ensure that the information technology system is designed to support the current and future business and technology needs of the Public Employees Retirement System arising out of the implementation of ORS chapter 238A. [2003 c.733 §83] Note: 238A.030 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 238A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. ADMINISTRATION 
+238A.030 Information technology system. Subject to such direction and oversight as may be provided by the Legislative Assembly, the Public Employees Retirement Board shall take all steps necessary to develop and implement a dedicated information technology system to manage the Oregon Public Service Retirement Plan established by ORS chapter 238A. The board shall ensure that the essential record keeping components of the information technology system are in operation as soon as practicable. The board shall ensure that the information technology system is designed to support the current and future business and technology needs of the Public Employees Retirement System arising out of the implementation of ORS chapter 238A. [2003 c.733 §83]
+
+Note: 238A.030 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 238A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
+
+ADMINISTRATION
 
 ## Provenance & change history
 

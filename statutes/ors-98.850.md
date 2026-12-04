@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,19 @@ ORS 98.850 — Legislative findings and declaration. Chapter 98 (Lost, Unclaimed
 
 ## Full text
 
-98.850 Legislative findings and declaration.
+98.850 Legislative findings and declaration. (1) The Legislative Assembly finds that:
 
-(1) The Legislative Assembly finds that: (a) 49 U.S.C. 14501(c)(1) limits the authority of the state and political subdivisions of the state to enact or enforce laws or ordinances related to price, route or service of motor carriers with respect to the transportation of property. (b) 49 U.S.C. 14501(c)(2)(A) exempts, from the limits described in paragraph (a) of this subsection, safety regulations with respect to motor vehicles. (c) 49 U.S.C. 14501(c)(2)(C) exempts, from the limits described in paragraph (a) of this subsection, laws or ordinances relating to the price of for-hire motor vehicle transportation by a tow truck if the transportation is performed without the prior consent or authorization of the owner or operator of the motor vehicle.
+(a) 49 U.S.C. 14501(c)(1) limits the authority of the state and political subdivisions of the state to enact or enforce laws or ordinances related to price, route or service of motor carriers with respect to the transportation of property.
 
-(2) The Legislative Assembly declares that: (a) Statutes that assist members of the public in avoiding involuntary loss of use of motor vehicles and in expediting recovery of motor vehicles and the personal property in the motor vehicles promote the safety and welfare of members of the public. (b) ORS 98.810 to 98.818 do not preempt any authority that a local government, as defined in ORS 174.116, may have to regulate the price of for-hire motor vehicle transportation by a tow vehicle if the transportation is performed without the prior consent or authorization of the owner or operator of the motor vehicle. [2007 c.538 §1] 
+(b) 49 U.S.C. 14501(c)(2)(A) exempts, from the limits described in paragraph (a) of this subsection, safety regulations with respect to motor vehicles.
+
+(c) 49 U.S.C. 14501(c)(2)(C) exempts, from the limits described in paragraph (a) of this subsection, laws or ordinances relating to the price of for-hire motor vehicle transportation by a tow truck if the transportation is performed without the prior consent or authorization of the owner or operator of the motor vehicle.
+
+(2) The Legislative Assembly declares that:
+
+(a) Statutes that assist members of the public in avoiding involuntary loss of use of motor vehicles and in expediting recovery of motor vehicles and the personal property in the motor vehicles promote the safety and welfare of members of the public.
+
+(b) ORS 98.810 to 98.818 do not preempt any authority that a local government, as defined in ORS 174.116, may have to regulate the price of for-hire motor vehicle transportation by a tow vehicle if the transportation is performed without the prior consent or authorization of the owner or operator of the motor vehicle. [2007 c.538 §1]
 
 ## Provenance & change history
 

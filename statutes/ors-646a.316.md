@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,13 +50,21 @@ ORS 646A.316 — Warranty claims; payment; time for completion. Chapter 646A (Ch
 
 646A.316 Warranty claims; payment; time for completion. Unless otherwise agreed:
 
-(1) On a warranty claim, a supplier shall provide reasonable compensation for the retailer’s costs, including but not limited to: (a) Diagnostic services; (b) Repair services; (c) Repair parts; and (d) Labor.
+(1) On a warranty claim, a supplier shall provide reasonable compensation for the retailer’s costs, including but not limited to:
+
+(a) Diagnostic services;
+
+(b) Repair services;
+
+(c) Repair parts; and
+
+(d) Labor.
 
 (2) For labor on warranty service, a supplier may not pay a retailer an hourly rate that is less than the rate that the retailer charges for nonwarranty service.
 
 (3) For repair parts on warranty service, a supplier may not pay a retailer less than the amount that the retailer paid for the parts plus a reasonable allowance for the shipping and handling of the parts.
 
-(4) A supplier must allow a reasonable time for a retailer to complete warranty service. [Formerly 646.453; 2009 c.11 §82] 
+(4) A supplier must allow a reasonable time for a retailer to complete warranty service. [Formerly 646.453; 2009 c.11 §82]
 
 ## Provenance & change history
 

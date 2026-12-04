@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419C.629 — Distribution of report by court. Chapter 419C (Chapter 419C), 2
 
 ## Full text
 
-419C.629 Distribution of report by court. Except when an adjudicated youth has been surrendered for adoption or the parents’ rights have been terminated, the court shall send a copy of a report required by ORS 419C.620 to the parents of the adjudicated youth and shall notify the parents either that a hearing will be held or that the parents may request a hearing at which time they may ask for modifications in the custody, placement and supervision of the adjudicated youth. If the court finds that informing the parents of the identity and location of the foster parents of the adjudicated youth or providing other information in the adjudicated youth’s reformation plan or case plan is not in the best interest of the adjudicated youth, the court may order the information deleted from the report before sending the report to the parents. [1993 c.33 §266; 1999 c.92 §6; 2005 c.159 §8; 2021 c.489 §108] 
+419C.629 Distribution of report by court. Except when an adjudicated youth has been surrendered for adoption or the parents’ rights have been terminated, the court shall send a copy of a report required by ORS 419C.620 to the parents of the adjudicated youth and shall notify the parents either that a hearing will be held or that the parents may request a hearing at which time they may ask for modifications in the custody, placement and supervision of the adjudicated youth. If the court finds that informing the parents of the identity and location of the foster parents of the adjudicated youth or providing other information in the adjudicated youth’s reformation plan or case plan is not in the best interest of the adjudicated youth, the court may order the information deleted from the report before sending the report to the parents. [1993 c.33 §266; 1999 c.92 §6; 2005 c.159 §8; 2021 c.489 §108]
 
 ## Provenance & change history
 

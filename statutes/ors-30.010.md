@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 30.010 — Who may maintain action for injury or death of child. Chapter 30 
 
 ## Full text
 
-30.010 Who may maintain action for injury or death of child.
+30.010 Who may maintain action for injury or death of child. (1) A parent having custody of a child of the parent may maintain an action for the injury of the child.
 
-(1) A parent having custody of a child of the parent may maintain an action for the injury of the child.
-
-(2) A parent may recover damages for the death of a child of the parent only under ORS 30.020. [Amended by 1961 c.344 §102; 1973 c.718 §1; 2003 c.14 §16] 
+(2) A parent may recover damages for the death of a child of the parent only under ORS 30.020. [Amended by 1961 c.344 §102; 1973 c.718 §1; 2003 c.14 §16]
 
 ## Provenance & change history
 

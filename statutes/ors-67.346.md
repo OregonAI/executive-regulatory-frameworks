@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 67.346 — Articles and plan of conversion. Chapter 67 (Partnerships; Limite
 
 ## Full text
 
-67.346 Articles and plan of conversion.
+67.346 Articles and plan of conversion. (1) After the owners approve a conversion, the converting business entity shall:
 
-(1) After the owners approve a conversion, the converting business entity shall: (a) File articles of conversion that state the name and type of business entity that existed before conversion, the name and type of business entity that will exist after conversion and the names and addresses of at least two partners; and (b) File a plan of conversion or, in lieu of a plan of conversion, a written declaration that: (A) Identifies an address for an office of the converted entity where the plan of conversion is on file; and (B) States that the converted entity will provide any owner with a copy of the plan of conversion upon request and at no cost.
+(a) File articles of conversion that state the name and type of business entity that existed before conversion, the name and type of business entity that will exist after conversion and the names and addresses of at least two partners; and
 
-(2) The conversion takes effect at the later of the date and time determined in accordance with ORS 67.017 or the date and time determined under the statutes that govern the business entity that is not a partnership. [1999 c.362 §44; 2001 c.315 §10; 2015 c.28 §8] 
+(b) File a plan of conversion or, in lieu of a plan of conversion, a written declaration that:
+
+(A) Identifies an address for an office of the converted entity where the plan of conversion is on file; and
+
+(B) States that the converted entity will provide any owner with a copy of the plan of conversion upon request and at no cost.
+
+(2) The conversion takes effect at the later of the date and time determined in accordance with ORS 67.017 or the date and time determined under the statutes that govern the business entity that is not a partnership. [1999 c.362 §44; 2001 c.315 §10; 2015 c.28 §8]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 62.774 — Qualifications of members; membership shares; rights of members. 
 
 ## Full text
 
-62.774 Qualifications of members; membership shares; rights of members.
-
-(1) The articles of incorporation or the bylaws shall establish qualifications and the method of acceptance and termination of members. No person may be accepted as a member unless employed by the employee cooperative on a full-time or part-time basis.
+62.774 Qualifications of members; membership shares; rights of members. (1) The articles of incorporation or the bylaws shall establish qualifications and the method of acceptance and termination of members. No person may be accepted as a member unless employed by the employee cooperative on a full-time or part-time basis.
 
 (2) An employee cooperative shall issue a class of voting shares designated as membership shares. Each member shall own only one such membership share and only members may own such shares.
 
 (3) Membership shares shall be issued for a fee as shall be determined from time to time by the directors. The redemption price of membership shares is determined by reference to internal capital accounts as described in ORS 62.783.
 
-(4) Members of an employee cooperative shall have all the rights and responsibilities of shareholders of a corporation organized under this chapter, except as otherwise provided in ORS 62.765 to 62.792. [1987 c.677 §16; 1989 c.171 §8] 
+(4) Members of an employee cooperative shall have all the rights and responsibilities of shareholders of a corporation organized under this chapter, except as otherwise provided in ORS 62.765 to 62.792. [1987 c.677 §16; 1989 c.171 §8]
 
 ## Provenance & change history
 

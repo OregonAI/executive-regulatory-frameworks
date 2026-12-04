@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 72A.3060 — Priority of certain liens arising by operation of law. Chapter 
 
 ## Full text
 
-72A.3060 Priority of certain liens arising by operation of law. If a person in the ordinary course of the person’s business furnishes services or materials with respect to goods subject to a lease contract, a lien upon those goods in the possession of that person given by statute or rule of law for those materials or services takes priority over any interest of the lessor or lessee under the lease contract or this chapter unless the lien is created by statute and the statute provides otherwise or unless the lien is created by rule of law and the rule of law provides otherwise. [1989 c.676 §36] 
+72A.3060 Priority of certain liens arising by operation of law. If a person in the ordinary course of the person’s business furnishes services or materials with respect to goods subject to a lease contract, a lien upon those goods in the possession of that person given by statute or rule of law for those materials or services takes priority over any interest of the lessor or lessee under the lease contract or this chapter unless the lien is created by statute and the statute provides otherwise or unless the lien is created by rule of law and the rule of law provides otherwise. [1989 c.676 §36]
 
 ## Provenance & change history
 

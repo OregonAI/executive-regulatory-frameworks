@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 285A.116 — Regions for job development; economic innovation coordination. 
 
 ## Full text
 
-285A.116 Regions for job development; economic innovation coordination.
+285A.116 Regions for job development; economic innovation coordination. (1) The Oregon Business Development Department shall establish regions for the purpose of job development. When establishing the regions, the department shall consider the optimal size for each region that will most effectively facilitate economic development activities in the region. Regions established by the department do not have to be of the same size or population.
 
-(1) The Oregon Business Development Department shall establish regions for the purpose of job development. When establishing the regions, the department shall consider the optimal size for each region that will most effectively facilitate economic development activities in the region. Regions established by the department do not have to be of the same size or population.
+(2) The Director of the Oregon Business Development Department shall provide for economic innovation coordination in the central office, which shall assist the field representatives in establishing contacts between local businesses and universities and community colleges in Oregon to promote the use of the research capacities of these institutions for development of new products. [2003 c.773 §60; 2005 c.748 §26; 2009 c.830 §18]
 
-(2) The Director of the Oregon Business Development Department shall provide for economic innovation coordination in the central office, which shall assist the field representatives in establishing contacts between local businesses and universities and community colleges in Oregon to promote the use of the research capacities of these institutions for development of new products. [2003 c.773 §60; 2005 c.748 §26; 2009 c.830 §18] Note: 285A.116 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 285A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+Note: 285A.116 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 285A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

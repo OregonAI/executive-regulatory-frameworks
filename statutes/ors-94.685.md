@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 94.685 — Specification of insurance for individual lots. Chapter 94 (Real 
 
 ## Full text
 
-94.685 Specification of insurance for individual lots.
+94.685 Specification of insurance for individual lots. (1) Unless provided in the declaration, the bylaws shall specify:
 
-(1) Unless provided in the declaration, the bylaws shall specify: (a) The insurance an owner must obtain, if any; (b) The insurance, if any, an individual owner is precluded from obtaining; (c) The responsibility for payment of the amount of the deductible in an association insurance policy; and (d) Whether or not the insurance coverage obtained and maintained by the board of directors may be brought into contribution with insurance bought by owners or their mortgagees.
+(a) The insurance an owner must obtain, if any;
 
-(2) The declaration or bylaws may provide that the responsibility for payment of the amount of the deductible may be prescribed by resolution adopted by the board of directors. [1981 c.782 §54; 1999 c.677 §23; 2007 c.409 §16] 
+(b) The insurance, if any, an individual owner is precluded from obtaining;
+
+(c) The responsibility for payment of the amount of the deductible in an association insurance policy; and
+
+(d) Whether or not the insurance coverage obtained and maintained by the board of directors may be brought into contribution with insurance bought by owners or their mortgagees.
+
+(2) The declaration or bylaws may provide that the responsibility for payment of the amount of the deductible may be prescribed by resolution adopted by the board of directors. [1981 c.782 §54; 1999 c.677 §23; 2007 c.409 §16]
 
 ## Provenance & change history
 

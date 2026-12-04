@@ -23,7 +23,7 @@ enacted: 2012
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 279A.130 — Preference for exceeding Buy America requirements for transit p
 
 ## Full text
 
-279A.130 Preference for exceeding Buy America requirements for transit projects; rules.
+279A.130 Preference for exceeding Buy America requirements for transit projects; rules. (1) Notwithstanding provisions of law that require a contracting agency to award a contract to the lowest responsible bidder or best proposer or provider of a quotation, a contracting agency that receives and uses funds from the federal government or an agency of the federal government for a transit project may give preference to a bidder or proposer that exceeds federal Buy America requirements that apply to federally funded transit projects, as permitted under 49 C.F.R. 661.21 as that regulation existed on March 16, 2012.
 
-(1) Notwithstanding provisions of law that require a contracting agency to award a contract to the lowest responsible bidder or best proposer or provider of a quotation, a contracting agency that receives and uses funds from the federal government or an agency of the federal government for a transit project may give preference to a bidder or proposer that exceeds federal Buy America requirements that apply to federally funded transit projects, as permitted under 49 C.F.R. 661.21 as that regulation existed on March 16, 2012.
-
-(2) The Department of Transportation, the Oregon Department of Administrative Services and the Attorney General may adopt rules under ORS 279A.065 and establish policies and procedures to implement subsection
-
-(1) of this section. [2012 c.58 §2]
+(2) The Department of Transportation, the Oregon Department of Administrative Services and the Attorney General may adopt rules under ORS 279A.065 and establish policies and procedures to implement subsection (1) of this section. [2012 c.58 §2]
 
 ## Provenance & change history
 

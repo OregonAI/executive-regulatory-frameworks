@@ -23,7 +23,7 @@ enacted: 2020
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,29 +48,25 @@ ORS 181A.667 — Review, provision and retention of personnel records; immunity 
 
 ## Full text
 
-181A.667 Review, provision and retention of personnel records; immunity from liability.
+181A.667 Review, provision and retention of personnel records; immunity from liability. (1) As used in this section:
 
-(1) As used in this section: (a) “Law enforcement agency” has the meaning given that term in ORS 181A.775. (b) “Personnel records” means the entire personnel file of a police officer or reserve officer, including but not limited to records of complaints and disciplinary action against the officer.
+(a) “Law enforcement agency” has the meaning given that term in ORS 181A.775.
+
+(b) “Personnel records” means the entire personnel file of a police officer or reserve officer, including but not limited to records of complaints and disciplinary action against the officer.
 
 (2) Before extending an offer of employment to an applicant for a police officer or reserve officer position, a law enforcement agency shall request and review the applicant’s personnel records from all law enforcement agencies in any jurisdiction at which the applicant was formerly employed.
 
-(3) A law enforcement agency shall provide the personnel records of a police officer or reserve officer who was employed by the law enforcement agency at any time to another law enforcement agency that requests the records for review under subsection
+(3) A law enforcement agency shall provide the personnel records of a police officer or reserve officer who was employed by the law enforcement agency at any time to another law enforcement agency that requests the records for review under subsection (2) of this section.
 
-(2) of this section.
+(4) A law enforcement agency shall retain the personnel records of a police officer or reserve officer employed by the agency for at least 10 years after the officer leaves employment with the agency.
 
-(4) A law enforcement agency shall retain the personnel records of a police officer or reserve officer employed by the agency for at least 10 years after the officer leaves employment with the agency. (5)(a) A law enforcement agency that complies with subsection
+(5)(a) A law enforcement agency that complies with subsection (2) of this section is immune from civil liability for any harm arising from relying on personnel records received under subsection (2) of this section.
 
-(2) of this section is immune from civil liability for any harm arising from relying on personnel records received under subsection
+(b) A law enforcement agency that complies with subsection (3) of this section is immune from civil liability for any harm arising from providing personnel records under subsection (3) of this section.
 
-(2) of this section. (b) A law enforcement agency that complies with subsection
+(c) This subsection does not limit the liability of a law enforcement agency that fails to request, provide or retain records as required by subsections (2) to (4) of this section.
 
-(3) of this section is immune from civil liability for any harm arising from providing personnel records under subsection
-
-(3) of this section. (c) This subsection does not limit the liability of a law enforcement agency that fails to request, provide or retain records as required by subsections
-
-(2) to
-
-(4) of this section. (d) This subsection does not limit the liability of a law enforcement agency for negligent hiring. [2020 s.s.1 c.7 §4] 
+(d) This subsection does not limit the liability of a law enforcement agency for negligent hiring. [2020 s.s.1 c.7 §4]
 
 ## Provenance & change history
 

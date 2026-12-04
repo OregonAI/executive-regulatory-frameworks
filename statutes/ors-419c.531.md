@@ -23,7 +23,7 @@ enacted: 2010
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,21 @@ ORS 419C.531 — Notice to victim; opportunity to be heard; request for reconsid
 
 ## Full text
 
-419C.531 Notice to victim; opportunity to be heard; request for reconsideration.
+419C.531 Notice to victim; opportunity to be heard; request for reconsideration. (1) If the juvenile court or the Psychiatric Security Review Board determines that a victim desires notification as described in ORS 419C.529, the board shall make a reasonable effort to notify the victim of board hearings and orders, conditional release, discharge or escape. Nothing in this subsection authorizes the board to disseminate information that is otherwise privileged by law.
 
-(1) If the juvenile court or the Psychiatric Security Review Board determines that a victim desires notification as described in ORS 419C.529, the board shall make a reasonable effort to notify the victim of board hearings and orders, conditional release, discharge or escape. Nothing in this subsection authorizes the board to disseminate information that is otherwise privileged by law.
+(2) When the board conducts a hearing involving a young person found responsible except for insanity for an act for which there is a victim, the board shall afford the victim an opportunity to be heard, either orally or in writing, at the hearing.
 
-(2) When the board conducts a hearing involving a young person found responsible except for insanity for an act for which there is a victim, the board shall afford the victim an opportunity to be heard, either orally or in writing, at the hearing. (3)(a) If the board fails to make a reasonable effort to notify the victim of a board hearing under subsection
+(3)(a) If the board fails to make a reasonable effort to notify the victim of a board hearing under subsection (1) of this section or fails to afford the victim an opportunity to be heard under subsection (2) of this section, the victim may request that the board reconsider the order of the board.
 
-(1) of this section or fails to afford the victim an opportunity to be heard under subsection
+(b) If the board determines that the board failed to make a reasonable effort to notify the victim or failed to afford the victim an opportunity to be heard, except as provided in paragraph (c) of this subsection, the board shall grant the request for reconsideration. Upon reconsideration, the board shall consider the statement of the victim and may consider any other information that was not available to the board at the previous hearing.
 
-(2) of this section, the victim may request that the board reconsider the order of the board. (b) If the board determines that the board failed to make a reasonable effort to notify the victim or failed to afford the victim an opportunity to be heard, except as provided in paragraph (c) of this subsection, the board shall grant the request for reconsideration. Upon reconsideration, the board shall consider the statement of the victim and may consider any other information that was not available to the board at the previous hearing. (c) The board may not grant a request for reconsideration that is made: (A) After the young person has been discharged from the jurisdiction of the Psychiatric Security Review Board; (B) After the board has held a subsequent hearing involving the young person; or (C) If the board failed to make a reasonable effort to notify the victim of a hearing, more than 30 days after the victim knew or reasonably should have known of the hearing. [2010 c.89 §8; 2025 c.56 §4] 
+(c) The board may not grant a request for reconsideration that is made:
+
+(A) After the young person has been discharged from the jurisdiction of the Psychiatric Security Review Board;
+
+(B) After the board has held a subsequent hearing involving the young person; or
+
+(C) If the board failed to make a reasonable effort to notify the victim of a hearing, more than 30 days after the victim knew or reasonably should have known of the hearing. [2010 c.89 §8; 2025 c.56 §4]
 
 ## Provenance & change history
 

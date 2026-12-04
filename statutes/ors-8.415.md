@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,11 @@ ORS 8.415 — Definitions for ORS 8.415 to 8.455. Chapter 8 (Court Officers and 
 
 (4) “Stenographic reporting” means the making and transcribing of a verbatim record of any court proceeding, deposition, hearing or other proceeding by means of a written system of either manual or machine shorthand procedures.
 
-(5) “Voicewriting reporting” means the making and transcribing of a verbatim record of any court proceeding, deposition, hearing or other proceeding by: (a) Recording the words in the proceeding using a voice silencer for subsequent transcription; or (b) Using a computerized speech-recognition transcription program. [Formerly 703.400; 1997 c.249 §3; 2003 c.14 §6; 2013 c.470 §1] 
+(5) “Voicewriting reporting” means the making and transcribing of a verbatim record of any court proceeding, deposition, hearing or other proceeding by:
+
+(a) Recording the words in the proceeding using a voice silencer for subsequent transcription; or
+
+(b) Using a computerized speech-recognition transcription program. [Formerly 703.400; 1997 c.249 §3; 2003 c.14 §6; 2013 c.470 §1]
 
 ## Provenance & change history
 

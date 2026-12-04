@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,13 +60,29 @@ ORS 285B.651 — Definitions for ORS 285B.651 to 285B.676. Chapter 285B (Chapter
 
 (5) “Rural area” means an area located in this state that is entirely outside the acknowledged Portland Metropolitan Area Regional Urban Growth Boundary and the acknowledged urban growth boundaries of all cities with populations of 30,000 or more.
 
-(6) “Rural capacity builder” means a person that assists communities in rural areas: (a) To determine local priorities for community and economic development; (b) To develop tools, processes and partnerships to address local needs; or (c) By providing grant writing services.
+(6) “Rural capacity builder” means a person that assists communities in rural areas:
+
+(a) To determine local priorities for community and economic development;
+
+(b) To develop tools, processes and partnerships to address local needs; or
+
+(c) By providing grant writing services.
 
 (7) “Rural county” means a county of this state with a population of 12,000 or less.
 
-(8) “Rural grant services” means assistance to communities in rural areas in: (a) Identifying funding opportunities to meet community and economic development needs; and (b) Applying for grants.
+(8) “Rural grant services” means assistance to communities in rural areas in:
 
-(9) “Rural jurisdictions” means: (a) Rural counties; and (b) Federally recognized Indian tribes, cities, school districts and special districts located in rural areas. [2021 c.614 §1] Note: 285B.651 to 285B.676 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 285B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(a) Identifying funding opportunities to meet community and economic development needs; and
+
+(b) Applying for grants.
+
+(9) “Rural jurisdictions” means:
+
+(a) Rural counties; and
+
+(b) Federally recognized Indian tribes, cities, school districts and special districts located in rural areas. [2021 c.614 §1]
+
+Note: 285B.651 to 285B.676 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 285B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

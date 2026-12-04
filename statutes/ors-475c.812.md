@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 475C.812 — Duty to carry card when at location other than address on file 
 
 ## Full text
 
-475C.812 Duty to carry card when at location other than address on file with Oregon Health Authority. A person to whom a registry identification card has been issued under ORS 475C.783 (5)(a), an identification card has been issued under ORS 475C.783 (5)(b), or a marijuana grow site registration card has been issued under ORS 475C.792, may not possess marijuana, usable marijuana, medical cannabinoid products, cannabinoid concentrates or cannabinoid extracts in a location other than the address on file with the Oregon Health Authority unless the person is carrying the card. [Formerly 475B.837] (Marijuana Processing Sites) 
+475C.812 Duty to carry card when at location other than address on file with Oregon Health Authority. A person to whom a registry identification card has been issued under ORS 475C.783 (5)(a), an identification card has been issued under ORS 475C.783 (5)(b), or a marijuana grow site registration card has been issued under ORS 475C.792, may not possess marijuana, usable marijuana, medical cannabinoid products, cannabinoid concentrates or cannabinoid extracts in a location other than the address on file with the Oregon Health Authority unless the person is carrying the card. [Formerly 475B.837]
+
+(Marijuana Processing Sites)
 
 ## Provenance & change history
 

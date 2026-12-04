@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 51.035 — Justice of peace as municipal judge. Chapter 51 (Justice Courts; 
 
 ## Full text
 
-51.035 Justice of peace as municipal judge. Except as provided in ORS 3.136, any city situated wholly or in largest part within the boundaries of a justice of the peace district may enter into an agreement pursuant to ORS 190.010 with the county in which the justice of the peace district is located providing that the justice court for the district shall have all judicial jurisdiction, authority, powers, functions and duties of the municipal court of the city and the judges thereof with respect to all or any violations of the charter or ordinances of the city. [1975 c.713 §1] 
+51.035 Justice of peace as municipal judge. Except as provided in ORS 3.136, any city situated wholly or in largest part within the boundaries of a justice of the peace district may enter into an agreement pursuant to ORS 190.010 with the county in which the justice of the peace district is located providing that the justice court for the district shall have all judicial jurisdiction, authority, powers, functions and duties of the municipal court of the city and the judges thereof with respect to all or any violations of the charter or ordinances of the city. [1975 c.713 §1]
 
 ## Provenance & change history
 

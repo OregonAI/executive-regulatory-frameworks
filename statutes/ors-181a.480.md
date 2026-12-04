@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 181A.480 — Training in human trafficking. Chapter 181A (State Police; Publ
 
 ## Full text
 
-181A.480 Training in human trafficking.
+181A.480 Training in human trafficking. (1) The Board on Public Safety Standards and Training shall include training on recognizing, investigating and reporting cases involving labor trafficking and sex trafficking of children and adults in the minimum training required to obtain basic certification as a police officer under ORS 181A.490.
 
-(1) The Board on Public Safety Standards and Training shall include training on recognizing, investigating and reporting cases involving labor trafficking and sex trafficking of children and adults in the minimum training required to obtain basic certification as a police officer under ORS 181A.490.
-
-(2) The board may require that all police officers and certified reserve officers are trained to recognize, investigate and report cases involving labor trafficking and sex trafficking of children and adults at any advanced training program operated or authorized by the Department of Public Safety Standards and Training. [Formerly 181.649; 2023 c.217 §9] 
+(2) The board may require that all police officers and certified reserve officers are trained to recognize, investigate and report cases involving labor trafficking and sex trafficking of children and adults at any advanced training program operated or authorized by the Department of Public Safety Standards and Training. [Formerly 181.649; 2023 c.217 §9]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 63.175 — Contributions. Chapter 63 (Limited Liability Companies), 2025 Edi
 
 ## Full text
 
-63.175 Contributions. The contributions of a member to the limited liability company may consist of cash, property, services rendered, a promissory note or other obligation to contribute cash or property or to perform services. [1993 c.173 §36] 
+63.175 Contributions. The contributions of a member to the limited liability company may consist of cash, property, services rendered, a promissory note or other obligation to contribute cash or property or to perform services. [1993 c.173 §36]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,39 +48,47 @@ ORS 79A.3240 — UCC 9-324. Priority of purchase-money security interests. Chapt
 
 ## Full text
 
-79A.3240 UCC 9-324. Priority of purchase-money security interests.
+79A.3240 UCC 9-324. Priority of purchase-money security interests. (1) Except as otherwise provided in subsection (7) of this section, a perfected purchase-money security interest in goods other than inventory or livestock has priority over a conflicting security interest in the same goods, and, except as otherwise provided in ORS 79A.3270, a perfected security interest in its identifiable proceeds also has priority, if the purchase-money security interest is perfected when the debtor receives possession of the collateral or within 20 days thereafter.
 
-(1) Except as otherwise provided in subsection
+(2) Subject to subsection (3) of this section and except as otherwise provided in subsection (7) of this section, a perfected purchase-money security interest in inventory has priority over a conflicting security interest in the same inventory, has priority over a conflicting security interest in chattel paper or an instrument constituting proceeds of the inventory and in proceeds of the chattel paper, if so provided in ORS 79A.3300, and, except as otherwise provided in ORS 79A.3270, also has priority in identifiable cash proceeds of the inventory to the extent the identifiable cash proceeds are received on or before the delivery of the inventory to a buyer, if:
 
-(7) of this section, a perfected purchase-money security interest in goods other than inventory or livestock has priority over a conflicting security interest in the same goods, and, except as otherwise provided in ORS 79A.3270, a perfected security interest in its identifiable proceeds also has priority, if the purchase-money security interest is perfected when the debtor receives possession of the collateral or within 20 days thereafter.
+(a) The purchase-money security interest is perfected when the debtor receives possession of the inventory;
 
-(2) Subject to subsection
+(b) The purchase-money secured party sends a signed notification to the holder of the conflicting security interest;
 
-(3) of this section and except as otherwise provided in subsection
+(c) The holder of the conflicting security interest receives the notification within five years before the debtor receives possession of the inventory; and
 
-(7) of this section, a perfected purchase-money security interest in inventory has priority over a conflicting security interest in the same inventory, has priority over a conflicting security interest in chattel paper or an instrument constituting proceeds of the inventory and in proceeds of the chattel paper, if so provided in ORS 79A.3300, and, except as otherwise provided in ORS 79A.3270, also has priority in identifiable cash proceeds of the inventory to the extent the identifiable cash proceeds are received on or before the delivery of the inventory to a buyer, if: (a) The purchase-money security interest is perfected when the debtor receives possession of the inventory; (b) The purchase-money secured party sends a signed notification to the holder of the conflicting security interest; (c) The holder of the conflicting security interest receives the notification within five years before the debtor receives possession of the inventory; and (d) The notification states that the person sending the notification has or expects to acquire a purchase-money security interest in inventory of the debtor and describes the inventory.
+(d) The notification states that the person sending the notification has or expects to acquire a purchase-money security interest in inventory of the debtor and describes the inventory.
 
-(3) Subsection (2)(b) to (d) of this section applies only if the holder of the conflicting security interest had filed a financing statement covering the same types of inventory: (a) If the purchase-money security interest is perfected by filing, before the date of the filing; or (b) If the purchase-money security interest is temporarily perfected without filing or possession under ORS 79A.3120 (6), before the beginning of the 20-day period thereunder.
+(3) Subsection (2)(b) to (d) of this section applies only if the holder of the conflicting security interest had filed a financing statement covering the same types of inventory:
 
-(4) Subject to subsection
+(a) If the purchase-money security interest is perfected by filing, before the date of the filing; or
 
-(5) of this section and except as otherwise provided in subsection
+(b) If the purchase-money security interest is temporarily perfected without filing or possession under ORS 79A.3120 (6), before the beginning of the 20-day period thereunder.
 
-(7) of this section, a perfected purchase-money security interest in livestock that are farm products has priority over a conflicting security interest in the same livestock, and, except as otherwise provided in ORS 79A.3270, a perfected security interest in their identifiable proceeds and identifiable products in their unmanufactured states also has priority, if: (a) The purchase-money security interest is perfected when the debtor receives possession of the livestock; (b) The purchase-money secured party sends a signed notification to the holder of the conflicting security interest; (c) The holder of the conflicting security interest receives the notification within six months before the debtor receives possession of the livestock; and (d) The notification states that the person sending the notification has or expects to acquire a purchase-money security interest in livestock of the debtor and describes the livestock.
+(4) Subject to subsection (5) of this section and except as otherwise provided in subsection (7) of this section, a perfected purchase-money security interest in livestock that are farm products has priority over a conflicting security interest in the same livestock, and, except as otherwise provided in ORS 79A.3270, a perfected security interest in their identifiable proceeds and identifiable products in their unmanufactured states also has priority, if:
 
-(5) Subsection (4)(b) to (d) of this section applies only if the holder of the conflicting security interest had filed a financing statement covering the same types of livestock: (a) If the purchase-money security interest is perfected by filing, before the date of the filing; or (b) If the purchase-money security interest is temporarily perfected without filing or possession under ORS 79A.3120 (6), before the beginning of the 20-day period thereunder.
+(a) The purchase-money security interest is perfected when the debtor receives possession of the livestock;
 
-(6) Except as otherwise provided in subsection
+(b) The purchase-money secured party sends a signed notification to the holder of the conflicting security interest;
 
-(7) of this section, a perfected purchase-money security interest in software has priority over a conflicting security interest in the same collateral, and, except as otherwise provided in ORS 79A.3270, a perfected security interest in its identifiable proceeds also has priority, to the extent that the purchase-money security interest in the goods in which the software was acquired for use has priority in the goods and proceeds of the goods under this section.
+(c) The holder of the conflicting security interest receives the notification within six months before the debtor receives possession of the livestock; and
 
-(7) If more than one security interest qualifies for priority in the same collateral under subsection (1), (2),
+(d) The notification states that the person sending the notification has or expects to acquire a purchase-money security interest in livestock of the debtor and describes the livestock.
 
-(4) or
+(5) Subsection (4)(b) to (d) of this section applies only if the holder of the conflicting security interest had filed a financing statement covering the same types of livestock:
 
-(6) of this section: (a) A security interest securing an obligation incurred as all or part of the price of the collateral has priority over a security interest securing an obligation incurred for value given to enable the debtor to acquire rights in or the use of collateral; and (b) In all other cases, ORS 79A.3220
+(a) If the purchase-money security interest is perfected by filing, before the date of the filing; or
 
-(1) applies to the qualifying security interests. [Formerly 79.0324] 
+(b) If the purchase-money security interest is temporarily perfected without filing or possession under ORS 79A.3120 (6), before the beginning of the 20-day period thereunder.
+
+(6) Except as otherwise provided in subsection (7) of this section, a perfected purchase-money security interest in software has priority over a conflicting security interest in the same collateral, and, except as otherwise provided in ORS 79A.3270, a perfected security interest in its identifiable proceeds also has priority, to the extent that the purchase-money security interest in the goods in which the software was acquired for use has priority in the goods and proceeds of the goods under this section.
+
+(7) If more than one security interest qualifies for priority in the same collateral under subsection (1), (2), (4) or (6) of this section:
+
+(a) A security interest securing an obligation incurred as all or part of the price of the collateral has priority over a security interest securing an obligation incurred for value given to enable the debtor to acquire rights in or the use of collateral; and
+
+(b) In all other cases, ORS 79A.3220 (1) applies to the qualifying security interests. [Formerly 79.0324]
 
 ## Provenance & change history
 

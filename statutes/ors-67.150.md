@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 67.150 — Partner’s rights and duties with respect to information. Chapte
 
 ## Full text
 
-67.150 Partner’s rights and duties with respect to information.
-
-(1) A partnership shall keep its books and records, if any, at its principal office from which the partnership conducts its business.
+67.150 Partner’s rights and duties with respect to information. (1) A partnership shall keep its books and records, if any, at its principal office from which the partnership conducts its business.
 
 (2) A partnership shall provide partners and their agents and attorneys access to its books and records. It shall provide former partners and their agents and attorneys access to books and records pertaining to the period during which they were partners. The right of access provides the opportunity to inspect and copy books and records during ordinary business hours. A partnership may impose a reasonable charge covering the costs of labor and material for copies of documents furnished.
 
-(3) Each partner, to the extent of the partner’s knowledge or possession of information, and the partnership shall furnish to a partner and to the legal representative of a deceased partner or partner under legal disability: (a) Without demand, any information concerning the partnership’s business and affairs reasonably required for the proper exercise of the partner’s rights and duties under the partnership agreement or under this chapter; and (b) On demand, any other information concerning the partnership’s business and affairs, except to the extent the demand or the information demanded is unreasonable or otherwise improper under the circumstances. [1997 c.775 §19] 
+(3) Each partner, to the extent of the partner’s knowledge or possession of information, and the partnership shall furnish to a partner and to the legal representative of a deceased partner or partner under legal disability:
+
+(a) Without demand, any information concerning the partnership’s business and affairs reasonably required for the proper exercise of the partner’s rights and duties under the partnership agreement or under this chapter; and
+
+(b) On demand, any other information concerning the partnership’s business and affairs, except to the extent the demand or the information demanded is unreasonable or otherwise improper under the circumstances. [1997 c.775 §19]
 
 ## Provenance & change history
 

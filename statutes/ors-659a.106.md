@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,7 @@ ORS 659A.106 — Employers to whom ORS 659A.112 to 659A.139 apply. Chapter 659A 
 
 ## Full text
 
-659A.106 Employers to whom ORS 659A.112 to 659A.139 apply. The requirements of ORS 659A.112 to 659A.139 apply only to employers who employ six or more persons. The requirements of ORS 659A.112 to 659A.139 do not apply to the Oregon National Guard. [2001 c.621 §23; 2011 c.210 §1] 
+659A.106 Employers to whom ORS 659A.112 to 659A.139 apply. The requirements of ORS 659A.112 to 659A.139 apply only to employers who employ six or more persons. The requirements of ORS 659A.112 to 659A.139 do not apply to the Oregon National Guard. [2001 c.621 §23; 2011 c.210 §1]
 
 ## Provenance & change history
 

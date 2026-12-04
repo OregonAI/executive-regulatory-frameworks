@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 197A.434 — Prohibition of restrictions on manufactured dwelling or prefabr
 
 ## Full text
 
-197A.434 Prohibition of restrictions on manufactured dwelling or prefabricated structure.
-
-(1) A jurisdiction may not prohibit placement of a manufactured dwelling, due solely to its age, in a mobile home or manufactured dwelling park in a zone with a residential density of eight to 12 units per acre.
+197A.434 Prohibition of restrictions on manufactured dwelling or prefabricated structure. (1) A jurisdiction may not prohibit placement of a manufactured dwelling, due solely to its age, in a mobile home or manufactured dwelling park in a zone with a residential density of eight to 12 units per acre.
 
 (2) A jurisdiction may not prohibit placement of a manufactured dwelling, due solely to its age, on a buildable lot or parcel located outside urban growth boundaries or on a space in a mobile home or manufactured dwelling park, if the manufactured dwelling is being relocated due to the closure of a mobile home or manufactured dwelling park or a portion of a mobile home or manufactured dwelling park.
 
 (3) A jurisdiction may not prohibit the placement of a prefabricated structure in a mobile home or manufactured dwelling park.
 
-(4) A jurisdiction may impose reasonable safety and inspection requirements for homes that were not constructed in conformance with the National Manufactured Housing Construction and Safety Standards Act of 1974 (42 U.S.C. 5403). [Formerly 197.485] 
+(4) A jurisdiction may impose reasonable safety and inspection requirements for homes that were not constructed in conformance with the National Manufactured Housing Construction and Safety Standards Act of 1974 (42 U.S.C. 5403). [Formerly 197.485]
 
 ## Provenance & change history
 

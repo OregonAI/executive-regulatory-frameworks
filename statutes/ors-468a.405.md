@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 468A.405 — Authority to limit motor vehicle operation and traffic; rules. 
 
 ## Full text
 
-468A.405 Authority to limit motor vehicle operation and traffic; rules. The Environmental Quality Commission and regional air pollution control authorities organized pursuant to ORS 448.305, 454.010 to 454.040, 454.205 to 454.255, 454.505 to 454.535, 454.605 to 454.755 and ORS chapters 468, 468A and 468B by rule may regulate, limit, control or prohibit motor vehicle operation and traffic as necessary for the control of air pollution which presents an imminent and substantial endangerment to the health of persons. [Formerly 449.747 and then 468.410] 
+468A.405 Authority to limit motor vehicle operation and traffic; rules. The Environmental Quality Commission and regional air pollution control authorities organized pursuant to ORS 448.305, 454.010 to 454.040, 454.205 to 454.255, 454.505 to 454.535, 454.605 to 454.755 and ORS chapters 468, 468A and 468B by rule may regulate, limit, control or prohibit motor vehicle operation and traffic as necessary for the control of air pollution which presents an imminent and substantial endangerment to the health of persons. [Formerly 449.747 and then 468.410]
 
 ## Provenance & change history
 

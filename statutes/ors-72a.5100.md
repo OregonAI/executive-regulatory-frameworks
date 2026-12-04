@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 72A.5100 — Installment lease contracts; rejection and default. Chapter 72A
 
 ## Full text
 
-72A.5100 Installment lease contracts; rejection and default.
+72A.5100 Installment lease contracts; rejection and default. (1) Under an installment lease contract a lessee may reject any delivery that is nonconforming if the nonconformity substantially impairs the value of that delivery and cannot be cured or the nonconformity is a defect in the required documents. However, if the nonconformity does not fall within subsection (2) of this section and the lessor or the supplier gives adequate assurance of its cure, the lessee must accept that delivery.
 
-(1) Under an installment lease contract a lessee may reject any delivery that is nonconforming if the nonconformity substantially impairs the value of that delivery and cannot be cured or the nonconformity is a defect in the required documents. However, if the nonconformity does not fall within subsection
-
-(2) of this section and the lessor or the supplier gives adequate assurance of its cure, the lessee must accept that delivery.
-
-(2) Whenever nonconformity or default with respect to one or more deliveries substantially impairs the value of the installment lease contract as a whole there is a default with respect to the whole. However, the aggrieved party reinstates the installment lease contract as a whole if the aggrieved party accepts a nonconforming delivery without seasonably notifying of cancellation or brings an action with respect only to past deliveries or demands performance as to future deliveries. [1989 c.676 §57] 
+(2) Whenever nonconformity or default with respect to one or more deliveries substantially impairs the value of the installment lease contract as a whole there is a default with respect to the whole. However, the aggrieved party reinstates the installment lease contract as a whole if the aggrieved party accepts a nonconforming delivery without seasonably notifying of cancellation or brings an action with respect only to past deliveries or demands performance as to future deliveries. [1989 c.676 §57]
 
 ## Provenance & change history
 

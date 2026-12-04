@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 86.030 — Absolute deed as a mortgage. Chapter 86 (Mortgages; Trust Deeds),
 
 ## Full text
 
-86.030 Absolute deed as a mortgage. When a deed purports to be an absolute conveyance in terms, but is made or intended to be made defeasible by a deed of defeasance or other instrument, the original conveyance shall not be thereby defeated or affected as against any person other than the maker of the defeasance, or the heirs or devisees of the maker, or persons having actual notice thereof, unless the instrument of defeasance is recorded with the recording officer of the county where the lands lie. 
+86.030 Absolute deed as a mortgage. When a deed purports to be an absolute conveyance in terms, but is made or intended to be made defeasible by a deed of defeasance or other instrument, the original conveyance shall not be thereby defeated or affected as against any person other than the maker of the defeasance, or the heirs or devisees of the maker, or persons having actual notice thereof, unless the instrument of defeasance is recorded with the recording officer of the county where the lands lie.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1965
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 51.020 — Justice of the peace districts; establishing and modifying bounda
 
 ## Full text
 
-51.020 Justice of the peace districts; establishing and modifying boundaries; maximum number of districts.
+51.020 Justice of the peace districts; establishing and modifying boundaries; maximum number of districts. (1) The county court or board of county commissioners of every county may set off and establish, or modify the boundaries of, justice of the peace districts within the county. No more than six justice of the peace districts shall be set off or established or permitted to remain in existence within any county.
 
-(1) The county court or board of county commissioners of every county may set off and establish, or modify the boundaries of, justice of the peace districts within the county. No more than six justice of the peace districts shall be set off or established or permitted to remain in existence within any county.
-
-(2) At the time that the county court or board of county commissioners of a county sets off and establishes the boundaries of a justice of the peace district, the county court or board of county commissioners may require as a qualification for the office that a person serving as justice of the peace in the district be a licensee of the Oregon State Bar. [Amended by 1965 c.568 §5; 1995 c.658 §53; 1997 c.801 §105; 1999 c.449 §1; 2011 c.420 §1; 2019 c.426 §2; 2025 c.32 §72; 2025 c.374 §1] 
+(2) At the time that the county court or board of county commissioners of a county sets off and establishes the boundaries of a justice of the peace district, the county court or board of county commissioners may require as a qualification for the office that a person serving as justice of the peace in the district be a licensee of the Oregon State Bar. [Amended by 1965 c.568 §5; 1995 c.658 §53; 1997 c.801 §105; 1999 c.449 §1; 2011 c.420 §1; 2019 c.426 §2; 2025 c.32 §72; 2025 c.374 §1]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 70.615 — Application of ORS chapter 67. Chapter 70 (Limited Partnerships),
 
 ## Full text
 
-70.615 Application of ORS chapter 67. In any case governing limited partnerships that is not provided for in this chapter, the provisions of ORS chapter 67 govern. [Formerly 70.465] 
+70.615 Application of ORS chapter 67. In any case governing limited partnerships that is not provided for in this chapter, the provisions of ORS chapter 67 govern. [Formerly 70.465]
 
 ## Provenance & change history
 

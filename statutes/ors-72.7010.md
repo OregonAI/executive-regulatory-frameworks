@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 72.7010 — Remedies for breach of collateral contracts not impaired. Chapte
 
 ## Full text
 
-72.7010 Remedies for breach of collateral contracts not impaired. Remedies for breach of any obligation or promise collateral or ancillary to a contract for sale are not impaired by the provisions of this chapter. [1961 c.726 §72.7010] 
+72.7010 Remedies for breach of collateral contracts not impaired. Remedies for breach of any obligation or promise collateral or ancillary to a contract for sale are not impaired by the provisions of this chapter. [1961 c.726 §72.7010]
 
 ## Provenance & change history
 

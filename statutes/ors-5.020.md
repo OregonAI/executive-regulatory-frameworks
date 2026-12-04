@@ -23,7 +23,7 @@ enacted: 1959
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 5.020 — Juvenile court jurisdiction in certain counties. Chapter 5 (County
 
 ## Full text
 
-5.020 Juvenile court jurisdiction in certain counties. The county court of counties from which no transfer of jurisdiction is made under ORS 3.260 or 3.265 or other provisions of law shall have all juvenile court jurisdiction, authority, powers, functions and duties. [Amended by 1959 c.432 §61; 1963 c.512 §3; 1965 c.247 §2; 1965 c.618 §10; 1967 c.268 §2; 1967 c.533 §12; 1967 c.534 §3b] 
+5.020 Juvenile court jurisdiction in certain counties. The county court of counties from which no transfer of jurisdiction is made under ORS 3.260 or 3.265 or other provisions of law shall have all juvenile court jurisdiction, authority, powers, functions and duties. [Amended by 1959 c.432 §61; 1963 c.512 §3; 1965 c.247 §2; 1965 c.618 §10; 1967 c.268 §2; 1967 c.533 §12; 1967 c.534 §3b]
 
 ## Provenance & change history
 

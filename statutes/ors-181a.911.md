@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 181A.911 — Interagency agreement. Chapter 181A (State Police; Public Safet
 
 ## Full text
 
-181A.911 Interagency agreement. The Department of Public Safety Standards and Training may enter into an interagency agreement with the Bureau of Labor and Industries to assist with the licensure, technical assistance and compliance services related to ORS 181A.900 to 181A.918. [2021 c.618 §10] 
+181A.911 Interagency agreement. The Department of Public Safety Standards and Training may enter into an interagency agreement with the Bureau of Labor and Industries to assist with the licensure, technical assistance and compliance services related to ORS 181A.900 to 181A.918. [2021 c.618 §10]
 
 ## Provenance & change history
 

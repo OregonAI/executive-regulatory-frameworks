@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,7 @@ ORS 80.1040 — UCC 12.104. Rights in controllable account, controllable electro
 
 ## Full text
 
-80.1040 UCC 12.104. Rights in controllable account, controllable electronic record and controllable payment intangible.
-
-(1) This section applies to the acquisition and purchase of rights in a controllable account or controllable payment intangible, including the rights and benefits under subsections (3), (4),
-
-(5) and
-
-(8) of this section of a purchaser and qualifying purchaser, in the same manner this section applies to a controllable electronic record.
+80.1040 UCC 12.104. Rights in controllable account, controllable electronic record and controllable payment intangible. (1) This section applies to the acquisition and purchase of rights in a controllable account or controllable payment intangible, including the rights and benefits under subsections (3), (4), (5) and (8) of this section of a purchaser and qualifying purchaser, in the same manner this section applies to a controllable electronic record.
 
 (2) To determine whether a purchaser of a controllable account or controllable payment intangible is a qualifying purchaser, the purchaser obtains control of the account or payment intangible if it obtains control of the controllable electronic record that evidences the account or payment intangible.
 
@@ -64,15 +58,11 @@ ORS 80.1040 — UCC 12.104. Rights in controllable account, controllable electro
 
 (5) A qualifying purchaser acquires its rights in the controllable electronic record free of a claim of a property right in the controllable electronic record.
 
-(6) Except as provided in subsections
-
-(1) and
-
-(5) of this section for a controllable account and a controllable payment intangible or law other than ORS 80.1010 to 80.1070, a qualifying purchaser takes a right to payment, right to performance or other interest in property evidenced by the controllable electronic record subject to a claim of a property right in the right to payment, right to performance or other interest in property.
+(6) Except as provided in subsections (1) and (5) of this section for a controllable account and a controllable payment intangible or law other than ORS 80.1010 to 80.1070, a qualifying purchaser takes a right to payment, right to performance or other interest in property evidenced by the controllable electronic record subject to a claim of a property right in the right to payment, right to performance or other interest in property.
 
 (7) An action may not be asserted against a qualifying purchaser based on both a purchase by the qualifying purchaser of a controllable electronic record and a claim of a property right in another controllable electronic record, whether the action is framed in conversion, replevin, constructive trust, equitable lien or other theory.
 
-(8) Filing of a financing statement under ORS chapter 79A is not notice of a claim of property right in a controllable electronic record. [2025 c.33 §97] 
+(8) Filing of a financing statement under ORS chapter 79A is not notice of a claim of property right in a controllable electronic record. [2025 c.33 §97]
 
 ## Provenance & change history
 

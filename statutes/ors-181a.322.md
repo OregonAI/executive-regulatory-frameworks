@@ -23,7 +23,7 @@ enacted: 2016
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 181A.322 — Short title. Chapter 181A (State Police; Public Safety Standard
 
 ## Full text
 
-181A.322 Short title. ORS 181A.323 to 181A.328 shall be known and may be cited as “Melissa’s Law.” [2016 c.89 §1] Note: 181A.322 to 181A.328 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 181A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+181A.322 Short title. ORS 181A.323 to 181A.328 shall be known and may be cited as “Melissa’s Law.” [2016 c.89 §1]
+
+Note: 181A.322 to 181A.328 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 181A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

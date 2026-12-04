@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 8.435 — Certificate of certified shorthand reporter; prohibition on use of
 
 ## Full text
 
-8.435 Certificate of certified shorthand reporter; prohibition on use of title “certified shorthand reporter” unless certified.
-
-(1) The certificate of certified shorthand reporter shall be granted to any person who meets the requirements of ORS 8.415 to 8.455 and policies of the State Court Administrator.
+8.435 Certificate of certified shorthand reporter; prohibition on use of title “certified shorthand reporter” unless certified. (1) The certificate of certified shorthand reporter shall be granted to any person who meets the requirements of ORS 8.415 to 8.455 and policies of the State Court Administrator.
 
 (2) Any person who has received from the administrator a certificate of “certified shorthand reporter” shall be styled and known as a “certified shorthand reporter” and may also use the abbreviation of “C.S.R.”
 
@@ -58,7 +56,7 @@ ORS 8.435 — Certificate of certified shorthand reporter; prohibition on use of
 
 (4) Certificates issued by the administrator may be renewed upon payment of the fee established under ORS 8.445, completion of established continuing education requirements and compliance with the code of conduct policy as established by the administrator.
 
-(5) A person may not assume or use the title or designation “certified shorthand reporter” or the abbreviation “C.S.R.” or any other title, designation, words, letters, abbreviation, sign or device tending to indicate that the person is a certified shorthand reporter unless the person has received a certificate as a certified shorthand reporter under ORS 8.415 to 8.455 and policies of the administrator that is not revoked, suspended or lapsed. [Formerly 703.406; 2013 c.155 §5; 2013 c.470 §3] 
+(5) A person may not assume or use the title or designation “certified shorthand reporter” or the abbreviation “C.S.R.” or any other title, designation, words, letters, abbreviation, sign or device tending to indicate that the person is a certified shorthand reporter unless the person has received a certificate as a certified shorthand reporter under ORS 8.415 to 8.455 and policies of the administrator that is not revoked, suspended or lapsed. [Formerly 703.406; 2013 c.155 §5; 2013 c.470 §3]
 
 ## Provenance & change history
 

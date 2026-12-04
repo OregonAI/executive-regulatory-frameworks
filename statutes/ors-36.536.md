@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 36.536 — Prohibition on use of statements, admissions or documents arising
 
 (2) In the event that any such evidence is offered in contravention of this section, the arbitration tribunal or the court shall make any order which it considers to be appropriate to deal with the matter, including, without limitation, orders restricting the introduction of evidence, or dismissing the case without prejudice.
 
-(3) Unless the document otherwise provides, no document prepared for the purpose of, or in the course of, or pursuant to, the conciliation, or any copy thereof, is admissible in evidence and disclosure of any such document shall not be compelled in any arbitration or civil action in which, pursuant to law, testimony may be compelled to be given. [1991 c.405 §45; 1993 c.244 §14] 
+(3) Unless the document otherwise provides, no document prepared for the purpose of, or in the course of, or pursuant to, the conciliation, or any copy thereof, is admissible in evidence and disclosure of any such document shall not be compelled in any arbitration or civil action in which, pursuant to law, testimony may be compelled to be given. [1991 c.405 §45; 1993 c.244 §14]
 
 ## Provenance & change history
 

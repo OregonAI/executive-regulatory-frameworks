@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 21.400 — Referee fees. Chapter 21 (State Court Fees), 2025 Edition.
 
 ## Full text
 
-21.400 Referee fees. The fees of referees shall be fixed by the court, but the parties may agree in writing upon any other rate of compensation and thereupon such rate shall be allowed. [Formerly 21.510] 
+21.400 Referee fees. The fees of referees shall be fixed by the court, but the parties may agree in writing upon any other rate of compensation and thereupon such rate shall be allowed. [Formerly 21.510]
 
 ## Provenance & change history
 

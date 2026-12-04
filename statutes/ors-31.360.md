@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 31.360 — Proof required for claim of economic damages in action arising fr
 
 ## Full text
 
-31.360 Proof required for claim of economic damages in action arising from injury caused by dog.
+31.360 Proof required for claim of economic damages in action arising from injury caused by dog. (1) For the purpose of establishing a claim for economic damages, as defined in ORS 31.705, in an action arising from an injury caused by a dog:
 
-(1) For the purpose of establishing a claim for economic damages, as defined in ORS 31.705, in an action arising from an injury caused by a dog: (a) The plaintiff need not prove that the owner of the dog could foresee that the dog would cause the injury; and (b) The owner of the dog may not assert as a defense that the owner could not foresee that the dog would cause the injury.
+(a) The plaintiff need not prove that the owner of the dog could foresee that the dog would cause the injury; and
+
+(b) The owner of the dog may not assert as a defense that the owner could not foresee that the dog would cause the injury.
 
 (2) This section does not prevent the owner of a dog that caused an injury from asserting that the dog was provoked, or from asserting any other defense that may be available to the owner.
 
-(3) This section does not affect the requirements for an award of punitive damages provided in ORS 31.730 (1). [2007 c.402 §1; 2021 c.478 §6] (Actions Based on Failure to Conduct Adequate Criminal Records Check) 
+(3) This section does not affect the requirements for an award of punitive damages provided in ORS 31.730 (1). [2007 c.402 §1; 2021 c.478 §6]
+
+(Actions Based on Failure to Conduct Adequate Criminal Records Check)
 
 ## Provenance & change history
 

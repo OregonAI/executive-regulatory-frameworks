@@ -23,7 +23,7 @@ enacted: 2008
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 646A.760 — Civil action for damages; attorney fees and costs; limitation o
 
 ## Full text
 
-646A.760 Civil action for damages; attorney fees and costs; limitation on commencement of action.
-
-(1) As used in this section, “equity seller” has the meaning given that term in ORS 646A.725.
+646A.760 Civil action for damages; attorney fees and costs; limitation on commencement of action. (1) As used in this section, “equity seller” has the meaning given that term in ORS 646A.725.
 
 (2) In addition to any action by the Attorney General under ORS 646.607 or any other cause of action, an equity seller may bring an action for damages incurred by the equity seller resulting from a violation of ORS 646A.725 to 646A.750.
 
@@ -58,7 +56,9 @@ ORS 646A.760 — Civil action for damages; attorney fees and costs; limitation o
 
 (4) The court may award an equity seller prevailing in an action under this section reasonable attorney fees, costs and expenses. If a court finds that an equity seller brought an action under this section in bad faith or solely for purposes of harassment, the court may award a prevailing defendant reasonable attorney fees.
 
-(5) An action under this section must be commenced within six years. [2008 c.19 §17] (Penalties) 
+(5) An action under this section must be commenced within six years. [2008 c.19 §17]
+
+(Penalties)
 
 ## Provenance & change history
 

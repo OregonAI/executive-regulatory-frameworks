@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 743A.084 — Unmarried women and their children. Chapter 743A (Chapter 743A)
 
 (1) The same payments for costs of maternity to unmarried women that it provides to married women, including the spouses in marriages of insured persons choosing family coverage; and
 
-(2) The same coverage for the child of an unmarried woman that the child of an insured married person choosing family coverage receives. [Formerly 743.721; 2015 c.629 §61] 
+(2) The same coverage for the child of an unmarried woman that the child of an insured married person choosing family coverage receives. [Formerly 743.721; 2015 c.629 §61]
 
 ## Provenance & change history
 

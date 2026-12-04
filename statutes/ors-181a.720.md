@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 181A.720 — Definitions for ORS 181A.725 to 181A.735. Chapter 181A (State P
 
 (3) “Department” means the Department of Public Safety Standards and Training.
 
-(4) “Director” means the Director of the Department of Public Safety Standards and Training. [Formerly 181.750] 
+(4) “Director” means the Director of the Department of Public Safety Standards and Training. [Formerly 181.750]
 
 ## Provenance & change history
 

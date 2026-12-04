@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,21 @@ ORS 60.234 — Shares held by nominees. Chapter 60 (Private Corporations), 2025 
 
 ## Full text
 
-60.234 Shares held by nominees.
+60.234 Shares held by nominees. (1) A corporation may establish a procedure by which the beneficial owner of shares that are registered in the name of a nominee is recognized by the corporation as the shareholder. The extent of this recognition may be determined in the procedure.
 
-(1) A corporation may establish a procedure by which the beneficial owner of shares that are registered in the name of a nominee is recognized by the corporation as the shareholder. The extent of this recognition may be determined in the procedure.
+(2) The procedure referred to in subsection (1) of this section may set forth:
 
-(2) The procedure referred to in subsection
+(a) The types of nominees to which it applies;
 
-(1) of this section may set forth: (a) The types of nominees to which it applies; (b) The rights or privileges that the corporation recognizes in a beneficial owner; (c) The manner in which the procedure is selected by the nominee; (d) The information that must be provided when the procedure is selected; (e) The period for which selection of the procedure is effective; and (f) Other aspects of the rights and duties created. [1987 c.52 §59] 
+(b) The rights or privileges that the corporation recognizes in a beneficial owner;
+
+(c) The manner in which the procedure is selected by the nominee;
+
+(d) The information that must be provided when the procedure is selected;
+
+(e) The period for which selection of the procedure is effective; and
+
+(f) Other aspects of the rights and duties created. [1987 c.52 §59]
 
 ## Provenance & change history
 

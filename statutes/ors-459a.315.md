@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -57,11 +57,17 @@ ORS 459A.315 — Registration by manufacturer. Chapter 459A (Chapter 459A), 2025
 
 459A.315 Registration by manufacturer. Before January 1 of each year, a manufacturer of covered electronic devices sold or offered for sale in this state shall register with the Department of Environmental Quality, for a period to cover the upcoming calendar year, on a form provided by the department. The registration shall include:
 
-(1) A list of all the brands of covered electronic devices, not including peripherals, manufactured, sold or imported by the manufacturer, including: (a) Those brands being offered for sale in this state by the manufacturer; and (b) Those brands that were offered for sale in this state by the manufacturer during the previous calendar year.
+(1) A list of all the brands of covered electronic devices, not including peripherals, manufactured, sold or imported by the manufacturer, including:
+
+(a) Those brands being offered for sale in this state by the manufacturer; and
+
+(b) Those brands that were offered for sale in this state by the manufacturer during the previous calendar year.
 
 (2) The name of the manufacturer’s designated electronics producer responsibility organization.
 
-(3) Any other information required by the department to implement ORS 459A.305 to 459A.355. [2007 c.302 §4; 2019 c.212 §2; 2023 c.259 §3] Note: See note under 459A.300. 
+(3) Any other information required by the department to implement ORS 459A.305 to 459A.355. [2007 c.302 §4; 2019 c.212 §2; 2023 c.259 §3]
+
+Note: See note under 459A.300.
 
 ## Provenance & change history
 

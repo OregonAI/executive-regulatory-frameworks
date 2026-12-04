@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 420A.300 — Policy. Chapter 420A (Chapter 420A), 2025 Edition.
 
 (2) A facilitated dialogue or responsibility letter bank program is most successful when the participants are able to communicate openly and honestly about the crime or act that, if committed by an adult, would constitute a crime and about the impact of that crime or act knowing that the participants’ communication will not be disclosed to other people or used against them later; and
 
-(3) It is the policy and purpose of ORS 420A.300 to 420A.315 that Oregon Youth Authority facilitated dialogue and responsibility letter bank program communications are confidential and should not be admissible in any administrative, judicial or arbitration proceeding, except pursuant to limited exceptions established by the Oregon Youth Authority by rule. [2021 c.474 §1; 2023 c.9 §36] 
+(3) It is the policy and purpose of ORS 420A.300 to 420A.315 that Oregon Youth Authority facilitated dialogue and responsibility letter bank program communications are confidential and should not be admissible in any administrative, judicial or arbitration proceeding, except pursuant to limited exceptions established by the Oregon Youth Authority by rule. [2021 c.474 §1; 2023 c.9 §36]
 
 ## Provenance & change history
 

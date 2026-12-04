@@ -23,7 +23,7 @@ enacted: 1963
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 98.170 — Sale. Chapter 98 (Lost, Unclaimed or Abandoned Property; Vehicle 
 
 ## Full text
 
-98.170 Sale. The constable or sheriff receiving the inventory and order provided for in ORS 98.160 shall give 10 days’ notice of the sale by posting written notices thereof in three or more places in such constable district, or in the county, and sell the property at public auction to the highest bidder in the same manner as provided by law for sales under execution from justice courts. [Amended by 1963 c.228 §2] 
+98.170 Sale. The constable or sheriff receiving the inventory and order provided for in ORS 98.160 shall give 10 days’ notice of the sale by posting written notices thereof in three or more places in such constable district, or in the county, and sell the property at public auction to the highest bidder in the same manner as provided by law for sales under execution from justice courts. [Amended by 1963 c.228 §2]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -57,7 +57,7 @@ ORS 468B.138 — Definitions for ORS 468B.138 to 468B.144. Chapter 468B (Chapter
 
 (3) “Permittee” means a municipality in possession of a National Pollutant Discharge Elimination System permit or water pollution control facility permit issued by the Department of Environmental Quality pursuant to ORS 468B.050 for a sewage treatment facility that has a dry weather design flow capacity of one million gallons per day or more.
 
-(4) “Persistent pollutant” means a substance that is toxic and either persists in the environment or accumulates in the tissues of humans, fish, wildlife or plants. [2007 c.696 §2] 
+(4) “Persistent pollutant” means a substance that is toxic and either persists in the environment or accumulates in the tissues of humans, fish, wildlife or plants. [2007 c.696 §2]
 
 ## Provenance & change history
 

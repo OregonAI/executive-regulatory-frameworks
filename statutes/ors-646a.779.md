@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,47 @@ ORS 646A.779 — Determination of amount of waiver; waivers that are required an
 
 ## Full text
 
-646A.779 Determination of amount of waiver; waivers that are required and waivers that are not required.
+646A.779 Determination of amount of waiver; waivers that are required and waivers that are not required. (1) A guaranteed asset protection waiver must determine the amount that a creditor waives under the terms of the guaranteed asset protection waiver in accordance with the following methods:
 
-(1) A guaranteed asset protection waiver must determine the amount that a creditor waives under the terms of the guaranteed asset protection waiver in accordance with the following methods: (a) If primary motor vehicle insurance or third party liability insurance covers the amount of a total loss of the motor vehicle, the creditor shall waive the difference between: (A) The primary insurer’s or the third party’s determination of the motor vehicle’s actual cash value as of the date of the total loss; and (B) The amount the borrower owes under the finance agreement. (b) If primary motor vehicle insurance or third party liability insurance does not cover a total loss of the motor vehicle, if an insurer that issued the primary motor vehicle insurance or the third party liability insurance is insolvent or if the primary motor vehicle insurance or third party liability insurance have stated values or limits that are less than the actual cash value of the insured motor vehicle, the creditor shall waive the difference between: (A) The value of the motor vehicle immediately before the loss or theft of the motor vehicle, as shown in a published and generally available regional or national guide to motor vehicle values or from the best available equivalent information, as specified in the guaranteed asset protection waiver; and (B) The amount the borrower owes under the finance agreement. (2)(a) A guaranteed asset protection waiver need not require a creditor to waive: (A) A motor vehicle insurance policy deductible; (B) Delinquent, missed or deferred payments; (C) Late fees or charges; (D) Unearned finance charges, interest or lease charges; (E) Unearned rental payments; (F) Taxes; (G) Refundable items that include, but are not limited to: (i) Charges associated with service contracts; (ii) Prepaid taxes and fees; or (iii) Credit insurance; or (H) Other similar items that the guaranteed asset protection waiver specifies. (b) A guaranteed asset protection waiver may specify limits on the amount a creditor must waive based on a loan to value ratio, a maximum term, a maximum waiver amount or other limits.
+(a) If primary motor vehicle insurance or third party liability insurance covers the amount of a total loss of the motor vehicle, the creditor shall waive the difference between:
 
-(3) A guaranteed asset protection waiver may require a creditor to waive all or a portion of a motor vehicle insurance policy deductible. [2015 c.523 §4] 
+(A) The primary insurer’s or the third party’s determination of the motor vehicle’s actual cash value as of the date of the total loss; and
+
+(B) The amount the borrower owes under the finance agreement.
+
+(b) If primary motor vehicle insurance or third party liability insurance does not cover a total loss of the motor vehicle, if an insurer that issued the primary motor vehicle insurance or the third party liability insurance is insolvent or if the primary motor vehicle insurance or third party liability insurance have stated values or limits that are less than the actual cash value of the insured motor vehicle, the creditor shall waive the difference between:
+
+(A) The value of the motor vehicle immediately before the loss or theft of the motor vehicle, as shown in a published and generally available regional or national guide to motor vehicle values or from the best available equivalent information, as specified in the guaranteed asset protection waiver; and
+
+(B) The amount the borrower owes under the finance agreement.
+
+(2)(a) A guaranteed asset protection waiver need not require a creditor to waive:
+
+(A) A motor vehicle insurance policy deductible;
+
+(B) Delinquent, missed or deferred payments;
+
+(C) Late fees or charges;
+
+(D) Unearned finance charges, interest or lease charges;
+
+(E) Unearned rental payments;
+
+(F) Taxes;
+
+(G) Refundable items that include, but are not limited to:
+
+(i) Charges associated with service contracts;
+
+(ii) Prepaid taxes and fees; or
+
+(iii) Credit insurance; or
+
+(H) Other similar items that the guaranteed asset protection waiver specifies.
+
+(b) A guaranteed asset protection waiver may specify limits on the amount a creditor must waive based on a loan to value ratio, a maximum term, a maximum waiver amount or other limits.
+
+(3) A guaranteed asset protection waiver may require a creditor to waive all or a portion of a motor vehicle insurance policy deductible. [2015 c.523 §4]
 
 ## Provenance & change history
 

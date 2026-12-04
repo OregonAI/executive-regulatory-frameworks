@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,25 @@ ORS 431A.410 — Grants for clean air programs. Chapter 431A (Chapter 431A), 202
 
 ## Full text
 
-431A.410 Grants for clean air programs.
+431A.410 Grants for clean air programs. (1) As used in this section:
 
-(1) As used in this section: (a) “Public education provider” has the meaning given that term in ORS 326.545. (b) “Smoke filtration system” means an air filtration system capable of removing particulates and other harmful components of wildfire smoke in a public building.
+(a) “Public education provider” has the meaning given that term in ORS 326.545.
 
-(2) In consultation and coordination with the Oregon Health Authority, the Department of Human Services shall establish and implement a grant program that allows local governments, public education providers, federally recognized Indian tribes in Oregon, nonprofits and faith-based organizations to: (a) Establish emergency spaces that provide cleaner air, warming or cooling. (b) Equip buildings with: (A) Smoke filtration systems so the buildings may serve as cleaner air spaces during wildfire smoke and other poor air quality events. (B) Warming or cooling facilities so the buildings may serve as temperate spaces during dangerously hot or cold conditions.
+(b) “Smoke filtration system” means an air filtration system capable of removing particulates and other harmful components of wildfire smoke in a public building.
+
+(2) In consultation and coordination with the Oregon Health Authority, the Department of Human Services shall establish and implement a grant program that allows local governments, public education providers, federally recognized Indian tribes in Oregon, nonprofits and faith-based organizations to:
+
+(a) Establish emergency spaces that provide cleaner air, warming or cooling.
+
+(b) Equip buildings with:
+
+(A) Smoke filtration systems so the buildings may serve as cleaner air spaces during wildfire smoke and other poor air quality events.
+
+(B) Warming or cooling facilities so the buildings may serve as temperate spaces during dangerously hot or cold conditions.
 
 (3) The department shall require grantees to provide access to the spaces at no charge.
 
-(4) Warming or cooling spaces or facilities receiving grants under this section shall notify the 2-1-1 system provided for in ORS 403.400 to 403.430, regarding the space’s location and capacity and shall keep the corporation updated with the space’s hours and dates of operation. [2021 c.592 §14; 2022 c.86 §§30,30a; 2023 c.611 §6] 
+(4) Warming or cooling spaces or facilities receiving grants under this section shall notify the 2-1-1 system provided for in ORS 403.400 to 403.430, regarding the space’s location and capacity and shall keep the corporation updated with the space’s hours and dates of operation. [2021 c.592 §14; 2022 c.86 §§30,30a; 2023 c.611 §6]
 
 ## Provenance & change history
 

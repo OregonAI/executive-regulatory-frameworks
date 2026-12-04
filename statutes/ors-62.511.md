@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 62.511 — Incorporators; articles of incorporation; rules. Chapter 62 (Coop
 
 ## Full text
 
-62.511 Incorporators; articles of incorporation. One or more individuals 18 years of age or older, a domestic or foreign corporation or cooperative, a partnership or an association may act as incorporators of a cooperative by delivering articles of incorporation to the Office of Secretary of State for filing. [1995 c.195 §24] 
+62.511 Incorporators; articles of incorporation. One or more individuals 18 years of age or older, a domestic or foreign corporation or cooperative, a partnership or an association may act as incorporators of a cooperative by delivering articles of incorporation to the Office of Secretary of State for filing. [1995 c.195 §24]
 
 ## Provenance & change history
 

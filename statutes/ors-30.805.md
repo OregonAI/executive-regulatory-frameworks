@@ -23,7 +23,7 @@ enacted: 1979
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,21 @@ ORS 30.805 — Liability for emergency medical assistance by government personne
 
 ## Full text
 
-30.805 Liability for emergency medical assistance by government personnel.
+30.805 Liability for emergency medical assistance by government personnel. (1) No person may maintain an action for damages for injury, death or loss that results from acts or omissions in rendering emergency medical assistance unless it is alleged and proved by the complaining party that the acts or omissions violate the standards of reasonable care under the circumstances in which the emergency medical assistance was rendered, if the action is against:
 
-(1) No person may maintain an action for damages for injury, death or loss that results from acts or omissions in rendering emergency medical assistance unless it is alleged and proved by the complaining party that the acts or omissions violate the standards of reasonable care under the circumstances in which the emergency medical assistance was rendered, if the action is against: (a) The staff person of a governmental agency or other entity if the staff person and the agency or entity are authorized within the scope of their official duties or licenses to provide emergency medical care; or (b) A governmental agency or other entity that employs, trains, supervises or sponsors the staff person.
+(a) The staff person of a governmental agency or other entity if the staff person and the agency or entity are authorized within the scope of their official duties or licenses to provide emergency medical care; or
 
-(2) As used in this section, “emergency medical care” means medical care to an injured or ill person who is in need of immediate medical care: (a) Under emergency circumstances that suggest that the giving of assistance is the only alternative to serious physical aftereffects or death; (b) In a place where emergency medical care is not regularly available; (c) In the absence of a personal refusal of such medical care by the injured or ill person or the responsible relative of such person; and (d) Which may include medical care provided through means of radio or telecommunication by a medically trained person, who practices in a hospital as defined in ORS 442.015 and licensed under ORS 441.015 to 441.119 and 441.993, and who is not at the location of the injured or ill person. [1979 c.782 §8; 1981 c.693 §27; 1985 c.747 §48] 
+(b) A governmental agency or other entity that employs, trains, supervises or sponsors the staff person.
+
+(2) As used in this section, “emergency medical care” means medical care to an injured or ill person who is in need of immediate medical care:
+
+(a) Under emergency circumstances that suggest that the giving of assistance is the only alternative to serious physical aftereffects or death;
+
+(b) In a place where emergency medical care is not regularly available;
+
+(c) In the absence of a personal refusal of such medical care by the injured or ill person or the responsible relative of such person; and
+
+(d) Which may include medical care provided through means of radio or telecommunication by a medically trained person, who practices in a hospital as defined in ORS 442.015 and licensed under ORS 441.015 to 441.119 and 441.993, and who is not at the location of the injured or ill person. [1979 c.782 §8; 1981 c.693 §27; 1985 c.747 §48]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 97.776 — Commission members; nominations. Chapter 97 (Rights and Duties Re
 
 ## Full text
 
-97.776 Commission members; nominations. The members of the Oregon Commission on Historic Cemeteries must be citizens of this state who are well informed on the restoration and maintenance of historic cemeteries. The State Parks and Recreation Director shall select members from nominations made by organizations of local historic cemeteries, organizations of nonprofit cemeteries, the State Mortuary and Cemetery Board and statewide cemetery associations. The director shall try to appoint individuals to the commission who represent or are knowledgeable concerning Native American burial places, rural cemeteries, family burial places and metropolitan cemeteries. [1999 c.731 §4; 2003 c.173 §3] Note: See note under 97.772. 
+97.776 Commission members; nominations. The members of the Oregon Commission on Historic Cemeteries must be citizens of this state who are well informed on the restoration and maintenance of historic cemeteries. The State Parks and Recreation Director shall select members from nominations made by organizations of local historic cemeteries, organizations of nonprofit cemeteries, the State Mortuary and Cemetery Board and statewide cemetery associations. The director shall try to appoint individuals to the commission who represent or are knowledgeable concerning Native American burial places, rural cemeteries, family burial places and metropolitan cemeteries. [1999 c.731 §4; 2003 c.173 §3]
+
+Note: See note under 97.772.
 
 ## Provenance & change history
 

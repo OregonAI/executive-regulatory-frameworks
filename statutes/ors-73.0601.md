@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 73.0601 — Discharge and effect of discharge. Chapter 73 (Negotiable Instru
 
 ## Full text
 
-73.0601 Discharge and effect of discharge.
+73.0601 Discharge and effect of discharge. (1) The obligation of a party to pay the instrument is discharged as stated in this chapter or by an act or agreement with the party which would discharge an obligation to pay money under a simple contract.
 
-(1) The obligation of a party to pay the instrument is discharged as stated in this chapter or by an act or agreement with the party which would discharge an obligation to pay money under a simple contract.
-
-(2) Discharge of the obligation of a party is not effective against a person acquiring rights of a holder in due course of the instrument without notice of the discharge. [1993 c.545 §67] 
+(2) Discharge of the obligation of a party is not effective against a person acquiring rights of a holder in due course of the instrument without notice of the discharge. [1993 c.545 §67]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,11 +52,13 @@ ORS 657B.100 — Allowing or denying claim; notice of denial; decision final unl
 
 ## Full text
 
-657B.100 Allowing or denying claim; notice of denial; decision final unless hearing requested.
+657B.100 Allowing or denying claim; notice of denial; decision final unless hearing requested. (1) The Director of the Employment Department shall promptly examine each claim for family and medical leave insurance benefits and, on the basis of the facts available, make a decision to allow or deny the claim. Information furnished in the claim, as prescribed by the director by rule, must be accompanied by a written or electronically signed statement that such information is true and correct to the best of the individual’s knowledge.
 
-(1) The Director of the Employment Department shall promptly examine each claim for family and medical leave insurance benefits and, on the basis of the facts available, make a decision to allow or deny the claim. Information furnished in the claim, as prescribed by the director by rule, must be accompanied by a written or electronically signed statement that such information is true and correct to the best of the individual’s knowledge. (2)(a) The director shall promptly give notice of a decision to allow or deny a claim. (b) If the claim is denied, the written notice must include a statement of the reasons for denial.
+(2)(a) The director shall promptly give notice of a decision to allow or deny a claim.
 
-(3) A decision made under this section is final and the benefits must be paid or denied accordingly. A covered individual may request review of the director’s decision as provided in ORS 657B.410. [2019 c.700 §13] 
+(b) If the claim is denied, the written notice must include a statement of the reasons for denial.
+
+(3) A decision made under this section is final and the benefits must be paid or denied accordingly. A covered individual may request review of the director’s decision as provided in ORS 657B.410. [2019 c.700 §13]
 
 ## Provenance & change history
 

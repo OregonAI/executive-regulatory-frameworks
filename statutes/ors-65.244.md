@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 65.244 — Voting requirements. Chapter 65 (Nonprofit Corporations), 2025 Ed
 
 ## Full text
 
-65.244 Voting requirements.
+65.244 Voting requirements. (1) Unless this chapter, the articles of incorporation or the bylaws require a greater vote or voting by class, if a quorum is present, the affirmative vote of a majority of the votes represented and voting is the act of the members.
 
-(1) Unless this chapter, the articles of incorporation or the bylaws require a greater vote or voting by class, if a quorum is present, the affirmative vote of a majority of the votes represented and voting is the act of the members.
-
-(2) An amendment to the articles of incorporation or bylaws to add to, change or delete the vote required for any action of the members must be approved by the members. [1989 c.1010 §63; 2019 c.174 §48] 
+(2) An amendment to the articles of incorporation or bylaws to add to, change or delete the vote required for any action of the members must be approved by the members. [1989 c.1010 §63; 2019 c.174 §48]
 
 ## Provenance & change history
 

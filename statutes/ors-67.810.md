@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 67.810 — Partnership subject to amendment or repeal of chapter. Chapter 67
 
 ## Full text
 
-67.810 Partnership subject to amendment or repeal of chapter. All or part of this chapter may be amended or repealed at any time and all partnerships subject to this chapter are governed by any amendment or repeal. [1997 c.775 §83] 
+67.810 Partnership subject to amendment or repeal of chapter. All or part of this chapter may be amended or repealed at any time and all partnerships subject to this chapter are governed by any amendment or repeal. [1997 c.775 §83]
 
 ## Provenance & change history
 

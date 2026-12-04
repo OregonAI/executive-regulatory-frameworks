@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 708A.360 — Obligations secured by deposits. Chapter 708A (Chapter 708A), 2
 
 ## Full text
 
-708A.360 Obligations secured by deposits.
+708A.360 Obligations secured by deposits. (1) In addition to obligations permitted under ORS 708A.295, an Oregon commercial bank may make loans to and acquire other obligations of a person without regard to amount to the extent the obligations are fully secured by any kind of deposit held by the Oregon commercial bank, including but not limited to deposits held in an automatic savings to checking transfer account or a negotiable order of withdrawal account.
 
-(1) In addition to obligations permitted under ORS 708A.295, an Oregon commercial bank may make loans to and acquire other obligations of a person without regard to amount to the extent the obligations are fully secured by any kind of deposit held by the Oregon commercial bank, including but not limited to deposits held in an automatic savings to checking transfer account or a negotiable order of withdrawal account.
-
-(2) In addition to obligations permitted under ORS 708A.295, an Oregon commercial bank may make loans to and acquire other obligations of a person without regard to amount to the extent the obligations are fully secured at all times by any kind of deposit, including but not limited to deposits held in an automatic savings to checking transfer account or a negotiable order of withdrawal account that are fully insured, guaranteed or underwritten by the United States Government or any agency or instrumentality of the United States by virtue of any Act of Congress or amendments thereto. [1997 c.631 §157] 
+(2) In addition to obligations permitted under ORS 708A.295, an Oregon commercial bank may make loans to and acquire other obligations of a person without regard to amount to the extent the obligations are fully secured at all times by any kind of deposit, including but not limited to deposits held in an automatic savings to checking transfer account or a negotiable order of withdrawal account that are fully insured, guaranteed or underwritten by the United States Government or any agency or instrumentality of the United States by virtue of any Act of Congress or amendments thereto. [1997 c.631 §157]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 97.030 — Vested rights not acquired. Chapter 97 (Rights and Duties Relatin
 
 ## Full text
 
-97.030 Vested rights not acquired. No cemetery authority or person having a right of sepulture or any other right under ORS 97.010 to 97.040, 97.110 to 97.450, 97.510 to 97.730, 97.810 to 97.920 and 97.990 acquires any vested right by virtue thereof which the Legislative Assembly may not subsequently amend, alter or repeal. 
+97.030 Vested rights not acquired. No cemetery authority or person having a right of sepulture or any other right under ORS 97.010 to 97.040, 97.110 to 97.450, 97.510 to 97.730, 97.810 to 97.920 and 97.990 acquires any vested right by virtue thereof which the Legislative Assembly may not subsequently amend, alter or repeal.
 
 ## Provenance & change history
 

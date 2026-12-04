@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,17 @@ ORS 475A.365 — Use of client information form in prosecution; reliance on clie
 
 ## Full text
 
-475A.365 Use of client information form in prosecution; reliance on client information form; exception from liability.
+475A.365 Use of client information form in prosecution; reliance on client information form; exception from liability. (1) If a client information form is offered as evidence in any administrative or criminal prosecution of a licensee or licensee representative for sale or service of a psilocybin product to a client, the licensee or licensee representative is not guilty of any offense prohibiting a person from selling or serving a psilocybin product to a client unless it is demonstrated that a reasonable person would have determined that the responses provided by the client on the client information form were incorrect or altered.
 
-(1) If a client information form is offered as evidence in any administrative or criminal prosecution of a licensee or licensee representative for sale or service of a psilocybin product to a client, the licensee or licensee representative is not guilty of any offense prohibiting a person from selling or serving a psilocybin product to a client unless it is demonstrated that a reasonable person would have determined that the responses provided by the client on the client information form were incorrect or altered.
+(2) A licensee or licensee representative shall be entitled to rely upon all statements, declarations, and representations made by a client in a client information form unless it is demonstrated that:
 
-(2) A licensee or licensee representative shall be entitled to rely upon all statements, declarations, and representations made by a client in a client information form unless it is demonstrated that: (a) A reasonable person would have determined that one or more of the statements, declarations, and representations made by the client in the client information form were incorrect or altered; or (b) The licensee or licensee representative violated a provision of ORS 475A.210 to 475A.722 or a rule adopted under ORS 475A.210 to 475A.722 relative to the client information form.
+(a) A reasonable person would have determined that one or more of the statements, declarations, and representations made by the client in the client information form were incorrect or altered; or
 
-(3) Except as provided in subsection
+(b) The licensee or licensee representative violated a provision of ORS 475A.210 to 475A.722 or a rule adopted under ORS 475A.210 to 475A.722 relative to the client information form.
 
-(2) of this section, no licensee or licensee representative shall incur legal liability by virtue of any untrue statements, declarations, or representations so relied upon in good faith by the licensee or licensee representative. [2021 c.1 §38] Note: As originally enacted by the people, the leadline to ORS 475A.365 read “Protections on reliance on client information form.” The leadline was changed by editorial action. 
+(3) Except as provided in subsection (2) of this section, no licensee or licensee representative shall incur legal liability by virtue of any untrue statements, declarations, or representations so relied upon in good faith by the licensee or licensee representative. [2021 c.1 §38]
+
+Note: As originally enacted by the people, the leadline to ORS 475A.365 read “Protections on reliance on client information form.” The leadline was changed by editorial action.
 
 ## Provenance & change history
 

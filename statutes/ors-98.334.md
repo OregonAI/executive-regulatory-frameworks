@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 98.334 — Unpaid wages unclaimed by owner. Chapter 98 (Lost, Unclaimed or A
 
 ## Full text
 
-98.334 Unpaid wages unclaimed by owner.
-
-(1) As used in this section, “wages” means wages, commissions, bonuses or reimbursements to which an employee is entitled as an owner, or other compensation for personal services, other than amounts held in a payroll card.
+98.334 Unpaid wages unclaimed by owner. (1) As used in this section, “wages” means wages, commissions, bonuses or reimbursements to which an employee is entitled as an owner, or other compensation for personal services, other than amounts held in a payroll card.
 
 (2) Unpaid wages, including wages represented by unpresented payroll checks, due and owing in the ordinary course of the holder’s business that remain unclaimed by the owner for more than one year after becoming payable are presumed abandoned, notwithstanding the owner’s failure to make demand or to present any instrument or document required to receive payment.
 
-(3) This section does not affect an employee’s right to contest wages under other Oregon law. [1983 c.716 §34; 2001 c.302 §4; 2023 c.238 §4] 
+(3) This section does not affect an employee’s right to contest wages under other Oregon law. [1983 c.716 §34; 2001 c.302 §4; 2023 c.238 §4]
 
 ## Provenance & change history
 

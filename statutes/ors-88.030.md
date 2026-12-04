@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 88.030 — Other lienholders and debtors as defendants; effect of failure to
 
 ## Full text
 
-88.030 Other lienholders and debtors as defendants; effect of failure to redeem. Any person having a lien subsequent to the plaintiff upon the same property or any part thereof, or who has given a promissory note or other personal obligation for the payment of the debt, or any part thereof, secured by the mortgage or other lien which is the subject of the suit, shall be made a defendant in the suit, and any person having a prior lien may be made defendant at the option of the plaintiff, or by the order of the court when deemed necessary. The failure of any junior lien or interest holder who is omitted as a party defendant in the suit to redeem within five years of the date of a sheriff’s sale under ORS 88.106 shall bar such junior lien or interest holder from any other action or proceeding against the property by the person on account of such person’s lien or interest. [Amended by 1985 c.817 §10] 
+88.030 Other lienholders and debtors as defendants; effect of failure to redeem. Any person having a lien subsequent to the plaintiff upon the same property or any part thereof, or who has given a promissory note or other personal obligation for the payment of the debt, or any part thereof, secured by the mortgage or other lien which is the subject of the suit, shall be made a defendant in the suit, and any person having a prior lien may be made defendant at the option of the plaintiff, or by the order of the court when deemed necessary. The failure of any junior lien or interest holder who is omitted as a party defendant in the suit to redeem within five years of the date of a sheriff’s sale under ORS 88.106 shall bar such junior lien or interest holder from any other action or proceeding against the property by the person on account of such person’s lien or interest. [Amended by 1985 c.817 §10]
 
 ## Provenance & change history
 

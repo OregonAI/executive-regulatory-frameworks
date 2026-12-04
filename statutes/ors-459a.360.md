@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 459A.360 — Evaluation by department of certain federal laws. Chapter 459A 
 
 ## Full text
 
-459A.360 Evaluation by department of certain federal laws.
+459A.360 Evaluation by department of certain federal laws. (1) The Department of Environmental Quality shall evaluate any federal law that establishes a national program for the collection and recycling of electronic devices.
 
-(1) The Department of Environmental Quality shall evaluate any federal law that establishes a national program for the collection and recycling of electronic devices.
+(2) If the department determines that the federal law substantially meets or exceeds the requirements and intent of ORS 459A.305 to 459A.355, the department shall include information on the federal law in a report to the Legislative Assembly in the manner provided by ORS 192.245. [2007 c.302 §14; 2023 c.259 §19]
 
-(2) If the department determines that the federal law substantially meets or exceeds the requirements and intent of ORS 459A.305 to 459A.355, the department shall include information on the federal law in a report to the Legislative Assembly in the manner provided by ORS 192.245. [2007 c.302 §14; 2023 c.259 §19] Note: See note under 459A.300. 
+Note: See note under 459A.300.
 
 ## Provenance & change history
 

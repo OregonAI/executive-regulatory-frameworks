@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 87.542 — Priority of lien. Chapter 87 (Statutory Liens), 2025 Edition.
 
 ## Full text
 
-87.542 Priority of lien.
-
-(1) A lien created under ORS 87.503 shall have priority from the date of its perfection and shall be subordinate and inferior to any other lien, mortgage, trust deed or other encumbrance that attached to the real property or was recorded prior to the recording of the notice of lien under ORS 87.507. Except for property tax liens, the lien created by ORS 87.503 shall have priority over any other lien, mortgage, trust deed or other encumbrance that attached to the real property or was recorded subsequent to the recording of the notice of lien under ORS 87.507.
+87.542 Priority of lien. (1) A lien created under ORS 87.503 shall have priority from the date of its perfection and shall be subordinate and inferior to any other lien, mortgage, trust deed or other encumbrance that attached to the real property or was recorded prior to the recording of the notice of lien under ORS 87.507. Except for property tax liens, the lien created by ORS 87.503 shall have priority over any other lien, mortgage, trust deed or other encumbrance that attached to the real property or was recorded subsequent to the recording of the notice of lien under ORS 87.507.
 
 (2) A lien created under ORS 87.503 is void as against any purchaser in good faith and for a valuable consideration of the same real property whose interest is recorded prior to the recording of the notice of lien under ORS 87.507.
 
-(3) ORS 93.645 shall apply to a lien created under ORS 87.503 as if the lien were a judgment lien. [1997 c.744 §5] Note: See note under 87.501. 
+(3) ORS 93.645 shall apply to a lien created under ORS 87.503 as if the lien were a judgment lien. [1997 c.744 §5]
+
+Note: See note under 87.501.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,9 +51,7 @@ ORS 18.645 — Writs issued by Division of Child Support or district attorney; r
 
 ## Full text
 
-18.645 Writs issued by Division of Child Support or district attorney; rules.
-
-(1) The administrator, as defined in ORS 25.010, may issue writs of garnishment for the collection of past due support in the manner provided by this section. Except as otherwise specifically provided in ORS 18.600 to 18.850, the provisions of ORS 18.600 to 18.850 apply to all writs issued under this section.
+18.645 Writs issued by Division of Child Support or district attorney; rules. (1) The administrator, as defined in ORS 25.010, may issue writs of garnishment for the collection of past due support in the manner provided by this section. Except as otherwise specifically provided in ORS 18.600 to 18.850, the provisions of ORS 18.600 to 18.850 apply to all writs issued under this section.
 
 (2) Notwithstanding ORS 18.607, a writ of garnishment issued under this section need not contain the name of the court whose authority is invoked.
 
@@ -63,9 +61,15 @@ ORS 18.645 — Writs issued by Division of Child Support or district attorney; r
 
 (5) Notwithstanding ORS 18.730, payments under a writ issued under this section must be delivered to the Department of Justice.
 
-(6) Notwithstanding ORS 18.730, the Department of Justice must hold any payments received from the garnishee under a writ issued pursuant to this section: (a) For a period of 120 days after delivery of the writ, if the garnishee is making a payment of wages. (b) For a period of 30 days after delivery of the writ, if the garnishee is making a payment other than wages.
+(6) Notwithstanding ORS 18.730, the Department of Justice must hold any payments received from the garnishee under a writ issued pursuant to this section:
 
-(7) When issuing writs under this section, the Administrator of the Division of Child Support of the Department of Justice shall modify the forms provided in ORS 18.600 to 18.850 to reflect the provisions of this section. [2001 c.249 §15; 2003 c.85 §4; 2003 c.373 §1; 2003 c.576 §53a] (Delivery of Writ) 
+(a) For a period of 120 days after delivery of the writ, if the garnishee is making a payment of wages.
+
+(b) For a period of 30 days after delivery of the writ, if the garnishee is making a payment other than wages.
+
+(7) When issuing writs under this section, the Administrator of the Division of Child Support of the Department of Justice shall modify the forms provided in ORS 18.600 to 18.850 to reflect the provisions of this section. [2001 c.249 §15; 2003 c.85 §4; 2003 c.373 §1; 2003 c.576 §53a]
+
+(Delivery of Writ)
 
 ## Provenance & change history
 

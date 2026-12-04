@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 93.660 — Effect of abstract of title as evidence. Chapter 93 (Conveyancing
 
 ## Full text
 
-93.660 Effect of abstract of title as evidence. Any abstract of title to real property in this state certified by any person regularly engaged in this state in the business of preparing and certifying such abstracts shall be received in all courts as prima facie evidence of the existence, condition and nature of the record of all deeds, mortgages and other instruments, conveyances or liens shown or mentioned in the abstract as affecting the property, and that the record is as described in such abstract. 
+93.660 Effect of abstract of title as evidence. Any abstract of title to real property in this state certified by any person regularly engaged in this state in the business of preparing and certifying such abstracts shall be received in all courts as prima facie evidence of the existence, condition and nature of the record of all deeds, mortgages and other instruments, conveyances or liens shown or mentioned in the abstract as affecting the property, and that the record is as described in such abstract.
 
 ## Provenance & change history
 

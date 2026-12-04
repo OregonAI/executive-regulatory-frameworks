@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,9 @@ ORS 90.865 — Dealer notice of rent payments and financing. Chapter 90 (Residen
 
 (1) Pays a portion of the rent for the dwelling; or
 
-(2) Provides financing or assists the buyer in arranging financing that results in a party taking a purchase money security interest in the dwelling and the seller knows that a portion of the proceeds from the financing is to be used to pay a portion of the rent for the dwelling. [2001 c.112 §2; 2003 c.655 §59] Note: See first note under 90.860. 
+(2) Provides financing or assists the buyer in arranging financing that results in a party taking a purchase money security interest in the dwelling and the seller knows that a portion of the proceeds from the financing is to be used to pay a portion of the rent for the dwelling. [2001 c.112 §2; 2003 c.655 §59]
+
+Note: See first note under 90.860.
 
 ## Provenance & change history
 

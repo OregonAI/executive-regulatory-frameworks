@@ -23,7 +23,7 @@ enacted: 2010
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,13 @@ ORS 659A.206 — Effects of ORS 659A.200 to 659A.224 on employees. Chapter 659A 
 
 (1) Prohibit a supervisor or appointing authority from requiring that an employee inform the supervisor or appointing authority as to official requests for information to the agency or subdivision or the substance of testimony made, or to be made, by the employee to legislators or members of the elected governing body of a political subdivision on behalf of the agency or subdivision;
 
-(2) Permit an employee to leave the employee’s assigned work areas during normal work hours without following applicable rules and policies pertaining to leaves, unless the employee is requested by: (a) A member of the Legislative Assembly or a legislative committee to appear before a legislative committee; (b) A member of the elected governing body of a political subdivision to appear before the governing body of the political subdivision; or (c) An elected auditor of a city, county or metropolitan service district to participate in an investigation or audit;
+(2) Permit an employee to leave the employee’s assigned work areas during normal work hours without following applicable rules and policies pertaining to leaves, unless the employee is requested by:
+
+(a) A member of the Legislative Assembly or a legislative committee to appear before a legislative committee;
+
+(b) A member of the elected governing body of a political subdivision to appear before the governing body of the political subdivision; or
+
+(c) An elected auditor of a city, county or metropolitan service district to participate in an investigation or audit;
 
 (3) Authorize an employee to represent the employee’s personal opinions as the opinions of the agency or subdivision;
 
@@ -60,7 +66,7 @@ ORS 659A.206 — Effects of ORS 659A.200 to 659A.224 on employees. Chapter 659A 
 
 (5) Restrict or preclude disciplinary action against an employee if the information disclosed by the employee is known by the employee to be false, if the employee discloses the information with reckless disregard for its truth or falsity, or if the information disclosed relates to the employee’s own violations, mismanagement, gross waste of funds, abuse of authority or endangerment of the public health or safety; or
 
-(6) Restrict or impair any judicial right of action an employee or an employer has under existing law. [Formerly 659.515; 2010 c.24 §2] 
+(6) Restrict or impair any judicial right of action an employee or an employer has under existing law. [Formerly 659.515; 2010 c.24 §2]
 
 ## Provenance & change history
 

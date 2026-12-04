@@ -23,7 +23,7 @@ enacted: 1996
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,15 @@ ORS 468B.225 — Prerequisite for investigation; written complaint; security dep
 
 ## Full text
 
-468B.225 Prerequisite for investigation; written complaint; security deposit.
+468B.225 Prerequisite for investigation; written complaint; security deposit. (1) Prior to conducting an investigation of an animal feeding operation under ORS 468B.217 on the basis of a complaint, the State Department of Agriculture shall:
 
-(1) Prior to conducting an investigation of an animal feeding operation under ORS 468B.217 on the basis of a complaint, the State Department of Agriculture shall: (a)(A) Require the person making the complaint to specify the complaint in writing; or (B) Make a detailed written record of the complaint; and (b) Determine which provision of ORS chapter 468 or 468B, which rule adopted under ORS chapter 468 or 468B or which permit issued under ORS chapter 468 or 468B the operator of the animal feeding operation may have violated.
+(a)(A) Require the person making the complaint to specify the complaint in writing; or
 
-(2) If, upon investigation under ORS 468B.217 on the basis of a complaint received under subsection
+(B) Make a detailed written record of the complaint; and
 
-(1) of this section, the State Department of Agriculture determines that an animal feeding operation has not violated a provision of ORS chapter 468 or 468B, a rule adopted under ORS chapter 468 or 468B or the conditions of a permit issued under ORS chapter 468 or 468B, and the department has reason to believe that the complaint was groundless and made for the purpose of harassing the operator, the department may refuse to consider future complaints made by the person. [1996 c.5 §6 (enacted in lieu of 468B.224); 2001 c.248 §9] 
+(b) Determine which provision of ORS chapter 468 or 468B, which rule adopted under ORS chapter 468 or 468B or which permit issued under ORS chapter 468 or 468B the operator of the animal feeding operation may have violated.
+
+(2) If, upon investigation under ORS 468B.217 on the basis of a complaint received under subsection (1) of this section, the State Department of Agriculture determines that an animal feeding operation has not violated a provision of ORS chapter 468 or 468B, a rule adopted under ORS chapter 468 or 468B or the conditions of a permit issued under ORS chapter 468 or 468B, and the department has reason to believe that the complaint was groundless and made for the purpose of harassing the operator, the department may refuse to consider future complaints made by the person. [1996 c.5 §6 (enacted in lieu of 468B.224); 2001 c.248 §9]
 
 ## Provenance & change history
 

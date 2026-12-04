@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 14.060 — Venue of suits against state departments and officials. Chapter 1
 
 ## Full text
 
-14.060 Venue of suits against state departments and officials. Any suit against any department, official, officer, commissioner, commission or board of the state, as such, or in virtue of such status, other than a suit for the causes enumerated in ORS 14.040, may be brought in the county wherein the cause of suit, or some part thereof, arose. 
+14.060 Venue of suits against state departments and officials. Any suit against any department, official, officer, commissioner, commission or board of the state, as such, or in virtue of such status, other than a suit for the causes enumerated in ORS 14.040, may be brought in the county wherein the cause of suit, or some part thereof, arose.
 
 ## Provenance & change history
 

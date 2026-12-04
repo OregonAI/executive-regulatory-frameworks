@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,15 +49,11 @@ ORS 743B.258 — Private right of action. Chapter 743B (Chapter 743B), 2025 Edit
 
 ## Full text
 
-743B.258 Private right of action.
+743B.258 Private right of action. (1) An enrollee who is the subject of a decision of an independent review organization has a private right of action against the insurer for damages arising from an adverse benefit determination by the insurer that is subject to external review if the insurer fails to comply with the decision.
 
-(1) An enrollee who is the subject of a decision of an independent review organization has a private right of action against the insurer for damages arising from an adverse benefit determination by the insurer that is subject to external review if the insurer fails to comply with the decision.
+(2) The Legislative Assembly intends that there is no private right of action under subsection (1) of this section if a court finds subsection (1) of this section to be unconstitutional or otherwise void. [Formerly 743.864]
 
-(2) The Legislative Assembly intends that there is no private right of action under subsection
-
-(1) of this section if a court finds subsection
-
-(1) of this section to be unconstitutional or otherwise void. [Formerly 743.864] (Disability Income Insurance) 
+(Disability Income Insurance)
 
 ## Provenance & change history
 

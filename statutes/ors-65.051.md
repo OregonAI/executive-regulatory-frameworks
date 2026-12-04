@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 65.051 — Incorporation. Chapter 65 (Nonprofit Corporations), 2025 Edition.
 
 ## Full text
 
-65.051 Incorporation.
+65.051 Incorporation. (1) Unless a delayed effective date is specified, the corporate existence begins when the articles of incorporation are reviewed, accepted and filed by the Secretary of State.
 
-(1) Unless a delayed effective date is specified, the corporate existence begins when the articles of incorporation are reviewed, accepted and filed by the Secretary of State.
-
-(2) The Secretary of State’s filing of the articles of incorporation is conclusive proof that the incorporators satisfied all conditions precedent to incorporation applicable at the time of incorporation except as provided in ORS 56.080 or in a proceeding by the state to cancel or revoke the incorporation or involuntarily dissolve the corporation. [1989 c.1010 §22] 
+(2) The Secretary of State’s filing of the articles of incorporation is conclusive proof that the incorporators satisfied all conditions precedent to incorporation applicable at the time of incorporation except as provided in ORS 56.080 or in a proceeding by the state to cancel or revoke the incorporation or involuntarily dissolve the corporation. [1989 c.1010 §22]
 
 ## Provenance & change history
 

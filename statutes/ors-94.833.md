@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 94.833 — Sale of timeshare plan located out-of-state. Chapter 94 (Real Pro
 
 ## Full text
 
-94.833 Sale of timeshare plan located out-of-state.
+94.833 Sale of timeshare plan located out-of-state. (1) Before negotiating within this state for the sale of a timeshare in a timeshare plan composed wholly or partially of timeshare property located outside this state, the developer of the timeshare plan must:
 
-(1) Before negotiating within this state for the sale of a timeshare in a timeshare plan composed wholly or partially of timeshare property located outside this state, the developer of the timeshare plan must: (a) Comply with ORS 94.803 and 94.807 to 94.945; and (b) Record, in the real property records of each county or other appropriate jurisdiction of each state in which the timeshare property is located for use of a timeshare owner, the notice of timeshare plan, as defined in ORS 94.885 for the timeshare plan. This recording requirement does not apply to timeshare property located in foreign countries.
+(a) Comply with ORS 94.803 and 94.807 to 94.945; and
 
-(2) Before the sale of a timeshare in a timeshare plan composed wholly of timeshare property located within this state, the developer of the timeshare plan must comply with the applicable provisions of ORS 94.803 and 94.807 to 94.945. [1983 c.530 §18] 
+(b) Record, in the real property records of each county or other appropriate jurisdiction of each state in which the timeshare property is located for use of a timeshare owner, the notice of timeshare plan, as defined in ORS 94.885 for the timeshare plan. This recording requirement does not apply to timeshare property located in foreign countries.
+
+(2) Before the sale of a timeshare in a timeshare plan composed wholly of timeshare property located within this state, the developer of the timeshare plan must comply with the applicable provisions of ORS 94.803 and 94.807 to 94.945. [1983 c.530 §18]
 
 ## Provenance & change history
 

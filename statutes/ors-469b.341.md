@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 469B.341 — Suspension or revocation of certificate or portion of certifica
 
 (1) The holder of the certificate or the operator of the transportation project has failed to acquire or perform the project in compliance with the plans, specifications and contract terms in the certificate; or
 
-(2) The project is no longer in operation. [2011 c.730 §63; 2019 c.483 §14] 
+(2) The project is no longer in operation. [2011 c.730 §63; 2019 c.483 §14]
 
 ## Provenance & change history
 

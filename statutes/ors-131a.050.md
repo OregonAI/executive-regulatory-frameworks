@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 131A.050 — Seizure generally. Chapter 131A (Civil Forfeiture), 2025 Editio
 
 ## Full text
 
-131A.050 Seizure generally.
-
-(1) Property seized for forfeiture is not subject to replevin, conveyance, sequestration or attachment, and is not subject to a motion or order to return under ORS chapter 133.
+131A.050 Seizure generally. (1) Property seized for forfeiture is not subject to replevin, conveyance, sequestration or attachment, and is not subject to a motion or order to return under ORS chapter 133.
 
 (2) Property that has been unconstitutionally seized may be forfeited if the property is determined to be subject to forfeiture under this chapter based on evidence that is not the fruit of the unconstitutional seizure.
 
 (3) Property other than real property may be constructively seized by affixing a forfeiture notice to the property, or by recording a forfeiture notice in the public record. Real property, including equitable interests under land sale contracts, may be seized only by recording a forfeiture notice in the form prescribed by ORS 131A.155.
 
-(4) If property is seized from the possession of a person who has a possessory lien in the property, the lien remains in effect after the seizure and is enforceable as though the person had retained possession of the property. [2009 c.78 §7] 
+(4) If property is seized from the possession of a person who has a possessory lien in the property, the lien remains in effect after the seizure and is enforceable as though the person had retained possession of the property. [2009 c.78 §7]
 
 ## Provenance & change history
 

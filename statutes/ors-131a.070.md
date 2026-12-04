@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 131A.070 — Delivery by third person. Chapter 131A (Civil Forfeiture), 2025
 
 ## Full text
 
-131A.070 Delivery by third person.
+131A.070 Delivery by third person. (1) Except as provided in ORS 131A.080 (3), a person who has control or custody of property must deliver the property to a police officer if the police officer presents a court order issued under ORS 131A.060 or the police officer has probable cause to believe that the property is subject to forfeiture.
 
-(1) Except as provided in ORS 131A.080 (3), a person who has control or custody of property must deliver the property to a police officer if the police officer presents a court order issued under ORS 131A.060 or the police officer has probable cause to believe that the property is subject to forfeiture.
+(2) Any person who delivers property in obedience to a court order or pursuant to a direction from a police officer is not liable to any person by reason of the delivery, and is not liable for any costs incurred by reason of any contamination of the delivered property, including but not limited to any disposal costs for the property, any hazardous waste or material, any contraband or any other contamination contained in property seized under this section. [2009 c.78 §11]
 
-(2) Any person who delivers property in obedience to a court order or pursuant to a direction from a police officer is not liable to any person by reason of the delivery, and is not liable for any costs incurred by reason of any contamination of the delivered property, including but not limited to any disposal costs for the property, any hazardous waste or material, any contraband or any other contamination contained in property seized under this section. [2009 c.78 §11] (Effect of Seizure on Liens and Security Interests of Financial Institutions) 
+(Effect of Seizure on Liens and Security Interests of Financial Institutions)
 
 ## Provenance & change history
 

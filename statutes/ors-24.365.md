@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,21 @@ ORS 24.365 — Personal jurisdiction. Chapter 24 (Enforcement and Recognition of
 
 ## Full text
 
-24.365 Personal jurisdiction.
+24.365 Personal jurisdiction. (1) A foreign-country judgment may not be refused recognition for lack of personal jurisdiction if:
 
-(1) A foreign-country judgment may not be refused recognition for lack of personal jurisdiction if: (a) The defendant was served with process personally in the foreign country; (b) The defendant voluntarily appeared in the proceeding other than for the purpose of protecting property seized or threatened with seizure in the proceeding or for the purpose of contesting the jurisdiction of the court over the defendant; (c) The defendant, before the commencement of the proceeding, had agreed to submit to the jurisdiction of the foreign court with respect to the subject matter involved; (d) The defendant was domiciled in the foreign country when the proceeding was instituted or was a corporation or other form of business organization that had its principal place of business in, or was organized under the laws of, the foreign country; (e) The defendant had a business office in the foreign country and the proceeding in the foreign court involved a claim for relief arising out of business done by the defendant through that office in the foreign country; or (f) The defendant operated a motor vehicle or airplane in the foreign country and the proceeding involved a claim for relief arising out of that operation.
+(a) The defendant was served with process personally in the foreign country;
 
-(2) The list of bases for personal jurisdiction in subsection
+(b) The defendant voluntarily appeared in the proceeding other than for the purpose of protecting property seized or threatened with seizure in the proceeding or for the purpose of contesting the jurisdiction of the court over the defendant;
 
-(1) of this section is not exclusive. The courts of this state may recognize bases for personal jurisdiction other than those listed in subsection
+(c) The defendant, before the commencement of the proceeding, had agreed to submit to the jurisdiction of the foreign court with respect to the subject matter involved;
 
-(1) of this section as sufficient to support a foreign-country judgment. [2009 c.48 §4] 
+(d) The defendant was domiciled in the foreign country when the proceeding was instituted or was a corporation or other form of business organization that had its principal place of business in, or was organized under the laws of, the foreign country;
+
+(e) The defendant had a business office in the foreign country and the proceeding in the foreign court involved a claim for relief arising out of business done by the defendant through that office in the foreign country; or
+
+(f) The defendant operated a motor vehicle or airplane in the foreign country and the proceeding involved a claim for relief arising out of that operation.
+
+(2) The list of bases for personal jurisdiction in subsection (1) of this section is not exclusive. The courts of this state may recognize bases for personal jurisdiction other than those listed in subsection (1) of this section as sufficient to support a foreign-country judgment. [2009 c.48 §4]
 
 ## Provenance & change history
 

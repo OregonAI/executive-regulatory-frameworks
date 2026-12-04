@@ -23,7 +23,7 @@ enacted: 1979
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 30.875 — Civil damages for shoplifting or taking of agricultural produce. 
 
 ## Full text
 
-30.875 Civil damages for shoplifting or taking of agricultural produce.
-
-(1) An adult or an emancipated minor who takes possession of any merchandise displayed or offered for sale by any mercantile establishment, or who takes from any real property any agricultural produce kept, grown or raised on the property for purposes of sale, without the consent of the owner and with the intention of converting such merchandise or produce to the individual’s own use without having paid the purchase price thereof, or who alters the price indicia of such merchandise, shall be civilly liable to the owner for actual damages, for a penalty to the owner in the amount of the retail value of the merchandise or produce not to exceed $500, and for an additional penalty to the owner of not less than $100 nor more than $250.
+30.875 Civil damages for shoplifting or taking of agricultural produce. (1) An adult or an emancipated minor who takes possession of any merchandise displayed or offered for sale by any mercantile establishment, or who takes from any real property any agricultural produce kept, grown or raised on the property for purposes of sale, without the consent of the owner and with the intention of converting such merchandise or produce to the individual’s own use without having paid the purchase price thereof, or who alters the price indicia of such merchandise, shall be civilly liable to the owner for actual damages, for a penalty to the owner in the amount of the retail value of the merchandise or produce not to exceed $500, and for an additional penalty to the owner of not less than $100 nor more than $250.
 
 (2) The parents having custody of an unemancipated minor who takes possession of any merchandise displayed or offered for sale by any mercantile establishment, or who takes from any real property any agricultural produce kept, grown or raised on the property for purposes of sale, without the consent of the owner, and with the intention of converting such merchandise or produce to the minor’s own use without having paid the purchase price thereof, or who alters the price indicia of such merchandise or who engages in conduct described in ORS 164.125, 164.132 or 164.373, shall be civilly liable to the owner for actual damages, for a penalty to the owner in the amount of the retail value of the merchandise or produce not to exceed $250, plus an additional penalty to the owner of not less than $100 nor more than $250. Persons operating a foster home certified under ORS 418.625 to 418.645 are not liable under this subsection for the acts of children not related to them by blood or marriage and under their care.
 
@@ -66,7 +64,7 @@ ORS 30.875 — Civil damages for shoplifting or taking of agricultural produce. 
 
 (8) An action under this section may not be brought based on a dishonored check, draft or order for payment of money if an action can be brought on the dishonored check, draft or order under ORS 30.701.
 
-(9) An action under this section must be commenced within three years after the merchandise or agricultural produce is taken. [1979 c.592 §2; 1981 c.716 §6; 1985 c.537 §6; 1987 c.907 §16; 1995 c.658 §28; 1997 c.182 §§3,4; 1999 c.705 §5; 2003 c.324 §1] 
+(9) An action under this section must be commenced within three years after the merchandise or agricultural produce is taken. [1979 c.592 §2; 1981 c.716 §6; 1985 c.537 §6; 1987 c.907 §16; 1995 c.658 §28; 1997 c.182 §§3,4; 1999 c.705 §5; 2003 c.324 §1]
 
 ## Provenance & change history
 

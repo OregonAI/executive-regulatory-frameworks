@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 59.820 — Actions against corporation for second violation. Chapter 59 (Sec
 
 ## Full text
 
-59.820 Actions against corporation for second violation.
+59.820 Actions against corporation for second violation. (1) If a domestic corporation is convicted of a second offense under ORS 59.730 to 59.810, the circuit court has jurisdiction over an action by the Attorney General, in the name of the people, to dissolve the corporation.
 
-(1) If a domestic corporation is convicted of a second offense under ORS 59.730 to 59.810, the circuit court has jurisdiction over an action by the Attorney General, in the name of the people, to dissolve the corporation.
-
-(2) If a foreign corporation is convicted of a second offense under ORS 59.730 to 59.810, the circuit court has jurisdiction in an action brought as provided in subsection
-
-(1) of this section to restrain the corporation from doing business in this state. 
+(2) If a foreign corporation is convicted of a second offense under ORS 59.730 to 59.810, the circuit court has jurisdiction in an action brought as provided in subsection (1) of this section to restrain the corporation from doing business in this state.
 
 ## Provenance & change history
 

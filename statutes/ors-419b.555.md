@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 419B.555 — Hearing; notice to parent; duty to advise minor of liabilities 
 
 ## Full text
 
-419B.555 Hearing; notice to parent; duty to advise minor of liabilities of emancipated person; filing fee.
-
-(1) The juvenile court shall conduct a preliminary hearing on the minor’s application for emancipation within 10 days of the date on which it is filed or as soon as possible thereafter. At the time of the preliminary hearing, the court may issue a temporary custody order, stay any pending proceedings or enter any other temporary order appropriate to the circumstances. No action of the court pursuant to this subsection may be extended beyond the date set for a final hearing.
+419B.555 Hearing; notice to parent; duty to advise minor of liabilities of emancipated person; filing fee. (1) The juvenile court shall conduct a preliminary hearing on the minor’s application for emancipation within 10 days of the date on which it is filed or as soon as possible thereafter. At the time of the preliminary hearing, the court may issue a temporary custody order, stay any pending proceedings or enter any other temporary order appropriate to the circumstances. No action of the court pursuant to this subsection may be extended beyond the date set for a final hearing.
 
 (2) The final hearing shall be held no later than 60 days or as soon as possible after the date on which the application is filed.
 
@@ -58,11 +56,9 @@ ORS 419B.555 — Hearing; notice to parent; duty to advise minor of liabilities 
 
 (4) At the preliminary hearing, the court shall advise the minor of the civil and criminal rights and civil and criminal liabilities of an emancipated minor. This advice shall be recited in the judgment of emancipation.
 
-(5) The hearing mentioned in subsection
+(5) The hearing mentioned in subsection (2) of this section may be waived by the minor and parent or parents.
 
-(2) of this section may be waived by the minor and parent or parents.
-
-(6) The filing fee established under ORS 21.135 shall be charged and collected by the court for each application for emancipation. [1993 c.546 §135; 1997 c.801 §33; 2001 c.622 §51; 2003 c.576 §451; 2003 c.737 §§68,69; 2005 c.702 §§81,82,83; 2011 c.595 §64] 
+(6) The filing fee established under ORS 21.135 shall be charged and collected by the court for each application for emancipation. [1993 c.546 §135; 1997 c.801 §33; 2001 c.622 §51; 2003 c.576 §451; 2003 c.737 §§68,69; 2005 c.702 §§81,82,83; 2011 c.595 §64]
 
 ## Provenance & change history
 

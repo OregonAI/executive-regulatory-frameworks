@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,11 @@ ORS 469B.151 — Tax credit for rental housing units; eligibility. Chapter 469B 
 
 ## Full text
 
-469B.151 Tax credit for rental housing units; eligibility.
+469B.151 Tax credit for rental housing units; eligibility. (1) Except as provided in subsection (3) of this section, an applicant under ORS 469B.145 (1)(c) shall be eligible for a tax credit for energy conservation measures installed in rental housing units pursuant to ORS 469.636. The tax credit shall apply to only the first $5,000 of actually installed energy conservation measure costs per dwelling unit.
 
-(1) Except as provided in subsection
+(2) An owner, contract purchaser or lessee of a rental housing unit for which energy conservation measures have been financed by an applicant under subsection (1) of this section is ineligible for an energy conservation measure tax credit for such measures.
 
-(3) of this section, an applicant under ORS 469B.145 (1)(c) shall be eligible for a tax credit for energy conservation measures installed in rental housing units pursuant to ORS 469.636. The tax credit shall apply to only the first $5,000 of actually installed energy conservation measure costs per dwelling unit.
-
-(2) An owner, contract purchaser or lessee of a rental housing unit for which energy conservation measures have been financed by an applicant under subsection
-
-(1) of this section is ineligible for an energy conservation measure tax credit for such measures.
-
-(3) No applicant under ORS 469B.145 (1)(c) shall be eligible for a tax credit for energy conservation measures installed in rental housing units pursuant to ORS 469.636 if the rental housing units are constructed on or after January 1, 1996. [Formerly 469.207] 
+(3) No applicant under ORS 469B.145 (1)(c) shall be eligible for a tax credit for energy conservation measures installed in rental housing units pursuant to ORS 469.636 if the rental housing units are constructed on or after January 1, 1996. [Formerly 469.207]
 
 ## Provenance & change history
 

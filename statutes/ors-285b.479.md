@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 285B.479 — Nature of revenue bonds. Chapter 285B (Chapter 285B), 2025 Edit
 
 ## Full text
 
-285B.479 Nature of revenue bonds.
+285B.479 Nature of revenue bonds. (1) Revenue bonds issued under ORS 285B.467 to 285B.479:
 
-(1) Revenue bonds issued under ORS 285B.467 to 285B.479: (a) May not be payable from nor charged upon any funds other than the revenue pledged to the payment thereof, except as provided in this section, nor shall the state be subject to any liability thereon. No holder or holders of such bonds shall ever have the right to compel any exercise of the taxing power of the state to pay any such bonds or the interest thereon, nor to enforce payment thereof against any property of the state except those moneys pledged therefor in the Special Public Works Fund, under the provisions of ORS 285B.467 to 285B.479. (b) May not constitute a charge, lien or encumbrance, legal or equitable, upon any property of the state, except those moneys paid to the Special Public Works Fund.
+(a) May not be payable from nor charged upon any funds other than the revenue pledged to the payment thereof, except as provided in this section, nor shall the state be subject to any liability thereon. No holder or holders of such bonds shall ever have the right to compel any exercise of the taxing power of the state to pay any such bonds or the interest thereon, nor to enforce payment thereof against any property of the state except those moneys pledged therefor in the Special Public Works Fund, under the provisions of ORS 285B.467 to 285B.479.
 
-(2) A revenue bond issued under ORS 285B.467 to 285B.479 does not constitute a debt of the State of Oregon or a lending of the credit of this state within the meaning of any constitutional or statutory limitation. [Formerly 285.750; 2001 c.883 §35; 2007 c.783 §105] 
+(b) May not constitute a charge, lien or encumbrance, legal or equitable, upon any property of the state, except those moneys paid to the Special Public Works Fund.
+
+(2) A revenue bond issued under ORS 285B.467 to 285B.479 does not constitute a debt of the State of Oregon or a lending of the credit of this state within the meaning of any constitutional or statutory limitation. [Formerly 285.750; 2001 c.883 §35; 2007 c.783 §105]
 
 ## Provenance & change history
 

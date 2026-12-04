@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,13 +60,25 @@ ORS 431A.850 — Definitions. Chapter 431A (Chapter 431A), 2025 Edition.
 
 (5) “Medical director” means a physician employed by a coordinated care organization, hospital, health care clinic or system of hospitals or health care clinics for the purposes of overseeing the operations of the coordinated care organization, hospital, clinic or system and ensuring the delivery of quality health care within the coordinated care organization, hospital, clinic or system.
 
-(6) “Patient” means: (a) The individual to whom the prescription drug is prescribed; or (b) If the prescription drug is prescribed by a veterinarian for an animal, the individual to whom the prescription drug is dispensed on behalf of the animal.
+(6) “Patient” means:
 
-(7) “Pharmacist” means: (a) A pharmacist as defined in ORS 689.005; or (b) An individual licensed to practice pharmacy in another state, if the requirements for licensure are similar, as determined by the Oregon Health Authority, to the requirements for being licensed as a pharmacist as defined in ORS 689.005.
+(a) The individual to whom the prescription drug is prescribed; or
+
+(b) If the prescription drug is prescribed by a veterinarian for an animal, the individual to whom the prescription drug is dispensed on behalf of the animal.
+
+(7) “Pharmacist” means:
+
+(a) A pharmacist as defined in ORS 689.005; or
+
+(b) An individual licensed to practice pharmacy in another state, if the requirements for licensure are similar, as determined by the Oregon Health Authority, to the requirements for being licensed as a pharmacist as defined in ORS 689.005.
 
 (8) “Pharmacy director” means a pharmacist employed by a coordinated care organization, pharmacy or system of pharmacies for the purposes of overseeing the operations of the coordinated care organization, pharmacy or system and ensuring the delivery of quality pharmaceutical care within the coordinated care organization, pharmacy or system.
 
-(9) “Practitioner” means: (a) A practitioner as defined in ORS 689.005; or (b) An individual licensed to practice a profession in another state, if the requirements for licensure are similar, as determined by the authority, to the requirements for being licensed as a practitioner as defined in ORS 689.005.
+(9) “Practitioner” means:
+
+(a) A practitioner as defined in ORS 689.005; or
+
+(b) An individual licensed to practice a profession in another state, if the requirements for licensure are similar, as determined by the authority, to the requirements for being licensed as a practitioner as defined in ORS 689.005.
 
 (10) “Prescription” has the meaning given that term in ORS 475.005.
 
@@ -76,7 +88,9 @@ ORS 431A.850 — Definitions. Chapter 431A (Chapter 431A), 2025 Edition.
 
 (13) “Tribe” means any of the nine federally recognized Indian tribes in this state.
 
-(14) “Veterinarian” means a person licensed to practice veterinary medicine under ORS chapter 686. [Formerly 431.960; 2017 c.101 §11; 2017 c.683 §11; 2018 c.61 §14; 2019 c.53 §1; 2019 c.583 §15; 2023 c.438 §3; 2025 c.265 §5] (Program) 
+(14) “Veterinarian” means a person licensed to practice veterinary medicine under ORS chapter 686. [Formerly 431.960; 2017 c.101 §11; 2017 c.683 §11; 2018 c.61 §14; 2019 c.53 §1; 2019 c.583 §15; 2023 c.438 §3; 2025 c.265 §5]
+
+(Program)
 
 ## Provenance & change history
 

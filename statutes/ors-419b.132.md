@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,9 +50,21 @@ ORS 419B.132 — Delegation of jurisdiction among county juvenile courts. Chapte
 
 419B.132 Delegation of jurisdiction among county juvenile courts. When a proceeding is pending in the juvenile court of any county, the juvenile court of that county may authorize the juvenile court of any other county to do one or both of the following, when it will facilitate the disposition of the case without adverse effect on the interests of the child or ward:
 
-(1) The court may: (a) Conduct a hearing into the facts alleged to bring the child within the jurisdiction of the juvenile court; (b) Determine the facts; (c) Enter an order including the court’s findings; and (d) Notify the court in which the case is pending.
+(1) The court may:
 
-(2) The court may assume jurisdiction over the case and administer protection supervision of the ward, when the court in which the proceeding is pending: (a) Finds that the ward has moved to the other county or orders as part of its disposition of the proceeding that legal custody of the ward be given to a person residing in the other county; and (b) Is advised that the court of the other county will accept the wardship and jurisdiction of the case. The county accepting wardship and jurisdiction shall pay the cost of administering protective supervision of the ward, unless the transferring and receiving counties otherwise agree. The county transferring jurisdiction shall pay the cost of transporting the ward, unless the transferring and receiving counties otherwise agree. [1993 c.33 §59; 2003 c.396 §38; 2017 c.252 §19] 
+(a) Conduct a hearing into the facts alleged to bring the child within the jurisdiction of the juvenile court;
+
+(b) Determine the facts;
+
+(c) Enter an order including the court’s findings; and
+
+(d) Notify the court in which the case is pending.
+
+(2) The court may assume jurisdiction over the case and administer protection supervision of the ward, when the court in which the proceeding is pending:
+
+(a) Finds that the ward has moved to the other county or orders as part of its disposition of the proceeding that legal custody of the ward be given to a person residing in the other county; and
+
+(b) Is advised that the court of the other county will accept the wardship and jurisdiction of the case. The county accepting wardship and jurisdiction shall pay the cost of administering protective supervision of the ward, unless the transferring and receiving counties otherwise agree. The county transferring jurisdiction shall pay the cost of transporting the ward, unless the transferring and receiving counties otherwise agree. [1993 c.33 §59; 2003 c.396 §38; 2017 c.252 §19]
 
 ## Provenance & change history
 

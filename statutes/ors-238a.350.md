@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,23 +53,17 @@ ORS 238A.350 — Individual accounts established. Chapter 238A (Chapter 238A), 2
 
 ## Full text
 
-238A.350 Individual accounts established.
+238A.350 Individual accounts established. (1) Upon any contributions being made to the individual account program by or on behalf of a member of the program, the Public Employees Retirement Board shall create the account or accounts described in this section. Each account shall be adjusted at least annually in accordance with rules adopted by the board to reflect any net earnings or losses on those contributions and to pay the reasonable administrative costs of maintaining the program to the extent the earnings on the assets of the program are insufficient to pay those costs. The adjustments described in this subsection shall continue until the account is distributed to the member or forfeited.
 
-(1) Upon any contributions being made to the individual account program by or on behalf of a member of the program, the Public Employees Retirement Board shall create the account or accounts described in this section. Each account shall be adjusted at least annually in accordance with rules adopted by the board to reflect any net earnings or losses on those contributions and to pay the reasonable administrative costs of maintaining the program to the extent the earnings on the assets of the program are insufficient to pay those costs. The adjustments described in this subsection shall continue until the account is distributed to the member or forfeited. (2)(a) The board shall establish an employee account, which shall consist of the employee contributions made by or on behalf of the member as adjusted under subsection
+(2)(a) The board shall establish an employee account, which shall consist of the employee contributions made by or on behalf of the member as adjusted under subsection (1) of this section.
 
-(1) of this section. (b) The board shall create a separate employee account for a member who becomes an active member for the purpose of service in the Legislative Assembly under ORS 237.650, which shall consist of the employee contributions made by or on behalf of the member that are attributable to the member’s legislative service, as adjusted under subsection
+(b) The board shall create a separate employee account for a member who becomes an active member for the purpose of service in the Legislative Assembly under ORS 237.650, which shall consist of the employee contributions made by or on behalf of the member that are attributable to the member’s legislative service, as adjusted under subsection (1) of this section.
 
-(1) of this section.
+(3) If the public employer agrees to make employer contributions under ORS 238A.340, the board shall establish an employer account, which shall consist of the employer contributions made on behalf of the member as adjusted under subsection (1) of this section.
 
-(3) If the public employer agrees to make employer contributions under ORS 238A.340, the board shall establish an employer account, which shall consist of the employer contributions made on behalf of the member as adjusted under subsection
+(4) If the board accepts rollover contributions on behalf of the member, the board shall establish a rollover account, which shall consist of the rollover contributions made by the member as adjusted under subsection (1) of this section. Contributions and the earnings attributable to the contributions must be accounted for separately.
 
-(1) of this section.
-
-(4) If the board accepts rollover contributions on behalf of the member, the board shall establish a rollover account, which shall consist of the rollover contributions made by the member as adjusted under subsection
-
-(1) of this section. Contributions and the earnings attributable to the contributions must be accounted for separately.
-
-(5) The board shall provide an annual statement to each active and inactive member of the program that reflects the amount credited to the accounts established under this section. The statement shall reflect whether the member is vested in the employer account under the provisions of ORS 238A.320. [2003 c.733 §37; 2013 s.s. c.3 §13] 
+(5) The board shall provide an annual statement to each active and inactive member of the program that reflects the amount credited to the accounts established under this section. The statement shall reflect whether the member is vested in the employer account under the provisions of ORS 238A.320. [2003 c.733 §37; 2013 s.s. c.3 §13]
 
 ## Provenance & change history
 

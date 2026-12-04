@@ -23,7 +23,7 @@ enacted: 1955
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,11 @@ ORS 51.140 — Office, courtroom and clerical assistance; books, office equipmen
 
 (1) May provide for the office of the justice of the peace the office and courtroom and clerical assistance necessary to enable the justice of the peace to effectuate the prompt, efficient and dignified administration of justice.
 
-(2) Shall provide for the office of the justice of the peace: (a) The books, records, forms, papers, stationery, postage and office equipment and supplies necessary in the proper keeping of the records and files of the judicial office and the transaction of the business thereof. (b) The latest edition of the Oregon Revised Statutes and all official materials published from time to time to supplement such edition. [Amended by 1955 c.448 §1; 1957 c.180 §1]
+(2) Shall provide for the office of the justice of the peace:
+
+(a) The books, records, forms, papers, stationery, postage and office equipment and supplies necessary in the proper keeping of the records and files of the judicial office and the transaction of the business thereof.
+
+(b) The latest edition of the Oregon Revised Statutes and all official materials published from time to time to supplement such edition. [Amended by 1955 c.448 §1; 1957 c.180 §1]
 
 ## Provenance & change history
 

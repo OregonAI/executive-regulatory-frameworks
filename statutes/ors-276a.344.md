@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,13 +50,27 @@ ORS 276A.344 — Policies and standards; national security threat; rules. Chapte
 
 ## Full text
 
-276A.344 Policies and standards; national security threat; rules.
+276A.344 Policies and standards; national security threat; rules. (1) The State Chief Information Officer shall adopt:
 
-(1) The State Chief Information Officer shall adopt: (a) Rules pertaining to the designation of a corporate entity as a covered vendor under ORS 276A.340 (3)(g); and (b) Policies and standards for state agencies to implement the provisions of ORS 276A.342.
+(a) Rules pertaining to the designation of a corporate entity as a covered vendor under ORS 276A.340 (3)(g); and
 
-(2) The rules adopted under this section must include: (a) The definition of “national security threat” for purposes of protecting state information technology assets; (b) Criteria and a process for determining when a corporate entity poses a national security threat; and (c) Criteria and a process for determining when a corporate entity no longer poses a national security threat.
+(b) Policies and standards for state agencies to implement the provisions of ORS 276A.342.
 
-(3) The policies and standards adopted under this section must include: (a) The procedures for providing state agencies, the Secretary of State and the State Treasurer notice that a corporate entity is designated or no longer designated a covered vendor under ORS 276A.340 (3)(g); (b) The time schedules for implementing the requirements under ORS 276A.342 with regard to a corporate entity that is designated a covered vendor by the State Chief Information Officer; and (c) The time schedules for incorporating the requirements under ORS 276A.342 into a state agency’s information security plans, standards or measures. [2023 c.256 §3; 2025 c.396 §2] 
+(2) The rules adopted under this section must include:
+
+(a) The definition of “national security threat” for purposes of protecting state information technology assets;
+
+(b) Criteria and a process for determining when a corporate entity poses a national security threat; and
+
+(c) Criteria and a process for determining when a corporate entity no longer poses a national security threat.
+
+(3) The policies and standards adopted under this section must include:
+
+(a) The procedures for providing state agencies, the Secretary of State and the State Treasurer notice that a corporate entity is designated or no longer designated a covered vendor under ORS 276A.340 (3)(g);
+
+(b) The time schedules for implementing the requirements under ORS 276A.342 with regard to a corporate entity that is designated a covered vendor by the State Chief Information Officer; and
+
+(c) The time schedules for incorporating the requirements under ORS 276A.342 into a state agency’s information security plans, standards or measures. [2023 c.256 §3; 2025 c.396 §2]
 
 ## Provenance & change history
 

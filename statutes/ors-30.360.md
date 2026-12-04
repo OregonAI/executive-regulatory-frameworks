@@ -23,7 +23,7 @@ enacted: 1959
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 30.360 — Governmental unit as defendant in actions involving liens on real
 
 ## Full text
 
-30.360 Governmental unit as defendant in actions involving liens on realty.
-
-(1) In any suit, action or proceeding brought in any circuit court of this state, affecting the title to real property on which a governmental unit has, or claims to have, a lien, other than a suit, action or proceeding to foreclose tax liens or special improvement liens, the governmental unit may be made a party defendant, and its rights or interests adjudicated. When property has been or is acquired in the name of a governmental unit upon which there are valid, unpaid special improvement liens at the time of the acquisition, the governmental unit may be made a party defendant in a suit to foreclose the lien.
+30.360 Governmental unit as defendant in actions involving liens on realty. (1) In any suit, action or proceeding brought in any circuit court of this state, affecting the title to real property on which a governmental unit has, or claims to have, a lien, other than a suit, action or proceeding to foreclose tax liens or special improvement liens, the governmental unit may be made a party defendant, and its rights or interests adjudicated. When property has been or is acquired in the name of a governmental unit upon which there are valid, unpaid special improvement liens at the time of the acquisition, the governmental unit may be made a party defendant in a suit to foreclose the lien.
 
 (2) In any suit, action or proceeding brought in any circuit court of this state involving the title to real property where a governmental unit has record title to contested real property, the governmental unit may be made a party defendant, and its rights or interests adjudicated.
 
 (3) In no event shall any money judgment be rendered or recovery made against a governmental unit in any suit, action or proceeding brought under the provisions of this section.
 
-(4) For the purposes of this section, “governmental unit” means the State of Oregon or any county, incorporated city, school district or other public corporation of like character in this state. [Amended by 1959 c.586 §1; 1993 c.289 §2] 
+(4) For the purposes of this section, “governmental unit” means the State of Oregon or any county, incorporated city, school district or other public corporation of like character in this state. [Amended by 1959 c.586 §1; 1993 c.289 §2]
 
 ## Provenance & change history
 

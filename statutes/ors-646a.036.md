@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 646A.036 — Contracts and rules; delivery to buyer. Chapter 646A (Chapter 6
 
 ## Full text
 
-646A.036 Contracts and rules; delivery to buyer. Upon request, a health spa must deliver to a prospective buyer copies of the contract required by ORS 646A.034, and the rules of the health spa if not stated in the contract, and must allow the prospective buyer to retain the copies so provided. [Formerly 646.676] 
+646A.036 Contracts and rules; delivery to buyer. Upon request, a health spa must deliver to a prospective buyer copies of the contract required by ORS 646A.034, and the rules of the health spa if not stated in the contract, and must allow the prospective buyer to retain the copies so provided. [Formerly 646.676]
 
 ## Provenance & change history
 

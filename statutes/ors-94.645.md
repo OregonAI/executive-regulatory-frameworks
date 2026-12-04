@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 94.645 — Adoption of annual budget. Chapter 94 (Real Property Development)
 
 ## Full text
 
-94.645 Adoption of annual budget.
-
-(1) The board of directors at least annually shall adopt a budget for the planned community.
+94.645 Adoption of annual budget. (1) The board of directors at least annually shall adopt a budget for the planned community.
 
 (2) The budget shall include moneys to be allocated to the reserve account under ORS 94.595.
 
 (3) Within 30 days after adopting the annual budget for the planned community, the board of directors shall provide a summary of the budget to all owners.
 
-(4) If the board fails to adopt a budget, the last adopted annual budget shall continue in effect. [1981 c.782 §39; 1999 c.677 §16; 2007 c.409 §8a] 
+(4) If the board fails to adopt a budget, the last adopted annual budget shall continue in effect. [1981 c.782 §39; 1999 c.677 §16; 2007 c.409 §8a]
 
 ## Provenance & change history
 

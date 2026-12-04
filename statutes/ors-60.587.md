@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 60.587 — Procedure if shareholder dissatisfied with payment or offer. Chap
 
 ## Full text
 
-60.587 Procedure if shareholder dissatisfied with payment or offer.
+60.587 Procedure if shareholder dissatisfied with payment or offer. (1) A dissenter may notify the corporation in writing of the dissenter’s own estimate of the fair value of the dissenter’s shares and amount of interest due, and demand payment of the dissenter’s estimate, less any payment under ORS 60.577 or reject the corporation’s offer under ORS 60.584 and demand payment of the dissenter’s estimate of the fair value of the dissenter’s shares and interest due, if:
 
-(1) A dissenter may notify the corporation in writing of the dissenter’s own estimate of the fair value of the dissenter’s shares and amount of interest due, and demand payment of the dissenter’s estimate, less any payment under ORS 60.577 or reject the corporation’s offer under ORS 60.584 and demand payment of the dissenter’s estimate of the fair value of the dissenter’s shares and interest due, if: (a) The dissenter believes that the amount paid under ORS 60.577 or offered under ORS 60.584 is less than the fair value of the dissenter’s shares or that the interest due is incorrectly calculated; (b) The corporation fails to make payment under ORS 60.577 within 60 days after the date set for demanding payment; or (c) The corporation, having failed to take the proposed action, does not return the deposited certificates or release the transfer restrictions imposed on uncertificated shares within 60 days after the date set for demanding payment.
+(a) The dissenter believes that the amount paid under ORS 60.577 or offered under ORS 60.584 is less than the fair value of the dissenter’s shares or that the interest due is incorrectly calculated;
 
-(2) A dissenter waives the right to demand payment under this section unless the dissenter notifies the corporation of the dissenter’s demand in writing under subsection
+(b) The corporation fails to make payment under ORS 60.577 within 60 days after the date set for demanding payment; or
 
-(1) of this section within 30 days after the corporation made or offered payment for the dissenter’s shares. [1987 c.52 §135] (Judicial Appraisal of Shares) 
+(c) The corporation, having failed to take the proposed action, does not return the deposited certificates or release the transfer restrictions imposed on uncertificated shares within 60 days after the date set for demanding payment.
+
+(2) A dissenter waives the right to demand payment under this section unless the dissenter notifies the corporation of the dissenter’s demand in writing under subsection (1) of this section within 30 days after the corporation made or offered payment for the dissenter’s shares. [1987 c.52 §135]
+
+(Judicial Appraisal of Shares)
 
 ## Provenance & change history
 

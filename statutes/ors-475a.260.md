@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -66,7 +66,7 @@ ORS 475A.260 — Properties of license. Chapter 475A (Chapter 475A), 2025 Editio
 
 (8) Is not subject to attachment or execution.
 
-(9) Does not descend by the laws of testate or intestate devolution. [2021 c.1 §17] 
+(9) Does not descend by the laws of testate or intestate devolution. [2021 c.1 §17]
 
 ## Provenance & change history
 

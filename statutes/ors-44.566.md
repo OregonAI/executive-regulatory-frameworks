@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 44.566 — Provisions not applicable if public body a party. Chapter 44 (Wit
 
 ## Full text
 
-44.566 Provisions not applicable if public body a party. ORS 44.550 to 44.566 shall not apply to any proceeding in which a public body is a party. For the purposes of this section, “public body” has the meaning given in ORS 30.260. [1991 c.550 §9] Note: See note under 44.550. 
+44.566 Provisions not applicable if public body a party. ORS 44.550 to 44.566 shall not apply to any proceeding in which a public body is a party. For the purposes of this section, “public body” has the meaning given in ORS 30.260. [1991 c.550 §9]
+
+Note: See note under 44.550.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 12.430 — Claims based on law of other states; limitation period. Chapter 1
 
 ## Full text
 
-12.430 Claims based on law of other states; limitation period.
+12.430 Claims based on law of other states; limitation period. (1) Except as provided by ORS 12.450, if a claim is substantively based:
 
-(1) Except as provided by ORS 12.450, if a claim is substantively based: (a) Upon the law of one other state, the limitation period of that state applies; or (b) Upon the law of more than one state, the limitation period of one of those states, chosen by the law of conflict of laws of this state, applies.
+(a) Upon the law of one other state, the limitation period of that state applies; or
 
-(2) The limitation period of this state applies to all other claims. [1987 c.536 §2] Note: See note under 12.410. 
+(b) Upon the law of more than one state, the limitation period of one of those states, chosen by the law of conflict of laws of this state, applies.
+
+(2) The limitation period of this state applies to all other claims. [1987 c.536 §2]
+
+Note: See note under 12.410.
 
 ## Provenance & change history
 

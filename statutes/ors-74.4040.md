@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 74.4040 — Bank not obligated to pay check more than six months old. Chapte
 
 ## Full text
 
-74.4040 Bank not obligated to pay check more than six months old. A bank is under no obligation to a customer having a checking account to pay a check, other than a certified check, which is presented more than six months after its date, but it may charge its customer’s account for a payment made thereafter in good faith. [1961 c.726 §74.4040] 
+74.4040 Bank not obligated to pay check more than six months old. A bank is under no obligation to a customer having a checking account to pay a check, other than a certified check, which is presented more than six months after its date, but it may charge its customer’s account for a payment made thereafter in good faith. [1961 c.726 §74.4040]
 
 ## Provenance & change history
 

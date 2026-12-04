@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 3.225 — Establishing specialized subject-matter departments; approval by C
 
 ## Full text
 
-3.225 Establishing specialized subject-matter departments; approval by Chief Justice; eligibility and assignment of judges. Subject to the approval of the Chief Justice of the Supreme Court, a circuit court, by rule under ORS 3.220, may establish specialized subject-matter departments of the court, and may modify or abolish departments so established. Any judge of the court may act in any department so established or modified by rule. The presiding judge for the judicial district may assign any judge of the court to act in any department so established or modified by rule. [1981 c.215 §1; 1995 c.781 §8] 
+3.225 Establishing specialized subject-matter departments; approval by Chief Justice; eligibility and assignment of judges. Subject to the approval of the Chief Justice of the Supreme Court, a circuit court, by rule under ORS 3.220, may establish specialized subject-matter departments of the court, and may modify or abolish departments so established. Any judge of the court may act in any department so established or modified by rule. The presiding judge for the judicial district may assign any judge of the court to act in any department so established or modified by rule. [1981 c.215 §1; 1995 c.781 §8]
 
 ## Provenance & change history
 

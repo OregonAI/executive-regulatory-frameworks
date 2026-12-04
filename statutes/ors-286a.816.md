@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,9 +52,27 @@ ORS 286A.816 — Definitions for ORS 286A.816 to 286A.826. Chapter 286A (Chapter
 
 (1) “Article XI-Q bonds” means general obligation bonds issued under the authority of Article XI-Q of the Oregon Constitution.
 
-(2) “Bond-related costs” means: (a) The costs of paying the principal of, the interest on and the premium, if any, on Article XI-Q bonds. (b) The costs and expenses of issuing, administering and maintaining Article XI-Q bonds including, but not limited to, the costs and expenses of: (A) Redeeming Article XI-Q bonds. (B) Paying amounts due in connection with credit enhancement devices or agreements for exchange of interest rates. (C) Paying the fees, administrative costs and expenses of the State Treasurer, the Oregon Department of Administrative Services or the project agency, including the costs of consultants or advisers retained by the State Treasurer, the department or the project agency. (c) The costs of funding reserves for the Article XI-Q bonds. (d) Capitalized interest for the Article XI-Q bonds. (e) Rebates or penalties due to the United States in connection with the Article XI-Q bonds. (f) Any other costs or expenses that the State Treasurer, the department or the project agency determines are necessary or desirable in connection with issuing and maintaining the Article XI-Q bonds.
+(2) “Bond-related costs” means:
 
-(3) “Project agency” means a state agency that administers a project that is financed with Article XI-Q bond proceeds. [2011 c.14 §2] 
+(a) The costs of paying the principal of, the interest on and the premium, if any, on Article XI-Q bonds.
+
+(b) The costs and expenses of issuing, administering and maintaining Article XI-Q bonds including, but not limited to, the costs and expenses of:
+
+(A) Redeeming Article XI-Q bonds.
+
+(B) Paying amounts due in connection with credit enhancement devices or agreements for exchange of interest rates.
+
+(C) Paying the fees, administrative costs and expenses of the State Treasurer, the Oregon Department of Administrative Services or the project agency, including the costs of consultants or advisers retained by the State Treasurer, the department or the project agency.
+
+(c) The costs of funding reserves for the Article XI-Q bonds.
+
+(d) Capitalized interest for the Article XI-Q bonds.
+
+(e) Rebates or penalties due to the United States in connection with the Article XI-Q bonds.
+
+(f) Any other costs or expenses that the State Treasurer, the department or the project agency determines are necessary or desirable in connection with issuing and maintaining the Article XI-Q bonds.
+
+(3) “Project agency” means a state agency that administers a project that is financed with Article XI-Q bond proceeds. [2011 c.14 §2]
 
 ## Provenance & change history
 

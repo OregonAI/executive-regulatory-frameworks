@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 62.145 — Membership. Chapter 62 (Cooperatives), 2025 Edition.
 
 ## Full text
 
-62.145 Membership.
-
-(1) Membership in a cooperative is conditioned on ownership of a share of membership stock or payment of a membership fee as set forth in the articles. If the articles so provide, the bylaws may authorize a procedure by which the membership fee initially stated in the articles pursuant to ORS 62.513 (1)(c) may be changed without filing amended or restated articles. The bylaws of a cooperative may authorize membership conditioned upon payment of part of the membership fee or payment for part of the membership stock subscribed for and compliance with an agreement to pay the balance.
+62.145 Membership. (1) Membership in a cooperative is conditioned on ownership of a share of membership stock or payment of a membership fee as set forth in the articles. If the articles so provide, the bylaws may authorize a procedure by which the membership fee initially stated in the articles pursuant to ORS 62.513 (1)(c) may be changed without filing amended or restated articles. The bylaws of a cooperative may authorize membership conditioned upon payment of part of the membership fee or payment for part of the membership stock subscribed for and compliance with an agreement to pay the balance.
 
 (2) Qualifications for membership and method of acceptance of members shall be as set forth in the bylaws of the cooperative.
 
-(3) Bylaws may provide for termination of membership and the conditions and terms thereof. [1957 c.716 §9; 1995 c.195 §2] 
+(3) Bylaws may provide for termination of membership and the conditions and terms thereof. [1957 c.716 §9; 1995 c.195 §2]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,7 +51,7 @@ ORS 9.320 — Necessity for employment of attorney; effect of employment. Chapte
 
 ## Full text
 
-9.320 Necessity for employment of attorney; effect of employment. Any action, suit, or proceeding may be prosecuted or defended by a party in person, or by attorney, except that the state or a party that is not a natural person appears by attorney in all cases, unless otherwise specifically provided by law. Where a party appears by attorney, the written proceedings must be in the name of the attorney, who is the sole representative of the client of the attorney as between the client and the adverse party, except as provided in ORS 9.310. [Amended by 1975 c.451 §171; 2015 c.7 §1] 
+9.320 Necessity for employment of attorney; effect of employment. Any action, suit, or proceeding may be prosecuted or defended by a party in person, or by attorney, except that the state or a party that is not a natural person appears by attorney in all cases, unless otherwise specifically provided by law. Where a party appears by attorney, the written proceedings must be in the name of the attorney, who is the sole representative of the client of the attorney as between the client and the adverse party, except as provided in ORS 9.310. [Amended by 1975 c.451 §171; 2015 c.7 §1]
 
 ## Provenance & change history
 

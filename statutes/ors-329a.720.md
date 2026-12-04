@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 329A.720 — Findings. Chapter 329A (Chapter 329A), 2025 Edition.
 
 ## Full text
 
-329A.720 Findings.
-
-(1) Early educational investments are severely underfunded.
+329A.720 Findings. (1) Early educational investments are severely underfunded.
 
 (2) There is a shortage of affordable and accessible child care in this state.
 
@@ -62,7 +60,9 @@ ORS 329A.720 — Findings. Chapter 329A (Chapter 329A), 2025 Edition.
 
 (6) Sustained public investment and technical assistance are necessary to overcome constraints and incentivize the development and expansion of early learning and care resources in this state.
 
-(7) The purpose of ORS 329A.720 to 329A.732 is to provide financial assistance to eligible applicants for activities that promote increased early learning and care capacity across the state, in an amount determined on a case-by-case basis by the Oregon Business Development Department. [2023 c.523 §1] Note: 329A.720 to 329A.732 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 329A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(7) The purpose of ORS 329A.720 to 329A.732 is to provide financial assistance to eligible applicants for activities that promote increased early learning and care capacity across the state, in an amount determined on a case-by-case basis by the Oregon Business Development Department. [2023 c.523 §1]
+
+Note: 329A.720 to 329A.732 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 329A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

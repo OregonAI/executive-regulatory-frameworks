@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 475C.913 — Petitioning for disease or condition to be included as debilita
 
 ## Full text
 
-475C.913 Petitioning for disease or condition to be included as debilitating medical condition; rules. Any person may petition the Oregon Health Authority to request that a disease or condition be included among the diseases and conditions that qualify as debilitating medical conditions under ORS 475C.770 to 475C.919. The authority shall adopt rules establishing the procedure for filing a petition under this section and the manner by which the authority evaluates a request made under this section. Rules adopted under this section must require the authority to approve or deny a petition within 180 days of receiving the petition. Denial of a petition is a final agency action subject to judicial review. [Formerly 475B.946] 
+475C.913 Petitioning for disease or condition to be included as debilitating medical condition; rules. Any person may petition the Oregon Health Authority to request that a disease or condition be included among the diseases and conditions that qualify as debilitating medical conditions under ORS 475C.770 to 475C.919. The authority shall adopt rules establishing the procedure for filing a petition under this section and the manner by which the authority evaluates a request made under this section. Rules adopted under this section must require the authority to approve or deny a petition within 180 days of receiving the petition. Denial of a petition is a final agency action subject to judicial review. [Formerly 475B.946]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 24.370 — Procedure for recognition of foreign-country judgment. Chapter 24
 
 ## Full text
 
-24.370 Procedure for recognition of foreign-country judgment.
+24.370 Procedure for recognition of foreign-country judgment. (1) If recognition of a foreign-country judgment is sought as an original matter, the issue of recognition shall be raised by filing an action seeking recognition of the foreign-country judgment.
 
-(1) If recognition of a foreign-country judgment is sought as an original matter, the issue of recognition shall be raised by filing an action seeking recognition of the foreign-country judgment.
-
-(2) If recognition of a foreign-country judgment is sought in a pending action, the issue of recognition may be raised by counterclaim, cross-claim or affirmative defense. [2009 c.48 §5] 
+(2) If recognition of a foreign-country judgment is sought in a pending action, the issue of recognition may be raised by counterclaim, cross-claim or affirmative defense. [2009 c.48 §5]
 
 ## Provenance & change history
 

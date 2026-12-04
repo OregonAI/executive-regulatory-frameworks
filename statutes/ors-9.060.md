@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.060 — President, president-elect and immediate past president. Chapter 9
 
 ## Full text
 
-9.060 President, president-elect and immediate past president. A president and president-elect shall be elected by the governors each year immediately following the annual election of governors and before the newly elected governors have qualified. The president and president-elect shall be elected from among the board members. All officers shall continue in office until their successors are elected and qualify. Vacancies in any of the offices shall be filled by the board by appointment for the remainder of the term. Upon completion of the term for which the president is elected or appointed, the president becomes the immediate past president and shall serve as a nonvoting, ex officio member of the board for one year. All officers shall take office as provided by the bar bylaws. [Amended by 1985 c.512 §2; 1991 c.726 §1; 1995 c.302 §3; 2017 c.94 §13; 2023 c.5 §1] 
+9.060 President, president-elect and immediate past president. A president and president-elect shall be elected by the governors each year immediately following the annual election of governors and before the newly elected governors have qualified. The president and president-elect shall be elected from among the board members. All officers shall continue in office until their successors are elected and qualify. Vacancies in any of the offices shall be filled by the board by appointment for the remainder of the term. Upon completion of the term for which the president is elected or appointed, the president becomes the immediate past president and shall serve as a nonvoting, ex officio member of the board for one year. All officers shall take office as provided by the bar bylaws. [Amended by 1985 c.512 §2; 1991 c.726 §1; 1995 c.302 §3; 2017 c.94 §13; 2023 c.5 §1]
 
 ## Provenance & change history
 

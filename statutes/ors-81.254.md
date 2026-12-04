@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 81.254 — Confirmation of existence of any effective financing statement; f
 
 ## Full text
 
-81.254 Confirmation of existence of any effective financing statement; fee; rules.
-
-(1) On request, the Secretary of State shall furnish to persons not registered under ORS 81.251 oral confirmation within 24 hours of the existence of any effective financing statement followed by written confirmation to any buyer of farm products buying from a debtor or commission merchant or selling agent selling for a seller covered by such statement.
+81.254 Confirmation of existence of any effective financing statement; fee; rules. (1) On request, the Secretary of State shall furnish to persons not registered under ORS 81.251 oral confirmation within 24 hours of the existence of any effective financing statement followed by written confirmation to any buyer of farm products buying from a debtor or commission merchant or selling agent selling for a seller covered by such statement.
 
 (2) The request for oral confirmation shall be in writing and shall be presented to the office of the Secretary of State during normal business hours.
 
@@ -58,7 +56,7 @@ ORS 81.254 — Confirmation of existence of any effective financing statement; f
 
 (4) Oral confirmation shall be followed by written confirmation from the Secretary of State within 48 hours after the oral confirmation.
 
-(5) The Secretary of State shall by rule prescribe the service fees for processing oral and written confirmation requests on effective financing statements. [Formerly 80.121] 
+(5) The Secretary of State shall by rule prescribe the service fees for processing oral and written confirmation requests on effective financing statements. [Formerly 80.121]
 
 ## Provenance & change history
 

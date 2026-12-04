@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 419A.269 — Effect of expunction; confidentiality violations; penalties. Ch
 
 ## Full text
 
-419A.269 Effect of expunction; confidentiality violations; penalties.
+419A.269 Effect of expunction; confidentiality violations; penalties. (1) Upon issuance of a notice of expunction under ORS 419A.267 or entry of an expunction judgment under ORS 419A.261 or 419A.262, the contact that is the subject of the expunged record may not be disclosed by any agency. An agency that is subject to a notice of expunction or an expunction judgment shall respond to any inquiry about the contact by indicating that no record or reference concerning the contact exists.
 
-(1) Upon issuance of a notice of expunction under ORS 419A.267 or entry of an expunction judgment under ORS 419A.261 or 419A.262, the contact that is the subject of the expunged record may not be disclosed by any agency. An agency that is subject to a notice of expunction or an expunction judgment shall respond to any inquiry about the contact by indicating that no record or reference concerning the contact exists.
+(2) A person who is the subject of a record that has been expunged under ORS 419A.261, 419A.262 or 419A.267 may assert that the record never existed and that the contact that was the subject of the record never occurred without incurring a penalty for perjury or false swearing under the laws of this state.
 
-(2) A person who is the subject of a record that has been expunged under ORS 419A.261, 419A.262 or 419A.267 may assert that the record never existed and that the contact that was the subject of the record never occurred without incurring a penalty for perjury or false swearing under the laws of this state. (3)(a) The juvenile department may destroy any records in the juvenile department’s possession relating to the subject person’s contact under ORS 419B.100 if the records are duplicate copies of records maintained by the Department of Human Services. The destruction of records related to the subject person’s contact under ORS 419B.100 pursuant to this paragraph does not constitute expunction. (b) The juvenile department is not required to maintain and may destroy any records in the juvenile department’s possession relating to the subject person’s record of a motor vehicle, boating or game violation waived to the criminal or municipal court pursuant to ORS 419C.370. The destruction of records related to the subject person’s record of a motor vehicle, boating or game violation pursuant to this paragraph does not constitute expunction.
+(3)(a) The juvenile department may destroy any records in the juvenile department’s possession relating to the subject person’s contact under ORS 419B.100 if the records are duplicate copies of records maintained by the Department of Human Services. The destruction of records related to the subject person’s contact under ORS 419B.100 pursuant to this paragraph does not constitute expunction.
+
+(b) The juvenile department is not required to maintain and may destroy any records in the juvenile department’s possession relating to the subject person’s record of a motor vehicle, boating or game violation waived to the criminal or municipal court pursuant to ORS 419C.370. The destruction of records related to the subject person’s record of a motor vehicle, boating or game violation pursuant to this paragraph does not constitute expunction.
 
 (4) Juvenile courts, by court rule or by order related to a particular matter, may direct that records concerning a subject person be destroyed. No records may be destroyed until at least three years have elapsed after the date of the subject’s most recent termination. In the event the record has been expunged, the expunction judgment and list of complying and noncomplying agencies may not be destroyed, but shall be preserved under seal. The destruction of records under this subsection does not constitute expunction.
 
@@ -64,7 +66,7 @@ ORS 419A.269 — Effect of expunction; confidentiality violations; penalties. Ch
 
 (8) Intentional violation of the confidentiality provisions of this section by a public employee is cause for dismissal.
 
-(9) A person who releases all or part of an expunged record commits a Class A violation. [2021 c.585 §3; 2023 c.182 §7; 2025 c.487 §5] 
+(9) A person who releases all or part of an expunged record commits a Class A violation. [2021 c.585 §3; 2023 c.182 §7; 2025 c.487 §5]
 
 ## Provenance & change history
 

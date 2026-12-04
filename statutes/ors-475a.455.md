@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 475A.455 — Prohibition against psilocybin service facilitator consuming ps
 
 ## Full text
 
-475A.455 Prohibition against psilocybin service facilitator consuming psilocybin product. A psilocybin service facilitator may not consume a psilocybin product during an administration session that the psilocybin service facilitator is supervising. [2021 c.1 §58] Note: As originally enacted by the people, the leadline to ORS 475A.455 read “Prohibition against psilocybin service facilitator consuming a psilocybin product during an administration session.” The leadline was changed by editorial action. 
+475A.455 Prohibition against psilocybin service facilitator consuming psilocybin product. A psilocybin service facilitator may not consume a psilocybin product during an administration session that the psilocybin service facilitator is supervising. [2021 c.1 §58]
+
+Note: As originally enacted by the people, the leadline to ORS 475A.455 read “Prohibition against psilocybin service facilitator consuming a psilocybin product during an administration session.” The leadline was changed by editorial action.
 
 ## Provenance & change history
 

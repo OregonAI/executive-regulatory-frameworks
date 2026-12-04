@@ -23,7 +23,7 @@ enacted: 1979
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 44.320 — Authority to take testimony and administer oath or affirmation. C
 
 ## Full text
 
-44.320 Authority to take testimony and administer oath or affirmation. Every court, judge, clerk of a court, justice of the peace, certified shorthand reporter as defined in ORS 8.415 or notary public is authorized to take testimony in any action or proceeding, as are other persons in particular cases authorized by statute or the Oregon Rules of Civil Procedure and is authorized to administer oaths and affirmations generally, and every such other person in the particular case authorized. [Amended by 1979 c.284 §81; 1989 c.1055 §13; 1997 c.249 §21] 
+44.320 Authority to take testimony and administer oath or affirmation. Every court, judge, clerk of a court, justice of the peace, certified shorthand reporter as defined in ORS 8.415 or notary public is authorized to take testimony in any action or proceeding, as are other persons in particular cases authorized by statute or the Oregon Rules of Civil Procedure and is authorized to administer oaths and affirmations generally, and every such other person in the particular case authorized. [Amended by 1979 c.284 §81; 1989 c.1055 §13; 1997 c.249 §21]
 
 ## Provenance & change history
 

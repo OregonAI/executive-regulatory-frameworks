@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,11 @@ ORS 35.500 — Definitions for ORS 35.500 to 35.530. Chapter 35 (Eminent Domain;
 
 35.500 Definitions for ORS 35.500 to 35.530. As used in ORS 35.500 to 35.530:
 
-(1) “Displaced person” means any person who moves, or is required to move the person’s residence and personal property incident thereto, or the person’s business or farm operation as a result of: (a) Acquisition of the real property, in whole or in part, by a public entity; or (b) Receipt of a written order by such person from a public entity to vacate the property for public use.
+(1) “Displaced person” means any person who moves, or is required to move the person’s residence and personal property incident thereto, or the person’s business or farm operation as a result of:
+
+(a) Acquisition of the real property, in whole or in part, by a public entity; or
+
+(b) Receipt of a written order by such person from a public entity to vacate the property for public use.
 
 (2) “Federal Act” means the Uniform Relocation Assistance and Real Property Acquisition Policies Act of 1970 (P.L. 91-646, 42 U.S.C. 4601 et seq.) as in effect on January 1, 2003.
 
@@ -58,7 +62,7 @@ ORS 35.500 — Definitions for ORS 35.500 to 35.530. Chapter 35 (Eminent Domain;
 
 (4) “Public use” means a use for which real property may be acquired by a public entity as provided by law.
 
-(5) “Real property” or any interest therein includes tenements and hereditaments, and includes every interest, freehold and chattel, legal and equitable, present and future, vested and contingent, in such tenements and hereditaments. [Formerly 281.045] 
+(5) “Real property” or any interest therein includes tenements and hereditaments, and includes every interest, freehold and chattel, legal and equitable, present and future, vested and contingent, in such tenements and hereditaments. [Formerly 281.045]
 
 ## Provenance & change history
 

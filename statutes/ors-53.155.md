@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 53.155 — Filing complaint as commencement of action. Chapter 53 (Criminal 
 
 ## Full text
 
-53.155 Filing complaint as commencement of action. In a justice court, a criminal action is commenced by the filing of the complaint therein, verified by the oath of the person commencing the action, who is thereafter known as the complainant. [Formerly 156.020] 
+53.155 Filing complaint as commencement of action. In a justice court, a criminal action is commenced by the filing of the complaint therein, verified by the oath of the person commencing the action, who is thereafter known as the complainant. [Formerly 156.020]
 
 ## Provenance & change history
 

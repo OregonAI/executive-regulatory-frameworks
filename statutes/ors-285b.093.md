@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 285B.093 — Oregon Targeted Development Account; purpose; exemption from mi
 
 ## Full text
 
-285B.093 Oregon Targeted Development Account; purpose; exemption from minimum interest rate.
-
-(1) The Oregon Business Development Commission may establish the Oregon Targeted Development Account as an account within the Oregon Business Development Fund.
+285B.093 Oregon Targeted Development Account; purpose; exemption from minimum interest rate. (1) The Oregon Business Development Commission may establish the Oregon Targeted Development Account as an account within the Oregon Business Development Fund.
 
 (2) The purpose of the Oregon Targeted Development Account is to promote cooperation and foster partnership among the commission, the Oregon Business Development Department and financial institutions in Oregon to encourage investment in distressed areas, as defined by the department.
 
-(3) The department may make loans from the Oregon Targeted Development Account in distressed areas without regard to the minimum rate of interest that is otherwise applicable under ORS 285B.062. The department may make loans in distressed areas at an interest rate that is determined by the commission. [1999 c.247 §1; 2003 c.167 §6; 2007 c.804 §48; 2009 c.830 §61] 
+(3) The department may make loans from the Oregon Targeted Development Account in distressed areas without regard to the minimum rate of interest that is otherwise applicable under ORS 285B.062. The department may make loans in distressed areas at an interest rate that is determined by the commission. [1999 c.247 §1; 2003 c.167 §6; 2007 c.804 §48; 2009 c.830 §61]
 
 ## Provenance & change history
 

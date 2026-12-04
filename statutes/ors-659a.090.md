@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -64,9 +64,21 @@ ORS 659A.090 — Definitions for ORS 659A.090 to 659A.099. Chapter 659A (Chapter
 
 (1) Notwithstanding ORS 659A.001, “employee” means an individual who performs services for compensation for an employer for an average of at least 20 hours per week. “Employee” includes all individuals employed at any site owned or operated by an employer, but does not include independent contractors.
 
-(2) Notwithstanding ORS 659A.001, “employer” means: (a) A person, firm, corporation, partnership, legal representative or other business entity that engages in any business, industry, profession or activity in this state and that employs 25 or more persons in the State of Oregon for each working day during each of 20 or more calendar workweeks in the year in which leave is taken under ORS 659A.093 or the year immediately preceding the year in which the leave is to be taken; (b) The state, and a department, agency, board or commission of the state; and (c) A local government, including, but not limited to, a county, city, town, municipal corporation, independent public corporation or political subdivision of the state.
+(2) Notwithstanding ORS 659A.001, “employer” means:
 
-(3) “Period of military conflict” means a period of war: (a) Declared by the United States Congress; (b) Declared by executive order of the President of the United States; or (c) In which a reserve component of the Armed Forces of the United States is ordered to active duty pursuant to Title 32 of the United States Code or section 12301 or 12302 of Title 10 of the United States Code. [2009 c.559 §3] 
+(a) A person, firm, corporation, partnership, legal representative or other business entity that engages in any business, industry, profession or activity in this state and that employs 25 or more persons in the State of Oregon for each working day during each of 20 or more calendar workweeks in the year in which leave is taken under ORS 659A.093 or the year immediately preceding the year in which the leave is to be taken;
+
+(b) The state, and a department, agency, board or commission of the state; and
+
+(c) A local government, including, but not limited to, a county, city, town, municipal corporation, independent public corporation or political subdivision of the state.
+
+(3) “Period of military conflict” means a period of war:
+
+(a) Declared by the United States Congress;
+
+(b) Declared by executive order of the President of the United States; or
+
+(c) In which a reserve component of the Armed Forces of the United States is ordered to active duty pursuant to Title 32 of the United States Code or section 12301 or 12302 of Title 10 of the United States Code. [2009 c.559 §3]
 
 ## Provenance & change history
 

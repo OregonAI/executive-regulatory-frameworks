@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,17 @@ ORS 94.867 — Judicial declaration of failure in management. Chapter 94 (Real P
 
 ## Full text
 
-94.867 Judicial declaration of failure in management.
+94.867 Judicial declaration of failure in management. (1) A court of competent jurisdiction, upon petition by timeshare owners constituting at least 10 percent of the total number of timeshare owners in a timeshare plan, may declare a failure in the management of the timeshare plan and timeshare property and appoint a trustee to assume the duties of a managing entity for the timeshare plan, if the court finds that:
 
-(1) A court of competent jurisdiction, upon petition by timeshare owners constituting at least 10 percent of the total number of timeshare owners in a timeshare plan, may declare a failure in the management of the timeshare plan and timeshare property and appoint a trustee to assume the duties of a managing entity for the timeshare plan, if the court finds that: (a) The management of the timeshare plan and timeshare property has failed to carry out the duties of a managing entity under the timeshare instrument and ORS 94.846 to 94.858; (b) The rights of the timeshare owners under the timeshare instrument will be substantially impaired if a trustee is not appointed; and (c) No reasonable alternative exists to appointment of a trustee to perform the functions of a managing entity.
+(a) The management of the timeshare plan and timeshare property has failed to carry out the duties of a managing entity under the timeshare instrument and ORS 94.846 to 94.858;
 
-(2) The court may attach such conditions and terms to its appointment of a trustee under subsection
+(b) The rights of the timeshare owners under the timeshare instrument will be substantially impaired if a trustee is not appointed; and
 
-(1) of this section as the court considers necessary to protect the rights of timeshare owners under the timeshare instrument.
+(c) No reasonable alternative exists to appointment of a trustee to perform the functions of a managing entity.
 
-(3) The trustee shall send a copy of the court’s decision to the Real Estate Commissioner. [1983 c.530 §15; 1991 c.64 §3] 
+(2) The court may attach such conditions and terms to its appointment of a trustee under subsection (1) of this section as the court considers necessary to protect the rights of timeshare owners under the timeshare instrument.
+
+(3) The trustee shall send a copy of the court’s decision to the Real Estate Commissioner. [1983 c.530 §15; 1991 c.64 §3]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1971
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 35.285 — Distribution of deposits; effect of withdrawal on appeal. Chapter
 
 ## Full text
 
-35.285 Distribution of deposits; effect of withdrawal on appeal.
+35.285 Distribution of deposits; effect of withdrawal on appeal. (1) The court may distribute all or any part of the funds deposited by a condemner to the persons entitled thereto for or on account of the just compensation to be awarded in the action, upon such terms and conditions as may appear just and reasonable.
 
-(1) The court may distribute all or any part of the funds deposited by a condemner to the persons entitled thereto for or on account of the just compensation to be awarded in the action, upon such terms and conditions as may appear just and reasonable.
-
-(2) Any persons entitled to withdraw any or all of the deposit, as provided by subsection
-
-(1) of this section, may do so at any time without waiving rights of appeal provided by ORS 35.355. [1971 c.741 §12] 
+(2) Any persons entitled to withdraw any or all of the deposit, as provided by subsection (1) of this section, may do so at any time without waiving rights of appeal provided by ORS 35.355. [1971 c.741 §12]
 
 ## Provenance & change history
 

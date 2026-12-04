@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 65.551 — Prohibited distributions. Chapter 65 (Nonprofit Corporations), 20
 
 ## Full text
 
-65.551 Prohibited distributions. Except as authorized by ORS 65.554, a corporation shall not make any distributions. [1989 c.1010 §128] 
+65.551 Prohibited distributions. Except as authorized by ORS 65.554, a corporation shall not make any distributions. [1989 c.1010 §128]
 
 ## Provenance & change history
 

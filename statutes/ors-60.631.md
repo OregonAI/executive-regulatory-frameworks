@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,21 @@ ORS 60.631 — Articles of dissolution. Chapter 60 (Private Corporations), 2025 
 
 ## Full text
 
-60.631 Articles of dissolution.
+60.631 Articles of dissolution. (1) At any time after dissolution is authorized, the corporation may dissolve by delivering to the office for filing articles of dissolution setting forth:
 
-(1) At any time after dissolution is authorized, the corporation may dissolve by delivering to the office for filing articles of dissolution setting forth: (a) The name of the corporation; (b) The date dissolution was authorized; (c) If dissolution was approved by the shareholders: (A) The number of votes entitled to be cast on the proposal to dissolve; and (B) The total number of votes cast for and against dissolution and a statement that the number cast for dissolution was sufficient for approval; and (d) If voting by voting groups is required, the information required by paragraph (c) of this subsection separately provided for each voting group entitled to vote separately on the plan to dissolve.
+(a) The name of the corporation;
 
-(2) A corporation is dissolved upon the effective date of its articles of dissolution. [1987 c.52 §141] 
+(b) The date dissolution was authorized;
+
+(c) If dissolution was approved by the shareholders:
+
+(A) The number of votes entitled to be cast on the proposal to dissolve; and
+
+(B) The total number of votes cast for and against dissolution and a statement that the number cast for dissolution was sufficient for approval; and
+
+(d) If voting by voting groups is required, the information required by paragraph (c) of this subsection separately provided for each voting group entitled to vote separately on the plan to dissolve.
+
+(2) A corporation is dissolved upon the effective date of its articles of dissolution. [1987 c.52 §141]
 
 ## Provenance & change history
 

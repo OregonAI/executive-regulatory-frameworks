@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,9 +60,17 @@ ORS 87.685 — Definitions for ORS 87.685 to 87.695. Chapter 87 (Statutory Liens
 
 (5) “Personal property” means movable property that is not affixed to land and includes, but is not limited to, goods, merchandise, household items and watercraft.
 
-(6) “Rental agreement” means a written agreement or lease that establishes or modifies terms, conditions, rules or any other provisions concerning an occupant’s use and occupancy of a self-service storage facility. (7)(a) “Self-service storage facility” means real property that is designed and used for renting or leasing individual storage space to occupants who have exclusive access to the storage space to store or remove personal property. (b) “Self-service storage facility” does not include: (A) A warehouse or other facility that a person uses to store personal property for which the person that operates the facility issues a warehouse receipt, bill of lading or other document of title under ORS chapter 77; or (B) Real property that a person uses for residential purposes.
+(6) “Rental agreement” means a written agreement or lease that establishes or modifies terms, conditions, rules or any other provisions concerning an occupant’s use and occupancy of a self-service storage facility.
 
-(8) “Verified mail” means any method of mailing that the United States Postal Service or a private delivery service offers that provides evidence of mailing. [1997 c.374 §2; 2009 c.181 §111; 2013 c.209 §3] 
+(7)(a) “Self-service storage facility” means real property that is designed and used for renting or leasing individual storage space to occupants who have exclusive access to the storage space to store or remove personal property.
+
+(b) “Self-service storage facility” does not include:
+
+(A) A warehouse or other facility that a person uses to store personal property for which the person that operates the facility issues a warehouse receipt, bill of lading or other document of title under ORS chapter 77; or
+
+(B) Real property that a person uses for residential purposes.
+
+(8) “Verified mail” means any method of mailing that the United States Postal Service or a private delivery service offers that provides evidence of mailing. [1997 c.374 §2; 2009 c.181 §111; 2013 c.209 §3]
 
 ## Provenance & change history
 

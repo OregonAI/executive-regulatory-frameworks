@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 79A.6120 — UCC 9-612. Timeliness of notification before disposition of col
 
 ## Full text
 
-79A.6120 UCC 9-612. Timeliness of notification before disposition of collateral.
+79A.6120 UCC 9-612. Timeliness of notification before disposition of collateral. (1) Except as otherwise provided in subsection (2) of this section, a notification of disposition sent after default and 15 days or more before the earliest time of disposition, as set forth in the notification, is sent within a reasonable time before the disposition.
 
-(1) Except as otherwise provided in subsection
-
-(2) of this section, a notification of disposition sent after default and 15 days or more before the earliest time of disposition, as set forth in the notification, is sent within a reasonable time before the disposition.
-
-(2) In a transaction other than a consumer transaction, a notification of disposition sent after default and 10 days or more before the earliest time of disposition set forth in the notification is sent within a reasonable time before the disposition. [Formerly 79.0612] 
+(2) In a transaction other than a consumer transaction, a notification of disposition sent after default and 10 days or more before the earliest time of disposition set forth in the notification is sent within a reasonable time before the disposition. [Formerly 79.0612]
 
 ## Provenance & change history
 

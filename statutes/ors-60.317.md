@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 60.317 — Staggered terms for directors. Chapter 60 (Private Corporations),
 
 ## Full text
 
-60.317 Staggered terms for directors.
-
-(1) The articles of incorporation or the bylaws may provide for staggering the terms of directors by dividing the total number of directors into two or three groups, with each group to be as nearly equal in number as possible.
+60.317 Staggered terms for directors. (1) The articles of incorporation or the bylaws may provide for staggering the terms of directors by dividing the total number of directors into two or three groups, with each group to be as nearly equal in number as possible.
 
 (2) If the terms of the directors are staggered, the terms of directors in the first group expire at the first annual shareholders’ meeting after their election, the terms of the second group expire at the second annual shareholders’ meeting after their election and the terms of the third group, if any, expire at the third annual shareholders’ meeting after their election. At each annual shareholders’ meeting held thereafter, directors shall be chosen for a term of two years or three years, as the case may be, to succeed those whose terms expire.
 
-(3) If the corporation has cumulative voting, terms of directors may be staggered only if authorized by the articles of incorporation and each group of directors contains at least three members. [1987 c.52 §73; 1989 c.1040 §21; 2003 c.80 §11; 2005 c.92 §1] 
+(3) If the corporation has cumulative voting, terms of directors may be staggered only if authorized by the articles of incorporation and each group of directors contains at least three members. [1987 c.52 §73; 1989 c.1040 §21; 2003 c.80 §11; 2005 c.92 §1]
 
 ## Provenance & change history
 

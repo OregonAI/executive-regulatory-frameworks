@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 78.1130 — Statute of frauds inapplicable. Chapter 78 (Investment Securitie
 
 ## Full text
 
-78.1130 Statute of frauds inapplicable. A contract or modification of a contract for the sale or purchase of a security is enforceable whether or not there is a writing signed or record authenticated by a party against whom enforcement is sought, even if the contract or modification is not capable of performance within one year of its making. [1995 c.328 §13] 
+78.1130 Statute of frauds inapplicable. A contract or modification of a contract for the sale or purchase of a security is enforceable whether or not there is a writing signed or record authenticated by a party against whom enforcement is sought, even if the contract or modification is not capable of performance within one year of its making. [1995 c.328 §13]
 
 ## Provenance & change history
 

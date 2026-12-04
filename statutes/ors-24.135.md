@@ -23,7 +23,7 @@ enacted: 1979
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 24.135 — Grounds for staying enforcement of judgment; security for satisfa
 
 ## Full text
 
-24.135 Grounds for staying enforcement of judgment; security for satisfaction of judgment; fees.
-
-(1) If the judgment debtor shows the court of any county that an appeal from the foreign judgment is pending or will be taken, or that a stay of execution has been granted, the court shall stay enforcement of the foreign judgment until the appeal is concluded, the time for appeal expires, or the stay of execution expires or is vacated, upon proof that the judgment debtor has furnished the security for the satisfaction of the judgment required by the state in which it was rendered.
+24.135 Grounds for staying enforcement of judgment; security for satisfaction of judgment; fees. (1) If the judgment debtor shows the court of any county that an appeal from the foreign judgment is pending or will be taken, or that a stay of execution has been granted, the court shall stay enforcement of the foreign judgment until the appeal is concluded, the time for appeal expires, or the stay of execution expires or is vacated, upon proof that the judgment debtor has furnished the security for the satisfaction of the judgment required by the state in which it was rendered.
 
 (2) If the judgment debtor shows the court of any county any ground upon which enforcement of a judgment of any court of any county of this state would be stayed, the court shall stay enforcement of the foreign judgment for an appropriate period, upon requiring the same security for satisfaction of the judgment which is required in this state.
 
-(3) Any person making an appearance in proceedings related to foreign judgments filed under ORS 24.115, including a judgment debtor filing a proceeding seeking a stay of judgment under this section or otherwise seeking relief from enforcement of the judgment, must pay a filing fee of $190. [1979 c.577 §4; 2011 c.595 §33; 2017 c.663 §7a; 2019 c.605 §8] 
+(3) Any person making an appearance in proceedings related to foreign judgments filed under ORS 24.115, including a judgment debtor filing a proceeding seeking a stay of judgment under this section or otherwise seeking relief from enforcement of the judgment, must pay a filing fee of $190. [1979 c.577 §4; 2011 c.595 §33; 2017 c.663 §7a; 2019 c.605 §8]
 
 ## Provenance & change history
 

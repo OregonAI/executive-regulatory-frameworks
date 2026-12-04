@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 3.311 — Delivery of order to reference judge; notice of time and place of 
 
 ## Full text
 
-3.311 Delivery of order to reference judge; notice of time and place of trial; procedure; witnesses.
-
-(1) Upon entry of an order of the presiding judge for a judicial district referring an action under ORS 3.305, the clerk of the court shall cause a copy of the order to be delivered to the reference judge. Upon receipt of the copy of the order, the reference judge shall set the action for trial on reference at a time and in a place agreeable to the parties.
+3.311 Delivery of order to reference judge; notice of time and place of trial; procedure; witnesses. (1) Upon entry of an order of the presiding judge for a judicial district referring an action under ORS 3.305, the clerk of the court shall cause a copy of the order to be delivered to the reference judge. Upon receipt of the copy of the order, the reference judge shall set the action for trial on reference at a time and in a place agreeable to the parties.
 
 (2) At least five days before the date set for a trial on reference, the reference judge shall notify the clerk of the court of the time and place of the trial. The clerk shall post a notice of the time and place of the trial in a conspicuous place for trial notices at the principal location for the sitting of the court in the county in which the action is commenced.
 
@@ -64,7 +62,9 @@ ORS 3.311 — Delivery of order to reference judge; notice of time and place of 
 
 (7) The parties may procure the attendance of witnesses before the reference judge by the issuance and service of subpoenas as provided in ORCP 55. If, without adequate excuse, a witness fails to appear or give evidence, that witness may be punished as for a contempt by the reference judge and be subjected to the consequences, penalties and remedies provided in ORCP 55 G.
 
-(8) Reference judges may conduct proceedings for the imposition of remedial sanctions under ORS 33.055, but may not conduct proceedings for the imposition of punitive sanctions under ORS 33.065. [1983 c.704 §3; 1991 c.724 §15a; 1995 c.781 §12] Note: ORCP 55 was repealed and replaced by the Council on Court Procedures Amendments promulgated on December 8, 2018, and effective January 1, 2020. The text of 3.311 was not amended by enactment of the Legislative Assembly to reflect the repeal. Editorial adjustment of 3.311 for the repeal of ORCP 55 has not been made. See the ORCP 55 Cross-Reference Chart available from the Council on Court Procedures. 
+(8) Reference judges may conduct proceedings for the imposition of remedial sanctions under ORS 33.055, but may not conduct proceedings for the imposition of punitive sanctions under ORS 33.065. [1983 c.704 §3; 1991 c.724 §15a; 1995 c.781 §12]
+
+Note: ORCP 55 was repealed and replaced by the Council on Court Procedures Amendments promulgated on December 8, 2018, and effective January 1, 2020. The text of 3.311 was not amended by enactment of the Legislative Assembly to reflect the repeal. Editorial adjustment of 3.311 for the repeal of ORCP 55 has not been made. See the ORCP 55 Cross-Reference Chart available from the Council on Court Procedures.
 
 ## Provenance & change history
 

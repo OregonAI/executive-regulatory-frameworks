@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 475C.121 — Exclusively medical licensee designation for marijuana producer
 
 ## Full text
 
-475C.121 Exclusively medical licensee designation for marijuana producer.
+475C.121 Exclusively medical licensee designation for marijuana producer. (1) The Oregon Liquor and Cannabis Commission shall designate any marijuana producer that holds a license issued under ORS 475C.065 and that is registered under ORS 475C.137 as an exclusively medical licensee if the marijuana producer attests, in a form and manner prescribed by the commission, to:
 
-(1) The Oregon Liquor and Cannabis Commission shall designate any marijuana producer that holds a license issued under ORS 475C.065 and that is registered under ORS 475C.137 as an exclusively medical licensee if the marijuana producer attests, in a form and manner prescribed by the commission, to: (a) Producing marijuana only for medical purposes; and (b) Transferring usable marijuana only to marijuana processors registered under ORS 475C.141, marijuana wholesalers registered under ORS 475C.145, marijuana retailers registered under ORS 475C.149, registry identification cardholders and designated primary caregivers.
+(a) Producing marijuana only for medical purposes; and
 
-(2) If the commission makes a designation under this section, the commission shall keep a record of the designation. [Formerly 475B.122] 
+(b) Transferring usable marijuana only to marijuana processors registered under ORS 475C.141, marijuana wholesalers registered under ORS 475C.145, marijuana retailers registered under ORS 475C.149, registry identification cardholders and designated primary caregivers.
+
+(2) If the commission makes a designation under this section, the commission shall keep a record of the designation. [Formerly 475B.122]
 
 ## Provenance & change history
 

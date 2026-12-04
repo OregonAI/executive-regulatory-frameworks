@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 70.335 — Who may wind up partnership affairs. Chapter 70 (Limited Partners
 
 ## Full text
 
-70.335 Who may wind up partnership affairs. Except as provided in the partnership agreement, the general partners who have not wrongfully dissolved a limited partnership or, if no such general partners, the limited partners, may wind up the limited partnership’s affairs. However, the circuit court upon cause shown may wind up the limited partnership’s affairs upon application of any partner, or the partner’s legal representative or assignee. [1985 c.677 §47] 
+70.335 Who may wind up partnership affairs. Except as provided in the partnership agreement, the general partners who have not wrongfully dissolved a limited partnership or, if no such general partners, the limited partners, may wind up the limited partnership’s affairs. However, the circuit court upon cause shown may wind up the limited partnership’s affairs upon application of any partner, or the partner’s legal representative or assignee. [1985 c.677 §47]
 
 ## Provenance & change history
 

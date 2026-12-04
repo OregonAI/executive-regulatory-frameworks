@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,11 +49,27 @@ ORS 25.715 — Child support paid from security deposit. Chapter 25 (Child Suppo
 
 ## Full text
 
-25.715 Child support paid from security deposit.
+25.715 Child support paid from security deposit. (1) The court may order that the portion of a security deposit made under ORS 135.265 that would otherwise be returned to the person who made the deposit or the amount of child support arrearages, whichever is less, be paid to an obligee or the Division of Child Support of the Department of Justice if:
 
-(1) The court may order that the portion of a security deposit made under ORS 135.265 that would otherwise be returned to the person who made the deposit or the amount of child support arrearages, whichever is less, be paid to an obligee or the Division of Child Support of the Department of Justice if: (a) The defendant is an obligor who owes child support arrearages; (b) The obligee or the administrator has filed a motion requesting the court to make such an order; (c) The obligee or the administrator has served the defendant with a copy of the motion; (d) The defendant has an opportunity to respond and request a hearing; and (e) The court has determined that such an order is appropriate.
+(a) The defendant is an obligor who owes child support arrearages;
 
-(2) The court may order that a portion of a security deposit that is forfeited under ORS 135.280 be paid to the division and be applied to any unsatisfied child support judgment and to provide security for child support payments in accordance with ORS 25.230 if: (a) The defendant is an obligor who owes child support; (b) The administrator has filed a motion requesting the court to make such an order; (c) The motion specifies the amount to be applied to the child support judgment under ORS 135.280; and (d) The court has determined that such an order is appropriate. [1999 c.1030 §5; 2001 c.705 §1; 2011 c.597 §40] 
+(b) The obligee or the administrator has filed a motion requesting the court to make such an order;
+
+(c) The obligee or the administrator has served the defendant with a copy of the motion;
+
+(d) The defendant has an opportunity to respond and request a hearing; and
+
+(e) The court has determined that such an order is appropriate.
+
+(2) The court may order that a portion of a security deposit that is forfeited under ORS 135.280 be paid to the division and be applied to any unsatisfied child support judgment and to provide security for child support payments in accordance with ORS 25.230 if:
+
+(a) The defendant is an obligor who owes child support;
+
+(b) The administrator has filed a motion requesting the court to make such an order;
+
+(c) The motion specifies the amount to be applied to the child support judgment under ORS 135.280; and
+
+(d) The court has determined that such an order is appropriate. [1999 c.1030 §5; 2001 c.705 §1; 2011 c.597 §40]
 
 ## Provenance & change history
 

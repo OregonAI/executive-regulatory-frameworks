@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 98.342 — Miscellaneous personal property held for another person. Chapter 
 
 ## Full text
 
-98.342 Miscellaneous personal property held for another person.
+98.342 Miscellaneous personal property held for another person. (1) All intangible personal property, not otherwise covered by ORS 98.302 to 98.436 and 98.992, including any income or increment thereon and deducting any lawful charges, that is held or owing in the ordinary course of the holder’s business and has remained unclaimed by the owner for more than three years after it became payable or distributable is presumed abandoned.
 
-(1) All intangible personal property, not otherwise covered by ORS 98.302 to 98.436 and 98.992, including any income or increment thereon and deducting any lawful charges, that is held or owing in the ordinary course of the holder’s business and has remained unclaimed by the owner for more than three years after it became payable or distributable is presumed abandoned.
-
-(2) Property is payable or distributable for the purpose of ORS 98.302 to 98.436 and 98.992 notwithstanding the owner’s failure to make demand or to present any instrument or document required to receive payment. [1957 c.670 §11; 1983 c.716 §7; 2001 c.302 §7] 
+(2) Property is payable or distributable for the purpose of ORS 98.302 to 98.436 and 98.992 notwithstanding the owner’s failure to make demand or to present any instrument or document required to receive payment. [1957 c.670 §11; 1983 c.716 §7; 2001 c.302 §7]
 
 ## Provenance & change history
 

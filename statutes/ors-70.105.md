@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,11 @@ ORS 70.105 — Remedy for false statements in certificate. Chapter 70 (Limited P
 
 (1) Any party to the certificate who knew, and any general partner who knew or should have known, the statement to be false at the time the certificate was executed; or
 
-(2) Any general partner who: (a) After the certificate was executed, knew or should have known that any arrangement or other fact described in the certificate had changed, thus making any material statement in the certificate false; and (b) Had a reasonably sufficient time before the statement was relied upon to cancel or amend the certificate, or to file a petition for its cancellation or amendment under ORS 70.095. [1985 c.677 §15] 
+(2) Any general partner who:
+
+(a) After the certificate was executed, knew or should have known that any arrangement or other fact described in the certificate had changed, thus making any material statement in the certificate false; and
+
+(b) Had a reasonably sufficient time before the statement was relied upon to cancel or amend the certificate, or to file a petition for its cancellation or amendment under ORS 70.095. [1985 c.677 §15]
 
 ## Provenance & change history
 

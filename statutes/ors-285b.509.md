@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 285B.509 — Agreements between primary sponsor and United States. Chapter 2
 
 ## Full text
 
-285B.509 Agreements between primary sponsor and United States. The primary sponsors of projects listed in ORS 285B.503 are authorized to enter into agreements with agencies of the United States for the project and, notwithstanding any other provision of law, may each agree to be bound by any requirement imposed by an Act of the United States Congress as a condition of federal participation in the project. [1997 c.644 §11] Note: See note under 285B.500. 
+285B.509 Agreements between primary sponsor and United States. The primary sponsors of projects listed in ORS 285B.503 are authorized to enter into agreements with agencies of the United States for the project and, notwithstanding any other provision of law, may each agree to be bound by any requirement imposed by an Act of the United States Congress as a condition of federal participation in the project. [1997 c.644 §11]
+
+Note: See note under 285B.500.
 
 ## Provenance & change history
 

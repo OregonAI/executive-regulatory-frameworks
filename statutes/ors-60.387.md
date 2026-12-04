@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -62,7 +62,7 @@ ORS 60.387 — Definitions for ORS 60.387 to 60.414. Chapter 60 (Private Corpora
 
 (6) “Party” includes an individual who was, is or is threatened to be made a named defendant or respondent in a proceeding.
 
-(7) “Proceeding” means any threatened, pending or completed action, suit or proceeding, whether civil, criminal, administrative or investigative and whether formal or informal. [1987 c.52 §94] 
+(7) “Proceeding” means any threatened, pending or completed action, suit or proceeding, whether civil, criminal, administrative or investigative and whether formal or informal. [1987 c.52 §94]
 
 ## Provenance & change history
 

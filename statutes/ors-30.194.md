@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,19 +56,19 @@ ORS 30.194 — Prohibitions relating to cable services. Chapter 30 (Actions and 
 
 (3) Modify, alter or maintain a modification or alteration to a device installed by a cable operator if the modification or alteration is for the purpose of intercepting or otherwise receiving cable service without authorization from or payment to the cable operator;
 
-(4) Possess, with intent to receive cable services without authorization from or payment to a cable operator, a printed circuit board or other device designed in whole or in part to facilitate: (a) Receiving cable services offered for sale over a cable system; or (b) Performing or facilitating any act described in subsections
+(4) Possess, with intent to receive cable services without authorization from or payment to a cable operator, a printed circuit board or other device designed in whole or in part to facilitate:
 
-(1) to
+(a) Receiving cable services offered for sale over a cable system; or
 
-(3) of this section;
+(b) Performing or facilitating any act described in subsections (1) to (3) of this section;
 
-(5) Manufacture, import into this state, distribute, sell, lease or offer for sale or lease, with intent to promote the receipt of cable services without authorization from or payment to a cable operator, any printed circuit board, plan or other device, or a kit for such a device, designed in whole or in part to facilitate: (a) Receiving cable services offered for sale over a cable system; or (b) Performing or facilitating any act described in subsections
+(5) Manufacture, import into this state, distribute, sell, lease or offer for sale or lease, with intent to promote the receipt of cable services without authorization from or payment to a cable operator, any printed circuit board, plan or other device, or a kit for such a device, designed in whole or in part to facilitate:
 
-(1) to
+(a) Receiving cable services offered for sale over a cable system; or
 
-(3) of this section; or
+(b) Performing or facilitating any act described in subsections (1) to (3) of this section; or
 
-(6) Fail to return or surrender, upon demand and after service has been terminated, equipment provided by a cable operator to receive cable service. [1999 c.705 §2] 
+(6) Fail to return or surrender, upon demand and after service has been terminated, equipment provided by a cable operator to receive cable service. [1999 c.705 §2]
 
 ## Provenance & change history
 

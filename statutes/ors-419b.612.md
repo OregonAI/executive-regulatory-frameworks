@@ -23,7 +23,7 @@ enacted: 2020
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,9 @@ ORS 419B.612 — Best interests of Indian child. Chapter 419B (Chapter 419B), 20
 
 (4) The value to the Indian child of establishing, developing or maintaining a political, cultural, social and spiritual relationship with the Indian child’s tribe and tribal community; and
 
-(5) The importance to the Indian child of the Indian tribe’s ability to maintain the tribe’s existence and integrity in promotion of the stability and security of Indian children and families. [2020 s.s.1 c.14 §5; 2021 c.398 §49] Note: See note under 419B.600. 
+(5) The importance to the Indian child of the Indian tribe’s ability to maintain the tribe’s existence and integrity in promotion of the stability and security of Indian children and families. [2020 s.s.1 c.14 §5; 2021 c.398 §49]
+
+Note: See note under 419B.600.
 
 ## Provenance & change history
 

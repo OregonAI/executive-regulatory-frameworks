@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,29 @@ ORS 74.2130 — Medium and time of settlement by bank. Chapter 74 (Bank Deposits
 
 ## Full text
 
-74.2130 Medium and time of settlement by bank.
+74.2130 Medium and time of settlement by bank. (1) With respect to settlement by a bank, the medium and time of settlement may be prescribed by Federal Reserve regulations or circulars, clearing house rules and the like, or agreement. In the absence of such prescription:
 
-(1) With respect to settlement by a bank, the medium and time of settlement may be prescribed by Federal Reserve regulations or circulars, clearing house rules and the like, or agreement. In the absence of such prescription: (a) The medium of settlement is cash or credit to an account in a Federal Reserve Bank of or specified by the person to receive settlement; and (b) The time of settlement is: (A) With respect to tender of settlement by cash, a cashier’s check or teller’s check, when the cash or check is sent or delivered; (B) With respect to tender of settlement by credit in an account in a Federal Reserve Bank, when the credit is made; (C) With respect to tender of settlement by a credit or debit to an account in a bank, when the credit or debit is made or, in the case of tender of settlement by authority to charge an account, when the authority is sent or delivered; or (D) With respect to tender of settlement by a funds transfer, when payment is made pursuant to subsection
+(a) The medium of settlement is cash or credit to an account in a Federal Reserve Bank of or specified by the person to receive settlement; and
 
-(1) of this section or ORS 74A.4060 to the person receiving settlement.
+(b) The time of settlement is:
 
-(2) If the tender of settlement is not by a medium authorized by subsection
+(A) With respect to tender of settlement by cash, a cashier’s check or teller’s check, when the cash or check is sent or delivered;
 
-(1) of this section or the time of settlement is not fixed by subsection
+(B) With respect to tender of settlement by credit in an account in a Federal Reserve Bank, when the credit is made;
 
-(1) of this section, no settlement occurs until the tender of settlement is accepted by the person receiving settlement.
+(C) With respect to tender of settlement by a credit or debit to an account in a bank, when the credit or debit is made or, in the case of tender of settlement by authority to charge an account, when the authority is sent or delivered; or
 
-(3) If settlement for an item is made by cashier’s check or teller’s check and the person receiving settlement, before its midnight deadline: (a) Presents or forwards the check for collection, settlement is final when the check is finally paid; or (b) Fails to present or forward the check for collection, settlement is final at the midnight deadline of the person receiving settlement.
+(D) With respect to tender of settlement by a funds transfer, when payment is made pursuant to subsection (1) of this section or ORS 74A.4060 to the person receiving settlement.
 
-(4) If settlement for an item is made by giving authority to charge the account of the bank giving settlement in the bank receiving settlement, settlement is final when the charge is made by the bank receiving settlement if there are funds available in the account for the amount of the item. [1961 c.726 §74.2130; 1993 c.545 §96] 
+(2) If the tender of settlement is not by a medium authorized by subsection (1) of this section or the time of settlement is not fixed by subsection (1) of this section, no settlement occurs until the tender of settlement is accepted by the person receiving settlement.
+
+(3) If settlement for an item is made by cashier’s check or teller’s check and the person receiving settlement, before its midnight deadline:
+
+(a) Presents or forwards the check for collection, settlement is final when the check is finally paid; or
+
+(b) Fails to present or forward the check for collection, settlement is final at the midnight deadline of the person receiving settlement.
+
+(4) If settlement for an item is made by giving authority to charge the account of the bank giving settlement in the bank receiving settlement, settlement is final when the charge is made by the bank receiving settlement if there are funds available in the account for the amount of the item. [1961 c.726 §74.2130; 1993 c.545 §96]
 
 ## Provenance & change history
 

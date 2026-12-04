@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 98.376 — Periods of limitation not a bar. Chapter 98 (Lost, Unclaimed or A
 
 ## Full text
 
-98.376 Periods of limitation not a bar. The expiration of any period of time specified by statute or court order, during which an action, suit or proceeding may be commenced or enforced to obtain payment of a claim for money or recovery of property, does not prevent the money or property from being presumed abandoned and does not affect any duty to file a report required by ORS 98.352 or to pay or deliver unclaimed property to the State Treasurer. This section does not affect any property interests that vested prior to August 20, 1957. [1957 c.670 §18; 1983 c.716 §14; 1993 c.694 §12; 2019 c.678 §17] 
+98.376 Periods of limitation not a bar. The expiration of any period of time specified by statute or court order, during which an action, suit or proceeding may be commenced or enforced to obtain payment of a claim for money or recovery of property, does not prevent the money or property from being presumed abandoned and does not affect any duty to file a report required by ORS 98.352 or to pay or deliver unclaimed property to the State Treasurer. This section does not affect any property interests that vested prior to August 20, 1957. [1957 c.670 §18; 1983 c.716 §14; 1993 c.694 §12; 2019 c.678 §17]
 
 ## Provenance & change history
 

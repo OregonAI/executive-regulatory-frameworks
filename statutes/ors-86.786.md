@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,25 +48,19 @@ ORS 86.786 — Request for information from trustee. Chapter 86 (Mortgages; Trus
 
 ## Full text
 
-86.786 Request for information from trustee.
+86.786 Request for information from trustee. (1) Not later than 15 days before the date of a sale of property set forth in the notice of sale under ORS 86.771, the grantor, an occupant, a holder of a junior lien or any other person interested in bidding at the sale may send a written request to the trustee requesting that the trustee provide a written statement of information as described in ORS 86.789.
 
-(1) Not later than 15 days before the date of a sale of property set forth in the notice of sale under ORS 86.771, the grantor, an occupant, a holder of a junior lien or any other person interested in bidding at the sale may send a written request to the trustee requesting that the trustee provide a written statement of information as described in ORS 86.789.
+(2) The written request under subsection (1) of this section shall be sent to the trustee at the address given in the notice of sale by:
 
-(2) The written request under subsection
+(a) Certified mail, return receipt requested; or
 
-(1) of this section shall be sent to the trustee at the address given in the notice of sale by: (a) Certified mail, return receipt requested; or (b) Personal delivery.
+(b) Personal delivery.
 
-(3) The written request under subsection
+(3) The written request under subsection (1) of this section shall include a mailing address, a facsimile number or an electronic mail address to which the trustee shall send the written statement of information.
 
-(1) of this section shall include a mailing address, a facsimile number or an electronic mail address to which the trustee shall send the written statement of information.
+(4) The trustee is not required to respond to a written request that does not include an address, facsimile number or electronic mail address described in subsection (3) of this section.
 
-(4) The trustee is not required to respond to a written request that does not include an address, facsimile number or electronic mail address described in subsection
-
-(3) of this section.
-
-(5) Upon receiving a written request under subsection
-
-(1) of this section, the trustee shall send the written statement of information to the address, facsimile number or electronic mail address provided in the written request at least seven days prior to the date of the sale. If the person requesting the written statement of information provided a mailing address, the trustee shall send the written statement of information by certified mail, return receipt requested and by first class mail. [Formerly 86.757] 
+(5) Upon receiving a written request under subsection (1) of this section, the trustee shall send the written statement of information to the address, facsimile number or electronic mail address provided in the written request at least seven days prior to the date of the sale. If the person requesting the written statement of information provided a mailing address, the trustee shall send the written statement of information by certified mail, return receipt requested and by first class mail. [Formerly 86.757]
 
 ## Provenance & change history
 

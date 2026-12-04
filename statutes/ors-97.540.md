@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 97.540 — Commission, bonus or rebate for recommendation of cemetery. Chapt
 
 ## Full text
 
-97.540 Commission, bonus or rebate for recommendation of cemetery. No person shall pay, cause to be paid or offer to pay, and no person, firm or corporation shall receive, directly or indirectly, except as provided in ORS 97.530, any commission, bonus, rebate or other thing of value in consideration of recommending or causing a dead human body to be disposed of in any cemetery. Each violation of this section constitutes a separate offense. 
+97.540 Commission, bonus or rebate for recommendation of cemetery. No person shall pay, cause to be paid or offer to pay, and no person, firm or corporation shall receive, directly or indirectly, except as provided in ORS 97.530, any commission, bonus, rebate or other thing of value in consideration of recommending or causing a dead human body to be disposed of in any cemetery. Each violation of this section constitutes a separate offense.
 
 ## Provenance & change history
 

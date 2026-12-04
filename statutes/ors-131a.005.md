@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,11 +50,61 @@ ORS 131A.005 — Definitions. Chapter 131A (Civil Forfeiture), 2025 Edition.
 
 131A.005 Definitions. As used in this chapter:
 
-(1) “All persons known to have an interest” means: (a) Any person who filed a notice of interest for seized property with any public office, in the manner required or permitted by law, before the property was seized for forfeiture; (b) Any person from whose custody property is seized for forfeiture; and (c) Any person who has an interest in property seized for forfeiture, including all owners and occupants of the property, whose identity and address is known or is ascertainable upon diligent inquiry and whose rights and interest in the property may be affected by the action.
+(1) “All persons known to have an interest” means:
+
+(a) Any person who filed a notice of interest for seized property with any public office, in the manner required or permitted by law, before the property was seized for forfeiture;
+
+(b) Any person from whose custody property is seized for forfeiture; and
+
+(c) Any person who has an interest in property seized for forfeiture, including all owners and occupants of the property, whose identity and address is known or is ascertainable upon diligent inquiry and whose rights and interest in the property may be affected by the action.
 
 (2) “Attorney fees” has the meaning given that term in ORCP 68 A.
 
-(3) “Financial institution” means any person lawfully conducting business as: (a) A financial institution or trust company, as those terms are defined in ORS 706.008; (b) A consumer finance company subject to the provisions of ORS chapter 725; (c) A mortgage banker or a mortgage broker as those terms are defined in ORS 86A.100, a mortgage servicing company or other mortgage company; (d) An officer, agency, department or instrumentality of the federal government, including but not limited to: (A) The Secretary of Housing and Urban Development; (B) The Federal Housing Administration; (C) The United States Department of Veterans Affairs; (D) Rural Development and the Farm Service Agency of the United States Department of Agriculture; (E) The Federal National Mortgage Association; (F) The Government National Mortgage Administration; (G) The Federal Home Loan Mortgage Corporation; (H) The Federal Agricultural Mortgage Corporation; and (I) The Small Business Administration; (e) An agency, department or instrumentality of the state, including but not limited to: (A) The Housing and Community Services Department; (B) The Department of Veterans’ Affairs; and (C) The Public Employees Retirement System; (f) An agency, department or instrumentality of any local government, as defined by ORS 174.116, or special government body, as defined by ORS 174.117, including but not limited to such agencies as the Portland Development Commission; (g) An insurer as defined in ORS 731.106; (h) A private mortgage insurance company; (i) A pension plan or fund or other retirement plan; and (j) A broker-dealer or investment adviser as defined in ORS 59.015.
+(3) “Financial institution” means any person lawfully conducting business as:
+
+(a) A financial institution or trust company, as those terms are defined in ORS 706.008;
+
+(b) A consumer finance company subject to the provisions of ORS chapter 725;
+
+(c) A mortgage banker or a mortgage broker as those terms are defined in ORS 86A.100, a mortgage servicing company or other mortgage company;
+
+(d) An officer, agency, department or instrumentality of the federal government, including but not limited to:
+
+(A) The Secretary of Housing and Urban Development;
+
+(B) The Federal Housing Administration;
+
+(C) The United States Department of Veterans Affairs;
+
+(D) Rural Development and the Farm Service Agency of the United States Department of Agriculture;
+
+(E) The Federal National Mortgage Association;
+
+(F) The Government National Mortgage Administration;
+
+(G) The Federal Home Loan Mortgage Corporation;
+
+(H) The Federal Agricultural Mortgage Corporation; and
+
+(I) The Small Business Administration;
+
+(e) An agency, department or instrumentality of the state, including but not limited to:
+
+(A) The Housing and Community Services Department;
+
+(B) The Department of Veterans’ Affairs; and
+
+(C) The Public Employees Retirement System;
+
+(f) An agency, department or instrumentality of any local government, as defined by ORS 174.116, or special government body, as defined by ORS 174.117, including but not limited to such agencies as the Portland Development Commission;
+
+(g) An insurer as defined in ORS 731.106;
+
+(h) A private mortgage insurance company;
+
+(i) A pension plan or fund or other retirement plan; and
+
+(j) A broker-dealer or investment adviser as defined in ORS 59.015.
 
 (4) “Forfeiting agency” means a public body that is seeking forfeiture of property under this chapter.
 
@@ -72,9 +122,17 @@ ORS 131A.005 — Definitions. Chapter 131A (Civil Forfeiture), 2025 Edition.
 
 (11) “Proceeds of prohibited conduct” means property derived directly or indirectly from prohibited conduct, or maintained by or realized through prohibited conduct. “Proceeds of prohibited conduct” includes any benefit, interest or property of any kind, without reduction for expenses of acquiring or maintaining the property.
 
-(12) “Prohibited conduct” means: (a) Violation of, solicitation to violate, attempt to violate or conspiracy to violate a provision of ORS 475.005 to 475.285 and 475.744 to 475.980 when the conduct constitutes the commission of a crime as described in ORS 161.515; (b) Violation of, solicitation to violate, attempt to violate or conspiracy to violate ORS 475C.337, 475C.341, 475C.345 or 475C.349 when the conduct constitutes the commission of a crime as described in ORS 161.515; (c) Violation of, solicitation to violate, attempt to violate or conspiracy to violate ORS 475C.229; (d) Violation of, solicitation to violate, attempt to violate or conspiracy to violate a provision of ORS 163.263, 163.264, 163.266 or 167.017; and (e) Other conduct that constitutes the commission of a crime as described in ORS 161.515, that provides for civil forfeiture of proceeds or instrumentalities of the conduct and that is made subject to the provisions of this chapter under ORS 131A.010
+(12) “Prohibited conduct” means:
 
-(4) or other law.
+(a) Violation of, solicitation to violate, attempt to violate or conspiracy to violate a provision of ORS 475.005 to 475.285 and 475.744 to 475.980 when the conduct constitutes the commission of a crime as described in ORS 161.515;
+
+(b) Violation of, solicitation to violate, attempt to violate or conspiracy to violate ORS 475C.337, 475C.341, 475C.345 or 475C.349 when the conduct constitutes the commission of a crime as described in ORS 161.515;
+
+(c) Violation of, solicitation to violate, attempt to violate or conspiracy to violate ORS 475C.229;
+
+(d) Violation of, solicitation to violate, attempt to violate or conspiracy to violate a provision of ORS 163.263, 163.264, 163.266 or 167.017; and
+
+(e) Other conduct that constitutes the commission of a crime as described in ORS 161.515, that provides for civil forfeiture of proceeds or instrumentalities of the conduct and that is made subject to the provisions of this chapter under ORS 131A.010 (4) or other law.
 
 (13) “Property” means any interest in anything of value, including the whole of any lot or tract of land and tangible and intangible personal property, including currency, instruments or securities or any other kind of privilege, interest, claim or right whether due or to become due.
 

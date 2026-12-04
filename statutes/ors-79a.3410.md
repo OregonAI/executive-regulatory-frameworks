@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 79A.3410 — UCC 9-341. Bank’s rights and duties with respect to deposit a
 
 (2) The bank’s knowledge of the security interest; or
 
-(3) The bank’s receipt of instructions from the secured party. [Formerly 79.0341] 
+(3) The bank’s receipt of instructions from the secured party. [Formerly 79.0341]
 
 ## Provenance & change history
 

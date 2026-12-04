@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 646A.514 — Scope of remedies. Chapter 646A (Chapter 646A), 2025 Edition.
 
 ## Full text
 
-646A.514 Scope of remedies. Remedies available under ORS 646A.508 and 646A.512 are in addition to any other remedies available under law to an aggrieved party. [Formerly 646.507] CHILDREN’S PRODUCTS 
+646A.514 Scope of remedies. Remedies available under ORS 646A.508 and 646A.512 are in addition to any other remedies available under law to an aggrieved party. [Formerly 646.507]
+
+CHILDREN’S PRODUCTS
 
 ## Provenance & change history
 

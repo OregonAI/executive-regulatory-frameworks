@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 36.680 — Judicial enforcement of preaward ruling by arbitrator. Chapter 36
 
 ## Full text
 
-36.680 Judicial enforcement of preaward ruling by arbitrator. If an arbitrator makes a preaward ruling in favor of a party to the arbitration proceeding, the party may request the arbitrator to incorporate the ruling into an award under ORS 36.685. A prevailing party may make a petition to the court for an expedited order to confirm the award under ORS 36.700, in which case the court shall summarily decide the petition. The court shall issue an order to confirm the award unless the court vacates, modifies, or corrects the award under ORS 36.705 or 36.710. [2003 c.598 §18] Note: See note under 36.600. 
+36.680 Judicial enforcement of preaward ruling by arbitrator. If an arbitrator makes a preaward ruling in favor of a party to the arbitration proceeding, the party may request the arbitrator to incorporate the ruling into an award under ORS 36.685. A prevailing party may make a petition to the court for an expedited order to confirm the award under ORS 36.700, in which case the court shall summarily decide the petition. The court shall issue an order to confirm the award unless the court vacates, modifies, or corrects the award under ORS 36.705 or 36.710. [2003 c.598 §18]
+
+Note: See note under 36.600.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 97.670 — Selling land unsuited for burials. Chapter 97 (Rights and Duties 
 
 ## Full text
 
-97.670 Selling land unsuited for burials. If in the board of directors’ opinion, any portion of the lands of a nonprofit corporation organized and existing solely for the purposes of either owning or operating a cemetery or the cremation or reduction of bodies of deceased persons and the burial and care of cremated or reduced remains is unsuitable for burial purposes or other purposes of the corporation, the board of directors may sell such portion and apply the proceeds to the general purposes of such corporation in the same proportion and manner as provided by ORS 97.660 to 97.680. [Formerly 65.865; 2021 c.296 §14] Note: See note under 97.660. 
+97.670 Selling land unsuited for burials. If in the board of directors’ opinion, any portion of the lands of a nonprofit corporation organized and existing solely for the purposes of either owning or operating a cemetery or the cremation or reduction of bodies of deceased persons and the burial and care of cremated or reduced remains is unsuitable for burial purposes or other purposes of the corporation, the board of directors may sell such portion and apply the proceeds to the general purposes of such corporation in the same proportion and manner as provided by ORS 97.660 to 97.680. [Formerly 65.865; 2021 c.296 §14]
+
+Note: See note under 97.660.
 
 ## Provenance & change history
 

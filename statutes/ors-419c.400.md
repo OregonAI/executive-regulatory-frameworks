@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 419C.400 — Conduct of hearings. Chapter 419C (Chapter 419C), 2025 Edition.
 
 ## Full text
 
-419C.400 Conduct of hearings.
-
-(1) The hearing shall be held by the court without a jury and may be continued from time to time.
+419C.400 Conduct of hearings. (1) The hearing shall be held by the court without a jury and may be continued from time to time.
 
 (2) The facts alleged in the petition showing the youth to be within the jurisdiction of the court as provided in ORS 419C.005, unless admitted, must be established beyond a reasonable doubt.
 
@@ -58,7 +56,7 @@ ORS 419C.400 — Conduct of hearings. Chapter 419C (Chapter 419C), 2025 Edition.
 
 (4) For the purpose of determining proper disposition of the youth, testimony, reports or other material relating to the youth’s mental, physical and social history and prognosis may be received by the court without regard to their competency or relevancy under the rules of evidence.
 
-(5) An adjudication by a juvenile court that a youth is within its jurisdiction is not a conviction of a crime or offense. [1993 c.33 §223; 1993 c.546 §87; 2005 c.843 §9] 
+(5) An adjudication by a juvenile court that a youth is within its jurisdiction is not a conviction of a crime or offense. [1993 c.33 §223; 1993 c.546 §87; 2005 c.843 §9]
 
 ## Provenance & change history
 

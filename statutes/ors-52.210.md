@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 52.210 — Plaintiff entitled to attachment as in circuit court. Chapter 52 
 
 ## Full text
 
-52.210 Plaintiff entitled to attachment as in circuit court. In a civil action in a justice court the plaintiff is entitled to the benefit of the provisional remedies of attachment and delivery of personal property claimed in the action, as in like cases in the circuit courts. All affidavits, orders and undertakings for these remedies are to be taken or made and filed with the justice, and the process is to be issued by and made returnable before the justice. A writ of attachment or an order for the delivery of personal property claimed in the action may be served and executed by any person authorized to serve a summons. [Amended by 1981 c.898 §41] 
+52.210 Plaintiff entitled to attachment as in circuit court. In a civil action in a justice court the plaintiff is entitled to the benefit of the provisional remedies of attachment and delivery of personal property claimed in the action, as in like cases in the circuit courts. All affidavits, orders and undertakings for these remedies are to be taken or made and filed with the justice, and the process is to be issued by and made returnable before the justice. A writ of attachment or an order for the delivery of personal property claimed in the action may be served and executed by any person authorized to serve a summons. [Amended by 1981 c.898 §41]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 86A.178 — Legislative findings regarding mortgage loan originators; prohib
 
 ## Full text
 
-86A.178 Legislative findings regarding mortgage loan originators; prohibited practice.
+86A.178 Legislative findings regarding mortgage loan originators; prohibited practice. (1) The Legislative Assembly finds and declares that:
 
-(1) The Legislative Assembly finds and declares that: (a) The public interest is served by identifying a mortgage loan originator with a specific mortgage banker or mortgage broker; and (b) The public must be protected from the conflicts of interest created when a mortgage loan originator is employed by more than one mortgage lender.
+(a) The public interest is served by identifying a mortgage loan originator with a specific mortgage banker or mortgage broker; and
 
-(2) A mortgage loan originator may not originate loans for more than one mortgage banker, mortgage broker or other mortgage lender or independent mortgage agency at the same time. [Formerly 59.967] 
+(b) The public must be protected from the conflicts of interest created when a mortgage loan originator is employed by more than one mortgage lender.
+
+(2) A mortgage loan originator may not originate loans for more than one mortgage banker, mortgage broker or other mortgage lender or independent mortgage agency at the same time. [Formerly 59.967]
 
 ## Provenance & change history
 

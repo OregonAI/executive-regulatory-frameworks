@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 459A.030 — Technical assistance to local governments. Chapter 459A (Chapte
 
 ## Full text
 
-459A.030 Technical assistance to local governments. The Department of Environmental Quality shall provide technical assistance to cities, counties or metropolitan service districts in the development, revision, amendment and implementation of local solid waste reduction, reuse and recycling and waste prevention programs and solid waste management programs that comply with the opportunity to recycle established in ORS 459A.005 and 459A.007. The department shall give special emphasis to assisting rural and remote counties. [1991 c.385 §52; 1993 c.560 §78; 2015 c.534 §17] 
+459A.030 Technical assistance to local governments. The Department of Environmental Quality shall provide technical assistance to cities, counties or metropolitan service districts in the development, revision, amendment and implementation of local solid waste reduction, reuse and recycling and waste prevention programs and solid waste management programs that comply with the opportunity to recycle established in ORS 459A.005 and 459A.007. The department shall give special emphasis to assisting rural and remote counties. [1991 c.385 §52; 1993 c.560 §78; 2015 c.534 §17]
 
 ## Provenance & change history
 

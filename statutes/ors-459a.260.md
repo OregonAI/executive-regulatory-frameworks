@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,7 +60,9 @@ ORS 459A.260 — State preemption of local laws. Chapter 459A (Chapter 459A), 20
 
 (5) Drugs administered in a clinical setting; or
 
-(6) Dialysis concentrates and solutions used for kidney dialysis in a patient’s home. [2019 c.659 §21] Note: See note under 459A.200. 
+(6) Dialysis concentrates and solutions used for kidney dialysis in a patient’s home. [2019 c.659 §21]
+
+Note: See note under 459A.200.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 468B.320 — Action by state; liability for state expense; order; appeal. Ch
 
 ## Full text
 
-468B.320 Action by state; liability for state expense; order; appeal.
-
-(1) If any person fails to collect, remove, treat, contain or disperse oil immediately when under the obligation imposed by ORS 468B.315, the Department of Environmental Quality is authorized, itself or by contract with outside parties, to take such actions as are necessary to collect, remove, treat, contain or disperse oil which enters into the waters of the state.
+468B.320 Action by state; liability for state expense; order; appeal. (1) If any person fails to collect, remove, treat, contain or disperse oil immediately when under the obligation imposed by ORS 468B.315, the Department of Environmental Quality is authorized, itself or by contract with outside parties, to take such actions as are necessary to collect, remove, treat, contain or disperse oil which enters into the waters of the state.
 
 (2) The Director of the Department of Environmental Quality shall keep a record of all necessary expenses incurred in carrying out any action authorized under this section, including a reasonable charge for costs incurred by the state, including state’s equipment and materials utilized.
 
@@ -58,11 +56,7 @@ ORS 468B.320 — Action by state; liability for state expense; order; appeal. Ch
 
 (4) Any person who fails to collect, remove, treat, contain or disperse oil immediately when under the obligation imposed by ORS 468B.315, shall be responsible for the necessary expenses incurred by the state in carrying out actions authorized by this section.
 
-(5) Based on the record compiled by the director pursuant to subsection
-
-(2) of this section, the Environmental Quality Commission shall make a finding and enter an order against the person described in subsection
-
-(4) of this section for the necessary expenses incurred by the state in carrying out the action authorized by this section. The order may be appealed pursuant to ORS chapter 183 but not as a contested case. [Formerly 449.163 and then 468.800] 
+(5) Based on the record compiled by the director pursuant to subsection (2) of this section, the Environmental Quality Commission shall make a finding and enter an order against the person described in subsection (4) of this section for the necessary expenses incurred by the state in carrying out the action authorized by this section. The order may be appealed pursuant to ORS chapter 183 but not as a contested case. [Formerly 449.163 and then 468.800]
 
 ## Provenance & change history
 

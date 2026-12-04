@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 475C.758 — Confidentiality of information. Chapter 475C (Chapter 475C), 20
 
 (1) The customer to whom the information applies; and
 
-(2) A trustee, conservator, guardian, personal representative or agent of the customer to whom the information applies. [Formerly 475B.778] MEDICAL USE OF CANNABIS (Generally) 
+(2) A trustee, conservator, guardian, personal representative or agent of the customer to whom the information applies. [Formerly 475B.778]
 
 ## Provenance & change history
 

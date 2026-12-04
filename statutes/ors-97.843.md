@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 97.843 — Endowment and special care funds are charitable. Chapter 97 (Righ
 
 ## Full text
 
-97.843 Endowment and special care funds are charitable. The endowment and special care funds and all payments or contributions to them are expressly permitted as and for charitable and eleemosynary purposes. Endowment care is a provision for the discharge of a duty from the persons contributing to the persons interred and to be interred in the cemetery and a provision for the benefit and protection of the public by preserving and keeping cemeteries from becoming unkempt and places of reproach and desolation in the communities in which they are situated. [Formerly 97.850] 
+97.843 Endowment and special care funds are charitable. The endowment and special care funds and all payments or contributions to them are expressly permitted as and for charitable and eleemosynary purposes. Endowment care is a provision for the discharge of a duty from the persons contributing to the persons interred and to be interred in the cemetery and a provision for the benefit and protection of the public by preserving and keeping cemeteries from becoming unkempt and places of reproach and desolation in the communities in which they are situated. [Formerly 97.850]
 
 ## Provenance & change history
 

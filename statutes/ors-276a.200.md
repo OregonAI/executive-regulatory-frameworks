@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -61,9 +61,25 @@ ORS 276A.200 — Legislative findings on information resources. Chapter 276A (In
 
 (3) The state must establish management procedures to ensure a framework for the review, improvement, integration, development, security and use of information resources. Principal objectives for information resources management are improved productivity of state workers, better public access to public information, increased effectiveness in the delivery of services provided by the various agencies and enhancing development of the telecommunication infrastructure available to the public.
 
-(4) Effective information resources management requires: (a) An Enterprise Information Resources Management Strategy, including management and technical policy, that is developed, maintained or updated each biennium; (b) Comprehensive planning of the design, acquisition, security and use of information resources; (c) The operation of communications systems and information resources that respond to the management information needs of agencies and programs; and (d) Consideration of the impact of information resources management activities on the development and vitality of telecommunications infrastructure available to the public.
+(4) Effective information resources management requires:
 
-(5) Although each agency is responsible for the agency’s information resources, centralized information resource management must also exist to: (a) Provide statewide rules and standards; (b) Monitor and ensure compliance with those rules and standards; (c) Provide management and technical assistance; and (d) Ensure that the information resources management needs of state government and state government programs are addressed along with the needs of the individual agencies. [Formerly 291.037] 
+(a) An Enterprise Information Resources Management Strategy, including management and technical policy, that is developed, maintained or updated each biennium;
+
+(b) Comprehensive planning of the design, acquisition, security and use of information resources;
+
+(c) The operation of communications systems and information resources that respond to the management information needs of agencies and programs; and
+
+(d) Consideration of the impact of information resources management activities on the development and vitality of telecommunications infrastructure available to the public.
+
+(5) Although each agency is responsible for the agency’s information resources, centralized information resource management must also exist to:
+
+(a) Provide statewide rules and standards;
+
+(b) Monitor and ensure compliance with those rules and standards;
+
+(c) Provide management and technical assistance; and
+
+(d) Ensure that the information resources management needs of state government and state government programs are addressed along with the needs of the individual agencies. [Formerly 291.037]
 
 ## Provenance & change history
 

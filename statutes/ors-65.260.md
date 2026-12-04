@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,9 +58,13 @@ ORS 65.260 — Definitions for ORS 65.260 to 65.281. Chapter 65 (Nonprofit Corpo
 
 (4) “Defective corporate action” means an action that, but for a failure of authorization, is within the corporation’s power to take and would have been within the corporation’s power to take at the time the corporation took the action.
 
-(5) “Effective date of validation” means, irrespective of a filing or the pendency of a judicial proceeding under ORS 65.281 and unless a court orders otherwise, the later of the time at which: (a) The members of the corporation approve a ratification of a defective corporate action or, if the ratification does not require member approval, the date on which the notice described in ORS 65.272 becomes effective in accordance with ORS 65.034; or (b) Articles of validation filed in accordance with ORS 65.278 become effective.
+(5) “Effective date of validation” means, irrespective of a filing or the pendency of a judicial proceeding under ORS 65.281 and unless a court orders otherwise, the later of the time at which:
 
-(6) “Failure of authorization” means a failure to authorize, approve or otherwise effect a corporate action in compliance with this chapter, the corporation’s articles of incorporation or bylaws, a resolution or any plan or agreement to which the corporation is a party if, and to the extent that, the failure renders the corporate action void or voidable. [2019 c.325 §11] 
+(a) The members of the corporation approve a ratification of a defective corporate action or, if the ratification does not require member approval, the date on which the notice described in ORS 65.272 becomes effective in accordance with ORS 65.034; or
+
+(b) Articles of validation filed in accordance with ORS 65.278 become effective.
+
+(6) “Failure of authorization” means a failure to authorize, approve or otherwise effect a corporate action in compliance with this chapter, the corporation’s articles of incorporation or bylaws, a resolution or any plan or agreement to which the corporation is a party if, and to the extent that, the failure renders the corporate action void or voidable. [2019 c.325 §11]
 
 ## Provenance & change history
 

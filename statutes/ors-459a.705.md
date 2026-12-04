@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,17 +49,17 @@ ORS 459A.705 — Refund value. Chapter 459A (Chapter 459A), 2025 Edition.
 
 ## Full text
 
-459A.705 Refund value.
+459A.705 Refund value. (1) Except as provided in subsections (2) and (3) of this section, every beverage container sold or offered for sale in this state shall have a refund value of not less than five cents.
 
-(1) Except as provided in subsections
+(2)(a) Every beverage container sold or offered for sale in this state shall have a refund value of not less than 10 cents, beginning on the later of:
 
-(2) and
+(A) Eight months after the Oregon Liquor and Cannabis Commission determines that, in each of the two previous calendar years, the number of beverage containers returned for the refund value specified in this section was less than 80 percent of the total number of beverage containers that were sold in this state; or
 
-(3) of this section, every beverage container sold or offered for sale in this state shall have a refund value of not less than five cents. (2)(a) Every beverage container sold or offered for sale in this state shall have a refund value of not less than 10 cents, beginning on the later of: (A) Eight months after the Oregon Liquor and Cannabis Commission determines that, in each of the two previous calendar years, the number of beverage containers returned for the refund value specified in this section was less than 80 percent of the total number of beverage containers that were sold in this state; or (B) January 1 of the calendar year following the determination by the commission described in subparagraph (A) of this paragraph. (b) In making a determination under this subsection, the commission may not include the beverages described in ORS 459A.702
+(B) January 1 of the calendar year following the determination by the commission described in subparagraph (A) of this paragraph.
 
-(3) before January 1, 2021.
+(b) In making a determination under this subsection, the commission may not include the beverages described in ORS 459A.702 (3) before January 1, 2021.
 
-(3) Every beverage container certified as provided in ORS 459A.725, sold or offered for sale in this state, shall have a refund value of not less than two cents. [Formerly 459.820; 2011 c.277 §3; 2019 c.366 §3; 2021 c.351 §25; 2022 c.80 §9] 
+(3) Every beverage container certified as provided in ORS 459A.725, sold or offered for sale in this state, shall have a refund value of not less than two cents. [Formerly 459.820; 2011 c.277 §3; 2019 c.366 §3; 2021 c.351 §25; 2022 c.80 §9]
 
 ## Provenance & change history
 

@@ -27,6 +27,7 @@ maintainer: "@morficflux"
 relationships:
   implements:
     - oar-125-246-0140
+    - ors-279a.005
     - ors-279a.167
   implemented_by: []
   references_external: []

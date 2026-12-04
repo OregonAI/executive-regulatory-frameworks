@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,31 @@ ORS 79A.5180 — UCC 9-518. Claim concerning inaccurate or wrongfully filed reco
 
 ## Full text
 
-79A.5180 UCC 9-518. Claim concerning inaccurate or wrongfully filed record.
+79A.5180 UCC 9-518. Claim concerning inaccurate or wrongfully filed record. (1) A person may file in the filing office an information statement with respect to a record indexed there under the person’s name if the person believes that the record is inaccurate or was wrongfully filed.
 
-(1) A person may file in the filing office an information statement with respect to a record indexed there under the person’s name if the person believes that the record is inaccurate or was wrongfully filed.
+(2) An information statement under subsection (1) of this section must:
 
-(2) An information statement under subsection
+(a) Identify the record to which it relates by the file number assigned to the initial financing statement to which the record relates;
 
-(1) of this section must: (a) Identify the record to which it relates by the file number assigned to the initial financing statement to which the record relates; (b) Indicate that it is an information statement; (c) Provide the basis for the person’s belief that the record is inaccurate and indicate the manner in which the person believes the record should be amended to cure any inaccuracy or provide the basis for the person’s belief that the record was wrongfully filed; and (d) Indicate the name of the debtor and the secured party.
+(b) Indicate that it is an information statement;
+
+(c) Provide the basis for the person’s belief that the record is inaccurate and indicate the manner in which the person believes the record should be amended to cure any inaccuracy or provide the basis for the person’s belief that the record was wrongfully filed; and
+
+(d) Indicate the name of the debtor and the secured party.
 
 (3) A person may file in the filing office an information statement with respect to a record filed there if the person is a secured party of record with respect to the filing statement to which the record relates and believes that the person that filed the record was not entitled to do so under ORS 79A.5090 (4).
 
-(4) An information statement under subsection
+(4) An information statement under subsection (3) of this section must:
 
-(3) of this section must: (a) Identify the record to which it relates by the file number assigned to the initial financing statement to which the record relates; (b) Indicate that it is an information statement; and (c) Provide the basis for the person’s belief that the person that filed the record was not entitled to do so under ORS 79A.5090 (4).
+(a) Identify the record to which it relates by the file number assigned to the initial financing statement to which the record relates;
 
-(5) The filing of an information statement does not affect the effectiveness of an initial financing statement or other filed record. [Formerly 79.0518] (Duties and Operation of Filing Office) 
+(b) Indicate that it is an information statement; and
+
+(c) Provide the basis for the person’s belief that the person that filed the record was not entitled to do so under ORS 79A.5090 (4).
+
+(5) The filing of an information statement does not affect the effectiveness of an initial financing statement or other filed record. [Formerly 79.0518]
+
+(Duties and Operation of Filing Office)
 
 ## Provenance & change history
 

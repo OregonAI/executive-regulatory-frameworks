@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 91.090 — Termination of tenancy by failure to pay rent; reinstatement. Cha
 
 ## Full text
 
-91.090 Termination of tenancy by failure to pay rent; reinstatement. The failure of a tenant to pay the rent reserved by the terms of the lease for the period of 10 days, unless a different period is stipulated in the lease, after it becomes due and payable, operates to terminate the tenancy. No notice to quit or pay the rent is required to render the holding of such tenant thereafter wrongful; however, if the landlord, after such default in payment of rent, accepts payment thereof, the lease is reinstated for the full period fixed by its terms, subject to termination by subsequent defaults in payment of rent. 
+91.090 Termination of tenancy by failure to pay rent; reinstatement. The failure of a tenant to pay the rent reserved by the terms of the lease for the period of 10 days, unless a different period is stipulated in the lease, after it becomes due and payable, operates to terminate the tenancy. No notice to quit or pay the rent is required to render the holding of such tenant thereafter wrongful; however, if the landlord, after such default in payment of rent, accepts payment thereof, the lease is reinstated for the full period fixed by its terms, subject to termination by subsequent defaults in payment of rent.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1959
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.780 — Liability for damages caused by gambling. Chapter 30 (Actions and
 
 ## Full text
 
-30.780 Liability for damages caused by gambling. Any person violating ORS 167.108 to 167.164 shall be liable in a civil suit for all damages occasioned thereby. [1959 c.681 §3; 1971 c.743 §309] 
+30.780 Liability for damages caused by gambling. Any person violating ORS 167.108 to 167.164 shall be liable in a civil suit for all damages occasioned thereby. [1959 c.681 §3; 1971 c.743 §309]
 
 ## Provenance & change history
 

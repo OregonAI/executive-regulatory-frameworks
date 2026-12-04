@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 181A.730 — Coordinator; appointment; duties. Chapter 181A (State Police; P
 
 ## Full text
 
-181A.730 Coordinator; appointment; duties.
-
-(1) The Oregon Community Crime Prevention Information Center is under the supervision and control of the coordinator who is responsible for the performance of the duties, functions and powers of the center.
+181A.730 Coordinator; appointment; duties. (1) The Oregon Community Crime Prevention Information Center is under the supervision and control of the coordinator who is responsible for the performance of the duties, functions and powers of the center.
 
 (2) The Director of the Department of Public Safety Standards and Training shall appoint the coordinator who shall have experience and knowledge in the area of crime prevention.
 
 (3) The coordinator shall receive a salary as provided by law or, if not so provided, as prescribed by the director.
 
-(4) The coordinator is authorized to solicit, receive and expend grants, including matching grants, from private sources to aid in carrying out the provisions of ORS 181A.720 to 181A.735. [Formerly 181.760] 
+(4) The coordinator is authorized to solicit, receive and expend grants, including matching grants, from private sources to aid in carrying out the provisions of ORS 181A.720 to 181A.735. [Formerly 181.760]
 
 ## Provenance & change history
 

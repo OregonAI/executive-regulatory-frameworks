@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 475C.684 — Marijuana revenue estimate. Chapter 475C (Chapter 475C), 2025 E
 
 ## Full text
 
-475C.684 Marijuana revenue estimate.
+475C.684 Marijuana revenue estimate. (1) Not later than 30 days before the beginning of each calendar quarter, the Oregon Department of Administrative Services shall forecast and prepare an estimate of the revenue that will be received during the remainder of the current biennium and subsequent three biennia pursuant to the tax imposed under ORS 475C.674. The estimate may be made on the basis of all pertinent information available to the Oregon Department of Administrative Services. Upon making the estimate, the Oregon Department of Administrative Services shall report the estimate to the Legislative Revenue Officer, the Legislative Fiscal Officer and the Department of Revenue.
 
-(1) Not later than 30 days before the beginning of each calendar quarter, the Oregon Department of Administrative Services shall forecast and prepare an estimate of the revenue that will be received during the remainder of the current biennium and subsequent three biennia pursuant to the tax imposed under ORS 475C.674. The estimate may be made on the basis of all pertinent information available to the Oregon Department of Administrative Services. Upon making the estimate, the Oregon Department of Administrative Services shall report the estimate to the Legislative Revenue Officer, the Legislative Fiscal Officer and the Department of Revenue.
-
-(2) The Department of Revenue and the Oregon Liquor and Cannabis Commission shall provide the Oregon Department of Administrative Services with any information necessary for the Oregon Department of Administrative Services to perform its duties under this section. [Formerly 475B.712] 
+(2) The Department of Revenue and the Oregon Liquor and Cannabis Commission shall provide the Oregon Department of Administrative Services with any information necessary for the Oregon Department of Administrative Services to perform its duties under this section. [Formerly 475B.712]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,13 @@ ORS 708A.990 — Civil penalties. Chapter 708A (Chapter 708A), 2025 Edition.
 
 ## Full text
 
-708A.990 Civil penalties.
-
-(1) An institution that violates ORS 708A.560 shall forfeit a civil penalty in an amount the Director of the Department of Consumer and Business Services determines that is not more than $50,000.
+708A.990 Civil penalties. (1) An institution that violates ORS 708A.560 shall forfeit a civil penalty in an amount the Director of the Department of Consumer and Business Services determines that is not more than $50,000.
 
 (2) An Oregon commercial bank that violates ORS 708A.420 shall forfeit a civil penalty in an amount the director determines that is not more than $10,000. In addition, the director may revoke the Oregon commercial bank’s charter.
 
-(3) All money forfeited under subsections
+(3) All money forfeited under subsections (1) and (2) of this section shall be paid to the State Treasurer for deposit in the Consumer and Business Services Fund.
 
-(1) and
-
-(2) of this section shall be paid to the State Treasurer for deposit in the Consumer and Business Services Fund.
-
-(4) The director may recover a civil penalty as provided in ORS 706.980. [1997 c.631 §201; 2015 c.244 §74] 
+(4) The director may recover a civil penalty as provided in ORS 706.980. [1997 c.631 §201; 2015 c.244 §74]
 
 ## Provenance & change history
 

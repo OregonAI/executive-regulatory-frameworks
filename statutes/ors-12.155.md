@@ -23,7 +23,7 @@ enacted: 1971
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,9 @@ ORS 12.155 — Effect of notice of advance payment on running of period of limit
 
 ## Full text
 
-12.155 Effect of notice of advance payment on running of period of limitation.
+12.155 Effect of notice of advance payment on running of period of limitation. (1) If the person who makes an advance payment referred to in ORS 31.560 or 31.565 gives to each person entitled to recover damages for the death, injury or destruction, not later than 30 days after the date the first of such advance payments was made, written notice of the date of expiration of the period of limitation for the commencement of an action for damages set by the applicable statute of limitations, then the making of any such advance payment does not suspend the running of such period of limitation. The notice required by this subsection shall be in such form as the Director of the Department of Consumer and Business Services prescribes.
 
-(1) If the person who makes an advance payment referred to in ORS 31.560 or 31.565 gives to each person entitled to recover damages for the death, injury or destruction, not later than 30 days after the date the first of such advance payments was made, written notice of the date of expiration of the period of limitation for the commencement of an action for damages set by the applicable statute of limitations, then the making of any such advance payment does not suspend the running of such period of limitation. The notice required by this subsection shall be in such form as the Director of the Department of Consumer and Business Services prescribes.
-
-(2) If the notice required by subsection
-
-(1) of this section is not given, the time between the date the first advance payment was made and the date a notice is actually given of the date of expiration of the period of limitation for the commencement of an action for damages set by the applicable statute of limitations is not part of the period limited for commencement of the action by the statute of limitations. [1971 c.331 §5; 1981 c.892 §85b] 
+(2) If the notice required by subsection (1) of this section is not given, the time between the date the first advance payment was made and the date a notice is actually given of the date of expiration of the period of limitation for the commencement of an action for damages set by the applicable statute of limitations is not part of the period limited for commencement of the action by the statute of limitations. [1971 c.331 §5; 1981 c.892 §85b]
 
 ## Provenance & change history
 

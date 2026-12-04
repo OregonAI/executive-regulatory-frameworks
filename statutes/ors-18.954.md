@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 18.954 — Conduct of sale pursuant to court rule or terms of order or judgm
 
 ## Full text
 
-18.954 Conduct of sale pursuant to court rule or terms of order or judgment. A court, by the terms of a judgment or order, may direct that an execution sale under a specific judgment be conducted in a manner different than the manner specified by ORS 18.860 to 18.993. The Chief Justice of the Supreme Court may by court rule provide that execution sales be conducted in a manner different than the manner specified by ORS 18.860 to 18.993. [2005 c.542 §37] (Redemption) 
+18.954 Conduct of sale pursuant to court rule or terms of order or judgment. A court, by the terms of a judgment or order, may direct that an execution sale under a specific judgment be conducted in a manner different than the manner specified by ORS 18.860 to 18.993. The Chief Justice of the Supreme Court may by court rule provide that execution sales be conducted in a manner different than the manner specified by ORS 18.860 to 18.993. [2005 c.542 §37]
+
+(Redemption)
 
 ## Provenance & change history
 

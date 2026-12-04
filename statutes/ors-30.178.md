@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,9 +49,7 @@ ORS 30.178 — Liability of employer for disclosing information about employee t
 
 ## Full text
 
-30.178 Liability of employer for disclosing information about employee to new employer; no action based on compelled self-publication.
-
-(1) An employer who discloses information about a former employee’s job performance to a prospective employer of the former employee upon request of the prospective employer or of the former employee is presumed to be acting in good faith and, unless lack of good faith is shown by a preponderance of the evidence, is immune from civil liability for such disclosure or its consequences. For purposes of this section, the presumption of good faith is rebutted upon a showing that the information disclosed by the employer was knowingly false or deliberately misleading, was rendered with malicious purpose or violated any civil right of the former employee protected under ORS chapter 659 or 659A.
+30.178 Liability of employer for disclosing information about employee to new employer; no action based on compelled self-publication. (1) An employer who discloses information about a former employee’s job performance to a prospective employer of the former employee upon request of the prospective employer or of the former employee is presumed to be acting in good faith and, unless lack of good faith is shown by a preponderance of the evidence, is immune from civil liability for such disclosure or its consequences. For purposes of this section, the presumption of good faith is rebutted upon a showing that the information disclosed by the employer was knowingly false or deliberately misleading, was rendered with malicious purpose or violated any civil right of the former employee protected under ORS chapter 659 or 659A.
 
 (2) A civil action for defamation may not be maintained against an employer by an employee who is terminated by the employer based on a claim that in seeking subsequent employment the former employee will be forced to reveal the reasons given by the employer for the termination. [1995 c.330 §1; 1997 c.754 §1; 2001 c.621 §68]
 

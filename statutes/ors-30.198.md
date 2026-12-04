@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,17 @@ ORS 30.198 — Civil action for intimidation; remedies; attorney fees; liability
 
 ## Full text
 
-30.198 Civil action for intimidation; remedies; attorney fees; liability of parents.
+30.198 Civil action for intimidation; remedies; attorney fees; liability of parents. (1) Irrespective of any criminal prosecution or the result thereof, any person injured by a violation of ORS 166.155 or 166.165 shall have a civil action to secure an injunction, damages or other appropriate relief against any person whose actions are unlawful under ORS 166.155 and 166.165.
 
-(1) Irrespective of any criminal prosecution or the result thereof, any person injured by a violation of ORS 166.155 or 166.165 shall have a civil action to secure an injunction, damages or other appropriate relief against any person whose actions are unlawful under ORS 166.155 and 166.165.
+(2) Upon prevailing in such action, the plaintiff may recover:
 
-(2) Upon prevailing in such action, the plaintiff may recover: (a) Both special and general damages, including damages for emotional distress; and (b) Punitive damages.
+(a) Both special and general damages, including damages for emotional distress; and
+
+(b) Punitive damages.
 
 (3) The court shall award reasonable attorney fees to the prevailing plaintiff in an action under this section. The court may award reasonable attorney fees and expert witness fees incurred by a defendant who prevails in the action if the court determines that the plaintiff had no objectively reasonable basis for asserting a claim or no reasonable basis for appealing an adverse decision of a trial court.
 
-(4) The parent, parents or legal guardian of an unemancipated minor shall be liable for any judgment recovered against such minor under this section, in an amount not to exceed $5,000. [Formerly 30.190; 2019 c.553 §16] 
+(4) The parent, parents or legal guardian of an unemancipated minor shall be liable for any judgment recovered against such minor under this section, in an amount not to exceed $5,000. [Formerly 30.190; 2019 c.553 §16]
 
 ## Provenance & change history
 

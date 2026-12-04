@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 83.811 — Exemption from certain disclosure requirements for motor vehicle 
 
 ## Full text
 
-83.811 Exemption from certain disclosure requirements for motor vehicle dealer or retail seller.
+83.811 Exemption from certain disclosure requirements for motor vehicle dealer or retail seller. (1) The disclosure provisions of ORS 83.010 to 83.680 and 83.990 shall not apply to any motor vehicle dealer or retail seller entering into a retail installment transaction when:
 
-(1) The disclosure provisions of ORS 83.010 to 83.680 and 83.990 shall not apply to any motor vehicle dealer or retail seller entering into a retail installment transaction when: (a) The motor vehicle dealer or retail seller regularly enters into retail installment transactions; and (b) The terms of the retail installment transaction provide for payment of a service charge or finance charge or for payment by written agreement in more than four installments.
+(a) The motor vehicle dealer or retail seller regularly enters into retail installment transactions; and
 
-(2) A motor vehicle dealer or retail seller regularly enters into retail installment transactions only if the motor vehicle dealer or retail seller entered into retail installment transactions more than 25 times in the preceding calendar year, or more than five times in the preceding calendar year for retail installment transactions secured by a dwelling. If a motor vehicle dealer or retail seller does not meet these numerical standards in the preceding calendar year, the numerical standards shall be applied to the current calendar year. [1991 c.296 §1; 1999 c.240 §2; 2001 c.117 §13] Note: 83.811 and 83.813 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 83 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(b) The terms of the retail installment transaction provide for payment of a service charge or finance charge or for payment by written agreement in more than four installments.
+
+(2) A motor vehicle dealer or retail seller regularly enters into retail installment transactions only if the motor vehicle dealer or retail seller entered into retail installment transactions more than 25 times in the preceding calendar year, or more than five times in the preceding calendar year for retail installment transactions secured by a dwelling. If a motor vehicle dealer or retail seller does not meet these numerical standards in the preceding calendar year, the numerical standards shall be applied to the current calendar year. [1991 c.296 §1; 1999 c.240 §2; 2001 c.117 §13]
+
+Note: 83.811 and 83.813 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 83 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

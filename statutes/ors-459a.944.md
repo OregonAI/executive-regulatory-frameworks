@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -55,11 +55,15 @@ ORS 459A.944 — Life cycle evaluation; rules. Chapter 459A (Chapter 459A), 2025
 
 459A.944 Life cycle evaluation; rules. The Environmental Quality Commission shall establish by rule standards for the evaluation and disclosure of the environmental impacts of covered products through the life cycle of the products. Rules adopted under this section must:
 
-(1) Establish procedures and requirements to be used by producers when evaluating the life cycle impacts of covered products to obtain an incentive under ORS 459A.884 or when required to do so under subsection
+(1) Establish procedures and requirements to be used by producers when evaluating the life cycle impacts of covered products to obtain an incentive under ORS 459A.884 or when required to do so under subsection (2) of this section.
 
-(2) of this section.
+(2) Require large producers to:
 
-(2) Require large producers to: (a) Once every two years, perform an evaluation of the life cycle impacts of at least one percent of covered products that the large producer sells or distributes in or into this state; (b) Provide the results of the evaluation to the Department of Environmental Quality; and (c) Make the evaluation available on the website of the producer responsibility organization of which the large producer is a member. [2021 c.681 §33] 
+(a) Once every two years, perform an evaluation of the life cycle impacts of at least one percent of covered products that the large producer sells or distributes in or into this state;
+
+(b) Provide the results of the evaluation to the Department of Environmental Quality; and
+
+(c) Make the evaluation available on the website of the producer responsibility organization of which the large producer is a member. [2021 c.681 §33]
 
 ## Provenance & change history
 

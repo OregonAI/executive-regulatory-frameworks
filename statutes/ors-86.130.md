@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 86.130 — Discharge by foreign executors, administrators, conservators and 
 
 ## Full text
 
-86.130 Discharge by foreign executors, administrators, conservators and guardians. Foreign executors, administrators, conservators and guardians may discharge mortgages upon the records of any county upon recording with the recording officer of the county in which the mortgage is recorded a certified copy of their letters testamentary, or of administration, or of guardianship or of conservatorship. The certificate shall include a statement that the letters are in effect, and the certificate shall be recorded in the mortgage records. [Amended by 1973 c.506 §§2,44] 
+86.130 Discharge by foreign executors, administrators, conservators and guardians. Foreign executors, administrators, conservators and guardians may discharge mortgages upon the records of any county upon recording with the recording officer of the county in which the mortgage is recorded a certified copy of their letters testamentary, or of administration, or of guardianship or of conservatorship. The certificate shall include a statement that the letters are in effect, and the certificate shall be recorded in the mortgage records. [Amended by 1973 c.506 §§2,44]
 
 ## Provenance & change history
 

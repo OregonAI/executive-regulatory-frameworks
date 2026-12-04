@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,13 +50,9 @@ ORS 659A.139 — Construction of ORS 659A.103 to 659A.145. Chapter 659A (Unlawfu
 
 ## Full text
 
-659A.139 Construction of ORS 659A.103 to 659A.145.
+659A.139 Construction of ORS 659A.103 to 659A.145. (1) ORS 659A.103 to 659A.144 shall be construed to the extent possible in a manner that is consistent with any similar provisions of the federal Americans with Disabilities Act of 1990, as amended by the federal ADA Amendments Act of 2008 and as otherwise amended.
 
-(1) ORS 659A.103 to 659A.144 shall be construed to the extent possible in a manner that is consistent with any similar provisions of the federal Americans with Disabilities Act of 1990, as amended by the federal ADA Amendments Act of 2008 and as otherwise amended.
-
-(2) The determination of whether an individual has a disability as provided in ORS 659A.104
-
-(1) shall be construed in favor of broad coverage of individuals under ORS 659A.103 to 659A.145, to the maximum extent permitted by the terms of ORS 659A.103 to 659A.145. [Formerly 659.449; 2009 c.508 §13; 2013 c.740 §12] 
+(2) The determination of whether an individual has a disability as provided in ORS 659A.104 (1) shall be construed in favor of broad coverage of individuals under ORS 659A.103 to 659A.145, to the maximum extent permitted by the terms of ORS 659A.103 to 659A.145. [Formerly 659.449; 2009 c.508 §13; 2013 c.740 §12]
 
 ## Provenance & change history
 

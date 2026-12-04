@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.070 — Settlement; discharge of claim. Chapter 30 (Actions and Suits in 
 
 ## Full text
 
-30.070 Settlement; discharge of claim. The personal representative of the decedent, with the approval of the court of appointment, shall have full power to compromise and settle any claim of the class described in ORS 30.030, whether the claim is reduced to judgment or not, and to execute such releases and other instruments as may be necessary to satisfy and discharge the claim. The party paying any such claim or judgment, whether in full or in part, or in an amount agreed upon in compromise, shall not be required to see that the amount paid is applied or apportioned as provided in ORS 30.030 to 30.060, but shall be fully discharged from all liability on payment to the personal representative. 
+30.070 Settlement; discharge of claim. The personal representative of the decedent, with the approval of the court of appointment, shall have full power to compromise and settle any claim of the class described in ORS 30.030, whether the claim is reduced to judgment or not, and to execute such releases and other instruments as may be necessary to satisfy and discharge the claim. The party paying any such claim or judgment, whether in full or in part, or in an amount agreed upon in compromise, shall not be required to see that the amount paid is applied or apportioned as provided in ORS 30.030 to 30.060, but shall be fully discharged from all liability on payment to the personal representative.
 
 ## Provenance & change history
 

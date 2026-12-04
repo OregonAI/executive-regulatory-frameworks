@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 44.564 — Right of action to recover payment due. Chapter 44 (Witnesses), 2
 
 ## Full text
 
-44.564 Right of action to recover payment due. Whenever a police officer or an employee of the Department of State Police appears as an expert witness under ORS 44.550 to 44.566 and reimbursement is not made as provided for in ORS 44.550 to 44.566, the law enforcement unit by which the officer is employed or the Department of State Police, respectively, has standing to bring an action in order to recover the funds. [1991 c.550 §8; 2011 c.547 §28] Note: See note under 44.550. 
+44.564 Right of action to recover payment due. Whenever a police officer or an employee of the Department of State Police appears as an expert witness under ORS 44.550 to 44.566 and reimbursement is not made as provided for in ORS 44.550 to 44.566, the law enforcement unit by which the officer is employed or the Department of State Police, respectively, has standing to bring an action in order to recover the funds. [1991 c.550 §8; 2011 c.547 §28]
+
+Note: See note under 44.550.
 
 ## Provenance & change history
 

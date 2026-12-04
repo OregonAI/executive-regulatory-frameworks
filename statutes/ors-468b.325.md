@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 468B.325 — Director’s right of entry in response to spill or release of 
 
 ## Full text
 
-468B.325 Director’s right of entry in response to spill or release of oil or hazardous material; state liability for damages.
-
-(1) The Director of the Department of Environmental Quality shall have the power to enter upon any public or private property, premises, ship or place for the purpose of investigating, controlling, collecting, removing, treating, containing or dispersing a spill or release or threatened spill or release of oil or hazardous material.
+468B.325 Director’s right of entry in response to spill or release of oil or hazardous material; state liability for damages. (1) The Director of the Department of Environmental Quality shall have the power to enter upon any public or private property, premises, ship or place for the purpose of investigating, controlling, collecting, removing, treating, containing or dispersing a spill or release or threatened spill or release of oil or hazardous material.
 
 (2) The director may enter upon a ship under this section based on a threatened spill or release of oil or hazardous material only if the director has documented facts supporting the director’s belief that the ship represents a threat for the spill or release of oil or hazardous material.
 
-(3) Damages, other than those caused by the spill or release or threatened spill or release of oil or hazardous material, suffered from the actions of the director pursuant to subsection
-
-(1) of this section are the responsibility of the state. [Formerly 468.802; 2013 c.680 §21] 
+(3) Damages, other than those caused by the spill or release or threatened spill or release of oil or hazardous material, suffered from the actions of the director pursuant to subsection (1) of this section are the responsibility of the state. [Formerly 468.802; 2013 c.680 §21]
 
 ## Provenance & change history
 

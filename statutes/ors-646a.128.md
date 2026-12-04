@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -72,7 +72,7 @@ ORS 646A.128 — Provisions prohibited in lease-purchase agreements. Chapter 646
 
 (11) A late charge or reinstatement fee in excess of $5; or
 
-(12) More than one late charge or reinstatement fee on any one periodic payment regardless of the period of time during which it remains in default. [Formerly 646.253] 
+(12) More than one late charge or reinstatement fee on any one periodic payment regardless of the period of time during which it remains in default. [Formerly 646.253]
 
 ## Provenance & change history
 

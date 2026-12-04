@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,15 @@ ORS 72.5020 — Buyer’s right to goods on seller’s repudiation, failure to d
 
 ## Full text
 
-72.5020 Buyer’s right to goods on seller’s repudiation, failure to deliver or insolvency.
+72.5020 Buyer’s right to goods on seller’s repudiation, failure to deliver or insolvency. (1) Subject to subsections (2) and (3) of this section and even though the goods have not been shipped, a buyer who has paid a part or all of the price of goods in which the buyer has a special property under the provisions of ORS 72.5010 may on making and keeping good a tender of any unpaid portion of their price recover them from the seller if:
 
-(1) Subject to subsections
+(a) In the case of goods bought for personal, family or household purposes, the seller repudiates or fails to deliver as required by the contract; or
 
-(2) and
-
-(3) of this section and even though the goods have not been shipped, a buyer who has paid a part or all of the price of goods in which the buyer has a special property under the provisions of ORS 72.5010 may on making and keeping good a tender of any unpaid portion of their price recover them from the seller if: (a) In the case of goods bought for personal, family or household purposes, the seller repudiates or fails to deliver as required by the contract; or (b) In all cases, the seller becomes insolvent within 10 days after receipt of the first installment on their price.
+(b) In all cases, the seller becomes insolvent within 10 days after receipt of the first installment on their price.
 
 (2) The buyer’s right to recover the goods under subsection (1)(a) of this section vests upon acquisition of a special property, even if the seller had not then repudiated or failed to deliver.
 
-(3) If the identification creating the special property of the buyer has been made by the buyer the buyer acquires the right to recover the goods only if they conform to the contract for sale. [1961 c.726 §72.5020; 2001 c.104 §24; 2001 c.445 §138] 
+(3) If the identification creating the special property of the buyer has been made by the buyer the buyer acquires the right to recover the goods only if they conform to the contract for sale. [1961 c.726 §72.5020; 2001 c.104 §24; 2001 c.445 §138]
 
 ## Provenance & change history
 

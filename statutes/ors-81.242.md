@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 81.242 — Protection of buyers of farm products, commission merchants and s
 
 ## Full text
 
-81.242 Protection of buyers of farm products, commission merchants and selling agents; exception. Except as provided in ORS 81.245, a buyer who in the ordinary course of business buys farm products from a seller engaged in farming operations shall take free of a security interest created by the seller, and a commission merchant or selling agent who sells in the ordinary course of business farm products for others shall not be subject to a security interest created by the seller in such products, even though the security interest is perfected and the buyer or commission merchant or selling agent knows of the existence of such interest. [Formerly 80.109] 
+81.242 Protection of buyers of farm products, commission merchants and selling agents; exception. Except as provided in ORS 81.245, a buyer who in the ordinary course of business buys farm products from a seller engaged in farming operations shall take free of a security interest created by the seller, and a commission merchant or selling agent who sells in the ordinary course of business farm products for others shall not be subject to a security interest created by the seller in such products, even though the security interest is perfected and the buyer or commission merchant or selling agent knows of the existence of such interest. [Formerly 80.109]
 
 ## Provenance & change history
 

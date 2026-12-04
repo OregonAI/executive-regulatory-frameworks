@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,13 +58,11 @@ ORS 90.800 — Policy. Chapter 90 (Residential Landlord and Tenant), 2025 Editio
 
 ## Full text
 
-90.800 Policy.
-
-(1) The State of Oregon encourages affordable housing options for all Oregonians. One housing alternative chosen by many Oregonians is facility living. The Legislative Assembly finds that many facility tenants would like to join together, alone or in cooperation with an associated entity, to purchase the facility in which the tenants live in order to have greater control over the costs and environment of their housing. The Legislative Assembly also finds that current market conditions place tenants at a disadvantage with other potential investors in the purchase of facilities.
+90.800 Policy. (1) The State of Oregon encourages affordable housing options for all Oregonians. One housing alternative chosen by many Oregonians is facility living. The Legislative Assembly finds that many facility tenants would like to join together, alone or in cooperation with an associated entity, to purchase the facility in which the tenants live in order to have greater control over the costs and environment of their housing. The Legislative Assembly also finds that current market conditions place tenants at a disadvantage with other potential investors in the purchase of facilities.
 
 (2) It is the policy of the State of Oregon to encourage facility tenants to participate in the housing marketplace by ensuring that technical assistance, financing opportunities, notice of sale of facilities and the option to purchase facilities are made available to tenants who choose to participate in the purchase of a facility.
 
-(3) The purpose of ORS 90.800 to 90.850, 456.579 and 456.581 is to strengthen the private housing market in Oregon by encouraging all Oregonians to have the ability to participate in the purchase of housing of their choice. [1989 c.919 §1; 1991 c.844 §24; 1995 c.559 §42; 2014 c.89 §7; 2017 c.315 §1] 
+(3) The purpose of ORS 90.800 to 90.850, 456.579 and 456.581 is to strengthen the private housing market in Oregon by encouraging all Oregonians to have the ability to participate in the purchase of housing of their choice. [1989 c.919 §1; 1991 c.844 §24; 1995 c.559 §42; 2014 c.89 §7; 2017 c.315 §1]
 
 ## Provenance & change history
 

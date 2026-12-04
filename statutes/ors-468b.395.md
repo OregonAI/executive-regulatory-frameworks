@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,7 +60,11 @@ ORS 468B.395 — Department duties. Chapter 468B (Chapter 468B), 2025 Edition.
 
 (4) In cooperation with industry and the United States Coast Guard, develop local programs to provide oil discharge response training to fishing boat operators and marinas;
 
-(5) Act as the state agency responsible for the overall management of the environmental cleanup of oil or hazardous material spills or releases, which shall include: (a) Adoption of an incident command system to enhance the department’s ability to manage responses to a major oil or hazardous material spill or release; and (b) Appointment of a state on-scene coordinator for any major incident involving an oil or hazardous material spill or release or threatened spill or release;
+(5) Act as the state agency responsible for the overall management of the environmental cleanup of oil or hazardous material spills or releases, which shall include:
+
+(a) Adoption of an incident command system to enhance the department’s ability to manage responses to a major oil or hazardous material spill or release; and
+
+(b) Appointment of a state on-scene coordinator for any major incident involving an oil or hazardous material spill or release or threatened spill or release;
 
 (6) Coordinate oil spill research with other west coast states and develop a framework for information sharing and combined funding of research projects;
 
@@ -70,7 +74,13 @@ ORS 468B.395 — Department duties. Chapter 468B (Chapter 468B), 2025 Edition.
 
 (9) Where adequate resources do not exist to prevent, contain, clean up and mitigate oil spills or threatened spills, assist local agencies and industry groups to secure necessary funds and equipment; and
 
-(10) In its annual review and revision of the plan developed under ORS 468B.495 and 468B.500: (a) Consult with all affected local, state and federal agencies, municipal and community officials and representatives of industry; (b) Provide training in the use of the plan; and (c) Conduct spill exercises to test the adequacy of the plan. [1991 c.651 §14; 2001 c.688 §5] 
+(10) In its annual review and revision of the plan developed under ORS 468B.495 and 468B.500:
+
+(a) Consult with all affected local, state and federal agencies, municipal and community officials and representatives of industry;
+
+(b) Provide training in the use of the plan; and
+
+(c) Conduct spill exercises to test the adequacy of the plan. [1991 c.651 §14; 2001 c.688 §5]
 
 ## Provenance & change history
 

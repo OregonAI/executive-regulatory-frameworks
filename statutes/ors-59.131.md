@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,23 +48,21 @@ ORS 59.131 — Effect of notice of intent to return unlawfully purchased securit
 
 ## Full text
 
-59.131 Effect of notice of intent to return unlawfully purchased security; contents of notice; registration of transaction.
+59.131 Effect of notice of intent to return unlawfully purchased security; contents of notice; registration of transaction. (1) Except as provided in subsection (3) of this section, no action or suit may be commenced under ORS 59.127 if the seller has received before suit a written notice of intent to return the security as outlined in subsection (2) of this section.
 
-(1) Except as provided in subsection
+(2) The notice shall contain:
 
-(3) of this section, no action or suit may be commenced under ORS 59.127 if the seller has received before suit a written notice of intent to return the security as outlined in subsection
+(a) An offer to tender the security and interest from the date of purchase, at a rate equal to the greater of the rate of interest specified in ORS 82.010 for judgments for the payment of money or the rate provided in the security if the security is an interest-bearing obligation, less the consideration paid for the security; and
 
-(2) of this section.
+(b) A statement of the effect on the seller’s rights of failure to respond as required in subsection (3) of this section.
 
-(2) The notice shall contain: (a) An offer to tender the security and interest from the date of purchase, at a rate equal to the greater of the rate of interest specified in ORS 82.010 for judgments for the payment of money or the rate provided in the security if the security is an interest-bearing obligation, less the consideration paid for the security; and (b) A statement of the effect on the seller’s rights of failure to respond as required in subsection
+(3) An action or suit under this section may be commenced after receipt of a notice as outlined in subsection (2) of this section:
 
-(3) of this section.
+(a) If the seller accepts the offer and gives notice of acceptance within three days after receipt of the offer and fails to receive the contents of such offer as specified in subsection (2)(a) of this section within one day from the date the notice of acceptance was sent; or
 
-(3) An action or suit under this section may be commenced after receipt of a notice as outlined in subsection
+(b) If the seller elects to recover damages as specified in subsection (2)(b) of this section and gives notice of the election within 30 days after receipt of the offer.
 
-(2) of this section: (a) If the seller accepts the offer and gives notice of acceptance within three days after receipt of the offer and fails to receive the contents of such offer as specified in subsection (2)(a) of this section within one day from the date the notice of acceptance was sent; or (b) If the seller elects to recover damages as specified in subsection (2)(b) of this section and gives notice of the election within 30 days after receipt of the offer.
-
-(4) An offer to tender the security pursuant to this section involves the offer for sale of a security. The transaction must be registered under ORS 59.055 unless there is an exemption from the registration requirement or a notice is filed under ORS 59.049. [1975 c.300 §3; 1985 c.349 §15; 1987 c.603 §8; 1997 c.772 §12; 2003 c.576 §320] 
+(4) An offer to tender the security pursuant to this section involves the offer for sale of a security. The transaction must be registered under ORS 59.055 unless there is an exemption from the registration requirement or a notice is filed under ORS 59.049. [1975 c.300 §3; 1985 c.349 §15; 1987 c.603 §8; 1997 c.772 §12; 2003 c.576 §320]
 
 ## Provenance & change history
 

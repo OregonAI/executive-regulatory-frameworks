@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 646A.610 — Fees not permitted. Chapter 646A (Chapter 646A), 2025 Edition.
 
 (3) Placing or removing a security freeze on a protective record for a protected consumer.
 
-(4) Replacing a lost personal identification number, password or similar device the consumer reporting agency previously provided to the consumer. [2007 c.759 §6; 2013 c.415 §4; 2018 c.10 §5] 
+(4) Replacing a lost personal identification number, password or similar device the consumer reporting agency previously provided to the consumer. [2007 c.759 §6; 2013 c.415 §4; 2018 c.10 §5]
 
 ## Provenance & change history
 

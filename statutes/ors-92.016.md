@@ -23,7 +23,7 @@ enacted: 1955
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 92.016 — Sale or negotiation to sell lot or parcel prior to approval of te
 
 ## Full text
 
-92.016 Sale or negotiation to sell lot or parcel prior to approval of tentative plan.
+92.016 Sale or negotiation to sell lot or parcel prior to approval of tentative plan. (1) No person shall sell any lot in any subdivision with respect to which approval is required by any ordinance or regulation adopted under ORS 92.044 and 92.048 until such approval is obtained. No person shall negotiate to sell any lot in a subdivision until a tentative plan has been approved.
 
-(1) No person shall sell any lot in any subdivision with respect to which approval is required by any ordinance or regulation adopted under ORS 92.044 and 92.048 until such approval is obtained. No person shall negotiate to sell any lot in a subdivision until a tentative plan has been approved.
-
-(2) A person may negotiate to sell any parcel in a partition with respect to which approval of a tentative plan is required by any ordinance or regulation adopted under ORS 92.044 or 92.046, respectively, prior to the approval of the tentative plan for the partition, but no person may sell any parcel in a partition for which approval of a tentative plan is required by any ordinance or regulation adopted under ORS 92.044 or 92.046, respectively, prior to such approval. [1955 c.756 §24; 1973 c.696 §5; 1974 c.74 §1; 1977 c.809 §5; 1991 c.763 §5; 2003 c.14 §34] 
+(2) A person may negotiate to sell any parcel in a partition with respect to which approval of a tentative plan is required by any ordinance or regulation adopted under ORS 92.044 or 92.046, respectively, prior to the approval of the tentative plan for the partition, but no person may sell any parcel in a partition for which approval of a tentative plan is required by any ordinance or regulation adopted under ORS 92.044 or 92.046, respectively, prior to such approval. [1955 c.756 §24; 1973 c.696 §5; 1974 c.74 §1; 1977 c.809 §5; 1991 c.763 §5; 2003 c.14 §34]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 18.710 — Hearing on challenge to garnishment. Chapter 18 (Judgments), 2025
 
 ## Full text
 
-18.710 Hearing on challenge to garnishment.
-
-(1) A debtor’s challenge to a garnishment shall be adjudicated in a summary manner at a hearing before the court with authority over the writ of garnishment. The court administrator shall immediately set a hearing date and send notice of the hearing to the garnishor, garnishee and debtor at the addresses provided in the challenge to garnishment form. The hearing shall be held as soon as possible. The garnishor shall provide a copy of the writ of garnishment to the court on or before the date set for the hearing.
+18.710 Hearing on challenge to garnishment. (1) A debtor’s challenge to a garnishment shall be adjudicated in a summary manner at a hearing before the court with authority over the writ of garnishment. The court administrator shall immediately set a hearing date and send notice of the hearing to the garnishor, garnishee and debtor at the addresses provided in the challenge to garnishment form. The hearing shall be held as soon as possible. The garnishor shall provide a copy of the writ of garnishment to the court on or before the date set for the hearing.
 
 (2) Hearings on a challenge to a garnishment may be held by telecommunication.
 
-(3) The debtor has the burden to prove timely delivery of a challenge to a garnishment. [2001 c.249 §34; 2003 c.85 §14; 2003 c.576 §61] 
+(3) The debtor has the burden to prove timely delivery of a challenge to a garnishment. [2001 c.249 §34; 2003 c.85 §14; 2003 c.576 §61]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 60.467 — Bylaw increasing quorum or voting requirement for directors. Chap
 
 ## Full text
 
-60.467 Bylaw increasing quorum or voting requirement for directors.
+60.467 Bylaw increasing quorum or voting requirement for directors. (1) A bylaw provision that fixes a greater quorum or voting requirement for the board of directors may be amended or repealed:
 
-(1) A bylaw provision that fixes a greater quorum or voting requirement for the board of directors may be amended or repealed: (a) If the provision was originally adopted by the shareholders, only by the shareholders; or (b) If the provision was originally adopted by the board of directors, either by the shareholders or by the board of directors.
+(a) If the provision was originally adopted by the shareholders, only by the shareholders; or
 
-(2) A bylaw provision adopted or amended by the shareholders that fixes a greater quorum or voting requirement for the board of directors may provide that it may be amended or repealed only by a specified vote of either the shareholders or the board of directors. [1987 c.52 §114; 1989 c.1040 §26] CONVERSION, MERGER AND SHARE EXCHANGE 
+(b) If the provision was originally adopted by the board of directors, either by the shareholders or by the board of directors.
+
+(2) A bylaw provision adopted or amended by the shareholders that fixes a greater quorum or voting requirement for the board of directors may provide that it may be amended or repealed only by a specified vote of either the shareholders or the board of directors. [1987 c.52 §114; 1989 c.1040 §26]
 
 ## Provenance & change history
 

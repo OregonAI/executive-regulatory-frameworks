@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,21 @@ ORS 55.195 — Rendering judgment; remand; notice to justice court. Chapter 55 (
 
 ## Full text
 
-55.195 Rendering judgment; remand; notice to justice court.
+55.195 Rendering judgment; remand; notice to justice court. (1) The circuit court shall render a judgment, as defined in ORS 18.005, conclusively disposing of the appeal.
 
-(1) The circuit court shall render a judgment, as defined in ORS 18.005, conclusively disposing of the appeal.
+(2) Except as otherwise provided in ORS 55.160 to 55.335:
 
-(2) Except as otherwise provided in ORS 55.160 to 55.335: (a) If the circuit court determines that any of the terms of the justice court judgment should be reversed or modified, the circuit court shall render a judgment as if the case had been originally commenced in the circuit court, containing all the terms of the judgment and to be enforced as a judgment of the circuit court; or (b) If the circuit court determines that none of the terms of the justice court decision should be reversed or modified, the circuit court shall render a judgment affirming the decision and remanding the case to the justice court for enforcement of the judgment.
+(a) If the circuit court determines that any of the terms of the justice court judgment should be reversed or modified, the circuit court shall render a judgment as if the case had been originally commenced in the circuit court, containing all the terms of the judgment and to be enforced as a judgment of the circuit court; or
 
-(3) Notwithstanding subsection
+(b) If the circuit court determines that none of the terms of the justice court decision should be reversed or modified, the circuit court shall render a judgment affirming the decision and remanding the case to the justice court for enforcement of the judgment.
 
-(2) of this section, in its discretion and for good cause, the circuit court may render such judgment as may be proper, which may include remanding the case to the justice court for further proceedings in accordance with the decision of the circuit court.
+(3) Notwithstanding subsection (2) of this section, in its discretion and for good cause, the circuit court may render such judgment as may be proper, which may include remanding the case to the justice court for further proceedings in accordance with the decision of the circuit court.
 
-(4) The trial court administrator of the circuit court shall provide a copy of the circuit court’s judgment to the justice court: (a) Within 40 days after the date of entry of the circuit court judgment, if no party appeals from the judgment; or (b) Within 10 days after receipt of the appellate judgment issued by the State Court Administrator resolving the appeal, if a party appeals the circuit court judgment to the Court of Appeals. [2025 c.268 §14] 
+(4) The trial court administrator of the circuit court shall provide a copy of the circuit court’s judgment to the justice court:
+
+(a) Within 40 days after the date of entry of the circuit court judgment, if no party appeals from the judgment; or
+
+(b) Within 10 days after receipt of the appellate judgment issued by the State Court Administrator resolving the appeal, if a party appeals the circuit court judgment to the Court of Appeals. [2025 c.268 §14]
 
 ## Provenance & change history
 

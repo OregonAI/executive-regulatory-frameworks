@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 53.265 — Judgment against complainant for costs and disbursements. Chapter
 
 ## Full text
 
-53.265 Judgment against complainant for costs and disbursements. Upon making the entry prescribed in ORS 53.260, the justice shall give judgment against the complainant for the costs and disbursements of the action and require the complainant to pay the same or give satisfactory security therefor, by a written undertaking with one or more sureties, to pay the same to the justice within 30 days from the date of the judgment. [Formerly 156.290] 
+53.265 Judgment against complainant for costs and disbursements. Upon making the entry prescribed in ORS 53.260, the justice shall give judgment against the complainant for the costs and disbursements of the action and require the complainant to pay the same or give satisfactory security therefor, by a written undertaking with one or more sureties, to pay the same to the justice within 30 days from the date of the judgment. [Formerly 156.290]
 
 ## Provenance & change history
 

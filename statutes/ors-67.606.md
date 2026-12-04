@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,21 @@ ORS 67.606 — Cancellation of registration; effect. Chapter 67 (Partnerships; L
 
 ## Full text
 
-67.606 Cancellation of registration; effect.
+67.606 Cancellation of registration; effect. (1) A registration of a limited liability partnership may be canceled by delivering to the office of the Secretary of State for filing a written cancellation notice.
 
-(1) A registration of a limited liability partnership may be canceled by delivering to the office of the Secretary of State for filing a written cancellation notice.
+(2) The cancellation notice shall contain:
 
-(2) The cancellation notice shall contain: (a) The name of the limited liability partnership; (b) The date of filing of the initial application for registration; (c) A statement that the registration of the partnership as a limited liability partnership is being canceled; and (d) A representation by the partner or partners executing the cancellation notice that the cancellation has been approved by a vote of the partners as required by ORS 67.600 (3).
+(a) The name of the limited liability partnership;
 
-(3) A cancellation notice terminates the status of the partnership as a limited liability partnership as of the date of filing the cancellation notice or a later effective date specified in the cancellation notice. [Formerly 67.595] (Partnership Powers) 
+(b) The date of filing of the initial application for registration;
+
+(c) A statement that the registration of the partnership as a limited liability partnership is being canceled; and
+
+(d) A representation by the partner or partners executing the cancellation notice that the cancellation has been approved by a vote of the partners as required by ORS 67.600 (3).
+
+(3) A cancellation notice terminates the status of the partnership as a limited liability partnership as of the date of filing the cancellation notice or a later effective date specified in the cancellation notice. [Formerly 67.595]
+
+(Partnership Powers)
 
 ## Provenance & change history
 

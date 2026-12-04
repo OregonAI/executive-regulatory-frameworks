@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,23 @@ ORS 60.223 — Meeting inspectors; duties. Chapter 60 (Private Corporations), 20
 
 ## Full text
 
-60.223 Meeting inspectors; duties.
+60.223 Meeting inspectors; duties. (1) A corporation having any shares listed on a national securities exchange or regularly traded in a market maintained by one or more members of a national or affiliated securities association shall, and any other corporation may, appoint one or more inspectors to act at a meeting of shareholders and make a written report of the inspectors’ determinations. Each inspector shall take and sign an oath to faithfully execute the duties of the inspector with strict impartiality and according to the best of the inspector’s ability.
 
-(1) A corporation having any shares listed on a national securities exchange or regularly traded in a market maintained by one or more members of a national or affiliated securities association shall, and any other corporation may, appoint one or more inspectors to act at a meeting of shareholders and make a written report of the inspectors’ determinations. Each inspector shall take and sign an oath to faithfully execute the duties of the inspector with strict impartiality and according to the best of the inspector’s ability.
+(2) The inspectors shall:
 
-(2) The inspectors shall: (a) Ascertain the number of shares outstanding and the voting power of each share; (b) Determine the shares represented at a meeting; (c) Determine the validity of proxies and ballots; (d) Count all votes; and (e) Determine the result.
+(a) Ascertain the number of shares outstanding and the voting power of each share;
 
-(3) An inspector may be an officer or employee of the corporation. [2003 c.80 §9] (Voting) 
+(b) Determine the shares represented at a meeting;
+
+(c) Determine the validity of proxies and ballots;
+
+(d) Count all votes; and
+
+(e) Determine the result.
+
+(3) An inspector may be an officer or employee of the corporation. [2003 c.80 §9]
+
+(Voting)
 
 ## Provenance & change history
 

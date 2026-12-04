@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 54.140 — Selection of jury by striking names from the panel. Chapter 54 (J
 
 ## Full text
 
-54.140 Selection of jury by striking names from the panel. When the drawing is completed, from the 12 names drawn the parties must select a jury by each striking from the list three names, alternately, commencing with the defendant. The remaining six must be summoned as jurors in the action. 
+54.140 Selection of jury by striking names from the panel. When the drawing is completed, from the 12 names drawn the parties must select a jury by each striking from the list three names, alternately, commencing with the defendant. The remaining six must be summoned as jurors in the action.
 
 ## Provenance & change history
 

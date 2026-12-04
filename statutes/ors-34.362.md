@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,11 +50,9 @@ ORS 34.362 — Contents of petition when person challenges conditions of confine
 
 34.362 Contents of petition when person challenges conditions of confinement or deprivation of rights while confined. If the person is imprisoned or restrained by virtue of any order, judgment or process specified in ORS 34.330 and the person challenges the conditions of confinement or complains of a deprivation of rights while confined, the petition shall:
 
-(1) Comply with requirements of ORS 34.360 (1), (3),
+(1) Comply with requirements of ORS 34.360 (1), (3), (4) and (5); and
 
-(4) and (5); and
-
-(2) State facts in support of a claim that the person is deprived of a constitutional right that requires immediate judicial attention and for which no other timely remedy is practicably available to the plaintiff. [1991 c.884 §5; 2003 c.576 §313] 
+(2) State facts in support of a claim that the person is deprived of a constitutional right that requires immediate judicial attention and for which no other timely remedy is practicably available to the plaintiff. [1991 c.884 §5; 2003 c.576 §313]
 
 ## Provenance & change history
 

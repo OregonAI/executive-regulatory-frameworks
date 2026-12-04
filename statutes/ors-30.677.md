@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,17 @@ ORS 30.677 — Notice. Chapter 30 (Actions and Suits in Particular Cases), 2025 
 
 ## Full text
 
-30.677 Notice.
+30.677 Notice. (1) An agri-tourism professional shall conspicuously post the notice specified in subsection (2) of this section:
 
-(1) An agri-tourism professional shall conspicuously post the notice specified in subsection
+(a) At the entrance to the agri-tourism site, in black letters at least one inch in height;
 
-(2) of this section: (a) At the entrance to the agri-tourism site, in black letters at least one inch in height; (b) At any location where an agri-tourism activity takes place, in black letters at least one inch in height; and (c) In every written contract entered into between the agri-tourism professional and a participant.
+(b) At any location where an agri-tourism activity takes place, in black letters at least one inch in height; and
 
-(2) The notice required by subsection
+(c) In every written contract entered into between the agri-tourism professional and a participant.
 
-(1) of this section must read as follows: ______________________________________________________________________________ WARNING Under Oregon law, there is no liability for an injury to or the death of a participant in an agri-tourism activity conducted at this agri-tourism location if the injury or death results from the inherent risks of the agri-tourism activity. Inherent risks of agri-tourism activities are risks of injury inherent to land, equipment and animals, as well as the potential for you to act in a negligent manner that may contribute to your injury or death. You are assuming the risk of participating in this agri-tourism activity. ______________________________________________________________________________ [2015 c.535 §3] 
+(2) The notice required by subsection (1) of this section must read as follows: ______________________________________________________________________________ WARNING
+
+Under Oregon law, there is no liability for an injury to or the death of a participant in an agri-tourism activity conducted at this agri-tourism location if the injury or death results from the inherent risks of the agri-tourism activity. Inherent risks of agri-tourism activities are risks of injury inherent to land, equipment and animals, as well as the potential for you to act in a negligent manner that may contribute to your injury or death. You are assuming the risk of participating in this agri-tourism activity. ______________________________________________________________________________ [2015 c.535 §3]
 
 ## Provenance & change history
 

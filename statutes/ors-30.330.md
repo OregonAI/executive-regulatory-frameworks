@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.330 — Contracts of Department of Transportation providing for arbitrati
 
 ## Full text
 
-30.330 Contracts of Department of Transportation providing for arbitration. The provisions of ORS 30.310 and 30.320 do not apply to contracts made by the Department of Transportation that provide for arbitration under the provisions of ORS 36.600 to 36.740. [Amended by 2003 c.598 §32] 
+30.330 Contracts of Department of Transportation providing for arbitration. The provisions of ORS 30.310 and 30.320 do not apply to contracts made by the Department of Transportation that provide for arbitration under the provisions of ORS 36.600 to 36.740. [Amended by 2003 c.598 §32]
 
 ## Provenance & change history
 

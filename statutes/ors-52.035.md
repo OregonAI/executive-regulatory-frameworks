@@ -23,7 +23,7 @@ enacted: 1953
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 52.035 — Dismissal of civil cases for want of prosecution. Chapter 52 (Civ
 
 ## Full text
 
-52.035 Dismissal of civil cases for want of prosecution. The justice of the peace of every justice court shall mail a notice to each of the attorneys of record, or, to the plaintiff where there is no licensed attorney representing the plaintiff, in every pending civil action, suit or proceeding in their respective courts in which no proceedings have been had or papers filed for a period of more than one year. The notice shall state that each such case will be dismissed by the court for want of prosecution 60 days from the date of mailing the notice, unless, on or before the expiration of the 60 days, application, either oral or written, be made to the court and good cause shown why it should be continued as a pending case. If such application is not made or good cause is not shown, the court shall dismiss each such case. Nothing contained herein shall be construed to prevent the dismissing at any time, for want of prosecution, of any suit, action or proceeding upon motion of any party thereto. [1953 c.360 §1] 
+52.035 Dismissal of civil cases for want of prosecution. The justice of the peace of every justice court shall mail a notice to each of the attorneys of record, or, to the plaintiff where there is no licensed attorney representing the plaintiff, in every pending civil action, suit or proceeding in their respective courts in which no proceedings have been had or papers filed for a period of more than one year. The notice shall state that each such case will be dismissed by the court for want of prosecution 60 days from the date of mailing the notice, unless, on or before the expiration of the 60 days, application, either oral or written, be made to the court and good cause shown why it should be continued as a pending case. If such application is not made or good cause is not shown, the court shall dismiss each such case. Nothing contained herein shall be construed to prevent the dismissing at any time, for want of prosecution, of any suit, action or proceeding upon motion of any party thereto. [1953 c.360 §1]
 
 ## Provenance & change history
 

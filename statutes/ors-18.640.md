@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 18.640 — Grounds for denying issuance of writ. Chapter 18 (Judgments), 202
 
 ## Full text
 
-18.640 Grounds for denying issuance of writ.
+18.640 Grounds for denying issuance of writ. (1) The court administrator shall refuse to issue a writ of garnishment that is not substantially in the form required by ORS 18.830.
 
-(1) The court administrator shall refuse to issue a writ of garnishment that is not substantially in the form required by ORS 18.830.
+(2) The court administrator shall refuse to issue a writ of garnishment that is incomplete or contains improper instructions. Grounds for refusing issuance of a writ under this subsection include:
 
-(2) The court administrator shall refuse to issue a writ of garnishment that is incomplete or contains improper instructions. Grounds for refusing issuance of a writ under this subsection include: (a) The inability of the court administrator to verify the existence of the debt claimed as the basis for the writ by a review of the register of the court. (b) A determination by the court administrator, based on a review of the register of the court, that a satisfaction of judgment has been filed with the court.
+(a) The inability of the court administrator to verify the existence of the debt claimed as the basis for the writ by a review of the register of the court.
 
-(3) The court administrator shall refuse to issue a writ of garnishment pursuant to an order for provisional process under ORCP 83 and 84 if the party seeking issuance of the writ has not complied with all requirements of ORCP 82 A(3), A(5) and A(6) and B to G, 83 and 84. [2001 c.249 §14; 2003 c.576 §52] (Writs Issued by Division of Child Support or District Attorney) 
+(b) A determination by the court administrator, based on a review of the register of the court, that a satisfaction of judgment has been filed with the court.
+
+(3) The court administrator shall refuse to issue a writ of garnishment pursuant to an order for provisional process under ORCP 83 and 84 if the party seeking issuance of the writ has not complied with all requirements of ORCP 82 A(3), A(5) and A(6) and B to G, 83 and 84. [2001 c.249 §14; 2003 c.576 §52]
+
+(Writs Issued by Division of Child Support or District Attorney)
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 646A.320 — Retailer’s improvements to products. Chapter 646A (Chapter 64
 
 (3) For labor to improve farm implements or machinery, a supplier may not pay a retailer an hourly rate that is less than rate that the retailer charges for like services.
 
-(4) For parts to improve farm implements or machinery, a supplier may not pay a retailer less than the amount that the retailer paid for the parts plus a reasonable allowance for the shipping and handling of the parts. [Formerly 646.456] 
+(4) For parts to improve farm implements or machinery, a supplier may not pay a retailer less than the amount that the retailer paid for the parts plus a reasonable allowance for the shipping and handling of the parts. [Formerly 646.456]
 
 ## Provenance & change history
 

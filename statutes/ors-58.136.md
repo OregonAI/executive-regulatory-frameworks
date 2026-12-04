@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 58.136 — Amended application for authority to transact business. Chapter 5
 
 ## Full text
 
-58.136 Amended application for authority to transact business. A foreign professional corporation shall file an amended application with the Office of Secretary of State anytime there is a change in the professional service or services to be rendered by the foreign professional corporation or in the business purpose as specified in the application under ORS 58.134, or as otherwise required by law. [1993 c.235 §31] 
+58.136 Amended application for authority to transact business. A foreign professional corporation shall file an amended application with the Office of Secretary of State anytime there is a change in the professional service or services to be rendered by the foreign professional corporation or in the business purpose as specified in the application under ORS 58.134, or as otherwise required by law. [1993 c.235 §31]
 
 ## Provenance & change history
 

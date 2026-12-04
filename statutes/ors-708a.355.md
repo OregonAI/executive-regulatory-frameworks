@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.355 — Insured and guaranteed obligations. Chapter 708A (Chapter 708A)
 
 ## Full text
 
-708A.355 Insured and guaranteed obligations. In addition to obligations permitted under ORS 708A.295, an Oregon commercial bank may make loans to and acquire other obligations of a person without regard to amount to the extent the obligations are insured, guaranteed or covered by commitments or agreements to take over or purchase made by a private mortgage insurance company, the State of Oregon, any Federal Reserve Bank, the United States or any department, bureau, board, commission or agency of the United States, including any corporation wholly owned, directly or indirectly, by the United States. [1997 c.631 §156] 
+708A.355 Insured and guaranteed obligations. In addition to obligations permitted under ORS 708A.295, an Oregon commercial bank may make loans to and acquire other obligations of a person without regard to amount to the extent the obligations are insured, guaranteed or covered by commitments or agreements to take over or purchase made by a private mortgage insurance company, the State of Oregon, any Federal Reserve Bank, the United States or any department, bureau, board, commission or agency of the United States, including any corporation wholly owned, directly or indirectly, by the United States. [1997 c.631 §156]
 
 ## Provenance & change history
 

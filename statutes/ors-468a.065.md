@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 468A.065 — Furnishing copies of rules and standards to building permit iss
 
 ## Full text
 
-468A.065 Furnishing copies of rules and standards to building permit issuing agencies. Whenever under the provisions of ORS 468A.050 to 468A.070 rules or standards are adopted by either the Environmental Quality Commission or a regional authority, the commission or regional authority shall furnish to all building permit issuing agencies within its jurisdiction copies of such rules and standards. [Formerly 449.722 and then 468.335] 
+468A.065 Furnishing copies of rules and standards to building permit issuing agencies. Whenever under the provisions of ORS 468A.050 to 468A.070 rules or standards are adopted by either the Environmental Quality Commission or a regional authority, the commission or regional authority shall furnish to all building permit issuing agencies within its jurisdiction copies of such rules and standards. [Formerly 449.722 and then 468.335]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 419C.475 — Authority to order blood-borne infection testing. Chapter 419C 
 
 ## Full text
 
-419C.475 Authority to order blood-borne infection testing.
+419C.475 Authority to order blood-borne infection testing. (1) Whenever an adjudicated youth has been found to be within the jurisdiction of the court under ORS 419C.005 (1) for having committed an act from which it appears that the transmission of body fluids from one person to another as described in ORS 135.139 may have been involved or a sexual act may have occurred, the court shall order the adjudicated youth to submit to blood-borne infection testing as provided in ORS 135.139 if the victim, or parent or guardian of the victim, requests the court to make such an order.
 
-(1) Whenever an adjudicated youth has been found to be within the jurisdiction of the court under ORS 419C.005
-
-(1) for having committed an act from which it appears that the transmission of body fluids from one person to another as described in ORS 135.139 may have been involved or a sexual act may have occurred, the court shall order the adjudicated youth to submit to blood-borne infection testing as provided in ORS 135.139 if the victim, or parent or guardian of the victim, requests the court to make such an order.
-
-(2) The court may not order the adjudicated youth or the parent or guardian of the adjudicated youth to pay for or reimburse any agency for the cost of the test. [1993 c.331 §3; 2003 c.396 §118; 2019 c.280 §11; 2021 c.489 §81; 2021 c.597 §26] 
+(2) The court may not order the adjudicated youth or the parent or guardian of the adjudicated youth to pay for or reimburse any agency for the cost of the test. [1993 c.331 §3; 2003 c.396 §118; 2019 c.280 §11; 2021 c.489 §81; 2021 c.597 §26]
 
 ## Provenance & change history
 

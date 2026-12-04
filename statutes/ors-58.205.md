@@ -23,7 +23,7 @@ enacted: 1969
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 58.205 — Corporation prohibited from doing acts prohibited to professional
 
 ## Full text
 
-58.205 Corporation prohibited from doing acts prohibited to professional licensee. No domestic or foreign professional corporation may do any act which is prohibited to a person licensed to render the professional service or services for which the corporation is organized. [1969 c.592 §16; 1987 c.94 §24; 1993 c.235 §13] 
+58.205 Corporation prohibited from doing acts prohibited to professional licensee. No domestic or foreign professional corporation may do any act which is prohibited to a person licensed to render the professional service or services for which the corporation is organized. [1969 c.592 §16; 1987 c.94 §24; 1993 c.235 §13]
 
 ## Provenance & change history
 

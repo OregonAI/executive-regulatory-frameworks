@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 285B.230 — Local economic development strategy. Chapter 285B (Chapter 285B
 
 ## Full text
 
-285B.230 Local economic development strategy. As used in ORS 285B.230 to 285B.266, unless the context requires otherwise, “local economic development strategy” is a long-term economic development strategy, updated as required by the Oregon Business Development Department, that focuses on the economic development priorities of each community or geographic region in the state. [Formerly 285.630; 1999 c.509 §47; 2003 c.773 §16; 2007 c.804 §62; 2009 c.830 §76] 
+285B.230 Local economic development strategy. As used in ORS 285B.230 to 285B.266, unless the context requires otherwise, “local economic development strategy” is a long-term economic development strategy, updated as required by the Oregon Business Development Department, that focuses on the economic development priorities of each community or geographic region in the state. [Formerly 285.630; 1999 c.509 §47; 2003 c.773 §16; 2007 c.804 §62; 2009 c.830 §76]
 
 ## Provenance & change history
 

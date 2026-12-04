@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 181A.380 — Leave to perform duties of board or policy committee. Chapter 1
 
 ## Full text
 
-181A.380 Leave to perform duties of board or policy committee. At the request of an employee who is a public safety officer and who serves on the Board on Public Safety Standards and Training or on a policy committee established by the board, an employer shall grant leaves of absence to the employee for periods reasonably necessary for the employee to attend meetings and perform the duties of the board or committee. The employer shall grant the leaves with regular pay and benefits. [Formerly 181.632] (Director) 
+181A.380 Leave to perform duties of board or policy committee. At the request of an employee who is a public safety officer and who serves on the Board on Public Safety Standards and Training or on a policy committee established by the board, an employer shall grant leaves of absence to the employee for periods reasonably necessary for the employee to attend meetings and perform the duties of the board or committee. The employer shall grant the leaves with regular pay and benefits. [Formerly 181.632]
+
+(Director)
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,11 +58,9 @@ ORS 469A.130 — Renewable energy certificates system. Chapter 469A (Chapter 469
 
 ## Full text
 
-469A.130 Renewable energy certificates system.
+469A.130 Renewable energy certificates system. (1) The State Department of Energy shall establish a system of renewable energy certificates that can be used by an electric utility or electricity service supplier to establish compliance with the applicable renewable portfolio standard. The department shall consult with the Public Utility Commission before establishing a system of renewable energy certificates under this section. The department may allow use of renewable energy certificates that are issued, monitored, accounted for or transferred by or through a regional system or trading program, including but not limited to the Western Renewable Energy Generation Information System. The system established by the department shall allow issuance, transfer and use of renewable energy certificates in electronic form.
 
-(1) The State Department of Energy shall establish a system of renewable energy certificates that can be used by an electric utility or electricity service supplier to establish compliance with the applicable renewable portfolio standard. The department shall consult with the Public Utility Commission before establishing a system of renewable energy certificates under this section. The department may allow use of renewable energy certificates that are issued, monitored, accounted for or transferred by or through a regional system or trading program, including but not limited to the Western Renewable Energy Generation Information System. The system established by the department shall allow issuance, transfer and use of renewable energy certificates in electronic form.
-
-(2) The validity of a bundled renewable energy certificate for purposes of compliance with the applicable renewable portfolio standard is not affected by the substitution of any other electricity for the qualifying electricity at any point after the time of generation. [2007 c.301 §14] 
+(2) The validity of a bundled renewable energy certificate for purposes of compliance with the applicable renewable portfolio standard is not affected by the substitution of any other electricity for the qualifying electricity at any point after the time of generation. [2007 c.301 §14]
 
 ## Provenance & change history
 

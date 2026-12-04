@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 65.151 — Member’s liability to third parties. Chapter 65 (Nonprofit Corp
 
 ## Full text
 
-65.151 Member’s liability to third parties. A member of a corporation is not personally liable for the acts, debts, liabilities or obligations of the corporation merely by reason of being a member. [1989 c.1010 §44] 
+65.151 Member’s liability to third parties. A member of a corporation is not personally liable for the acts, debts, liabilities or obligations of the corporation merely by reason of being a member. [1989 c.1010 §44]
 
 ## Provenance & change history
 

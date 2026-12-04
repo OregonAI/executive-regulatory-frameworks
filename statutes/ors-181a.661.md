@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,17 @@ ORS 181A.661 — Police Memorial Trust Fund; rules. Chapter 181A (State Police; 
 
 ## Full text
 
-181A.661 Police Memorial Trust Fund; rules.
-
-(1) The Police Memorial Trust Fund is created separate from the General Fund. The fund shall consist of moneys appropriated therefor and gifts and grants thereto and the interest thereon. The fund is continuously appropriated for the purposes of section 1 (2), chapter 508, Oregon Laws 1987.
+181A.661 Police Memorial Trust Fund; rules. (1) The Police Memorial Trust Fund is created separate from the General Fund. The fund shall consist of moneys appropriated therefor and gifts and grants thereto and the interest thereon. The fund is continuously appropriated for the purposes of section 1 (2), chapter 508, Oregon Laws 1987.
 
 (2) The fund shall be administered by the State Treasurer.
 
 (3) The Board on Public Safety Standards and Training, in consultation with the Department of Public Safety Standards and Training, may adopt rules that designate the classifications of public safety personnel killed in the line of duty who may be honored at the memorial created pursuant to section 1, chapter 508, Oregon Laws 1987.
 
-(4) The costs of maintenance and relocation of the memorial described in subsection
+(4) The costs of maintenance and relocation of the memorial described in subsection (3) of this section and the costs of an annual memorial service honoring persons killed in the line of duty shall be paid out of the Police Memorial Trust Fund. [Formerly 181A.675]
 
-(3) of this section and the costs of an annual memorial service honoring persons killed in the line of duty shall be paid out of the Police Memorial Trust Fund. [Formerly 181A.675] Note: 181A.661 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 181A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. (National Use-of-Force Data Collection) 
+Note: 181A.661 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 181A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
+
+(National Use-of-Force Data Collection)
 
 ## Provenance & change history
 

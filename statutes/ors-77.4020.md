@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 77.4020 — Duplicate document of title; overissue. Chapter 77 (Warehouse Re
 
 ## Full text
 
-77.4020 Duplicate document of title; overissue. A duplicate or any other document of title purporting to cover goods already represented by an outstanding document of the same issuer does not confer any right in the goods, except as provided in the case of tangible bills of lading in a set of parts, overissue of documents for fungible goods, substitutes for lost, stolen or destroyed documents or substitute documents issued pursuant to ORS 77.1050. The issuer is liable for damages caused by its overissue or failure to identify a duplicate document by conspicuous notation. [1961 c.726 §77.4020; 2009 c.181 §74] 
+77.4020 Duplicate document of title; overissue. A duplicate or any other document of title purporting to cover goods already represented by an outstanding document of the same issuer does not confer any right in the goods, except as provided in the case of tangible bills of lading in a set of parts, overissue of documents for fungible goods, substitutes for lost, stolen or destroyed documents or substitute documents issued pursuant to ORS 77.1050. The issuer is liable for damages caused by its overissue or failure to identify a duplicate document by conspicuous notation. [1961 c.726 §77.4020; 2009 c.181 §74]
 
 ## Provenance & change history
 

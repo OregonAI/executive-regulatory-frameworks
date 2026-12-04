@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,11 @@ ORS 1.085 — Chief Justice to designate principal location for sitting of court
 
 ## Full text
 
-1.085 Chief Justice to designate principal location for sitting of courts; alternative sites.
+1.085 Chief Justice to designate principal location for sitting of courts; alternative sites. (1) Except to the extent otherwise specifically provided by law, the Chief Justice of the Supreme Court shall designate the principal location for the sitting of the Supreme Court, Court of Appeals, Oregon Tax Court and each circuit court. For each circuit court there shall be a principal location in each county in the judicial district.
 
-(1) Except to the extent otherwise specifically provided by law, the Chief Justice of the Supreme Court shall designate the principal location for the sitting of the Supreme Court, Court of Appeals, Oregon Tax Court and each circuit court. For each circuit court there shall be a principal location in each county in the judicial district.
+(2) The Chief Justice may designate locations for the sitting of the Supreme Court, Court of Appeals, Oregon Tax Court and each circuit court other than those designated under subsection (1) of this section. Except as provided in subsection (3) of this section, locations designated under this subsection for a circuit court must be in the circuit court’s judicial district.
 
-(2) The Chief Justice may designate locations for the sitting of the Supreme Court, Court of Appeals, Oregon Tax Court and each circuit court other than those designated under subsection
-
-(1) of this section. Except as provided in subsection
-
-(3) of this section, locations designated under this subsection for a circuit court must be in the circuit court’s judicial district.
-
-(3) The Chief Justice may designate locations in the state for the sitting of circuit courts in the event of an emergency. Locations designated under this subsection need not be in the circuit court’s judicial district. [1983 c.763 §2; 1995 c.658 §10; 2007 c.547 §8] 
+(3) The Chief Justice may designate locations in the state for the sitting of circuit courts in the event of an emergency. Locations designated under this subsection need not be in the circuit court’s judicial district. [1983 c.763 §2; 1995 c.658 §10; 2007 c.547 §8]
 
 ## Provenance & change history
 

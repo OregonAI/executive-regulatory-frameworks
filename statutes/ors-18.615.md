@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 18.615 — Garnishable property generally. Chapter 18 (Judgments), 2025 Edit
 
 ## Full text
 
-18.615 Garnishable property generally. Except as specifically provided in ORS 18.600 to 18.850, a writ of garnishment delivered to a garnishee garnishes all personal property of the debtor, including but not limited to property in safe deposit boxes, stocks, wages, monetary obligations owing to the debtor that are then in existence whether due or to become due, property held on expired and unexpired bailments and leases, and property held by the garnishee pursuant to a security interest granted by the debtor to the garnishee. A writ of garnishment acts to garnish all property of the debtor possessed by the garnishee, all property of the debtor over which the garnishee has control and all property of the debtor that is in the custody of the garnishee. If a person other than the debtor has an interest in the garnished property, the writ of garnishment acts only to garnish the interest of the debtor in the property. [2001 c.249 §7] 
+18.615 Garnishable property generally. Except as specifically provided in ORS 18.600 to 18.850, a writ of garnishment delivered to a garnishee garnishes all personal property of the debtor, including but not limited to property in safe deposit boxes, stocks, wages, monetary obligations owing to the debtor that are then in existence whether due or to become due, property held on expired and unexpired bailments and leases, and property held by the garnishee pursuant to a security interest granted by the debtor to the garnishee. A writ of garnishment acts to garnish all property of the debtor possessed by the garnishee, all property of the debtor over which the garnishee has control and all property of the debtor that is in the custody of the garnishee. If a person other than the debtor has an interest in the garnished property, the writ of garnishment acts only to garnish the interest of the debtor in the property. [2001 c.249 §7]
 
 ## Provenance & change history
 

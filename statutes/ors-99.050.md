@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 99.050 — Recovery of any part of tree from private property. Chapter 99 (P
 
 ## Full text
 
-99.050 Recovery of any part of tree from private property. Any person may enter upon private property where any part of a fallen tree belonging to or under the control of such person has been cast by freshets or high waters, for the purpose of recovering and reclaiming the same. Before entering the land the person shall post a bond or an irrevocable letter of credit issued by an insured institution as defined in ORS 706.008 with the Public Utility Commission, to be approved by the commissioner, in such sum as the commissioner may provide. The bond or irrevocable letter of credit shall run to the Public Utility Commission to insure to any landowner the payment of any damage resulting from removal or reclaiming of such property. The owner of the land shall be compensated for any damages resulting from the removal. [Amended by 1991 c.331 §25; 1997 c.631 §399] 
+99.050 Recovery of any part of tree from private property. Any person may enter upon private property where any part of a fallen tree belonging to or under the control of such person has been cast by freshets or high waters, for the purpose of recovering and reclaiming the same. Before entering the land the person shall post a bond or an irrevocable letter of credit issued by an insured institution as defined in ORS 706.008 with the Public Utility Commission, to be approved by the commissioner, in such sum as the commissioner may provide. The bond or irrevocable letter of credit shall run to the Public Utility Commission to insure to any landowner the payment of any damage resulting from removal or reclaiming of such property. The owner of the land shall be compensated for any damages resulting from the removal. [Amended by 1991 c.331 §25; 1997 c.631 §399]
 
 ## Provenance & change history
 

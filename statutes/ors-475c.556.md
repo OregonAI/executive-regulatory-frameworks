@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,11 +49,13 @@ ORS 475C.556 — Statement of applicant for license under ORS 475C.548. Chapter 
 
 ## Full text
 
-475C.556 Statement of applicant for license under ORS 475C.548.
+475C.556 Statement of applicant for license under ORS 475C.548. (1) The Oregon Liquor and Cannabis Commission may require a licensee or applicant for a license under ORS 475C.548 to submit, in a form and manner prescribed by the commission, to the commission a sworn statement showing:
 
-(1) The Oregon Liquor and Cannabis Commission may require a licensee or applicant for a license under ORS 475C.548 to submit, in a form and manner prescribed by the commission, to the commission a sworn statement showing: (a) The name and address of each person that has a financial interest in the business operating or to be operated under the license; and (b) The nature and extent of the financial interest of each person that has a financial interest in the business operating or to be operated under the license.
+(a) The name and address of each person that has a financial interest in the business operating or to be operated under the license; and
 
-(2) The commission may refuse to issue, or may suspend, revoke or refuse to renew, a license issued under ORS 475C.548 if the commission determines that a person that has a financial interest in the business operating or to be operated under the license committed or failed to commit an act that would constitute grounds for the commission to refuse to issue, or to suspend, revoke or refuse to renew, the license if the person were the licensee or applicant for the license. [Formerly 475B.564] 
+(b) The nature and extent of the financial interest of each person that has a financial interest in the business operating or to be operated under the license.
+
+(2) The commission may refuse to issue, or may suspend, revoke or refuse to renew, a license issued under ORS 475C.548 if the commission determines that a person that has a financial interest in the business operating or to be operated under the license committed or failed to commit an act that would constitute grounds for the commission to refuse to issue, or to suspend, revoke or refuse to renew, the license if the person were the licensee or applicant for the license. [Formerly 475B.564]
 
 ## Provenance & change history
 

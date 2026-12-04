@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.570 — Precept commanding bringing of prisoner. Chapter 34 (Writs), 2025
 
 ## Full text
 
-34.570 Precept commanding bringing of prisoner. The court or judge issuing the warrant may also, at the same time or afterwards, issue a precept to the person to whom the warrant is directed, commanding the person to bring forthwith before such court or judge the party for whose benefit the writ was allowed, who shall thereafter remain in the custody of such person until discharged or remanded. 
+34.570 Precept commanding bringing of prisoner. The court or judge issuing the warrant may also, at the same time or afterwards, issue a precept to the person to whom the warrant is directed, commanding the person to bring forthwith before such court or judge the party for whose benefit the writ was allowed, who shall thereafter remain in the custody of such person until discharged or remanded.
 
 ## Provenance & change history
 

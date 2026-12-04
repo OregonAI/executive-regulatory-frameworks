@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 63.200 — Right to interim distributions. Chapter 63 (Limited Liability Com
 
 ## Full text
 
-63.200 Right to interim distributions. Except as provided in ORS 63.205 to 63.235, a member is entitled to receive distributions from a limited liability company before the member’s withdrawal from the limited liability company and before the dissolution and winding up of the limited liability company to the extent and at the times or upon the occurrence of the events specified in the articles of organization or any operating agreement. [1993 c.173 §40] 
+63.200 Right to interim distributions. Except as provided in ORS 63.205 to 63.235, a member is entitled to receive distributions from a limited liability company before the member’s withdrawal from the limited liability company and before the dissolution and winding up of the limited liability company to the extent and at the times or upon the occurrence of the events specified in the articles of organization or any operating agreement. [1993 c.173 §40]
 
 ## Provenance & change history
 

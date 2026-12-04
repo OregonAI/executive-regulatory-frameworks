@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,19 +50,23 @@ ORS 279C.605 — Notice of claim. Chapter 279C (Public Contracting - Public Impr
 
 ## Full text
 
-279C.605 Notice of claim.
+279C.605 Notice of claim. (1) The notice of claim required by ORS 279C.600 must be sent by registered or certified mail or hand delivered no later than 180 days after the day the person last provided labor or furnished materials or 180 days after the worker listed in the notice of claim by the Commissioner of the Bureau of Labor and Industries last provided labor. The notice may be sent or delivered to the contractor or subcontractor at any place the contractor or subcontractor maintains an office or conducts business or at the residence of the contractor or subcontractor.
 
-(1) The notice of claim required by ORS 279C.600 must be sent by registered or certified mail or hand delivered no later than 180 days after the day the person last provided labor or furnished materials or 180 days after the worker listed in the notice of claim by the Commissioner of the Bureau of Labor and Industries last provided labor. The notice may be sent or delivered to the contractor or subcontractor at any place the contractor or subcontractor maintains an office or conducts business or at the residence of the contractor or subcontractor.
+(2) Notwithstanding subsection (1) of this section, if the claim is for a required contribution to a fund of an employee benefit plan, the notice required by ORS 279C.600 must be sent or delivered within 200 days after the employee last provided labor or materials.
 
-(2) Notwithstanding subsection
+(3) The notice must be in writing substantially as follows: ______________________________________________________________________________
 
-(1) of this section, if the claim is for a required contribution to a fund of an employee benefit plan, the notice required by ORS 279C.600 must be sent or delivered within 200 days after the employee last provided labor or materials.
+To (here insert the name of the contractor or subcontractor and the name of the public body):
 
-(3) The notice must be in writing substantially as follows: ______________________________________________________________________________ To (here insert the name of the contractor or subcontractor and the name of the public body): Notice hereby is given that the undersigned (here insert the name of the claimant) has a claim for (here insert a brief description of the labor or materials performed or furnished and the person by whom performed or furnished; if the claim is for other than labor or materials, insert a brief description of the claim) in the sum of (here insert the amount) dollars against the (here insert public works bond or payment bond, as applicable) taken from (here insert the name of the principal and, if known, the surety or sureties upon the public works bond or payment bond) for the work of (here insert a brief description of the work concerning which the public works bond or payment bond was taken). Such material or labor was supplied to (here insert the name of the contractor or subcontractor). _____________________ (here to be signed) ______________________________________________________________________________
+Notice hereby is given that the undersigned (here insert the name of the claimant) has a claim for (here insert a brief description of the labor or materials performed or furnished and the person by whom performed or furnished; if the claim is for other than labor or materials, insert a brief description of the claim) in the sum of (here insert the amount) dollars against the (here insert public works bond or payment bond, as applicable) taken from (here insert the name of the principal and, if known, the surety or sureties upon the public works bond or payment bond) for the work of (here insert a brief description of the work concerning which the public works bond or payment bond was taken). Such material or labor was supplied to (here insert the name of the contractor or subcontractor).
+
+_____________________
+
+(here to be signed) ______________________________________________________________________________
 
 (4) When notice of claim is given by the commissioner and if the claim includes a worker who is then unidentified, the commissioner shall include in the notice a statement that the claim includes an unidentified worker for whom the commissioner has received information indicating that the worker has not been paid in full at the prevailing rate of wage required by ORS 279C.840 or overtime wages required by ORS 279C.540.
 
-(5) The person making the claim or giving the notice shall sign the notice. [2003 c.794 §155; 2005 c.360 §4; 2009 c.160 §1] 
+(5) The person making the claim or giving the notice shall sign the notice. [2003 c.794 §155; 2005 c.360 §4; 2009 c.160 §1]
 
 ## Provenance & change history
 

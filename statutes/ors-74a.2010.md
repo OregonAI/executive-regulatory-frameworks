@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 74A.2010 — Security procedure. Chapter 74A (Funds Transfers), 2025 Edition
 
 ## Full text
 
-74A.2010 Security procedure.
+74A.2010 Security procedure. (1) “Security procedure” means a procedure established by agreement of a customer and a receiving bank for the purpose of:
 
-(1) “Security procedure” means a procedure established by agreement of a customer and a receiving bank for the purpose of: (a) Verifying that a payment order or communication amending or canceling a payment order is that of the customer; or (b) Detecting error in the transmission or the content of the payment order or communication.
+(a) Verifying that a payment order or communication amending or canceling a payment order is that of the customer; or
 
-(2) A security procedure may impose an obligation on the receiving bank or the customer and may require the use of algorithms or other codes, identifying words, numbers, symbols, sounds, biometrics, encryption, callback procedures or similar security devices. Comparison of a signature on a payment order or communication with an authorized specimen signature of the customer or requiring a payment order to be sent from a known email address, Internet Protocol address or telephone number is not by itself a security procedure. [1991 c.442 §9; 2025 c.33 §27] 
+(b) Detecting error in the transmission or the content of the payment order or communication.
+
+(2) A security procedure may impose an obligation on the receiving bank or the customer and may require the use of algorithms or other codes, identifying words, numbers, symbols, sounds, biometrics, encryption, callback procedures or similar security devices. Comparison of a signature on a payment order or communication with an authorized specimen signature of the customer or requiring a payment order to be sent from a known email address, Internet Protocol address or telephone number is not by itself a security procedure. [1991 c.442 §9; 2025 c.33 §27]
 
 ## Provenance & change history
 

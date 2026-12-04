@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 73.0309 — Enforcement of lost, destroyed or stolen instrument. Chapter 73 
 
 ## Full text
 
-73.0309 Enforcement of lost, destroyed or stolen instrument.
+73.0309 Enforcement of lost, destroyed or stolen instrument. (1) A person not in possession of an instrument is entitled to enforce the instrument if:
 
-(1) A person not in possession of an instrument is entitled to enforce the instrument if: (a) The person was in possession of the instrument and entitled to enforce it when loss of possession occurred; (b) The loss of possession was not the result of a transfer by the person or a lawful seizure; and (c) The person cannot reasonably obtain possession of the instrument because the instrument was destroyed, its whereabouts cannot be determined, or it is in the wrongful possession of an unknown person or a person that cannot be found or is not amenable to service of process.
+(a) The person was in possession of the instrument and entitled to enforce it when loss of possession occurred;
 
-(2) A person seeking enforcement of an instrument under subsection
+(b) The loss of possession was not the result of a transfer by the person or a lawful seizure; and
 
-(1) of this section must prove the terms of the instrument and the person’s right to enforce the instrument. If that proof is made, ORS 73.0205 applies to the case as if the person seeking enforcement had produced the instrument. The court may not enter judgment in favor of the person seeking enforcement unless it finds that the person required to pay the instrument is adequately protected against loss that might occur by reason of a claim by another person to enforce the instrument. Adequate protection may be provided by any reasonable means. [1993 c.545 §38] 
+(c) The person cannot reasonably obtain possession of the instrument because the instrument was destroyed, its whereabouts cannot be determined, or it is in the wrongful possession of an unknown person or a person that cannot be found or is not amenable to service of process.
+
+(2) A person seeking enforcement of an instrument under subsection (1) of this section must prove the terms of the instrument and the person’s right to enforce the instrument. If that proof is made, ORS 73.0205 applies to the case as if the person seeking enforcement had produced the instrument. The court may not enter judgment in favor of the person seeking enforcement unless it finds that the person required to pay the instrument is adequately protected against loss that might occur by reason of a claim by another person to enforce the instrument. Adequate protection may be provided by any reasonable means. [1993 c.545 §38]
 
 ## Provenance & change history
 

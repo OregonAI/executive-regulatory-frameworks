@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 94.760 — Promotional material showing possible improvements. Chapter 94 (R
 
 ## Full text
 
-94.760 Promotional material showing possible improvements. If a declarant makes no commitment in the declaration to build an improvement or specifically states in the declaration that the declarant makes no commitment either to build or not to build the improvement, no person may display or deliver promotional material to prospective purchasers which describes or portrays the improvement unless the description or portrayal is conspicuously labeled “POSSIBLE Improvement.” [1981 c.782 §79] 
+94.760 Promotional material showing possible improvements. If a declarant makes no commitment in the declaration to build an improvement or specifically states in the declaration that the declarant makes no commitment either to build or not to build the improvement, no person may display or deliver promotional material to prospective purchasers which describes or portrays the improvement unless the description or portrayal is conspicuously labeled “POSSIBLE Improvement.” [1981 c.782 §79]
 
 ## Provenance & change history
 

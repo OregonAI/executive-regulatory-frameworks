@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,11 @@ ORS 79A.5280 — Liability of Secretary of State. Chapter 79A (Secured Transacti
 
 ## Full text
 
-79A.5280 Liability of Secretary of State. Except as provided in ORS 30.260 to 30.300, the Secretary of State and the secretary’s officers and employees shall not be liable to debtors, secured parties or any other person in administering this chapter or ORS 81.230 to 81.263. [Formerly 79.0528] DEFAULT (Default and Enforcement of Security Interest) 
+79A.5280 Liability of Secretary of State. Except as provided in ORS 30.260 to 30.300, the Secretary of State and the secretary’s officers and employees shall not be liable to debtors, secured parties or any other person in administering this chapter or ORS 81.230 to 81.263. [Formerly 79.0528]
+
+DEFAULT
+
+(Default and Enforcement of Security Interest)
 
 ## Provenance & change history
 

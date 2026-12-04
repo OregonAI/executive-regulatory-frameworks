@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,9 +52,7 @@ ORS 78.2050 — Effect of unauthorized signature on security certificate. Chapte
 
 (1) An authenticating trustee, registrar, transfer agent or other person entrusted by the issuer with the signing of the security certificate or of similar security certificates, or the immediate preparation for signing of any of them; or
 
-(2) An employee of the issuer, or of any of the persons listed in subsection
-
-(1) of this section, entrusted with responsible handling of the security certificate. [1961 c.726 §78.2050; 1985 c.676 §78.2050; 1995 c.328 §21] 
+(2) An employee of the issuer, or of any of the persons listed in subsection (1) of this section, entrusted with responsible handling of the security certificate. [1961 c.726 §78.2050; 1985 c.676 §78.2050; 1995 c.328 §21]
 
 ## Provenance & change history
 

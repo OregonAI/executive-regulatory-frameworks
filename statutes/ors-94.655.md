@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,27 @@ ORS 94.655 — Quorum for association meetings. Chapter 94 (Real Property Develo
 
 ## Full text
 
-94.655 Quorum for association meetings.
-
-(1) Unless the declaration or bylaws of a homeowners association specify a greater percentage, a quorum for any meeting of the association consists of the number of persons who are entitled to cast 20 percent of the votes in a planned community.
+94.655 Quorum for association meetings. (1) Unless the declaration or bylaws of a homeowners association specify a greater percentage, a quorum for any meeting of the association consists of the number of persons who are entitled to cast 20 percent of the votes in a planned community.
 
 (2) If any meeting of the association cannot be organized because of a lack of a quorum, the owners who are present, either in person or by proxy, may adjourn the meeting from time to time until a quorum is present.
 
-(3) Except as provided in subsection
+(3) Except as provided in subsection (4) of this section, the quorum for a meeting following a meeting adjourned for lack of a quorum is the greater of:
 
-(4) of this section, the quorum for a meeting following a meeting adjourned for lack of a quorum is the greater of: (a) One-half of the quorum required in the declaration or bylaws; or (b) The number of persons who are entitled to cast 20 percent of the votes in the planned community.
+(a) One-half of the quorum required in the declaration or bylaws; or
 
-(4) A quorum is not reduced under subsection
+(b) The number of persons who are entitled to cast 20 percent of the votes in the planned community.
 
-(3) of this section unless: (a) The meeting is adjourned to a date that is at least 48 hours from the time the original meeting was called; or (b) The meeting notice specifies: (A) That the quorum requirement will be reduced if the meeting cannot be organized because of a lack of a quorum; and (B) The reduced quorum requirement.
+(4) A quorum is not reduced under subsection (3) of this section unless:
 
-(5) For the purpose of establishing a quorum under this section, an individual who holds a proxy and an absentee ballot, if absentee ballots are permitted, counts as a present owner. [1981 c.782 §41; 1999 c.677 §18; 2007 c.409 §11; 2009 c.641 §9; 2011 c.532 §4] 
+(a) The meeting is adjourned to a date that is at least 48 hours from the time the original meeting was called; or
+
+(b) The meeting notice specifies:
+
+(A) That the quorum requirement will be reduced if the meeting cannot be organized because of a lack of a quorum; and
+
+(B) The reduced quorum requirement.
+
+(5) For the purpose of establishing a quorum under this section, an individual who holds a proxy and an absentee ballot, if absentee ballots are permitted, counts as a present owner. [1981 c.782 §41; 1999 c.677 §18; 2007 c.409 §11; 2009 c.641 §9; 2011 c.532 §4]
 
 ## Provenance & change history
 

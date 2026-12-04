@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,7 @@ ORS 35.410 — Right to contest change in public purpose use; notice of proposed
 
 ## Full text
 
-35.410 Right to contest change in public purpose use; notice of proposed change. A prior owner of real property acquired pursuant to an agreement entered into under ORS 35.385
-
-(1) or a judgment given under ORS 35.235 and 35.385 (2), whichever applies, or the designated beneficiary of such owner, may contest any proposed change by the condemner in the public purpose for which such real property was acquired in the manner provided for contesting a change in the period specified for the use of such real property by the condemner under ORS 35.395 (4). The resolution or ordinance of the condemner is presumptive evidence that a proposed change of use proposed by the condemner is reasonable and necessary in the public interest. Each condemner proposing any such change in public purpose shall notify each such owner or designated beneficiary of such proposed change and the reasons therefor in the manner provided in ORS 35.395
-
-(2) for notification of a proposed change in the period specified for use of such real property by the condemner. Each such notice shall be mailed to the most recent address of the owner or designated beneficiary of record with the condemner. [1973 c.720 §7] 
+35.410 Right to contest change in public purpose use; notice of proposed change. A prior owner of real property acquired pursuant to an agreement entered into under ORS 35.385 (1) or a judgment given under ORS 35.235 and 35.385 (2), whichever applies, or the designated beneficiary of such owner, may contest any proposed change by the condemner in the public purpose for which such real property was acquired in the manner provided for contesting a change in the period specified for the use of such real property by the condemner under ORS 35.395 (4). The resolution or ordinance of the condemner is presumptive evidence that a proposed change of use proposed by the condemner is reasonable and necessary in the public interest. Each condemner proposing any such change in public purpose shall notify each such owner or designated beneficiary of such proposed change and the reasons therefor in the manner provided in ORS 35.395 (2) for notification of a proposed change in the period specified for use of such real property by the condemner. Each such notice shall be mailed to the most recent address of the owner or designated beneficiary of record with the condemner. [1973 c.720 §7]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 36.546 — Conciliation agreement to be treated as arbitral award. Chapter 3
 
 ## Full text
 
-36.546 Conciliation agreement to be treated as arbitral award. If the conciliation succeeds in settling the dispute and the result of the conciliation is reduced to writing and signed by the conciliator or conciliators and the parties or their representatives, the written agreement shall be treated as an arbitral award rendered by an arbitral tribunal duly constituted in and pursuant to the laws of this state and shall have the same force and effect as a final award in arbitration. [1991 c.405 §50] 
+36.546 Conciliation agreement to be treated as arbitral award. If the conciliation succeeds in settling the dispute and the result of the conciliation is reduced to writing and signed by the conciliator or conciliators and the parties or their representatives, the written agreement shall be treated as an arbitral award rendered by an arbitral tribunal duly constituted in and pursuant to the laws of this state and shall have the same force and effect as a final award in arbitration. [1991 c.405 §50]
 
 ## Provenance & change history
 

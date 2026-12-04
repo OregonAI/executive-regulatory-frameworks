@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,17 @@ ORS 90.849 — Notice of conveyance. Chapter 90 (Residential Landlord and Tenant
 
 ## Full text
 
-90.849 Notice of conveyance.
+90.849 Notice of conveyance. (1) In addition to providing notice as required by ORS 90.842, upon sale of a facility under ORS 90.842 to 90.850 or upon any sale, transfer, exchange or other conveyance of a facility described in ORS 90.848, the owner shall give notice of the conveyance to the Housing and Community Services Department stating:
 
-(1) In addition to providing notice as required by ORS 90.842, upon sale of a facility under ORS 90.842 to 90.850 or upon any sale, transfer, exchange or other conveyance of a facility described in ORS 90.848, the owner shall give notice of the conveyance to the Housing and Community Services Department stating: (a) The number of vacant spaces and homes in the facility; (b) If applicable, the final sale price of the facility; (c) The date the conveyance became final; and (d) The name, address and telephone number of the new owner.
+(a) The number of vacant spaces and homes in the facility;
 
-(2) Upon receipt of a notice under ORS 90.655
+(b) If applicable, the final sale price of the facility;
 
-(1) or 90.842
+(c) The date the conveyance became final; and
 
-(3) or subsection
+(d) The name, address and telephone number of the new owner.
 
-(1) of this section, the department shall make available on a website any public information contained in the notice and shall deliver the information to any person who has requested copies in a manner prescribed by the department. [2017 c.198 §5; 2019 c.595 §5; 2019 c.625 §30] 
+(2) Upon receipt of a notice under ORS 90.655 (1) or 90.842 (3) or subsection (1) of this section, the department shall make available on a website any public information contained in the notice and shall deliver the information to any person who has requested copies in a manner prescribed by the department. [2017 c.198 §5; 2019 c.595 §5; 2019 c.625 §30]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 12.130 — Action for penalty. Chapter 12 (Limitations of Actions and Suits)
 
 ## Full text
 
-12.130 Action for penalty. An action upon a statute for a penalty given in whole or in part to the person who will prosecute for the same, shall be commenced within one year after the commission of the offense; and if the action is not commenced within one year by a private party, it may be commenced within two years thereafter, in behalf of the state, by the district attorney of the county where the offense was committed or is triable. 
+12.130 Action for penalty. An action upon a statute for a penalty given in whole or in part to the person who will prosecute for the same, shall be commenced within one year after the commission of the offense; and if the action is not commenced within one year by a private party, it may be commenced within two years thereafter, in behalf of the state, by the district attorney of the county where the offense was committed or is triable.
 
 ## Provenance & change history
 

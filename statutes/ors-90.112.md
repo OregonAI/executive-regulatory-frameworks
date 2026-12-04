@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 90.112 — Maximum occupancy limit. Chapter 90 (Residential Landlord and Ten
 
 ## Full text
 
-90.112 Maximum occupancy limit. A maximum occupancy limit may not be established or enforced by any local government, as defined in ORS 197.015, for any residential dwelling unit, as defined in ORS 90.100, if the restriction is based on the familial or nonfamilial relationships among any occupants. [2021 c.24 §1] Note: 90.112 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 90 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+90.112 Maximum occupancy limit. A maximum occupancy limit may not be established or enforced by any local government, as defined in ORS 197.015, for any residential dwelling unit, as defined in ORS 90.100, if the restriction is based on the familial or nonfamilial relationships among any occupants. [2021 c.24 §1]
+
+Note: 90.112 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 90 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

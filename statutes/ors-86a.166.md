@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,9 +51,7 @@ ORS 86A.166 — Designation of principal place of business; other offices; chang
 
 ## Full text
 
-86A.166 Designation of principal place of business; other offices; change of personnel; registered agent.
-
-(1) Every licensed mortgage banker and mortgage broker shall designate and maintain a principal place of business for the transaction of business.
+86A.166 Designation of principal place of business; other offices; change of personnel; registered agent. (1) Every licensed mortgage banker and mortgage broker shall designate and maintain a principal place of business for the transaction of business.
 
 (2) If a licensed mortgage banker or mortgage broker intends to transact business at any place other than the principal place of business, the licensee shall notify the Director of the Department of Consumer and Business Services, in writing, not later than 30 days prior to opening another office. The notice shall contain the address of any other office. A copy of the license issued to the mortgage banker or mortgage broker shall be displayed in each place of business of the licensee.
 
@@ -61,7 +59,7 @@ ORS 86A.166 — Designation of principal place of business; other offices; chang
 
 (4) A mortgage banker or mortgage broker whose principal place of business is not in this state shall continuously maintain a registered agent in this state. The name and address of the agent shall be included in the application for a license. A mortgage banker or mortgage broker shall notify the director immediately of any change in the name or address of the registered agent.
 
-(5) The registered agent of a mortgage banker or mortgage broker shall be an agent upon whom any process, notice or demand required or permitted by law to be served upon the mortgage banker or mortgage broker may be served. The director shall be an agent of a mortgage banker or mortgage broker if the mortgage banker or mortgage broker fails to appoint or maintain a registered agent in this state or the registered agent cannot with reasonable diligence be found. [Formerly 59.950] 
+(5) The registered agent of a mortgage banker or mortgage broker shall be an agent upon whom any process, notice or demand required or permitted by law to be served upon the mortgage banker or mortgage broker may be served. The director shall be an agent of a mortgage banker or mortgage broker if the mortgage banker or mortgage broker fails to appoint or maintain a registered agent in this state or the registered agent cannot with reasonable diligence be found. [Formerly 59.950]
 
 ## Provenance & change history
 

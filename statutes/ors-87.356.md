@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 87.356 — Lien for preparing land for irrigation or cultivation. Chapter 87
 
 ## Full text
 
-87.356 Lien for preparing land for irrigation or cultivation. A person who is employed to or contracts to survey, clear, ditch, dike, tile, level, check, border, excavate, grade, pave or otherwise prepare land for irrigation or cultivation, or who furnishes materials or equipment for use in connection with such work on that land, at the request of the owner of the land, has a lien on the land prepared for the reasonable or agreed charges for labor, and the materials or equipment furnished. If the owner has less than a fee simple estate in the land, then only the interest of the owner therein is subject to the lien created by this section. [1975 c.648 §42; 1977 c.596 §3] 
+87.356 Lien for preparing land for irrigation or cultivation. A person who is employed to or contracts to survey, clear, ditch, dike, tile, level, check, border, excavate, grade, pave or otherwise prepare land for irrigation or cultivation, or who furnishes materials or equipment for use in connection with such work on that land, at the request of the owner of the land, has a lien on the land prepared for the reasonable or agreed charges for labor, and the materials or equipment furnished. If the owner has less than a fee simple estate in the land, then only the interest of the owner therein is subject to the lien created by this section. [1975 c.648 §42; 1977 c.596 §3]
 
 ## Provenance & change history
 

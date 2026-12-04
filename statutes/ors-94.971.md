@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 94.971 — Fee for registration or amendment of an offer or sale of membersh
 
 ## Full text
 
-94.971 Fee for registration or amendment of an offer or sale of membership camping contract.
-
-(1) The fee for registration or amendment of an offer or sale of a membership camping contract shall be an amount sufficient to recover any administrative expenses in staff review and action upon the registration or amendment. The fee is subject to the review of the Oregon Department of Administrative Services. The Real Estate Commissioner shall set an estimated fee to be paid with the application. The final fee shall be paid before final registration becomes effective.
+94.971 Fee for registration or amendment of an offer or sale of membership camping contract. (1) The fee for registration or amendment of an offer or sale of a membership camping contract shall be an amount sufficient to recover any administrative expenses in staff review and action upon the registration or amendment. The fee is subject to the review of the Oregon Department of Administrative Services. The Real Estate Commissioner shall set an estimated fee to be paid with the application. The final fee shall be paid before final registration becomes effective.
 
 (2) No fee shall be required for an amendment unless additional work is required by Real Estate Agency staff on disclosures.
 
-(3) The fee for registration or renewal of an existing registration of a broker or salesperson is $50. [1985 c.639 §7; 1991 c.377 §9; 1993 c.18 §18] 
+(3) The fee for registration or renewal of an existing registration of a broker or salesperson is $50. [1985 c.639 §7; 1991 c.377 §9; 1993 c.18 §18]
 
 ## Provenance & change history
 

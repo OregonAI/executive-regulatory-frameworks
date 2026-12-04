@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 51.055 — Notice to Department of State Police of conviction; rules. Chapte
 
 ## Full text
 
-51.055 Notice to Department of State Police of conviction; rules.
+51.055 Notice to Department of State Police of conviction; rules. (1) A justice or municipal court shall notify the Department of State Police when the justice or municipal court enters a judgment of conviction for a Class A misdemeanor.
 
-(1) A justice or municipal court shall notify the Department of State Police when the justice or municipal court enters a judgment of conviction for a Class A misdemeanor.
+(2) The department shall make rules establishing:
 
-(2) The department shall make rules establishing: (a) Requirements for notification under this section. (b) Procedures for entry of convictions described in subsection
+(a) Requirements for notification under this section.
 
-(1) of this section into the Law Enforcement Data System the department maintains. The rules must provide that it is not necessary to enter a conviction into the Law Enforcement Data System if a record of the conviction already exists in the system. [2013 c.141 §1] 
+(b) Procedures for entry of convictions described in subsection (1) of this section into the Law Enforcement Data System the department maintains. The rules must provide that it is not necessary to enter a conviction into the Law Enforcement Data System if a record of the conviction already exists in the system. [2013 c.141 §1]
 
 ## Provenance & change history
 

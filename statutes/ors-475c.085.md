@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -85,17 +85,47 @@ ORS 475C.085 — Processor license; fees; rules. Chapter 475C (Chapter 475C), 20
 
 ## Full text
 
-475C.085 Processor license; fees; rules.
+475C.085 Processor license; fees; rules. (1) The processing of marijuana items is subject to regulation by the Oregon Liquor and Cannabis Commission.
 
-(1) The processing of marijuana items is subject to regulation by the Oregon Liquor and Cannabis Commission.
+(2) A marijuana processor must have a processor license issued by the commission for the premises at which marijuana items are processed. To hold a processor license under this section, a marijuana processor:
 
-(2) A marijuana processor must have a processor license issued by the commission for the premises at which marijuana items are processed. To hold a processor license under this section, a marijuana processor: (a) Must apply for a license in the manner described in ORS 475C.033; (b) Must provide proof that the applicant is 21 years of age or older; (c) If the marijuana processor processes marijuana extracts or industrial hemp extracts, as defined in ORS 571.269, may not be located in an area zoned exclusively for residential use; (d) Must meet the requirements of any rule adopted by the commission under subsection
+(a) Must apply for a license in the manner described in ORS 475C.033;
 
-(3) of this section; and (e) Must, with the application submitted to the commission, provide the information described under and meet the requirements of ORS 475C.055.
+(b) Must provide proof that the applicant is 21 years of age or older;
 
-(3) The commission shall adopt rules that: (a) Subject to ORS 475C.047, require a marijuana processor to annually renew a license issued under this section and, if the applicant or licensee is not the owner of the premises for which the license is being renewed, submit with the application the owner’s written signature, witnessed by a notary public, confirming ownership of the premises and consenting to the applicant’s or licensee’s use of the premises for the purpose of processing marijuana, if the owner’s consent to the use of the premises is expired; (b) Establish application, licensure and renewal of licensure fees for marijuana processors; (c) Require marijuana processed by a marijuana processor to be tested in accordance with ORS 475C.544; (d) Require industrial hemp commodities and products processed by a marijuana processor to meet any requirements for industrial hemp commodities or products established under ORS 571.260 to 571.348 or rules adopted under ORS 571.260 to 571.348; (e) Allow a marijuana processor registered under ORS 475C.141 to process marijuana and usable marijuana into medical grade cannabinoid products, cannabinoid concentrates and cannabinoid extracts in the same manner that rules adopted under ORS 475C.005 to 475C.525 allow a marijuana processor to process marijuana and usable marijuana into general use cannabinoid products, cannabinoid concentrates and cannabinoid extracts, excepting those circumstances where differentiating between the processing of medical grade cannabinoid products, cannabinoid concentrates and cannabinoid extracts and the processing of general use cannabinoid products, cannabinoid concentrates and cannabinoid extracts is necessary to protect the public health and safety; and (f) Require a marijuana processor to meet any public health and safety standards and industry best practices established by the commission by rule related to: (A) Cannabinoid edibles; (B) Cannabinoid concentrates; (C) Cannabinoid extracts; and (D) Any other type of cannabinoid product or industrial hemp commodity or product identified by the commission by rule.
+(c) If the marijuana processor processes marijuana extracts or industrial hemp extracts, as defined in ORS 571.269, may not be located in an area zoned exclusively for residential use;
 
-(4) Fees adopted under subsection (3)(b) of this section: (a) May not exceed, together with other fees collected under ORS 475C.005 to 475C.525, the cost of administering ORS 475C.005 to 475C.525; and (b) Shall be deposited in the Marijuana Control and Regulation Fund established under ORS 475C.297. [Formerly 475B.090; 2025 c.236 §9; 2025 c.285 §6] 
+(d) Must meet the requirements of any rule adopted by the commission under subsection (3) of this section; and
+
+(e) Must, with the application submitted to the commission, provide the information described under and meet the requirements of ORS 475C.055.
+
+(3) The commission shall adopt rules that:
+
+(a) Subject to ORS 475C.047, require a marijuana processor to annually renew a license issued under this section and, if the applicant or licensee is not the owner of the premises for which the license is being renewed, submit with the application the owner’s written signature, witnessed by a notary public, confirming ownership of the premises and consenting to the applicant’s or licensee’s use of the premises for the purpose of processing marijuana, if the owner’s consent to the use of the premises is expired;
+
+(b) Establish application, licensure and renewal of licensure fees for marijuana processors;
+
+(c) Require marijuana processed by a marijuana processor to be tested in accordance with ORS 475C.544;
+
+(d) Require industrial hemp commodities and products processed by a marijuana processor to meet any requirements for industrial hemp commodities or products established under ORS 571.260 to 571.348 or rules adopted under ORS 571.260 to 571.348;
+
+(e) Allow a marijuana processor registered under ORS 475C.141 to process marijuana and usable marijuana into medical grade cannabinoid products, cannabinoid concentrates and cannabinoid extracts in the same manner that rules adopted under ORS 475C.005 to 475C.525 allow a marijuana processor to process marijuana and usable marijuana into general use cannabinoid products, cannabinoid concentrates and cannabinoid extracts, excepting those circumstances where differentiating between the processing of medical grade cannabinoid products, cannabinoid concentrates and cannabinoid extracts and the processing of general use cannabinoid products, cannabinoid concentrates and cannabinoid extracts is necessary to protect the public health and safety; and
+
+(f) Require a marijuana processor to meet any public health and safety standards and industry best practices established by the commission by rule related to:
+
+(A) Cannabinoid edibles;
+
+(B) Cannabinoid concentrates;
+
+(C) Cannabinoid extracts; and
+
+(D) Any other type of cannabinoid product or industrial hemp commodity or product identified by the commission by rule.
+
+(4) Fees adopted under subsection (3)(b) of this section:
+
+(a) May not exceed, together with other fees collected under ORS 475C.005 to 475C.525, the cost of administering ORS 475C.005 to 475C.525; and
+
+(b) Shall be deposited in the Marijuana Control and Regulation Fund established under ORS 475C.297. [Formerly 475B.090; 2025 c.236 §9; 2025 c.285 §6]
 
 ## Provenance & change history
 

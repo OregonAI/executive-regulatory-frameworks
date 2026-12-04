@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,7 +53,7 @@ ORS 279B.025 — Procurement practices regarding recyclable and reusable goods. 
 
 ## Full text
 
-279B.025 Procurement practices regarding recyclable and reusable goods. All contracting agencies shall establish procurement practices that ensure, to the maximum extent economically feasible, the procurement of goods that may be recycled or reused when discarded. [2003 c.794 §49] 
+279B.025 Procurement practices regarding recyclable and reusable goods. All contracting agencies shall establish procurement practices that ensure, to the maximum extent economically feasible, the procurement of goods that may be recycled or reused when discarded. [2003 c.794 §49]
 
 ## Provenance & change history
 

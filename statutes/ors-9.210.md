@@ -23,7 +23,7 @@ enacted: 1979
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 9.210 — Board of bar examiners; fees of applicants for admission to bar. C
 
 ## Full text
 
-9.210 Board of bar examiners; fees of applicants for admission to bar.
-
-(1) The Supreme Court shall appoint a board of bar examiners to carry out the admissions functions of the Oregon State Bar as set forth in the bar bylaws and the rules of the Supreme Court. The composition of the board of bar examiners shall be as provided in the rules of the Supreme Court, but the board must include at least two public members.
+9.210 Board of bar examiners; fees of applicants for admission to bar. (1) The Supreme Court shall appoint a board of bar examiners to carry out the admissions functions of the Oregon State Bar as set forth in the bar bylaws and the rules of the Supreme Court. The composition of the board of bar examiners shall be as provided in the rules of the Supreme Court, but the board must include at least two public members.
 
 (2) The board shall examine applicants, investigate applicants’ character and fitness and recommend to the Supreme Court for admission to practice law those who fulfill the requirements prescribed by law and the rules of the Supreme Court.
 
 (3) With the approval of the Supreme Court, the board may fix and collect fees to be paid by applicants for admission, which fees shall be paid into the treasury of the bar.
 
-(4) Applications for admission and any other material pertaining to individual applicants are confidential and may be disclosed only as provided in the rules of the Supreme Court. The board’s consideration of an individual applicant’s qualifications is a judicial proceeding for purposes of ORS 192.610 to 192.705. [Amended by 1979 c.252 §20; 1981 c.193 §6; 2015 c.122 §6] 
+(4) Applications for admission and any other material pertaining to individual applicants are confidential and may be disclosed only as provided in the rules of the Supreme Court. The board’s consideration of an individual applicant’s qualifications is a judicial proceeding for purposes of ORS 192.610 to 192.705. [Amended by 1979 c.252 §20; 1981 c.193 §6; 2015 c.122 §6]
 
 ## Provenance & change history
 

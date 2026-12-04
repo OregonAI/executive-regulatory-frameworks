@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 62.287 — Directors’ meeting by conference telephone or similar communica
 
 ## Full text
 
-62.287 Directors’ meeting by conference telephone or similar communications equipment. Unless otherwise restricted by the articles of incorporation or bylaws of a cooperative, members of the board of directors of a cooperative or any committee designated by the board may hold a meeting of the board or committee by means of conference telephone or similar communications equipment by means of which all persons participating in the meeting can hear each other. Participation in a meeting pursuant to this section shall constitute presence in person at the meeting. [1981 c.542 §5] 
+62.287 Directors’ meeting by conference telephone or similar communications equipment. Unless otherwise restricted by the articles of incorporation or bylaws of a cooperative, members of the board of directors of a cooperative or any committee designated by the board may hold a meeting of the board or committee by means of conference telephone or similar communications equipment by means of which all persons participating in the meeting can hear each other. Participation in a meeting pursuant to this section shall constitute presence in person at the meeting. [1981 c.542 §5]
 
 ## Provenance & change history
 

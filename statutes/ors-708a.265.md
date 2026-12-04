@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.265 — Accepting stock of other institutions as collateral. Chapter 70
 
 ## Full text
 
-708A.265 Accepting stock of other institutions as collateral. An Oregon commercial bank may not accept or hold as loan collateral in the aggregate more than 25 percent of the capital stock of any other insured stock institution. [1997 c.631 §141; 2015 c.244 §45] 
+708A.265 Accepting stock of other institutions as collateral. An Oregon commercial bank may not accept or hold as loan collateral in the aggregate more than 25 percent of the capital stock of any other insured stock institution. [1997 c.631 §141; 2015 c.244 §45]
 
 ## Provenance & change history
 

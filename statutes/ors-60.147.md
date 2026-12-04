@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 60.147 — Issuance of shares. Chapter 60 (Private Corporations), 2025 Editi
 
 ## Full text
 
-60.147 Issuance of shares.
-
-(1) The powers granted in this section to the board of directors may be reserved to the shareholders by the articles of incorporation.
+60.147 Issuance of shares. (1) The powers granted in this section to the board of directors may be reserved to the shareholders by the articles of incorporation.
 
 (2) The board of directors may authorize shares to be issued for consideration consisting of any tangible or intangible property or benefit to the corporation, including cash, promissory notes, services performed, contracts for services to be performed or other securities of the corporation.
 
@@ -58,7 +56,7 @@ ORS 60.147 — Issuance of shares. Chapter 60 (Private Corporations), 2025 Editi
 
 (4) When the corporation receives the consideration for which the board of directors authorized the issuance of shares, the shares issued therefor are fully paid and nonassessable.
 
-(5) The corporation may place in escrow shares issued for a contract for future services or benefits or a promissory note or make other arrangements to restrict the transfer of shares, and may credit distributions in respect of the shares against their purchase price, until the services are performed, the note is paid or the benefits received. If the services are not performed, the note is not paid or the benefits are not received, the shares placed in escrow or restricted and the distributions credited may be canceled in whole or in part. [1987 c.52 §38; 1989 c.1040 §11] 
+(5) The corporation may place in escrow shares issued for a contract for future services or benefits or a promissory note or make other arrangements to restrict the transfer of shares, and may credit distributions in respect of the shares against their purchase price, until the services are performed, the note is paid or the benefits received. If the services are not performed, the note is not paid or the benefits are not received, the shares placed in escrow or restricted and the distributions credited may be canceled in whole or in part. [1987 c.52 §38; 1989 c.1040 §11]
 
 ## Provenance & change history
 

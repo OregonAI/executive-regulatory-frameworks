@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 93.910 — Enforcement of forfeiture remedy after notice of default. Chapter
 
 ## Full text
 
-93.910 Enforcement of forfeiture remedy after notice of default. Whenever a contract for transfer or conveyance of an interest in real property provides a forfeiture remedy, whether the remedy is self-executing or is optional, forfeiture of the interest of a purchaser in default under the contract may be enforced only after notice of the default has been given to the purchaser as provided in ORS 93.915, notwithstanding any provision in the contract to the contrary. [1985 c.718 §2] 
+93.910 Enforcement of forfeiture remedy after notice of default. Whenever a contract for transfer or conveyance of an interest in real property provides a forfeiture remedy, whether the remedy is self-executing or is optional, forfeiture of the interest of a purchaser in default under the contract may be enforced only after notice of the default has been given to the purchaser as provided in ORS 93.915, notwithstanding any provision in the contract to the contrary. [1985 c.718 §2]
 
 ## Provenance & change history
 

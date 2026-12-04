@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,23 @@ ORS 72A.2120 — Implied warranty of merchantability. Chapter 72A (Leases), 2025
 
 ## Full text
 
-72A.2120 Implied warranty of merchantability.
+72A.2120 Implied warranty of merchantability. (1) Except in a finance lease, a warranty that the goods will be merchantable is implied in a lease contract if the lessor is a merchant with respect to goods of that kind.
 
-(1) Except in a finance lease, a warranty that the goods will be merchantable is implied in a lease contract if the lessor is a merchant with respect to goods of that kind.
+(2) Goods to be merchantable must at least:
 
-(2) Goods to be merchantable must at least: (a) Pass without objection in the trade under the description in the lease agreement; (b) In the case of fungible goods, be of fair average quality within the description; (c) Be fit for the ordinary purposes for which goods of that type are used; (d) Run, within the variation permitted by the lease agreement, of even kind, quality and quantity within each unit and among all units involved; (e) Be adequately contained, packaged and labeled as the lease agreement may require; and (f) Conform to any promises or affirmations of fact made on the container or label.
+(a) Pass without objection in the trade under the description in the lease agreement;
 
-(3) Other implied warranties may arise from course of dealing or usage of trade. [1989 c.676 §21] 
+(b) In the case of fungible goods, be of fair average quality within the description;
+
+(c) Be fit for the ordinary purposes for which goods of that type are used;
+
+(d) Run, within the variation permitted by the lease agreement, of even kind, quality and quantity within each unit and among all units involved;
+
+(e) Be adequately contained, packaged and labeled as the lease agreement may require; and
+
+(f) Conform to any promises or affirmations of fact made on the container or label.
+
+(3) Other implied warranties may arise from course of dealing or usage of trade. [1989 c.676 §21]
 
 ## Provenance & change history
 

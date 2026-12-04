@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 58.369 — Application of chapter to practice of dentistry. Chapter 58 (Prof
 
 ## Full text
 
-58.369 Application of chapter to practice of dentistry. Nothing in this chapter is intended to supersede the provisions of ORS 679.020. [1997 c.774 §27] 
+58.369 Application of chapter to practice of dentistry. Nothing in this chapter is intended to supersede the provisions of ORS 679.020. [1997 c.774 §27]
 
 ## Provenance & change history
 

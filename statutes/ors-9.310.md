@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.310 — Attorney defined; counsel. Chapter 9 (Oregon State Bar; Attorneys;
 
 ## Full text
 
-9.310 Attorney defined; counsel. An attorney is a person authorized to represent a party in the written proceedings in any action, suit or proceeding, in any stage thereof. An attorney, other than the one who represents the party in the written proceedings, may also represent a party in court, or before a judicial officer, in which case the attorney is known as counsel, and the authority of the attorney is limited to the matters that transpire in the court or before such officer at the time. 
+9.310 Attorney defined; counsel. An attorney is a person authorized to represent a party in the written proceedings in any action, suit or proceeding, in any stage thereof. An attorney, other than the one who represents the party in the written proceedings, may also represent a party in court, or before a judicial officer, in which case the attorney is known as counsel, and the authority of the attorney is limited to the matters that transpire in the court or before such officer at the time.
 
 ## Provenance & change history
 

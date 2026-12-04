@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 657B.350 — Third party administrator; agreements; oversight by director. C
 
 ## Full text
 
-657B.350 Third party administrator; agreements; oversight by director.
-
-(1) The Director of the Employment Department may enter into an agreement with a third party to implement this chapter and to serve as the administrator of the program established under ORS 657B.340. The director may enter into such an agreement only on a competitive bid basis.
+657B.350 Third party administrator; agreements; oversight by director. (1) The Director of the Employment Department may enter into an agreement with a third party to implement this chapter and to serve as the administrator of the program established under ORS 657B.340. The director may enter into such an agreement only on a competitive bid basis.
 
 (2) Every service provided by a third party administrator pursuant to an agreement entered into under this section is subject to the same requirements provided under this chapter as if the services had been provided by the director.
 
 (3) A third party administrator that enters into an agreement with the director under this section is subject to oversight by the director.
 
-(4) Costs incurred by the director pursuant to an agreement with a third party administrator entered into under this section may not be recovered by an increase in the contribution rate determined by the director under ORS 657B.150. [2019 c.700 §34] 
+(4) Costs incurred by the director pursuant to an agreement with a third party administrator entered into under this section may not be recovered by an increase in the contribution rate determined by the director under ORS 657B.150. [2019 c.700 §34]
 
 ## Provenance & change history
 

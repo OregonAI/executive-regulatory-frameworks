@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 419A.108 — Procedure for conflicts of interest. Chapter 419A (Chapter 419A
 
 (1) The declaration of the member shall be recorded in the official records of the board.
 
-(2) If, in the judgment of the majority of the local board, the potential conflict of interest may prevent the member from fairly and objectively reviewing the case, the local board may remove the member from participation in the review. [1993 c.33 §32] 
+(2) If, in the judgment of the majority of the local board, the potential conflict of interest may prevent the member from fairly and objectively reviewing the case, the local board may remove the member from participation in the review. [1993 c.33 §32]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 419B.155 — Protective custody not arrest. Chapter 419B (Chapter 419B), 202
 
 ## Full text
 
-419B.155 Protective custody not arrest.
+419B.155 Protective custody not arrest. (1) Protective custody shall not be deemed an arrest so far as the child is concerned.
 
-(1) Protective custody shall not be deemed an arrest so far as the child is concerned.
-
-(2) A peace officer taking a child into protective custody has all the privileges and immunities of a peace officer making an arrest. [1993 c.33 §62; 1993 c.546 §28] 
+(2) A peace officer taking a child into protective custody has all the privileges and immunities of a peace officer making an arrest. [1993 c.33 §62; 1993 c.546 §28]
 
 ## Provenance & change history
 

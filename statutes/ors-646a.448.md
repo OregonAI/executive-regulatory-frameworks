@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 646A.448 — Prohibited activities. Chapter 646A (Chapter 646A), 2025 Editio
 
 ## Full text
 
-646A.448 Prohibited activities.
+646A.448 Prohibited activities. (1) A warrantor or a warrantor’s representative, in the warrantor’s vehicle protection product warranty or in an advertisement or literature for the warranty, may not:
 
-(1) A warrantor or a warrantor’s representative, in the warrantor’s vehicle protection product warranty or in an advertisement or literature for the warranty, may not: (a) Make, permit or cause to be made any false or misleading statement; or (b) Intentionally omit a material statement that would be considered misleading if omitted.
+(a) Make, permit or cause to be made any false or misleading statement; or
 
-(2) A seller or warrantor may not require, as a condition of financing, that a retail purchaser of a motor vehicle purchase a vehicle protection product. [2007 c.685 §10] 
+(b) Intentionally omit a material statement that would be considered misleading if omitted.
+
+(2) A seller or warrantor may not require, as a condition of financing, that a retail purchaser of a motor vehicle purchase a vehicle protection product. [2007 c.685 §10]
 
 ## Provenance & change history
 

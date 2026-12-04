@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 60.474 — Action on plan of conversion. Chapter 60 (Private Corporations), 
 
 ## Full text
 
-60.474 Action on plan of conversion.
+60.474 Action on plan of conversion. (1) A plan of conversion shall be approved as follows:
 
-(1) A plan of conversion shall be approved as follows: (a) In the case of a corporation, in the manner provided in ORS 60.487 for mergers; and (b) In the case of a business entity other than a corporation, as provided by the statutes governing that business entity.
+(a) In the case of a corporation, in the manner provided in ORS 60.487 for mergers; and
 
-(2) After a conversion is approved, and at any time before articles of conversion are filed, the planned conversion may be abandoned, subject to any contractual rights: (a) By a corporation, in the manner provided in ORS 60.487 (9); and (b) By a business entity that planned to convert to a corporation, in accordance with the procedure set forth in the plan of conversion or, if none is set forth, in the manner permitted by the statutes governing that business entity. [1999 c.362 §8] 
+(b) In the case of a business entity other than a corporation, as provided by the statutes governing that business entity.
+
+(2) After a conversion is approved, and at any time before articles of conversion are filed, the planned conversion may be abandoned, subject to any contractual rights:
+
+(a) By a corporation, in the manner provided in ORS 60.487 (9); and
+
+(b) By a business entity that planned to convert to a corporation, in accordance with the procedure set forth in the plan of conversion or, if none is set forth, in the manner permitted by the statutes governing that business entity. [1999 c.362 §8]
 
 ## Provenance & change history
 

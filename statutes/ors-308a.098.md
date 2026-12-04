@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 308A.098 — County property value appeals board use of assessor’s data. C
 
 ## Full text
 
-308A.098 County property value appeals board use of assessor’s data. Data utilized by a county assessor in arriving at the values for farm use of farmland under ORS 308A.092 shall be made available by the county assessor to the county property value appeals board in the event of any consideration of a petition involving the assessed value of farmland by the property value appeals board under ORS 309.100. [Formerly 308.355; 2023 c.29 §19] 
+308A.098 County property value appeals board use of assessor’s data. Data utilized by a county assessor in arriving at the values for farm use of farmland under ORS 308A.092 shall be made available by the county assessor to the county property value appeals board in the event of any consideration of a petition involving the assessed value of farmland by the property value appeals board under ORS 309.100. [Formerly 308.355; 2023 c.29 §19]
 
 ## Provenance & change history
 

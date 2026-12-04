@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,23 +48,15 @@ ORS 83.990 — Penalties. Chapter 83 (Retail Installment Contracts), 2025 Editio
 
 ## Full text
 
-83.990 Penalties.
-
-(1) Any person who violates any provision of ORS 83.510 to 83.680 commits a Class A violation.
+83.990 Penalties. (1) Any person who violates any provision of ORS 83.510 to 83.680 commits a Class A violation.
 
 (2) A willful violation of ORS 83.520 to 83.600 or 83.650 to 83.670 by any person bars recovery of any finance charge, delinquency or collection charge or refinancing charge on the retail installment contract involved.
 
-(3) Notwithstanding the provisions of subsection
-
-(1) or
-
-(2) of this section, any failure to comply with any provision of ORS 83.510 to 83.680 may be corrected within 10 days after the holder is notified of the failure in writing by the buyer, and, if so corrected, neither the seller nor the holder is subject to any penalty.
+(3) Notwithstanding the provisions of subsection (1) or (2) of this section, any failure to comply with any provision of ORS 83.510 to 83.680 may be corrected within 10 days after the holder is notified of the failure in writing by the buyer, and, if so corrected, neither the seller nor the holder is subject to any penalty.
 
 (4) Any person who willfully and intentionally violates any provision of ORS 83.010 to 83.190 commits a Class B misdemeanor. Violation of any order or injunction issued pursuant to ORS 83.010 to 83.190 constitutes prima facie proof of a violation of this subsection.
 
-(5) A person that violates a provision of ORS 83.710 to 83.750 engages in an unlawful practice under ORS 646.608. [1957 c.625 §27; 1961 c.725 §401; subsection
-
-(4) enacted as 1963 c.489 §17; 1999 c.1051 §148; 2011 c.597 §153; 2025 c.160 §1] 
+(5) A person that violates a provision of ORS 83.710 to 83.750 engages in an unlawful practice under ORS 646.608. [1957 c.625 §27; 1961 c.725 §401; subsection (4) enacted as 1963 c.489 §17; 1999 c.1051 §148; 2011 c.597 §153; 2025 c.160 §1]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 8.640 — Filling vacancies in office. Chapter 8 (Court Officers and Distric
 
 ## Full text
 
-8.640 Filling vacancies in office. When a vacancy occurs in the office of district attorney, the Governor must appoint some suitable person to fill the vacancy until the next election and qualification of a successor at the next general election. A person appointed to fill a vacancy in the office must qualify in the same manner as a person elected thereto, and shall have like power and compensation, and perform the same duties. 
+8.640 Filling vacancies in office. When a vacancy occurs in the office of district attorney, the Governor must appoint some suitable person to fill the vacancy until the next election and qualification of a successor at the next general election. A person appointed to fill a vacancy in the office must qualify in the same manner as a person elected thereto, and shall have like power and compensation, and perform the same duties.
 
 ## Provenance & change history
 

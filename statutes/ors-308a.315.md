@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,19 +49,23 @@ ORS 308A.315 — Determination of maximum assessed value and assessed value of o
 
 ## Full text
 
-308A.315 Determination of maximum assessed value and assessed value of open space lands; rules.
+308A.315 Determination of maximum assessed value and assessed value of open space lands; rules. (1) The maximum assessed value and assessed value of land classified as open space land under ORS 308A.300 to 308A.330 shall be determined as provided in this section.
 
-(1) The maximum assessed value and assessed value of land classified as open space land under ORS 308A.300 to 308A.330 shall be determined as provided in this section.
+(2) Land classified as open space land shall have an assessed value for the tax year equal to the lesser of the land’s maximum assessed value or the land’s open space value determined under subsection (5) of this section.
 
-(2) Land classified as open space land shall have an assessed value for the tax year equal to the lesser of the land’s maximum assessed value or the land’s open space value determined under subsection
+(3) The land’s maximum assessed value shall equal 103 percent of the land’s assessed value for the previous tax year or 100 percent of the land’s maximum assessed value for the previous tax year, whichever is greater.
 
-(5) of this section.
+(4)(a) For the first tax year for which the land is classified as open space land, the land shall have a maximum assessed value equal to the land’s open space value determined under subsection (5) of this section multiplied by the ratio of the total maximum assessed value of all open space land within the county over the total open space value of all open space land in the county.
 
-(3) The land’s maximum assessed value shall equal 103 percent of the land’s assessed value for the previous tax year or 100 percent of the land’s maximum assessed value for the previous tax year, whichever is greater. (4)(a) For the first tax year for which the land is classified as open space land, the land shall have a maximum assessed value equal to the land’s open space value determined under subsection
+(b) If there is an insufficient amount of land classified as open space land in a county to permit a statistically reliable ratio to be determined under paragraph (a) of this subsection, the statewide totals of maximum assessed value of open space land and open space value shall be used in determining the ratio.
 
-(5) of this section multiplied by the ratio of the total maximum assessed value of all open space land within the county over the total open space value of all open space land in the county. (b) If there is an insufficient amount of land classified as open space land in a county to permit a statistically reliable ratio to be determined under paragraph (a) of this subsection, the statewide totals of maximum assessed value of open space land and open space value shall be used in determining the ratio. (c) The Department of Revenue shall prescribe rules setting forth the minimum amount of open space land in a county needed to establish a statistically reliable ratio.
+(c) The Department of Revenue shall prescribe rules setting forth the minimum amount of open space land in a county needed to establish a statistically reliable ratio.
 
-(5) The open space value of land classified as such under ORS 308A.300 to 308A.330 shall be the land’s real market value under ORS 308.205: (a) Assuming the highest and best use of the land to be the current open space use, such as park, sanctuary or golf course. The assessor shall not consider alternative uses to which the land might be put. (b) Valuing the improvements on the land, if any, as required by ORS 308.205. [Formerly 308.765; 2003 c.169 §3] 
+(5) The open space value of land classified as such under ORS 308A.300 to 308A.330 shall be the land’s real market value under ORS 308.205:
+
+(a) Assuming the highest and best use of the land to be the current open space use, such as park, sanctuary or golf course. The assessor shall not consider alternative uses to which the land might be put.
+
+(b) Valuing the improvements on the land, if any, as required by ORS 308.205. [Formerly 308.765; 2003 c.169 §3]
 
 ## Provenance & change history
 

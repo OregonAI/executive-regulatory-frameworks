@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 95.290 — Supplementary provisions. Chapter 95 (Uniform Voidable Transactio
 
 ## Full text
 
-95.290 Supplementary provisions. Unless displaced by the provisions of ORS 95.200 to 95.310, the principles of law and equity, including the law merchant and the law relating to principal and agent, estoppel, laches, fraud, misrepresentation, duress, coercion, mistake, insolvency or other validating or invalidating cause, supplement its provisions. [1985 c.664 §10] 
+95.290 Supplementary provisions. Unless displaced by the provisions of ORS 95.200 to 95.310, the principles of law and equity, including the law merchant and the law relating to principal and agent, estoppel, laches, fraud, misrepresentation, duress, coercion, mistake, insolvency or other validating or invalidating cause, supplement its provisions. [1985 c.664 §10]
 
 ## Provenance & change history
 

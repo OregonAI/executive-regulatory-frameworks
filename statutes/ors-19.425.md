@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 19.425 — Review of intermediate orders; directing restitution. Chapter 19 
 
 ## Full text
 
-19.425 Review of intermediate orders; directing restitution. Upon an appeal, the appellate court may review any intermediate order involving the merits or necessarily affecting the judgment appealed from; and when it reverses or modifies such judgment, may direct complete restitution of all property and rights lost thereby. [Formerly 19.140; 2003 c.576 §283] 
+19.425 Review of intermediate orders; directing restitution. Upon an appeal, the appellate court may review any intermediate order involving the merits or necessarily affecting the judgment appealed from; and when it reverses or modifies such judgment, may direct complete restitution of all property and rights lost thereby. [Formerly 19.140; 2003 c.576 §283]
 
 ## Provenance & change history
 

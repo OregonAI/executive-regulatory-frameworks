@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 63.651 — Procedure; effect of administrative dissolution. Chapter 63 (Limi
 
 ## Full text
 
-63.651 Procedure; effect of administrative dissolution.
-
-(1) If the Secretary of State determines that one or more grounds exist under ORS 63.647 for dissolving a limited liability company, the Secretary of State shall give the limited liability company written notice of the determination.
+63.651 Procedure; effect of administrative dissolution. (1) If the Secretary of State determines that one or more grounds exist under ORS 63.647 for dissolving a limited liability company, the Secretary of State shall give the limited liability company written notice of the determination.
 
 (2) If the limited liability company does not correct each ground for dissolution or demonstrate to the reasonable satisfaction of the Secretary of State, within 45 days after notice is given, that each of the grounds that the Secretary of State has determined to be a ground for the dissolution does not exist, the Secretary of State shall dissolve the limited liability company.
 
 (3) A limited liability company administratively dissolved continues the limited liability company’s existence but may not carry on any activities except activities that are necessary or appropriate to wind up and liquidate the limited liability company’s business and affairs under ORS 63.637 and notify claimants under ORS 63.641 and 63.644.
 
-(4) The administrative dissolution of a limited liability company does not terminate the authority of the limited liability company’s registered agent. [1993 c.173 §63; 1993 c.173 §106; 2013 c.159 §9] 
+(4) The administrative dissolution of a limited liability company does not terminate the authority of the limited liability company’s registered agent. [1993 c.173 §63; 1993 c.173 §106; 2013 c.159 §9]
 
 ## Provenance & change history
 

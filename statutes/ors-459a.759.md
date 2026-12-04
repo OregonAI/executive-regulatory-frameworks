@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,9 +58,11 @@ ORS 459A.759 — State preemption of certain local provisions. Chapter 459A (Cha
 
 (4) May not adopt or enforce a local provision that establishes definitions, requirements or restrictions that are not identical to the definitions, requirements and restrictions established by ORS 459A.755 and 459A.757.
 
-(5) Notwithstanding subsection
+(5) Notwithstanding subsection (4) of this section, may adopt, amend or enforce a local provision to require a restaurant or retail establishment to charge a fee of more than five cents under provisions otherwise identical to ORS 459A.757 (1)(b) and (3)(b). [2019 c.434 §3]
 
-(4) of this section, may adopt, amend or enforce a local provision to require a restaurant or retail establishment to charge a fee of more than five cents under provisions otherwise identical to ORS 459A.757 (1)(b) and (3)(b). [2019 c.434 §3] Note: The amendments to 459A.759 by section 3, chapter 276, Oregon Laws 2025, become operative January 1, 2027. See section 4, chapter 276, Oregon Laws 2025. The text that is operative on and after January 1, 2027, is set forth for the user’s convenience. 459A.759. To prohibit or limit the use of recycled paper checkout bags or single-use checkout bags by a restaurant or retail establishment, a city, county or other local government, as defined in ORS 174.116:
+Note: The amendments to 459A.759 by section 3, chapter 276, Oregon Laws 2025, become operative January 1, 2027. See section 4, chapter 276, Oregon Laws 2025. The text that is operative on and after January 1, 2027, is set forth for the user’s convenience.
+
+459A.759. To prohibit or limit the use of recycled paper checkout bags or single-use checkout bags by a restaurant or retail establishment, a city, county or other local government, as defined in ORS 174.116:
 
 (1) May adopt a local provision that establishes definitions, requirements and restrictions that are identical to the definitions, requirements and restrictions established by ORS 459A.755 and 459A.757.
 
@@ -70,9 +72,11 @@ ORS 459A.759 — State preemption of certain local provisions. Chapter 459A (Cha
 
 (4) May not adopt or enforce a local provision that establishes definitions, requirements or restrictions that are not identical to the definitions, requirements and restrictions established by ORS 459A.755 and 459A.757.
 
-(5) Notwithstanding subsection
+(5) Notwithstanding subsection (4) of this section, may adopt, amend or enforce a local provision to require a restaurant or retail establishment to charge a fee of more than five cents under provisions otherwise identical to ORS 459A.757 (1)(b).
 
-(4) of this section, may adopt, amend or enforce a local provision to require a restaurant or retail establishment to charge a fee of more than five cents under provisions otherwise identical to ORS 459A.757 (1)(b). Note: See second note under 459A.755. EDUCATION 
+Note: See second note under 459A.755.
+
+EDUCATION
 
 ## Provenance & change history
 

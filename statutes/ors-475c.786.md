@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,7 +53,7 @@ ORS 475C.786 — Assistance from designated primary caregiver. Chapter 475C (Cha
 
 (1) The production of marijuana at the address provided by the registry identification cardholder to the Oregon Health Authority pursuant to ORS 475C.783 (2)(f); and
 
-(2) The processing of marijuana into cannabinoid concentrates or medical cannabinoid products. [Formerly 475B.801] 
+(2) The processing of marijuana into cannabinoid concentrates or medical cannabinoid products. [Formerly 475B.801]
 
 ## Provenance & change history
 

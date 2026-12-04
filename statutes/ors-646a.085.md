@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,31 @@ ORS 646A.085 — Sale of rights by distributor to exhibit motion picture without
 
 ## Full text
 
-646A.085 Sale of rights by distributor to exhibit motion picture without first giving exhibitor opportunity to view motion picture prohibited; attorney fees.
+646A.085 Sale of rights by distributor to exhibit motion picture without first giving exhibitor opportunity to view motion picture prohibited; attorney fees. (1) As used in this section:
 
-(1) As used in this section: (a) “Distributor” means any person engaged in the business of distributing or supplying motion pictures to exhibitors by rental, sales, license or any other agreement to sell rights to exhibit a motion picture. (b) “Exhibitor” means any person engaged in the business of operating one or more theaters in which motion pictures are exhibited to the public for a charge. (c) “Market” means any geographical area in this state for which a distributor solicits exhibitors to compete, by bidding or other negotiations, for the rights to exhibit a motion picture.
+(a) “Distributor” means any person engaged in the business of distributing or supplying motion pictures to exhibitors by rental, sales, license or any other agreement to sell rights to exhibit a motion picture.
+
+(b) “Exhibitor” means any person engaged in the business of operating one or more theaters in which motion pictures are exhibited to the public for a charge.
+
+(c) “Market” means any geographical area in this state for which a distributor solicits exhibitors to compete, by bidding or other negotiations, for the rights to exhibit a motion picture.
 
 (2) No distributor shall sell rights to exhibit a motion picture in this state unless each exhibitor solicited by the distributor for an offer to exhibit the motion picture is first allowed a reasonable opportunity to view the motion picture within the state. Any waiver of this subsection is void and unenforceable.
 
-(3) Nothing in this section applies to any form of solicitation of offers for, negotiation concerning or sale of rights to exhibit a motion picture: (a) That has been exhibited in this state before October 3, 1979. (b) In a market where the motion picture has been exhibited for one week or more. (c) That is 60 minutes or less in length.
+(3) Nothing in this section applies to any form of solicitation of offers for, negotiation concerning or sale of rights to exhibit a motion picture:
 
-(4) An exhibitor may enforce this section by bringing an action in the appropriate court of this state. In enforcing this section a court may: (a) Issue an injunction to prohibit violation of this section; and (b) Award an exhibitor any actual damages arising from violation of this section.
+(a) That has been exhibited in this state before October 3, 1979.
 
-(5) In any suit under subsection
+(b) In a market where the motion picture has been exhibited for one week or more.
 
-(4) of this section, the court shall award reasonable attorney fees at trial and on appeal to the prevailing party. [Formerly 646.868] 
+(c) That is 60 minutes or less in length.
+
+(4) An exhibitor may enforce this section by bringing an action in the appropriate court of this state. In enforcing this section a court may:
+
+(a) Issue an injunction to prohibit violation of this section; and
+
+(b) Award an exhibitor any actual damages arising from violation of this section.
+
+(5) In any suit under subsection (4) of this section, the court shall award reasonable attorney fees at trial and on appeal to the prevailing party. [Formerly 646.868]
 
 ## Provenance & change history
 

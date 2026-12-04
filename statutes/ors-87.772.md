@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,11 @@ ORS 87.772 — Expiration of lien for failure to bring timely foreclosure action
 
 ## Full text
 
-87.772 Expiration of lien for failure to bring timely foreclosure action; manner of foreclosure.
+87.772 Expiration of lien for failure to bring timely foreclosure action; manner of foreclosure. (1) A lien created under ORS 87.755 (1) expires unless suit to foreclose the lien is brought in an appropriate court no later than the 180th day after the date that the lien attaches, or if the agricultural producer extends the lien by filing a notice of lien under ORS 87.762, no later than 18 months after the date the lien attaches.
 
-(1) A lien created under ORS 87.755
+(2) Regardless of whether the lien created under ORS 87.755 (1) has been extended by filing and giving notice under ORS 87.762, the lien shall be foreclosed in the manner provided by law for the foreclosure of liens generally.
 
-(1) expires unless suit to foreclose the lien is brought in an appropriate court no later than the 180th day after the date that the lien attaches, or if the agricultural producer extends the lien by filing a notice of lien under ORS 87.762, no later than 18 months after the date the lien attaches.
-
-(2) Regardless of whether the lien created under ORS 87.755
-
-(1) has been extended by filing and giving notice under ORS 87.762, the lien shall be foreclosed in the manner provided by law for the foreclosure of liens generally.
-
-(3) In all suits under ORS 87.750 to 87.777, the court shall, upon entering judgment for the plaintiff, allow as a part of the costs all moneys paid for the filing and recording of the lien and a reasonable amount for attorney fees. [1981 c.446 §6; 2001 c.301 §21] 
+(3) In all suits under ORS 87.750 to 87.777, the court shall, upon entering judgment for the plaintiff, allow as a part of the costs all moneys paid for the filing and recording of the lien and a reasonable amount for attorney fees. [1981 c.446 §6; 2001 c.301 §21]
 
 ## Provenance & change history
 

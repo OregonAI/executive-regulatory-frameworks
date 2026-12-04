@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,23 +48,19 @@ ORS 131A.450 — Record keeping and reporting requirements. Chapter 131A (Civil 
 
 ## Full text
 
-131A.450 Record keeping and reporting requirements.
+131A.450 Record keeping and reporting requirements. (1) All forfeiting agencies shall maintain written documentation of each seizure for forfeiture made under the provisions of this chapter, sale of seized or forfeited property under this chapter, decision to retain property forfeited under the provisions of this chapter, transfer of property forfeited under this chapter and other dispositions of property seized for forfeiture or forfeited under the provisions of this chapter.
 
-(1) All forfeiting agencies shall maintain written documentation of each seizure for forfeiture made under the provisions of this chapter, sale of seized or forfeited property under this chapter, decision to retain property forfeited under the provisions of this chapter, transfer of property forfeited under this chapter and other dispositions of property seized for forfeiture or forfeited under the provisions of this chapter. (2)(a) As soon as practicable following the seizure of property for civil forfeiture, forfeiture counsel shall file with the Asset Forfeiture Oversight Advisory Committee an electronic report that describes the property seized and the circumstances of the seizure. (b) As soon as practicable following the entry of judgment under this chapter, forfeiture counsel shall file with the committee an electronic report describing the judgment and the manner in which any forfeited property and the proceeds from any sales of forfeited property were distributed.
+(2)(a) As soon as practicable following the seizure of property for civil forfeiture, forfeiture counsel shall file with the Asset Forfeiture Oversight Advisory Committee an electronic report that describes the property seized and the circumstances of the seizure.
 
-(3) Law enforcement agencies shall supply to forfeiture counsel all information requested by forfeiture counsel that is necessary for the preparation of the electronic reports required by subsection
+(b) As soon as practicable following the entry of judgment under this chapter, forfeiture counsel shall file with the committee an electronic report describing the judgment and the manner in which any forfeited property and the proceeds from any sales of forfeited property were distributed.
 
-(2) of this section.
+(3) Law enforcement agencies shall supply to forfeiture counsel all information requested by forfeiture counsel that is necessary for the preparation of the electronic reports required by subsection (2) of this section.
 
-(4) Public bodies that receive forfeiture proceeds under ORS 131A.360
-
-(2) and 131A.365
-
-(4) shall submit an electronic report to the committee for any calendar year in which those proceeds are received. The report must be submitted no later than January 31 of the following year and must describe how the proceeds received by the public body have been or will be used.
+(4) Public bodies that receive forfeiture proceeds under ORS 131A.360 (2) and 131A.365 (4) shall submit an electronic report to the committee for any calendar year in which those proceeds are received. The report must be submitted no later than January 31 of the following year and must describe how the proceeds received by the public body have been or will be used.
 
 (5) The committee may require forfeiture counsel or a political subdivision to include in the electronic reports described in this section any additional information requested by the committee.
 
-(6) The committee shall develop and make available electronic forms for the purposes of the reports described in this section. [2009 c.78 §49; 2011 c.504 §2; 2013 c.9 §2] 
+(6) The committee shall develop and make available electronic forms for the purposes of the reports described in this section. [2009 c.78 §49; 2011 c.504 §2; 2013 c.9 §2]
 
 ## Provenance & change history
 

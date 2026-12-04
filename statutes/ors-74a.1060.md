@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 74A.1060 — Time payment order is received. Chapter 74A (Funds Transfers), 
 
 ## Full text
 
-74A.1060 Time payment order is received.
+74A.1060 Time payment order is received. (1) The time of receipt of a payment order or communication canceling or amending a payment order is determined by the rules applicable to receipt of a notice stated in ORS 71.2020. A receiving bank may fix a cutoff time or times on a funds-transfer business day for the receipt and processing of payment orders and communications canceling or amending payment orders. Different cutoff times may apply to payment orders, cancellations or amendments, or to different categories of payment orders, cancellations or amendments. A cutoff time may apply to senders generally or different cutoff times may apply to different senders or categories of payment orders. If a payment order or communication canceling or amending a payment order is received after the close of a funds-transfer business day or after the appropriate cutoff time on a funds-transfer business day, the receiving bank may treat the payment order or communication as received at the opening of the next funds-transfer business day.
 
-(1) The time of receipt of a payment order or communication canceling or amending a payment order is determined by the rules applicable to receipt of a notice stated in ORS 71.2020. A receiving bank may fix a cutoff time or times on a funds-transfer business day for the receipt and processing of payment orders and communications canceling or amending payment orders. Different cutoff times may apply to payment orders, cancellations or amendments, or to different categories of payment orders, cancellations or amendments. A cutoff time may apply to senders generally or different cutoff times may apply to different senders or categories of payment orders. If a payment order or communication canceling or amending a payment order is received after the close of a funds-transfer business day or after the appropriate cutoff time on a funds-transfer business day, the receiving bank may treat the payment order or communication as received at the opening of the next funds-transfer business day.
-
-(2) If this chapter refers to an execution date or payment date or state a day on which a receiving bank is required to take action, and the date or day does not fall on a funds-transfer business day, the next day that is a funds-transfer business day is treated as the date or day stated, unless the contrary is stated in this chapter. [1991 c.442 §6; 2009 c.181 §47] 
+(2) If this chapter refers to an execution date or payment date or state a day on which a receiving bank is required to take action, and the date or day does not fall on a funds-transfer business day, the next day that is a funds-transfer business day is treated as the date or day stated, unless the contrary is stated in this chapter. [1991 c.442 §6; 2009 c.181 §47]
 
 ## Provenance & change history
 

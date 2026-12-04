@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,17 @@ ORS 469B.344 — Limitation on amount of potential tax credits for transportatio
 
 ## Full text
 
-469B.344 Limitation on amount of potential tax credits for transportation projects. (1)(a) The total amount of potential tax credits for all transportation projects in this state may not, at the time of preliminary certification under ORS 469B.329, exceed $20 million for any biennium. (b) For each tax year, the Director of the State Department of Energy may allocate a percentage of the amount allowed in paragraph (a) of this subsection to alternative fuel vehicle projects and a percentage to transit services.
+469B.344 Limitation on amount of potential tax credits for transportation projects. (1)(a) The total amount of potential tax credits for all transportation projects in this state may not, at the time of preliminary certification under ORS 469B.329, exceed $20 million for any biennium.
 
-(2) Notwithstanding ORS 315.336, in the event that the director receives applications for preliminary certification with a total amount of potential tax credits in excess of the limits set by the director pursuant to subsection (1)(b) of this section, the director shall allocate the issuance of preliminary certifications among applicants as follows: (a) If an excess of applications for credits for transit services is received, the director shall allocate the issuance of preliminary certifications among applicants for credits for transit services and proportionately reduce the amount of allowed credit, with no applicant receiving more than 20 percent of the amount established under subsection (1)(b) of this section for transit services. (b) The director may allocate the issuance of preliminary certifications among applicants for credits for alternative fuel vehicle projects and may award credits for less than the amount otherwise allowed applicants. (c) If, after making any reductions required under paragraph (a) of this subsection, an unallocated amount remains, the director shall allocate this additional amount among applicants affected by the percentage restriction in paragraph (a) of this subsection. [2011 c.730 §64; 2012 c.45 §10; 2013 c.774 §15] 
+(b) For each tax year, the Director of the State Department of Energy may allocate a percentage of the amount allowed in paragraph (a) of this subsection to alternative fuel vehicle projects and a percentage to transit services.
+
+(2) Notwithstanding ORS 315.336, in the event that the director receives applications for preliminary certification with a total amount of potential tax credits in excess of the limits set by the director pursuant to subsection (1)(b) of this section, the director shall allocate the issuance of preliminary certifications among applicants as follows:
+
+(a) If an excess of applications for credits for transit services is received, the director shall allocate the issuance of preliminary certifications among applicants for credits for transit services and proportionately reduce the amount of allowed credit, with no applicant receiving more than 20 percent of the amount established under subsection (1)(b) of this section for transit services.
+
+(b) The director may allocate the issuance of preliminary certifications among applicants for credits for alternative fuel vehicle projects and may award credits for less than the amount otherwise allowed applicants.
+
+(c) If, after making any reductions required under paragraph (a) of this subsection, an unallocated amount remains, the director shall allocate this additional amount among applicants affected by the percentage restriction in paragraph (a) of this subsection. [2011 c.730 §64; 2012 c.45 §10; 2013 c.774 §15]
 
 ## Provenance & change history
 

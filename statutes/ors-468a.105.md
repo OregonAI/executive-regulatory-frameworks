@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,17 @@ ORS 468A.105 — Formation of regional air quality control authorities. Chapter 
 
 ## Full text
 
-468A.105 Formation of regional air quality control authorities.
+468A.105 Formation of regional air quality control authorities. (1) Notwithstanding the provisions of any law or charter to the contrary, a regional air quality control authority may be formed of contiguous territory having a population of at least 130,000 and consisting of two or more counties or parts of counties, two or more cities, or any combination thereof, or any county and a city or cities within the county.
 
-(1) Notwithstanding the provisions of any law or charter to the contrary, a regional air quality control authority may be formed of contiguous territory having a population of at least 130,000 and consisting of two or more counties or parts of counties, two or more cities, or any combination thereof, or any county and a city or cities within the county.
+(2) A regional authority shall be formed in the following manner:
 
-(2) A regional authority shall be formed in the following manner: (a) The cities and counties proposing to form a regional authority shall adopt ordinances or resolutions specifying the name of the proposed regional authority and setting forth the participating cities and counties, the principal places of business and the boundaries of the proposed regional authority; and (b) A certified copy of the ordinances or resolutions adopted by each city or county shall be filed with the Secretary of State and with the Director of the Department of Environmental Quality; and (c) The Environmental Quality Commission shall order the regional authority formed if it finds that the participating governments plan adequate financing and the boundaries of the proposed region encompass territory reasonably included within a regional authority for purposes of air quality control.
+(a) The cities and counties proposing to form a regional authority shall adopt ordinances or resolutions specifying the name of the proposed regional authority and setting forth the participating cities and counties, the principal places of business and the boundaries of the proposed regional authority; and
 
-(3) From and after the date of issuance of the order of the commission, the regional authority shall exercise its functions. [Formerly 449.855 and then 468.505] 
+(b) A certified copy of the ordinances or resolutions adopted by each city or county shall be filed with the Secretary of State and with the Director of the Department of Environmental Quality; and
+
+(c) The Environmental Quality Commission shall order the regional authority formed if it finds that the participating governments plan adequate financing and the boundaries of the proposed region encompass territory reasonably included within a regional authority for purposes of air quality control.
+
+(3) From and after the date of issuance of the order of the commission, the regional authority shall exercise its functions. [Formerly 449.855 and then 468.505]
 
 ## Provenance & change history
 

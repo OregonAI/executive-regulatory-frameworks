@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,13 +53,13 @@ ORS 285C.235 — Authority of county assessor; authority of sponsor. Chapter 285
 
 ## Full text
 
-285C.235 Authority of county assessor; authority of sponsor.
-
-(1) The county assessor is at all times authorized to demand reports by registered or certified mail from owners or lessees of qualified property concerning the use of the qualified property and the employment status of the qualified business firm for purposes of ORS 285C.050 to 285C.250. If, after 60 days’ notice in writing by registered or certified mail, the owner or lessee fails to comply with this demand, the assessor may disqualify the property under ORS 285C.240, giving written notice of the disqualification to the Department of Revenue and the owner or lessee of the qualified property.
+285C.235 Authority of county assessor; authority of sponsor. (1) The county assessor is at all times authorized to demand reports by registered or certified mail from owners or lessees of qualified property concerning the use of the qualified property and the employment status of the qualified business firm for purposes of ORS 285C.050 to 285C.250. If, after 60 days’ notice in writing by registered or certified mail, the owner or lessee fails to comply with this demand, the assessor may disqualify the property under ORS 285C.240, giving written notice of the disqualification to the Department of Revenue and the owner or lessee of the qualified property.
 
 (2) The assessor is under no obligation to verify compliance by a qualified business firm with requirements imposed on the firm by the sponsor under ORS 285C.150, 285C.155, 285C.160, 285C.203 or 285C.205.
 
-(3) The sponsor of an enterprise zone may initiate procedures in order to verify compliance by qualified business firms with requirements imposed under ORS 285C.050 to 285C.250. The procedures may include written requests to the assessor by the local zone manager or an executive official of the sponsor that the assessor exercise authority under this section for a particular qualified business firm. [2003 c.662 §45; 2010 c.39 §8] (Disqualification From Exemption) 
+(3) The sponsor of an enterprise zone may initiate procedures in order to verify compliance by qualified business firms with requirements imposed under ORS 285C.050 to 285C.250. The procedures may include written requests to the assessor by the local zone manager or an executive official of the sponsor that the assessor exercise authority under this section for a particular qualified business firm. [2003 c.662 §45; 2010 c.39 §8]
+
+(Disqualification From Exemption)
 
 ## Provenance & change history
 

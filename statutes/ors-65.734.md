@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,21 @@ ORS 65.734 — Withdrawal of foreign corporation. Chapter 65 (Nonprofit Corporat
 
 ## Full text
 
-65.734 Withdrawal of foreign corporation.
+65.734 Withdrawal of foreign corporation. (1) A foreign corporation authorized to transact business in this state may apply to the Secretary of State to withdraw from this state. The application must set forth:
 
-(1) A foreign corporation authorized to transact business in this state may apply to the Secretary of State to withdraw from this state. The application must set forth: (a) The name of the foreign corporation and the name of the state or country under whose law the foreign corporation is incorporated; (b) That the foreign corporation is not transacting business in this state and that the foreign corporation surrenders the foreign corporation’s authority to transact business in this state; (c) That the foreign corporation revokes the authority of the foreign corporation’s registered agent to accept service on the foreign corporation’s behalf and appoints the Secretary of State as the foreign corporation’s agent for service of process in any proceeding based on a cause of action arising during the time the foreign corporation was authorized to transact business in this state; (d) A mailing address to which the person initiating any proceedings may mail to the foreign corporation a copy of any process served on the Secretary of State under paragraph (c) of this subsection; and (e) A commitment to notify the Secretary of State for a period of five years from the date of withdrawal of any change in the mailing address.
+(a) The name of the foreign corporation and the name of the state or country under whose law the foreign corporation is incorporated;
 
-(2) After the Secretary of State files the application to withdraw, the authority of the foreign corporation to transact business in this state ceases. [1989 c.1010 §157; 2019 c.174 §104] (Administrative Revocation of Authority) 
+(b) That the foreign corporation is not transacting business in this state and that the foreign corporation surrenders the foreign corporation’s authority to transact business in this state;
+
+(c) That the foreign corporation revokes the authority of the foreign corporation’s registered agent to accept service on the foreign corporation’s behalf and appoints the Secretary of State as the foreign corporation’s agent for service of process in any proceeding based on a cause of action arising during the time the foreign corporation was authorized to transact business in this state;
+
+(d) A mailing address to which the person initiating any proceedings may mail to the foreign corporation a copy of any process served on the Secretary of State under paragraph (c) of this subsection; and
+
+(e) A commitment to notify the Secretary of State for a period of five years from the date of withdrawal of any change in the mailing address.
+
+(2) After the Secretary of State files the application to withdraw, the authority of the foreign corporation to transact business in this state ceases. [1989 c.1010 §157; 2019 c.174 §104]
+
+(Administrative Revocation of Authority)
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,25 @@ ORS 419A.205 — Judgments described; jurisdiction of juvenile court during pend
 
 ## Full text
 
-419A.205 Judgments described; jurisdiction of juvenile court during pendency of appeal; disposition.
+419A.205 Judgments described; jurisdiction of juvenile court during pendency of appeal; disposition. (1) For the purpose of being appealed, the following are judgments:
 
-(1) For the purpose of being appealed, the following are judgments: (a) A judgment finding a child or youth to be within the jurisdiction of the court; (b) A judgment disposing of a petition including, but not limited to, a disposition under ORS 419B.325 or 419C.411; (c) Any final disposition of a petition; and (d) A final order adversely affecting the rights or duties of a party and made in a proceeding after judgment including, but not limited to, a final order under ORS 419B.449 or 419B.476.
+(a) A judgment finding a child or youth to be within the jurisdiction of the court;
+
+(b) A judgment disposing of a petition including, but not limited to, a disposition under ORS 419B.325 or 419C.411;
+
+(c) Any final disposition of a petition; and
+
+(d) A final order adversely affecting the rights or duties of a party and made in a proceeding after judgment including, but not limited to, a final order under ORS 419B.449 or 419B.476.
 
 (2) An appeal from a judgment finding a child or youth to be within the jurisdiction of the court does not deprive the juvenile court of jurisdiction to proceed with a disposition of the matter.
 
 (3) If an appeal is taken from a judgment finding a child or youth to be within the jurisdiction of the court before the juvenile court enters a judgment disposing of the matter under ORS 419B.325 or 419C.411, any necessary modification of the appeal must be made according to the rules of the appellate court.
 
-(4) When an appeal is taken from a judgment finding a child or youth to be within the jurisdiction of the court, if the appellate court: (a) Reverses the judgment, the judgment disposing of the matter is reversed; or (b) Modifies the judgment, a party may move for relief as otherwise provided by law. [2001 c.480 §2; 2003 c.348 §1; 2003 c.396 §29] 
+(4) When an appeal is taken from a judgment finding a child or youth to be within the jurisdiction of the court, if the appellate court:
+
+(a) Reverses the judgment, the judgment disposing of the matter is reversed; or
+
+(b) Modifies the judgment, a party may move for relief as otherwise provided by law. [2001 c.480 §2; 2003 c.348 §1; 2003 c.396 §29]
 
 ## Provenance & change history
 

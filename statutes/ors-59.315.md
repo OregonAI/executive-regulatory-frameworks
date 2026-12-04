@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 59.315 — Oaths and subpoenas in proceedings before director. Chapter 59 (S
 
 ## Full text
 
-59.315 Oaths and subpoenas in proceedings before director.
+59.315 Oaths and subpoenas in proceedings before director. (1) For the purpose of an investigation or proceeding under the Oregon Securities Law, the Director of the Department of Consumer and Business Services may administer oaths and affirmations, subpoena witnesses, compel their attendance, take evidence and require the production of books, papers, correspondence, memoranda, agreements or other documents or records which the director deems relevant or material to the inquiry. Each witness who appears before the director under a subpoena shall receive the fees and mileage provided for witnesses in ORS 44.415 (2).
 
-(1) For the purpose of an investigation or proceeding under the Oregon Securities Law, the Director of the Department of Consumer and Business Services may administer oaths and affirmations, subpoena witnesses, compel their attendance, take evidence and require the production of books, papers, correspondence, memoranda, agreements or other documents or records which the director deems relevant or material to the inquiry. Each witness who appears before the director under a subpoena shall receive the fees and mileage provided for witnesses in ORS 44.415 (2).
-
-(2) If a person fails to comply with a subpoena so issued or a party or witness refuses to testify on any matters, the judge of the circuit court or of any county, on the application of the director, shall compel obedience by proceedings for contempt as in the case of disobedience of the requirements of a subpoena issued from such court or a refusal to testify therein. [1967 c.537 §29; 1989 c.980 §5a] 
+(2) If a person fails to comply with a subpoena so issued or a party or witness refuses to testify on any matters, the judge of the circuit court or of any county, on the application of the director, shall compel obedience by proceedings for contempt as in the case of disobedience of the requirements of a subpoena issued from such court or a refusal to testify therein. [1967 c.537 §29; 1989 c.980 §5a]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,9 +49,13 @@ ORS 475A.370 — Right to terminate or refuse to provide services; exception. Ch
 
 ## Full text
 
-475A.370 Right to terminate or refuse to provide services; exception.
+475A.370 Right to terminate or refuse to provide services; exception. (1) Subject to other applicable law, a licensee or licensee representative may refuse to provide psilocybin services to a potential client for any or no reason.
 
-(1) Subject to other applicable law, a licensee or licensee representative may refuse to provide psilocybin services to a potential client for any or no reason. (2)(a) Except as provided in paragraph (b) of this subsection, and subject to other applicable law, a licensee or licensee representative may cease providing psilocybin services to a client for any or no reason. (b) A psilocybin service center operator and a psilocybin service facilitator may not cease providing psilocybin services to a client during an administration session after the client has consumed a psilocybin product, except as authorized by the Oregon Health Authority by rule, or as necessary in an emergency. [2021 c.1 §39] Note: As originally enacted by the people, the leadline to ORS 475A.370 read “Protections on refusal to provide psilocybin services to a client.” The leadline was changed by editorial action. 
+(2)(a) Except as provided in paragraph (b) of this subsection, and subject to other applicable law, a licensee or licensee representative may cease providing psilocybin services to a client for any or no reason.
+
+(b) A psilocybin service center operator and a psilocybin service facilitator may not cease providing psilocybin services to a client during an administration session after the client has consumed a psilocybin product, except as authorized by the Oregon Health Authority by rule, or as necessary in an emergency. [2021 c.1 §39]
+
+Note: As originally enacted by the people, the leadline to ORS 475A.370 read “Protections on refusal to provide psilocybin services to a client.” The leadline was changed by editorial action.
 
 ## Provenance & change history
 

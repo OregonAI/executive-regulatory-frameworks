@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 36.670 — Representation by a lawyer; representation of legal or commercial
 
 ## Full text
 
-36.670 Representation by a lawyer; representation of legal or commercial entities. A party to an arbitration proceeding may be represented by a lawyer admitted to practice in this state or any other state. A corporation, business trust, partnership, limited liability company, association, joint venture or other legal or commercial entity may be represented by a lawyer admitted to practice in this state or any other state, by an officer of the entity, or by an employee or other agent authorized by the entity to represent the entity in the proceeding. [2003 c.598 §16] Note: See note under 36.600. 
+36.670 Representation by a lawyer; representation of legal or commercial entities. A party to an arbitration proceeding may be represented by a lawyer admitted to practice in this state or any other state. A corporation, business trust, partnership, limited liability company, association, joint venture or other legal or commercial entity may be represented by a lawyer admitted to practice in this state or any other state, by an officer of the entity, or by an employee or other agent authorized by the entity to represent the entity in the proceeding. [2003 c.598 §16]
+
+Note: See note under 36.600.
 
 ## Provenance & change history
 

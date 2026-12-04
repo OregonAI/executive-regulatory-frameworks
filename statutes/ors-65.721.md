@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,9 +50,15 @@ ORS 65.721 — Registered office and registered agent of foreign corporation. Ch
 
 65.721 Registered office and registered agent of foreign corporation. Each foreign corporation authorized to transact business in this state shall continuously maintain in this state both:
 
-(1) A registered agent, who shall be: (a) An individual who resides in this state; (b) A corporation, domestic business corporation, domestic limited liability company or domestic professional corporation with an office in this state; or (c) A foreign nonprofit corporation, foreign business corporation, foreign limited liability company or foreign professional corporation authorized to transact business in this state with an office in this state; and
+(1) A registered agent, who shall be:
 
-(2) A registered office of the foreign corporation, which shall be the address, including street and number, of the residence or office of the registered agent. [1989 c.1010 §153; 2001 c.315 §30] 
+(a) An individual who resides in this state;
+
+(b) A corporation, domestic business corporation, domestic limited liability company or domestic professional corporation with an office in this state; or
+
+(c) A foreign nonprofit corporation, foreign business corporation, foreign limited liability company or foreign professional corporation authorized to transact business in this state with an office in this state; and
+
+(2) A registered office of the foreign corporation, which shall be the address, including street and number, of the residence or office of the registered agent. [1989 c.1010 §153; 2001 c.315 §30]
 
 ## Provenance & change history
 

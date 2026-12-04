@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 18.602 — Garnishment described. Chapter 18 (Judgments), 2025 Edition.
 
 ## Full text
 
-18.602 Garnishment described. For the purposes of ORS 18.600 to 18.850, garnishment is the procedure by which a creditor invokes the authority of a circuit court, justice court or municipal court to acquire garnishable property of a debtor that is in the possession, control or custody of a person other than the debtor. [2001 c.249 §2] 
+18.602 Garnishment described. For the purposes of ORS 18.600 to 18.850, garnishment is the procedure by which a creditor invokes the authority of a circuit court, justice court or municipal court to acquire garnishable property of a debtor that is in the possession, control or custody of a person other than the debtor. [2001 c.249 §2]
 
 ## Provenance & change history
 

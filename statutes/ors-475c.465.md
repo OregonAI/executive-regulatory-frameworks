@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475C.465 — Duty of State Department of Agriculture to assist. Chapter 475C
 
 ## Full text
 
-475C.465 Duty of State Department of Agriculture to assist. The State Department of Agriculture shall assist and cooperate with the Oregon Liquor and Cannabis Commission and the Oregon Health Authority to the extent necessary for the commission and the authority to carry out the duties of the commission and the authority under ORS 475C.005 to 475C.525. [Formerly 475B.506] 
+475C.465 Duty of State Department of Agriculture to assist. The State Department of Agriculture shall assist and cooperate with the Oregon Liquor and Cannabis Commission and the Oregon Health Authority to the extent necessary for the commission and the authority to carry out the duties of the commission and the authority under ORS 475C.005 to 475C.525. [Formerly 475B.506]
 
 ## Provenance & change history
 

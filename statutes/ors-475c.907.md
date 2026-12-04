@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 475C.907 — Cannabis seeds as propagant of nursery stock. Chapter 475C (Cha
 
 ## Full text
 
-475C.907 Cannabis seeds as propagant of nursery stock.
+475C.907 Cannabis seeds as propagant of nursery stock. (1) For purposes of ORS 475C.770 to 475C.919, seeds of the plant Cannabis family Cannabaceae are a propagant of nursery stock as defined in ORS 571.005.
 
-(1) For purposes of ORS 475C.770 to 475C.919, seeds of the plant Cannabis family Cannabaceae are a propagant of nursery stock as defined in ORS 571.005.
-
-(2) Notwithstanding subsection
-
-(1) of this section, the production and processing of seeds under ORS 475C.770 to 475C.919 is not subject to the labeling or other requirements of ORS 576.715 to 576.744 or 633.511 to 633.750. [Formerly 475B.940] 
+(2) Notwithstanding subsection (1) of this section, the production and processing of seeds under ORS 475C.770 to 475C.919 is not subject to the labeling or other requirements of ORS 576.715 to 576.744 or 633.511 to 633.750. [Formerly 475B.940]
 
 ## Provenance & change history
 

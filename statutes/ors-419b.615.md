@@ -23,7 +23,7 @@ enacted: 2020
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 419B.615 — Assistance enrolling child in tribe; notice to parents. Chapter
 
 ## Full text
 
-419B.615 Assistance enrolling child in tribe; notice to parents.
+419B.615 Assistance enrolling child in tribe; notice to parents. (1) Unless an Indian child’s parent objects, the Department of Human Services shall provide assistance with enrolling an Indian child within the juvenile court’s jurisdiction under ORS 419B.100 in a tribe with which the child is eligible for enrollment.
 
-(1) Unless an Indian child’s parent objects, the Department of Human Services shall provide assistance with enrolling an Indian child within the juvenile court’s jurisdiction under ORS 419B.100 in a tribe with which the child is eligible for enrollment.
+(2) In any child custody proceeding under ORS chapter 419B, when the department determines the department has reason to know that the child is an Indian child, and if the department reasonably believes that the Indian child is eligible for enrollment in a tribe, the department shall notify the Indian child’s parent of the parent’s right to object to the department’s assistance under subsection (1) of this section. [2020 s.s.1 c.14 §7; 2021 c.398 §47]
 
-(2) In any child custody proceeding under ORS chapter 419B, when the department determines the department has reason to know that the child is an Indian child, and if the department reasonably believes that the Indian child is eligible for enrollment in a tribe, the department shall notify the Indian child’s parent of the parent’s right to object to the department’s assistance under subsection
-
-(1) of this section. [2020 s.s.1 c.14 §7; 2021 c.398 §47] Note: See note under 419B.600. 
+Note: See note under 419B.600.
 
 ## Provenance & change history
 

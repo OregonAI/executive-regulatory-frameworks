@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 15.410 — Characterization. Chapter 15 (Choice of Laws), 2025 Edition.
 
 ## Full text
 
-15.410 Characterization.
+15.410 Characterization. (1) Oregon law determines the scope and meaning of terms used in ORS 15.400 to 15.460, including whether a claim is a noncontractual claim.
 
-(1) Oregon law determines the scope and meaning of terms used in ORS 15.400 to 15.460, including whether a claim is a noncontractual claim.
-
-(2) The law of the state determined to be applicable under ORS 15.400 to 15.460 determines the scope and meaning of terms used in that law. [Formerly 31.860] 
+(2) The law of the state determined to be applicable under ORS 15.400 to 15.460 determines the scope and meaning of terms used in that law. [Formerly 31.860]
 
 ## Provenance & change history
 

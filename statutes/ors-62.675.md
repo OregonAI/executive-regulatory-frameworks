@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 62.675 — Effect of revocation of voluntary dissolution proceedings. Chapte
 
 ## Full text
 
-62.675 Effect of revocation of voluntary dissolution proceedings. Upon the revocation of voluntary dissolution proceedings the cooperative may again carry on its business. [1957 c.716 §53; 1965 c.631 §23] 
+62.675 Effect of revocation of voluntary dissolution proceedings. Upon the revocation of voluntary dissolution proceedings the cooperative may again carry on its business. [1957 c.716 §53; 1965 c.631 §23]
 
 ## Provenance & change history
 

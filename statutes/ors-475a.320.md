@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 475A.320 — Requirement to verify person’s age; rules. Chapter 475A (Chap
 
 ## Full text
 
-475A.320 Requirement to verify person’s age; rules. The Oregon Health Authority may adopt rules establishing the circumstances under which the authority may require a psilocybin service center operator that holds a license issued under ORS 475A.305 to use an age verification scanner or any other equipment used to verify a person’s age for the purpose of ensuring that the psilocybin service center operator does not sell psilocybin products to a person under 21 years of age. Information obtained under this section may not be retained after verifying a person’s age and may not be used for any purpose other than verifying a person’s age. [2021 c.1 §29] (License to Facilitate Psilocybin Services) 
+475A.320 Requirement to verify person’s age; rules. The Oregon Health Authority may adopt rules establishing the circumstances under which the authority may require a psilocybin service center operator that holds a license issued under ORS 475A.305 to use an age verification scanner or any other equipment used to verify a person’s age for the purpose of ensuring that the psilocybin service center operator does not sell psilocybin products to a person under 21 years of age. Information obtained under this section may not be retained after verifying a person’s age and may not be used for any purpose other than verifying a person’s age. [2021 c.1 §29]
+
+(License to Facilitate Psilocybin Services)
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 63.431 — Operating agreement. Chapter 63 (Limited Liability Companies), 20
 
 ## Full text
 
-63.431 Operating agreement.
-
-(1) An operating agreement of a limited liability company may provide for the regulation and management of the affairs of the limited liability company in any manner not inconsistent with law or the articles of organization.
+63.431 Operating agreement. (1) An operating agreement of a limited liability company may provide for the regulation and management of the affairs of the limited liability company in any manner not inconsistent with law or the articles of organization.
 
 (2) The power to adopt, alter, amend or repeal an operating agreement of a limited liability company shall be vested in the members of the limited liability company, or for a single member limited liability company, in the sole member of the limited liability company, unless otherwise vested in a manager or managers of the limited liability company by the articles of organization or any operating agreement.
 
-(3) The members may amend or repeal any operating agreement even if the articles of organization or any operating agreement provide that a manager or managers may amend or repeal an operating agreement. [1993 c.173 §70; 1997 c.646 §8] 
+(3) The members may amend or repeal any operating agreement even if the articles of organization or any operating agreement provide that a manager or managers may amend or repeal an operating agreement. [1993 c.173 §70; 1997 c.646 §8]
 
 ## Provenance & change history
 

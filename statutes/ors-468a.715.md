@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 468A.715 — Licensed contractor required; exception. Chapter 468A (Chapter 
 
 ## Full text
 
-468A.715 Licensed contractor required; exception.
+468A.715 Licensed contractor required; exception. (1) Except as provided in subsection (2) of this section, an owner or operator of a facility containing asbestos shall require only licensed contractors to perform asbestos abatement projects.
 
-(1) Except as provided in subsection
-
-(2) of this section, an owner or operator of a facility containing asbestos shall require only licensed contractors to perform asbestos abatement projects.
-
-(2) A facility owner or operator whose own employees maintain, repair, renovate or demolish the facility may allow the employees to work on asbestos abatement projects only if the employees comply with the training and certification requirements established under ORS 468A.730. [Formerly 468.881] 
+(2) A facility owner or operator whose own employees maintain, repair, renovate or demolish the facility may allow the employees to work on asbestos abatement projects only if the employees comply with the training and certification requirements established under ORS 468A.730. [Formerly 468.881]
 
 ## Provenance & change history
 

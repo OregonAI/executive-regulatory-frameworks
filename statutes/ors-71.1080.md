@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 71.1080 — Relation to Electronic Signatures in Global and National Commerc
 
 ## Full text
 
-71.1080 Relation to Electronic Signatures in Global and National Commerce Act. This chapter modifies, limits and supersedes the federal Electronic Signatures in Global and National Commerce Act, 15 U.S.C. 7001 et seq., except that nothing in this chapter modifies, limits or supersedes section 7001(c) of that Act or authorizes electronic delivery of any of the notices described in section 7003(b) of that Act. [1961 c.726 §71.1080; 2009 c.181 §7] 
+71.1080 Relation to Electronic Signatures in Global and National Commerce Act. This chapter modifies, limits and supersedes the federal Electronic Signatures in Global and National Commerce Act, 15 U.S.C. 7001 et seq., except that nothing in this chapter modifies, limits or supersedes section 7001(c) of that Act or authorizes electronic delivery of any of the notices described in section 7003(b) of that Act. [1961 c.726 §71.1080; 2009 c.181 §7]
 
 ## Provenance & change history
 

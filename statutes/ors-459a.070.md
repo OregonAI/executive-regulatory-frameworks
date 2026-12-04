@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,11 +49,9 @@ ORS 459A.070 — Limitation on amount charged person who source separates recycl
 
 ## Full text
 
-459A.070 Limitation on amount charged person who source separates recyclable material.
+459A.070 Limitation on amount charged person who source separates recyclable material. (1) A collection service or disposal site may charge a person who source separates recyclable material and makes it available for reuse or recycling less, but not more, for collection and disposal of solid waste and collection of recyclable material than the collection service charges a person who does not source separate recyclable material.
 
-(1) A collection service or disposal site may charge a person who source separates recyclable material and makes it available for reuse or recycling less, but not more, for collection and disposal of solid waste and collection of recyclable material than the collection service charges a person who does not source separate recyclable material.
-
-(2) A collection service or disposal site may charge a person who does not have solid waste collection service but who source separates recyclable material and makes the material available for reuse or recycling, for the cost of providing that service. In no case shall the charge be greater than the charge to collect or dispose of that material as solid waste. [Formerly 459.190] 
+(2) A collection service or disposal site may charge a person who does not have solid waste collection service but who source separates recyclable material and makes the material available for reuse or recycling, for the cost of providing that service. In no case shall the charge be greater than the charge to collect or dispose of that material as solid waste. [Formerly 459.190]
 
 ## Provenance & change history
 

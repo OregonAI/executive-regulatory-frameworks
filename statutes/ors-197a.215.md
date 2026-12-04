@@ -23,7 +23,7 @@ enacted: 2024
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,13 +54,33 @@ ORS 197A.215 — Application to remove property from within urban growth boundar
 
 ## Full text
 
-197A.215 Application to remove property from within urban growth boundary; conditions.
+197A.215 Application to remove property from within urban growth boundary; conditions. (1) A local government may make a land use decision to approve an application to remove a lot or parcel from within an urban growth boundary if:
 
-(1) A local government may make a land use decision to approve an application to remove a lot or parcel from within an urban growth boundary if: (a) The application is submitted by the owner of the lot or parcel; (b)(A) The lot or parcel is adjacent to the edge of the urban growth boundary; or (B) The lot or parcel is adjacent to another lot or parcel that is removed under this section; (c) The lot or parcel is assessed under ORS 308A.050 to 308A.128 for its value for farm use; (d) The lot or parcel is not within the boundaries of a city; and (e) The lot or parcel is not included in an area identified for urban services under ORS 197A.207.
+(a) The application is submitted by the owner of the lot or parcel;
 
-(2) A local government, in deciding whether to approve an application under subsection
+(b)(A) The lot or parcel is adjacent to the edge of the urban growth boundary; or
 
-(1) of this section, shall consider: (a) The projected costs and other consequences of extending urban services to the affected lot or parcel; (b) The potential value in the investment of providing urban services to the affected lot or parcel; (c) Any requirement for expanding the urban growth boundary in other areas to compensate for any loss in buildable lands; and (d) The projected costs and other consequences of providing urban services to other areas brought in under an expanded urban growth boundary. (3)(a) Land that is removed from within an urban growth boundary pursuant to an application approved under this section shall be removed from any inventory of buildable lands maintained by the local government. (b) A local government that approves an application under this section shall either expand the urban growth boundary to compensate for any resulting reduction in available buildable lands or increase the development capacity of the remaining supply of buildable lands consistent with ORS 197A.270, 197A.280, 197A.285, 197A.300 to 197A.325 or 197A.350 (6). [Formerly 197.764; 2024 c.102 §39] 
+(B) The lot or parcel is adjacent to another lot or parcel that is removed under this section;
+
+(c) The lot or parcel is assessed under ORS 308A.050 to 308A.128 for its value for farm use;
+
+(d) The lot or parcel is not within the boundaries of a city; and
+
+(e) The lot or parcel is not included in an area identified for urban services under ORS 197A.207.
+
+(2) A local government, in deciding whether to approve an application under subsection (1) of this section, shall consider:
+
+(a) The projected costs and other consequences of extending urban services to the affected lot or parcel;
+
+(b) The potential value in the investment of providing urban services to the affected lot or parcel;
+
+(c) Any requirement for expanding the urban growth boundary in other areas to compensate for any loss in buildable lands; and
+
+(d) The projected costs and other consequences of providing urban services to other areas brought in under an expanded urban growth boundary.
+
+(3)(a) Land that is removed from within an urban growth boundary pursuant to an application approved under this section shall be removed from any inventory of buildable lands maintained by the local government.
+
+(b) A local government that approves an application under this section shall either expand the urban growth boundary to compensate for any resulting reduction in available buildable lands or increase the development capacity of the remaining supply of buildable lands consistent with ORS 197A.270, 197A.280, 197A.285, 197A.300 to 197A.325 or 197A.350 (6). [Formerly 197.764; 2024 c.102 §39]
 
 ## Provenance & change history
 

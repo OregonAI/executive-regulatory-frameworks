@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 92.245 — Fees for review proceedings resulting in modification or vacation
 
 ## Full text
 
-92.245 Fees for review proceedings resulting in modification or vacation. The governing body of a city or county may, by ordinance or regulation adopted in accordance with ORS 92.048, prescribe fees sufficient to defray the costs incurred in the review and investigation of and action upon undeveloped subdivisions for which the plat is modified or vacated under ORS 92.205 to 92.245. [1973 c.569 §5] 
+92.245 Fees for review proceedings resulting in modification or vacation. The governing body of a city or county may, by ordinance or regulation adopted in accordance with ORS 92.048, prescribe fees sufficient to defray the costs incurred in the review and investigation of and action upon undeveloped subdivisions for which the plat is modified or vacated under ORS 92.205 to 92.245. [1973 c.569 §5]
 
 ## Provenance & change history
 

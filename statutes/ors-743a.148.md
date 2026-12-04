@@ -23,7 +23,7 @@ enacted: 2016
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,19 @@ ORS 743A.148 — Maxillofacial prosthetic services. Chapter 743A (Chapter 743A),
 
 ## Full text
 
-743A.148 Maxillofacial prosthetic services.
+743A.148 Maxillofacial prosthetic services. (1) The Legislative Assembly declares that all group health insurance policies providing hospital, medical or surgical expense benefits, other than limited benefit coverage, include coverage for maxillofacial prosthetic services considered necessary for adjunctive treatment.
 
-(1) The Legislative Assembly declares that all group health insurance policies providing hospital, medical or surgical expense benefits, other than limited benefit coverage, include coverage for maxillofacial prosthetic services considered necessary for adjunctive treatment.
+(2) As used in this section, “maxillofacial prosthetic services considered necessary for adjunctive treatment” means restoration and management of head and facial structures that cannot be replaced with living tissue and that are defective because of disease, trauma or birth and developmental deformities when such restoration and management are performed for the purpose of:
 
-(2) As used in this section, “maxillofacial prosthetic services considered necessary for adjunctive treatment” means restoration and management of head and facial structures that cannot be replaced with living tissue and that are defective because of disease, trauma or birth and developmental deformities when such restoration and management are performed for the purpose of: (a) Controlling or eliminating infection; (b) Controlling or eliminating pain; or (c) Restoring facial configuration or functions such as speech, swallowing or chewing but not including cosmetic procedures rendered to improve on the normal range of conditions.
+(a) Controlling or eliminating infection;
 
-(3) The coverage required by subsection
+(b) Controlling or eliminating pain; or
 
-(1) of this section may be made subject to provisions of the policy that apply to other benefits under the policy including, but not limited to, provisions relating to deductibles and coinsurance.
+(c) Restoring facial configuration or functions such as speech, swallowing or chewing but not including cosmetic procedures rendered to improve on the normal range of conditions.
 
-(4) The services described in this section shall apply to individual health policies entered into or renewed on or after January 1, 1982. [Formerly 743.706; 2016 c.11 §5] 
+(3) The coverage required by subsection (1) of this section may be made subject to provisions of the policy that apply to other benefits under the policy including, but not limited to, provisions relating to deductibles and coinsurance.
+
+(4) The services described in this section shall apply to individual health policies entered into or renewed on or after January 1, 1982. [Formerly 743.706; 2016 c.11 §5]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 8.790 — Compensation of district attorney and deputies limited to salaries
 
 ## Full text
 
-8.790 Compensation of district attorney and deputies limited to salaries. No salary, fees, percentage or compensation of any kind shall be allowed, paid to or received by any district attorney or deputy district attorney except as provided in ORS 8.110 to 8.150, 8.160 and 8.670 to 8.852. 
+8.790 Compensation of district attorney and deputies limited to salaries. No salary, fees, percentage or compensation of any kind shall be allowed, paid to or received by any district attorney or deputy district attorney except as provided in ORS 8.110 to 8.150, 8.160 and 8.670 to 8.852.
 
 ## Provenance & change history
 

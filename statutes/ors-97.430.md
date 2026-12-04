@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,7 @@ ORS 97.430 — Declaration of exercise of police power and right of eminent doma
 
 ## Full text
 
-97.430 Declaration of exercise of police power and right of eminent domain. The enactment of ORS 97.360
-
-(2) and 97.370 to 97.430 is hereby declared to be a necessary exercise of the police powers of the state in order to preserve and keep existing cemeteries as resting places for the dead and to preserve old and historic cemeteries from becoming unkempt and places of reproach and desolation in the communities in which they are located. The taking of avenues, streets, alleys, walks, driveways and parks for the purpose and by the method specified in ORS 97.360
-
-(2) and 97.370 to 97.420 is hereby declared an exercise of the right of eminent domain in behalf of the public health, safety, comfort, pleasure and historic instruction. 
+97.430 Declaration of exercise of police power and right of eminent domain. The enactment of ORS 97.360 (2) and 97.370 to 97.430 is hereby declared to be a necessary exercise of the police powers of the state in order to preserve and keep existing cemeteries as resting places for the dead and to preserve old and historic cemeteries from becoming unkempt and places of reproach and desolation in the communities in which they are located. The taking of avenues, streets, alleys, walks, driveways and parks for the purpose and by the method specified in ORS 97.360 (2) and 97.370 to 97.420 is hereby declared an exercise of the right of eminent domain in behalf of the public health, safety, comfort, pleasure and historic instruction.
 
 ## Provenance & change history
 

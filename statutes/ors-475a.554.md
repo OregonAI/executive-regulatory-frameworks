@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 475A.554 — Prohibition against refusing to perform duties on basis that ce
 
 ## Full text
 
-475A.554 Prohibition against refusing to perform duties on basis that certain conduct is prohibited by federal law.
+475A.554 Prohibition against refusing to perform duties on basis that certain conduct is prohibited by federal law. (1) The Oregon Health Authority, the State Department of Agriculture and the Oregon Liquor and Cannabis Commission may not refuse to perform any duty under ORS 475A.210 to 475A.722 on the basis that manufacturing, distributing, dispensing, possessing or using psilocybin products is prohibited by federal law.
 
-(1) The Oregon Health Authority, the State Department of Agriculture and the Oregon Liquor and Cannabis Commission may not refuse to perform any duty under ORS 475A.210 to 475A.722 on the basis that manufacturing, distributing, dispensing, possessing or using psilocybin products is prohibited by federal law.
-
-(2) The authority may not revoke or refuse to issue or renew a license or permit under ORS 475A.210 to 475A.722 on the basis that manufacturing, distributing, dispensing, possessing or using psilocybin products is prohibited by federal law. [2021 c.1 §87] 
+(2) The authority may not revoke or refuse to issue or renew a license or permit under ORS 475A.210 to 475A.722 on the basis that manufacturing, distributing, dispensing, possessing or using psilocybin products is prohibited by federal law. [2021 c.1 §87]
 
 ## Provenance & change history
 

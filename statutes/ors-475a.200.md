@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,13 +60,23 @@ ORS 475A.200 — Legislative findings. Chapter 475A (Chapter 475A), 2025 Edition
 
 (5) Studies conducted by nationally and internationally recognized medical institutions indicate that psilocybin has shown efficacy, tolerability, and safety in the treatment of a variety of mental health conditions, including but not limited to addiction, depression, anxiety disorders, and end-of-life psychological distress;
 
-(6) The United States Food and Drug Administration has: (a) Determined that preliminary clinical evidence indicates that psilocybin may demonstrate substantial improvement over available therapies for treatment-resistant depression; and (b) Granted a Breakthrough Therapy designation for a treatment that uses psilocybin as a therapy for such depression;
+(6) The United States Food and Drug Administration has:
+
+(a) Determined that preliminary clinical evidence indicates that psilocybin may demonstrate substantial improvement over available therapies for treatment-resistant depression; and
+
+(b) Granted a Breakthrough Therapy designation for a treatment that uses psilocybin as a therapy for such depression;
 
 (7) The Oregon Health Authority has direct supervision of all matters relating to the preservation of life and health of the people of this state;
 
-(8) During a two-year program development period, the authority should: (a) Examine, publish, and distribute to the public available medical, psychological, and scientific studies, research, and other information relating to the safety and efficacy of psilocybin in treating mental health conditions; and (b) Adopt rules and regulations for the eventual implementation of a comprehensive regulatory framework that will allow persons 21 years of age and older in this state to be provided psilocybin services; and
+(8) During a two-year program development period, the authority should:
 
-(9) An advisory board should be established within the authority for the purpose of advising and making recommendations to the authority. [2021 c.1 §1] Note: As originally enacted by the people, the leadline to ORS 475A.200 read “Findings.” The leadline was changed by editorial action. 
+(a) Examine, publish, and distribute to the public available medical, psychological, and scientific studies, research, and other information relating to the safety and efficacy of psilocybin in treating mental health conditions; and
+
+(b) Adopt rules and regulations for the eventual implementation of a comprehensive regulatory framework that will allow persons 21 years of age and older in this state to be provided psilocybin services; and
+
+(9) An advisory board should be established within the authority for the purpose of advising and making recommendations to the authority. [2021 c.1 §1]
+
+Note: As originally enacted by the people, the leadline to ORS 475A.200 read “Findings.” The leadline was changed by editorial action.
 
 ## Provenance & change history
 

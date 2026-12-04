@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.940 — Effect on other remedies. Chapter 30 (Actions and Suits in Partic
 
 ## Full text
 
-30.940 Effect on other remedies. The provisions of ORS 30.930 to 30.947 shall not impair the right of any person or governmental body to pursue any remedy authorized by law that concerns matters other than a nuisance or trespass. [1981 c.716 §3; 1985 c.565 §5; 1993 c.792 §39] 
+30.940 Effect on other remedies. The provisions of ORS 30.930 to 30.947 shall not impair the right of any person or governmental body to pursue any remedy authorized by law that concerns matters other than a nuisance or trespass. [1981 c.716 §3; 1985 c.565 §5; 1993 c.792 §39]
 
 ## Provenance & change history
 

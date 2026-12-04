@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,17 @@ ORS 31.605 — Special questions to trier of fact; jury not to be informed of se
 
 ## Full text
 
-31.605 Special questions to trier of fact; jury not to be informed of settlement.
+31.605 Special questions to trier of fact; jury not to be informed of settlement. (1) When requested by any party the trier of fact shall answer special questions indicating:
 
-(1) When requested by any party the trier of fact shall answer special questions indicating: (a) The amount of damages to which a party seeking recovery would be entitled, assuming that party not to be at fault. (b) The degree of fault of each person specified in ORS 31.600 (2). The degree of each person’s fault so determined shall be expressed as a percentage of the total fault attributable to all persons considered by the trier of fact pursuant to ORS 31.600.
+(a) The amount of damages to which a party seeking recovery would be entitled, assuming that party not to be at fault.
 
-(2) A jury shall be informed of the legal effect of its answer to the questions listed in subsection
+(b) The degree of fault of each person specified in ORS 31.600 (2). The degree of each person’s fault so determined shall be expressed as a percentage of the total fault attributable to all persons considered by the trier of fact pursuant to ORS 31.600.
 
-(1) of this section.
+(2) A jury shall be informed of the legal effect of its answer to the questions listed in subsection (1) of this section.
 
 (3) The jury shall not be informed of any settlement made by the claimant for damages arising out of the injury or death that is the subject of the action.
 
-(4) For the purposes of subsection
-
-(1) of this section, the court may order that two or more persons be considered a single person for the purpose of determining the degree of fault of the persons specified in ORS 31.600 (2). [Formerly 18.480] 
+(4) For the purposes of subsection (1) of this section, the court may order that two or more persons be considered a single person for the purpose of determining the degree of fault of the persons specified in ORS 31.600 (2). [Formerly 18.480]
 
 ## Provenance & change history
 

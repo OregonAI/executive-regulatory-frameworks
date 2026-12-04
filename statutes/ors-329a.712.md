@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 329A.712 — Revenue distribution to child care providers. Chapter 329A (Cha
 
 ## Full text
 
-329A.712 Revenue distribution to child care providers.
-
-(1) The Department of Early Learning and Care shall distribute revenues in the Child Care Fund that are derived from contributions, minus the amounts needed to make refunds under ORS 329A.706
-
-(3) and to cover expenses of the department in administering ORS 329A.700 to 329A.712.
+329A.712 Revenue distribution to child care providers. (1) The Department of Early Learning and Care shall distribute revenues in the Child Care Fund that are derived from contributions, minus the amounts needed to make refunds under ORS 329A.706 (3) and to cover expenses of the department in administering ORS 329A.700 to 329A.712.
 
 (2) Revenues shall be disbursed to child care providers consistent with rules adopted by the Early Learning Council.
 
-(3) Distributions shall be made to child care providers in the proportion that the department determines best promotes the provision of high quality child care in this state. [Formerly 657A.712; 2015 c.701 §24; 2017 c.186 §3; 2021 c.631 §42; 2023 c.554 §40] Note: See note under 329A.700. 
+(3) Distributions shall be made to child care providers in the proportion that the department determines best promotes the provision of high quality child care in this state. [Formerly 657A.712; 2015 c.701 §24; 2017 c.186 §3; 2021 c.631 §42; 2023 c.554 §40]
+
+Note: See note under 329A.700.
 
 ## Provenance & change history
 

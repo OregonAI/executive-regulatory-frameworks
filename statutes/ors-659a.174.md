@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 659A.174 — Use of paid leave. Chapter 659A (Chapter 659A), 2025 Edition.
 
 ## Full text
 
-659A.174 Use of paid leave.
-
-(1) Except as provided in subsection
-
-(2) of this section, and unless otherwise provided by the terms of an agreement between the eligible employee and the covered employer, a collective bargaining agreement or an employer policy, family leave is not required to be granted with pay.
+659A.174 Use of paid leave. (1) Except as provided in subsection (2) of this section, and unless otherwise provided by the terms of an agreement between the eligible employee and the covered employer, a collective bargaining agreement or an employer policy, family leave is not required to be granted with pay.
 
 (2) An employee taking family leave is entitled to use any paid accrued sick leave or any paid accrued vacation leave during the period of family leave, or to use any other paid leave that is offered by the employer in lieu of vacation leave during the period of family leave.
 
-(3) Subject to the terms of any agreement between the eligible employee and the covered employer or the terms of a collective bargaining agreement, the employer may determine the particular order in which accrued leave is to be used in circumstances in which more than one type of accrued leave is available to the employee. [Formerly 659.486; 2007 c.635 §1] 
+(3) Subject to the terms of any agreement between the eligible employee and the covered employer or the terms of a collective bargaining agreement, the employer may determine the particular order in which accrued leave is to be used in circumstances in which more than one type of accrued leave is available to the employee. [Formerly 659.486; 2007 c.635 §1]
 
 ## Provenance & change history
 

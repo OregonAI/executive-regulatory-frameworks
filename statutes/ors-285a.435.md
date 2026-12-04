@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -63,15 +63,23 @@ ORS 285A.435 — Beginning and Expanding Farmer Loan Program Fund. Chapter 285A 
 
 ## Full text
 
-285A.435 Beginning and Expanding Farmer Loan Program Fund.
+285A.435 Beginning and Expanding Farmer Loan Program Fund. (1) There is created the Beginning and Expanding Farmer Loan Program Fund, separate and distinct from the General Fund. Interest earned by the Beginning and Expanding Farmer Loan Program Fund shall be credited to the fund. All moneys credited to the fund are continuously appropriated to the Oregon Business Development Department for the purpose of implementing and operating the Beginning and Expanding Farmer Loan Program under ORS 285A.420 to 285A.435.
 
-(1) There is created the Beginning and Expanding Farmer Loan Program Fund, separate and distinct from the General Fund. Interest earned by the Beginning and Expanding Farmer Loan Program Fund shall be credited to the fund. All moneys credited to the fund are continuously appropriated to the Oregon Business Development Department for the purpose of implementing and operating the Beginning and Expanding Farmer Loan Program under ORS 285A.420 to 285A.435.
+(2) The fund shall consist of all moneys credited to the fund, including:
 
-(2) The fund shall consist of all moneys credited to the fund, including: (a) Moneys appropriated to the fund by the Legislative Assembly or transferred to the fund by the Oregon Business Development Department; (b) Earnings on moneys in the fund; (c) Fees paid to the department by beginning farmers and lenders; and (d) Moneys from any other source, including but not limited to grants and gifts.
+(a) Moneys appropriated to the fund by the Legislative Assembly or transferred to the fund by the Oregon Business Development Department;
+
+(b) Earnings on moneys in the fund;
+
+(c) Fees paid to the department by beginning farmers and lenders; and
+
+(d) Moneys from any other source, including but not limited to grants and gifts.
 
 (3) Moneys in the fund may be invested as provided by ORS 293.701 to 293.857 and the earnings from investments shall be credited to the fund.
 
-(4) The department may establish accounts within the fund to carry out ORS 285A.420 to 285A.435. [2013 c.742 §6] Note: See note under 285A.420. 
+(4) The department may establish accounts within the fund to carry out ORS 285A.420 to 285A.435. [2013 c.742 §6]
+
+Note: See note under 285A.420.
 
 ## Provenance & change history
 

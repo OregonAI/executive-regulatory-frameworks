@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 468B.400 — Wildlife rescue training program. Chapter 468B (Chapter 468B), 
 
 (2) Rely upon the oil wildlife rehabilitation plan developed under ORS 468B.495; and
 
-(3) Take such action as is required for reimbursement in accordance with the provisions of the federal Oil Pollution Act of 1990 (P.L. 101-380). [1991 c.651 §15] 
+(3) Take such action as is required for reimbursement in accordance with the provisions of the federal Oil Pollution Act of 1990 (P.L. 101-380). [1991 c.651 §15]
 
 ## Provenance & change history
 

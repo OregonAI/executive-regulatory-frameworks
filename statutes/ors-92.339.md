@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 92.339 — Use of fees. Chapter 92 (Subdivisions and Partitions), 2025 Editi
 
 ## Full text
 
-92.339 Use of fees. The moneys received under ORS 92.305 to 92.495 and this section shall be paid into the State Treasury and placed to the credit of the General Fund in the Real Estate Account established under ORS 696.490. [Formerly 92.820] 
+92.339 Use of fees. The moneys received under ORS 92.305 to 92.495 and this section shall be paid into the State Treasury and placed to the credit of the General Fund in the Real Estate Account established under ORS 696.490. [Formerly 92.820]
 
 ## Provenance & change history
 

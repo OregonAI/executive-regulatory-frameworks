@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,7 @@ ORS 25.513 — Hearings procedure; parties; enforcement of order; appeal of orde
 
 ## Full text
 
-25.513 Hearings procedure; parties; enforcement of order; appeal of order.
-
-(1) When a party requests a hearing pursuant to ORS 25.511, 25.517, 25.525, 25.527
-
-(1) or 25.540, the contested case provisions of ORS chapter 183 apply except as provided in subsection
-
-(6) of this section.
+25.513 Hearings procedure; parties; enforcement of order; appeal of order. (1) When a party requests a hearing pursuant to ORS 25.511, 25.517, 25.525, 25.527 (1) or 25.540, the contested case provisions of ORS chapter 183 apply except as provided in subsection (6) of this section.
 
 (2) Except as provided in ORS 25.550, hearings shall be conducted by an administrative law judge assigned from the Office of Administrative Hearings.
 
@@ -66,7 +60,7 @@ ORS 25.513 — Hearings procedure; parties; enforcement of order; appeal of orde
 
 (6) Appeal of the order of the administrative law judge or any default or consent order entered by the administrator pursuant to ORS 25.501 to 25.556 may be taken to the circuit court of the county in which the order has been entered pursuant to ORS 25.529 for a hearing de novo. The appeal shall be by petition for review filed within 60 days after the order has been entered pursuant to ORS 25.529. Unless otherwise specifically provided by law, the appeal shall be conducted pursuant to the Oregon Rules of Civil Procedure.
 
-(7) The obligor, the obligee and the state are parties to any proceedings, including appeals, under this section. [Formerly 416.427] 
+(7) The obligor, the obligee and the state are parties to any proceedings, including appeals, under this section. [Formerly 416.427]
 
 ## Provenance & change history
 

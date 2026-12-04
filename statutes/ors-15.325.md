@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 15.325 — Validity of form. Chapter 15 (Choice of Laws), 2025 Edition.
 
 ## Full text
 
-15.325 Validity of form. A contract is valid as to form if the contract meets the requirements prescribed either by the law chosen by the parties under ORS 15.350 and 15.355, the law applicable under ORS 15.320, 15.360 or 15.380, or the law of the state from which any party or the party’s agent has assented to the contract unless that state has no other connection to the parties or the transaction. [Formerly 81.110] 
+15.325 Validity of form. A contract is valid as to form if the contract meets the requirements prescribed either by the law chosen by the parties under ORS 15.350 and 15.355, the law applicable under ORS 15.320, 15.360 or 15.380, or the law of the state from which any party or the party’s agent has assented to the contract unless that state has no other connection to the parties or the transaction. [Formerly 81.110]
 
 ## Provenance & change history
 

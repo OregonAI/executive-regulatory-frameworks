@@ -23,7 +23,7 @@ enacted: 2018
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 329A.342 — Jurisdiction. Chapter 329A (Chapter 329A), 2025 Edition.
 
 (1) Lapsing, suspension, revocation or voluntary surrender of a certification or registration; or
 
-(2) Lapsing, suspension, removal or voluntary surrender of an individual’s enrollment in the Central Background Registry established by ORS 329A.030. [2018 c.115 §6; 2023 c.554 §23] 
+(2) Lapsing, suspension, removal or voluntary surrender of an individual’s enrollment in the Central Background Registry established by ORS 329A.030. [2018 c.115 §6; 2023 c.554 §23]
 
 ## Provenance & change history
 

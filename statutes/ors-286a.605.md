@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 286A.605 — Definitions for ORS 286A.605 to 286A.625. Chapter 286A (Chapter
 
 (1) “Issuer” means an entity that may issue private activity bonds that are qualified bonds on which the interest is exempt from federal taxation.
 
-(2) “Private activity bonds” has the meaning given in section 141 of the Internal Revenue Code. [Formerly 286.605] 
+(2) “Private activity bonds” has the meaning given in section 141 of the Internal Revenue Code. [Formerly 286.605]
 
 ## Provenance & change history
 

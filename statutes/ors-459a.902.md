@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,39 @@ ORS 459A.902 — Duties of council. Chapter 459A (Chapter 459A), 2025 Edition.
 
 ## Full text
 
-459A.902 Duties of council.
+459A.902 Duties of council. (1) The Oregon Recycling System Advisory Council shall:
 
-(1) The Oregon Recycling System Advisory Council shall: (a) Review activities related to ORS 459A.860 to 459A.975; (b) Advise the Department of Environmental Quality and producer responsibility organizations on issues related to the implementation of ORS 459A.860 to 459A.975; (c) Review producer responsibility program plans submitted under ORS 459A.875, plan amendments submitted under ORS 459A.881 and program reports submitted under ORS 459A.887; (d) Make recommendations to the department and producer responsibility organizations related to the establishment and maintenance of the list of specifically identified materials; (e) Make recommendations to the department and producer responsibility organizations about any other material that should not be included as a covered product; and (f) Make written recommendations to the department and producer responsibility organizations on matters that the council determines are beneficial to the public interest, including: (A) Matters related to producer responsibility program plans created to satisfy the requirements of ORS 459A.875, program plan audits and reports required by the plans, including: (i) Producer membership fee structures described in ORS 459A.884; (ii) Recycling depot or mobile collection events for recyclable items; and (iii) Other aspects of a producer responsibility program intended to improve access to recycling, including access for residents of multifamily housing. (B) The uniform statewide collection list. (C) The manner in which producer responsibility organization fees will be distributed to local governments or local governments’ service providers under ORS 459A.890, including: (i) Review of statewide transportation, reload reimbursement and other formulaic elements; and (ii) Priorities for system funding where discretion is provided in statute or in rules adopted by the Environmental Quality Commission. (D) Statewide educational resources and campaigns. (E) The manner in which producer responsibility organization fees will be distributed to processors to improve infrastructure.
+(a) Review activities related to ORS 459A.860 to 459A.975;
+
+(b) Advise the Department of Environmental Quality and producer responsibility organizations on issues related to the implementation of ORS 459A.860 to 459A.975;
+
+(c) Review producer responsibility program plans submitted under ORS 459A.875, plan amendments submitted under ORS 459A.881 and program reports submitted under ORS 459A.887;
+
+(d) Make recommendations to the department and producer responsibility organizations related to the establishment and maintenance of the list of specifically identified materials;
+
+(e) Make recommendations to the department and producer responsibility organizations about any other material that should not be included as a covered product; and
+
+(f) Make written recommendations to the department and producer responsibility organizations on matters that the council determines are beneficial to the public interest, including:
+
+(A) Matters related to producer responsibility program plans created to satisfy the requirements of ORS 459A.875, program plan audits and reports required by the plans, including:
+
+(i) Producer membership fee structures described in ORS 459A.884;
+
+(ii) Recycling depot or mobile collection events for recyclable items; and
+
+(iii) Other aspects of a producer responsibility program intended to improve access to recycling, including access for residents of multifamily housing.
+
+(B) The uniform statewide collection list.
+
+(C) The manner in which producer responsibility organization fees will be distributed to local governments or local governments’ service providers under ORS 459A.890, including:
+
+(i) Review of statewide transportation, reload reimbursement and other formulaic elements; and
+
+(ii) Priorities for system funding where discretion is provided in statute or in rules adopted by the Environmental Quality Commission.
+
+(D) Statewide educational resources and campaigns.
+
+(E) The manner in which producer responsibility organization fees will be distributed to processors to improve infrastructure.
 
 (2) The council may only adopt recommendations upon a vote of a majority of the members of the council.
 
@@ -58,7 +88,9 @@ ORS 459A.902 — Duties of council. Chapter 459A (Chapter 459A), 2025 Edition.
 
 (4) Within 45 days of receiving written recommendations from the council under subsection (1)(d) to (f) of this section, a producer responsibility organization must provide a written response to the council, including reasons why any recommendations were not accepted.
 
-(5) Within 60 days of receipt of written recommendations provided under subsection (1)(d) to (f) of this section, the department shall provide a written response to the council, including reasons why any recommendations were not accepted. [2021 c.681 §18] (Responsibilities of Local Governments) 
+(5) Within 60 days of receipt of written recommendations provided under subsection (1)(d) to (f) of this section, the department shall provide a written response to the council, including reasons why any recommendations were not accepted. [2021 c.681 §18]
+
+(Responsibilities of Local Governments)
 
 ## Provenance & change history
 

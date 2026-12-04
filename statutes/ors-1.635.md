@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 1.635 — Appointment pro tempore of eligible person to tax court or circuit
 
 ## Full text
 
-1.635 Appointment pro tempore of eligible person to tax court or circuit court. The Supreme Court may appoint any eligible person to serve as judge pro tempore of the Oregon Tax Court or as judge pro tempore of the circuit court in any county or judicial district, whenever the Supreme Court determines that the appointment is reasonably necessary and will promote the more efficient administration of justice. A person is eligible for appointment if the person is a resident of this state and has been a licensee in good standing of the Oregon State Bar for a period of at least three years next preceding the appointment. [1975 c.706 §5; 1987 c.762 §1; 1989 c.124 §2; 2003 c.518 §9; 2025 c.32 §61] 
+1.635 Appointment pro tempore of eligible person to tax court or circuit court. The Supreme Court may appoint any eligible person to serve as judge pro tempore of the Oregon Tax Court or as judge pro tempore of the circuit court in any county or judicial district, whenever the Supreme Court determines that the appointment is reasonably necessary and will promote the more efficient administration of justice. A person is eligible for appointment if the person is a resident of this state and has been a licensee in good standing of the Oregon State Bar for a period of at least three years next preceding the appointment. [1975 c.706 §5; 1987 c.762 §1; 1989 c.124 §2; 2003 c.518 §9; 2025 c.32 §61]
 
 ## Provenance & change history
 

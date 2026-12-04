@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419A.016 — Powers of director or counselor. Chapter 419A (Chapter 419A), 2
 
 ## Full text
 
-419A.016 Powers of director or counselor. Any director or counselor has the power of a peace officer as to any child, ward, youth or adjudicated youth committed to the care of the director or counselor. Any director or counselor may, in the discretion of the director or counselor and at any time, bring a child, ward, youth or adjudicated youth committed to the custody and care by the juvenile court before the court for any further action the court considers advisable. [1993 c.33 §7; 2003 c.396 §4; 2021 c.489 §34] 
+419A.016 Powers of director or counselor. Any director or counselor has the power of a peace officer as to any child, ward, youth or adjudicated youth committed to the care of the director or counselor. Any director or counselor may, in the discretion of the director or counselor and at any time, bring a child, ward, youth or adjudicated youth committed to the custody and care by the juvenile court before the court for any further action the court considers advisable. [1993 c.33 §7; 2003 c.396 §4; 2021 c.489 §34]
 
 ## Provenance & change history
 

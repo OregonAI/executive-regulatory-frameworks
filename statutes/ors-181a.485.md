@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,17 +49,23 @@ ORS 181A.485 — Psychological screening of law enforcement officers; rules. Cha
 
 ## Full text
 
-181A.485 Psychological screening of law enforcement officers; rules.
+181A.485 Psychological screening of law enforcement officers; rules. (1) As used in this section:
 
-(1) As used in this section: (a) “Law enforcement agency” means a public body, as defined in ORS 174.109, that employs law enforcement officers to enforce criminal laws. (b) “Law enforcement officer” means a police officer, reserve officer or certified reserve officer, as those terms are defined in ORS 181A.355.
+(a) “Law enforcement agency” means a public body, as defined in ORS 174.109, that employs law enforcement officers to enforce criminal laws.
+
+(b) “Law enforcement officer” means a police officer, reserve officer or certified reserve officer, as those terms are defined in ORS 181A.355.
 
 (2) A law enforcement agency may not employ a person as a law enforcement officer unless the person has completed a psychological screening to determine the person’s fitness to serve as a law enforcement officer.
 
-(3) The psychological screening required by subsection
+(3) The psychological screening required by subsection (2) of this section must be conducted by a licensed mental health professional who meets the qualifications and training requirements established by the Board on Public Safety Standards and Training by rule.
 
-(2) of this section must be conducted by a licensed mental health professional who meets the qualifications and training requirements established by the Board on Public Safety Standards and Training by rule.
+(4) The board shall establish by rule:
 
-(4) The board shall establish by rule: (a) The qualifications and training necessary for a licensed mental health professional to conduct a psychological screening under this section; and (b) Standards and procedures for conducting a psychological screening under this section. [2019 c.78 §1] Note: 181A.485 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 181A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(a) The qualifications and training necessary for a licensed mental health professional to conduct a psychological screening under this section; and
+
+(b) Standards and procedures for conducting a psychological screening under this section. [2019 c.78 §1]
+
+Note: 181A.485 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 181A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475C.945 — City, county ordinances regarding medical marijuana. Chapter 47
 
 ## Full text
 
-475C.945 City, county ordinances regarding medical marijuana. If a city or county enacts or has enacted an ordinance prohibiting or allowing marijuana processing sites registered under ORS 475C.815 or medical marijuana dispensaries registered under ORS 475C.833, the governing body of the city or the county may amend the ordinance, without referring the amendment to the electors of the city or county under ORS 475C.950, to prohibit or allow the premises of a licensee, as those terms are defined in ORS 475C.009, that has been designated an exclusively medical licensee under ORS 475C.121, 475C.125, 475C.129 or 475C.133. [Formerly 475B.965] AUTHORITY OF CITIES, COUNTIES TO PROHIBIT ESTABLISHMENT OF CANNABIS-RELATED BUSINESSES 
+475C.945 City, county ordinances regarding medical marijuana. If a city or county enacts or has enacted an ordinance prohibiting or allowing marijuana processing sites registered under ORS 475C.815 or medical marijuana dispensaries registered under ORS 475C.833, the governing body of the city or the county may amend the ordinance, without referring the amendment to the electors of the city or county under ORS 475C.950, to prohibit or allow the premises of a licensee, as those terms are defined in ORS 475C.009, that has been designated an exclusively medical licensee under ORS 475C.121, 475C.125, 475C.129 or 475C.133. [Formerly 475B.965]
 
 ## Provenance & change history
 

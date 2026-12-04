@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -62,7 +62,13 @@ ORS 15.430 — Claims governed by Oregon law. Chapter 15 (Choice of Laws), 2025 
 
 (6) Actions between an employer and an employee who is primarily employed in Oregon that arise out of an injury that occurs in Oregon.
 
-(7) Actions for professional malpractice arising from services rendered entirely in Oregon by personnel licensed to perform those services under Oregon law. (8)(a) Actions against a provider of reproductive health care or gender-affirming treatment, as those terms are defined in ORS 24.500, if the reproductive health care or gender-affirming treatment at issue was provided in this state. (b) Actions against a patient receiving reproductive health care or gender-affirming treatment if the reproductive health care or gender-affirming treatment at issue was received in this state. (c) Actions against any person who provides aid, assistance, resources or support to a person in providing or receiving reproductive health care or gender-affirming treatment in this state. [Formerly 31.870; 2023 c.228 §49] 
+(7) Actions for professional malpractice arising from services rendered entirely in Oregon by personnel licensed to perform those services under Oregon law.
+
+(8)(a) Actions against a provider of reproductive health care or gender-affirming treatment, as those terms are defined in ORS 24.500, if the reproductive health care or gender-affirming treatment at issue was provided in this state.
+
+(b) Actions against a patient receiving reproductive health care or gender-affirming treatment if the reproductive health care or gender-affirming treatment at issue was received in this state.
+
+(c) Actions against any person who provides aid, assistance, resources or support to a person in providing or receiving reproductive health care or gender-affirming treatment in this state. [Formerly 31.870; 2023 c.228 §49]
 
 ## Provenance & change history
 

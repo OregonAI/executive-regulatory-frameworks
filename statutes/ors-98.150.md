@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 98.150 — Affidavit by custodian when no response to notice. Chapter 98 (Lo
 
 ## Full text
 
-98.150 Affidavit by custodian when no response to notice. If the owner or person entitled to the property to be sold pursuant to ORS 98.130 shall not take it away and pay the charges thereon after 60 days’ notice is given, the person having possession thereof, the agent or attorney of the person shall deliver to a justice of the peace of the county where the property was received an affidavit setting forth a description of the property remaining unclaimed, the time of its reception, the publication of the notice, and whether the owner of the property is known or unknown. 
+98.150 Affidavit by custodian when no response to notice. If the owner or person entitled to the property to be sold pursuant to ORS 98.130 shall not take it away and pay the charges thereon after 60 days’ notice is given, the person having possession thereof, the agent or attorney of the person shall deliver to a justice of the peace of the county where the property was received an affidavit setting forth a description of the property remaining unclaimed, the time of its reception, the publication of the notice, and whether the owner of the property is known or unknown.
 
 ## Provenance & change history
 

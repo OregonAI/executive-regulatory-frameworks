@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,21 +53,41 @@ ORS 25.287 — Proceedings to modify orders to comply with formula; when proceed
 
 ## Full text
 
-25.287 Proceedings to modify orders to comply with formula; when proceeding may be initiated; issues considered. (1)(a) The entity providing child support services under ORS 25.080 may initiate proceedings to modify a support obligation to ensure that the support obligation is in accordance with the formula established under ORS 25.275. (b) Proceedings under this subsection may occur only after three years have elapsed, or such shorter cycle as determined by rule of the Department of Justice, from the latest of the following: (A) The date the original support obligation took effect; (B) The date any previous modification of the support obligation took effect; or (C) The date of any previous review and determination under this subsection that resulted in no modification of the support obligation. (c) For purposes of paragraph (b) of this subsection, a support obligation or modification takes effect on the first date on which the obligor is to pay the established or modified support amount. (d) The only issues at proceedings under this subsection are whether three years have elapsed, or such shorter cycle as determined by rule of the department, and whether the support obligation is in substantial compliance with the formula established under ORS 25.275. (e) Upon review, if the administrator determines that a support obligation does not qualify for modification under this section, a party may appeal the administrator’s decision under ORS 183.484. (f) If the court, the administrator or an administrative law judge finds that more than three years have elapsed, or such shorter cycle as determined by rule of the department, the court, the administrator or the administrative law judge shall modify the support order to bring the support obligation into substantial compliance with the formula established under ORS 25.275, regardless of whether there has been a substantial change in circumstances since the support obligation was last established, modified or reviewed. Proceedings by the administrator or administrative law judge under this subsection shall be conducted according to the provisions of ORS 25.513 and 25.527. (g)(A) The provisions of this subsection apply to any support obligation established by a support order under this chapter or ORS chapter 107, 108, 109 or 110 or ORS 419B.400. (B) Notwithstanding subparagraph (A) of this paragraph, if a support order is suspended under ORS 25.245 or 25.247, the provisions of this subsection apply to the support obligation upon reinstatement of the support order.
+25.287 Proceedings to modify orders to comply with formula; when proceeding may be initiated; issues considered. (1)(a) The entity providing child support services under ORS 25.080 may initiate proceedings to modify a support obligation to ensure that the support obligation is in accordance with the formula established under ORS 25.275.
 
-(2) The entity providing child support services shall state in the document initiating the proceeding, to the extent known: (a) Whether there is pending in this state or any other jurisdiction any type of support proceeding involving the child, including a proceeding brought under ORS 25.501 to 25.556, 107.085, 107.135, 107.431, 108.110, 109.100, 109.103, 109.158, 125.025 or 419B.400 or ORS chapter 110; and (b) Whether there exists in this state or any other jurisdiction a support order, as defined in ORS 110.503, involving the child, other than the support obligation the entity seeks to modify.
+(b) Proceedings under this subsection may occur only after three years have elapsed, or such shorter cycle as determined by rule of the Department of Justice, from the latest of the following:
 
-(3) The entity providing child support services shall include with the document initiating the proceeding a certificate regarding any pending support proceeding and any existing support order other than the support obligation the entity seeks to modify. The entity providing child support services shall use a certificate that is in a form prescribed by the administrator and must include information required by the administrator and subsection
+(A) The date the original support obligation took effect;
 
-(2) of this section.
+(B) The date any previous modification of the support obligation took effect; or
 
-(4) The administrator, court or administrative law judge may use the provisions of subsection
+(C) The date of any previous review and determination under this subsection that resulted in no modification of the support obligation.
 
-(1) of this section when a support order was entered in another state and registered in Oregon, the provisions of ORS chapter 110 apply and more than three years have elapsed, or such shorter cycle as determined by rule of the department.
+(c) For purposes of paragraph (b) of this subsection, a support obligation or modification takes effect on the first date on which the obligor is to pay the established or modified support amount.
+
+(d) The only issues at proceedings under this subsection are whether three years have elapsed, or such shorter cycle as determined by rule of the department, and whether the support obligation is in substantial compliance with the formula established under ORS 25.275.
+
+(e) Upon review, if the administrator determines that a support obligation does not qualify for modification under this section, a party may appeal the administrator’s decision under ORS 183.484.
+
+(f) If the court, the administrator or an administrative law judge finds that more than three years have elapsed, or such shorter cycle as determined by rule of the department, the court, the administrator or the administrative law judge shall modify the support order to bring the support obligation into substantial compliance with the formula established under ORS 25.275, regardless of whether there has been a substantial change in circumstances since the support obligation was last established, modified or reviewed. Proceedings by the administrator or administrative law judge under this subsection shall be conducted according to the provisions of ORS 25.513 and 25.527.
+
+(g)(A) The provisions of this subsection apply to any support obligation established by a support order under this chapter or ORS chapter 107, 108, 109 or 110 or ORS 419B.400.
+
+(B) Notwithstanding subparagraph (A) of this paragraph, if a support order is suspended under ORS 25.245 or 25.247, the provisions of this subsection apply to the support obligation upon reinstatement of the support order.
+
+(2) The entity providing child support services shall state in the document initiating the proceeding, to the extent known:
+
+(a) Whether there is pending in this state or any other jurisdiction any type of support proceeding involving the child, including a proceeding brought under ORS 25.501 to 25.556, 107.085, 107.135, 107.431, 108.110, 109.100, 109.103, 109.158, 125.025 or 419B.400 or ORS chapter 110; and
+
+(b) Whether there exists in this state or any other jurisdiction a support order, as defined in ORS 110.503, involving the child, other than the support obligation the entity seeks to modify.
+
+(3) The entity providing child support services shall include with the document initiating the proceeding a certificate regarding any pending support proceeding and any existing support order other than the support obligation the entity seeks to modify. The entity providing child support services shall use a certificate that is in a form prescribed by the administrator and must include information required by the administrator and subsection (2) of this section.
+
+(4) The administrator, court or administrative law judge may use the provisions of subsection (1) of this section when a support order was entered in another state and registered in Oregon, the provisions of ORS chapter 110 apply and more than three years have elapsed, or such shorter cycle as determined by rule of the department.
 
 (5) Notwithstanding the provisions of this section, proceedings may be initiated at any time to modify a support obligation based upon a substantial change of circumstances under any other provision of law.
 
-(6) The obligee is a party to any action to modify a support obligation under this section. [1991 c.519 §3; 1993 c.33 §369; 1993 c.596 §7 (enacted in lieu of 25.285 in 1993); 1995 c.608 §31; 1999 c.80 §64; 1999 c.735 §1; 2001 c.455 §§7,8; 2003 c.75 §24; 2003 c.116 §§1,2; 2003 c.576 §§183,184; 2005 c.560 §4; 2007 c.71 §9; 2007 c.878 §4; 2015 c.298 §86; 2019 c.13 §15; 2019 c.291 §9; 2021 c.500 §3; 2021 c.597 §51; 2025 c.99 §23] 
+(6) The obligee is a party to any action to modify a support obligation under this section. [1991 c.519 §3; 1993 c.33 §369; 1993 c.596 §7 (enacted in lieu of 25.285 in 1993); 1995 c.608 §31; 1999 c.80 §64; 1999 c.735 §1; 2001 c.455 §§7,8; 2003 c.75 §24; 2003 c.116 §§1,2; 2003 c.576 §§183,184; 2005 c.560 §4; 2007 c.71 §9; 2007 c.878 §4; 2015 c.298 §86; 2019 c.13 §15; 2019 c.291 §9; 2021 c.500 §3; 2021 c.597 §51; 2025 c.99 §23]
 
 ## Provenance & change history
 

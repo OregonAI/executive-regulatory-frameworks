@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,25 @@ ORS 60.447 — Articles of amendment. Chapter 60 (Private Corporations), 2025 Ed
 
 ## Full text
 
-60.447 Articles of amendment.
+60.447 Articles of amendment. (1) A corporation amending its articles of incorporation shall deliver articles of amendment to the office for filing.
 
-(1) A corporation amending its articles of incorporation shall deliver articles of amendment to the office for filing.
+(2) Articles of amendment shall contain:
 
-(2) Articles of amendment shall contain: (a) The name of the corporation; (b) The text of each amendment adopted; (c) If an amendment provides for an exchange, reclassification or cancellation of issued shares, provisions for implementing the amendment if not contained in the amendment itself; (d) The date of each amendment’s adoption; (e) If an amendment was adopted by the incorporators or board of directors without shareholder action, a statement to that effect and a statement that shareholder action was not required; and (f) If an amendment was approved by the shareholders: (A) The designation, number of outstanding shares, number of votes entitled to be cast by each voting group entitled to vote separately on the amendment; and (B) The total number of votes cast for and against the amendment by each voting group entitled to vote separately on the amendment. [1987 c.52 §108] 
+(a) The name of the corporation;
+
+(b) The text of each amendment adopted;
+
+(c) If an amendment provides for an exchange, reclassification or cancellation of issued shares, provisions for implementing the amendment if not contained in the amendment itself;
+
+(d) The date of each amendment’s adoption;
+
+(e) If an amendment was adopted by the incorporators or board of directors without shareholder action, a statement to that effect and a statement that shareholder action was not required; and
+
+(f) If an amendment was approved by the shareholders:
+
+(A) The designation, number of outstanding shares, number of votes entitled to be cast by each voting group entitled to vote separately on the amendment; and
+
+(B) The total number of votes cast for and against the amendment by each voting group entitled to vote separately on the amendment. [1987 c.52 §108]
 
 ## Provenance & change history
 

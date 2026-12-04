@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 468A.375 — Notice to state agencies concerning certifications. Chapter 468
 
 ## Full text
 
-468A.375 Notice to state agencies concerning certifications. The Department of Environmental Quality shall notify the Department of Transportation and the Oregon State Police whenever certificates of approval for motor vehicle pollution control systems are approved, revoked, suspended or restricted by the Environmental Quality Commission. [Formerly 449.963 and then 468.380] 
+468A.375 Notice to state agencies concerning certifications. The Department of Environmental Quality shall notify the Department of Transportation and the Oregon State Police whenever certificates of approval for motor vehicle pollution control systems are approved, revoked, suspended or restricted by the Environmental Quality Commission. [Formerly 449.963 and then 468.380]
 
 ## Provenance & change history
 

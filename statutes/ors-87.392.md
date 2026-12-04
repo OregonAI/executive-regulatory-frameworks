@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,21 @@ ORS 87.392 — Priorities of liens. Chapter 87 (Statutory Liens), 2025 Edition.
 
 ## Full text
 
-87.392 Priorities of liens.
-
-(1) Except for any property tax liens, the lien created by ORS 87.352 is prior and superior to all other liens, mortgages and encumbrances against the land upon which the lien is imposed without regard to whether the other liens, mortgages, or encumbrances attached to the land before or after the lien created by ORS 87.352 attached.
+87.392 Priorities of liens. (1) Except for any property tax liens, the lien created by ORS 87.352 is prior and superior to all other liens, mortgages and encumbrances against the land upon which the lien is imposed without regard to whether the other liens, mortgages, or encumbrances attached to the land before or after the lien created by ORS 87.352 attached.
 
 (2) Except for tax liens, assessment liens, construction liens and liens created by ORS 87.352 and 87.356, the lien created by ORS 87.362 is prior and superior to all other liens, mortgages and encumbrances against the land upon which the lien is imposed without regard to whether the other liens, mortgages or encumbrances attached to the land before or after the lien created by ORS 87.362 attached.
 
 (3) Except that the lien created by ORS 87.356 is prior to the lien created by ORS 87.362 without regard to the date on which the lien created by ORS 87.362 attached to the land, the liens created by ORS 87.356 and 87.358 are prior and superior to all other liens, mortgages and encumbrances of a subsequent date against the land upon which the liens are imposed. Property tax liens, whenever created, are prior and superior to the liens created by ORS 87.356 and 87.358.
 
-(4) Notwithstanding subsection
+(4) Notwithstanding subsection (2) of this section, a lien created by ORS 87.362 does not have priority over a mortgage on the land recorded at the date of the first delivery of electricity for which a lien may be claimed unless the electric cooperative or electric utility delivers a notice in writing of its possible lien claim to the mortgagee within 30 days of the date of first delivery of the electricity.
 
-(2) of this section, a lien created by ORS 87.362 does not have priority over a mortgage on the land recorded at the date of the first delivery of electricity for which a lien may be claimed unless the electric cooperative or electric utility delivers a notice in writing of its possible lien claim to the mortgagee within 30 days of the date of first delivery of the electricity.
+(5) The notice required by subsection (4) of this section shall state in substance:
 
-(5) The notice required by subsection
+(a) That the electric cooperative or electric utility is starting to deliver electricity;
 
-(4) of this section shall state in substance: (a) That the electric cooperative or electric utility is starting to deliver electricity; (b) The name of the person ordering the electricity; and (c) That a lien on the land may be claimed for the cost of the electricity. [1975 c.648 §51] 
+(b) The name of the person ordering the electricity; and
+
+(c) That a lien on the land may be claimed for the cost of the electricity. [1975 c.648 §51]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 475C.818 — Authority to require fingerprints of applicants and other indiv
 
 (4) Any individual who holds a financial interest of 10 percent or more in the person applying for the license; and
 
-(5) Any individual who is a partner, member, director or officer of a legal entity with a financial interest in the person applying for the license. [Formerly 475B.843] 
+(5) Any individual who is a partner, member, director or officer of a legal entity with a financial interest in the person applying for the license. [Formerly 475B.843]
 
 ## Provenance & change history
 

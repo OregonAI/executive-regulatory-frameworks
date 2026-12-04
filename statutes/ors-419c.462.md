@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419C.462 — Community service. Chapter 419C (Chapter 419C), 2025 Edition.
 
 ## Full text
 
-419C.462 Community service. The court may order an adjudicated youth to perform appropriate community service for a number of hours not to exceed that which could be required under ORS 137.129 if the adjudicated youth were an adult. [1993 c.33 §234; 2003 c.396 §115; 2021 c.489 §77] 
+419C.462 Community service. The court may order an adjudicated youth to perform appropriate community service for a number of hours not to exceed that which could be required under ORS 137.129 if the adjudicated youth were an adult. [1993 c.33 §234; 2003 c.396 §115; 2021 c.489 §77]
 
 ## Provenance & change history
 

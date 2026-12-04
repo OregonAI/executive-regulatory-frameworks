@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 419B.205 — Appointment of counsel for parent or legal guardian. Chapter 41
 
 ## Full text
 
-419B.205 Appointment of counsel for parent or legal guardian.
+419B.205 Appointment of counsel for parent or legal guardian. (1) Counsel shall be appointed for the parent or legal guardian whenever the nature of the proceedings and due process so require, and when the parent or legal guardian has been determined by the court to be eligible to receive appointed counsel under the standard in ORS 135.050 or the policies, procedures, standards and guidelines adopted under ORS 151.216. In deciding whether to appoint counsel under this section, the court shall consider the following factors:
 
-(1) Counsel shall be appointed for the parent or legal guardian whenever the nature of the proceedings and due process so require, and when the parent or legal guardian has been determined by the court to be eligible to receive appointed counsel under the standard in ORS 135.050 or the policies, procedures, standards and guidelines adopted under ORS 151.216. In deciding whether to appoint counsel under this section, the court shall consider the following factors: (a) The duration and degree of invasiveness of the interference with the parent-child relationship that possibly could result from the proceeding; (b) The complexity of the issues and evidence; (c) The nature of allegations and evidence contested by the parent or legal guardian; and (d) The effect the facts found or the disposition in the proceeding may have on later proceedings or events, including but not limited to termination of parental rights or criminal proceedings.
+(a) The duration and degree of invasiveness of the interference with the parent-child relationship that possibly could result from the proceeding;
 
-(2) The court may not substitute one appointed counsel for another except pursuant to the policies, procedures, standards and guidelines adopted under ORS 151.216. [1993 c.33 §75; 2001 c.962 §46; 2003 c.449 §§11,47] 
+(b) The complexity of the issues and evidence;
+
+(c) The nature of allegations and evidence contested by the parent or legal guardian; and
+
+(d) The effect the facts found or the disposition in the proceeding may have on later proceedings or events, including but not limited to termination of parental rights or criminal proceedings.
+
+(2) The court may not substitute one appointed counsel for another except pursuant to the policies, procedures, standards and guidelines adopted under ORS 151.216. [1993 c.33 §75; 2001 c.962 §46; 2003 c.449 §§11,47]
 
 ## Provenance & change history
 

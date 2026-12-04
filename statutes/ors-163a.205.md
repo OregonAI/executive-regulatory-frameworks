@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 163A.205 — Provision of records by Oregon Health Authority. Chapter 163A (
 
 ## Full text
 
-163A.205 Provision of records by Oregon Health Authority.
+163A.205 Provision of records by Oregon Health Authority. (1) Notwithstanding ORS 179.505, the Oregon Health Authority shall provide to the Psychiatric Security Review Board any records that would assist the board in:
 
-(1) Notwithstanding ORS 179.505, the Oregon Health Authority shall provide to the Psychiatric Security Review Board any records that would assist the board in: (a) Performing an initial classification of a person into one of the three levels described in ORS 163A.100, as required by ORS 163A.105; (b) Deciding whether to reclassify a person as a level one or a level two sex offender or relieve the person from the obligation to report as a sex offender, as described in ORS 163A.125; or (c) Conducting a risk assessment of a person who is an existing registrant to classify the person into one of the three levels described in ORS 163A.100, as required by section 7, chapter 708, Oregon Laws 2013.
+(a) Performing an initial classification of a person into one of the three levels described in ORS 163A.100, as required by ORS 163A.105;
 
-(2) The board may not release any records obtained pursuant to this section to any other agency or person unless authorized by law to do so. [2015 c.820 §20] Note: See note under 163A.200. 
+(b) Deciding whether to reclassify a person as a level one or a level two sex offender or relieve the person from the obligation to report as a sex offender, as described in ORS 163A.125; or
+
+(c) Conducting a risk assessment of a person who is an existing registrant to classify the person into one of the three levels described in ORS 163A.100, as required by section 7, chapter 708, Oregon Laws 2013.
+
+(2) The board may not release any records obtained pursuant to this section to any other agency or person unless authorized by law to do so. [2015 c.820 §20]
+
+Note: See note under 163A.200.
 
 ## Provenance & change history
 

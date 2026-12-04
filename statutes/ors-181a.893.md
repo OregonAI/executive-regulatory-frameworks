@@ -23,7 +23,7 @@ enacted: 2016
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,15 +52,19 @@ ORS 181A.893 — Restrictions on entities employing private security providers; 
 
 ## Full text
 
-181A.893 Restrictions on entities employing private security providers; rules.
+181A.893 Restrictions on entities employing private security providers; rules. (1) It is unlawful:
 
-(1) It is unlawful: (a) For an entity that employs private security providers to use a name that implies that the entity is, or is affiliated with, an existing law enforcement unit or public safety agency as defined in ORS 181A.355, the organized militia as described in ORS 396.105, the Armed Forces of the United States, a federal law enforcement agency or a federal intelligence agency. (b) For a private security provider or an entity that employs private security providers to possess or use in the scope of employment equipment, vehicles, uniforms or titles that imply that the provider or entity is affiliated with a public or private safety agency as defined in ORS 181A.355.
+(a) For an entity that employs private security providers to use a name that implies that the entity is, or is affiliated with, an existing law enforcement unit or public safety agency as defined in ORS 181A.355, the organized militia as described in ORS 396.105, the Armed Forces of the United States, a federal law enforcement agency or a federal intelligence agency.
 
-(2) The Board on Public Safety Standards and Training, in consultation with the Department of Public Safety Standards and Training, shall adopt rules related to the requirements of subsection
+(b) For a private security provider or an entity that employs private security providers to possess or use in the scope of employment equipment, vehicles, uniforms or titles that imply that the provider or entity is affiliated with a public or private safety agency as defined in ORS 181A.355.
 
-(1) of this section.
+(2) The Board on Public Safety Standards and Training, in consultation with the Department of Public Safety Standards and Training, shall adopt rules related to the requirements of subsection (1) of this section.
 
-(3) This section does not apply to special campus security providers commissioned under ORS 352.118 or private security providers on campuses of institutions of higher education regulated under ORS 181A.972. [2016 c.50 §1; 2021 c.320 §2] Note: Section 2, chapter 50, Oregon Laws 2016, provides: Sec. 2. Section 1 of this 2016 Act [181A.893] does not apply to an entity that operates under a name described in section 1 of this 2016 Act on or after the operative date specified in section 3 of this 2016 Act [July 1, 2016] for as long as the entity is owned by the person that owned it on the operative date specified in section 3 of this 2016 Act. [2016 c.50 §2] 
+(3) This section does not apply to special campus security providers commissioned under ORS 352.118 or private security providers on campuses of institutions of higher education regulated under ORS 181A.972. [2016 c.50 §1; 2021 c.320 §2]
+
+Note: Section 2, chapter 50, Oregon Laws 2016, provides:
+
+Sec. 2. Section 1 of this 2016 Act [181A.893] does not apply to an entity that operates under a name described in section 1 of this 2016 Act on or after the operative date specified in section 3 of this 2016 Act [July 1, 2016] for as long as the entity is owned by the person that owned it on the operative date specified in section 3 of this 2016 Act. [2016 c.50 §2]
 
 ## Provenance & change history
 

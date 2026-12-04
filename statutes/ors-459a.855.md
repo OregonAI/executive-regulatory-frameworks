@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,13 @@ ORS 459A.855 — Product Stewardship Fund; sources; uses. Chapter 459A (Chapter 
 
 ## Full text
 
-459A.855 Product Stewardship Fund; sources; uses. The Product Stewardship Fund is established, separate and distinct from the General Fund. Fees collected by the Department of Environmental Quality under ORS 459A.852 shall be deposited in the State Treasury to the credit of the Product Stewardship Fund. Interest earned by the Product Stewardship Fund shall be credited to the fund. Moneys in the fund are continuously appropriated to the Department of Environmental Quality and may be used only to pay the costs of implementing the provisions of ORS 459A.820 to 459A.855. [2009 c.777 §10] Note: See note under 459A.820. PRODUCER RESPONSIBILITY FOR PACKAGING, PAPER AND FOOD SERVICEWEAR (General Provisions) 
+459A.855 Product Stewardship Fund; sources; uses. The Product Stewardship Fund is established, separate and distinct from the General Fund. Fees collected by the Department of Environmental Quality under ORS 459A.852 shall be deposited in the State Treasury to the credit of the Product Stewardship Fund. Interest earned by the Product Stewardship Fund shall be credited to the fund. Moneys in the fund are continuously appropriated to the Department of Environmental Quality and may be used only to pay the costs of implementing the provisions of ORS 459A.820 to 459A.855. [2009 c.777 §10]
+
+Note: See note under 459A.820.
+
+PRODUCER RESPONSIBILITY FOR PACKAGING, PAPER AND FOOD SERVICEWEAR
+
+(General Provisions)
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 93.730 — Recordation of judgment in other counties. Chapter 93 (Conveyanci
 
 ## Full text
 
-93.730 Recordation of judgment in other counties. A certified copy of any judgment or order of confirmation affecting lands in this state made in any action may be recorded in the records of deeds in any county in which the land affected is wholly or partly situated by any party interested in the land or in the action. After the transcript is so recorded, the judgment is notice to all persons of the action and of the judgment or order, as completely as if the entire proceedings were had originally in the county in which the transcript is recorded. The record of the transcript is prima facie evidence of title as therein determined. [Amended by 2003 c.576 §354] 
+93.730 Recordation of judgment in other counties. A certified copy of any judgment or order of confirmation affecting lands in this state made in any action may be recorded in the records of deeds in any county in which the land affected is wholly or partly situated by any party interested in the land or in the action. After the transcript is so recorded, the judgment is notice to all persons of the action and of the judgment or order, as completely as if the entire proceedings were had originally in the county in which the transcript is recorded. The record of the transcript is prima facie evidence of title as therein determined. [Amended by 2003 c.576 §354]
 
 ## Provenance & change history
 

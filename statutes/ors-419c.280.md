@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,9 @@ ORS 419C.280 — Consolidation. Chapter 419C (Chapter 419C), 2025 Edition.
 
 (1) Cases involving violations of motor vehicle laws or ordinances where none of the cases involves death or serious injury to persons.
 
-(2) Cases arising in whole or in part out of a single transaction or series of related transactions. [1993 c.33 §201] PARTIES 
+(2) Cases arising in whole or in part out of a single transaction or series of related transactions. [1993 c.33 §201]
+
+PARTIES
 
 ## Provenance & change history
 

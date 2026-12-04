@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,11 @@ ORS 286A.010 — Information required by State Treasurer. Chapter 286A (Chapter 
 
 (1) The information that the State Treasurer considers necessary to determine whether to issue the requested bonds, including assumptions underlying cash flow projections associated with the repayment of the bonds; and
 
-(2) After the requested bonds are issued, the information that the State Treasurer considers necessary to: (a) Administer the bonds; and (b) Comply with federal and state securities law and bond covenants. [2007 c.783 §4] 
+(2) After the requested bonds are issued, the information that the State Treasurer considers necessary to:
+
+(a) Administer the bonds; and
+
+(b) Comply with federal and state securities law and bond covenants. [2007 c.783 §4]
 
 ## Provenance & change history
 

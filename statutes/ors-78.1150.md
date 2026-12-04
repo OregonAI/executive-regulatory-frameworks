@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 78.1150 — Securities intermediary and others not liable to adverse claiman
 
 (2) Acted in collusion with the wrongdoer in violating the rights of the adverse claimant; or
 
-(3) In the case of a security certificate that has been stolen, acted with notice of the adverse claim. [1995 c.328 §15] 
+(3) In the case of a security certificate that has been stolen, acted with notice of the adverse claim. [1995 c.328 §15]
 
 ## Provenance & change history
 

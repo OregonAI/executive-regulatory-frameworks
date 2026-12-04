@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 286A.860 — Budgeting for Article XI-G bonds. Chapter 286A (Chapter 286A), 
 
 (3) Amounts billed during the biennium by the Oregon Department of Administrative Services, or the commission, under ORS 286A.863 (2); and
 
-(4) Any bond-related costs associated with any Article XI-G bonds. [2015 c.828 §12] 
+(4) Any bond-related costs associated with any Article XI-G bonds. [2015 c.828 §12]
 
 ## Provenance & change history
 

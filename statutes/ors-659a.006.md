@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,17 +49,27 @@ ORS 659A.006 — Declaration of policy against unlawful discrimination; opportun
 
 ## Full text
 
-659A.006 Declaration of policy against unlawful discrimination; opportunity to obtain employment without unlawful discrimination recognized as a civil right; exception of religious group.
-
-(1) It is declared to be the public policy of Oregon that practices of unlawful discrimination against any of its inhabitants because of race, color, religion, sex, sexual orientation, gender identity, national origin, marital status, age, disability or familial status are a matter of state concern and that this discrimination not only threatens the rights and privileges of its inhabitants but menaces the institutions and foundation of a free democratic state.
+659A.006 Declaration of policy against unlawful discrimination; opportunity to obtain employment without unlawful discrimination recognized as a civil right; exception of religious group. (1) It is declared to be the public policy of Oregon that practices of unlawful discrimination against any of its inhabitants because of race, color, religion, sex, sexual orientation, gender identity, national origin, marital status, age, disability or familial status are a matter of state concern and that this discrimination not only threatens the rights and privileges of its inhabitants but menaces the institutions and foundation of a free democratic state.
 
 (2) The opportunity to obtain employment or housing or to use and enjoy places of public accommodation without unlawful discrimination because of race, color, religion, sex, sexual orientation, gender identity, national origin, marital status, age or disability hereby is recognized as and declared to be a civil right.
 
 (3) It is not an unlawful practice for a bona fide church or other religious institution to take any action with respect to housing or the use of facilities based on a bona fide religious belief about sexual orientation or gender identity as long as the housing or the use of facilities is closely connected with or related to the primary purposes of the church or institution and is not connected with a commercial or business activity that has no necessary relationship to the church or institution.
 
-(4) It is not an unlawful employment practice for a bona fide church or other religious institution, including but not limited to a school, hospital or church camp, to prefer an employee, or an applicant for employment, of one religious sect or persuasion over another if: (a) The religious sect or persuasion to which the employee or applicant belongs is the same as that of the church or institution; (b) In the opinion of the church or institution, the preference will best serve the purposes of the church or institution; and (c) The employment involved is closely connected with or related to the primary purposes of the church or institution and is not connected with a commercial or business activity that has no necessary relationship to the church or institution.
+(4) It is not an unlawful employment practice for a bona fide church or other religious institution, including but not limited to a school, hospital or church camp, to prefer an employee, or an applicant for employment, of one religious sect or persuasion over another if:
 
-(5) It is not an unlawful employment practice for a bona fide church or other religious institution to take any employment action based on a bona fide religious belief about sexual orientation or gender identity: (a) In employment positions directly related to the operation of a church or other place of worship, such as clergy, religious instructors and support staff; (b) In employment positions in a nonprofit religious school, nonprofit religious camp, nonprofit religious day care center, nonprofit religious thrift store, nonprofit religious bookstore, nonprofit religious radio station or nonprofit religious shelter; or (c) In other employment positions that involve religious activities, as long as the employment involved is closely connected with or related to the primary purposes of the church or institution and is not connected with a commercial or business activity that has no necessary relationship to the church or institution. [Formerly 659.020; 2007 c.100 §3; 2007 c.903 §2; 2021 c.367 §34] 
+(a) The religious sect or persuasion to which the employee or applicant belongs is the same as that of the church or institution;
+
+(b) In the opinion of the church or institution, the preference will best serve the purposes of the church or institution; and
+
+(c) The employment involved is closely connected with or related to the primary purposes of the church or institution and is not connected with a commercial or business activity that has no necessary relationship to the church or institution.
+
+(5) It is not an unlawful employment practice for a bona fide church or other religious institution to take any employment action based on a bona fide religious belief about sexual orientation or gender identity:
+
+(a) In employment positions directly related to the operation of a church or other place of worship, such as clergy, religious instructors and support staff;
+
+(b) In employment positions in a nonprofit religious school, nonprofit religious camp, nonprofit religious day care center, nonprofit religious thrift store, nonprofit religious bookstore, nonprofit religious radio station or nonprofit religious shelter; or
+
+(c) In other employment positions that involve religious activities, as long as the employment involved is closely connected with or related to the primary purposes of the church or institution and is not connected with a commercial or business activity that has no necessary relationship to the church or institution. [Formerly 659.020; 2007 c.100 §3; 2007 c.903 §2; 2021 c.367 §34]
 
 ## Provenance & change history
 

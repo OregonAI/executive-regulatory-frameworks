@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 459A.965 — Prohibition on promoting acceptance of certain materials for co
 
 ## Full text
 
-459A.965 Prohibition on promoting acceptance of certain materials for composting; pilot programs.
-
-(1) A person that operates or controls a collection program for yard debris or food waste or that operates or controls a compost facility may not promote for acceptance any material that cannot or will not be effectively composted.
+459A.965 Prohibition on promoting acceptance of certain materials for composting; pilot programs. (1) A person that operates or controls a collection program for yard debris or food waste or that operates or controls a compost facility may not promote for acceptance any material that cannot or will not be effectively composted.
 
 (2) The Department of Environmental Quality, or entities approved by the department, may conduct research or pilot projects to examine the collection and compostability of materials and to identify materials that can and cannot be effectively composted. A pilot or research project may not exceed two years in duration.
 
-(3) Nothing in this section prevents a compositing facility from accepting materials that are not readily compostable and are incidentally collected as part of a collection program. [2021 c.681 §41] 
+(3) Nothing in this section prevents a compositing facility from accepting materials that are not readily compostable and are incidentally collected as part of a collection program. [2021 c.681 §41]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 74.2110 — Bank as holder in due course. Chapter 74 (Bank Deposits and Coll
 
 ## Full text
 
-74.2110 Bank as holder in due course. For purposes of determining its status as a holder in due course, a bank has given value to the extent it has a security interest in an item, if the bank otherwise complies with the requirements of ORS 73.0302 on what constitutes a holder in due course. [1961 c.726 §74.2110; 1993 c.545 §94] 
+74.2110 Bank as holder in due course. For purposes of determining its status as a holder in due course, a bank has given value to the extent it has a security interest in an item, if the bank otherwise complies with the requirements of ORS 73.0302 on what constitutes a holder in due course. [1961 c.726 §74.2110; 1993 c.545 §94]
 
 ## Provenance & change history
 

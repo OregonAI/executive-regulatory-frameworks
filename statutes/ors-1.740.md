@@ -23,7 +23,7 @@ enacted: 1977
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 1.740 — Employment of staff; public hearings. Chapter 1 (Courts and Judici
 
 (1) May employ or contract with any person or persons, as the council considers necessary, to assist the council; and
 
-(2) Shall endeavor to hold at least one public hearing in each of the congressional districts of the state during the period between odd-numbered year regular sessions of the Legislative Assembly. [1977 c.890 §4; 1993 c.772 §3; 2011 c.545 §69] 
+(2) Shall endeavor to hold at least one public hearing in each of the congressional districts of the state during the period between odd-numbered year regular sessions of the Legislative Assembly. [1977 c.890 §4; 1993 c.772 §3; 2011 c.545 §69]
 
 ## Provenance & change history
 

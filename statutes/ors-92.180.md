@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 92.180 — Authority to review replats. Chapter 92 (Subdivisions and Partiti
 
 ## Full text
 
-92.180 Authority to review replats.
+92.180 Authority to review replats. (1) Each agency or body authorized to approve subdivision or partition plats under ORS 92.040 shall have the same review and approval authority over any proposed replat of a recorded plat.
 
-(1) Each agency or body authorized to approve subdivision or partition plats under ORS 92.040 shall have the same review and approval authority over any proposed replat of a recorded plat.
-
-(2) Nothing in this section regarding replatting shall be construed to allow subdividing or partitioning of land without complying with all the applicable provisions of this chapter. [1985 c.369 §2; 1991 c.763 §18] 
+(2) Nothing in this section regarding replatting shall be construed to allow subdividing or partitioning of land without complying with all the applicable provisions of this chapter. [1985 c.369 §2; 1991 c.763 §18]
 
 ## Provenance & change history
 

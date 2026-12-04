@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 73.0117 — Other agreements affecting instrument. Chapter 73 (Negotiable In
 
 ## Full text
 
-73.0117 Other agreements affecting instrument. Subject to applicable law regarding exclusion of proof of contemporaneous or previous agreements, the obligation of a party to an instrument to pay the instrument may be modified, supplemented or nullified by a separate agreement of the obligor and a person entitled to enforce the instrument, if the instrument is issued or the obligation is incurred in reliance on the agreement or as part of the same transaction giving rise to the agreement. To the extent an obligation is modified, supplemented or nullified by an agreement under this section, the agreement is a defense to the obligation. [1993 c.545 §20] 
+73.0117 Other agreements affecting instrument. Subject to applicable law regarding exclusion of proof of contemporaneous or previous agreements, the obligation of a party to an instrument to pay the instrument may be modified, supplemented or nullified by a separate agreement of the obligor and a person entitled to enforce the instrument, if the instrument is issued or the obligation is incurred in reliance on the agreement or as part of the same transaction giving rise to the agreement. To the extent an obligation is modified, supplemented or nullified by an agreement under this section, the agreement is a defense to the obligation. [1993 c.545 §20]
 
 ## Provenance & change history
 

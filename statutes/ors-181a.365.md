@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,9 +52,7 @@ ORS 181A.365 — Organization of board; meetings; policy of state. Chapter 181A 
 
 ## Full text
 
-181A.365 Organization of board; meetings; policy of state.
-
-(1) The Board on Public Safety Standards and Training shall select one of its members as chairperson and another as vice chairperson. The vice chairperson shall act as chairperson when the chairperson is absent or unable to act.
+181A.365 Organization of board; meetings; policy of state. (1) The Board on Public Safety Standards and Training shall select one of its members as chairperson and another as vice chairperson. The vice chairperson shall act as chairperson when the chairperson is absent or unable to act.
 
 (2) The board may appoint from among its members such subcommittees as it deems necessary or useful.
 
@@ -62,11 +60,31 @@ ORS 181A.365 — Organization of board; meetings; policy of state. Chapter 181A 
 
 (4) The board shall meet at least once every three months at a place and time determined by the board. The board shall also meet at such other times and places as the chairperson shall specify.
 
-(5) It shall be the policy of the state that: (a) The board and Department of Public Safety Standards and Training exist to develop talented individuals into public safety providers who are: (A) Culturally competent; (B) Ethically, physically and emotionally fit; and (C) Well trained, highly skilled and responsive to the needs of their communities. (b) The board and department shall promote the safety, efficiency, effectiveness, self-sufficiency and competence of public safety agencies and professionals. (c) The board and department shall support collaboration among public and private security, law enforcement, fire service, telecommunications and corrections organizations, the related organizations with whom they work and the interests of the communities they serve. (d) The board and department shall consult with and inform each other fully on matters of public safety standards, training and certification. (e) The board may adopt or approve all policies, standards and minimum requirements for public safety certifications and training. (f) The department may administer operations and procedures and shall implement or apply the policies and standards of the board. (g) The department is and remains a full department of the state.
+(5) It shall be the policy of the state that:
+
+(a) The board and Department of Public Safety Standards and Training exist to develop talented individuals into public safety providers who are:
+
+(A) Culturally competent;
+
+(B) Ethically, physically and emotionally fit; and
+
+(C) Well trained, highly skilled and responsive to the needs of their communities.
+
+(b) The board and department shall promote the safety, efficiency, effectiveness, self-sufficiency and competence of public safety agencies and professionals.
+
+(c) The board and department shall support collaboration among public and private security, law enforcement, fire service, telecommunications and corrections organizations, the related organizations with whom they work and the interests of the communities they serve.
+
+(d) The board and department shall consult with and inform each other fully on matters of public safety standards, training and certification.
+
+(e) The board may adopt or approve all policies, standards and minimum requirements for public safety certifications and training.
+
+(f) The department may administer operations and procedures and shall implement or apply the policies and standards of the board.
+
+(g) The department is and remains a full department of the state.
 
 (6) The department, in consultation with the board, shall evaluate the training delivery systems used in other states, including self-sponsored training, electronic remote learning methods and regional training employing colleges and other organizations. The evaluation shall seek economical and effective methods that may be adapted and used in Oregon and shall be used in the development of the department’s budget and facilities planning.
 
-(7) A member of the board who serves by virtue of office may appoint a designee to represent the member at subcommittee and policy committee meetings. The designee may vote only at subcommittee and policy committee meetings. [Formerly 181.630] 
+(7) A member of the board who serves by virtue of office may appoint a designee to represent the member at subcommittee and policy committee meetings. The designee may vote only at subcommittee and policy committee meetings. [Formerly 181.630]
 
 ## Provenance & change history
 

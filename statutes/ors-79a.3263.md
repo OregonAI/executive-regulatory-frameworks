@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 79A.3263 — UCC 9-326A. Priority of security interest in controllable accou
 
 ## Full text
 
-79A.3263 UCC 9-326A. Priority of security interest in controllable account, controllable electronic record and controllable payment intangible. A security interest in a controllable account, controllable electronic record or controllable payment intangible held by a secured party having control of the account, electronic record or payment intangible has priority over a conflicting security interest held by a secured party that does not have control. [2025 c.33 §70] Note: 79A.3263 was added to and made a part of ORS chapter 79A by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+79A.3263 UCC 9-326A. Priority of security interest in controllable account, controllable electronic record and controllable payment intangible. A security interest in a controllable account, controllable electronic record or controllable payment intangible held by a secured party having control of the account, electronic record or payment intangible has priority over a conflicting security interest held by a secured party that does not have control. [2025 c.33 §70]
+
+Note: 79A.3263 was added to and made a part of ORS chapter 79A by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

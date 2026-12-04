@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -62,7 +62,7 @@ ORS 659A.060 — Definitions for ORS 659A.060 to 659A.069. Chapter 659A (Chapter
 
 (1) “Group health benefits” means that form of health benefits provided by the State of Oregon to cover groups of employees, with or without one or more members of their families or one or more dependents. The group health benefits which are continued under ORS 659A.060 to 659A.069 shall be the same as the worker and the worker’s dependents had immediately prior to the injury or illness, and includes, but is not limited to, medical care, dental care, vision care or prescription drug coverage, or any combination thereof, that the worker had elected prior to the injury or illness. If the plan elected prior to the injury or illness is no longer available, the worker shall have the same plan selection rights as do active employees.
 
-(2) “Worker” means any state employee who has filed a workers’ compensation claim pursuant to ORS chapter 656. [Formerly 659.450] 
+(2) “Worker” means any state employee who has filed a workers’ compensation claim pursuant to ORS chapter 656. [Formerly 659.450]
 
 ## Provenance & change history
 

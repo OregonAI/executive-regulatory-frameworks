@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 65.171 — Acquiring memberships. Chapter 65 (Nonprofit Corporations), 2025 
 
 ## Full text
 
-65.171 Acquiring memberships.
-
-(1) A public benefit corporation or religious corporation may not acquire for value any of the corporation’s memberships or any right arising from a membership, unless the member is a public benefit corporation or religious corporation.
+65.171 Acquiring memberships. (1) A public benefit corporation or religious corporation may not acquire for value any of the corporation’s memberships or any right arising from a membership, unless the member is a public benefit corporation or religious corporation.
 
 (2) A mutual benefit corporation may acquire the membership of a member who resigns or whose membership is terminated for the amount and pursuant to the conditions set forth in or authorized by the mutual benefit corporation’s articles of incorporation or bylaws.
 
-(3) An acquisition of memberships may not be made in violation of ORS 65.551 or 65.554. [1989 c.1010 §49; 2019 c.174 §35] (Derivative Suits) 
+(3) An acquisition of memberships may not be made in violation of ORS 65.551 or 65.554. [1989 c.1010 §49; 2019 c.174 §35]
+
+(Derivative Suits)
 
 ## Provenance & change history
 

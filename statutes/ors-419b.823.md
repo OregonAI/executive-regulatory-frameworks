@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 419B.823 — Service of summons generally. Chapter 419B (Chapter 419B), 2025
 
 (4) Service by mail; or
 
-(5) Alternative service as ordered by the court under ORS 419B.824 (5). [Formerly 419B.821] 
+(5) Alternative service as ordered by the court under ORS 419B.824 (5). [Formerly 419B.821]
 
 ## Provenance & change history
 

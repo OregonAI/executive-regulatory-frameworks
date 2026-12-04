@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 25.160 — Referral of support cases to department; duration of collection s
 
 ## Full text
 
-25.160 Referral of support cases to department; duration of collection services.
+25.160 Referral of support cases to department; duration of collection services. (1) For the purposes of ORS 25.020, 25.030, 25.070, 25.080, 25.085 and 25.130 to 25.160, a child support case shall be referred to the Department of Justice for provision of collection, accounting and disbursement services if an application as described in ORS 25.084 is made to the district attorney or to the Division of Child Support and the case qualifies for child support services under federal regulations and state law.
 
-(1) For the purposes of ORS 25.020, 25.030, 25.070, 25.080, 25.085 and 25.130 to 25.160, a child support case shall be referred to the Department of Justice for provision of collection, accounting and disbursement services if an application as described in ORS 25.084 is made to the district attorney or to the Division of Child Support and the case qualifies for child support services under federal regulations and state law.
-
-(2) The Department of Justice shall continue collection, accounting and disbursement services for a case referred to the department under subsection
-
-(1) of this section until notified by the district attorney or the Division of Child Support that enforcement action has been discontinued. [Formerly 23.825; 1997 c.704 §22; 1999 c.80 §82; 2009 c.352 §5; 2025 c.99 §14] 
+(2) The Department of Justice shall continue collection, accounting and disbursement services for a case referred to the department under subsection (1) of this section until notified by the district attorney or the Division of Child Support that enforcement action has been discontinued. [Formerly 23.825; 1997 c.704 §22; 1999 c.80 §82; 2009 c.352 §5; 2025 c.99 §14]
 
 ## Provenance & change history
 

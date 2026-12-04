@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 86.809 — Compensation of trustee. Chapter 86 (Mortgages; Trust Deeds), 202
 
 ## Full text
 
-86.809 Compensation of trustee. The charge of a trustee for the performance of powers and duties of foreclosure by advertisement and sale imposed under ORS 86.705 to 86.815 shall not exceed 50 percent of the compensation allowable to a personal representative under ORS 116.173
-
-(3) or a minimum charge of $100. Such compensation shall be based upon the amount due on the obligation, both principal and interest, at the time of the trustee’s sale. [Formerly 86.795; 2017 c.169 §43] 
+86.809 Compensation of trustee. The charge of a trustee for the performance of powers and duties of foreclosure by advertisement and sale imposed under ORS 86.705 to 86.815 shall not exceed 50 percent of the compensation allowable to a personal representative under ORS 116.173 (3) or a minimum charge of $100. Such compensation shall be based upon the amount due on the obligation, both principal and interest, at the time of the trustee’s sale. [Formerly 86.795; 2017 c.169 §43]
 
 ## Provenance & change history
 

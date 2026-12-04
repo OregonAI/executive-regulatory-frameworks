@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,29 @@ ORS 77.2020 — Form of warehouse receipt; effect of omission. Chapter 77 (Wareh
 
 ## Full text
 
-77.2020 Form of warehouse receipt; effect of omission.
+77.2020 Form of warehouse receipt; effect of omission. (1) A warehouse receipt need not be in any particular form.
 
-(1) A warehouse receipt need not be in any particular form.
+(2) Unless a warehouse receipt provides for each of the following, the warehouse is liable for damages caused to a person injured by its omission:
 
-(2) Unless a warehouse receipt provides for each of the following, the warehouse is liable for damages caused to a person injured by its omission: (a) A statement of the location of the warehouse facility where the goods are stored; (b) The date of issue of the receipt; (c) The unique identification code of the receipt; (d) A statement whether the goods received will be delivered to the bearer, to a named person, or to a named person or its order; (e) The rate of storage and handling charges, unless goods are stored under a field warehousing arrangement, in which case a statement of that fact is sufficient on a nonnegotiable receipt; (f) A description of the goods or the packages containing them; (g) The signature of the warehouse or its agent; (h) If the receipt is issued for goods that the warehouse owns, either solely, jointly or in common with others, a statement of the fact of that ownership; and (i) A statement of the amount of advances made and of liabilities incurred for which the warehouse claims a lien or security interest, unless the precise amount of advances made or of liabilities incurred, at the time of the issue of the receipt, is unknown to the warehouse or to its agent that issued the receipt, in which case a statement of the fact that advances have been made or liabilities incurred and the purpose of the advances or liabilities is sufficient.
+(a) A statement of the location of the warehouse facility where the goods are stored;
 
-(3) A warehouse may insert in its receipt any terms that are not contrary to the Uniform Commercial Code and do not impair its obligation of delivery under ORS 77.4030 or its duty of care under ORS 77.2040. Any contrary provision is ineffective. [1961 c.726 §77.2020; 2009 c.181 §56] 
+(b) The date of issue of the receipt;
+
+(c) The unique identification code of the receipt;
+
+(d) A statement whether the goods received will be delivered to the bearer, to a named person, or to a named person or its order;
+
+(e) The rate of storage and handling charges, unless goods are stored under a field warehousing arrangement, in which case a statement of that fact is sufficient on a nonnegotiable receipt;
+
+(f) A description of the goods or the packages containing them;
+
+(g) The signature of the warehouse or its agent;
+
+(h) If the receipt is issued for goods that the warehouse owns, either solely, jointly or in common with others, a statement of the fact of that ownership; and
+
+(i) A statement of the amount of advances made and of liabilities incurred for which the warehouse claims a lien or security interest, unless the precise amount of advances made or of liabilities incurred, at the time of the issue of the receipt, is unknown to the warehouse or to its agent that issued the receipt, in which case a statement of the fact that advances have been made or liabilities incurred and the purpose of the advances or liabilities is sufficient.
+
+(3) A warehouse may insert in its receipt any terms that are not contrary to the Uniform Commercial Code and do not impair its obligation of delivery under ORS 77.4030 or its duty of care under ORS 77.2040. Any contrary provision is ineffective. [1961 c.726 §77.2020; 2009 c.181 §56]
 
 ## Provenance & change history
 

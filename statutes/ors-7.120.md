@@ -23,7 +23,7 @@ enacted: 1955
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 7.120 — Disposition of exhibits, notes and audio records of circuit court 
 
 ## Full text
 
-7.120 Disposition of exhibits, notes and audio records of circuit court cases.
+7.120 Disposition of exhibits, notes and audio records of circuit court cases. (1) The presiding judge for a judicial district may authorize destruction of any court record or document at any time after the expiration of the minimum retention period established by the State Court Administrator under ORS 8.125. Records and documents that may be destroyed under this section include registers, dockets, indexes, files, citations, notes, audio records, video records, stenographic records, exhibits, jury records and fiscal and administrative documents.
 
-(1) The presiding judge for a judicial district may authorize destruction of any court record or document at any time after the expiration of the minimum retention period established by the State Court Administrator under ORS 8.125. Records and documents that may be destroyed under this section include registers, dockets, indexes, files, citations, notes, audio records, video records, stenographic records, exhibits, jury records and fiscal and administrative documents.
-
-(2) The presiding judge for a judicial district may order the return, destruction or other disposition of exhibits offered or received in any case in circuit court at any time after the case becomes final and not subject to further appeal. This subsection does not apply to exhibits in a case involving the determination of water rights, which exhibits shall be permanently retained. [Amended by 1955 c.497 §1; 1975 c.481 §1; 1979 c.58 §1; 1985 c.540 §6; 1993 c.33 §274; 1993 c.546 §116; 1995 c.781 §§16,16a; 1997 c.872 §13] 
+(2) The presiding judge for a judicial district may order the return, destruction or other disposition of exhibits offered or received in any case in circuit court at any time after the case becomes final and not subject to further appeal. This subsection does not apply to exhibits in a case involving the determination of water rights, which exhibits shall be permanently retained. [Amended by 1955 c.497 §1; 1975 c.481 §1; 1979 c.58 §1; 1985 c.540 §6; 1993 c.33 §274; 1993 c.546 §116; 1995 c.781 §§16,16a; 1997 c.872 §13]
 
 ## Provenance & change history
 

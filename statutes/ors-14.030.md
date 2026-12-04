@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 14.030 — Jurisdiction as affected by place where cause of action or suit a
 
 ## Full text
 
-14.030 Jurisdiction as affected by place where cause of action or suit arises. When the court has jurisdiction of the parties, it may exercise it in respect to any cause of action or suit wherever arising, except for the specific recovery of real property situated without this state, or for an injury thereto. 
+14.030 Jurisdiction as affected by place where cause of action or suit arises. When the court has jurisdiction of the parties, it may exercise it in respect to any cause of action or suit wherever arising, except for the specific recovery of real property situated without this state, or for an injury thereto.
 
 ## Provenance & change history
 

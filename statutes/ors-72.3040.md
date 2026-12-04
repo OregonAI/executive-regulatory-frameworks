@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 72.3040 — Price payable in money, goods, realty or otherwise. Chapter 72 (
 
 ## Full text
 
-72.3040 Price payable in money, goods, realty or otherwise.
+72.3040 Price payable in money, goods, realty or otherwise. (1) The price can be made payable in money or otherwise. If it is payable in whole or in part in goods each party is a seller of the goods which the party is to transfer.
 
-(1) The price can be made payable in money or otherwise. If it is payable in whole or in part in goods each party is a seller of the goods which the party is to transfer.
-
-(2) Even though all or part of the price is payable in an interest in realty the transfer of the goods and the seller’s obligations with reference to them are subject to this chapter, but not the transfer of the interest in realty or the transferor’s obligations in connection therewith. [1961 c.726 §72.3040] 
+(2) Even though all or part of the price is payable in an interest in realty the transfer of the goods and the seller’s obligations with reference to them are subject to this chapter, but not the transfer of the interest in realty or the transferor’s obligations in connection therewith. [1961 c.726 §72.3040]
 
 ## Provenance & change history
 

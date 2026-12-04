@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 131A.085 — Order for sale, lease, rental or operation of seized property. 
 
 ## Full text
 
-131A.085 Order for sale, lease, rental or operation of seized property.
+131A.085 Order for sale, lease, rental or operation of seized property. (1) Pending final disposition of property seized for forfeiture, and subject to the need to retain the property for any criminal proceeding, a forfeiting agency may apply to the court for an order allowing the seized property to be sold, leased, rented or operated in the manner and on terms that may be specified in the court’s order. Any sale, lease, rental or operation of seized property under this section must be conducted in a commercially reasonable manner, and may not result in a material reduction of the property’s value. An order may be entered under this section only:
 
-(1) Pending final disposition of property seized for forfeiture, and subject to the need to retain the property for any criminal proceeding, a forfeiting agency may apply to the court for an order allowing the seized property to be sold, leased, rented or operated in the manner and on terms that may be specified in the court’s order. Any sale, lease, rental or operation of seized property under this section must be conducted in a commercially reasonable manner, and may not result in a material reduction of the property’s value. An order may be entered under this section only: (a) After notice and opportunity to be heard is provided to all persons known to have an interest in the property, or who claim to have an interest in the property; and (b) With the consent of all persons holding security interests of record in the property.
+(a) After notice and opportunity to be heard is provided to all persons known to have an interest in the property, or who claim to have an interest in the property; and
 
-(2) Unless otherwise ordered by the court, the proceeds of the sale, lease, rental or operation of seized property under this section shall be held by the forfeiting agency in a forfeiture trust account established under ORS 131A.090, and the rights of holders of security interests of record in the property attach to the proceeds of the sale, lease, rental or operation in the order of the priority of their claims. [2009 c.78 §14] 
+(b) With the consent of all persons holding security interests of record in the property.
+
+(2) Unless otherwise ordered by the court, the proceeds of the sale, lease, rental or operation of seized property under this section shall be held by the forfeiting agency in a forfeiture trust account established under ORS 131A.090, and the rights of holders of security interests of record in the property attach to the proceeds of the sale, lease, rental or operation in the order of the priority of their claims. [2009 c.78 §14]
 
 ## Provenance & change history
 

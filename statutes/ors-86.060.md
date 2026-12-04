@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 86.060 — Assignment of mortgage. Chapter 86 (Mortgages; Trust Deeds), 2025
 
 ## Full text
 
-86.060 Assignment of mortgage. Mortgages may be assigned by an instrument in writing, executed and acknowledged with the same formality as required in deeds and mortgages of real property, and recorded in the records of mortgages of the county where the land is situated. 
+86.060 Assignment of mortgage. Mortgages may be assigned by an instrument in writing, executed and acknowledged with the same formality as required in deeds and mortgages of real property, and recorded in the records of mortgages of the county where the land is situated.
 
 ## Provenance & change history
 

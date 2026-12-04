@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,13 @@ ORS 60.770 — Assessment of public benefit. Chapter 60 (Private Corporations), 
 
 ## Full text
 
-60.770 Assessment of public benefit. The benefit company shall assess the extent to which the benefit company provides a general public benefit and any specific public benefit identified in the benefit company’s articles of incorporation or articles of organization against a third-party standard. [2013 c.269 §11] Note: See note under 60.750. RECORDS AND REPORTS (Records) 
+60.770 Assessment of public benefit. The benefit company shall assess the extent to which the benefit company provides a general public benefit and any specific public benefit identified in the benefit company’s articles of incorporation or articles of organization against a third-party standard. [2013 c.269 §11]
+
+Note: See note under 60.750.
+
+RECORDS AND REPORTS
+
+(Records)
 
 ## Provenance & change history
 

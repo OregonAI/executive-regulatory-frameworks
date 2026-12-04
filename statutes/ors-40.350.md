@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 40.350 — Rule 608. Evidence of character and conduct of witness. Chapter 4
 
 ## Full text
 
-40.350 Rule 608. Evidence of character and conduct of witness.
+40.350 Rule 608. Evidence of character and conduct of witness. (1) The credibility of a witness may be attacked or supported by evidence in the form of opinion or reputation, but:
 
-(1) The credibility of a witness may be attacked or supported by evidence in the form of opinion or reputation, but: (a) The evidence may refer only to character for truthfulness or untruthfulness; and (b) Evidence of truthful character is admissible only after the character of the witness for truthfulness has been attacked by opinion or reputation evidence or otherwise.
+(a) The evidence may refer only to character for truthfulness or untruthfulness; and
 
-(2) Specific instances of the conduct of a witness, for the purpose of attacking or supporting the credibility of the witness, other than conviction of crime as provided in ORS 40.355, may not be proved by extrinsic evidence. Further, such specific instances of conduct may not, even if probative of truthfulness or untruthfulness, be inquired into on cross-examination of the witness. [1981 c.892 §52] 
+(b) Evidence of truthful character is admissible only after the character of the witness for truthfulness has been attacked by opinion or reputation evidence or otherwise.
+
+(2) Specific instances of the conduct of a witness, for the purpose of attacking or supporting the credibility of the witness, other than conviction of crime as provided in ORS 40.355, may not be proved by extrinsic evidence. Further, such specific instances of conduct may not, even if probative of truthfulness or untruthfulness, be inquired into on cross-examination of the witness. [1981 c.892 §52]
 
 ## Provenance & change history
 

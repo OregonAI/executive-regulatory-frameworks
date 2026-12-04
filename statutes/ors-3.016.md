@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 3.016 — Special provisions for sixth judicial district (Morrow and Umatill
 
 ## Full text
 
-3.016 Special provisions for sixth judicial district (Morrow and Umatilla Counties). In the sixth judicial district, the judges of the district shall hold court in Pendleton, Hermiston, Milton-Freewater and Heppner as required by caseload. [1995 c.658 §6c; 2005 c.800 §2] 
+3.016 Special provisions for sixth judicial district (Morrow and Umatilla Counties). In the sixth judicial district, the judges of the district shall hold court in Pendleton, Hermiston, Milton-Freewater and Heppner as required by caseload. [1995 c.658 §6c; 2005 c.800 §2]
 
 ## Provenance & change history
 

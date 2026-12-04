@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 25.230 — Court authorized to require security for support payments. Chapte
 
 ## Full text
 
-25.230 Court authorized to require security for support payments. Whenever a court has entered an order for the payment of support, the court may provide for such security, bond or other guarantee satisfactory to the court to secure the obligation to make support payments. [Formerly 23.865] 
+25.230 Court authorized to require security for support payments. Whenever a court has entered an order for the payment of support, the court may provide for such security, bond or other guarantee satisfactory to the court to secure the obligation to make support payments. [Formerly 23.865]
 
 ## Provenance & change history
 

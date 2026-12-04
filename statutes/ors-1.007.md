@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 1.007 — Judicial Department Revolving Account; uses; sources. Chapter 1 (C
 
 ## Full text
 
-1.007 Judicial Department Revolving Account; uses; sources.
-
-(1) There is established in the State Treasury an account to be known as the Judicial Department Revolving Account. Upon the written request of the Chief Justice of the Supreme Court, the Oregon Department of Administrative Services shall draw warrants in favor of the Supreme Court and charged against appropriations to the Supreme Court for court expenses. The warrants shall be deposited in the revolving account. The revolving account shall not exceed the aggregate sum of $1 million, including unreimbursed disbursements.
+1.007 Judicial Department Revolving Account; uses; sources. (1) There is established in the State Treasury an account to be known as the Judicial Department Revolving Account. Upon the written request of the Chief Justice of the Supreme Court, the Oregon Department of Administrative Services shall draw warrants in favor of the Supreme Court and charged against appropriations to the Supreme Court for court expenses. The warrants shall be deposited in the revolving account. The revolving account shall not exceed the aggregate sum of $1 million, including unreimbursed disbursements.
 
 (2) Moneys in the revolving account may be used for the payment of court expenses for which appropriations are made to the Supreme Court and for which immediate cash payment is necessary or desirable. Moneys in the revolving account may be disbursed by checks issued by or under the authority of the Chief Justice.
 
@@ -58,7 +56,7 @@ ORS 1.007 — Judicial Department Revolving Account; uses; sources. Chapter 1 (C
 
 (4) This section does not authorize the drawing of a warrant against or the disbursement of any appropriation to the Supreme Court for court expenses in excess of the amount, or for a purpose other than, established by or pursuant to law therefor.
 
-(5) As used in this section, “court expenses” includes expenses of the Supreme Court, Court of Appeals, Oregon Tax Court and State Court Administrator and expenses of the circuit courts required to be paid by the state. [1983 c.737 §1; 1985 c.502 §14] 
+(5) As used in this section, “court expenses” includes expenses of the Supreme Court, Court of Appeals, Oregon Tax Court and State Court Administrator and expenses of the circuit courts required to be paid by the state. [1983 c.737 §1; 1985 c.502 §14]
 
 ## Provenance & change history
 

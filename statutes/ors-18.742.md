@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 18.742 — Crediting of payments against debt. Chapter 18 (Judgments), 2025 
 
 ## Full text
 
-18.742 Crediting of payments against debt.
+18.742 Crediting of payments against debt. (1) If a garnishee makes payment to the garnishor, the payment shall be credited against the debt on the date the garnishor receives the payment.
 
-(1) If a garnishee makes payment to the garnishor, the payment shall be credited against the debt on the date the garnishor receives the payment.
-
-(2) If a garnishee makes payment to the court, the payment shall be credited against the debt on the date the court administrator disburses payment to the garnishor, unless the court otherwise orders. This subsection applies even if the garnishee makes payment to the court in error or when the court administrator holds money pending a decision on a challenge to the garnishment. [2001 c.249 §43; 2003 c.576 §68] 
+(2) If a garnishee makes payment to the court, the payment shall be credited against the debt on the date the court administrator disburses payment to the garnishor, unless the court otherwise orders. This subsection applies even if the garnishee makes payment to the court in error or when the court administrator holds money pending a decision on a challenge to the garnishment. [2001 c.249 §43; 2003 c.576 §68]
 
 ## Provenance & change history
 

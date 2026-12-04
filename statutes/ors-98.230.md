@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 98.230 — Sale of perishable property. Chapter 98 (Lost, Unclaimed or Aband
 
 ## Full text
 
-98.230 Sale of perishable property. Perishable property consigned or left as mentioned in ORS 98.110, if not reclaimed within 30 days after it was left, may be sold by giving 10 days’ notice thereof. The sale shall be conducted and the proceeds of the sale shall be applied as provided in ORS 98.170 to 98.210. Any property in a state of decay or manifestly liable to immediately become decayed, may, after inspection, be summarily sold by order of a justice of the peace, as provided in ORS 98.160. 
+98.230 Sale of perishable property. Perishable property consigned or left as mentioned in ORS 98.110, if not reclaimed within 30 days after it was left, may be sold by giving 10 days’ notice thereof. The sale shall be conducted and the proceeds of the sale shall be applied as provided in ORS 98.170 to 98.210. Any property in a state of decay or manifestly liable to immediately become decayed, may, after inspection, be summarily sold by order of a justice of the peace, as provided in ORS 98.160.
 
 ## Provenance & change history
 

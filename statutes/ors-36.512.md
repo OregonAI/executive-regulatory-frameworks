@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 36.512 — Settlement. Chapter 36 (Mediation and Arbitration), 2025 Edition.
 
 ## Full text
 
-36.512 Settlement.
-
-(1) It is not incompatible with an arbitration agreement for an arbitral tribunal to encourage settlement of the dispute and, with the agreement of the parties, the arbitral tribunal may use mediation, conciliation or other procedures at any time during the arbitral proceedings to encourage settlement. If agreed by the parties, the members of the arbitral tribunal are not disqualified from resuming their roles as arbitrators by reason of the mediation, conciliation or other procedure.
+36.512 Settlement. (1) It is not incompatible with an arbitration agreement for an arbitral tribunal to encourage settlement of the dispute and, with the agreement of the parties, the arbitral tribunal may use mediation, conciliation or other procedures at any time during the arbitral proceedings to encourage settlement. If agreed by the parties, the members of the arbitral tribunal are not disqualified from resuming their roles as arbitrators by reason of the mediation, conciliation or other procedure.
 
 (2) If, during the arbitral proceedings, the parties settle the dispute, the arbitral tribunal shall terminate the proceedings and, if requested by the parties and not objected to by the arbitral tribunal, record the settlement in the form of an arbitral award on agreed terms.
 
 (3) An arbitral award on agreed terms shall be made in accordance with ORS 36.514 and shall state that it is an arbitral award.
 
-(4) An arbitral award on agreed terms has the same status and effect as any other arbitral award on the substance of the dispute. [1991 c.405 §33; 1993 c.244 §10] 
+(4) An arbitral award on agreed terms has the same status and effect as any other arbitral award on the substance of the dispute. [1991 c.405 §33; 1993 c.244 §10]
 
 ## Provenance & change history
 

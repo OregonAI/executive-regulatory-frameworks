@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 90.125 — Administration of remedies; enforcement. Chapter 90 (Residential 
 
 ## Full text
 
-90.125 Administration of remedies; enforcement.
+90.125 Administration of remedies; enforcement. (1) The remedies provided by this chapter shall be so administered that an aggrieved party may recover appropriate damages. The aggrieved party has a duty to mitigate damages.
 
-(1) The remedies provided by this chapter shall be so administered that an aggrieved party may recover appropriate damages. The aggrieved party has a duty to mitigate damages.
-
-(2) Any right or obligation declared by this chapter is enforceable by action unless the provision declaring it specifies a different and limited effect. [Formerly 91.725] 
+(2) Any right or obligation declared by this chapter is enforceable by action unless the provision declaring it specifies a different and limited effect. [Formerly 91.725]
 
 ## Provenance & change history
 

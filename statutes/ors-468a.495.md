@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,15 +49,17 @@ ORS 468A.495 — Prohibition on installation of used solid fuel burning devices;
 
 ## Full text
 
-468A.495 Prohibition on installation of used solid fuel burning devices; exceptions; rules.
+468A.495 Prohibition on installation of used solid fuel burning devices; exceptions; rules. (1) The state building code under ORS 455.010 shall prohibit installations of used solid fuel burning devices, except devices that were certified for sale as new:
 
-(1) The state building code under ORS 455.010 shall prohibit installations of used solid fuel burning devices, except devices that were certified for sale as new: (a) By the United States Environmental Protection Agency pursuant to 40 C.F.R. part 60, subpart AAA; or (b) By the Department of Environmental Quality pursuant to ORS 468A.465.
+(a) By the United States Environmental Protection Agency pursuant to 40 C.F.R. part 60, subpart AAA; or
 
-(2) Notwithstanding subsection
+(b) By the Department of Environmental Quality pursuant to ORS 468A.465.
 
-(1) of this section, if pursuant to ORS 468A.465 the Environmental Quality Commission adopts more stringent standards than those described in subsection
+(2) Notwithstanding subsection (1) of this section, if pursuant to ORS 468A.465 the Environmental Quality Commission adopts more stringent standards than those described in subsection (1) of this section for the certification of new solid fuel burning devices, the commission by rule may prohibit the installation of some or all used solid fuel burning devices certified for sale as new under less stringent standards if:
 
-(1) of this section for the certification of new solid fuel burning devices, the commission by rule may prohibit the installation of some or all used solid fuel burning devices certified for sale as new under less stringent standards if: (a) The used solid fuel burning devices were manufactured at least 15 years prior to the date on which the commission adopts more stringent standards; or (b) The used solid fuel burning devices are located in a nonattainment area in this state that does not attain compliance with standards for particulate matter established by the commission pursuant to ORS 468A.025. [1991 c.752 §10a; 2009 c.387 §8] 
+(a) The used solid fuel burning devices were manufactured at least 15 years prior to the date on which the commission adopts more stringent standards; or
+
+(b) The used solid fuel burning devices are located in a nonattainment area in this state that does not attain compliance with standards for particulate matter established by the commission pursuant to ORS 468A.025. [1991 c.752 §10a; 2009 c.387 §8]
 
 ## Provenance & change history
 

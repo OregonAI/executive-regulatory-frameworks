@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -63,7 +63,7 @@ ORS 56.200 — Definitions for ORS 56.200 to 56.209. Chapter 56 (Duties of Secre
 
 (3) “Small business” means a prospective, new or established business with 100 or fewer employees that is or will be located in Oregon.
 
-(4) “State agency” means an agency of the executive department, as defined in ORS 174.112. [2013 c.699 §2; 2016 c.25 §1] 
+(4) “State agency” means an agency of the executive department, as defined in ORS 174.112. [2013 c.699 §2; 2016 c.25 §1]
 
 ## Provenance & change history
 

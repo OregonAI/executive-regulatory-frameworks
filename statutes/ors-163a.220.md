@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 163A.220 — Internet website. Chapter 163A (Chapter 163A), 2025 Edition.
 
 (1) Contracting with a private vendor to build and maintain the website required by ORS 163A.215 (2)(a).
 
-(2) Adding links on the website required by ORS 163A.215 (2)(a) that connect to other sex offender websites run by Oregon counties and by the federal government. [Formerly 181.836] 
+(2) Adding links on the website required by ORS 163A.215 (2)(a) that connect to other sex offender websites run by Oregon counties and by the federal government. [Formerly 181.836]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,15 @@ ORS 419C.056 — Transfer of jurisdiction by court in county of youth’s reside
 
 (1) The court may hear, determine and dispose of the case in its entirety; or
 
-(2) The court may, prior to transferring the case: (a) Conduct a hearing into the facts alleged to bring the youth within the jurisdiction of the juvenile court; (b) Determine the facts; (c) Enter an order including the court’s findings; and (d) Notify the juvenile court of the county in which the youth resides. [1993 c.33 §154; 2017 c.252 §22] 
+(2) The court may, prior to transferring the case:
+
+(a) Conduct a hearing into the facts alleged to bring the youth within the jurisdiction of the juvenile court;
+
+(b) Determine the facts;
+
+(c) Enter an order including the court’s findings; and
+
+(d) Notify the juvenile court of the county in which the youth resides. [1993 c.33 §154; 2017 c.252 §22]
 
 ## Provenance & change history
 

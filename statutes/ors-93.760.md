@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 93.760 — Recordability of documents, orders and decrees of the United Stat
 
 ## Full text
 
-93.760 Recordability of documents, orders and decrees of the United States District Court. Copies of documents, orders and decrees in proceedings in the District Court of the United States for the District of Oregon, which have been certified by the clerk of such court, and which affect title to real property in this state, shall be entitled to be recorded in the deed records of any county in which such real property is located. [Amended by 1985 c.540 §46; 1987 c.586 §47] 
+93.760 Recordability of documents, orders and decrees of the United States District Court. Copies of documents, orders and decrees in proceedings in the District Court of the United States for the District of Oregon, which have been certified by the clerk of such court, and which affect title to real property in this state, shall be entitled to be recorded in the deed records of any county in which such real property is located. [Amended by 1985 c.540 §46; 1987 c.586 §47]
 
 ## Provenance & change history
 

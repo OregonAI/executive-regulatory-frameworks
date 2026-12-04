@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,23 @@ ORS 468A.272 — Fuel supply forecast; forecast review team. Chapter 468A (Chapt
 
 ## Full text
 
-468A.272 Fuel supply forecast; forecast review team.
+468A.272 Fuel supply forecast; forecast review team. (1) The division of the Oregon Department of Administrative Services that serves as office of economic analysis shall annually coordinate with the Department of Environmental Quality to develop a fuel supply forecast to project the availability of fuels to Oregon necessary for compliance with the low carbon fuel standards. The fuel supply forecast shall include, but need not be limited to, the following with reference to the next compliance period of the clean fuels program:
 
-(1) The division of the Oregon Department of Administrative Services that serves as office of economic analysis shall annually coordinate with the Department of Environmental Quality to develop a fuel supply forecast to project the availability of fuels to Oregon necessary for compliance with the low carbon fuel standards. The fuel supply forecast shall include, but need not be limited to, the following with reference to the next compliance period of the clean fuels program: (a) An estimate of the potential volumes of gasoline, gasoline substitutes and gasoline alternatives and diesel, diesel fuel substitutes and diesel alternatives available to Oregon; (b) An estimate of the total banked credits and carried over deficits held by regulated parties, credit generators and credit aggregators at the beginning of the compliance period and an estimate of the total credits attributable to fuels described in paragraph (a) of this subsection; (c) An estimate of the credits needed to meet the scheduled applicable low carbon fuel standard during the forecast compliance period; and (d) A comparison of the estimates under paragraphs (a) and (b) of this subsection with the estimate under paragraph (c) of this subsection to indicate the availability of fuels needed for compliance with the low carbon fuel standards.
+(a) An estimate of the potential volumes of gasoline, gasoline substitutes and gasoline alternatives and diesel, diesel fuel substitutes and diesel alternatives available to Oregon;
 
-(2) In developing the estimate required under subsection (1)(a) of this section, the division shall consider, but need not be limited to considering: (a) Constraints that may be preventing access to available and cost-effective low carbon fuels by Oregon, such as geographic and logistical factors, and alleviating factors to the constraints; and (b) The existing and future vehicle fleet in Oregon.
+(b) An estimate of the total banked credits and carried over deficits held by regulated parties, credit generators and credit aggregators at the beginning of the compliance period and an estimate of the total credits attributable to fuels described in paragraph (a) of this subsection;
 
-(3) The division may appoint, in coordination with the Department of Environmental Quality, a forecast review team of relevant experts to participate in the fuel supply forecast or examination of data required by this section. The team may perform any functions assigned by the division, including but not limited to consulting on the design of the forecast. The forecast required by this section must be completed and provided to the department no later than 90 calendar days before the commencement of the compliance period for which the forecast is developed. [2017 c.750 §163] 
+(c) An estimate of the credits needed to meet the scheduled applicable low carbon fuel standard during the forecast compliance period; and
+
+(d) A comparison of the estimates under paragraphs (a) and (b) of this subsection with the estimate under paragraph (c) of this subsection to indicate the availability of fuels needed for compliance with the low carbon fuel standards.
+
+(2) In developing the estimate required under subsection (1)(a) of this section, the division shall consider, but need not be limited to considering:
+
+(a) Constraints that may be preventing access to available and cost-effective low carbon fuels by Oregon, such as geographic and logistical factors, and alleviating factors to the constraints; and
+
+(b) The existing and future vehicle fleet in Oregon.
+
+(3) The division may appoint, in coordination with the Department of Environmental Quality, a forecast review team of relevant experts to participate in the fuel supply forecast or examination of data required by this section. The team may perform any functions assigned by the division, including but not limited to consulting on the design of the forecast. The forecast required by this section must be completed and provided to the department no later than 90 calendar days before the commencement of the compliance period for which the forecast is developed. [2017 c.750 §163]
 
 ## Provenance & change history
 

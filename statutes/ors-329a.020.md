@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,15 +60,13 @@ ORS 329A.020 — Duties of department related to child care; rules. Chapter 329A
 
 ## Full text
 
-329A.020 Duties of department related to child care; rules.
-
-(1) The Department of Early Learning and Care staff shall provide technical assistance, linkage of local agencies, data collection and monitoring related to child care.
+329A.020 Duties of department related to child care; rules. (1) The Department of Early Learning and Care staff shall provide technical assistance, linkage of local agencies, data collection and monitoring related to child care.
 
 (2) The department shall continually monitor and disseminate information about federal and charitable child care programs for the purposes of ORS 329A.100 to 329A.135.
 
 (3) The department shall maintain a website that provides information regarding certified and registered child care facilities and subsidized care facilities, as defined in ORS 329A.250.
 
-(4) The Early Learning Council, in consultation with the department, shall adopt rules to implement the provisions of this section. [Formerly 657A.020; 2017 c.617 §2; 2023 c.554 §7] 
+(4) The Early Learning Council, in consultation with the department, shall adopt rules to implement the provisions of this section. [Formerly 657A.020; 2017 c.617 §2; 2023 c.554 §7]
 
 ## Provenance & change history
 

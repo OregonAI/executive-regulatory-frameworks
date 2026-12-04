@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 31.230 — Wrongful use of civil proceeding; pleading; procedure. Chapter 31
 
 ## Full text
 
-31.230 Wrongful use of civil proceeding; pleading; procedure.
+31.230 Wrongful use of civil proceeding; pleading; procedure. (1) In order to bring a claim for wrongful use of a civil proceeding against another, a person shall not be required to plead or prove special injury beyond the expense and other consequences normally associated with defending against unfounded legal claims.
 
-(1) In order to bring a claim for wrongful use of a civil proceeding against another, a person shall not be required to plead or prove special injury beyond the expense and other consequences normally associated with defending against unfounded legal claims.
+(2) The filing of a civil action within 60 days of the running of the statute of limitations for the purpose of preserving and evaluating the claim when the action is dismissed within 120 days after the date of filing shall not constitute grounds for a claim for wrongful use of a civil proceeding under subsection (1) of this section.
 
-(2) The filing of a civil action within 60 days of the running of the statute of limitations for the purpose of preserving and evaluating the claim when the action is dismissed within 120 days after the date of filing shall not constitute grounds for a claim for wrongful use of a civil proceeding under subsection
+(3) A claim for damages for wrongful use of a civil proceeding shall be brought in an original action after the proceeding which is the subject matter of the claim is concluded. [Formerly 30.895]
 
-(1) of this section.
-
-(3) A claim for damages for wrongful use of a civil proceeding shall be brought in an original action after the proceeding which is the subject matter of the claim is concluded. [Formerly 30.895] (Actions Against Health Care Providers; Resolution of Adverse Health Care Incidents) 
+(Actions Against Health Care Providers; Resolution of Adverse Health Care Incidents)
 
 ## Provenance & change history
 

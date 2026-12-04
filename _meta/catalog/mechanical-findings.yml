@@ -19,9 +19,9 @@ counts:
   dead_citation_occurrences: 5496
   documents_affected: 4533
   dead_citations: 5496
-  corpus_gap_not_ingested: 575
+  corpus_gap_not_ingested: 0
   lapsed_but_current: 66
-  rule_predates_statute_amendment: 4466
+  rule_predates_statute_amendment: 4354
   malformed_citations: 66
 dead_citations_by_cause:
   chapter_absent: 86
@@ -31,9 +31,9 @@ cause_meanings:
   renumbered_or_repealed: the chapter is current, but this section has left its table of contents
   chapter_absent: no such ORS chapter page exists upstream
   oar_unclassified: an OAR-to-OAR citation that did not resolve
-corpus_gap_note: 575 citations point at ORS sections that ARE catalogued upstream but have no document
-  here. That is this corpus's ingestion gap, not a defect in the rule, and is counted separately so it
-  is never reported as an agency's citation error.
+corpus_gap_note: 0 citations point at ORS sections that ARE catalogued upstream but have no document here.
+  That is this corpus's ingestion gap, not a defect in the rule, and is counted separately so it is never
+  reported as an agency's citation error.
 most_cited_dead_targets:
 - cites: ORS 184.616
   cited_by_rules: 736
@@ -16964,69 +16964,6 @@ rule_predates_statute_amendment_top:
 - rule: oar-333-016-0165
   statute: ors-453.025
   lag_years: 50
-- rule: oar-441-195-0040
-  statute: ors-59.195
-  lag_years: 50
-- rule: oar-441-195-0050
-  statute: ors-59.195
-  lag_years: 50
-- rule: oar-441-195-0060
-  statute: ors-59.195
-  lag_years: 50
-- rule: oar-441-195-0070
-  statute: ors-59.135
-  lag_years: 50
-- rule: oar-441-205-0010
-  statute: ors-59.205
-  lag_years: 50
-- rule: oar-441-205-0020
-  statute: ors-59.205
-  lag_years: 50
-- rule: oar-441-205-0030
-  statute: ors-59.205
-  lag_years: 50
-- rule: oar-441-205-0040
-  statute: ors-59.205
-  lag_years: 50
-- rule: oar-441-205-0050
-  statute: ors-59.205
-  lag_years: 50
-- rule: oar-441-205-0060
-  statute: ors-59.205
-  lag_years: 50
-- rule: oar-441-205-0070
-  statute: ors-59.205
-  lag_years: 50
-- rule: oar-441-205-0080
-  statute: ors-59.205
-  lag_years: 50
-- rule: oar-441-205-0090
-  statute: ors-59.205
-  lag_years: 50
-- rule: oar-441-205-0100
-  statute: ors-59.205
-  lag_years: 50
-- rule: oar-441-205-0110
-  statute: ors-59.205
-  lag_years: 50
-- rule: oar-441-205-0120
-  statute: ors-59.205
-  lag_years: 50
-- rule: oar-441-205-0130
-  statute: ors-59.205
-  lag_years: 50
-- rule: oar-441-205-0180
-  statute: ors-59.205
-  lag_years: 50
-- rule: oar-441-205-0190
-  statute: ors-59.205
-  lag_years: 50
-- rule: oar-441-205-0200
-  statute: ors-59.205
-  lag_years: 50
-- rule: oar-441-205-0210
-  statute: ors-59.205
-  lag_years: 50
 - rule: oar-137-020-0010
   statute: ors-646.608
   lag_years: 49
@@ -17071,9 +17008,6 @@ rule_predates_statute_amendment_top:
   lag_years: 48
 - rule: oar-340-051-0020
   statute: ors-468b.300
-  lag_years: 47
-- rule: oar-441-065-0050
-  statute: ors-59.065
   lag_years: 47
 - rule: oar-581-021-0055
   statute: ors-339.250
@@ -17138,18 +17072,12 @@ rule_predates_statute_amendment_top:
 - rule: oar-629-043-0080
   statute: ors-477.580
   lag_years: 43
-- rule: oar-441-205-0140
-  statute: ors-59.205
-  lag_years: 42
 - rule: oar-734-055-0005
   statute: ors-374.305
   lag_years: 42
 - rule: oar-734-055-0055
   statute: ors-374.305
   lag_years: 42
-- rule: oar-170-050-0010
-  statute: ors-97.820
-  lag_years: 41
 - rule: oar-250-001-0030
   statute: ors-830.175
   lag_years: 41
@@ -17207,3 +17135,75 @@ rule_predates_statute_amendment_top:
 - rule: oar-735-124-0150
   statute: ors-820.010
   lag_years: 41
+- rule: oar-735-124-0160
+  statute: ors-820.010
+  lag_years: 41
+- rule: oar-735-124-0170
+  statute: ors-820.010
+  lag_years: 41
+- rule: oar-735-124-0180
+  statute: ors-820.010
+  lag_years: 41
+- rule: oar-735-124-0190
+  statute: ors-820.010
+  lag_years: 41
+- rule: oar-735-124-0200
+  statute: ors-820.010
+  lag_years: 41
+- rule: oar-735-126-0010
+  statute: ors-820.010
+  lag_years: 41
+- rule: oar-735-126-0020
+  statute: ors-820.010
+  lag_years: 41
+- rule: oar-845-004-0060
+  statute: ors-471.610
+  lag_years: 41
+- rule: oar-847-070-0025
+  statute: ors-677.190
+  lag_years: 41
+- rule: oar-309-013-0035
+  statute: ors-426.385
+  lag_years: 40
+- rule: oar-309-013-0055
+  statute: ors-426.385
+  lag_years: 40
+- rule: oar-309-013-0060
+  statute: ors-426.385
+  lag_years: 40
+- rule: oar-340-081-0005
+  statute: ors-468.423
+  lag_years: 40
+- rule: oar-340-081-0010
+  statute: ors-468.423
+  lag_years: 40
+- rule: oar-340-081-0015
+  statute: ors-468.423
+  lag_years: 40
+- rule: oar-340-081-0041
+  statute: ors-468.423
+  lag_years: 40
+- rule: oar-340-081-0051
+  statute: ors-468.423
+  lag_years: 40
+- rule: oar-340-081-0100
+  statute: ors-468.423
+  lag_years: 40
+- rule: oar-471-031-0155
+  statute: ors-657.610
+  lag_years: 40
+- rule: oar-603-014-0205
+  statute: ors-604.046
+  lag_years: 40
+- rule: oar-603-052-0170
+  statute: ors-561.510
+  lag_years: 40
+- rule: oar-603-052-0180
+  statute: ors-561.510
+  lag_years: 40
+- rule: oar-603-052-0185
+  statute: ors-561.510
+  lag_years: 40
+- rule: oar-603-056-0400
+  statute: ors-633.680
+  lag_years: 40

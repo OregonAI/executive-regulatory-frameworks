@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,21 @@ ORS 646A.286 — Cause of action by private party; judgment; attorney fees. Chap
 
 ## Full text
 
-646A.286 Cause of action by private party; judgment; attorney fees.
+646A.286 Cause of action by private party; judgment; attorney fees. (1) A recipient of a simulated invoice who has suffered any ascertainable loss as a result shall have a cause of action against any person who violates ORS 646A.282.
 
-(1) A recipient of a simulated invoice who has suffered any ascertainable loss as a result shall have a cause of action against any person who violates ORS 646A.282.
+(2) If the recipient prevails, the court shall enter judgment against the defendant for:
 
-(2) If the recipient prevails, the court shall enter judgment against the defendant for: (a) The greater of: (A) Three times the amount stated in the simulated invoice received; or (B) $500 for each simulated invoice received; (b) Such orders or judgments as may be necessary to restore to the recipient any moneys of which the recipient was deprived by any conduct in violation of ORS 646A.282; and (c) Such orders or judgments as may be necessary to ensure cessation of conduct in violation of ORS 646A.282.
+(a) The greater of:
 
-(3) The court may award reasonable attorney fees to the prevailing party in an action under this section. [Formerly 646.298] 
+(A) Three times the amount stated in the simulated invoice received; or
+
+(B) $500 for each simulated invoice received;
+
+(b) Such orders or judgments as may be necessary to restore to the recipient any moneys of which the recipient was deprived by any conduct in violation of ORS 646A.282; and
+
+(c) Such orders or judgments as may be necessary to ensure cessation of conduct in violation of ORS 646A.282.
+
+(3) The court may award reasonable attorney fees to the prevailing party in an action under this section. [Formerly 646.298]
 
 ## Provenance & change history
 

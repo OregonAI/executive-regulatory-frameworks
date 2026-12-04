@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 708A.210 — Challenge to validity of institution action; prohibition; excep
 
 ## Full text
 
-708A.210 Challenge to validity of institution action; prohibition; exceptions.
+708A.210 Challenge to validity of institution action; prohibition; exceptions. (1) Except as provided in subsection (2) of this section, the validity of an institution’s action may not be challenged on the grounds that the institution lacks or lacked power to act.
 
-(1) Except as provided in subsection
+(2) An institution’s power to act may be challenged:
 
-(2) of this section, the validity of an institution’s action may not be challenged on the grounds that the institution lacks or lacked power to act.
+(a) In a proceeding by a stockholder against the institution to enjoin the act;
 
-(2) An institution’s power to act may be challenged: (a) In a proceeding by a stockholder against the institution to enjoin the act; (b) In a proceeding by the institution, directly, derivatively or through a receiver, trustee or other legal representative, against an incumbent or former director, officer, employee or agent of the institution; or (c) By the Director of the Department of Consumer and Business Services.
+(b) In a proceeding by the institution, directly, derivatively or through a receiver, trustee or other legal representative, against an incumbent or former director, officer, employee or agent of the institution; or
+
+(c) By the Director of the Department of Consumer and Business Services.
 
 (3) In a stockholder’s proceeding under subsection (2)(a) of this section to enjoin an unauthorized act, the court may enjoin or set aside the act if equitable and if all affected persons are parties to the proceeding, and may award damages for loss other than anticipated profits suffered by the institution or another party because of enjoining the unauthorized act. [1997 c.631 §137]
 

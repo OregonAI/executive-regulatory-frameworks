@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 15.405 — Applicability. Chapter 15 (Choice of Laws), 2025 Edition.
 
 ## Full text
 
-15.405 Applicability. ORS 15.400 to 15.460 govern the choice of law applicable to noncontractual claims when a choice between or among the laws of more than one state is at issue. ORS 15.400 to 15.460 do not supersede the provisions of other Oregon statutes that expressly designate the law governing a particular noncontractual claim. [Formerly 31.855] (Preliminary Issues) 
+15.405 Applicability. ORS 15.400 to 15.460 govern the choice of law applicable to noncontractual claims when a choice between or among the laws of more than one state is at issue. ORS 15.400 to 15.460 do not supersede the provisions of other Oregon statutes that expressly designate the law governing a particular noncontractual claim. [Formerly 31.855]
+
+(Preliminary Issues)
 
 ## Provenance & change history
 

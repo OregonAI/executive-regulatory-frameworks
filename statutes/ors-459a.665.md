@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,7 +51,7 @@ ORS 459A.665 — Opportunity to recycle rigid plastic containers. Chapter 459A (
 
 ## Full text
 
-459A.665 Opportunity to recycle rigid plastic containers. A local government shall provide the opportunity to recycle rigid plastic containers in metropolitan and urban wastesheds when there is a stable market price for those containers that equals or exceeds 75 percent of the necessary and reasonable collection costs for those containers. [1991 c.385 §§34d,50] 
+459A.665 Opportunity to recycle rigid plastic containers. A local government shall provide the opportunity to recycle rigid plastic containers in metropolitan and urban wastesheds when there is a stable market price for those containers that equals or exceeds 75 percent of the necessary and reasonable collection costs for those containers. [1991 c.385 §§34d,50]
 
 ## Provenance & change history
 

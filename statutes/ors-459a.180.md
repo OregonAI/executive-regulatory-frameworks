@@ -23,7 +23,7 @@ enacted: 2022
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 459A.180 — Inspection by Department of Environmental Quality. Chapter 459A
 
 ## Full text
 
-459A.180 Inspection by Department of Environmental Quality.
+459A.180 Inspection by Department of Environmental Quality. (1) The Department of Environmental Quality shall have the power to enter upon and inspect, at any reasonable time, any public or private property, premises or place for the purpose of investigating either an actual or suspected violation of ORS 459A.150 to 459A.189.
 
-(1) The Department of Environmental Quality shall have the power to enter upon and inspect, at any reasonable time, any public or private property, premises or place for the purpose of investigating either an actual or suspected violation of ORS 459A.150 to 459A.189.
+(2) A stewardship organization shall retain all records related to implementation of a mattress stewardship program for not less than three years and make the records available for inspection by the department upon request. [2022 c.102 §11]
 
-(2) A stewardship organization shall retain all records related to implementation of a mattress stewardship program for not less than three years and make the records available for inspection by the department upon request. [2022 c.102 §11] Note: See note under 459A.150. 
+Note: See note under 459A.150.
 
 ## Provenance & change history
 

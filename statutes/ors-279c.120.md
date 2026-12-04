@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,13 +50,15 @@ ORS 279C.120 — Selection procedure for related services. Chapter 279C (Public 
 
 ## Full text
 
-279C.120 Selection procedure for related services.
+279C.120 Selection procedure for related services. (1) A contracting agency may select consultants to perform related services:
 
-(1) A contracting agency may select consultants to perform related services: (a) In accordance with screening and selection procedures adopted under ORS 279C.105; (b) On the basis of the qualifications of the consultants for the types of related services required, under the requirements of ORS 279C.110; or (c) On the basis of price competition, price and performance evaluations, an evaluation of the capabilities of bidders to perform the needed related services or an evaluation of the capabilities of the bidders to perform the needed related services followed by negotiations between the parties on the price for those related services.
+(a) In accordance with screening and selection procedures adopted under ORS 279C.105;
 
-(2) Subject to the requirements of subsection
+(b) On the basis of the qualifications of the consultants for the types of related services required, under the requirements of ORS 279C.110; or
 
-(1) of this section, the procedures that a contracting agency adopts for the screening and selection of consultants and the selection of a candidate under this section is within the sole discretion of the contracting agency and may be adjusted to accommodate the contracting agency’s scope, schedule and budget objectives for a particular project. Adjustments to accommodate a contracting agency’s objectives may include provision for the direct appointment of a consultant if the value of the project does not exceed a threshold amount as determined by the contracting agency. [2003 c.794 §95] 
+(c) On the basis of price competition, price and performance evaluations, an evaluation of the capabilities of bidders to perform the needed related services or an evaluation of the capabilities of the bidders to perform the needed related services followed by negotiations between the parties on the price for those related services.
+
+(2) Subject to the requirements of subsection (1) of this section, the procedures that a contracting agency adopts for the screening and selection of consultants and the selection of a candidate under this section is within the sole discretion of the contracting agency and may be adjusted to accommodate the contracting agency’s scope, schedule and budget objectives for a particular project. Adjustments to accommodate a contracting agency’s objectives may include provision for the direct appointment of a consultant if the value of the project does not exceed a threshold amount as determined by the contracting agency. [2003 c.794 §95]
 
 ## Provenance & change history
 

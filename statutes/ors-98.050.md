@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,9 +49,7 @@ ORS 98.050 — Finder’s reports; rules; fee. Chapter 98 (Lost, Unclaimed or Ab
 
 ## Full text
 
-98.050 Finder’s reports; rules; fee.
-
-(1) The State Treasurer may compile information or data into finder’s reports at the request of any person to assist in finding the owners of abandoned or unclaimed property.
+98.050 Finder’s reports; rules; fee. (1) The State Treasurer may compile information or data into finder’s reports at the request of any person to assist in finding the owners of abandoned or unclaimed property.
 
 (2) The State Treasurer shall adopt by rule a fee charged for copies of finder’s reports that is commensurate with preparation costs including production, duplication and staff time involved. [1987 c.708 §§1,2; 2001 c.237 §2; 2019 c.678 §54]
 

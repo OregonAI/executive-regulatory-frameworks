@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 60.457 — Effect of amendment. Chapter 60 (Private Corporations), 2025 Edit
 
 ## Full text
 
-60.457 Effect of amendment. An amendment to articles of incorporation does not affect a cause of action existing against or in favor of the corporation, a proceeding to which the corporation is a party or the existing rights of persons other than shareholders of the corporation. An amendment changing a corporation’s name does not abate a proceeding brought by or against the corporation in its former name. [1987 c.52 §111] (Amendment of Bylaws) 
+60.457 Effect of amendment. An amendment to articles of incorporation does not affect a cause of action existing against or in favor of the corporation, a proceeding to which the corporation is a party or the existing rights of persons other than shareholders of the corporation. An amendment changing a corporation’s name does not abate a proceeding brought by or against the corporation in its former name. [1987 c.52 §111]
+
+(Amendment of Bylaws)
 
 ## Provenance & change history
 

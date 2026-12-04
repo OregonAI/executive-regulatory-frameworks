@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -55,7 +55,7 @@ ORS 469A.455 — Performance incentive for early compliance. Chapter 469A (Chapt
 
 ## Full text
 
-469A.455 Performance incentive for early compliance. In furtherance of the clean energy targets set forth in ORS 469A.410, the Public Utility Commission may apply a performance incentive for early compliance with one or more of the clean energy targets. [2021 c.508 §12] 
+469A.455 Performance incentive for early compliance. In furtherance of the clean energy targets set forth in ORS 469A.410, the Public Utility Commission may apply a performance incentive for early compliance with one or more of the clean energy targets. [2021 c.508 §12]
 
 ## Provenance & change history
 

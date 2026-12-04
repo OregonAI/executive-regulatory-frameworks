@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,13 +52,15 @@ ORS 63.645 — Enforcement of claims against dissolved limited liability company
 
 (1) Against the dissolved limited liability company to the extent of the dissolved limited liability company’s undistributed assets, including, without limitation, any insurance assets held by or for the benefit of the dissolved limited liability company that are available to satisfy the claim; or
 
-(2) If the assets have been distributed in liquidation, against each member of the dissolved limited liability company for the amount by which such member’s liquidation distributions would have been reduced if the claim had been paid by the limited liability company. A member’s total liability for all claims under this section may not exceed the total value of assets distributed to the member, as of the date or dates of distribution, less any liability of the limited liability company paid on behalf of the limited liability company by that member after the date of the distribution. [1993 c.173 §58; 2021 c.221 §4] Note: Section 5, chapter 221, Oregon Laws 2021, provides: Sec. 5.
+(2) If the assets have been distributed in liquidation, against each member of the dissolved limited liability company for the amount by which such member’s liquidation distributions would have been reduced if the claim had been paid by the limited liability company. A member’s total liability for all claims under this section may not exceed the total value of assets distributed to the member, as of the date or dates of distribution, less any liability of the limited liability company paid on behalf of the limited liability company by that member after the date of the distribution. [1993 c.173 §58; 2021 c.221 §4]
 
-(1) The amendments to ORS 60.644, 60.645, 63.644 and 63.645 by sections 1 to 4 of this 2021 Act apply to claims against a dissolved corporation or dissolved limited liability company whether the claims arise before, on or after the effective date of this 2021 Act [September 25, 2021], including claims against corporations or limited liability companies that dissolved before the effective date of this 2021 Act, for which a final judgment, including the exhaustion or expiration of all rights of appeal, has not been entered as of the effective date of this 2021 Act.
+Note: Section 5, chapter 221, Oregon Laws 2021, provides:
 
-(2) The amendments to ORS 60.644, 60.645, 63.644 and 63.645 by sections 1 to 4 of this 2021 Act revive and allow claims that might have become barred by the time limitations set forth in chapter 361, General Laws of Oregon 1917, in chapter 340, General Laws of Oregon 1927, in chapter 40, Oregon Laws 1937, in chapter 404, Oregon Laws 1939, in section 11, chapter 462, Oregon Laws 1941, in section 1, chapter 134, Oregon Laws 1947, or in ORS 57.630 (1985 Replacement Part), 60.644
+Sec. 5. (1) The amendments to ORS 60.644, 60.645, 63.644 and 63.645 by sections 1 to 4 of this 2021 Act apply to claims against a dissolved corporation or dissolved limited liability company whether the claims arise before, on or after the effective date of this 2021 Act [September 25, 2021], including claims against corporations or limited liability companies that dissolved before the effective date of this 2021 Act, for which a final judgment, including the exhaustion or expiration of all rights of appeal, has not been entered as of the effective date of this 2021 Act.
 
-(3) or 63.644 (3). [2021 c.221 §5] (Administrative Dissolution) 
+(2) The amendments to ORS 60.644, 60.645, 63.644 and 63.645 by sections 1 to 4 of this 2021 Act revive and allow claims that might have become barred by the time limitations set forth in chapter 361, General Laws of Oregon 1917, in chapter 340, General Laws of Oregon 1927, in chapter 40, Oregon Laws 1937, in chapter 404, Oregon Laws 1939, in section 11, chapter 462, Oregon Laws 1941, in section 1, chapter 134, Oregon Laws 1947, or in ORS 57.630 (1985 Replacement Part), 60.644 (3) or 63.644 (3). [2021 c.221 §5]
+
+(Administrative Dissolution)
 
 ## Provenance & change history
 

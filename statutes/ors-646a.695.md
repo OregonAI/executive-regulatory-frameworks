@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,11 +49,9 @@ ORS 646A.695 — Annual fees assessed against drug manufacturers; rules. Chapter
 
 ## Full text
 
-646A.695 Annual fees assessed against drug manufacturers; rules.
+646A.695 Annual fees assessed against drug manufacturers; rules. (1) The Department of Consumer and Business Services shall adopt by rule, in consultation with the Prescription Drug Affordability Board, annual fees to be paid by manufacturers of prescription drugs that are sold in this state. The fees shall be established in amounts necessary to meet the costs of the department in administering ORS 646A.680 to 646A.697.
 
-(1) The Department of Consumer and Business Services shall adopt by rule, in consultation with the Prescription Drug Affordability Board, annual fees to be paid by manufacturers of prescription drugs that are sold in this state. The fees shall be established in amounts necessary to meet the costs of the department in administering ORS 646A.680 to 646A.697.
-
-(2) Fees collected under this section shall be deposited in the Prescription Drug Affordability Account established in ORS 705.146. [2021 c.598 §3; 2023 c.466 §9] 
+(2) Fees collected under this section shall be deposited in the Prescription Drug Affordability Account established in ORS 705.146. [2021 c.598 §3; 2023 c.466 §9]
 
 ## Provenance & change history
 

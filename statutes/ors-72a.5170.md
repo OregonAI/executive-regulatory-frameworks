@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,11 @@ ORS 72A.5170 — Revocation of acceptance of goods. Chapter 72A (Leases), 2025 E
 
 ## Full text
 
-72A.5170 Revocation of acceptance of goods.
+72A.5170 Revocation of acceptance of goods. (1) A lessee may revoke acceptance of a lot or commercial unit whose nonconformity substantially impairs its value to the lessee if the lessee has accepted it:
 
-(1) A lessee may revoke acceptance of a lot or commercial unit whose nonconformity substantially impairs its value to the lessee if the lessee has accepted it: (a) Except in the case of a finance lease, on the reasonable assumption that its nonconformity would be cured and it has not been seasonably cured; or (b) Without discovery of the nonconformity if the lessee’s acceptance was reasonably induced either by the lessor’s assurances or, except in the case of a finance lease, by the difficulty of discovery before acceptance.
+(a) Except in the case of a finance lease, on the reasonable assumption that its nonconformity would be cured and it has not been seasonably cured; or
+
+(b) Without discovery of the nonconformity if the lessee’s acceptance was reasonably induced either by the lessor’s assurances or, except in the case of a finance lease, by the difficulty of discovery before acceptance.
 
 (2) Except in the case of a finance lease that is not a consumer lease, a lessee may revoke acceptance of a lot or commercial unit if the lessor defaults under the lease contract and the default substantially impairs the value of that lot or commercial unit to the lessee.
 
@@ -58,7 +60,7 @@ ORS 72A.5170 — Revocation of acceptance of goods. Chapter 72A (Leases), 2025 E
 
 (4) Revocation of acceptance must occur within a reasonable time after the lessee discovers or should have discovered the ground for it and before any substantial change in condition of the goods which is not caused by the nonconformity. Revocation is not effective until the lessee notifies the lessor.
 
-(5) A lessee who so revokes has the same rights and duties with regard to the goods involved as if the lessee had rejected them. [1989 c.676 §64; 1993 c.646 §12] 
+(5) A lessee who so revokes has the same rights and duties with regard to the goods involved as if the lessee had rejected them. [1989 c.676 §64; 1993 c.646 §12]
 
 ## Provenance & change history
 

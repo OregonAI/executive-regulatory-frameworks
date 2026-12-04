@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.290 — “Capital” defined for ORS 708A.290 to 708A.375. Chapter 708
 
 ## Full text
 
-708A.290 “Capital” defined for ORS 708A.290 to 708A.375. As used in ORS 708A.290 to 708A.375, the term “capital,” when referring to an Oregon commercial bank, means tier 1 and tier 2 capital, as applicable and as reported in the bank’s Consolidated Report of Condition and Income (Call Report) filed under 12 U.S.C. 1817(a)(3), as of the quarter-end preceding the quarter in which a loan or other obligation is approved, plus the balance of the Allowance for Loan and Lease Losses or Adjusted Allowance for Credit Losses as of the same quarter-end not included in tier 2 capital. [1997 c.631 §143; 2021 c.197 §2] 
+708A.290 “Capital” defined for ORS 708A.290 to 708A.375. As used in ORS 708A.290 to 708A.375, the term “capital,” when referring to an Oregon commercial bank, means tier 1 and tier 2 capital, as applicable and as reported in the bank’s Consolidated Report of Condition and Income (Call Report) filed under 12 U.S.C. 1817(a)(3), as of the quarter-end preceding the quarter in which a loan or other obligation is approved, plus the balance of the Allowance for Loan and Lease Losses or Adjusted Allowance for Credit Losses as of the same quarter-end not included in tier 2 capital. [1997 c.631 §143; 2021 c.197 §2]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1969
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 98.450 — Unordered goods presumed gifts. Chapter 98 (Lost, Unclaimed or Ab
 
 ## Full text
 
-98.450 Unordered goods presumed gifts.
-
-(1) If a person mails or sends goods, newspapers or periodicals of a value of less than $20 to a person in this state without first receiving an order for such items, the items are conclusively presumed to be a gift and no obligation shall accrue against the recipient.
+98.450 Unordered goods presumed gifts. (1) If a person mails or sends goods, newspapers or periodicals of a value of less than $20 to a person in this state without first receiving an order for such items, the items are conclusively presumed to be a gift and no obligation shall accrue against the recipient.
 
 (2) If a person deliberately and intentionally mails or sends goods, newspapers, or periodicals of a value in excess of $20 to a person in this state without first receiving an order for such items, the items are presumed to be a gift. [1969 c.354 §1]
 

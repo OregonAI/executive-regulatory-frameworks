@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 84.040 — Automated transaction. Chapter 84 (Electronic Transactions), 2025
 
 (2) A contract may be formed by the interaction of an electronic agent and an individual, acting on the individual’s own behalf or for another person, including by an interaction in which the individual performs actions that the individual is free to refuse to perform and that the individual knows or has reason to know will cause the electronic agent to complete the transaction or performance.
 
-(3) The terms of a contract are determined by the substantive law applicable to it. [2001 c.535 §14] 
+(3) The terms of a contract are determined by the substantive law applicable to it. [2001 c.535 §14]
 
 ## Provenance & change history
 

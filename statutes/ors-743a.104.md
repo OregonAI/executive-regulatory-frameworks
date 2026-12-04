@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,7 +53,7 @@ ORS 743A.104 — Pelvic examinations and Pap smear examinations. Chapter 743A (C
 
 (1) Annually for individuals 18 to 64 years of age; and
 
-(2) At any time upon referral of an individual’s health care provider. [Formerly 743.728; 2017 c.152 §5] 
+(2) At any time upon referral of an individual’s health care provider. [Formerly 743.728; 2017 c.152 §5]
 
 ## Provenance & change history
 

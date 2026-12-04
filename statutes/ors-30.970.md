@@ -23,7 +23,7 @@ enacted: 1979
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 30.970 — Definitions for ORS 30.970 to 30.990. Chapter 30 (Actions and Sui
 
 (4) “Ski area” means any area designated and maintained by a ski area operator for skiing.
 
-(5) “Ski area operator” means those persons, and their agents, officers, employees or representatives, who operate a ski area. [1979 c.665 §1] 
+(5) “Ski area operator” means those persons, and their agents, officers, employees or representatives, who operate a ski area. [1979 c.665 §1]
 
 ## Provenance & change history
 

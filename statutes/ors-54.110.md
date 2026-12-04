@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 54.110 — Selection of jury from jury list. Chapter 54 (Juries), 2025 Editi
 
 ## Full text
 
-54.110 Selection of jury from jury list. When a jury is demanded in a justice court, instead of being selected by the officers, as provided in ORS 54.020 to 54.040, the jury must be drawn and selected from the jury list of the district, if either party requires it. 
+54.110 Selection of jury from jury list. When a jury is demanded in a justice court, instead of being selected by the officers, as provided in ORS 54.020 to 54.040, the jury must be drawn and selected from the jury list of the district, if either party requires it.
 
 ## Provenance & change history
 

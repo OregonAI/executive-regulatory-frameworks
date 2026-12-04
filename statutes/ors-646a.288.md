@@ -3,7 +3,7 @@ schema_version: 1
 corpus: "executive-regulatory-frameworks"
 jurisdiction: "oregon"
 id: ors-646a.288
-title: "Presumptions in cause of action brought under ORS 646A.284 or"
+title: "Presumptions in cause of action brought under ORS 646A.284 or 646A.286"
 doc_type: statute
 citation: "ORS 646A.288"
 authority_level: statute
@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -40,11 +40,11 @@ tags: ["ors", "chapter-646a"]
 > published copy of the Oregon Revised Statutes. Verify against the official source:
 > <https://www.oregonlegislature.gov/bills_laws/ors/ors646A.html> (retrieved 2026-07-20, 2025 Edition).
 
-# Presumptions in cause of action brought under ORS 646A.284 or (ORS 646A.288)
+# Presumptions in cause of action brought under ORS 646A.284 or 646A.286 (ORS 646A.288)
 
 ## At a glance
 
-ORS 646A.288 — Presumptions in cause of action brought under ORS 646A.284 or. Chapter 646A (Chapter 646A), 2025 Edition.
+ORS 646A.288 — Presumptions in cause of action brought under ORS 646A.284 or 646A.286. Chapter 646A (Chapter 646A), 2025 Edition.
 
 ## Full text
 
@@ -52,7 +52,7 @@ ORS 646A.288 — Presumptions in cause of action brought under ORS 646A.284 or. 
 
 (1) A simulated invoice that has been paid by five or more persons could be mistaken for an invoice by a reasonable recipient.
 
-(2) A person knows that a simulated invoice uttered simultaneously with a copy of a publication or portion of a publication previously ordered by the recipient from a person other than the person uttering the simulated invoice could be mistaken for an invoice by a reasonable recipient. [Formerly 646.300] 
+(2) A person knows that a simulated invoice uttered simultaneously with a copy of a publication or portion of a publication previously ordered by the recipient from a person other than the person uttering the simulated invoice could be mistaken for an invoice by a reasonable recipient. [Formerly 646.300]
 
 ## Provenance & change history
 

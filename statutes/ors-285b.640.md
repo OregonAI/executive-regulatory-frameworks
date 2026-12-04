@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 285B.640 — Oregon Industrial Site Readiness Assessment Program Fund; sourc
 
 ## Full text
 
-285B.640 Oregon Industrial Site Readiness Assessment Program Fund; sources; uses. The Oregon Industrial Site Readiness Assessment Program Fund is established in the State Treasury, separate and distinct from the General Fund. The Oregon Industrial Site Readiness Assessment Program Fund consists of moneys appropriated, allocated, deposited or transferred to the fund by the Legislative Assembly and interest earned on moneys in the fund. Amounts in the fund are continuously appropriated to the Oregon Business Development Department for the purposes of making grants under ORS 285B.637 and to implement and administer ORS 285B.635 to 285B.640. Interest earned on the fund shall be deposited into the fund. [2013 c.764 §4] Note: See note under 285B.635. 
+285B.640 Oregon Industrial Site Readiness Assessment Program Fund; sources; uses. The Oregon Industrial Site Readiness Assessment Program Fund is established in the State Treasury, separate and distinct from the General Fund. The Oregon Industrial Site Readiness Assessment Program Fund consists of moneys appropriated, allocated, deposited or transferred to the fund by the Legislative Assembly and interest earned on moneys in the fund. Amounts in the fund are continuously appropriated to the Oregon Business Development Department for the purposes of making grants under ORS 285B.637 and to implement and administer ORS 285B.635 to 285B.640. Interest earned on the fund shall be deposited into the fund. [2013 c.764 §4]
+
+Note: See note under 285B.635.
 
 ## Provenance & change history
 

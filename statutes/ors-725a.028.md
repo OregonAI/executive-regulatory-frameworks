@@ -23,7 +23,7 @@ enacted: 2010
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,17 +49,17 @@ ORS 725A.028 — License fee; other fees; rules. Chapter 725A (Short-Term Loans 
 
 ## Full text
 
-725A.028 License fee; other fees; rules.
+725A.028 License fee; other fees; rules. (1) A licensee each year shall pay to the Director of the Department of Consumer and Business Services a license fee in an amount the director specifies by rule. The licensee shall pay the fee not later than the date the director sets in the rule.
 
-(1) A licensee each year shall pay to the Director of the Department of Consumer and Business Services a license fee in an amount the director specifies by rule. The licensee shall pay the fee not later than the date the director sets in the rule.
+(2) The director shall specify the amount of the fee described in subsection (1) of this section after considering:
 
-(2) The director shall specify the amount of the fee described in subsection
+(a) The amount of other moneys available for the director to use in performing the director’s duties;
 
-(1) of this section after considering: (a) The amount of other moneys available for the director to use in performing the director’s duties; (b) The costs the director will incur in performing the director’s duties in the year in which the director will collect the fee; and (c) The amount the director needs to establish and maintain a reasonable emergency fund.
+(b) The costs the director will incur in performing the director’s duties in the year in which the director will collect the fee; and
 
-(3) In addition to any license fee the director collects under subsection
+(c) The amount the director needs to establish and maintain a reasonable emergency fund.
 
-(1) of this section, whenever the director devotes extra attention to a licensee’s affairs, either when the licensee requests the attention or the director determines that the extra attention is necessary, the director shall charge as a fee for the extra attention the actual cost the director incurs. [2010 c.23 §7] 
+(3) In addition to any license fee the director collects under subsection (1) of this section, whenever the director devotes extra attention to a licensee’s affairs, either when the licensee requests the attention or the director determines that the extra attention is necessary, the director shall charge as a fee for the extra attention the actual cost the director incurs. [2010 c.23 §7]
 
 ## Provenance & change history
 

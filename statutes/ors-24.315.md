@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 24.315 — Effect of currency substitution. Chapter 24 (Enforcement and Reco
 
 ## Full text
 
-24.315 Effect of currency substitution.
+24.315 Effect of currency substitution. (1) If, after an obligation is expressed or a loss is incurred in a foreign money, the country issuing or adopting that money substitutes a new money in place of that money, the obligation or the loss is treated as if expressed or incurred in the new money at the rate of conversion the issuing country establishes for the payment of like obligations or losses denominated in the former money.
 
-(1) If, after an obligation is expressed or a loss is incurred in a foreign money, the country issuing or adopting that money substitutes a new money in place of that money, the obligation or the loss is treated as if expressed or incurred in the new money at the rate of conversion the issuing country establishes for the payment of like obligations or losses denominated in the former money.
-
-(2) If substitution under subsection
-
-(1) of this section occurs after a judgment or award is entered on a foreign-money claim, the court or arbitrator shall amend, upon the motion of any party, the judgment or award by a like conversion of the former money. [1991 c.202 §13] 
+(2) If substitution under subsection (1) of this section occurs after a judgment or award is entered on a foreign-money claim, the court or arbitrator shall amend, upon the motion of any party, the judgment or award by a like conversion of the former money. [1991 c.202 §13]
 
 ## Provenance & change history
 

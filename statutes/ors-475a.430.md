@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475A.430 — Prohibition against manufacturing psilocybin products outdoors.
 
 ## Full text
 
-475A.430 Prohibition against manufacturing psilocybin products outdoors. A psilocybin product manufacturer that holds a license under ORS 475A.290 may not manufacture psilocybin products outdoors. [2021 c.1 §52] 
+475A.430 Prohibition against manufacturing psilocybin products outdoors. A psilocybin product manufacturer that holds a license under ORS 475A.290 may not manufacture psilocybin products outdoors. [2021 c.1 §52]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1959
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,13 @@ ORS 34.330 — Who may not prosecute writ. Chapter 34 (Writs), 2025 Edition.
 
 (4) The person is eligible to seek judicial review of a final order of the State Board of Parole and Post-Prison Supervision under ORS 144.335 but the person fails to seek judicial review of the order in a timely manner.
 
-(5) The person seeks judicial review of a final order of the board under ORS 144.335 but the Court of Appeals: (a) Summarily affirms the order of the board on the grounds that the person failed to present a substantial question of law; (b) Otherwise disposes of the judicial review on the merits of the petitioner’s issues on judicial review; or (c) Dismisses the judicial review because of a procedural defect. [Amended by 1959 c.636 §22; 2001 c.661 §2; 2003 c.576 §311; 2007 c.411 §2] 
+(5) The person seeks judicial review of a final order of the board under ORS 144.335 but the Court of Appeals:
+
+(a) Summarily affirms the order of the board on the grounds that the person failed to present a substantial question of law;
+
+(b) Otherwise disposes of the judicial review on the merits of the petitioner’s issues on judicial review; or
+
+(c) Dismisses the judicial review because of a procedural defect. [Amended by 1959 c.636 §22; 2001 c.661 §2; 2003 c.576 §311; 2007 c.411 §2]
 
 ## Provenance & change history
 

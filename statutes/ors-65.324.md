@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,13 @@ ORS 65.324 — Removal of directors elected by members or directors. Chapter 65 
 
 ## Full text
 
-65.324 Removal of directors elected by members or directors.
+65.324 Removal of directors elected by members or directors. (1) Unless a corporation’s articles of incorporation or bylaws provide otherwise:
 
-(1) Unless a corporation’s articles of incorporation or bylaws provide otherwise: (a) The members of the corporation may remove one or more directors the members elected with or without cause unless the articles of incorporation provide that removing a director requires cause. (b) If a director is elected by a class, chapter or other organizational unit or by region or other geographic grouping, only the members of that class, chapter, unit or grouping entitled to vote may participate in the vote to remove the director. (c) A director may be removed under paragraph (a) or (b) of this subsection by a majority of the votes cast.
+(a) The members of the corporation may remove one or more directors the members elected with or without cause unless the articles of incorporation provide that removing a director requires cause.
+
+(b) If a director is elected by a class, chapter or other organizational unit or by region or other geographic grouping, only the members of that class, chapter, unit or grouping entitled to vote may participate in the vote to remove the director.
+
+(c) A director may be removed under paragraph (a) or (b) of this subsection by a majority of the votes cast.
 
 (2) Members of a corporation may remove a director the members elected only at a special meeting called for the purpose of removing the director. The meeting notice must state that the purpose, or one of the purposes, of the meeting is to remove the director.
 
@@ -60,7 +64,11 @@ ORS 65.324 — Removal of directors elected by members or directors. Chapter 65 
 
 (5) If at the beginning of a director’s term on the board, the articles of incorporation or bylaws provide that the director may be removed for missing more than a specified number of meetings or for reasons set forth in the articles of incorporation or bylaws, a majority of the directors may remove the director for such reasons.
 
-(6) The articles of incorporation or bylaws of a religious corporation may: (a) Limit the application of this section; and (b) Set forth the vote and procedures by which the board of directors or any person may remove with or without cause a director elected by the members or the board. [1989 c.1010 §77; 2019 c.174 §55] 
+(6) The articles of incorporation or bylaws of a religious corporation may:
+
+(a) Limit the application of this section; and
+
+(b) Set forth the vote and procedures by which the board of directors or any person may remove with or without cause a director elected by the members or the board. [1989 c.1010 §77; 2019 c.174 §55]
 
 ## Provenance & change history
 

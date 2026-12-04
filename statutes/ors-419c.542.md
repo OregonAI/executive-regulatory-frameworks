@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,19 +52,13 @@ ORS 419C.542 — Hearings before Psychiatric Security Review Board. Chapter 419C
 
 ## Full text
 
-419C.542 Hearings before Psychiatric Security Review Board.
+419C.542 Hearings before Psychiatric Security Review Board. (1) A young person committed by the court under ORS 419C.529 to a hospital or facility designated by the Department of Human Services or the Oregon Health Authority may not be held in the hospital or facility for more than 90 days from the date of the court’s commitment order without an initial hearing before the Psychiatric Security Review Board to determine whether the young person should be discharged or conditionally released.
 
-(1) A young person committed by the court under ORS 419C.529 to a hospital or facility designated by the Department of Human Services or the Oregon Health Authority may not be held in the hospital or facility for more than 90 days from the date of the court’s commitment order without an initial hearing before the Psychiatric Security Review Board to determine whether the young person should be discharged or conditionally released.
-
-(2) A young person may not be held pursuant to an order under ORS 419C.532
-
-(5) for a period of time exceeding one year without a hearing before the board to determine whether the young person should be discharged or conditionally released.
+(2) A young person may not be held pursuant to an order under ORS 419C.532 (5) for a period of time exceeding one year without a hearing before the board to determine whether the young person should be discharged or conditionally released.
 
 (3) When a young person has spent three years on conditional release, the board shall bring the young person before the board no later than 30 days after the expiration of the three-year period. The board shall review the young person’s status and determine whether the young person should be discharged from the jurisdiction of the board.
 
-(4) Notwithstanding the fact that a young person who is brought before the board under subsection
-
-(3) of this section continues to have a serious mental condition, the board may discharge the young person if the young person did not exhibit behaviors that presented a substantial danger to others during the period of conditional release and no longer requires supervision by the board. [2005 c.843 §18; 2009 c.595 §374; 2025 c.56 §10] 
+(4) Notwithstanding the fact that a young person who is brought before the board under subsection (3) of this section continues to have a serious mental condition, the board may discharge the young person if the young person did not exhibit behaviors that presented a substantial danger to others during the period of conditional release and no longer requires supervision by the board. [2005 c.843 §18; 2009 c.595 §374; 2025 c.56 §10]
 
 ## Provenance & change history
 

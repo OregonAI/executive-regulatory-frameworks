@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -62,7 +62,7 @@ ORS 646A.655 — Compliance with director’s standards; rules. Chapter 646A (Ch
 
 (6) Maintain adequate policies and procedures for producing and filing accurate and truthful affidavits.
 
-(7) Maintain adequate policies and procedures for acquiring sufficient information about a debt or debtor to enable the debt buyer or person to establish a continuous chain of title for a debt from the original creditor to the current owner and to otherwise comply with ORS 646.639 (4), 646A.640 to 646A.673 and 646A.670. [2017 c.625 §8] 
+(7) Maintain adequate policies and procedures for acquiring sufficient information about a debt or debtor to enable the debt buyer or person to establish a continuous chain of title for a debt from the original creditor to the current owner and to otherwise comply with ORS 646.639 (4), 646A.640 to 646A.673 and 646A.670. [2017 c.625 §8]
 
 ## Provenance & change history
 

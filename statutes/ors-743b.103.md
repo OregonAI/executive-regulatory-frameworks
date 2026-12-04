@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,11 +50,23 @@ ORS 743B.103 — Use of health-related information. Chapter 743B (Chapter 743B),
 
 ## Full text
 
-743B.103 Use of health-related information.
+743B.103 Use of health-related information. (1) A carrier may not:
 
-(1) A carrier may not: (a) Require an applicant to provide health-related information as a precondition for the issuance of an individual health benefit plan policy; or (b) Deny coverage under an individual health benefit plan policy based on health-related information provided by the applicant.
+(a) Require an applicant to provide health-related information as a precondition for the issuance of an individual health benefit plan policy; or
 
-(2) A carrier may require an enrollee in a health benefit plan to complete the standard health statement prescribed by the department for the purpose of: (a) Managing the enrollee’s health care; or (b) Administering: (A) A program of health promotion or disease prevention, as described in 42 U.S.C. 300gg-4; (B) A program to promote healthy behaviors under ORS 743.824; or (C) A wellness program defined by the department by rule. [Formerly 743.751; 2021 c.281 §3] 
+(b) Deny coverage under an individual health benefit plan policy based on health-related information provided by the applicant.
+
+(2) A carrier may require an enrollee in a health benefit plan to complete the standard health statement prescribed by the department for the purpose of:
+
+(a) Managing the enrollee’s health care; or
+
+(b) Administering:
+
+(A) A program of health promotion or disease prevention, as described in 42 U.S.C. 300gg-4;
+
+(B) A program to promote healthy behaviors under ORS 743.824; or
+
+(C) A wellness program defined by the department by rule. [Formerly 743.751; 2021 c.281 §3]
 
 ## Provenance & change history
 

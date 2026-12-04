@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,15 @@ ORS 419A.050 — Authority to acquire, equip and maintain detention and shelter 
 
 ## Full text
 
-419A.050 Authority to acquire, equip and maintain detention and shelter facilities.
-
-(1) Any county may acquire in any lawful manner, equip and maintain within the county suitable facilities for the shelter of children, wards, youths and adjudicated youths, or the detention of youths and adjudicated youths, confined pursuant to a judicial commitment or order pending final adjudication of the case by the juvenile court.
+419A.050 Authority to acquire, equip and maintain detention and shelter facilities. (1) Any county may acquire in any lawful manner, equip and maintain within the county suitable facilities for the shelter of children, wards, youths and adjudicated youths, or the detention of youths and adjudicated youths, confined pursuant to a judicial commitment or order pending final adjudication of the case by the juvenile court.
 
 (2) When two or more counties have entered into an agreement under ORS 419A.010, the counties jointly may acquire in any lawful manner, equip and maintain, at a suitable site or sites in the counties, facilities suitable for the shelter of children, wards, youths and adjudicated youths, or the detention of youths and adjudicated youths, confined pursuant to judicial commitment or order pending final adjudication of the case by the juvenile court.
 
-(3) Any county may designate, equip and maintain a short-term detention facility for youths and adjudicated youths in transit. The facility may house up to a total of five youths and adjudicated youths in transit for a period not to exceed four continuous days pending further placement. Short-term detention facilities: (a) May not be located with detention facilities established under subsection
+(3) Any county may designate, equip and maintain a short-term detention facility for youths and adjudicated youths in transit. The facility may house up to a total of five youths and adjudicated youths in transit for a period not to exceed four continuous days pending further placement. Short-term detention facilities:
 
-(1) or
+(a) May not be located with detention facilities established under subsection (1) or (2) of this section; and
 
-(2) of this section; and (b) Are subject to the standards and specifications found in ORS 169.740 and 419A.052. Upon written request of the county, the Department of Corrections may approve waivers and variances from the standards and specifications as long as the waivers or variances are consistent with the safety and welfare of detained youths and adjudicated youths. [1993 c.33 §8; 1993 c.546 §4; 1997 c.696 §1; 2003 c.396 §9; 2019 c.382 §4; 2021 c.489 §38] 
+(b) Are subject to the standards and specifications found in ORS 169.740 and 419A.052. Upon written request of the county, the Department of Corrections may approve waivers and variances from the standards and specifications as long as the waivers or variances are consistent with the safety and welfare of detained youths and adjudicated youths. [1993 c.33 §8; 1993 c.546 §4; 1997 c.696 §1; 2003 c.396 §9; 2019 c.382 §4; 2021 c.489 §38]
 
 ## Provenance & change history
 

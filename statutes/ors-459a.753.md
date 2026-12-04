@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 459A.753 — Certification and withdrawal procedures. Chapter 459A (Chapter 
 
 ## Full text
 
-459A.753 Certification and withdrawal procedures. The procedures for certification or withdrawal provided for in ORS 459A.725 to 459A.735 shall be in accordance with ORS chapter 183. [Formerly 459A.743] 
+459A.753 Certification and withdrawal procedures. The procedures for certification or withdrawal provided for in ORS 459A.725 to 459A.735 shall be in accordance with ORS chapter 183. [Formerly 459A.743]
 
 ## Provenance & change history
 

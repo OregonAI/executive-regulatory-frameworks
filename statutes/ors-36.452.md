@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 36.452 — Policy. Chapter 36 (Mediation and Arbitration), 2025 Edition.
 
 ## Full text
 
-36.452 Policy.
+36.452 Policy. (1) It is the policy of the Legislative Assembly to encourage the use of arbitration and conciliation to resolve disputes arising out of international relationships and to assure access to the courts of this state for legal proceedings ancillary to or otherwise in aid of such arbitration and conciliation and to encourage the participation and use of Oregon facilities and resources to carry out the purposes of ORS 36.450 to 36.558.
 
-(1) It is the policy of the Legislative Assembly to encourage the use of arbitration and conciliation to resolve disputes arising out of international relationships and to assure access to the courts of this state for legal proceedings ancillary to or otherwise in aid of such arbitration and conciliation and to encourage the participation and use of Oregon facilities and resources to carry out the purposes of ORS 36.450 to 36.558.
-
-(2) Any person may enter into a written agreement to arbitrate or conciliate any existing dispute or any dispute arising thereafter between that person and another. If the dispute is within the scope of ORS 36.450 to 36.558, the agreement shall be enforced by the courts of this state in accordance with ORS 36.450 to 36.558 without regard to the justiciable character of the dispute. In addition, if the agreement is governed by the law of this state, it shall be valid and enforceable in accordance with ordinary principles of contract law. [1991 c.405 §2; 1993 c.18 §12] 
+(2) Any person may enter into a written agreement to arbitrate or conciliate any existing dispute or any dispute arising thereafter between that person and another. If the dispute is within the scope of ORS 36.450 to 36.558, the agreement shall be enforced by the courts of this state in accordance with ORS 36.450 to 36.558 without regard to the justiciable character of the dispute. In addition, if the agreement is governed by the law of this state, it shall be valid and enforceable in accordance with ordinary principles of contract law. [1991 c.405 §2; 1993 c.18 §12]
 
 ## Provenance & change history
 

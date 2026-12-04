@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,17 @@ ORS 419C.620 — Circumstances requiring report. Chapter 419C (Chapter 419C), 20
 
 ## Full text
 
-419C.620 Circumstances requiring report.
+419C.620 Circumstances requiring report. (1) When required by the court, the Oregon Youth Authority or a private agency having guardianship or legal custody of an adjudicated youth pursuant to court order shall file reports on the adjudicated youth with the juvenile court that entered the original order concerning the adjudicated youth.
 
-(1) When required by the court, the Oregon Youth Authority or a private agency having guardianship or legal custody of an adjudicated youth pursuant to court order shall file reports on the adjudicated youth with the juvenile court that entered the original order concerning the adjudicated youth.
+(2) A county juvenile department shall file a report with the juvenile court under this section if an adjudicated youth remains under juvenile department care for six consecutive months from the date of initial placement and:
 
-(2) A county juvenile department shall file a report with the juvenile court under this section if an adjudicated youth remains under juvenile department care for six consecutive months from the date of initial placement and: (a) The county juvenile department is a county program, as defined in ORS 418.205; (b) The county juvenile department is participating in programs related to Title IV-E of the Social Security Act; (c) The county juvenile department has responsibility for the care and placement of the adjudicated youth; and (d) The placement is not a detention facility. [1993 c.33 §263; 1999 c.92 §2; 2005 c.159 §5; 2019 c.513 §3; 2021 c.489 §105] 
+(a) The county juvenile department is a county program, as defined in ORS 418.205;
+
+(b) The county juvenile department is participating in programs related to Title IV-E of the Social Security Act;
+
+(c) The county juvenile department has responsibility for the care and placement of the adjudicated youth; and
+
+(d) The placement is not a detention facility. [1993 c.33 §263; 1999 c.92 §2; 2005 c.159 §5; 2019 c.513 §3; 2021 c.489 §105]
 
 ## Provenance & change history
 

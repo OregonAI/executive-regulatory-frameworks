@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,21 @@ ORS 79A.2050 — UCC 9-205. Use or disposition of collateral permissible. Chapte
 
 ## Full text
 
-79A.2050 UCC 9-205. Use or disposition of collateral permissible.
+79A.2050 UCC 9-205. Use or disposition of collateral permissible. (1) A security interest is not invalid or fraudulent against creditors solely because:
 
-(1) A security interest is not invalid or fraudulent against creditors solely because: (a) The debtor has the right or ability to: (A) Use, commingle or dispose of all or part of the collateral, including returned or repossessed goods; (B) Collect, compromise, enforce or otherwise deal with collateral; (C) Accept the return of collateral or make repossessions; or (D) Use, commingle or dispose of proceeds; or (b) The secured party fails to require the debtor to account for proceeds or replace collateral.
+(a) The debtor has the right or ability to:
 
-(2) This section does not relax the requirements of possession if attachment, perfection or enforcement of a security interest depends upon possession of the collateral by the secured party. [Formerly 79.0205] 
+(A) Use, commingle or dispose of all or part of the collateral, including returned or repossessed goods;
+
+(B) Collect, compromise, enforce or otherwise deal with collateral;
+
+(C) Accept the return of collateral or make repossessions; or
+
+(D) Use, commingle or dispose of proceeds; or
+
+(b) The secured party fails to require the debtor to account for proceeds or replace collateral.
+
+(2) This section does not relax the requirements of possession if attachment, perfection or enforcement of a security interest depends upon possession of the collateral by the secured party. [Formerly 79.0205]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -59,21 +59,17 @@ ORS 279C.390 — Exemption of contracts from bid security and bonds. Chapter 279
 
 ## Full text
 
-279C.390 Exemption of contracts from bid security and bonds.
+279C.390 Exemption of contracts from bid security and bonds. (1) Subject to the provisions of subsection (2) of this section, the Director of the Oregon Department of Administrative Services, a state contracting agency with procurement authority under ORS 279A.050, a local contract review board or, for contracts described in ORS 279A.050 (3)(b), the Director of Transportation may exempt certain contracts or classes of contracts from all or a portion of the requirement for bid security and from all or a portion of the requirement that good and sufficient bonds be furnished to ensure performance of the contract and payment of obligations incurred in the performance.
 
-(1) Subject to the provisions of subsection
+(2) The contracting agency may require bid security and a good and sufficient performance bond, a good and sufficient payment bond, or any combination of such bonds, even though the public improvement contract is of a class exempted under subsection (1) of this section.
 
-(2) of this section, the Director of the Oregon Department of Administrative Services, a state contracting agency with procurement authority under ORS 279A.050, a local contract review board or, for contracts described in ORS 279A.050 (3)(b), the Director of Transportation may exempt certain contracts or classes of contracts from all or a portion of the requirement for bid security and from all or a portion of the requirement that good and sufficient bonds be furnished to ensure performance of the contract and payment of obligations incurred in the performance.
+(3) The Director of Transportation may:
 
-(2) The contracting agency may require bid security and a good and sufficient performance bond, a good and sufficient payment bond, or any combination of such bonds, even though the public improvement contract is of a class exempted under subsection
+(a) Exempt contracts or classes of contracts financed from the proceeds of bonds issued under ORS 367.620 (3)(a) from the requirement for bid security and from the requirement that a good and sufficient bond be furnished to ensure performance of the contract; or
 
-(1) of this section.
+(b) Reduce the amount of the required performance bond for contracts or classes of contracts financed from the proceeds of the bonds issued under ORS 367.620 (3)(a) to less than 100 percent of the contract price.
 
-(3) The Director of Transportation may: (a) Exempt contracts or classes of contracts financed from the proceeds of bonds issued under ORS 367.620 (3)(a) from the requirement for bid security and from the requirement that a good and sufficient bond be furnished to ensure performance of the contract; or (b) Reduce the amount of the required performance bond for contracts or classes of contracts financed from the proceeds of the bonds issued under ORS 367.620 (3)(a) to less than 100 percent of the contract price.
-
-(4) Any recoverable damages that exceed the amount of the performance bond required under subsection
-
-(3) of this section shall be the sole responsibility of the Department of Transportation. [2003 c.794 §120; 2003 c.794 §120a; 2007 c.764 §28] 
+(4) Any recoverable damages that exceed the amount of the performance bond required under subsection (3) of this section shall be the sole responsibility of the Department of Transportation. [2003 c.794 §120; 2003 c.794 §120a; 2007 c.764 §28]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,19 @@ ORS 475A.480 — Permit required to perform work for or on behalf of licensee. C
 
 ## Full text
 
-475A.480 Permit required to perform work for or on behalf of licensee.
+475A.480 Permit required to perform work for or on behalf of licensee. (1) An individual who performs work for or on behalf of a licensee must have a valid permit issued by the Oregon Health Authority under ORS 475A.483 if the individual participates in:
 
-(1) An individual who performs work for or on behalf of a licensee must have a valid permit issued by the Oregon Health Authority under ORS 475A.483 if the individual participates in: (a) The provision of psilocybin services at the premises for which the license has been issued; (b) The possession, manufacturing, securing or selling of psilocybin products at the premises for which the license has been issued; (c) The recording of the possession, manufacturing, securing or selling of psilocybin products at the premises for which the license has been issued; or (d) The verification of any document described in ORS 475A.445.
+(a) The provision of psilocybin services at the premises for which the license has been issued;
 
-(2) A licensee must verify that an individual has a valid permit issued under ORS 475A.483 before allowing the individual to perform any work described in subsection
+(b) The possession, manufacturing, securing or selling of psilocybin products at the premises for which the license has been issued;
 
-(1) of this section at the premises for which the license has been issued. [2021 c.1 §65] Note: As originally enacted by the people, the leadline to ORS 475A.480 read “Permit required to perform work for or on behalf of a licensee.” The leadline was changed by editorial action. 
+(c) The recording of the possession, manufacturing, securing or selling of psilocybin products at the premises for which the license has been issued; or
+
+(d) The verification of any document described in ORS 475A.445.
+
+(2) A licensee must verify that an individual has a valid permit issued under ORS 475A.483 before allowing the individual to perform any work described in subsection (1) of this section at the premises for which the license has been issued. [2021 c.1 §65]
+
+Note: As originally enacted by the people, the leadline to ORS 475A.480 read “Permit required to perform work for or on behalf of a licensee.” The leadline was changed by editorial action.
 
 ## Provenance & change history
 

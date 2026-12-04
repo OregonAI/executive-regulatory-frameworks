@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,11 @@ ORS 93.990 — Penalties. Chapter 93 (Conveyancing and Recording), 2025 Edition.
 
 ## Full text
 
-93.990 Penalties.
-
-(1) The giving of a false statement of the true and actual consideration as required by ORS 93.030 is a Class A violation.
+93.990 Penalties. (1) The giving of a false statement of the true and actual consideration as required by ORS 93.030 is a Class A violation.
 
 (2) Any person served with the subpoena mentioned in ORS 93.460 who, without reasonable cause, refuses or neglects to appear, or appearing refuses to answer upon oath touching the matter mentioned in ORS 93.460 shall forfeit to the injured party $100. The person may also be committed to prison as for a contempt by the officer who issued the subpoena until the person submits to answer on oath as aforesaid.
 
-(3) Violation of ORS 93.635 is a Class D violation. [Subsection
-
-(1) enacted as 1967 c.462 §2; subsection
-
-(3) enacted as 1975 c.618 §4; 1977 c.724 §2; 1999 c.1051 §149] 
+(3) Violation of ORS 93.635 is a Class D violation. [Subsection (1) enacted as 1967 c.462 §2; subsection (3) enacted as 1975 c.618 §4; 1977 c.724 §2; 1999 c.1051 §149]
 
 ## Provenance & change history
 

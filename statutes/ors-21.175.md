@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 21.175 — Guardianship filing fees. Chapter 21 (State Court Fees), 2025 Edi
 
 ## Full text
 
-21.175 Guardianship filing fees.
+21.175 Guardianship filing fees. (1) A circuit court shall collect the filing fee established under ORS 21.145 for the filing of the initial documents in a guardianship proceeding and for filing an appearance in a guardianship proceeding.
 
-(1) A circuit court shall collect the filing fee established under ORS 21.145 for the filing of the initial documents in a guardianship proceeding and for filing an appearance in a guardianship proceeding.
-
-(2) The fees established under this section apply to county courts exercising probate jurisdiction. [2011 c.595 §27] 
+(2) The fees established under this section apply to county courts exercising probate jurisdiction. [2011 c.595 §27]
 
 ## Provenance & change history
 

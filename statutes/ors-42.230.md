@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 42.230 — Office of judge in construing instruments. Chapter 42 (Execution,
 
 ## Full text
 
-42.230 Office of judge in construing instruments. In the construction of an instrument, the office of the judge is simply to ascertain and declare what is, in terms or in substance, contained therein, not to insert what has been omitted, or to omit what has been inserted; and where there are several provisions or particulars, such construction is, if possible, to be adopted as will give effect to all. 
+42.230 Office of judge in construing instruments. In the construction of an instrument, the office of the judge is simply to ascertain and declare what is, in terms or in substance, contained therein, not to insert what has been omitted, or to omit what has been inserted; and where there are several provisions or particulars, such construction is, if possible, to be adopted as will give effect to all.
 
 ## Provenance & change history
 

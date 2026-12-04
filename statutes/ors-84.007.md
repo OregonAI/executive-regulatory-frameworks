@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,17 @@ ORS 84.007 — Scope. Chapter 84 (Electronic Transactions), 2025 Edition.
 
 ## Full text
 
-84.007 Scope.
+84.007 Scope. (1) Except as otherwise provided in subsection (2) of this section, ORS 84.001 to 84.061 apply to electronic records and electronic signatures relating to a transaction.
 
-(1) Except as otherwise provided in subsection
+(2) ORS 84.001 to 84.061 do not apply to a transaction to the extent it is governed by:
 
-(2) of this section, ORS 84.001 to 84.061 apply to electronic records and electronic signatures relating to a transaction.
+(a) A law governing the creation and execution of wills, codicils or testamentary trusts; or
 
-(2) ORS 84.001 to 84.061 do not apply to a transaction to the extent it is governed by: (a) A law governing the creation and execution of wills, codicils or testamentary trusts; or (b) The Uniform Commercial Code other than ORS chapters 72 and 72A.
+(b) The Uniform Commercial Code other than ORS chapters 72 and 72A.
 
-(3) ORS 84.001 to 84.061 apply to an electronic record or electronic signature otherwise excluded from the application of ORS 84.001 to 84.061 under subsection
+(3) ORS 84.001 to 84.061 apply to an electronic record or electronic signature otherwise excluded from the application of ORS 84.001 to 84.061 under subsection (2) of this section to the extent it is governed by a law other than those specified in subsection (2) of this section.
 
-(2) of this section to the extent it is governed by a law other than those specified in subsection
-
-(2) of this section.
-
-(4) A transaction subject to ORS 84.001 to 84.061 is also subject to other applicable substantive law. [2001 c.535 §3; 2009 c.181 §103] 
+(4) A transaction subject to ORS 84.001 to 84.061 is also subject to other applicable substantive law. [2001 c.535 §3; 2009 c.181 §103]
 
 ## Provenance & change history
 

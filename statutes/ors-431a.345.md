@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,29 @@ ORS 431A.345 — Prohibition on certain intentionally added chemicals or classes
 
 ## Full text
 
-431A.345 Prohibition on certain intentionally added chemicals or classes of chemicals.
+431A.345 Prohibition on certain intentionally added chemicals or classes of chemicals. (1) A manufacturer may not knowingly manufacture, sell, offer for sale, distribute for sale or distribute for use in this state any cosmetic product that contains any of the following intentionally added chemicals or classes of chemicals above the practical quantification limit:
 
-(1) A manufacturer may not knowingly manufacture, sell, offer for sale, distribute for sale or distribute for use in this state any cosmetic product that contains any of the following intentionally added chemicals or classes of chemicals above the practical quantification limit: (a) Ortho-phthalates; (b) Perfluoroalkyl and polyfluoroalkyl substances; (c) Formaldehyde (CAS Registry Number 50-00-0) and formaldehyde releasing agents; (d) Methylene glycol (CAS Registry Number 463-57-0); (e) Mercury and mercury compounds (CAS Registry Number 7439-97-6); (f) Triclosan (CAS Registry Number 3380-34-5); (g) m-Phenylenediamine and its salts (CAS Registry Number 108-45-2); and (h) o-Phenylenediamine and its salts (CAS Registry Number 95-54-5).
+(a) Ortho-phthalates;
+
+(b) Perfluoroalkyl and polyfluoroalkyl substances;
+
+(c) Formaldehyde (CAS Registry Number 50-00-0) and formaldehyde releasing agents;
+
+(d) Methylene glycol (CAS Registry Number 463-57-0);
+
+(e) Mercury and mercury compounds (CAS Registry Number 7439-97-6);
+
+(f) Triclosan (CAS Registry Number 3380-34-5);
+
+(g) m-Phenylenediamine and its salts (CAS Registry Number 108-45-2); and
+
+(h) o-Phenylenediamine and its salts (CAS Registry Number 95-54-5).
 
 (2) A manufacturer may not knowingly manufacture, sell, offer for sale, distribute for sale or distribute for use in this state any cosmetic product that contains lead or lead compounds (CAS Registry Number 7439-92-1) at 10 parts per million or above, or as otherwise determined by the Oregon Health Authority by rule.
 
-(3) Notwithstanding ORS 431A.330 (4)(c)(C), the prohibition on chemicals under this section applies to cosmetic products even if the product contains drug ingredients regulated by the United States Food and Drug Administration. [2023 c.575 §4] Note: 431A.345 becomes operative January 1, 2027. See section 6, chapter 575, Oregon Laws 2023. 
+(3) Notwithstanding ORS 431A.330 (4)(c)(C), the prohibition on chemicals under this section applies to cosmetic products even if the product contains drug ingredients regulated by the United States Food and Drug Administration. [2023 c.575 §4]
+
+Note: 431A.345 becomes operative January 1, 2027. See section 6, chapter 575, Oregon Laws 2023.
 
 ## Provenance & change history
 

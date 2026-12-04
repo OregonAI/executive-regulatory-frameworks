@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 65.137 — No requirement for members. Chapter 65 (Nonprofit Corporations), 
 
 ## Full text
 
-65.137 No requirement for members. A corporation does not need to have members and does not have members unless the corporation’s articles of incorporation state that the corporation has members. [1989 c.1010 §41; 2019 c.174 §30] (Members’ Rights and Obligations) 
+65.137 No requirement for members. A corporation does not need to have members and does not have members unless the corporation’s articles of incorporation state that the corporation has members. [1989 c.1010 §41; 2019 c.174 §30]
+
+(Members’ Rights and Obligations)
 
 ## Provenance & change history
 

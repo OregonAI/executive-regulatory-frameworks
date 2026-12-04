@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 87.088 — Release of lien or return of money. Chapter 87 (Statutory Liens),
 
 (2) The person who filed the bond or deposited the money presents a certified copy of a court’s order for the release of the bond or all or some of the money to the person.
 
-(3) The person who filed the bond or deposited the money presents a written release of lien signed by the lien claimant. [1975 c.466 §22; 1999 c.654 §5; 2009 c.513 §3] 
+(3) The person who filed the bond or deposited the money presents a written release of lien signed by the lien claimant. [1975 c.466 §22; 1999 c.654 §5; 2009 c.513 §3]
 
 ## Provenance & change history
 

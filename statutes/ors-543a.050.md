@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 543A.050 — Application report. Chapter 543A (Chapter 543A), 2025 Edition.
 
 ## Full text
 
-543A.050 Application report. In accordance with the schedule established pursuant to ORS 543A.045, and after conducting the studies and collecting the additional information identified at the public scoping meeting under ORS 543A.045, the applicant shall prepare an application report and file the report with the Hydroelectric Application Review Team. The application report shall include study results, proposed mitigation measures, applicable state statutes and rules and any necessary changes to the operation of the hydroelectric project required to comply with such statutes and rules. [1997 c.449 §10] 
+543A.050 Application report. In accordance with the schedule established pursuant to ORS 543A.045, and after conducting the studies and collecting the additional information identified at the public scoping meeting under ORS 543A.045, the applicant shall prepare an application report and file the report with the Hydroelectric Application Review Team. The application report shall include study results, proposed mitigation measures, applicable state statutes and rules and any necessary changes to the operation of the hydroelectric project required to comply with such statutes and rules. [1997 c.449 §10]
 
 ## Provenance & change history
 

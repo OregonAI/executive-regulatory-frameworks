@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 53.255 — Discharge of defendant upon finding the defendant not guilty. Cha
 
 ## Full text
 
-53.255 Discharge of defendant upon finding the defendant not guilty. When the defendant is found not guilty by the justice or a jury, the defendant shall be immediately discharged. [Formerly 156.270] 
+53.255 Discharge of defendant upon finding the defendant not guilty. When the defendant is found not guilty by the justice or a jury, the defendant shall be immediately discharged. [Formerly 156.270]
 
 ## Provenance & change history
 

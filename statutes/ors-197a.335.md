@@ -23,7 +23,7 @@ enacted: 2024
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 197A.335 — Determination of housing capacity and accommodation of needed h
 
 ## Full text
 
-197A.335 Determination of housing capacity and accommodation of needed housing by Metro cities.
-
-(1) At least once every six years, by a date scheduled by the Land Conservation and Development Commission, a city that is within Metro and has a population of 10,000 or greater shall determine its needed housing under ORS 197A.018 and inventory the supply of buildable lands within the city and determine the housing capacity of the buildable lands.
+197A.335 Determination of housing capacity and accommodation of needed housing by Metro cities. (1) At least once every six years, by a date scheduled by the Land Conservation and Development Commission, a city that is within Metro and has a population of 10,000 or greater shall determine its needed housing under ORS 197A.018 and inventory the supply of buildable lands within the city and determine the housing capacity of the buildable lands.
 
 (2) The housing capacity determination and the needed housing analysis conducted under this section must be adopted as part of the city’s comprehensive plan no later than one year after completion of the needed housing analysis.
 
-(3) If the housing capacity and needed housing analysis conducted under this section demonstrates a housing need, the city shall amend its comprehensive plan or land use regulations or take actions to update or implement its housing production strategy to include new measures that demonstrably increase the likelihood that development of needed housing will occur for the type, mix, affordability and densities sufficient to accommodate needed housing for the next 20 years. [Formerly 197.297; 2024 c.102 §43] 
+(3) If the housing capacity and needed housing analysis conducted under this section demonstrates a housing need, the city shall amend its comprehensive plan or land use regulations or take actions to update or implement its housing production strategy to include new measures that demonstrably increase the likelihood that development of needed housing will occur for the type, mix, affordability and densities sufficient to accommodate needed housing for the next 20 years. [Formerly 197.297; 2024 c.102 §43]
 
 ## Provenance & change history
 

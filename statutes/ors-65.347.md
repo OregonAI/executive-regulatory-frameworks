@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 65.347 — Waiver of notice. Chapter 65 (Nonprofit Corporations), 2025 Editi
 
 ## Full text
 
-65.347 Waiver of notice.
+65.347 Waiver of notice. (1) A director may at any time waive any notice required by this chapter, the articles of incorporation or bylaws. Except as provided in subsection (2) of this section, the waiver must be in writing and may be a document that is transmitted electronically. The waiver must also be signed by the director entitled to the notice, must specify the meeting for which notice is waived and must be filed with the minutes or the corporate records.
 
-(1) A director may at any time waive any notice required by this chapter, the articles of incorporation or bylaws. Except as provided in subsection
-
-(2) of this section, the waiver must be in writing and may be a document that is transmitted electronically. The waiver must also be signed by the director entitled to the notice, must specify the meeting for which notice is waived and must be filed with the minutes or the corporate records.
-
-(2) A director’s attendance at or participation in a meeting waives any required notice to the director of the meeting unless the director, at the beginning of the meeting, or promptly upon the director’s arrival, objects to holding the meeting or transacting business at the meeting and does not thereafter vote for or assent to any action taken at the meeting. [1989 c.1010 §85; 2019 c.174 §63] 
+(2) A director’s attendance at or participation in a meeting waives any required notice to the director of the meeting unless the director, at the beginning of the meeting, or promptly upon the director’s arrival, objects to holding the meeting or transacting business at the meeting and does not thereafter vote for or assent to any action taken at the meeting. [1989 c.1010 §85; 2019 c.174 §63]
 
 ## Provenance & change history
 

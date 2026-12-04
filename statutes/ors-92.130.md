@@ -23,7 +23,7 @@ enacted: 1955
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 92.130 — Additional tracings transferred to county surveyor; replacing los
 
 ## Full text
 
-92.130 Additional tracings transferred to county surveyor; replacing lost or destroyed records. Any additional tracings of subdivision or partition plats as mentioned in ORS 92.120 other than the one copy filed with the county surveyor shall be transferred to the county surveyor who then shall keep them well bound and safeguarded as required by law. If the original subdivision or partition plat or copy thereof is lost, destroyed, mutilated or missing from the county records, the county surveyor shall make a copy thereof, and file it in the proper office of record. Each such copy made by the county surveyor pursuant to this section shall bear a certificate of the surveyor that it was made in compliance with this section, and that it is a true copy of the original record. [Amended by 1955 c.756 §17; 1989 c.772 §19] 
+92.130 Additional tracings transferred to county surveyor; replacing lost or destroyed records. Any additional tracings of subdivision or partition plats as mentioned in ORS 92.120 other than the one copy filed with the county surveyor shall be transferred to the county surveyor who then shall keep them well bound and safeguarded as required by law. If the original subdivision or partition plat or copy thereof is lost, destroyed, mutilated or missing from the county records, the county surveyor shall make a copy thereof, and file it in the proper office of record. Each such copy made by the county surveyor pursuant to this section shall bear a certificate of the surveyor that it was made in compliance with this section, and that it is a true copy of the original record. [Amended by 1955 c.756 §17; 1989 c.772 §19]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 285B.575 — Issuance of revenue bonds. Chapter 285B (Chapter 285B), 2025 Ed
 
 ## Full text
 
-285B.575 Issuance of revenue bonds.
+285B.575 Issuance of revenue bonds. (1) At the request of the Oregon Business Development Department, the State Treasurer may issue in the name of the State of Oregon revenue bonds secured by moneys paid to the Water Fund and pledged to finance or refinance in whole or in part the cost of a water project. The revenue bonds issued under this section shall be issued in the manner prescribed by ORS chapter 286A, and refunding bonds may be issued to refinance the revenue bonds.
 
-(1) At the request of the Oregon Business Development Department, the State Treasurer may issue in the name of the State of Oregon revenue bonds secured by moneys paid to the Water Fund and pledged to finance or refinance in whole or in part the cost of a water project. The revenue bonds issued under this section shall be issued in the manner prescribed by ORS chapter 286A, and refunding bonds may be issued to refinance the revenue bonds.
-
-(2) The department or the State Treasurer may appoint bond counsel as prescribed under ORS 286A.130. [Formerly 285.952; 2001 c.536 §3; 2003 c.794 §242; 2007 c.783 §108; 2009 c.830 §124] 
+(2) The department or the State Treasurer may appoint bond counsel as prescribed under ORS 286A.130. [Formerly 285.952; 2001 c.536 §3; 2003 c.794 §242; 2007 c.783 §108; 2009 c.830 §124]
 
 ## Provenance & change history
 

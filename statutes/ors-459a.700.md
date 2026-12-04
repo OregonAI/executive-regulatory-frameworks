@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -88,7 +88,7 @@ ORS 459A.700 — Definitions for ORS 459A.700 to 459A.754. Chapter 459A (Chapter
 
 (19) “Water and flavored water” means any beverage identified through the use of letters, words or symbols on its product label as a type of water.
 
-(20) “Wine” has the meaning given that term in ORS 471.001, except that “wine” does not mean hard seltzer or kombucha. [Formerly 459.810; 2007 c.303 §1; 2011 c.277 §1; 2019 c.279 §1; 2019 c.366 §1; 2021 c.351 §23; 2025 c.266 §7] 
+(20) “Wine” has the meaning given that term in ORS 471.001, except that “wine” does not mean hard seltzer or kombucha. [Formerly 459.810; 2007 c.303 §1; 2011 c.277 §1; 2019 c.279 §1; 2019 c.366 §1; 2021 c.351 §23; 2025 c.266 §7]
 
 ## Provenance & change history
 

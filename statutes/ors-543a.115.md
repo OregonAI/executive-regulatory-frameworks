@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 543A.115 — Final unified state position. Chapter 543A (Chapter 543A), 2025
 
 ## Full text
 
-543A.115 Final unified state position.
-
-(1) Upon receipt of the Department of Environmental Quality’s water quality certification decision, the Hydroelectric Application Review Team shall prepare a final unified state position. The final unified state position shall take into consideration public comments received, shall be consistent with the Department of Environmental Quality’s water quality certification decision and shall incorporate conditions attached to any certification by the Director of the Department of Environmental Quality pursuant to 33 U.S.C. 1341(d). The final unified state position also shall include recommendations under 16 U.S.C. 803(j), any other conditions recommended for inclusion in the federal license for the project and any additional information requests to be addressed in the federal proceeding. The team also shall prepare a proposed final order on reauthorization of a water right for the project.
+543A.115 Final unified state position. (1) Upon receipt of the Department of Environmental Quality’s water quality certification decision, the Hydroelectric Application Review Team shall prepare a final unified state position. The final unified state position shall take into consideration public comments received, shall be consistent with the Department of Environmental Quality’s water quality certification decision and shall incorporate conditions attached to any certification by the Director of the Department of Environmental Quality pursuant to 33 U.S.C. 1341(d). The final unified state position also shall include recommendations under 16 U.S.C. 803(j), any other conditions recommended for inclusion in the federal license for the project and any additional information requests to be addressed in the federal proceeding. The team also shall prepare a proposed final order on reauthorization of a water right for the project.
 
 (2) The team shall provide the final unified state position to the applicant and to the Federal Energy Regulatory Commission. The team shall submit the proposed final order on reauthorization of the water right to the Water Resources Department. Upon receipt of the proposed final order, the department shall complete processing of the application for reauthorization of the water right in accordance with the provisions of ORS 543A.120 to 543A.300.
 

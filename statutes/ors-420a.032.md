@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -55,15 +55,11 @@ ORS 420A.032 — Revolving fund. Chapter 420A (Chapter 420A), 2025 Edition.
 
 ## Full text
 
-420A.032 Revolving fund.
+420A.032 Revolving fund. (1) Upon written request of the Oregon Youth Authority, the Oregon Department of Administrative Services shall establish a revolving fund by drawing warrants on amounts appropriated to the Oregon Youth Authority for operating expenses. The revolving fund shall be deposited with the State Treasurer, to be held in a special account against which the Oregon Youth Authority may draw checks.
 
-(1) Upon written request of the Oregon Youth Authority, the Oregon Department of Administrative Services shall establish a revolving fund by drawing warrants on amounts appropriated to the Oregon Youth Authority for operating expenses. The revolving fund shall be deposited with the State Treasurer, to be held in a special account against which the Oregon Youth Authority may draw checks.
+(2) The revolving fund established under subsection (1) of this section may be used by the Oregon Youth Authority to pay expenses of youth authority operations when it is appropriate to make immediate payments for goods and services, including advance payments of travel expenses or emergency payroll draws.
 
-(2) The revolving fund established under subsection
-
-(1) of this section may be used by the Oregon Youth Authority to pay expenses of youth authority operations when it is appropriate to make immediate payments for goods and services, including advance payments of travel expenses or emergency payroll draws.
-
-(3) The revolving fund shall be reimbursed by funds drawn as authorized by law and charged against the appropriate fund or account. [1995 c.422 §12] 
+(3) The revolving fund shall be reimbursed by funds drawn as authorized by law and charged against the appropriate fund or account. [1995 c.422 §12]
 
 ## Provenance & change history
 

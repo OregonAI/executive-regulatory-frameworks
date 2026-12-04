@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 74.2010 — Status of collecting bank as agent and provisional status of cre
 
 ## Full text
 
-74.2010 Status of collecting bank as agent and provisional status of credits; applicability of chapter; item indorsed “pay any bank.”
+74.2010 Status of collecting bank as agent and provisional status of credits; applicability of chapter; item indorsed “pay any bank.” (1) Unless a contrary intent clearly appears and before the time that a settlement given by a collecting bank for an item is or becomes final the bank, with respect to the item, is an agent or subagent of the owner of the item and any settlement given for the item is provisional. This provision applies regardless of the form of indorsement or lack of indorsement and even though credit given for the item is subject to immediate withdrawal as of right or is in fact withdrawn; but the continuance of ownership of an item by its owner and any rights of the owner to proceeds of the item are subject to rights of a collecting bank, such as those resulting from outstanding advances on the item and rights of recoupment or setoff. If an item is handled by banks for purposes of presentment, payment, collection or return, the relevant provisions of this chapter apply even though action of the parties clearly establishes that a particular bank has purchased the item and is the owner of it.
 
-(1) Unless a contrary intent clearly appears and before the time that a settlement given by a collecting bank for an item is or becomes final the bank, with respect to the item, is an agent or subagent of the owner of the item and any settlement given for the item is provisional. This provision applies regardless of the form of indorsement or lack of indorsement and even though credit given for the item is subject to immediate withdrawal as of right or is in fact withdrawn; but the continuance of ownership of an item by its owner and any rights of the owner to proceeds of the item are subject to rights of a collecting bank, such as those resulting from outstanding advances on the item and rights of recoupment or setoff. If an item is handled by banks for purposes of presentment, payment, collection or return, the relevant provisions of this chapter apply even though action of the parties clearly establishes that a particular bank has purchased the item and is the owner of it.
+(2) After an item has been indorsed with the words “pay any bank” or the like, only a bank may acquire the rights of a holder until the item has been:
 
-(2) After an item has been indorsed with the words “pay any bank” or the like, only a bank may acquire the rights of a holder until the item has been: (a) Returned to the customer initiating collection; or (b) Specially indorsed by a bank to a person who is not a bank. [1961 c.726 §74.2010; 1993 c.545 §84] 
+(a) Returned to the customer initiating collection; or
+
+(b) Specially indorsed by a bank to a person who is not a bank. [1961 c.726 §74.2010; 1993 c.545 §84]
 
 ## Provenance & change history
 

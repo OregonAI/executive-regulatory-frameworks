@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,11 @@ ORS 459A.730 — Decision upon certification applications; review and withdrawal
 
 ## Full text
 
-459A.730 Decision upon certification applications; review and withdrawal of certifications.
-
-(1) Unless an application for certification under ORS 459A.725 is denied by the Oregon Liquor and Cannabis Commission within 60 days after the filing of the application, the beverage container shall be deemed certified.
+459A.730 Decision upon certification applications; review and withdrawal of certifications. (1) Unless an application for certification under ORS 459A.725 is denied by the Oregon Liquor and Cannabis Commission within 60 days after the filing of the application, the beverage container shall be deemed certified.
 
 (2) The commission may review at any time certification of a beverage container. If after such review, with written notice and hearing afforded to the person who filed the application for certification under ORS 459A.725, the commission determines the container is no longer qualified for certification, it shall withdraw certification.
 
-(3) Withdrawal of certification shall be effective not less than 30 days after written notice to the person who filed the application for certification under ORS 459A.725 and to the manufacturers referred to in ORS 459A.725 (2). [Formerly 459.870; 2021 c.351 §30] 
+(3) Withdrawal of certification shall be effective not less than 30 days after written notice to the person who filed the application for certification under ORS 459A.725 and to the manufacturers referred to in ORS 459A.725 (2). [Formerly 459.870; 2021 c.351 §30]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 181A.030 — Superintendent of State Police; appointment; confirmation; remo
 
 ## Full text
 
-181A.030 Superintendent of State Police; appointment; confirmation; removal. The Superintendent of State Police shall be the executive and administrative head of the Department of State Police. Subject to confirmation by the Senate in the manner provided in ORS 171.562 and 171.565, the Governor shall appoint the superintendent for a term of four years. The Governor may remove the superintendent for inefficiency or malfeasance in office after charges have been preferred and a hearing granted. [Formerly 181.200] 
+181A.030 Superintendent of State Police; appointment; confirmation; removal. The Superintendent of State Police shall be the executive and administrative head of the Department of State Police. Subject to confirmation by the Senate in the manner provided in ORS 171.562 and 171.565, the Governor shall appoint the superintendent for a term of four years. The Governor may remove the superintendent for inefficiency or malfeasance in office after charges have been preferred and a hearing granted. [Formerly 181.200]
 
 ## Provenance & change history
 

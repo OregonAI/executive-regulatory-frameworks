@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,21 @@ ORS 60.134 — Terms of class or series determined by board of directors. Chapte
 
 ## Full text
 
-60.134 Terms of class or series determined by board of directors.
-
-(1) If the articles of incorporation so provide, the board of directors may determine, in whole or part, the preferences, limitations and relative rights, subject to the requirements of ORS 60.131, of any class of shares before the issuance of any shares of that class or one or more series within a class before the issuance of any shares of that series.
+60.134 Terms of class or series determined by board of directors. (1) If the articles of incorporation so provide, the board of directors may determine, in whole or part, the preferences, limitations and relative rights, subject to the requirements of ORS 60.131, of any class of shares before the issuance of any shares of that class or one or more series within a class before the issuance of any shares of that series.
 
 (2) Each series of a class must be given a distinguishing designation.
 
 (3) All shares of a series must have preferences, limitations and relative rights identical with those of other shares of the same series and, except to the extent otherwise provided in the description of the series, of those of other series of the same class.
 
-(4) Before issuing any shares of a class or series created under this section, the corporation must deliver to the office for filing, articles of amendment which are effective without shareholder action, that set forth: (a) The name of the corporation; (b) The text of the amendment determining the terms of the class or series of shares; (c) The date it was adopted; and (d) A statement that the amendment was duly adopted by the board of directors. [1987 c.52 §34; 1989 c.1040 §10] 
+(4) Before issuing any shares of a class or series created under this section, the corporation must deliver to the office for filing, articles of amendment which are effective without shareholder action, that set forth:
+
+(a) The name of the corporation;
+
+(b) The text of the amendment determining the terms of the class or series of shares;
+
+(c) The date it was adopted; and
+
+(d) A statement that the amendment was duly adopted by the board of directors. [1987 c.52 §34; 1989 c.1040 §10]
 
 ## Provenance & change history
 

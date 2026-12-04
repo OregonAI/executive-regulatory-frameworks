@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,15 +50,13 @@ ORS 659A.890 — Civil action for violation of ORS 659A.865. Chapter 659A (Chapt
 
 ## Full text
 
-659A.890 Civil action for violation of ORS 659A.865.
+659A.890 Civil action for violation of ORS 659A.865. (1) Any person aggrieved by a violation of ORS 659A.865 may bring a civil action in the manner provided by ORS 659A.885 (3) and recover the same relief as provided by ORS 659A.885 (3) for unlawful practices.
 
-(1) Any person aggrieved by a violation of ORS 659A.865 may bring a civil action in the manner provided by ORS 659A.885
+(2) As a defense to any cause of action arising under this section, the defendant may plead and prove that either:
 
-(3) and recover the same relief as provided by ORS 659A.885
+(a) Subsequent to the defendant’s conduct on which the plaintiff bases the cause of action, the complaint under ORS 659A.820 has been dismissed by the Commissioner of the Bureau of Labor and Industries or deputy, or the court, either for want of evidence to proceed to a hearing or for lack of merit after such hearing; or
 
-(3) for unlawful practices.
-
-(2) As a defense to any cause of action arising under this section, the defendant may plead and prove that either: (a) Subsequent to the defendant’s conduct on which the plaintiff bases the cause of action, the complaint under ORS 659A.820 has been dismissed by the Commissioner of the Bureau of Labor and Industries or deputy, or the court, either for want of evidence to proceed to a hearing or for lack of merit after such hearing; or (b) In the case of the sale of real property, defendant’s conduct giving rise to plaintiff’s cause of action was neither committed within the first two years after notice by the commissioner or deputy of the filing of the complaint under ORS 659A.820, nor within any extended period of time obtained at the request of respondent for disposition of the case. [Formerly 659.105]
+(b) In the case of the sale of real property, defendant’s conduct giving rise to plaintiff’s cause of action was neither committed within the first two years after notice by the commissioner or deputy of the filing of the complaint under ORS 659A.820, nor within any extended period of time obtained at the request of respondent for disposition of the case. [Formerly 659.105]
 
 ## Provenance & change history
 

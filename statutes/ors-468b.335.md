@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 468B.335 — Effect of federal regulations of oil spillage. Chapter 468B (Ch
 
 ## Full text
 
-468B.335 Effect of federal regulations of oil spillage. Nothing in ORS 468.020, 468.095, 468.140
-
-(3) and 468B.300 to 468B.500 or the rules adopted thereunder shall require or prohibit any act if such requirement or prohibition is in conflict with any applicable federal law or regulation. [Formerly 449.175 and then 468.815] 
+468B.335 Effect of federal regulations of oil spillage. Nothing in ORS 468.020, 468.095, 468.140 (3) and 468B.300 to 468B.500 or the rules adopted thereunder shall require or prohibit any act if such requirement or prohibition is in conflict with any applicable federal law or regulation. [Formerly 449.175 and then 468.815]
 
 ## Provenance & change history
 

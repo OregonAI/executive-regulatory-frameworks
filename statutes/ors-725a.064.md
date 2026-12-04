@@ -23,7 +23,7 @@ enacted: 2010
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -59,17 +59,23 @@ ORS 725A.064 — Prohibited conduct for payday loan lender. Chapter 725A (Short-
 
 (3) Make or renew a payday loan for a term of less than 31 days.
 
-(4) Charge a consumer a fee or interest other than a fee or interest described in subsection
+(4) Charge a consumer a fee or interest other than a fee or interest described in subsection (1) or (2) of this section or in ORS 725A.060 (1)(c) or (d).
 
-(1) or
+(5) Include in a payday loan contract:
 
-(2) of this section or in ORS 725A.060 (1)(c) or (d).
+(a) A hold-harmless clause;
 
-(5) Include in a payday loan contract: (a) A hold-harmless clause; (b) A confession of judgment or other waiver of the right to notice and the opportunity to be heard in an action; (c) A provision in which the consumer agrees not to assert against the lender or a holder in due course a claim or defense arising out of the contract; or (d) An executory waiver or a limitation of exemption from attachment, execution or other process on real or personal property the consumer holds, owns or is due, unless the waiver or limitation applies only to property that is subject to a security interest executed in connection with the loan.
+(b) A confession of judgment or other waiver of the right to notice and the opportunity to be heard in an action;
+
+(c) A provision in which the consumer agrees not to assert against the lender or a holder in due course a claim or defense arising out of the contract; or
+
+(d) An executory waiver or a limitation of exemption from attachment, execution or other process on real or personal property the consumer holds, owns or is due, unless the waiver or limitation applies only to property that is subject to a security interest executed in connection with the loan.
 
 (6) Renew an existing payday loan more than two times.
 
-(7) Make a new payday loan to a consumer within seven days after the date on which the consumer fully repays a previous payday loan. [2010 c.23 §21; 2019 c.188 §3] (Enforcement) 
+(7) Make a new payday loan to a consumer within seven days after the date on which the consumer fully repays a previous payday loan. [2010 c.23 §21; 2019 c.188 §3]
+
+(Enforcement)
 
 ## Provenance & change history
 

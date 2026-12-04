@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,7 +60,7 @@ ORS 276A.500 — Definitions. Chapter 276A (Information Technology), 2025 Editio
 
 (5) “Geospatial framework data” means geographic information that a public body, under applicable provisions of law or on the basis of scientific methodology, technical standards or technical expertise, creates, generates, provides or aggregates and that the Oregon Geographic Information Council, in consultation with the public body, identifies as necessary to support the business processes of a governmental agency.
 
-(6) “Public body” has the meaning given that term in ORS 174.109. [2017 c.166 §1] 
+(6) “Public body” has the meaning given that term in ORS 174.109. [2017 c.166 §1]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 279A.800 — Consideration of whether bidder or proposer owes liquidated and
 
 ## Full text
 
-279A.800 Consideration of whether bidder or proposer owes liquidated and delinquent debt to state. In addition to making a determination concerning a bidder’s or proposer’s responsibility under ORS 279B.110 or 279C.375, a contracting agency as part of the contracting agency’s evaluation of a bid or proposal may consider at any time before executing a public contract with the bidder or proposer whether the bidder or proposer owes a liquidated and delinquent debt to the state. [2019 c.124 §2] 
+279A.800 Consideration of whether bidder or proposer owes liquidated and delinquent debt to state. In addition to making a determination concerning a bidder’s or proposer’s responsibility under ORS 279B.110 or 279C.375, a contracting agency as part of the contracting agency’s evaluation of a bid or proposal may consider at any time before executing a public contract with the bidder or proposer whether the bidder or proposer owes a liquidated and delinquent debt to the state. [2019 c.124 §2]
 
 ## Provenance & change history
 

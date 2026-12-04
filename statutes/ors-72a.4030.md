@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 72A.4030 — Retraction of anticipatory repudiation. Chapter 72A (Leases), 2
 
 ## Full text
 
-72A.4030 Retraction of anticipatory repudiation.
-
-(1) Until the repudiating party’s next performance is due, the repudiating party can retract the repudiation unless, since the repudiation, the aggrieved party has canceled the lease contract or materially changed the aggrieved party’s position or otherwise indicated that the aggrieved party considers the repudiation final.
+72A.4030 Retraction of anticipatory repudiation. (1) Until the repudiating party’s next performance is due, the repudiating party can retract the repudiation unless, since the repudiation, the aggrieved party has canceled the lease contract or materially changed the aggrieved party’s position or otherwise indicated that the aggrieved party considers the repudiation final.
 
 (2) Retraction may be by any method that clearly indicates to the aggrieved party that the repudiating party intends to perform under the lease contract and includes any assurance demanded under ORS 72A.4010.
 
-(3) Retraction reinstates a repudiating party’s rights under a lease contract with due excuse and allowance to the aggrieved party for any delay occasioned by the repudiation. [1989 c.676 §43] 
+(3) Retraction reinstates a repudiating party’s rights under a lease contract with due excuse and allowance to the aggrieved party for any delay occasioned by the repudiation. [1989 c.676 §43]
 
 ## Provenance & change history
 

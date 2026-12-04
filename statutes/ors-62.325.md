@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 62.325 — Voting requirements of articles. Chapter 62 (Cooperatives), 2025 
 
 ## Full text
 
-62.325 Voting requirements of articles. Whenever the articles require the vote of a greater proportion of the members or shareholders than required by this chapter, the articles shall control. [1957 c.716 §30] 
+62.325 Voting requirements of articles. Whenever the articles require the vote of a greater proportion of the members or shareholders than required by this chapter, the articles shall control. [1957 c.716 §30]
 
 ## Provenance & change history
 

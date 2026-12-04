@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 70.370 — Correction of application. Chapter 70 (Limited Partnerships), 202
 
 ## Full text
 
-70.370 Correction of application. If any statement in the application for registration of a foreign limited partnership was false when made or any arrangements or other facts described have changed, making the application inaccurate in any respect, the foreign limited partnership shall promptly submit for filing to the Office of Secretary of State a certificate, signed by a general partner, correcting the statement. [1985 c.677 §53; 1987 c.543 §30a] 
+70.370 Correction of application. If any statement in the application for registration of a foreign limited partnership was false when made or any arrangements or other facts described have changed, making the application inaccurate in any respect, the foreign limited partnership shall promptly submit for filing to the Office of Secretary of State a certificate, signed by a general partner, correcting the statement. [1985 c.677 §53; 1987 c.543 §30a]
 
 ## Provenance & change history
 

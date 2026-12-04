@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 91.080 — Termination when expiration of tenancy fixed by terms of lease. C
 
 ## Full text
 
-91.080 Termination when expiration of tenancy fixed by terms of lease. A tenant entering into the possession of real estate may, by the terms of the lease, fix the date of expiration of the tenancy, and when so fixed, no notice is required to render the holding of the tenant wrongful and by force after the expiration of the term as fixed by the lease. 
+91.080 Termination when expiration of tenancy fixed by terms of lease. A tenant entering into the possession of real estate may, by the terms of the lease, fix the date of expiration of the tenancy, and when so fixed, no notice is required to render the holding of the tenant wrongful and by force after the expiration of the term as fixed by the lease.
 
 ## Provenance & change history
 

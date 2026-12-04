@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,11 @@ ORS 97.784 — Executive secretary; support services. Chapter 97 (Rights and Dut
 
 ## Full text
 
-97.784 Executive secretary; support services. The State Parks and Recreation Department shall provide support services to the Oregon Commission on Historic Cemeteries. One staff person of the department shall be the executive secretary of the commission. [1999 c.731 §8; 2003 c.173 §7] Note: See note under 97.772. CEMETERY CARE 
+97.784 Executive secretary; support services. The State Parks and Recreation Department shall provide support services to the Oregon Commission on Historic Cemeteries. One staff person of the department shall be the executive secretary of the commission. [1999 c.731 §8; 2003 c.173 §7]
+
+Note: See note under 97.772.
+
+CEMETERY CARE
 
 ## Provenance & change history
 

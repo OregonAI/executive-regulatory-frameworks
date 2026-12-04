@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,7 +60,7 @@ ORS 10.255 — Record of persons summoned to serve as jurors. Chapter 10 (Juries
 
 (5) Those who attended and were not discharged or deferred.
 
-(6) The per diem fees and mileage due to each entitled thereto. [1985 c.703 §17] 
+(6) The per diem fees and mileage due to each entitled thereto. [1985 c.703 §17]
 
 ## Provenance & change history
 

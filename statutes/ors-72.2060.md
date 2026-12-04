@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 72.2060 — Offer and acceptance in formation of contract. Chapter 72 (Sales
 
 ## Full text
 
-72.2060 Offer and acceptance in formation of contract.
+72.2060 Offer and acceptance in formation of contract. (1) Unless otherwise unambiguously indicated by the language or circumstances:
 
-(1) Unless otherwise unambiguously indicated by the language or circumstances: (a) An offer to make a contract shall be construed as inviting acceptance in any manner and by any medium reasonable in the circumstances; (b) An order or other offer to buy goods for prompt or current shipment shall be construed as inviting acceptance either by a prompt promise to ship or by the prompt or current shipment of conforming or nonconforming goods, but such a shipment of nonconforming goods does not constitute an acceptance if the seller seasonably notifies the buyer that the shipment is offered only as an accommodation to the buyer.
+(a) An offer to make a contract shall be construed as inviting acceptance in any manner and by any medium reasonable in the circumstances;
 
-(2) Where the beginning of a requested performance is a reasonable mode of acceptance an offeror who is not notified of acceptance within a reasonable time may treat the offer as having lapsed before acceptance. [1961 c.726 §72.2060] 
+(b) An order or other offer to buy goods for prompt or current shipment shall be construed as inviting acceptance either by a prompt promise to ship or by the prompt or current shipment of conforming or nonconforming goods, but such a shipment of nonconforming goods does not constitute an acceptance if the seller seasonably notifies the buyer that the shipment is offered only as an accommodation to the buyer.
+
+(2) Where the beginning of a requested performance is a reasonable mode of acceptance an offeror who is not notified of acceptance within a reasonable time may treat the offer as having lapsed before acceptance. [1961 c.726 §72.2060]
 
 ## Provenance & change history
 

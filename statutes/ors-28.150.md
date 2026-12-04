@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 28.150 — Uniformity of interpretation. Chapter 28 (Declaratory Judgments; 
 
 ## Full text
 
-28.150 Uniformity of interpretation. This chapter shall be so interpreted and construed as to effectuate its general purpose to make uniform the law of those states which enact it, and to harmonize, as far as possible, with federal laws and regulations on the subject of declaratory judgments. [Amended by 2003 c.576 §307] 
+28.150 Uniformity of interpretation. This chapter shall be so interpreted and construed as to effectuate its general purpose to make uniform the law of those states which enact it, and to harmonize, as far as possible, with federal laws and regulations on the subject of declaratory judgments. [Amended by 2003 c.576 §307]
 
 ## Provenance & change history
 

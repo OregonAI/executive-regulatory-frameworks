@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,9 @@ ORS 65.036 — Private foundations. Chapter 65 (Nonprofit Corporations), 2025 Ed
 
 (4) Not make any investments in such a manner as to subject the corporation to taxes on investments which jeopardize charitable purposes as provided in section 4944 of the Internal Revenue Code of 1986; and
 
-(5) Not make any taxable expenditures as defined in section 4945(d) of the Internal Revenue Code of 1986. [1989 c.1010 §16] (Judicial Relief) 
+(5) Not make any taxable expenditures as defined in section 4945(d) of the Internal Revenue Code of 1986. [1989 c.1010 §16]
+
+(Judicial Relief)
 
 ## Provenance & change history
 

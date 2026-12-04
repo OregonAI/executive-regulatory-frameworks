@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 84.025 — Attribution and effect of electronic record and electronic signat
 
 ## Full text
 
-84.025 Attribution and effect of electronic record and electronic signature.
+84.025 Attribution and effect of electronic record and electronic signature. (1) An electronic record or electronic signature is attributable to a person if it was the act of the person. The act of the person may be shown in any manner, including a showing of the efficacy of any security procedure applied to determine the person to which the electronic record or electronic signature was attributable.
 
-(1) An electronic record or electronic signature is attributable to a person if it was the act of the person. The act of the person may be shown in any manner, including a showing of the efficacy of any security procedure applied to determine the person to which the electronic record or electronic signature was attributable.
-
-(2) The effect of an electronic record or electronic signature attributed to a person under subsection
-
-(1) of this section is determined from the context and surrounding circumstances at the time of its creation, execution or adoption, including the parties’ agreement, if any, and otherwise as provided by law. [2001 c.535 §9] 
+(2) The effect of an electronic record or electronic signature attributed to a person under subsection (1) of this section is determined from the context and surrounding circumstances at the time of its creation, execution or adoption, including the parties’ agreement, if any, and otherwise as provided by law. [2001 c.535 §9]
 
 ## Provenance & change history
 

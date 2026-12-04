@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 37.270 — Recovery of costs related to secured property. Chapter 37 (Receiv
 
 ## Full text
 
-37.270 Recovery of costs related to secured property. A receiver may recover from property securing a secured claim the necessary costs and expenses of preserving, or disposing of, the property to the extent of any benefit to the holder of such claim, including the payment of all ad valorem property taxes with respect to the property. [2017 c.358 §27] 
+37.270 Recovery of costs related to secured property. A receiver may recover from property securing a secured claim the necessary costs and expenses of preserving, or disposing of, the property to the extent of any benefit to the holder of such claim, including the payment of all ad valorem property taxes with respect to the property. [2017 c.358 §27]
 
 ## Provenance & change history
 

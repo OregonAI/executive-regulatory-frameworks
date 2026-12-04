@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 35.565 — Procedure for condemnation. Chapter 35 (Eminent Domain; Public Ac
 
 ## Full text
 
-35.565 Procedure for condemnation. The procedure in the suit, action or proceeding referred to in ORS 35.555 or 35.560 shall be, as far as applicable, the procedure prescribed by law for the condemnation of lands or rights of way by public corporations or quasi-public corporations for public use or for corporate purposes. [Formerly 281.240] 
+35.565 Procedure for condemnation. The procedure in the suit, action or proceeding referred to in ORS 35.555 or 35.560 shall be, as far as applicable, the procedure prescribed by law for the condemnation of lands or rights of way by public corporations or quasi-public corporations for public use or for corporate purposes. [Formerly 281.240]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 98.384 — Destruction or disposition of unclaimed or escheated property. Ch
 
 ## Full text
 
-98.384 Destruction or disposition of unclaimed or escheated property. If the State Treasurer determines after investigation that any property delivered under ORS 98.352 or personal property delivered by escheat has insubstantial commercial value, the State Treasurer may destroy or otherwise dispose of the property at any time. No action or proceeding may be maintained against the state or any officer or against the holder for or on account of any action taken by the State Treasurer pursuant to this section. [1983 c.716 §37; 1993 c.694 §14; 2019 c.678 §19; 2025 c.463 §14] 
+98.384 Destruction or disposition of unclaimed or escheated property. If the State Treasurer determines after investigation that any property delivered under ORS 98.352 or personal property delivered by escheat has insubstantial commercial value, the State Treasurer may destroy or otherwise dispose of the property at any time. No action or proceeding may be maintained against the state or any officer or against the holder for or on account of any action taken by the State Treasurer pursuant to this section. [1983 c.716 §37; 1993 c.694 §14; 2019 c.678 §19; 2025 c.463 §14]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 67.044 — Supplemental principles of law. Chapter 67 (Partnerships; Limited
 
 ## Full text
 
-67.044 Supplemental principles of law.
+67.044 Supplemental principles of law. (1) Unless displaced by particular provisions of this chapter, the principles of law and equity supplement this chapter.
 
-(1) Unless displaced by particular provisions of this chapter, the principles of law and equity supplement this chapter.
-
-(2) If an obligation to pay interest arises under this chapter and the rate is not specified, the rate is that specified in ORS 82.010. [Formerly 67.020] 
+(2) If an obligation to pay interest arises under this chapter and the rate is not specified, the rate is that specified in ORS 82.010. [Formerly 67.020]
 
 ## Provenance & change history
 

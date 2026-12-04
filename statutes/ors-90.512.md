@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -63,7 +63,7 @@ ORS 90.512 — Definitions for ORS 90.514 and 90.518. Chapter 90 (Residential La
 
 (5) “Provider” means a contractor, manufactured dwelling dealer or landlord that is licensed under ORS chapter 701 and that contracts with a buyer for improvements to be made to a manufactured dwelling site in a manufactured dwelling park or to a converted rental space.
 
-(6) “Statement of estimated costs” means a written list of the charges, fees, services, goods and accessories that a provider knows or should know are associated with the making of an improvement contracted by the provider and the total estimated cost to the buyer for the improvement. [2001 c.282 §2; 2001 c.969 §4; 2005 c.41 §3] 
+(6) “Statement of estimated costs” means a written list of the charges, fees, services, goods and accessories that a provider knows or should know are associated with the making of an improvement contracted by the provider and the total estimated cost to the buyer for the improvement. [2001 c.282 §2; 2001 c.969 §4; 2005 c.41 §3]
 
 ## Provenance & change history
 

@@ -10,8 +10,8 @@ summary:
   sections-partial: 26
   unscreened: 15
   chapter: 225
-  sections_screened_total: 5065
-  sections_with_rules_total: 7154
+  sections_screened_total: 5087
+  sections_with_rules_total: 7192
 chapters:
 - chapter: '192'
   depth: sections-partial
@@ -35,14 +35,14 @@ chapters:
   priority: 1098.9
 - chapter: '414'
   depth: sections-partial
-  sections_with_rules: 64
+  sections_with_rules: 65
   sections_screened: 1
   n_agencies: 11
   n_rules: 1030
   audit_cited: true
   runs:
   - haiku-scan-2026-07-31
-  priority: 695.0
+  priority: 695.2
 - chapter: '430'
   depth: sections-partial
   sections_with_rules: 55
@@ -55,14 +55,14 @@ chapters:
   priority: 494.5
 - chapter: '418'
   depth: sections-partial
-  sections_with_rules: 74
+  sections_with_rules: 75
   sections_screened: 4
   n_agencies: 8
   n_rules: 854
   audit_cited: true
   runs:
   - haiku-scan-2026-07-31
-  priority: 442.3
+  priority: 442.6
 - chapter: '197'
   depth: sections-partial
   sections_with_rules: 62
@@ -85,14 +85,14 @@ chapters:
   priority: 254.8
 - chapter: '443'
   depth: sections-partial
-  sections_with_rules: 68
+  sections_with_rules: 69
   sections_screened: 3
   n_agencies: 10
   n_rules: 702
   audit_cited: false
   runs:
   - haiku-scan-2026-07-31
-  priority: 253.3
+  priority: 253.4
 - chapter: '410'
   depth: unscreened
   sections_with_rules: 51
@@ -152,14 +152,14 @@ chapters:
   priority: 178.4
 - chapter: '25'
   depth: sections-partial
-  sections_with_rules: 80
+  sections_with_rules: 81
   sections_screened: 3
   n_agencies: 13
   n_rules: 146
   audit_cited: false
   runs:
   - haiku-scan-2026-07-31
-  priority: 151.2
+  priority: 151.3
 - chapter: '455'
   depth: sections-partial
   sections_with_rules: 72
@@ -172,14 +172,14 @@ chapters:
   priority: 149.5
 - chapter: '316'
   depth: sections-partial
-  sections_with_rules: 85
+  sections_with_rules: 86
   sections_screened: 0
   n_agencies: 5
-  n_rules: 184
+  n_rules: 185
   audit_cited: true
   runs:
   - haiku-scan-2026-07-31
-  priority: 135.6
+  priority: 136.0
 - chapter: '461'
   depth: unscreened
   sections_with_rules: 40
@@ -209,23 +209,23 @@ chapters:
   priority: 121.2
 - chapter: '196'
   depth: unscreened
-  sections_with_rules: 24
+  sections_with_rules: 27
   sections_screened: 0
   n_agencies: 5
-  n_rules: 526
+  n_rules: 550
   audit_cited: false
   runs: []
-  priority: 114.7
+  priority: 117.3
 - chapter: '441'
   depth: sections-partial
-  sections_with_rules: 81
+  sections_with_rules: 82
   sections_screened: 4
   n_agencies: 5
   n_rules: 531
   audit_cited: false
   runs:
   - haiku-scan-2026-07-31
-  priority: 109.5
+  priority: 109.6
 - chapter: '390'
   depth: sections-partial
   sections_with_rules: 61
@@ -248,7 +248,7 @@ chapters:
   priority: 106.8
 - chapter: '427'
   depth: unscreened
-  sections_with_rules: 16
+  sections_with_rules: 17
   sections_screened: 0
   n_agencies: 3
   n_rules: 287
@@ -306,14 +306,14 @@ chapters:
   priority: 81.1
 - chapter: '537'
   depth: sections-partial
-  sections_with_rules: 75
+  sections_with_rules: 76
   sections_screened: 2
   n_agencies: 4
-  n_rules: 394
+  n_rules: 397
   audit_cited: false
   runs:
   - haiku-scan-2026-07-31
-  priority: 77.3
+  priority: 77.6
 - chapter: '689'
   depth: sections-partial
   sections_with_rules: 47
@@ -326,7 +326,7 @@ chapters:
   priority: 75.3
 - chapter: 468b
   depth: unscreened
-  sections_with_rules: 56
+  sections_with_rules: 57
   sections_screened: 0
   n_agencies: 4
   n_rules: 325
@@ -344,14 +344,14 @@ chapters:
   priority: 55.6
 - chapter: '756'
   depth: sections-partial
-  sections_with_rules: 22
+  sections_with_rules: 23
   sections_screened: 1
   n_agencies: 2
-  n_rules: 638
+  n_rules: 639
   audit_cited: false
   runs:
   - haiku-scan-2026-07-31
-  priority: 48.2
+  priority: 48.4
 - chapter: '448'
   depth: unscreened
   sections_with_rules: 40
@@ -373,13 +373,13 @@ chapters:
   priority: 36.3
 - chapter: 459a
   depth: unscreened
-  sections_with_rules: 68
+  sections_with_rules: 71
   sections_screened: 0
   n_agencies: 3
-  n_rules: 136
+  n_rules: 137
   audit_cited: false
   runs: []
-  priority: 35.0
+  priority: 35.1
 - chapter: '466'
   depth: sections-partial
   sections_with_rules: 85
@@ -492,10 +492,10 @@ chapters:
   priority: 0.0
 - chapter: '127'
   depth: chapter
-  sections_with_rules: 12
-  sections_screened: 12
+  sections_with_rules: 15
+  sections_screened: 15
   n_agencies: 5
-  n_rules: 26
+  n_rules: 28
   audit_cited: false
   runs:
   - haiku-chapter-2026-10-09
@@ -726,8 +726,8 @@ chapters:
   priority: 0.0
 - chapter: '183'
   depth: chapter
-  sections_with_rules: 47
-  sections_screened: 47
+  sections_with_rules: 48
+  sections_screened: 48
   n_agencies: 128
   n_rules: 778
   audit_cited: true
@@ -738,8 +738,8 @@ chapters:
   priority: 0.0
 - chapter: '184'
   depth: chapter
-  sections_with_rules: 22
-  sections_screened: 22
+  sections_with_rules: 23
+  sections_screened: 23
   n_agencies: 8
   n_rules: 113
   audit_cited: false
@@ -985,8 +985,8 @@ chapters:
   priority: 0.0
 - chapter: 279a
   depth: chapter
-  sections_with_rules: 36
-  sections_screened: 36
+  sections_with_rules: 37
+  sections_screened: 37
   n_agencies: 19
   n_rules: 328
   audit_cited: true
@@ -996,10 +996,10 @@ chapters:
   priority: 0.0
 - chapter: 279b
   depth: chapter
-  sections_with_rules: 35
-  sections_screened: 35
+  sections_with_rules: 36
+  sections_screened: 36
   n_agencies: 9
-  n_rules: 126
+  n_rules: 136
   audit_cited: false
   runs:
   - das-v5-think-2026-07
@@ -1051,8 +1051,8 @@ chapters:
   priority: 0.0
 - chapter: 285c
   depth: chapter
-  sections_with_rules: 81
-  sections_screened: 81
+  sections_with_rules: 82
+  sections_screened: 82
   n_agencies: 3
   n_rules: 215
   audit_cited: true
@@ -1192,8 +1192,8 @@ chapters:
   priority: 0.0
 - chapter: '319'
   depth: chapter
-  sections_with_rules: 41
-  sections_screened: 41
+  sections_with_rules: 42
+  sections_screened: 42
   n_agencies: 6
   n_rules: 71
   audit_cited: false
@@ -1339,8 +1339,8 @@ chapters:
   priority: 0.0
 - chapter: '341'
   depth: chapter
-  sections_with_rules: 29
-  sections_screened: 29
+  sections_with_rules: 30
+  sections_screened: 30
   n_agencies: 5
   n_rules: 65
   audit_cited: false
@@ -1350,10 +1350,10 @@ chapters:
   priority: 0.0
 - chapter: '342'
   depth: chapter
-  sections_with_rules: 33
-  sections_screened: 33
+  sections_with_rules: 34
+  sections_screened: 34
   n_agencies: 4
-  n_rules: 269
+  n_rules: 273
   audit_cited: true
   runs:
   - hecc-v6-2026-07
@@ -1562,8 +1562,8 @@ chapters:
   priority: 0.0
 - chapter: '415'
   depth: chapter
-  sections_with_rules: 6
-  sections_screened: 6
+  sections_with_rules: 7
+  sections_screened: 7
   n_agencies: 2
   n_rules: 104
   audit_cited: false
@@ -1667,8 +1667,8 @@ chapters:
   priority: 0.0
 - chapter: '433'
   depth: chapter
-  sections_with_rules: 64
-  sections_screened: 64
+  sections_with_rules: 65
+  sections_screened: 65
   n_agencies: 7
   n_rules: 202
   audit_cited: false
@@ -1731,10 +1731,10 @@ chapters:
   priority: 0.0
 - chapter: '458'
   depth: chapter
-  sections_with_rules: 25
-  sections_screened: 25
+  sections_with_rules: 26
+  sections_screened: 26
   n_agencies: 2
-  n_rules: 245
+  n_rules: 252
   audit_cited: false
   runs:
   - haiku-chapter-2026-10-09
@@ -1792,8 +1792,8 @@ chapters:
   priority: 0.0
 - chapter: '470'
   depth: chapter
-  sections_with_rules: 17
-  sections_screened: 17
+  sections_with_rules: 18
+  sections_screened: 18
   n_agencies: 2
   n_rules: 42
   audit_cited: false
@@ -1864,28 +1864,28 @@ chapters:
   priority: 0.0
 - chapter: '517'
   depth: chapter
-  sections_with_rules: 47
-  sections_screened: 47
+  sections_with_rules: 48
+  sections_screened: 48
   n_agencies: 3
-  n_rules: 97
+  n_rules: 100
   audit_cited: false
   runs:
   - haiku-chapter-2026-10-09
   priority: 0.0
 - chapter: '526'
   depth: chapter
-  sections_with_rules: 30
-  sections_screened: 30
+  sections_with_rules: 31
+  sections_screened: 31
   n_agencies: 3
-  n_rules: 103
+  n_rules: 105
   audit_cited: true
   runs:
   - haiku-chapter-2026-10-09
   priority: 0.0
 - chapter: '527'
   depth: chapter
-  sections_with_rules: 26
-  sections_screened: 26
+  sections_with_rules: 27
+  sections_screened: 27
   n_agencies: 2
   n_rules: 192
   audit_cited: false
@@ -2092,8 +2092,8 @@ chapters:
   priority: 0.0
 - chapter: 646a
   depth: chapter
-  sections_with_rules: 11
-  sections_screened: 11
+  sections_with_rules: 12
+  sections_screened: 12
   n_agencies: 5
   n_rules: 34
   audit_cited: true
@@ -2134,10 +2134,10 @@ chapters:
   priority: 0.0
 - chapter: 657b
   depth: chapter
-  sections_with_rules: 35
-  sections_screened: 35
+  sections_with_rules: 36
+  sections_screened: 36
   n_agencies: 2
-  n_rules: 108
+  n_rules: 121
   audit_cited: false
   runs:
   - haiku-chapter-2026-10-09
@@ -2254,8 +2254,8 @@ chapters:
   priority: 0.0
 - chapter: '678'
   depth: chapter
-  sections_with_rules: 37
-  sections_screened: 37
+  sections_with_rules: 38
+  sections_screened: 38
   n_agencies: 6
   n_rules: 161
   audit_cited: false
@@ -2338,8 +2338,8 @@ chapters:
   priority: 0.0
 - chapter: '690'
   depth: chapter
-  sections_with_rules: 25
-  sections_screened: 25
+  sections_with_rules: 26
+  sections_screened: 26
   n_agencies: 2
   n_rules: 174
   audit_cited: false

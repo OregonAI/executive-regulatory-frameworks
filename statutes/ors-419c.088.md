@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419C.088 — Custody by private person. Chapter 419C (Chapter 419C), 2025 Ed
 
 ## Full text
 
-419C.088 Custody by private person. A private person may take a youth into custody in circumstances where, if the youth were an adult, the person could arrest the youth. [1993 c.546 §160; 1993 c.33 §60; 1997 c.727 §2] 
+419C.088 Custody by private person. A private person may take a youth into custody in circumstances where, if the youth were an adult, the person could arrest the youth. [1993 c.546 §160; 1993 c.33 §60; 1997 c.727 §2]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 475C.313 — Prohibition against producing, processing or storing homemade c
 
 ## Full text
 
-475C.313 Prohibition against producing, processing or storing homemade cannabinoid extracts, industrial hemp extracts.
-
-(1) A person other than a marijuana processor that holds a license issued under ORS 475C.085 may not process cannabinoid extracts into a cannabinoid product.
+475C.313 Prohibition against producing, processing or storing homemade cannabinoid extracts, industrial hemp extracts. (1) A person other than a marijuana processor that holds a license issued under ORS 475C.085 may not process cannabinoid extracts into a cannabinoid product.
 
 (2) A person may not produce, process or store homemade industrial hemp extracts.
 
-(3) Violation of this section is a Class A misdemeanor. [Formerly 475B.311] (Prohibited Conduct) 
+(3) Violation of this section is a Class A misdemeanor. [Formerly 475B.311]
+
+(Prohibited Conduct)
 
 ## Provenance & change history
 

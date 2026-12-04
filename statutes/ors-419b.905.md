@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 419B.905 — Subpoena of incarcerated witness. Chapter 419B (Chapter 419B), 
 
 (2) That the witness be allowed to testify by telephone or closed-circuit television; or
 
-(3) That the testimony of the witness be taken by deposition under ORS 419B.884 at the place of confinement. [2001 c.622 §29] 
+(3) That the testimony of the witness be taken by deposition under ORS 419B.884 at the place of confinement. [2001 c.622 §29]
 
 ## Provenance & change history
 

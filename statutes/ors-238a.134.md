@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,15 @@ ORS 238A.134 — Treatment of chaplain’s housing allowance. Chapter 238A (Chap
 
 ## Full text
 
-238A.134 Treatment of chaplain’s housing allowance. For purposes of determining the salary, as defined in ORS 238A.005 (17), of an active member of the Public Employees Retirement System, a housing allowance paid to a member in return for services as a prison chaplain or a chaplain at the Oregon Health and Science University shall be treated as if it were includable in the member’s taxable income under Oregon law. [2023 c.170 §2; 2025 c.171 §1] Note: The amendments to 238A.134 by section 8, chapter 101, Oregon Laws 2024, become operative January 1, 2030. See section 18, chapter 101, Oregon Laws 2024. The text that is operative on and after January 1, 2030, including amendments by section 2, chapter 171, Oregon Laws 2025, is set forth for the user’s convenience. 238A.134. For purposes of determining the salary, as defined in ORS 238A.005 (18), of an active member of the Public Employees Retirement System, a housing allowance paid to a member in return for services as a prison chaplain or a chaplain at the Oregon Health and Science University shall be treated as if it were includable in the member’s taxable income under Oregon law. Note: 238A.134 was added to and made a part of ORS chapter 238A by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. (Retirement Credit) 
+238A.134 Treatment of chaplain’s housing allowance. For purposes of determining the salary, as defined in ORS 238A.005 (17), of an active member of the Public Employees Retirement System, a housing allowance paid to a member in return for services as a prison chaplain or a chaplain at the Oregon Health and Science University shall be treated as if it were includable in the member’s taxable income under Oregon law. [2023 c.170 §2; 2025 c.171 §1]
+
+Note: The amendments to 238A.134 by section 8, chapter 101, Oregon Laws 2024, become operative January 1, 2030. See section 18, chapter 101, Oregon Laws 2024. The text that is operative on and after January 1, 2030, including amendments by section 2, chapter 171, Oregon Laws 2025, is set forth for the user’s convenience.
+
+238A.134. For purposes of determining the salary, as defined in ORS 238A.005 (18), of an active member of the Public Employees Retirement System, a housing allowance paid to a member in return for services as a prison chaplain or a chaplain at the Oregon Health and Science University shall be treated as if it were includable in the member’s taxable income under Oregon law.
+
+Note: 238A.134 was added to and made a part of ORS chapter 238A by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
+
+(Retirement Credit)
 
 ## Provenance & change history
 

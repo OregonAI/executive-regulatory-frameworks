@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 181A.065 — Oath of members of state police. Chapter 181A (State Police; Pu
 
 ## Full text
 
-181A.065 Oath of members of state police. Each member of the Oregon State Police shall take and subscribe to an oath of office to support the Constitution and laws of the United States and of the State of Oregon, and to honestly and faithfully perform the duties imposed upon the member under the laws of Oregon. The oath of the Superintendent of State Police and Deputy Superintendent of State Police shall be filed with the Secretary of State, and the oaths of all other members with the superintendent. [Formerly 181.390] 
+181A.065 Oath of members of state police. Each member of the Oregon State Police shall take and subscribe to an oath of office to support the Constitution and laws of the United States and of the State of Oregon, and to honestly and faithfully perform the duties imposed upon the member under the laws of Oregon. The oath of the Superintendent of State Police and Deputy Superintendent of State Police shall be filed with the Secretary of State, and the oaths of all other members with the superintendent. [Formerly 181.390]
 
 ## Provenance & change history
 

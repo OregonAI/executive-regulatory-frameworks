@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 78.1140 — Evidentiary rules concerning certificated securities. Chapter 78
 
 (3) If signatures on a security certificate are admitted or established, production of the certificate entitles a holder to recover on it unless the defendant establishes a defense or a defect going to the validity of the security.
 
-(4) If it is shown that a defense or defect exists, the plaintiff has the burden of establishing that the plaintiff or some person under whom the plaintiff claims is a person against whom the defense or defect cannot be asserted. [1995 c.328 §14] 
+(4) If it is shown that a defense or defect exists, the plaintiff has the burden of establishing that the plaintiff or some person under whom the plaintiff claims is a person against whom the defense or defect cannot be asserted. [1995 c.328 §14]
 
 ## Provenance & change history
 

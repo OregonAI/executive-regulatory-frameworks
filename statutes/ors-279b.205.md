@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,7 @@ ORS 279B.205 — Specifications to encourage reasonable competition. Chapter 279
 
 ## Full text
 
-279B.205 Specifications to encourage reasonable competition. Consistent with ORS 279A.015, specifications must seek to promote optimal value and suitability for the purposes intended and to reasonably encourage competition in satisfying a contracting agency’s needs. Subject to ORS 279B.405, the specification content must be determined in the sole discretion of the contracting agency. [2003 c.794 §74] 
+279B.205 Specifications to encourage reasonable competition. Consistent with ORS 279A.015, specifications must seek to promote optimal value and suitability for the purposes intended and to reasonably encourage competition in satisfying a contracting agency’s needs. Subject to ORS 279B.405, the specification content must be determined in the sole discretion of the contracting agency. [2003 c.794 §74]
 
 ## Provenance & change history
 

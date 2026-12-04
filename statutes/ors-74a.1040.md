@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,11 @@ ORS 74A.1040 — Funds transfer; definitions. Chapter 74A (Funds Transfers), 202
 
 (3) “Originator” means the sender of the first payment order in a funds transfer.
 
-(4) “Originator’s bank” means: (a) The receiving bank to which the payment order of the originator is issued if the originator is not a bank; or (b) The originator if the originator is a bank. [1991 c.442 §4] 
+(4) “Originator’s bank” means:
+
+(a) The receiving bank to which the payment order of the originator is issued if the originator is not a bank; or
+
+(b) The originator if the originator is a bank. [1991 c.442 §4]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,23 @@ ORS 459A.327 — Education and public awareness. Chapter 459A (Chapter 459A), 20
 
 ## Full text
 
-459A.327 Education and public awareness.
+459A.327 Education and public awareness. (1) An electronics producer responsibility organization, or the coordinating body if one is designated under ORS 459A.323, shall consult with the department to develop educational resources and public awareness activities to advertise and promote, on a regular basis, recycling of covered electronic devices and collection opportunities statewide. At a minimum, an electronics producer responsibility organization must:
 
-(1) An electronics producer responsibility organization, or the coordinating body if one is designated under ORS 459A.323, shall consult with the department to develop educational resources and public awareness activities to advertise and promote, on a regular basis, recycling of covered electronic devices and collection opportunities statewide. At a minimum, an electronics producer responsibility organization must: (a) Promote recycling of covered electronic devices through the electronics producer responsibility program; (b) Establish a toll-free telephone number and a website address that a covered entity may use to contact the electronics producer responsibility organization about the electronics producer responsibility program; (c) Publicize information on the location of collection sites and all other collections services offered by the electronics producer responsibility program; and (d) Engage with and work to sustain high awareness of the program in minority, lower-income, rural and other historically underserved communities.
+(a) Promote recycling of covered electronic devices through the electronics producer responsibility program;
 
-(2) If the Department of Environmental Quality approves more than one electronics producer responsibility program plan, each electronics producer responsibility organization must, in conjunction with the coordinating body designated under ORS 459A.323 and in consultation with the department, coordinate with all other electronics producer responsibility organizations to implement ongoing public awareness activities to ensure that covered entities can easily identify, understand and access the services provided by all electronics producer responsibility programs that are operational in this state. The public awareness activities must: (a) Utilize a statewide system of promotion that allows covered entities to easily understand that all electronics producer responsibility organizations are providing services under ORS 459A.305 to 459A.355; and (b) Satisfy the requirements of subsection
+(b) Establish a toll-free telephone number and a website address that a covered entity may use to contact the electronics producer responsibility organization about the electronics producer responsibility program;
 
-(1) of this section, including providing a single website and toll-free telephone number listing the collection services of all electronics producer responsibility programs. [2023 c.259 §9] Note: See note under 459A.300. 
+(c) Publicize information on the location of collection sites and all other collections services offered by the electronics producer responsibility program; and
+
+(d) Engage with and work to sustain high awareness of the program in minority, lower-income, rural and other historically underserved communities.
+
+(2) If the Department of Environmental Quality approves more than one electronics producer responsibility program plan, each electronics producer responsibility organization must, in conjunction with the coordinating body designated under ORS 459A.323 and in consultation with the department, coordinate with all other electronics producer responsibility organizations to implement ongoing public awareness activities to ensure that covered entities can easily identify, understand and access the services provided by all electronics producer responsibility programs that are operational in this state. The public awareness activities must:
+
+(a) Utilize a statewide system of promotion that allows covered entities to easily understand that all electronics producer responsibility organizations are providing services under ORS 459A.305 to 459A.355; and
+
+(b) Satisfy the requirements of subsection (1) of this section, including providing a single website and toll-free telephone number listing the collection services of all electronics producer responsibility programs. [2023 c.259 §9]
+
+Note: See note under 459A.300.
 
 ## Provenance & change history
 

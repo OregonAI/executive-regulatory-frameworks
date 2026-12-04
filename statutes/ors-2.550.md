@@ -23,7 +23,7 @@ enacted: 1969
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 2.550 — Chief Judge. Chapter 2 (Supreme Court; Court of Appeals), 2025 Edi
 
 ## Full text
 
-2.550 Chief Judge.
-
-(1) The Chief Judge of the Court of Appeals shall be a judge of the court appointed as provided in ORS 1.003.
+2.550 Chief Judge. (1) The Chief Judge of the Court of Appeals shall be a judge of the court appointed as provided in ORS 1.003.
 
 (2) The Chief Judge may designate another judge of the court to perform the functions of the office of Chief Judge when the Chief Judge is temporarily unable to perform those functions.
 
-(3) The Chief Judge, to facilitate exercise of administrative authority and supervision over the court and consistent with applicable provisions of law, may make rules, issue orders and take other action appropriate to that exercise. [1969 c.198 §5; 1981 s.s. c.1 §7] 
+(3) The Chief Judge, to facilitate exercise of administrative authority and supervision over the court and consistent with applicable provisions of law, may make rules, issue orders and take other action appropriate to that exercise. [1969 c.198 §5; 1981 s.s. c.1 §7]
 
 ## Provenance & change history
 

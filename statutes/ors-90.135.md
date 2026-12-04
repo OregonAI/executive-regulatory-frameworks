@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 90.135 — Unconscionability. Chapter 90 (Residential Landlord and Tenant), 
 
 ## Full text
 
-90.135 Unconscionability.
+90.135 Unconscionability. (1) If the court, as a matter of law, finds:
 
-(1) If the court, as a matter of law, finds: (a) A rental agreement or any provision thereof was unconscionable when made, the court may refuse to enforce the agreement, enforce the remainder of the agreement without the unconscionable provision, or limit the application of any unconscionable provision to avoid an unconscionable result; or (b) A settlement in which a party waives or agrees to forgo a claim or right under this chapter or under a rental agreement was unconscionable when made, the court may refuse to enforce the settlement, enforce the remainder of the settlement without the unconscionable provision, or limit the application of any unconscionable provision to avoid an unconscionable result.
+(a) A rental agreement or any provision thereof was unconscionable when made, the court may refuse to enforce the agreement, enforce the remainder of the agreement without the unconscionable provision, or limit the application of any unconscionable provision to avoid an unconscionable result; or
 
-(2) If unconscionability is put into issue by a party or by the court upon its own motion the parties shall be afforded a reasonable opportunity to present evidence as to the setting, purpose and effect of the rental agreement or settlement to aid the court in making the determination. [Formerly 91.735] 
+(b) A settlement in which a party waives or agrees to forgo a claim or right under this chapter or under a rental agreement was unconscionable when made, the court may refuse to enforce the settlement, enforce the remainder of the settlement without the unconscionable provision, or limit the application of any unconscionable provision to avoid an unconscionable result.
+
+(2) If unconscionability is put into issue by a party or by the court upon its own motion the parties shall be afforded a reasonable opportunity to present evidence as to the setting, purpose and effect of the rental agreement or settlement to aid the court in making the determination. [Formerly 91.735]
 
 ## Provenance & change history
 

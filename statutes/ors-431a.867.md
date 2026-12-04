@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,29 @@ ORS 431A.867 — Agreement for use of program information. Chapter 431A (Chapter
 
 ## Full text
 
-431A.867 Agreement for use of program information.
+431A.867 Agreement for use of program information. (1) The Oregon Health Authority may require a person requesting prescription monitoring program information under ORS 431A.865 (3)(b) to enter into a data use agreement under which the person:
 
-(1) The Oregon Health Authority may require a person requesting prescription monitoring program information under ORS 431A.865 (3)(b) to enter into a data use agreement under which the person: (a) Describes the proposed use for the information; (b) Agrees to any terms and conditions imposed on transferring the information; (c) Agrees to any limitations imposed on using the information; (d) Agrees to any terms and conditions imposed on keeping the information; and (e) Agrees to destroy the information after completing the proposed use for the information.
+(a) Describes the proposed use for the information;
 
-(2) In determining whether to enter into an agreement under this section, the authority shall: (a) Ensure that the agreement will benefit the health and safety of Oregonians; (b) Determine whether the person making the request has the technical competence needed to meet any terms, conditions or limitations imposed under subsection
+(b) Agrees to any terms and conditions imposed on transferring the information;
 
-(1) of this section and the ability to complete the proposed use for the information; (c) If the proposed use for the information involves research, ensure that the proposed use has been approved by any involved institutional review board; and (d) Consider any other factor that the authority determines is relevant.
+(c) Agrees to any limitations imposed on using the information;
 
-(3) Using the factors described in subsection
+(d) Agrees to any terms and conditions imposed on keeping the information; and
 
-(2) of this section, the authority shall evaluate any agreement entered into under this section at least once per year for the purpose of determining whether to renew the agreement. [2017 c.683 §18; 2019 c.470 §11; 2019 c.583 §19] 
+(e) Agrees to destroy the information after completing the proposed use for the information.
+
+(2) In determining whether to enter into an agreement under this section, the authority shall:
+
+(a) Ensure that the agreement will benefit the health and safety of Oregonians;
+
+(b) Determine whether the person making the request has the technical competence needed to meet any terms, conditions or limitations imposed under subsection (1) of this section and the ability to complete the proposed use for the information;
+
+(c) If the proposed use for the information involves research, ensure that the proposed use has been approved by any involved institutional review board; and
+
+(d) Consider any other factor that the authority determines is relevant.
+
+(3) Using the factors described in subsection (2) of this section, the authority shall evaluate any agreement entered into under this section at least once per year for the purpose of determining whether to renew the agreement. [2017 c.683 §18; 2019 c.470 §11; 2019 c.583 §19]
 
 ## Provenance & change history
 

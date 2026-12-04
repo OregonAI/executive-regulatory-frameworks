@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,15 +53,11 @@ ORS 238A.050 — Oregon Public Service Retirement Plan part of Public Employees 
 
 ## Full text
 
-238A.050 Oregon Public Service Retirement Plan part of Public Employees Retirement System.
-
-(1) The Oregon Public Service Retirement Plan is part of the Public Employees Retirement System and is administered by the Public Employees Retirement Board.
+238A.050 Oregon Public Service Retirement Plan part of Public Employees Retirement System. (1) The Oregon Public Service Retirement Plan is part of the Public Employees Retirement System and is administered by the Public Employees Retirement Board.
 
 (2) ORS 238.008, 238.225, 238.229, 238.235, 238.285, 238.410, 238.445, 238.447, 238.450, 238.455, 238.458, 238.460, 238.465, 238.470, 238.600, 238.601, 238.605, 238.610, 238.615, 238.618, 238.630, 238.635, 238.640, 238.645, 238.655, 238.660, 238.661, 238.665, 238.675, 238.692, 238.694, 238.695, 238.696, 238.698, 238.700, 238.705, 238.710 and 238.715 apply to the Oregon Public Service Retirement Plan.
 
-(3) The Oregon Investment Council shall invest the assets of the Oregon Public Service Retirement Plan as a part of the Public Employees Retirement Fund. Except as provided by subsection
-
-(4) of this section, the investment of Oregon Public Service Retirement Plan assets is subject to the provisions of ORS 293.701 to 293.857. The Oregon Investment Council may invest assets of the individual account program and pension program differently than the other assets of the Public Employees Retirement System.
+(3) The Oregon Investment Council shall invest the assets of the Oregon Public Service Retirement Plan as a part of the Public Employees Retirement Fund. Except as provided by subsection (4) of this section, the investment of Oregon Public Service Retirement Plan assets is subject to the provisions of ORS 293.701 to 293.857. The Oregon Investment Council may invest assets of the individual account program and pension program differently than the other assets of the Public Employees Retirement System.
 
 (4) Investment of the assets of the Oregon Public Service Retirement Plan is not subject to the limitations imposed by ORS 293.726 (6).
 

@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 10.245 — Determining eligibility of jurors; eligibility form; effect of fa
 
 ## Full text
 
-10.245 Determining eligibility of jurors; eligibility form; effect of false statements or failure to respond.
-
-(1) Before or at the time a person summoned to serve as a juror reports for jury service in a county, a judge of the circuit court for the county or clerk of court shall question the person as to the eligibility of the person to act as a juror under ORS 10.030. If a judge or clerk of court determines that a person so questioned is not eligible to act as a juror, the person shall be discharged.
+10.245 Determining eligibility of jurors; eligibility form; effect of false statements or failure to respond. (1) Before or at the time a person summoned to serve as a juror reports for jury service in a county, a judge of the circuit court for the county or clerk of court shall question the person as to the eligibility of the person to act as a juror under ORS 10.030. If a judge or clerk of court determines that a person so questioned is not eligible to act as a juror, the person shall be discharged.
 
 (2) The presiding judge for the judicial district shall provide a method for a juror to complete a juror eligibility form and return the completed form to the clerk of court by a specified date. The form shall set forth the eligibility requirements prescribed in ORS 10.030.
 
@@ -64,9 +62,7 @@ ORS 10.245 — Determining eligibility of jurors; eligibility form; effect of fa
 
 (7) Before or at the time a person summoned reports for jury service, a judge of the circuit court or clerk of court may question the person as to responses to questions on a completed jury eligibility form returned by the person and grounds for any ineligibility of the person to act as a juror. Any pertinent information so acquired shall be noted on the form.
 
-(8) Review by a judge of the circuit court or clerk of court of a completed juror eligibility form returned by a person summoned satisfies the requirement prescribed in subsection
-
-(1) of this section that a person summoned be questioned. If a judge or clerk of court determines that a person is not eligible to act as a juror based on a completed form, the person shall be discharged. [1985 c.703 §16; 1995 c.781 §27; 2025 c.256 §15] 
+(8) Review by a judge of the circuit court or clerk of court of a completed juror eligibility form returned by a person summoned satisfies the requirement prescribed in subsection (1) of this section that a person summoned be questioned. If a judge or clerk of court determines that a person is not eligible to act as a juror based on a completed form, the person shall be discharged. [1985 c.703 §16; 1995 c.781 §27; 2025 c.256 §15]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 87.517 — Recording notice of lien. Chapter 87 (Statutory Liens), 2025 Edit
 
 ## Full text
 
-87.517 Recording notice of lien. The recording officer of the county shall record the notices filed under ORS 87.507 in the statutory lien record. [1995 c.749 §5; 1997 c.744 §7; 2009 c.628 §4] Note: See note under 87.501. 
+87.517 Recording notice of lien. The recording officer of the county shall record the notices filed under ORS 87.507 in the statutory lien record. [1995 c.749 §5; 1997 c.744 §7; 2009 c.628 §4]
+
+Note: See note under 87.501.
 
 ## Provenance & change history
 

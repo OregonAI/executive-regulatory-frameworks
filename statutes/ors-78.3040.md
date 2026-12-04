@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 78.3040 — Indorsement. Chapter 78 (Investment Securities), 2025 Edition.
 
 ## Full text
 
-78.3040 Indorsement.
-
-(1) An indorsement may be in blank or special. An indorsement in blank includes an indorsement to bearer. A special indorsement specifies to whom a security is to be transferred or who has power to transfer it. A holder may convert a blank indorsement to a special indorsement.
+78.3040 Indorsement. (1) An indorsement may be in blank or special. An indorsement in blank includes an indorsement to bearer. A special indorsement specifies to whom a security is to be transferred or who has power to transfer it. A holder may convert a blank indorsement to a special indorsement.
 
 (2) An indorsement purporting to be only of part of a security certificate representing units intended by the issuer to be separately transferable is effective to the extent of the indorsement.
 
@@ -60,7 +58,7 @@ ORS 78.3040 — Indorsement. Chapter 78 (Investment Securities), 2025 Edition.
 
 (5) An indorsement of a security certificate in bearer form may give notice of an adverse claim to the certificate, but it does not otherwise affect a right to registration that the holder possesses.
 
-(6) Unless otherwise agreed, a person making an indorsement assumes only the obligations imposed by ORS 78.1080 and not an obligation that the security will be honored by the issuer. [1961 c.726 §78.3040; 1985 c.676 §78.3040; 1995 c.328 §30] 
+(6) Unless otherwise agreed, a person making an indorsement assumes only the obligations imposed by ORS 78.1080 and not an obligation that the security will be honored by the issuer. [1961 c.726 §78.3040; 1985 c.676 §78.3040; 1995 c.328 §30]
 
 ## Provenance & change history
 

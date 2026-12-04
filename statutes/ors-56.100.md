@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 56.100 — Electronic materials not subject to public records law. Chapter 5
 
 (1) Electronic data processing programs of the office; and
 
-(2) Electronic media used to record, process or store documents filed with the office under the business registry functions of the office. [1983 c.717 §2a; 1987 c.414 §61] 
+(2) Electronic media used to record, process or store documents filed with the office under the business registry functions of the office. [1983 c.717 §2a; 1987 c.414 §61]
 
 ## Provenance & change history
 

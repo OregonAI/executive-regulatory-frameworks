@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 90.372 — Termination by tenant during fixed term pending landlord’s term
 
 ## Full text
 
-90.372 Termination by tenant during fixed term pending landlord’s termination for landlord cause.
+90.372 Termination by tenant during fixed term pending landlord’s termination for landlord cause. (1) If, during a fixed term tenancy, a landlord gives a notice under ORS 90.427 (5) terminating the rental agreement on or after the expiration of the fixed term, the tenant may give the tenant’s own notice in writing terminating the rental agreement on a date designated on the notice that is at least 30 days following the date of delivery of the notice to the landlord.
 
-(1) If, during a fixed term tenancy, a landlord gives a notice under ORS 90.427
+(2) A termination notice given by the tenant under this section may terminate the tenancy during the fixed term. If a tenant terminates the tenancy under this section, the landlord may not collect any fee under ORS 90.302 (2)(e) or collect any unpaid rent that otherwise would have accrued after:
 
-(5) terminating the rental agreement on or after the expiration of the fixed term, the tenant may give the tenant’s own notice in writing terminating the rental agreement on a date designated on the notice that is at least 30 days following the date of delivery of the notice to the landlord.
+(a) The date designated in the termination notice; and
 
-(2) A termination notice given by the tenant under this section may terminate the tenancy during the fixed term. If a tenant terminates the tenancy under this section, the landlord may not collect any fee under ORS 90.302 (2)(e) or collect any unpaid rent that otherwise would have accrued after: (a) The date designated in the termination notice; and (b) The tenant returns possession of the premises. [2025 c.115 §2] 
+(b) The tenant returns possession of the premises. [2025 c.115 §2]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,13 @@ ORS 3.270 — Transfer of juvenile jurisdiction and jurisdiction over family-rel
 
 ## Full text
 
-3.270 Transfer of juvenile jurisdiction and jurisdiction over family-related matters to circuit courts.
+3.270 Transfer of juvenile jurisdiction and jurisdiction over family-related matters to circuit courts. (1) All judicial jurisdiction, authority, powers and duties of the county courts and the judges thereof over matters described in ORS 3.260 (1), are transferred to the circuit courts and the judges thereof.
 
-(1) All judicial jurisdiction, authority, powers and duties of the county courts and the judges thereof over matters described in ORS 3.260 (1), are transferred to the circuit courts and the judges thereof.
+(2) All judicial jurisdiction, authority, powers and duties of the county courts and justice courts and the judges thereof over matters described in ORS 3.260 (2) or so much thereof as may be ordered under ORS 3.275, in so far as such jurisdiction, authority, powers, functions and duties are exercised by such courts and the judges thereof on the date specified in the order entered under ORS 3.275, are transferred to the circuit courts and the judges thereof by which the order was entered.
 
-(2) All judicial jurisdiction, authority, powers and duties of the county courts and justice courts and the judges thereof over matters described in ORS 3.260
+(3) All matters, causes and proceedings relating to jurisdiction, authority, powers, functions and duties transferred to the circuit court and the judges thereof under either subsection (1) or (2) of this section and pending in the county or justice court on the effective date of the transfer, are transferred to the circuit court for the county.
 
-(2) or so much thereof as may be ordered under ORS 3.275, in so far as such jurisdiction, authority, powers, functions and duties are exercised by such courts and the judges thereof on the date specified in the order entered under ORS 3.275, are transferred to the circuit courts and the judges thereof by which the order was entered.
-
-(3) All matters, causes and proceedings relating to jurisdiction, authority, powers, functions and duties transferred to the circuit court and the judges thereof under either subsection
-
-(1) or
-
-(2) of this section and pending in the county or justice court on the effective date of the transfer, are transferred to the circuit court for the county.
-
-(4) Appeals pending in a circuit court under ORS 179.650 (1987 Replacement Part), 419.561 (1991 Edition) or 419A.200 immediately before the date specified in the order entered under ORS 3.275 shall be conducted and completed pursuant to the provisions of law in effect immediately before that date, except that the circuit court shall be considered to be the court appealed from in so far as further disposition of the case is concerned. [1967 c.534 §4; 1989 c.348 §13; 1993 c.33 §273; 1993 c.717 §3; 1995 c.658 §14] 
+(4) Appeals pending in a circuit court under ORS 179.650 (1987 Replacement Part), 419.561 (1991 Edition) or 419A.200 immediately before the date specified in the order entered under ORS 3.275 shall be conducted and completed pursuant to the provisions of law in effect immediately before that date, except that the circuit court shall be considered to be the court appealed from in so far as further disposition of the case is concerned. [1967 c.534 §4; 1989 c.348 §13; 1993 c.33 §273; 1993 c.717 §3; 1995 c.658 §14]
 
 ## Provenance & change history
 

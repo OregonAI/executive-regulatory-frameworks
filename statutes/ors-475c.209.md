@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,25 @@ ORS 475C.209 — Transport of marijuana item by licensee. Chapter 475C (Chapter 
 
 ## Full text
 
-475C.209 Transport of marijuana item by licensee.
+475C.209 Transport of marijuana item by licensee. (1) In order to transport marijuana items, a licensee must create a manifest that contains the following information:
 
-(1) In order to transport marijuana items, a licensee must create a manifest that contains the following information: (a) The name of the driver of the transport vehicle; (b) Identifying information for the driver’s permit or temporary permit issued under ORS 475C.273; (c) The license plate number, make and model of the transport vehicle; (d) The name of the licensee from which the marijuana or marijuana items are being transported; (e) A detailed inventory of the marijuana and marijuana items being transported; (f) The location of any overnight stop during transportation, and the estimated time of the overnight stop; and (g) The destination of the marijuana and marijuana items being transported.
+(a) The name of the driver of the transport vehicle;
+
+(b) Identifying information for the driver’s permit or temporary permit issued under ORS 475C.273;
+
+(c) The license plate number, make and model of the transport vehicle;
+
+(d) The name of the licensee from which the marijuana or marijuana items are being transported;
+
+(e) A detailed inventory of the marijuana and marijuana items being transported;
+
+(f) The location of any overnight stop during transportation, and the estimated time of the overnight stop; and
+
+(g) The destination of the marijuana and marijuana items being transported.
 
 (2) Except as provided in subsection (1)(f) of this section, a manifest created under this section is not required to include transport route information.
 
-(3) The transport driver shall carry in the transport vehicle a copy of the manifest. [2021 c.397 §10; 2024 c.16 §31] 
+(3) The transport driver shall carry in the transport vehicle a copy of the manifest. [2021 c.397 §10; 2024 c.16 §31]
 
 ## Provenance & change history
 

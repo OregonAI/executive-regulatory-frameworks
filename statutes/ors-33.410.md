@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 33.410 — Jurisdiction; grounds. Chapter 33 (Special Proceedings and Proced
 
 ## Full text
 
-33.410 Jurisdiction; grounds. Application for change of name of a person may be heard and determined by the probate court or, if the circuit court is not the probate court, the circuit court if its jurisdiction has been extended to include this section pursuant to ORS 3.275 of the county in which the person resides. The change of name shall be granted by the court unless the court finds that the change is not consistent with the public interest. [Amended by 1967 c.534 §11; 1975 c.733 §1] 
+33.410 Jurisdiction; grounds. Application for change of name of a person may be heard and determined by the probate court or, if the circuit court is not the probate court, the circuit court if its jurisdiction has been extended to include this section pursuant to ORS 3.275 of the county in which the person resides. The change of name shall be granted by the court unless the court finds that the change is not consistent with the public interest. [Amended by 1967 c.534 §11; 1975 c.733 §1]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 197A.115 — City report on implementation of housing production strategy. C
 
 ## Full text
 
-197A.115 City report on implementation of housing production strategy. Between 12 and 18 months before a city’s deadline for completing a housing capacity determination under ORS 197A.270 (2), 197A.280
-
-(2) or 197A.335 (1), each city with a population of 10,000 or greater shall submit to the Department of Land Conservation and Development a report setting forth the actions that a city has taken since its most recent housing capacity determination to implement its housing production strategy or to otherwise encourage the development of needed housing, to increase the affordability of housing, to reduce rent burdens, to affirmatively further fair housing or to otherwise meet the purposes of ORS 197A.100 (2). [2023 c.13 §38] 
+197A.115 City report on implementation of housing production strategy. Between 12 and 18 months before a city’s deadline for completing a housing capacity determination under ORS 197A.270 (2), 197A.280 (2) or 197A.335 (1), each city with a population of 10,000 or greater shall submit to the Department of Land Conservation and Development a report setting forth the actions that a city has taken since its most recent housing capacity determination to implement its housing production strategy or to otherwise encourage the development of needed housing, to increase the affordability of housing, to reduce rent burdens, to affirmatively further fair housing or to otherwise meet the purposes of ORS 197A.100 (2). [2023 c.13 §38]
 
 ## Provenance & change history
 

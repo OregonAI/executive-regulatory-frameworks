@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419C.440 — When court has duties and authority of guardian. Chapter 419C (
 
 ## Full text
 
-419C.440 When court has duties and authority of guardian. Unless guardianship is granted as provided in ORS 419C.555, the court as an incident of its jurisdiction over the adjudicated youth has the duties and authority of the guardian as provided in ORS 419C.558. [1993 c.33 §227; 2003 c.396 §106; 2021 c.489 §68] 
+419C.440 When court has duties and authority of guardian. Unless guardianship is granted as provided in ORS 419C.555, the court as an incident of its jurisdiction over the adjudicated youth has the duties and authority of the guardian as provided in ORS 419C.558. [1993 c.33 §227; 2003 c.396 §106; 2021 c.489 §68]
 
 ## Provenance & change history
 

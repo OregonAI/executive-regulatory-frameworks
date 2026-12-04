@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -57,9 +57,13 @@ ORS 659A.190 — Definitions for ORS 659A.190 to 659A.198. Chapter 659A (Chapter
 
 (3) “Criminal proceeding” has the meaning given that term in ORS 131.005 and includes a juvenile proceeding under ORS chapter 419C or any other proceeding at which a crime victim has a right to be present.
 
-(4) “Eligible employee” means an employee who: (a) Worked an average of more than 25 hours per week for a covered employer for at least 180 days immediately before the date the employee takes leave to attend a criminal proceeding; and (b) Is a crime victim.
+(4) “Eligible employee” means an employee who:
 
-(5) “Immediate family” means spouse, domestic partner, father, mother, sibling, child, stepchild and grandparent. [2003 c.603 §2] 
+(a) Worked an average of more than 25 hours per week for a covered employer for at least 180 days immediately before the date the employee takes leave to attend a criminal proceeding; and
+
+(b) Is a crime victim.
+
+(5) “Immediate family” means spouse, domestic partner, father, mother, sibling, child, stepchild and grandparent. [2003 c.603 §2]
 
 ## Provenance & change history
 

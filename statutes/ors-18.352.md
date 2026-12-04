@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 18.352 — Proceeds of casualty and indemnity insurance attachable on execut
 
 ## Full text
 
-18.352 Proceeds of casualty and indemnity insurance attachable on execution. Whenever a judgment debtor has a policy of insurance covering liability, or indemnity for any injury or damage to person or property, which injury or damage constituted the cause of action in which the judgment was rendered, the amount covered by the policy of insurance shall be subject to attachment upon the execution issued upon the judgment. [Formerly 23.230] 
+18.352 Proceeds of casualty and indemnity insurance attachable on execution. Whenever a judgment debtor has a policy of insurance covering liability, or indemnity for any injury or damage to person or property, which injury or damage constituted the cause of action in which the judgment was rendered, the amount covered by the policy of insurance shall be subject to attachment upon the execution issued upon the judgment. [Formerly 23.230]
 
 ## Provenance & change history
 

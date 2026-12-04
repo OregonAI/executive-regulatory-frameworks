@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -62,7 +62,15 @@ ORS 94.863 — Developer’s duty to managing entity. Chapter 94 (Real Property 
 
 (6) All tangible personal property that is the property of the timeshare plan and an inventory of such property.
 
-(7) A copy of the following, if available: (a) The as-built architectural, structural, engineering, mechanical, electrical and plumbing plans. (b) The original specifications indicating all material changes. (c) The plans for any underground site service, site grading, drainage and landscaping. (d) Any other plans and information relevant to future repair or maintenance of the timeshare property.
+(7) A copy of the following, if available:
+
+(a) The as-built architectural, structural, engineering, mechanical, electrical and plumbing plans.
+
+(b) The original specifications indicating all material changes.
+
+(c) The plans for any underground site service, site grading, drainage and landscaping.
+
+(d) Any other plans and information relevant to future repair or maintenance of the timeshare property.
 
 (8) Insurance policies.
 
@@ -72,7 +80,7 @@ ORS 94.863 — Developer’s duty to managing entity. Chapter 94 (Real Property 
 
 (11) Any employment or service contract to which the managing entity is a party and any service contract under which the managing entity has an obligation or responsibility, directly or indirectly, to pay some or all of the fee or charge of the person performing the service.
 
-(12) Any other contract to which the managing entity is a party. [1983 c.530 §14] 
+(12) Any other contract to which the managing entity is a party. [1983 c.530 §14]
 
 ## Provenance & change history
 

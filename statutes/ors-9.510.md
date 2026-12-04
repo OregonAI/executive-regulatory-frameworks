@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.510 — Solicitation by attorneys. Chapter 9 (Oregon State Bar; Attorneys;
 
 ## Full text
 
-9.510 Solicitation by attorneys. No attorney shall solicit business at factories, mills, hospitals or other places, or retain members of a firm or runners or solicitors for the purpose of obtaining business on account of personal injuries to any person, or for the purpose of bringing damage suits on account of personal injuries. 
+9.510 Solicitation by attorneys. No attorney shall solicit business at factories, mills, hospitals or other places, or retain members of a firm or runners or solicitors for the purpose of obtaining business on account of personal injuries to any person, or for the purpose of bringing damage suits on account of personal injuries.
 
 ## Provenance & change history
 

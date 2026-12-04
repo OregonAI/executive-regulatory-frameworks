@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,27 +48,13 @@ ORS 468A.580 — Permits; inspections; planting restrictions; civil penalty. Cha
 
 ## Full text
 
-468A.580 Permits; inspections; planting restrictions; civil penalty.
+468A.580 Permits; inspections; planting restrictions; civil penalty. (1) Permits under ORS 468A.575 for open field burning of cereal grain crops shall be issued in the counties listed in ORS 468A.560 only if the person seeking the permit submits to the issuing authority a signed statement under oath or affirmation that the acreage to be burned will be planted to seed crops other than cereal grains which require flame sanitation for proper cultivation.
 
-(1) Permits under ORS 468A.575 for open field burning of cereal grain crops shall be issued in the counties listed in ORS 468A.560 only if the person seeking the permit submits to the issuing authority a signed statement under oath or affirmation that the acreage to be burned will be planted to seed crops other than cereal grains which require flame sanitation for proper cultivation.
+(2) The Department of Environmental Quality shall inspect cereal grain crop acreage burned under subsection (1) of this section after planting in the following spring to determine compliance with subsection (1) of this section.
 
-(2) The Department of Environmental Quality shall inspect cereal grain crop acreage burned under subsection
+(3) Any person planting contrary to the restrictions of subsection (1) of this section shall be assessed by the department a civil penalty of $25 for each acre planted contrary to the restrictions. Any amounts collected by the department under this subsection shall be deposited by the State Treasurer in the Department of Agriculture Service Fund to be used in carrying out the smoke management program in cooperation with the Oregon Seed Council and for administration of this section.
 
-(1) of this section after planting in the following spring to determine compliance with subsection
-
-(1) of this section.
-
-(3) Any person planting contrary to the restrictions of subsection
-
-(1) of this section shall be assessed by the department a civil penalty of $25 for each acre planted contrary to the restrictions. Any amounts collected by the department under this subsection shall be deposited by the State Treasurer in the Department of Agriculture Service Fund to be used in carrying out the smoke management program in cooperation with the Oregon Seed Council and for administration of this section.
-
-(4) Any person planting seed crops after burning cereal grain crops under subsection
-
-(1) of this section may apply to the department for permission to plant contrary to the restrictions of subsection
-
-(1) of this section if the seed crop fails to grow. The department may allow planting contrary to the restrictions of subsection
-
-(1) of this section if the crop failure occurred by reasons other than the negligence or intentional act of the person planting the crop or one under the control of the person planting the crop. [1991 c.920 §8; 2009 c.692 §3; 2011 c.597 §211] 
+(4) Any person planting seed crops after burning cereal grain crops under subsection (1) of this section may apply to the department for permission to plant contrary to the restrictions of subsection (1) of this section if the seed crop fails to grow. The department may allow planting contrary to the restrictions of subsection (1) of this section if the crop failure occurred by reasons other than the negligence or intentional act of the person planting the crop or one under the control of the person planting the crop. [1991 c.920 §8; 2009 c.692 §3; 2011 c.597 §211]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 181A.125 — Interference with personal and property rights of others. Chapt
 
 ## Full text
 
-181A.125 Interference with personal and property rights of others. No member of the state police shall in any way interfere with the rights or property of any person, except for the prevention of crime, or the capture or arrest of persons committing crimes. [Formerly 181.400] 
+181A.125 Interference with personal and property rights of others. No member of the state police shall in any way interfere with the rights or property of any person, except for the prevention of crime, or the capture or arrest of persons committing crimes. [Formerly 181.400]
 
 ## Provenance & change history
 

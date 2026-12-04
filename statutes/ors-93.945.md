@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 93.945 — Application of ORS 93.910 to 93.940. Chapter 93 (Conveyancing and
 
 ## Full text
 
-93.945 Application of ORS 93.910 to 93.940.
-
-(1) The provisions of ORS 93.910 to 93.930 shall apply only to forfeiture remedies enforced after July 13, 1985. The date that the initial written notice of a default is given to the purchaser shall be the date of enforcement of the forfeiture remedy.
+93.945 Application of ORS 93.910 to 93.940. (1) The provisions of ORS 93.910 to 93.930 shall apply only to forfeiture remedies enforced after July 13, 1985. The date that the initial written notice of a default is given to the purchaser shall be the date of enforcement of the forfeiture remedy.
 
 (2) The provisions of ORS 93.935 and 93.940 shall apply to all contracts for transfer or conveyance of an interest in real property, whether executed on, before or after July 13, 1985. [1985 c.718 §§9,10]
 

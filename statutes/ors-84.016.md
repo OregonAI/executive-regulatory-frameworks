@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 84.016 — Construction and application. Chapter 84 (Electronic Transactions
 
 (2) To be consistent with reasonable practices concerning electronic transactions and with the continued expansion of those practices; and
 
-(3) To effectuate the general purpose of ORS 84.001 to 84.061 to make uniform the law with respect to the subject of ORS 84.001 to 84.061 among states enacting it. [2001 c.535 §6] 
+(3) To effectuate the general purpose of ORS 84.001 to 84.061 to make uniform the law with respect to the subject of ORS 84.001 to 84.061 among states enacting it. [2001 c.535 §6]
 
 ## Provenance & change history
 

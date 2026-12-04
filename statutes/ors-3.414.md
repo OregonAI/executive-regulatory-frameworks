@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 3.414 — Assignment of matters relating to same child. Chapter 3 (Circuit C
 
 ## Full text
 
-3.414 Assignment of matters relating to same child. Upon assignment to the family court department of the cases specified in ORS 3.408, the presiding judge of the judicial district shall insure, when reasonable and appropriate, that all cases that involve the same minor child be assigned to the same judge. [1993 c.165 §4] 
+3.414 Assignment of matters relating to same child. Upon assignment to the family court department of the cases specified in ORS 3.408, the presiding judge of the judicial district shall insure, when reasonable and appropriate, that all cases that involve the same minor child be assigned to the same judge. [1993 c.165 §4]
 
 ## Provenance & change history
 

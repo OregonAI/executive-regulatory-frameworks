@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 18.993 — Effect of ORS 18.860 to 18.993 on court’s ability to direct sei
 
 ## Full text
 
-18.993 Effect of ORS 18.860 to 18.993 on court’s ability to direct seizure. Nothing in ORS 18.860 to 18.993 affects the ability of a court to direct seizure of property under ORS 18.268 (2). [2005 c.542 §54] 
+18.993 Effect of ORS 18.860 to 18.993 on court’s ability to direct seizure. Nothing in ORS 18.860 to 18.993 affects the ability of a court to direct seizure of property under ORS 18.268 (2). [2005 c.542 §54]
 
 ## Provenance & change history
 

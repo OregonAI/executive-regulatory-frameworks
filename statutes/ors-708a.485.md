@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.485 — Payment of deposit in multiple-party account to one or more par
 
 ## Full text
 
-708A.485 Payment of deposit in multiple-party account to one or more parties; institution not required to determine source or use of funds in account. An insured institution may enter into a multiple-party account to the same extent that the insured institution may enter into a single-party account. The insured institution may pay any multiple-party account, on request, to any one or more of the parties. An insured institution need not inquire as to the source of funds the insured institution receives for deposit to a multiple-party account, or as to the proposed application of any sum withdrawn from an account, for purposes of establishing net contributions. [1997 c.631 §178; 2015 c.244 §59] 
+708A.485 Payment of deposit in multiple-party account to one or more parties; institution not required to determine source or use of funds in account. An insured institution may enter into a multiple-party account to the same extent that the insured institution may enter into a single-party account. The insured institution may pay any multiple-party account, on request, to any one or more of the parties. An insured institution need not inquire as to the source of funds the insured institution receives for deposit to a multiple-party account, or as to the proposed application of any sum withdrawn from an account, for purposes of establishing net contributions. [1997 c.631 §178; 2015 c.244 §59]
 
 ## Provenance & change history
 

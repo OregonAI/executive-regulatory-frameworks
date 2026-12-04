@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -62,7 +62,9 @@ ORS 93.949 — URPTDA 2. Definitions. Chapter 93 (Conveyancing and Recording), 2
 
 (6) “Transfer on death deed” means a deed that conveys property to a designated beneficiary at the transferor’s death.
 
-(7) “Transferor” means an individual who makes a transfer on death deed. [2011 c.212 §2] Note: See note under 93.948. 
+(7) “Transferor” means an individual who makes a transfer on death deed. [2011 c.212 §2]
+
+Note: See note under 93.948.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 59.750 — Receipt or communication of prices for purpose of forbidden contr
 
 ## Full text
 
-59.750 Receipt or communication of prices for purpose of forbidden contract. No person shall receive, communicate, exhibit or display in any manner any statement of quotations or prices of securities or commodities with an intent to make or offer to make, or to assist in making, or offering to make any contract prohibited by ORS 59.720 to 59.810. 
+59.750 Receipt or communication of prices for purpose of forbidden contract. No person shall receive, communicate, exhibit or display in any manner any statement of quotations or prices of securities or commodities with an intent to make or offer to make, or to assist in making, or offering to make any contract prohibited by ORS 59.720 to 59.810.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 36.645 — Appointment of arbitrator; service as neutral arbitrator. Chapter
 
 ## Full text
 
-36.645 Appointment of arbitrator; service as neutral arbitrator.
+36.645 Appointment of arbitrator; service as neutral arbitrator. (1) If the parties to an agreement to arbitrate agree on a method for appointing an arbitrator, that method must be followed, unless the method fails. If the parties have not agreed on a method, the agreed method fails, or an arbitrator designated or appointed fails or is unable to act and a successor has not been appointed, the court, on petition of a party to the arbitration proceeding, shall appoint the arbitrator. An arbitrator so appointed has all the powers of an arbitrator designated in the agreement to arbitrate or appointed pursuant to the agreed method.
 
-(1) If the parties to an agreement to arbitrate agree on a method for appointing an arbitrator, that method must be followed, unless the method fails. If the parties have not agreed on a method, the agreed method fails, or an arbitrator designated or appointed fails or is unable to act and a successor has not been appointed, the court, on petition of a party to the arbitration proceeding, shall appoint the arbitrator. An arbitrator so appointed has all the powers of an arbitrator designated in the agreement to arbitrate or appointed pursuant to the agreed method.
+(2) An individual who has a known, direct and material interest in the outcome of the arbitration proceeding or a known, existing and substantial relationship with a party may not serve as an arbitrator required by an agreement to be neutral. [2003 c.598 §11]
 
-(2) An individual who has a known, direct and material interest in the outcome of the arbitration proceeding or a known, existing and substantial relationship with a party may not serve as an arbitrator required by an agreement to be neutral. [2003 c.598 §11] Note: See note under 36.600. 
+Note: See note under 36.600.
 
 ## Provenance & change history
 

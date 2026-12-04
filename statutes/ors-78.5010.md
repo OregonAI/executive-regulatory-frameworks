@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,23 +48,21 @@ ORS 78.5010 — Securities account; acquisition of security entitlement from sec
 
 ## Full text
 
-78.5010 Securities account; acquisition of security entitlement from securities intermediary.
+78.5010 Securities account; acquisition of security entitlement from securities intermediary. (1) “Securities account” means an account to which a financial asset is or may be credited in accordance with an agreement under which the person maintaining the account undertakes to treat the person for whom the account is maintained as entitled to exercise the rights that comprise the financial asset.
 
-(1) “Securities account” means an account to which a financial asset is or may be credited in accordance with an agreement under which the person maintaining the account undertakes to treat the person for whom the account is maintained as entitled to exercise the rights that comprise the financial asset.
+(2) Except as otherwise provided in subsections (4) and (5) of this section, a person acquires a security entitlement if a securities intermediary:
 
-(2) Except as otherwise provided in subsections
+(a) Indicates by book entry that a financial asset has been credited to the person’s securities account;
 
-(4) and
+(b) Receives a financial asset from the person or acquires a financial asset for the person and, in either case, accepts it for credit to the person’s securities account; or
 
-(5) of this section, a person acquires a security entitlement if a securities intermediary: (a) Indicates by book entry that a financial asset has been credited to the person’s securities account; (b) Receives a financial asset from the person or acquires a financial asset for the person and, in either case, accepts it for credit to the person’s securities account; or (c) Becomes obligated under other law, regulation or rule to credit a financial asset to the person’s securities account.
+(c) Becomes obligated under other law, regulation or rule to credit a financial asset to the person’s securities account.
 
-(3) If a condition of subsection
-
-(2) of this section has been met, a person has a security entitlement even though the securities intermediary does not itself hold the financial asset.
+(3) If a condition of subsection (2) of this section has been met, a person has a security entitlement even though the securities intermediary does not itself hold the financial asset.
 
 (4) If a securities intermediary holds a financial asset for another person, and the financial asset is registered in the name of, payable to the order of, or specially indorsed to the other person, and has not been indorsed to the securities intermediary or in blank, the other person is treated as holding the financial asset directly rather than as having a security entitlement with respect to the financial asset.
 
-(5) Issuance of a security is not establishment of a security entitlement. [1995 c.328 §41] 
+(5) Issuance of a security is not establishment of a security entitlement. [1995 c.328 §41]
 
 ## Provenance & change history
 

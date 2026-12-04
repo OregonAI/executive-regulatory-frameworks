@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 90.550 — Permissible forms of tenancy; minimum fixed term. Chapter 90 (Res
 
 ## Full text
 
-90.550 Permissible forms of tenancy; minimum fixed term. A rental agreement for a space for a manufactured dwelling or floating home must be a month-to-month or fixed term tenancy. A rental agreement for a fixed term tenancy must have a duration or term of at least two years. [Formerly 90.540] 
+90.550 Permissible forms of tenancy; minimum fixed term. A rental agreement for a space for a manufactured dwelling or floating home must be a month-to-month or fixed term tenancy. A rental agreement for a fixed term tenancy must have a duration or term of at least two years. [Formerly 90.540]
 
 ## Provenance & change history
 

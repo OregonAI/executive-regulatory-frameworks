@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 52.430 — State or county exempted from prepaying trial fee; recovery of tr
 
 ## Full text
 
-52.430 State or county exempted from prepaying trial fee; recovery of trial fee. When the state or any county is a party to a judicial proceeding in a justice court, the state or county need not pay the trial fee upon demanding a jury, and if the state or county is entitled to recover costs therein, the trial fee shall be allowed and taxed in the state’s or county’s favor as a disbursement, and collected from the adverse party as in ordinary cases. [Amended by 2005 c.22 §36] 
+52.430 State or county exempted from prepaying trial fee; recovery of trial fee. When the state or any county is a party to a judicial proceeding in a justice court, the state or county need not pay the trial fee upon demanding a jury, and if the state or county is entitled to recover costs therein, the trial fee shall be allowed and taxed in the state’s or county’s favor as a disbursement, and collected from the adverse party as in ordinary cases. [Amended by 2005 c.22 §36]
 
 ## Provenance & change history
 

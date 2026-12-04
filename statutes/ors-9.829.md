@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.829 — Use of moneys distributed to counties. Chapter 9 (Oregon State Bar
 
 ## Full text
 
-9.829 Use of moneys distributed to counties. Notwithstanding any other law, the governing body of a county may, after consulting with the presiding judge of the circuit court, use up to one-half of the moneys distributed to the county by the Chief Justice of the Supreme Court from moneys appropriated to the Judicial Department for the purpose of operating law libraries or providing law library services, for the purpose of providing conciliation and mediation services in circuit courts. [2017 c.725 §19] 
+9.829 Use of moneys distributed to counties. Notwithstanding any other law, the governing body of a county may, after consulting with the presiding judge of the circuit court, use up to one-half of the moneys distributed to the county by the Chief Justice of the Supreme Court from moneys appropriated to the Judicial Department for the purpose of operating law libraries or providing law library services, for the purpose of providing conciliation and mediation services in circuit courts. [2017 c.725 §19]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1977
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 12.085 — Action against garnishee. Chapter 12 (Limitations of Actions and 
 
 ## Full text
 
-12.085 Action against garnishee.
+12.085 Action against garnishee. (1) Except as provided in subsection (2) of this section, proceedings against a garnishee under ORS 18.775 to 18.782 must be commenced within one year after the delivery of the writ of garnishment.
 
-(1) Except as provided in subsection
-
-(2) of this section, proceedings against a garnishee under ORS 18.775 to 18.782 must be commenced within one year after the delivery of the writ of garnishment.
-
-(2) If the writ of garnishment is delivered to a person in the person’s capacity as a personal representative of an estate, proceedings against the garnishee under ORS 18.775 to 18.782 must be commenced within one year after the entry of a judgment of final distribution for the estate. [1977 c.786 §3; 1981 c.883 §29; 2001 c.249 §66; 2003 c.85 §1; 2003 c.576 §279a] 
+(2) If the writ of garnishment is delivered to a person in the person’s capacity as a personal representative of an estate, proceedings against the garnishee under ORS 18.775 to 18.782 must be commenced within one year after the entry of a judgment of final distribution for the estate. [1977 c.786 §3; 1981 c.883 §29; 2001 c.249 §66; 2003 c.85 §1; 2003 c.576 §279a]
 
 ## Provenance & change history
 

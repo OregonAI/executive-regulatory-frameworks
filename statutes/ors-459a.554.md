@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,9 @@ ORS 459A.554 — Reduction, reuse and recovery of used oil. Chapter 459A (Chapte
 
 (2) Second, to reuse oil by rerefining the oil; and
 
-(3) Third, to recover energy from the used oil and use the oil for other secondary uses. [1993 c.527 §3] Note: See note under 459A.552. 
+(3) Third, to recover energy from the used oil and use the oil for other secondary uses. [1993 c.527 §3]
+
+Note: See note under 459A.552.
 
 ## Provenance & change history
 

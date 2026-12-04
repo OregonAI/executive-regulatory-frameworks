@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,19 +50,45 @@ ORS 197A.018 — Definition of “needed housing”. Chapter 197A (Chapter 197A)
 
 ## Full text
 
-197A.018 Definition of “needed housing.”
+197A.018 Definition of “needed housing.” (1) As used in ORS chapter 197A, and except as provided in subsection (2) of this section:
 
-(1) As used in ORS chapter 197A, and except as provided in subsection
+(a) “Needed housing” means housing by affordability level, as described in ORS 184.453 (4), type, characteristics and location that is necessary to accommodate the city’s allocated housing need over the 20-year planning period in effect when the city’s housing capacity is determined.
 
-(2) of this section: (a) “Needed housing” means housing by affordability level, as described in ORS 184.453 (4), type, characteristics and location that is necessary to accommodate the city’s allocated housing need over the 20-year planning period in effect when the city’s housing capacity is determined. (b) “Needed housing” includes the following housing types: (A) Detached single-unit dwellings, middle housing types as described in ORS 197A.420 and multiunit housing that is owned or rented; (B) Government assisted housing; (C) Mobile home or manufactured dwelling parks as provided in ORS 197A.431 to 197A.438; (D) Manufactured homes on individual lots planned and zoned for single-unit residential use that are in addition to lots within designated manufactured dwelling subdivisions; (E) Housing for agricultural workers; (F) Housing for individuals with a variety of disabilities, related to mobility or communications, that require accessibility features; (G) Housing for older persons, as defined in ORS 659A.421; (H) Housing for college or university students, if relevant to the region; and (I) Single room occupancies as defined in ORS 197A.430.
+(b) “Needed housing” includes the following housing types:
 
-(2) Subsection (1)(b)(A) and (D) of this section does not apply to: (a) A city with a population of less than 2,500. (b) A county with a population of less than 15,000.
+(A) Detached single-unit dwellings, middle housing types as described in ORS 197A.420 and multiunit housing that is owned or rented;
 
-(3) At the time that a city is required to inventory its buildable lands under ORS 197A.270 (2), 197A.280
+(B) Government assisted housing;
 
-(2) or 197A.335 (1), the city shall determine its needed housing under this section.
+(C) Mobile home or manufactured dwelling parks as provided in ORS 197A.431 to 197A.438;
 
-(4) In determining needed housing the city must demonstrate that the projected housing types, characteristics and locations are: (a) Attainable for the allocated housing need by income, including consideration of publicly supported housing; (b) Appropriately responsive to current and projected market trends; and (c) Responsive to the factors in ORS 197A.100 (2)(b) to (d). [2023 c.13 §23; 2023 c.223 §19; 2024 c.102 §36; 2025 c.38 §17] 
+(D) Manufactured homes on individual lots planned and zoned for single-unit residential use that are in addition to lots within designated manufactured dwelling subdivisions;
+
+(E) Housing for agricultural workers;
+
+(F) Housing for individuals with a variety of disabilities, related to mobility or communications, that require accessibility features;
+
+(G) Housing for older persons, as defined in ORS 659A.421;
+
+(H) Housing for college or university students, if relevant to the region; and
+
+(I) Single room occupancies as defined in ORS 197A.430.
+
+(2) Subsection (1)(b)(A) and (D) of this section does not apply to:
+
+(a) A city with a population of less than 2,500.
+
+(b) A county with a population of less than 15,000.
+
+(3) At the time that a city is required to inventory its buildable lands under ORS 197A.270 (2), 197A.280 (2) or 197A.335 (1), the city shall determine its needed housing under this section.
+
+(4) In determining needed housing the city must demonstrate that the projected housing types, characteristics and locations are:
+
+(a) Attainable for the allocated housing need by income, including consideration of publicly supported housing;
+
+(b) Appropriately responsive to current and projected market trends; and
+
+(c) Responsive to the factors in ORS 197A.100 (2)(b) to (d). [2023 c.13 §23; 2023 c.223 §19; 2024 c.102 §36; 2025 c.38 §17]
 
 ## Provenance & change history
 

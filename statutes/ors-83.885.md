@@ -23,7 +23,7 @@ enacted: 1977
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 83.885 — Sale of motor vehicles, personal property or services for busines
 
 ## Full text
 
-83.885 Sale of motor vehicles, personal property or services for business or commercial purposes as time sale rather than loan. A retail installment contract for the sale of motor vehicles, other personal property or services purchased primarily for business or commercial purposes, which discloses both a cash price and a deferred payment or time price, constitutes a bona fide time sale rather than a loan or use of money, notwithstanding that the contract is intended to be transferred, or is transferred, to a holder pursuant to a business relationship however characterized. [1977 c.274 §6] 
+83.885 Sale of motor vehicles, personal property or services for business or commercial purposes as time sale rather than loan. A retail installment contract for the sale of motor vehicles, other personal property or services purchased primarily for business or commercial purposes, which discloses both a cash price and a deferred payment or time price, constitutes a bona fide time sale rather than a loan or use of money, notwithstanding that the contract is intended to be transferred, or is transferred, to a holder pursuant to a business relationship however characterized. [1977 c.274 §6]
 
 ## Provenance & change history
 

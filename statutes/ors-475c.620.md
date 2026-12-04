@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,11 +51,27 @@ ORS 475C.620 — Concentration and servings limits; rules. Chapter 475C (Chapter
 
 ## Full text
 
-475C.620 Concentration and servings limits; rules.
+475C.620 Concentration and servings limits; rules. (1) The Oregon Liquor and Cannabis Commission, in consultation with the Oregon Health Authority and the State Department of Agriculture, shall adopt rules establishing:
 
-(1) The Oregon Liquor and Cannabis Commission, in consultation with the Oregon Health Authority and the State Department of Agriculture, shall adopt rules establishing: (a) The maximum concentration of total delta-9-THC that is permitted in a single serving of a cannabinoid product or cannabinoid concentrate or extract; (b) The maximum concentration of adult use cannabinoid, any other cannabinoid or artificially derived cannabinoid that is permitted in a single serving of a cannabinoid product or a cannabinoid concentrate or extract; and (c) The number of servings that are permitted in a package of cannabinoid product or cannabinoid concentrate or extract. (2)(a) In adopting rules under subsection (1)(a) or (b) of this section, the commission shall prescribe the different levels of concentration of total delta-9-THC, artificially derived cannabinoids, adult use cannabinoids or any other cannabinoid that is permitted in a single serving of a cannabinoid product or cannabinoid concentrate or extract for: (A) Consumers who hold a valid registry identification card issued under ORS 475C.783; and (B) Consumers who do not hold a valid registry identification card issued under ORS 475C.783. (b) In prescribing the levels of concentration of total delta-9-THC, artificially derived cannabinoids, adult use cannabinoids or any other cannabinoid that is permitted in a single serving of a cannabinoid product or cannabinoid concentrate or extract for consumers who hold a valid registry identification card issued under ORS 475C.783, the commission shall consider the appropriate level of concentration necessary to mitigate the symptoms or effects of a debilitating medical condition, as defined in ORS 475C.777.
+(a) The maximum concentration of total delta-9-THC that is permitted in a single serving of a cannabinoid product or cannabinoid concentrate or extract;
 
-(3) In adopting rules under ORS 475C.770 to 475C.919, the authority shall adopt by rule requirements established by the commission by rule to require all usable marijuana, cannabinoid products and cannabinoid concentrates and extracts transferred by a medical marijuana dispensary registered under ORS 475C.833 to meet the concentration standards and servings per package standards adopted by rule pursuant to this section. (4)(a) In adopting rules under ORS 475C.005 to 475C.525, the commission shall require all usable marijuana, cannabinoid products and cannabinoid concentrates and extracts sold or transferred by a marijuana retailer that holds a license under ORS 475C.097 to meet the concentration standards and servings per package standards adopted by rule pursuant to this section. (b) The rules adopted by the commission under this subsection must allow for a concentration of up to 100 milligrams of adult use cannabinoid per package of cannabinoid edibles. [Formerly 475B.625] 
+(b) The maximum concentration of adult use cannabinoid, any other cannabinoid or artificially derived cannabinoid that is permitted in a single serving of a cannabinoid product or a cannabinoid concentrate or extract; and
+
+(c) The number of servings that are permitted in a package of cannabinoid product or cannabinoid concentrate or extract.
+
+(2)(a) In adopting rules under subsection (1)(a) or (b) of this section, the commission shall prescribe the different levels of concentration of total delta-9-THC, artificially derived cannabinoids, adult use cannabinoids or any other cannabinoid that is permitted in a single serving of a cannabinoid product or cannabinoid concentrate or extract for:
+
+(A) Consumers who hold a valid registry identification card issued under ORS 475C.783; and
+
+(B) Consumers who do not hold a valid registry identification card issued under ORS 475C.783.
+
+(b) In prescribing the levels of concentration of total delta-9-THC, artificially derived cannabinoids, adult use cannabinoids or any other cannabinoid that is permitted in a single serving of a cannabinoid product or cannabinoid concentrate or extract for consumers who hold a valid registry identification card issued under ORS 475C.783, the commission shall consider the appropriate level of concentration necessary to mitigate the symptoms or effects of a debilitating medical condition, as defined in ORS 475C.777.
+
+(3) In adopting rules under ORS 475C.770 to 475C.919, the authority shall adopt by rule requirements established by the commission by rule to require all usable marijuana, cannabinoid products and cannabinoid concentrates and extracts transferred by a medical marijuana dispensary registered under ORS 475C.833 to meet the concentration standards and servings per package standards adopted by rule pursuant to this section.
+
+(4)(a) In adopting rules under ORS 475C.005 to 475C.525, the commission shall require all usable marijuana, cannabinoid products and cannabinoid concentrates and extracts sold or transferred by a marijuana retailer that holds a license under ORS 475C.097 to meet the concentration standards and servings per package standards adopted by rule pursuant to this section.
+
+(b) The rules adopted by the commission under this subsection must allow for a concentration of up to 100 milligrams of adult use cannabinoid per package of cannabinoid edibles. [Formerly 475B.625]
 
 ## Provenance & change history
 

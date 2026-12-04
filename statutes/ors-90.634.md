@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,9 @@ ORS 90.634 — Prohibition against lien for rent; action for possession; disposi
 
 ## Full text
 
-90.634 Prohibition against lien for rent; action for possession; disposition of dwelling or home; disposition of goods.
+90.634 Prohibition against lien for rent; action for possession; disposition of dwelling or home; disposition of goods. (1) A landlord may not assert a lien under ORS 87.162 for dwelling unit rent against a manufactured dwelling or floating home located in a facility. Notwithstanding ORS 90.100 (51) and 90.675 and regardless of whether the owner of a manufactured dwelling or floating home occupies the dwelling or home as a residence, a facility landlord that is entitled to unpaid rent and receives possession of the facility space from the sheriff following restitution pursuant to ORS 105.161 may sell or dispose of the dwelling or home as provided in ORS 90.675.
 
-(1) A landlord may not assert a lien under ORS 87.162 for dwelling unit rent against a manufactured dwelling or floating home located in a facility. Notwithstanding ORS 90.100
-
-(51) and 90.675 and regardless of whether the owner of a manufactured dwelling or floating home occupies the dwelling or home as a residence, a facility landlord that is entitled to unpaid rent and receives possession of the facility space from the sheriff following restitution pursuant to ORS 105.161 may sell or dispose of the dwelling or home as provided in ORS 90.675.
-
-(2) If a manufactured dwelling or floating home was occupied immediately prior to abandonment by a person other than the facility tenant, and the name and address of the person are known to the landlord, a landlord selling or disposing of the dwelling or home under subsection
-
-(1) of this section shall promptly send the person a copy of the notice sent to the facility tenant under ORS 90.675 (3). Notwithstanding ORS 90.425, the facility landlord may sell or dispose of goods left in the dwelling or home or upon the dwelling unit by the person in the same manner as if the goods were left by the facility tenant. If the name and address of the person are known to the facility landlord, the landlord shall promptly send the person a copy of the written notice sent to the facility tenant under ORS 90.425
-
-(3) and allow the person the time described in the notice to arrange for removal of the goods. [2007 c.831 §4; 2011 c.42 §13; 2013 c.443 §11; 2021 c.260 §15; 2023 c.72 §47; 2023 c.250 §6; 2023 c.549 §3] 
+(2) If a manufactured dwelling or floating home was occupied immediately prior to abandonment by a person other than the facility tenant, and the name and address of the person are known to the landlord, a landlord selling or disposing of the dwelling or home under subsection (1) of this section shall promptly send the person a copy of the notice sent to the facility tenant under ORS 90.675 (3). Notwithstanding ORS 90.425, the facility landlord may sell or dispose of goods left in the dwelling or home or upon the dwelling unit by the person in the same manner as if the goods were left by the facility tenant. If the name and address of the person are known to the facility landlord, the landlord shall promptly send the person a copy of the written notice sent to the facility tenant under ORS 90.425 (3) and allow the person the time described in the notice to arrange for removal of the goods. [2007 c.831 §4; 2011 c.42 §13; 2013 c.443 §11; 2021 c.260 §15; 2023 c.72 §47; 2023 c.250 §6; 2023 c.549 §3]
 
 ## Provenance & change history
 

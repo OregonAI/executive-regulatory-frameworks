@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 65.800 — Definitions for ORS 65.803 to 65.815. Chapter 65 (Nonprofit Corpo
 
 (1) “Hospital” means a hospital as defined in ORS 442.015.
 
-(2) “Noncharitable entity” means any person or entity that is not a public benefit or religious corporation and is not wholly owned or controlled by one or more public benefit or religious corporations. [1997 c.291 §2; 2001 c.104 §20; 2009 c.595 §56; 2009 c.792 §29] 
+(2) “Noncharitable entity” means any person or entity that is not a public benefit or religious corporation and is not wholly owned or controlled by one or more public benefit or religious corporations. [1997 c.291 §2; 2001 c.104 §20; 2009 c.595 §56; 2009 c.792 §29]
 
 ## Provenance & change history
 

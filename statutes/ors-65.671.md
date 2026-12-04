@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 65.671 — Judgment of dissolution. Chapter 65 (Nonprofit Corporations), 202
 
 ## Full text
 
-65.671 Judgment of dissolution.
+65.671 Judgment of dissolution. (1) If after a hearing a court determines that one or more grounds for judicial dissolution described in ORS 65.661 exist, the court may enter a judgment dissolving the corporation and specifying the effective date of the dissolution. The clerk of the court shall deliver a certified copy of the judgment to the Secretary of State for filing.
 
-(1) If after a hearing a court determines that one or more grounds for judicial dissolution described in ORS 65.661 exist, the court may enter a judgment dissolving the corporation and specifying the effective date of the dissolution. The clerk of the court shall deliver a certified copy of the judgment to the Secretary of State for filing.
+(2) After entering the judgment of dissolution, the court shall direct the winding up and liquidation of the corporation’s affairs in accordance with ORS 65.637 and the notification of claimants in accordance with ORS 65.641 and 65.644. [1989 c.1010 §145; 2003 c.576 §329; 2019 c.174 §98]
 
-(2) After entering the judgment of dissolution, the court shall direct the winding up and liquidation of the corporation’s affairs in accordance with ORS 65.637 and the notification of claimants in accordance with ORS 65.641 and 65.644. [1989 c.1010 §145; 2003 c.576 §329; 2019 c.174 §98] (Disposition of Assets) 
+(Disposition of Assets)
 
 ## Provenance & change history
 

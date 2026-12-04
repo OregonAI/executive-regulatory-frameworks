@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -57,7 +57,7 @@ ORS 163A.235 — Agreements to resolve concerns about community notification. Ch
 
 (1) “Community notification” means the disclosure of information to the public as provided in ORS 163A.005 to 163A.235.
 
-(2) “Supervising agency” means a governmental entity responsible for supervising a person required to report under ORS 163A.010, 163A.015 or 163A.025. [Formerly 181.845] 
+(2) “Supervising agency” means a governmental entity responsible for supervising a person required to report under ORS 163A.010, 163A.015 or 163A.025. [Formerly 181.845]
 
 ## Provenance & change history
 

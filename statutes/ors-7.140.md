@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 7.140 — Substitution of copy of lost record. Chapter 7 (Records and Files 
 
 ## Full text
 
-7.140 Substitution of copy of lost record. If the record of any judgment or other proceeding of any judicial court of this state, or any part of the record of any judicial proceeding, is lost or destroyed, any party or person interested may, on application, by petition in writing under oath to the court and on showing to its satisfaction that the record has been lost or destroyed without fault or neglect of the applicant, obtain an order from the court authorizing the defect to be supplied by a certified copy of the original record when it can be obtained. The certified copy shall have the same effect as the original record. [Amended by 2003 c.576 §274] 
+7.140 Substitution of copy of lost record. If the record of any judgment or other proceeding of any judicial court of this state, or any part of the record of any judicial proceeding, is lost or destroyed, any party or person interested may, on application, by petition in writing under oath to the court and on showing to its satisfaction that the record has been lost or destroyed without fault or neglect of the applicant, obtain an order from the court authorizing the defect to be supplied by a certified copy of the original record when it can be obtained. The certified copy shall have the same effect as the original record. [Amended by 2003 c.576 §274]
 
 ## Provenance & change history
 

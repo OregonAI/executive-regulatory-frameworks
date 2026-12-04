@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,19 @@ ORS 72A.1020 — Scope. Chapter 72A (Leases), 2025 Edition.
 
 ## Full text
 
-72A.1020 Scope.
+72A.1020 Scope. (1) This chapter applies to any transaction, regardless of form, that creates a lease and, in the case of a hybrid lease as defined in ORS 72A.1030, it applies to the extent provided in subsection (2) of this section.
 
-(1) This chapter applies to any transaction, regardless of form, that creates a lease and, in the case of a hybrid lease as defined in ORS 72A.1030, it applies to the extent provided in subsection
+(2) In a hybrid lease:
 
-(2) of this section.
+(a) If the lease-of-goods aspects do not predominate:
 
-(2) In a hybrid lease: (a) If the lease-of-goods aspects do not predominate: (A) Only the provisions of this chapter that relate primarily to the lease-of-goods aspects of the transaction apply and the provisions that relate primarily to the transaction as a whole do not apply; (B) ORS 72A.2090 applies if the lease is a finance lease; and (C) ORS 72A.4070 applies to the promises of the lessee in a finance lease to the extent the promises are consideration for the right to possession and use of the leased goods; and (b) If the lease-of-goods aspects predominate, this chapter applies to the transaction but does not preclude application, in appropriate circumstances, of other law to aspects of the lease that do not relate to the lease of goods. [1989 c.676 §2; 2025 c.33 §14] 
+(A) Only the provisions of this chapter that relate primarily to the lease-of-goods aspects of the transaction apply and the provisions that relate primarily to the transaction as a whole do not apply;
+
+(B) ORS 72A.2090 applies if the lease is a finance lease; and
+
+(C) ORS 72A.4070 applies to the promises of the lessee in a finance lease to the extent the promises are consideration for the right to possession and use of the leased goods; and
+
+(b) If the lease-of-goods aspects predominate, this chapter applies to the transaction but does not preclude application, in appropriate circumstances, of other law to aspects of the lease that do not relate to the lease of goods. [1989 c.676 §2; 2025 c.33 §14]
 
 ## Provenance & change history
 

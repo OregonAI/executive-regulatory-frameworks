@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475A.550 — Authority of State Department of Agriculture. Chapter 475A (Cha
 
 ## Full text
 
-475A.550 Authority of State Department of Agriculture. The State Department of Agriculture may possess, test and dispose of psilocybin products. [2021 c.1 §86] 
+475A.550 Authority of State Department of Agriculture. The State Department of Agriculture may possess, test and dispose of psilocybin products. [2021 c.1 §86]
 
 ## Provenance & change history
 

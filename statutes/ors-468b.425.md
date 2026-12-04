@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,21 @@ ORS 468B.425 — Exemption from liability for removal costs or damages. Chapter 
 
 ## Full text
 
-468B.425 Exemption from liability for removal costs or damages.
+468B.425 Exemption from liability for removal costs or damages. (1) Notwithstanding any other provision of law, a person is not liable for removal costs or damages that result from action taken or omitted in the course of rendering care, assistance or advice consistent with the National Contingency Plan or as otherwise directed by the federal on-scene coordinator or by a state official responsible for oil spill response.
 
-(1) Notwithstanding any other provision of law, a person is not liable for removal costs or damages that result from action taken or omitted in the course of rendering care, assistance or advice consistent with the National Contingency Plan or as otherwise directed by the federal on-scene coordinator or by a state official responsible for oil spill response.
+(2) Subsection (1) of this section does not apply:
 
-(2) Subsection
+(a) To a responsible party;
 
-(1) of this section does not apply: (a) To a responsible party; (b) With respect to personal injury or wrongful death; or (c) If the person is grossly negligent or engages in willful misconduct.
+(b) With respect to personal injury or wrongful death; or
 
-(3) A responsible party is liable for any removal costs or damages for which a person is relieved of under subsection
+(c) If the person is grossly negligent or engages in willful misconduct.
 
-(1) this section.
+(3) A responsible party is liable for any removal costs or damages for which a person is relieved of under subsection (1) this section.
 
-(4) Nothing in this section affects the liability of a responsible party for oil spill response under ORS 468B.300 to 468B.500. [1991 c.606 §3] (High Hazard Train Route Contingency Planning) 
+(4) Nothing in this section affects the liability of a responsible party for oil spill response under ORS 468B.300 to 468B.500. [1991 c.606 §3]
+
+(High Hazard Train Route Contingency Planning)
 
 ## Provenance & change history
 

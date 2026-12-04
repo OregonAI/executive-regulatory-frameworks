@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 72A.5070 — Proof of market rent; time and place. Chapter 72A (Leases), 202
 
 ## Full text
 
-72A.5070 Proof of market rent; time and place.
-
-(1) Damages based on market rent under ORS 72A.5190 or 72A.5280 are determined according to the rent for the use of the goods concerned for a lease term identical to the remaining lease term of the original lease agreement and prevailing at the time of the default.
+72A.5070 Proof of market rent; time and place. (1) Damages based on market rent under ORS 72A.5190 or 72A.5280 are determined according to the rent for the use of the goods concerned for a lease term identical to the remaining lease term of the original lease agreement and prevailing at the time of the default.
 
 (2) If evidence of rent for the use of the goods concerned for a lease term identical to the remaining lease term of the original lease agreement and prevailing at the times or places described in this chapter is not readily available, the rent prevailing within any reasonable time before or after the time described or at any other place or for a different lease term which in commercial judgment or under usage of trade would serve as a reasonable substitute for the one described may be used, making any proper allowance for the difference, including the cost of transporting the goods to or from the other place.
 
 (3) Evidence of a relevant rent prevailing at a time or place or for a lease term other than the one described in this chapter offered by one party is not admissible unless and until one party has given the other party notice the court finds sufficient to prevent unfair surprise.
 
-(4) If the prevailing rent or value of any goods regularly leased in any established market is in issue, reports in official publications, trade journals, newspapers or periodicals of general circulation published as the reports of that market are admissible in evidence. The circumstances of the preparation of the report may be shown to affect its weight but not its admissibility. [1989 c.676 §54] 
+(4) If the prevailing rent or value of any goods regularly leased in any established market is in issue, reports in official publications, trade journals, newspapers or periodicals of general circulation published as the reports of that market are admissible in evidence. The circumstances of the preparation of the report may be shown to affect its weight but not its admissibility. [1989 c.676 §54]
 
 ## Provenance & change history
 

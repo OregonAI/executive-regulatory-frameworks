@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 52.030 — Court rules and procedures. Chapter 52 (Civil Actions; Small Clai
 
 ## Full text
 
-52.030 Court rules and procedures. The rules in justice courts governing mistakes in pleadings and amendments thereof, vacating defaults and judgments for mistake, inadvertence, surprise or excusable neglect, the formation of issues of both law and fact, the postponing of trials for cause shown, the mode of trial, the formation of the jury, the conduct and manner of trial by jury or by the justice without a jury, the procedure regarding the verdict and judgment and the enforcement thereof by execution shall be as prescribed for civil actions in the circuit courts, except as otherwise provided. 
+52.030 Court rules and procedures. The rules in justice courts governing mistakes in pleadings and amendments thereof, vacating defaults and judgments for mistake, inadvertence, surprise or excusable neglect, the formation of issues of both law and fact, the postponing of trials for cause shown, the mode of trial, the formation of the jury, the conduct and manner of trial by jury or by the justice without a jury, the procedure regarding the verdict and judgment and the enforcement thereof by execution shall be as prescribed for civil actions in the circuit courts, except as otherwise provided.
 
 ## Provenance & change history
 

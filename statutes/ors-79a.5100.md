@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 79A.5100 — UCC 9-510. Effectiveness of filed record. Chapter 79A (Secured 
 
 ## Full text
 
-79A.5100 UCC 9-510. Effectiveness of filed record.
-
-(1) A filed record is effective only to the extent that it was filed by a person that may file it under ORS 79A.5090.
+79A.5100 UCC 9-510. Effectiveness of filed record. (1) A filed record is effective only to the extent that it was filed by a person that may file it under ORS 79A.5090.
 
 (2) A record authorized by one secured party of record does not affect the financing statement with respect to another secured party of record.
 
-(3) A continuation statement that is not filed within the six-month period prescribed by ORS 79A.5150
-
-(4) is ineffective. [Formerly 79.0510] 
+(3) A continuation statement that is not filed within the six-month period prescribed by ORS 79A.5150 (4) is ineffective. [Formerly 79.0510]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.340 — Challenge by party of attorney’s authority to appear for party. 
 
 ## Full text
 
-9.340 Challenge by party of attorney’s authority to appear for party. If it is alleged by a party for whom an attorney appears that the attorney does so without authority, and the allegation is verified by the affidavit of the party, the court may, if it finds the allegation true, at any stage of the proceedings relieve the party for whom the attorney has assumed to appear from the consequences of the attorney’s acts. 
+9.340 Challenge by party of attorney’s authority to appear for party. If it is alleged by a party for whom an attorney appears that the attorney does so without authority, and the allegation is verified by the affidavit of the party, the court may, if it finds the allegation true, at any stage of the proceedings relieve the party for whom the attorney has assumed to appear from the consequences of the attorney’s acts.
 
 ## Provenance & change history
 

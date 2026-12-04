@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,11 +49,13 @@ ORS 475C.081 — Permissible delivery and receipt by marijuana producer and mari
 
 ## Full text
 
-475C.081 Permissible delivery and receipt by marijuana producer and marijuana processor, between marijuana producers.
+475C.081 Permissible delivery and receipt by marijuana producer and marijuana processor, between marijuana producers. (1) A marijuana producer that holds a license issued under ORS 475C.065 may deliver to or receive from a marijuana processor that holds a license issued under ORS 475C.085:
 
-(1) A marijuana producer that holds a license issued under ORS 475C.065 may deliver to or receive from a marijuana processor that holds a license issued under ORS 475C.085: (a) Cannabinoid products, cannabinoid extracts and cannabinoid concentrates processed by the marijuana processor from marijuana produced by the marijuana producer and that do not contain marijuana produced by any other marijuana producer; and (b) Marijuana produced by the marijuana producer that the marijuana processor received from the marijuana producer but that the marijuana processor did not process.
+(a) Cannabinoid products, cannabinoid extracts and cannabinoid concentrates processed by the marijuana processor from marijuana produced by the marijuana producer and that do not contain marijuana produced by any other marijuana producer; and
 
-(2) A marijuana producer that holds a license issued under ORS 475C.065 may transfer or deliver to, or receive from, another marijuana producer that holds a license issued under ORS 475C.065 usable marijuana. [2021 c.397 §9; 2025 c.225 §5] 
+(b) Marijuana produced by the marijuana producer that the marijuana processor received from the marijuana producer but that the marijuana processor did not process.
+
+(2) A marijuana producer that holds a license issued under ORS 475C.065 may transfer or deliver to, or receive from, another marijuana producer that holds a license issued under ORS 475C.065 usable marijuana. [2021 c.397 §9; 2025 c.225 §5]
 
 ## Provenance & change history
 

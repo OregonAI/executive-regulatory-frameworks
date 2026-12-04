@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 94.962 — Exemptions from registration. Chapter 94 (Real Property Developme
 
 (3) Granting a security interest in a membership camping contract.
 
-(4) An offer, sale or transfer by a membership camping operator of a membership camping contract previously registered by the operator if the offer, sale or transfer constitutes a resale to another owner. [1985 c.639 §4] 
+(4) An offer, sale or transfer by a membership camping operator of a membership camping contract previously registered by the operator if the offer, sale or transfer constitutes a resale to another owner. [1985 c.639 §4]
 
 ## Provenance & change history
 

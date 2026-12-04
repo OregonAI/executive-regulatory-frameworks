@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419B.508 — Termination upon finding of abandonment. Chapter 419B (Chapter 
 
 ## Full text
 
-419B.508 Termination upon finding of abandonment. The rights of the parent or parents may be terminated as provided in ORS 419B.500 if the court finds that the parent or parents have abandoned the child or ward or the child or ward was left under circumstances such that the identity of the parent or parents of the child or ward was unknown and could not be ascertained, despite diligent searching, and the parent or parents have not come forward to claim the child or ward within three months following the finding of the child or ward. [1993 c.33 §142; 2003 c.396 §87] 
+419B.508 Termination upon finding of abandonment. The rights of the parent or parents may be terminated as provided in ORS 419B.500 if the court finds that the parent or parents have abandoned the child or ward or the child or ward was left under circumstances such that the identity of the parent or parents of the child or ward was unknown and could not be ascertained, despite diligent searching, and the parent or parents have not come forward to claim the child or ward within three months following the finding of the child or ward. [1993 c.33 §142; 2003 c.396 §87]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -57,7 +57,9 @@ ORS 459A.590 — Use, management, disposal and resource recovery; rules. Chapter
 
 ## Full text
 
-459A.590 Use, management, disposal and resource recovery; rules. The Environmental Quality Commission shall adopt rules and issue orders relating to the use, management, disposal of and resource recovery from used oil. The rules shall include but need not be limited to performance standards and other requirements necessary to protect the public health, safety and environment, and a provision prohibiting the use of untested used oil for dust suppression. The commission shall insure that the rules do not discourage the recovery or recycling of used oil in a manner that is consistent with the protection of human health, safety and the environment. [Formerly 468.869] Note: See note under 459A.552. 
+459A.590 Use, management, disposal and resource recovery; rules. The Environmental Quality Commission shall adopt rules and issue orders relating to the use, management, disposal of and resource recovery from used oil. The rules shall include but need not be limited to performance standards and other requirements necessary to protect the public health, safety and environment, and a provision prohibiting the use of untested used oil for dust suppression. The commission shall insure that the rules do not discourage the recovery or recycling of used oil in a manner that is consistent with the protection of human health, safety and the environment. [Formerly 468.869]
+
+Note: See note under 459A.552.
 
 ## Provenance & change history
 

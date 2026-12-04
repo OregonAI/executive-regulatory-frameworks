@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 30.928 — Time limitation for actions for damages caused by certain light b
 
 ## Full text
 
-30.928 Time limitation for actions for damages caused by certain light bulbs.
-
-(1) As used in this section, “R type metal halide or mercury vapor light bulb” means a metal halide or mercury vapor light bulb that does not have an internal mechanism that shuts off the light automatically within 15 minutes after the bulb is broken.
+30.928 Time limitation for actions for damages caused by certain light bulbs. (1) As used in this section, “R type metal halide or mercury vapor light bulb” means a metal halide or mercury vapor light bulb that does not have an internal mechanism that shuts off the light automatically within 15 minutes after the bulb is broken.
 
 (2) A product liability civil action for damages caused by R type metal halide or mercury vapor light bulbs may not be commenced more than two years after the date on which the plaintiff first discovered, or in the exercise of reasonable care should have discovered, the injury and the causal relationship between the injury and the conduct of the defendant.
 

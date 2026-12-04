@@ -23,7 +23,7 @@ enacted: 2018
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 475C.728 — Distributions from Oregon Marijuana Account. Chapter 475C (Chap
 
 (1) $875,000 to the Oregon Liquor and Cannabis Commission for deposit in the Marijuana Control and Regulation Fund established under ORS 475C.297; and
 
-(2) $750,000 to the Oregon Criminal Justice Commission for deposit into the Illegal Marijuana Market Enforcement Grant Program Fund established under ORS 475C.535 for the purposes of paying the costs incurred by the commission in carrying out the provisions of ORS 475C.531. [2018 c.103 §16; 2021 c.542 §39; 2022 c.117 §8] 
+(2) $750,000 to the Oregon Criminal Justice Commission for deposit into the Illegal Marijuana Market Enforcement Grant Program Fund established under ORS 475C.535 for the purposes of paying the costs incurred by the commission in carrying out the provisions of ORS 475C.531. [2018 c.103 §16; 2021 c.542 §39; 2022 c.117 §8]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,29 +48,23 @@ ORS 79A.3200 — UCC 9-320. Buyer of goods. Chapter 79A (Secured Transactions), 
 
 ## Full text
 
-79A.3200 UCC 9-320. Buyer of goods.
+79A.3200 UCC 9-320. Buyer of goods. (1) Except as otherwise provided in subsection (5) of this section, a buyer in ordinary course of business, other than a person buying farm products from a person engaged in farming operations, takes free of a security interest created by the buyer’s seller, even if the security interest is perfected and the buyer knows of its existence.
 
-(1) Except as otherwise provided in subsection
+(2) Except as otherwise provided in subsection (5) of this section, a buyer of goods from a person who used or bought the goods for use primarily for personal, family or household purposes takes free of a security interest, even if perfected, if the buyer buys:
 
-(5) of this section, a buyer in ordinary course of business, other than a person buying farm products from a person engaged in farming operations, takes free of a security interest created by the buyer’s seller, even if the security interest is perfected and the buyer knows of its existence.
+(a) Without knowledge of the security interest;
 
-(2) Except as otherwise provided in subsection
+(b) For value;
 
-(5) of this section, a buyer of goods from a person who used or bought the goods for use primarily for personal, family or household purposes takes free of a security interest, even if perfected, if the buyer buys: (a) Without knowledge of the security interest; (b) For value; (c) Primarily for the buyer’s personal, family or household purposes; and (d) Before the filing of a financing statement covering the goods.
+(c) Primarily for the buyer’s personal, family or household purposes; and
 
-(3) To the extent that it affects the priority of a security interest over a buyer of goods under subsection
+(d) Before the filing of a financing statement covering the goods.
 
-(2) of this section, the period of effectiveness of a filing made in the jurisdiction in which the seller is located is governed by ORS 79A.3160
-
-(1) and (2).
+(3) To the extent that it affects the priority of a security interest over a buyer of goods under subsection (2) of this section, the period of effectiveness of a filing made in the jurisdiction in which the seller is located is governed by ORS 79A.3160 (1) and (2).
 
 (4) A buyer in ordinary course of business buying oil, gas or other minerals at the wellhead or minehead or after extraction takes free of an interest arising out of an encumbrance.
 
-(5) Subsections
-
-(1) and
-
-(2) of this section do not affect a security interest in goods in the possession of the secured party under ORS 79A.3130. [Formerly 79.0320] 
+(5) Subsections (1) and (2) of this section do not affect a security interest in goods in the possession of the secured party under ORS 79A.3130. [Formerly 79.0320]
 
 ## Provenance & change history
 

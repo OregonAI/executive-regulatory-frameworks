@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,27 +48,21 @@ ORS 475C.868 — Oregon Health Authority electronic system; requirements; confid
 
 ## Full text
 
-475C.868 Oregon Health Authority electronic system; requirements; confidentiality.
-
-(1) Except as provided in subsection
-
-(5) of this section, the Oregon Health Authority shall establish, maintain and operate an electronic system for the keeping of information received by the authority under ORS 475C.783 and 475C.792 or information included on a registry identification card issued under ORS 475C.783 or on a marijuana grow site registration card issued under ORS 475C.792.
+475C.868 Oregon Health Authority electronic system; requirements; confidentiality. (1) Except as provided in subsection (5) of this section, the Oregon Health Authority shall establish, maintain and operate an electronic system for the keeping of information received by the authority under ORS 475C.783 and 475C.792 or information included on a registry identification card issued under ORS 475C.783 or on a marijuana grow site registration card issued under ORS 475C.792.
 
 (2) The authority may contract with a state agency or private entity to ensure the effective establishment, maintenance or operation of the electronic system.
 
-(3) Except as provided in subsection
+(3) Except as provided in subsection (4) of this section, information kept in the electronic system is confidential and not subject to public disclosure under ORS 192.311 to 192.478. Except as provided in subsection (4) of this section, the authority may not disclose the information for any reason.
 
-(4) of this section, information kept in the electronic system is confidential and not subject to public disclosure under ORS 192.311 to 192.478. Except as provided in subsection
+(4) Except as provided in subsection (5) of this section, the authority shall establish the electronic system in a manner that allows the Oregon Liquor and Cannabis Commission and the Department of Revenue to remotely access the electronic system. Information disclosed to the commission and the department under this subsection remains confidential and not subject to public disclosure under ORS 192.311 to 192.478. The commission and the department may not disclose the information for any reason.
 
-(4) of this section, the authority may not disclose the information for any reason.
+(5) The authority is not required to keep in the database, and the commission and the department may not access, the following types of information:
 
-(4) Except as provided in subsection
+(a) Information related to the debilitating condition of a registry identification cardholder; or
 
-(5) of this section, the authority shall establish the electronic system in a manner that allows the Oregon Liquor and Cannabis Commission and the Department of Revenue to remotely access the electronic system. Information disclosed to the commission and the department under this subsection remains confidential and not subject to public disclosure under ORS 192.311 to 192.478. The commission and the department may not disclose the information for any reason.
+(b) The contact information or address of a registry identification cardholder or a designated primary caregiver, unless the contact information or address are the same as the contact information or address of a marijuana grow site.
 
-(5) The authority is not required to keep in the database, and the commission and the department may not access, the following types of information: (a) Information related to the debilitating condition of a registry identification cardholder; or (b) The contact information or address of a registry identification cardholder or a designated primary caregiver, unless the contact information or address are the same as the contact information or address of a marijuana grow site.
-
-(6) The electronic system must be immediately accessible by the commission and the department at all times. [Formerly 475B.892] 
+(6) The electronic system must be immediately accessible by the commission and the department at all times. [Formerly 475B.892]
 
 ## Provenance & change history
 

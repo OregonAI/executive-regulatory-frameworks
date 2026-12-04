@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 62.670 — Revocation of voluntary dissolution. Chapter 62 (Cooperatives), 2
 
 ## Full text
 
-62.670 Revocation of voluntary dissolution. A cooperative, at any time prior to the time the Secretary of State has filed the articles of dissolution, may revoke voluntary dissolution proceedings theretofore taken, by adoption of a resolution of revocation in the same manner and by the same required vote of members and shareholders as are required by this chapter for adoption of a resolution to dissolve. [1957 c.716 §52; 1965 c.631 §22; 1985 c.728 §71] 
+62.670 Revocation of voluntary dissolution. A cooperative, at any time prior to the time the Secretary of State has filed the articles of dissolution, may revoke voluntary dissolution proceedings theretofore taken, by adoption of a resolution of revocation in the same manner and by the same required vote of members and shareholders as are required by this chapter for adoption of a resolution to dissolve. [1957 c.716 §52; 1965 c.631 §22; 1985 c.728 §71]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,23 @@ ORS 60.377 — Standard of conduct for officers. Chapter 60 (Private Corporation
 
 ## Full text
 
-60.377 Standard of conduct for officers.
+60.377 Standard of conduct for officers. (1) An officer with discretionary authority shall discharge the duties of an officer under that authority:
 
-(1) An officer with discretionary authority shall discharge the duties of an officer under that authority: (a) In good faith; (b) With the care an ordinarily prudent person in a like position would exercise under similar circumstances; and (c) In a manner the officer reasonably believes to be in the best interests of the corporation.
+(a) In good faith;
 
-(2) In discharging the duties of an officer, an officer is entitled to rely on information, opinions, reports or statements, including financial statements and other financial data, if prepared or presented by: (a) One or more officers or employees of the corporation whom the officer reasonably believes to be reliable and competent in the matters presented; or (b) Legal counsel, public accountants or other persons as to matters the officer reasonably believes are within the person’s professional or expert competence.
+(b) With the care an ordinarily prudent person in a like position would exercise under similar circumstances; and
 
-(3) An officer is not acting in good faith if the officer has knowledge concerning the matter in question that makes reliance otherwise permitted by subsection
+(c) In a manner the officer reasonably believes to be in the best interests of the corporation.
 
-(2) of this section unwarranted.
+(2) In discharging the duties of an officer, an officer is entitled to rely on information, opinions, reports or statements, including financial statements and other financial data, if prepared or presented by:
 
-(4) An officer is not liable for any action taken as an officer, or any failure to take any action, if the officer performed the duties of the office in compliance with this section. [1987 c.52 §91] 
+(a) One or more officers or employees of the corporation whom the officer reasonably believes to be reliable and competent in the matters presented; or
+
+(b) Legal counsel, public accountants or other persons as to matters the officer reasonably believes are within the person’s professional or expert competence.
+
+(3) An officer is not acting in good faith if the officer has knowledge concerning the matter in question that makes reliance otherwise permitted by subsection (2) of this section unwarranted.
+
+(4) An officer is not liable for any action taken as an officer, or any failure to take any action, if the officer performed the duties of the office in compliance with this section. [1987 c.52 §91]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1977
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 30.900 — “Product liability civil action” defined. Chapter 30 (Actions
 
 (2) Any failure to warn regarding a product; or
 
-(3) Any failure to properly instruct in the use of a product. [1977 c.843 §1] 
+(3) Any failure to properly instruct in the use of a product. [1977 c.843 §1]
 
 ## Provenance & change history
 

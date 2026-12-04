@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 12.150 — Suspension of running of statute by absence or concealment. Chapt
 
 ## Full text
 
-12.150 Suspension of running of statute by absence or concealment. If, when a cause of action accrues against any person, the person is out of the state and service cannot be made within the state or the person is concealed therein, such action may be commenced within the applicable period of limitation in this chapter after the return of the person into the state, or after the termination of the concealment of the person; and if, after a cause of action has accrued against a person, the person shall depart from and reside out of this state, or if the person is concealed therein, the time of the absence or concealment of the person shall not be deemed or taken as any part of the time limited for the commencement of such action. [Amended by 1973 c.206 §1; 1987 c.158 §4] 
+12.150 Suspension of running of statute by absence or concealment. If, when a cause of action accrues against any person, the person is out of the state and service cannot be made within the state or the person is concealed therein, such action may be commenced within the applicable period of limitation in this chapter after the return of the person into the state, or after the termination of the concealment of the person; and if, after a cause of action has accrued against a person, the person shall depart from and reside out of this state, or if the person is concealed therein, the time of the absence or concealment of the person shall not be deemed or taken as any part of the time limited for the commencement of such action. [Amended by 1973 c.206 §1; 1987 c.158 §4]
 
 ## Provenance & change history
 

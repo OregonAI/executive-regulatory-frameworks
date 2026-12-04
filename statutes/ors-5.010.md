@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 5.010 — Who holds court. Chapter 5 (County Courts (Judicial Functions)), 2
 
 ## Full text
 
-5.010 Who holds court. The county court is held by the county judge, except when county business is being transacted therein. 
+5.010 Who holds court. The county court is held by the county judge, except when county business is being transacted therein.
 
 ## Provenance & change history
 

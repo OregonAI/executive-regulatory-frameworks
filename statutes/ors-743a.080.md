@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,11 +50,9 @@ ORS 743A.080 — Pregnancy and childbirth expenses. Chapter 743A (Chapter 743A),
 
 ## Full text
 
-743A.080 Pregnancy and childbirth expenses.
+743A.080 Pregnancy and childbirth expenses. (1) As used in this section, “pregnancy care” means the care necessary to support a healthy pregnancy and care related to labor and delivery.
 
-(1) As used in this section, “pregnancy care” means the care necessary to support a healthy pregnancy and care related to labor and delivery.
-
-(2) All health benefit plans as defined in ORS 743B.005 must provide payment or reimbursement for expenses associated with pregnancy care and childbirth. Benefits provided under this section shall be extended to all enrollees, enrolled spouses and enrolled dependents. [Formerly 743.693; 2011 c.500 §39] 
+(2) All health benefit plans as defined in ORS 743B.005 must provide payment or reimbursement for expenses associated with pregnancy care and childbirth. Benefits provided under this section shall be extended to all enrollees, enrolled spouses and enrolled dependents. [Formerly 743.693; 2011 c.500 §39]
 
 ## Provenance & change history
 

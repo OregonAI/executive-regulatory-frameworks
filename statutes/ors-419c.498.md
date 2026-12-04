@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419C.498 — Disposition under compact, agreement or arrangement with anothe
 
 ## Full text
 
-419C.498 Disposition under compact, agreement or arrangement with another state. If there is an interstate compact or agreement or an informal arrangement with another state permitting the adjudicated youth to reside in another state while on probation or under protective supervision, or to be placed in an institution or with an agency in another state, the court may place the adjudicated youth on probation or under protective supervision in such other state, or, subject to ORS 419C.495, place the adjudicated youth in an institution in such other state in accordance with the compact, agreement or arrangement. [1993 c.33 §245; 2003 c.396 §123; 2021 c.489 §88] 
+419C.498 Disposition under compact, agreement or arrangement with another state. If there is an interstate compact or agreement or an informal arrangement with another state permitting the adjudicated youth to reside in another state while on probation or under protective supervision, or to be placed in an institution or with an agency in another state, the court may place the adjudicated youth on probation or under protective supervision in such other state, or, subject to ORS 419C.495, place the adjudicated youth in an institution in such other state in accordance with the compact, agreement or arrangement. [1993 c.33 §245; 2003 c.396 §123; 2021 c.489 §88]
 
 ## Provenance & change history
 

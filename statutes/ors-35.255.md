@@ -23,7 +23,7 @@ enacted: 1971
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 35.255 — Content of complaint. Chapter 35 (Eminent Domain; Public Acquisit
 
 ## Full text
 
-35.255 Content of complaint. The complaint shall describe the property sought to be condemned and shall allege the true value of the property sought and the damage, if any, resulting from the appropriation thereof. [1971 c.741 §8; 1979 c.284 §75] 
+35.255 Content of complaint. The complaint shall describe the property sought to be condemned and shall allege the true value of the property sought and the damage, if any, resulting from the appropriation thereof. [1971 c.741 §8; 1979 c.284 §75]
 
 ## Provenance & change history
 

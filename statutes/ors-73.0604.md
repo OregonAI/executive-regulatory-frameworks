@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,15 @@ ORS 73.0604 — Discharge by cancellation or renunciation. Chapter 73 (Negotiabl
 
 ## Full text
 
-73.0604 Discharge by cancellation or renunciation.
+73.0604 Discharge by cancellation or renunciation. (1) A person entitled to enforce an instrument, with or without consideration, may discharge the obligation of a party to pay the instrument:
 
-(1) A person entitled to enforce an instrument, with or without consideration, may discharge the obligation of a party to pay the instrument: (a) By an intentional voluntary act, such as surrender of the instrument to the party, destruction, mutilation, or cancellation of the instrument, cancellation or striking out of the party’s signature, or the addition of words to the instrument indicating discharge; or (b) By agreeing not to sue or otherwise renouncing rights against the party by a signed record.
+(a) By an intentional voluntary act, such as surrender of the instrument to the party, destruction, mutilation, or cancellation of the instrument, cancellation or striking out of the party’s signature, or the addition of words to the instrument indicating discharge; or
+
+(b) By agreeing not to sue or otherwise renouncing rights against the party by a signed record.
 
 (2) The obligation of a party to pay a check is not discharged solely by destruction of the check in connection with a process in which information is extracted from the check and an image of the check is made and, subsequently, the information and image are transmitted for payment.
 
-(3) Cancellation or striking out of an indorsement pursuant to subsection
-
-(1) of this section does not affect the status and rights of a party derived from the indorsement. [1993 c.545 §70; 2025 c.33 §25] 
+(3) Cancellation or striking out of an indorsement pursuant to subsection (1) of this section does not affect the status and rights of a party derived from the indorsement. [1993 c.545 §70; 2025 c.33 §25]
 
 ## Provenance & change history
 

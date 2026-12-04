@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 60.207 — Court-ordered meeting. Chapter 60 (Private Corporations), 2025 Ed
 
 ## Full text
 
-60.207 Court-ordered meeting.
+60.207 Court-ordered meeting. (1) The circuit court of the county where a corporation’s principal office is located, or, if the principal office is not in this state, where the registered office of the corporation is or was last located, may summarily order a meeting to be held:
 
-(1) The circuit court of the county where a corporation’s principal office is located, or, if the principal office is not in this state, where the registered office of the corporation is or was last located, may summarily order a meeting to be held: (a) On application of any shareholder of the corporation entitled to participate in an annual meeting if an annual meeting was not held within the earlier of six months after the end of the corporation’s fiscal year or 15 months after the corporation’s last annual meeting; (b) On application of a shareholder who signed a demand for a special meeting valid under ORS 60.204 and notice of the special meeting was not given within 30 days after the date the demand was delivered to the corporation’s secretary or the special meeting was not held in accordance with the notice; or (c) In accordance with ORS 60.291 for the purpose of approving a ratification of a defective corporate action, as defined in ORS 60.270.
+(a) On application of any shareholder of the corporation entitled to participate in an annual meeting if an annual meeting was not held within the earlier of six months after the end of the corporation’s fiscal year or 15 months after the corporation’s last annual meeting;
+
+(b) On application of a shareholder who signed a demand for a special meeting valid under ORS 60.204 and notice of the special meeting was not given within 30 days after the date the demand was delivered to the corporation’s secretary or the special meeting was not held in accordance with the notice; or
+
+(c) In accordance with ORS 60.291 for the purpose of approving a ratification of a defective corporate action, as defined in ORS 60.270.
 
 (2) The court may fix the time and place of the meeting, determine the shares entitled to participate in the meeting, specify a record date for determining shareholders entitled to notice of and to vote at the meeting, prescribe the form and content of the meeting notice, fix the quorum required for specific matters to be considered at the meeting or direct that the votes represented at the meeting constitute a quorum for action on those matters and enter other orders necessary to accomplish the purpose or purposes of the meeting.
 
-(3) The shareholders’ request must be set for hearing at the earliest possible time and must take precedence over all matters, except matters of the same character and hearings on preliminary injunctions under ORCP 79 B(3). The court may not issue an order under this section without notice to the corporation at least five days in advance of the time specified for the hearing unless the court fixes a different period in the order. [1987 c.52 §51; 2019 c.325 §21] 
+(3) The shareholders’ request must be set for hearing at the earliest possible time and must take precedence over all matters, except matters of the same character and hearings on preliminary injunctions under ORCP 79 B(3). The court may not issue an order under this section without notice to the corporation at least five days in advance of the time specified for the hearing unless the court fixes a different period in the order. [1987 c.52 §51; 2019 c.325 §21]
 
 ## Provenance & change history
 

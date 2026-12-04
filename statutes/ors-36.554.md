@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 36.554 — Immunities. Chapter 36 (Mediation and Arbitration), 2025 Edition.
 
 ## Full text
 
-36.554 Immunities.
+36.554 Immunities. (1) Neither the arbitrator or arbitrators, the conciliator or conciliators, the parties, nor their representatives, shall be subject to service of process on any civil matter while they are present in this state for the purpose of arranging for or participating in any arbitration or conciliation proceedings subject to ORS 36.450 to 36.558.
 
-(1) Neither the arbitrator or arbitrators, the conciliator or conciliators, the parties, nor their representatives, shall be subject to service of process on any civil matter while they are present in this state for the purpose of arranging for or participating in any arbitration or conciliation proceedings subject to ORS 36.450 to 36.558.
-
-(2) No person who serves as an arbitrator or as a conciliator shall be held liable in an action for damages resulting from any act or omission in the performance of their role as an arbitrator or as a conciliator in any proceeding subject to ORS 36.450 to 36.558. [1991 c.405 §54; 1993 c.244 §16] 
+(2) No person who serves as an arbitrator or as a conciliator shall be held liable in an action for damages resulting from any act or omission in the performance of their role as an arbitrator or as a conciliator in any proceeding subject to ORS 36.450 to 36.558. [1991 c.405 §54; 1993 c.244 §16]
 
 ## Provenance & change history
 

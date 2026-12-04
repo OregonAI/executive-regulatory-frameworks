@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 65.647 — Grounds for administrative dissolution. Chapter 65 (Nonprofit Cor
 
 (4) The corporation does not notify the Secretary of State that its registered agent or registered office has been changed, that its registered agent has resigned, or that its registered office has been discontinued; or
 
-(5) The corporation’s period of duration, if any, stated in its articles of incorporation expires. [1989 c.1010 §138] 
+(5) The corporation’s period of duration, if any, stated in its articles of incorporation expires. [1989 c.1010 §138]
 
 ## Provenance & change history
 

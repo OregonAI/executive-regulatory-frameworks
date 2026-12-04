@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,15 @@ ORS 98.860 — Conditions for release of vehicle to insurance company undertakin
 
 ## Full text
 
-98.860 Conditions for release of vehicle to insurance company undertaking to adjust claim; tower’s good-faith release of vehicle.
+98.860 Conditions for release of vehicle to insurance company undertaking to adjust claim; tower’s good-faith release of vehicle. (1) For purposes of this section, an insurance company undertaking to adjust a claim involving a towed motor vehicle is a person in lawful possession and entitled to release of the motor vehicle if:
 
-(1) For purposes of this section, an insurance company undertaking to adjust a claim involving a towed motor vehicle is a person in lawful possession and entitled to release of the motor vehicle if: (a) The insurance company has obtained permission from the owner or another person in lawful possession of the motor vehicle to secure release of the motor vehicle; and (b) The insurance company transmits to the tower by facsimile or electronic mail a document that reasonably identifies the insurance company as a person in lawful possession and directs the tower to release the motor vehicle to a person designated by the insurance company.
+(a) The insurance company has obtained permission from the owner or another person in lawful possession of the motor vehicle to secure release of the motor vehicle; and
 
-(2) A tower who, in good faith, releases a motor vehicle under subsection
+(b) The insurance company transmits to the tower by facsimile or electronic mail a document that reasonably identifies the insurance company as a person in lawful possession and directs the tower to release the motor vehicle to a person designated by the insurance company.
 
-(1) of this section is not liable for damages for releasing the motor vehicle to a person designated by the insurance company or for damages that arise after release of the motor vehicle.
+(2) A tower who, in good faith, releases a motor vehicle under subsection (1) of this section is not liable for damages for releasing the motor vehicle to a person designated by the insurance company or for damages that arise after release of the motor vehicle.
 
-(3) This section does not prohibit a tower from releasing a motor vehicle to an insurance company in a manner other than that provided for in subsection
-
-(1) of this section. [2007 c.538 §6] 
+(3) This section does not prohibit a tower from releasing a motor vehicle to an insurance company in a manner other than that provided for in subsection (1) of this section. [2007 c.538 §6]
 
 ## Provenance & change history
 

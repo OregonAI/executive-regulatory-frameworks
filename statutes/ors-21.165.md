@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 21.165 — Third-party complaints. Chapter 21 (State Court Fees), 2025 Editi
 
 ## Full text
 
-21.165 Third-party complaints.
+21.165 Third-party complaints. (1) When a person files a third-party complaint in a civil action or proceeding in circuit court and the complaint names a defendant who has not already appeared in the proceeding, the clerk of the court shall collect from the third-party plaintiff the same filing fee that would be required of a plaintiff filing the same complaint in an original action.
 
-(1) When a person files a third-party complaint in a civil action or proceeding in circuit court and the complaint names a defendant who has not already appeared in the proceeding, the clerk of the court shall collect from the third-party plaintiff the same filing fee that would be required of a plaintiff filing the same complaint in an original action.
-
-(2) When a third-party defendant files an appearance in a civil action or proceeding in circuit court, and defendant has not already appeared in the action or proceeding, the clerk of the court shall collect the same filing fee that would be required of a defendant filing the same appearance in an original action. [2009 c.659 §13; 2010 c.107 §27; 2011 c.271 §§25,26; 2011 c.595 §§81,81a; 2012 c.48 §4] 
+(2) When a third-party defendant files an appearance in a civil action or proceeding in circuit court, and defendant has not already appeared in the action or proceeding, the clerk of the court shall collect the same filing fee that would be required of a defendant filing the same appearance in an original action. [2009 c.659 §13; 2010 c.107 §27; 2011 c.271 §§25,26; 2011 c.595 §§81,81a; 2012 c.48 §4]
 
 ## Provenance & change history
 

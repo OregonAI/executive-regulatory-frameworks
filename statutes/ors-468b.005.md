@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -77,7 +77,7 @@ ORS 468B.005 — Definitions for water pollution control laws. Chapter 468B (Cha
 
 (9) “Wastes” means sewage, industrial wastes, and all other liquid, gaseous, solid, radioactive or other substances which will or may cause pollution or tend to cause pollution of any waters of the state.
 
-(10) “Water” or “the waters of the state” include lakes, bays, ponds, impounding reservoirs, springs, wells, rivers, streams, creeks, estuaries, marshes, inlets, canals, the Pacific Ocean within the territorial limits of the State of Oregon and all other bodies of surface or underground waters, natural or artificial, inland or coastal, fresh or salt, public or private (except those private waters which do not combine or effect a junction with natural surface or underground waters), which are wholly or partially within or bordering the state or within its jurisdiction. [Formerly 449.075 and then 468.700; 2003 c.469 §1] 
+(10) “Water” or “the waters of the state” include lakes, bays, ponds, impounding reservoirs, springs, wells, rivers, streams, creeks, estuaries, marshes, inlets, canals, the Pacific Ocean within the territorial limits of the State of Oregon and all other bodies of surface or underground waters, natural or artificial, inland or coastal, fresh or salt, public or private (except those private waters which do not combine or effect a junction with natural surface or underground waters), which are wholly or partially within or bordering the state or within its jurisdiction. [Formerly 449.075 and then 468.700; 2003 c.469 §1]
 
 ## Provenance & change history
 

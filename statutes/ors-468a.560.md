@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 468A.560 — Applicability of open field burning, propane flaming and stack 
 
 ## Full text
 
-468A.560 Applicability of open field burning, propane flaming and stack and pile burning statutes. Except for the fee imposed under ORS 468A.615 (1)(c), the provisions of ORS 468A.550 to 468A.620 and 468A.992 shall apply only to open field burning, propane flaming and stack or pile burning of grass seed crop residues or cereal grain crop residues on acreage located in Multnomah, Washington, Clackamas, Marion, Polk, Yamhill, Linn, Benton and Lane Counties. [1991 c.920 §2; 1997 c.473 §4; 2009 c.692 §1] 
+468A.560 Applicability of open field burning, propane flaming and stack and pile burning statutes. Except for the fee imposed under ORS 468A.615 (1)(c), the provisions of ORS 468A.550 to 468A.620 and 468A.992 shall apply only to open field burning, propane flaming and stack or pile burning of grass seed crop residues or cereal grain crop residues on acreage located in Multnomah, Washington, Clackamas, Marion, Polk, Yamhill, Linn, Benton and Lane Counties. [1991 c.920 §2; 1997 c.473 §4; 2009 c.692 §1]
 
 ## Provenance & change history
 

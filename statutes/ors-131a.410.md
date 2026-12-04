@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 131A.410 — Indemnification of officers, employees and agents; payment of c
 
 ## Full text
 
-131A.410 Indemnification of officers, employees and agents; payment of civil penalties.
-
-(1) Unless the claim arises out of malfeasance in office or willful or wanton neglect of duty, a public body as defined in ORS 30.260 may defend, save harmless and indemnify any officer, employee or agent of the public body against whom a claim is made under section 10 (14), Article XV of the Oregon Constitution.
+131A.410 Indemnification of officers, employees and agents; payment of civil penalties. (1) Unless the claim arises out of malfeasance in office or willful or wanton neglect of duty, a public body as defined in ORS 30.260 may defend, save harmless and indemnify any officer, employee or agent of the public body against whom a claim is made under section 10 (14), Article XV of the Oregon Constitution.
 
 (2) Any amount recovered as a civil penalty in a claim made under section 10 (14), Article XV of the Oregon Constitution, shall be paid into the Criminal Injuries Compensation Account of the Department of Justice Crime Victims’ Assistance Section to be used for the purposes set forth in ORS chapter 147. [2009 c.78 §48]
 

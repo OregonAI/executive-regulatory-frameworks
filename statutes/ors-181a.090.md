@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 181A.090 — Duty to enforce laws and regulations of agencies. Chapter 181A 
 
 ## Full text
 
-181A.090 Duty to enforce laws and regulations of agencies. The state police, with the approval of the Governor, may be called upon by any other branch or department of the state government to enforce criminal laws or any regulation of such branch or department. [Formerly 181.050] 
+181A.090 Duty to enforce laws and regulations of agencies. The state police, with the approval of the Governor, may be called upon by any other branch or department of the state government to enforce criminal laws or any regulation of such branch or department. [Formerly 181.050]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 91.110 — Notices to be in writing; how served. Chapter 91 (Tenancy), 2025 
 
 ## Full text
 
-91.110 Notices to be in writing; how served. All notices required by ORS 91.050 to 91.070 and by ORS 105.120, must be in writing and must be served upon the tenant by being delivered to the tenant in person or by being posted in a conspicuous place on the leased premises in case of the absence of the tenant, or by being left at the residence or place of abode. 
+91.110 Notices to be in writing; how served. All notices required by ORS 91.050 to 91.070 and by ORS 105.120, must be in writing and must be served upon the tenant by being delivered to the tenant in person or by being posted in a conspicuous place on the leased premises in case of the absence of the tenant, or by being left at the residence or place of abode.
 
 ## Provenance & change history
 

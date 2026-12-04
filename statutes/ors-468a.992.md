@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,11 +49,9 @@ ORS 468A.992 — Civil penalties for open field burning violations. Chapter 468A
 
 ## Full text
 
-468A.992 Civil penalties for open field burning violations.
+468A.992 Civil penalties for open field burning violations. (1) In addition to any liability or penalty provided by law, the State Department of Agriculture may impose a civil penalty on any person who fails to comply with a provision of ORS 468A.555 to 468A.620 or any rule adopted thereunder, or a permit issued under ORS 468A.555 to 468A.620, relating to open field burning.
 
-(1) In addition to any liability or penalty provided by law, the State Department of Agriculture may impose a civil penalty on any person who fails to comply with a provision of ORS 468A.555 to 468A.620 or any rule adopted thereunder, or a permit issued under ORS 468A.555 to 468A.620, relating to open field burning.
-
-(2) The State Department of Agriculture shall impose any civil penalty under this section in the same manner as the Department of Environmental Quality imposes and collects a civil penalty under ORS 468.140. [1995 c.358 §2; 1997 c.249 §164] 
+(2) The State Department of Agriculture shall impose any civil penalty under this section in the same manner as the Department of Environmental Quality imposes and collects a civil penalty under ORS 468.140. [1995 c.358 §2; 1997 c.249 §164]
 
 ## Provenance & change history
 

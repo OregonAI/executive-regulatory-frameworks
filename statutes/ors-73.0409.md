@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,13 @@ ORS 73.0409 — Acceptance of draft; certified check. Chapter 73 (Negotiable Ins
 
 ## Full text
 
-73.0409 Acceptance of draft; certified check.
-
-(1) “Acceptance” means the drawee’s signed agreement to pay a draft as presented. It must be written on the draft and may consist of the drawee’s signature alone. Acceptance may be made at any time and becomes effective when notification pursuant to instructions is given or the accepted draft is delivered for the purpose of giving rights on the acceptance to any person.
+73.0409 Acceptance of draft; certified check. (1) “Acceptance” means the drawee’s signed agreement to pay a draft as presented. It must be written on the draft and may consist of the drawee’s signature alone. Acceptance may be made at any time and becomes effective when notification pursuant to instructions is given or the accepted draft is delivered for the purpose of giving rights on the acceptance to any person.
 
 (2) A draft may be accepted although it has not been signed by the drawer, is otherwise incomplete or has been dishonored.
 
 (3) If a draft is payable at a fixed period after sight and the acceptor fails to date the acceptance, the holder may complete the acceptance by supplying a date in good faith.
 
-(4) “Certified check” means a check accepted by the bank on which it is drawn. Acceptance may be made as stated in subsection
-
-(1) of this section or by a writing on the check that indicates that the check is certified. The drawee of a check has no obligation to certify the check and refusal to certify is not dishonor of the check. [1993 c.545 §50] 
+(4) “Certified check” means a check accepted by the bank on which it is drawn. Acceptance may be made as stated in subsection (1) of this section or by a writing on the check that indicates that the check is certified. The drawee of a check has no obligation to certify the check and refusal to certify is not dishonor of the check. [1993 c.545 §50]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,11 @@ ORS 59.070 — Amended registration application; when required; fees. Chapter 59
 
 ## Full text
 
-59.070 Amended registration application; when required; fees.
-
-(1) A registrant under ORS 59.065 shall amend the registration application submitted under ORS 59.065 when there are material changes in the terms and conditions of the original registration. “Material changes in the terms and conditions of the original registration” includes an increase in the aggregate amount of securities to be offered in Oregon, change in the type of securities or change in the identity of the issuer or owner.
+59.070 Amended registration application; when required; fees. (1) A registrant under ORS 59.065 shall amend the registration application submitted under ORS 59.065 when there are material changes in the terms and conditions of the original registration. “Material changes in the terms and conditions of the original registration” includes an increase in the aggregate amount of securities to be offered in Oregon, change in the type of securities or change in the identity of the issuer or owner.
 
 (2) Applications for an amendment to increase the aggregate amount of securities to be offered in Oregon shall include the fee calculated in accordance with ORS 59.065 (2), less amounts previously paid under the prior registration. The fee may not be less than $100.
 
-(3) This section does not relieve a registrant from the obligation to notify the director concerning material changes in facts and circumstances concerning the offering. [1985 c.349 §10; 1987 c.603 §4; 2003 c.785 §3] 
+(3) This section does not relieve a registrant from the obligation to notify the director concerning material changes in facts and circumstances concerning the offering. [1985 c.349 §10; 1987 c.603 §4; 2003 c.785 §3]
 
 ## Provenance & change history
 

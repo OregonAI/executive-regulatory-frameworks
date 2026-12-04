@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 286A.625 — State Treasurer to maintain records. Chapter 286A (Chapter 286A
 
 ## Full text
 
-286A.625 State Treasurer to maintain records. The State Treasurer shall maintain the official state private activity bond volume cap records and provide administrative support to the Private Activity Bond Committee. [Formerly 286.645] 
+286A.625 State Treasurer to maintain records. The State Treasurer shall maintain the official state private activity bond volume cap records and provide administrative support to the Private Activity Bond Committee. [Formerly 286.645]
 
 ## Provenance & change history
 

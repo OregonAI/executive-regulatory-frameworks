@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 79A.5110 — UCC 9-511. Secured party of record. Chapter 79A (Secured Transa
 
 ## Full text
 
-79A.5110 UCC 9-511. Secured party of record.
-
-(1) A secured party of record with respect to a financing statement is a person whose name is provided as the name of the secured party or a representative of the secured party in an initial financing statement that has been filed. If an initial financing statement is filed under ORS 79A.5140 (1), the assignee named in the initial financing statement is the secured party of record with respect to the financing statement.
+79A.5110 UCC 9-511. Secured party of record. (1) A secured party of record with respect to a financing statement is a person whose name is provided as the name of the secured party or a representative of the secured party in an initial financing statement that has been filed. If an initial financing statement is filed under ORS 79A.5140 (1), the assignee named in the initial financing statement is the secured party of record with respect to the financing statement.
 
 (2) If an amendment of a financing statement which provides the name of a person as a secured party or a representative of a secured party is filed, the person named in the amendment is a secured party of record. If an amendment is filed under ORS 79A.5140 (2), the assignee named in the amendment is a secured party of record.
 
-(3) A person remains a secured party of record until the filing of an amendment of the financing statement which deletes the person. [Formerly 79.0511] 
+(3) A person remains a secured party of record until the filing of an amendment of the financing statement which deletes the person. [Formerly 79.0511]
 
 ## Provenance & change history
 

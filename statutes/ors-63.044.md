@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 63.044 — Formation. Chapter 63 (Limited Liability Companies), 2025 Edition
 
 ## Full text
 
-63.044 Formation. One or more individuals 18 years of age or older or other entities may form a limited liability company by executing and delivering articles of organization to the office for filing. Organizers need not be members of the limited liability company. [1993 c.173 §14] 
+63.044 Formation. One or more individuals 18 years of age or older or other entities may form a limited liability company by executing and delivering articles of organization to the office for filing. Organizers need not be members of the limited liability company. [1993 c.173 §14]
 
 ## Provenance & change history
 

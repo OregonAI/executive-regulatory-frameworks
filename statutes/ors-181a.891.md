@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 181A.891 — Persons providing private security services on September 9, 199
 
 ## Full text
 
-181A.891 Persons providing private security services on September 9, 1995. Any person engaged in providing private security services on September 9, 1995, shall file an application for a license or certificate within 180 days after September 9, 1995. Such persons may continue providing private security services without a license or certificate until a license or certificate is issued or denied. [Formerly 181.886] 
+181A.891 Persons providing private security services on September 9, 1995. Any person engaged in providing private security services on September 9, 1995, shall file an application for a license or certificate within 180 days after September 9, 1995. Such persons may continue providing private security services without a license or certificate until a license or certificate is issued or denied. [Formerly 181.886]
 
 ## Provenance & change history
 

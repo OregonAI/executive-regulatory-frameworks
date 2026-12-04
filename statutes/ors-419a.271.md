@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 419A.271 — Appointment of counsel. Chapter 419A (Chapter 419A), 2025 Editi
 
 ## Full text
 
-419A.271 Appointment of counsel.
-
-(1) At the request of a person who is the subject of a record, the juvenile court shall appoint counsel for the person in accordance with the provisions of ORS 419B.195, 419B.198, 419C.200, 419C.206 or 419C.457 to aid the person in an expunction proceeding under ORS 419A.260 to 419A.271, including in the completion of an application for expunction and representation in any hearings on the application for expunction.
+419A.271 Appointment of counsel. (1) At the request of a person who is the subject of a record, the juvenile court shall appoint counsel for the person in accordance with the provisions of ORS 419B.195, 419B.198, 419C.200, 419C.206 or 419C.457 to aid the person in an expunction proceeding under ORS 419A.260 to 419A.271, including in the completion of an application for expunction and representation in any hearings on the application for expunction.
 
 (2) The juvenile court shall inform a person requesting court-appointed counsel under this section of the person’s right to be represented by suitable counsel possessing skills and experience commensurate with the nature and complexity of the expunction process, to consult with counsel prior to the filing of an application for expunction under ORS 419A.262 and prior to a hearing on the matter and to have suitable counsel appointed at state expense.
 

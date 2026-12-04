@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 79A.1010 — UCC 9-101. Short title. Chapter 79A (Secured Transactions), 202
 
 ## Full text
 
-79A.1010 UCC 9-101. Short title. This chapter may be cited as Uniform Commercial Code–Secured Transactions. [Formerly 79.0101] 
+79A.1010 UCC 9-101. Short title. This chapter may be cited as Uniform Commercial Code–Secured Transactions. [Formerly 79.0101]
 
 ## Provenance & change history
 

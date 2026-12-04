@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 419B.121 — Return of runaway children to another state. Chapter 419B (Chap
 
 ## Full text
 
-419B.121 Return of runaway children to another state.
+419B.121 Return of runaway children to another state. (1) As used in this section, “home state” and “out-of-state runaway” have the meanings given those terms in ORS 419C.156.
 
-(1) As used in this section, “home state” and “out-of-state runaway” have the meanings given those terms in ORS 419C.156.
-
-(2) Notwithstanding any provisions in ORS chapter 419A, 419B or 419C prohibiting the detention of children or wards, if the court determines that a child or ward is an out-of-state runaway, the court may place the out-of-state runaway in a placement that the court determines to be the least restrictive setting, including detention, necessary to ensure that the out-of-state runaway is not a danger to self or others pending the return of the out-of-state runaway to the out-of-state runaway’s home state. [1993 c.33 §55; 2019 c.382 §7] 
+(2) Notwithstanding any provisions in ORS chapter 419A, 419B or 419C prohibiting the detention of children or wards, if the court determines that a child or ward is an out-of-state runaway, the court may place the out-of-state runaway in a placement that the court determines to be the least restrictive setting, including detention, necessary to ensure that the out-of-state runaway is not a danger to self or others pending the return of the out-of-state runaway to the out-of-state runaway’s home state. [1993 c.33 §55; 2019 c.382 §7]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 87.725 — Foreclosure; costs allowable to prevailing plaintiff. Chapter 87 
 
 ## Full text
 
-87.725 Foreclosure; costs allowable to prevailing plaintiff.
+87.725 Foreclosure; costs allowable to prevailing plaintiff. (1) The lien created by ORS 87.705 shall be foreclosed in the manner provided by law for the foreclosure of liens generally.
 
-(1) The lien created by ORS 87.705 shall be foreclosed in the manner provided by law for the foreclosure of liens generally.
-
-(2) In all suits under ORS 87.228 and 87.700 to 87.736, the court shall, upon entering judgment for the plaintiff, allow as a part of the costs all moneys paid for the filing and recording of the lien, and a reasonable amount for attorney fees at trial and on appeal. [1973 c.647 §7; 1981 c.897 §26] 
+(2) In all suits under ORS 87.228 and 87.700 to 87.736, the court shall, upon entering judgment for the plaintiff, allow as a part of the costs all moneys paid for the filing and recording of the lien, and a reasonable amount for attorney fees at trial and on appeal. [1973 c.647 §7; 1981 c.897 §26]
 
 ## Provenance & change history
 

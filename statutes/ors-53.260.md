@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 53.260 — Entry that prosecution was malicious or without probable cause. C
 
 ## Full text
 
-53.260 Entry that prosecution was malicious or without probable cause. When the defendant is found not guilty, if it appears that the prosecution was malicious or without probable cause, the justice shall make an entry to that effect in the docket of the justice. [Formerly 156.280] 
+53.260 Entry that prosecution was malicious or without probable cause. When the defendant is found not guilty, if it appears that the prosecution was malicious or without probable cause, the justice shall make an entry to that effect in the docket of the justice. [Formerly 156.280]
 
 ## Provenance & change history
 

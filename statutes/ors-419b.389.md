@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 419B.389 — Inability of parent to comply with order of court. Chapter 419B
 
 ## Full text
 
-419B.389 Inability of parent to comply with order of court. A parent who believes or claims that financial, health or other problems will prevent or delay the parent’s compliance with an order of the court must inform the court of the relevant circumstances as soon as reasonably possible and, if appropriate, seek relief from the order under ORS 419B.923. [2001 c.360 §3; 2003 c.315 §1] (Parentage) 
+419B.389 Inability of parent to comply with order of court. A parent who believes or claims that financial, health or other problems will prevent or delay the parent’s compliance with an order of the court must inform the court of the relevant circumstances as soon as reasonably possible and, if appropriate, seek relief from the order under ORS 419B.923. [2001 c.360 §3; 2003 c.315 §1]
+
+(Parentage)
 
 ## Provenance & change history
 

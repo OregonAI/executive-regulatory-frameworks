@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,11 +50,9 @@ ORS 475C.333 — Prohibition against giving marijuana item as prize; penalty. Ch
 
 ## Full text
 
-475C.333 Prohibition against giving marijuana item as prize; penalty.
+475C.333 Prohibition against giving marijuana item as prize; penalty. (1) A marijuana item may not be given as a prize, premium or consideration for a lottery, contest, game of chance, game of skill or competition of any kind.
 
-(1) A marijuana item may not be given as a prize, premium or consideration for a lottery, contest, game of chance, game of skill or competition of any kind.
-
-(2) Violation of this section is a Class A misdemeanor. [Formerly 475B.333] 
+(2) Violation of this section is a Class A misdemeanor. [Formerly 475B.333]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,7 +58,7 @@ ORS 44.510 — Definitions for ORS 44.510 to 44.540. Chapter 44 (Witnesses), 202
 
 (4) “Published information” means any information disseminated to the public.
 
-(5) “Unpublished information” means any information not disseminated to the public, whether or not related information has been disseminated. “Unpublished information” includes, but is not limited to, all notes, outtakes, photographs, tapes or other data of whatever sort not themselves disseminated to the public through a medium of communication, whether or not published information based upon or related to such material has been disseminated. [1973 c.22 §2; 1979 c.190 §398; 2001 c.965 §18; 2005 c.797 §50] 
+(5) “Unpublished information” means any information not disseminated to the public, whether or not related information has been disseminated. “Unpublished information” includes, but is not limited to, all notes, outtakes, photographs, tapes or other data of whatever sort not themselves disseminated to the public through a medium of communication, whether or not published information based upon or related to such material has been disseminated. [1973 c.22 §2; 1979 c.190 §398; 2001 c.965 §18; 2005 c.797 §50]
 
 ## Provenance & change history
 

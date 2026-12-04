@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,9 @@ ORS 93.963 — URPTDA 10. Notice; delivery; acceptance; consideration. Chapter 9
 
 (1) Notice or delivery to, or acceptance by, the designated beneficiary during the transferor’s life; or
 
-(2) Consideration. [2011 c.212 §10] Note: See note under 93.948. 
+(2) Consideration. [2011 c.212 §10]
+
+Note: See note under 93.948.
 
 ## Provenance & change history
 

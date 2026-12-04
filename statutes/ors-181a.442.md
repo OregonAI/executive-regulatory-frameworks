@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,9 @@ ORS 181A.442 — Equity training for police officers; rules. Chapter 181A (State
 
 ## Full text
 
-181A.442 Equity training for police officers; rules.
+181A.442 Equity training for police officers; rules. (1) The Department of Public Safety Standards and Training shall develop, and the Board on Public Safety Standards and Training shall establish by rule, a statewide equity training program for police officers.
 
-(1) The Department of Public Safety Standards and Training shall develop, and the Board on Public Safety Standards and Training shall establish by rule, a statewide equity training program for police officers.
-
-(2) The department shall include the equity training described in subsection
-
-(1) of this section in the minimum training required to obtain and maintain basic certification as a police officer under ORS 181A.490. [2021 c.611 §10] 
+(2) The department shall include the equity training described in subsection (1) of this section in the minimum training required to obtain and maintain basic certification as a police officer under ORS 181A.490. [2021 c.611 §10]
 
 ## Provenance & change history
 

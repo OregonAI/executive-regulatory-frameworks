@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 276A.262 — Transparency Oregon Advisory Commission Fund. Chapter 276A (Inf
 
 ## Full text
 
-276A.262 Transparency Oregon Advisory Commission Fund.
+276A.262 Transparency Oregon Advisory Commission Fund. (1) The Transparency Oregon Advisory Commission may accept contributions of moneys and assistance from the United States Government or its agencies or from any other source, public or private, and agree to conditions placed on the moneys not inconsistent with the duties of the commission.
 
-(1) The Transparency Oregon Advisory Commission may accept contributions of moneys and assistance from the United States Government or its agencies or from any other source, public or private, and agree to conditions placed on the moneys not inconsistent with the duties of the commission.
+(2) There is established in the State Treasury, separate and distinct from the General Fund, the Transparency Oregon Advisory Commission Fund. The fund consists of moneys received by the commission under this section and such other moneys as may otherwise be made available by law. Interest earned on the fund shall be credited to the fund. Moneys in the fund are continuously appropriated to the commission and may be used only for the performance of the functions of the commission. [Formerly 184.488]
 
-(2) There is established in the State Treasury, separate and distinct from the General Fund, the Transparency Oregon Advisory Commission Fund. The fund consists of moneys received by the commission under this section and such other moneys as may otherwise be made available by law. Interest earned on the fund shall be credited to the fund. Moneys in the fund are continuously appropriated to the commission and may be used only for the performance of the functions of the commission. [Formerly 184.488] (Electronic Government Portal) 
+(Electronic Government Portal)
 
 ## Provenance & change history
 

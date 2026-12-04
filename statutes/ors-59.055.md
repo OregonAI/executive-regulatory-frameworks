@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 59.055 — Conditions of offer and sale of securities. Chapter 59 (Securitie
 
 (2) The security is exempt under ORS 59.025 or the sale is exempt under ORS 59.035; or
 
-(3) The security is a federal covered security for which a notice has been filed and fees have been paid under ORS 59.049. [1967 c.537 §7; 1997 c.772 §4] 
+(3) The security is a federal covered security for which a notice has been filed and fees have been paid under ORS 59.049. [1967 c.537 §7; 1997 c.772 §4]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 285B.593 — Technical assistance grants and loans; uses; rules. Chapter 285
 
 ## Full text
 
-285B.593 Technical assistance grants and loans; uses; rules. Out of the moneys in the Water Fund, the Oregon Infrastructure Finance Authority may make technical assistance grants and loans to municipalities as specified by the Oregon Business Development Department by rule. Technical assistance grants and loans shall be for the purpose of completing preliminary planning, legal, fiscal and economic investigations, reports and studies to determine the economic and engineering feasibility of water projects. [Formerly 285.964; 2003 c.773 §51; 2009 c.830 §128] 
+285B.593 Technical assistance grants and loans; uses; rules. Out of the moneys in the Water Fund, the Oregon Infrastructure Finance Authority may make technical assistance grants and loans to municipalities as specified by the Oregon Business Development Department by rule. Technical assistance grants and loans shall be for the purpose of completing preliminary planning, legal, fiscal and economic investigations, reports and studies to determine the economic and engineering feasibility of water projects. [Formerly 285.964; 2003 c.773 §51; 2009 c.830 §128]
 
 ## Provenance & change history
 

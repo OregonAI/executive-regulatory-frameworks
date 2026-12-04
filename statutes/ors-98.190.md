@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 98.190 — Disposal of proceeds by justice. Chapter 98 (Lost, Unclaimed or A
 
 ## Full text
 
-98.190 Disposal of proceeds by justice. From the proceeds of the sale provided for in ORS 98.170, the justice shall pay all legal charges that have been incurred in relation to the property, or a ratable proportion of each charge if the proceeds of the sale are not sufficient to pay all the charges; and the balance, if there is any, the justice shall immediately pay over to the treasurer of the county in which the property was sold, and deliver a statement therewith containing a description of the property sold, the gross amount of the sale, and the costs, charges and expenses paid to each person. 
+98.190 Disposal of proceeds by justice. From the proceeds of the sale provided for in ORS 98.170, the justice shall pay all legal charges that have been incurred in relation to the property, or a ratable proportion of each charge if the proceeds of the sale are not sufficient to pay all the charges; and the balance, if there is any, the justice shall immediately pay over to the treasurer of the county in which the property was sold, and deliver a statement therewith containing a description of the property sold, the gross amount of the sale, and the costs, charges and expenses paid to each person.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 35.405 — Designation of person to exercise right of repurchase by multiple
 
 ## Full text
 
-35.405 Designation of person to exercise right of repurchase by multiple owners. Notwithstanding any other provision of ORS 35.385 to 35.415, in any instance in which ORS 35.385 applies, where the agreement by which the condemner acquired the property is executed by more than one person exclusive of the condemner, or where the judgment given in a condemnation action by which the condemner acquired the property includes more than one named defendant, all such persons executing such agreement, or all such named defendants must designate one person to act as beneficiary in the exercise of the right of repurchase, unless all such persons executing such agreement, or all such named defendants, waive such right of repurchase as provided in ORS 35.385 to 35.415. Such designated beneficiary thereafter shall exclusively have and exclusively may exercise all rights, remedies and obligations provided in ORS 35.385 to 35.415. [1973 c.720 §6] 
+35.405 Designation of person to exercise right of repurchase by multiple owners. Notwithstanding any other provision of ORS 35.385 to 35.415, in any instance in which ORS 35.385 applies, where the agreement by which the condemner acquired the property is executed by more than one person exclusive of the condemner, or where the judgment given in a condemnation action by which the condemner acquired the property includes more than one named defendant, all such persons executing such agreement, or all such named defendants must designate one person to act as beneficiary in the exercise of the right of repurchase, unless all such persons executing such agreement, or all such named defendants, waive such right of repurchase as provided in ORS 35.385 to 35.415. Such designated beneficiary thereafter shall exclusively have and exclusively may exercise all rights, remedies and obligations provided in ORS 35.385 to 35.415. [1973 c.720 §6]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,21 @@ ORS 743B.403 — Insurer prohibited practices; patient communication and referra
 
 743B.403 Insurer prohibited practices; patient communication and referral. No insurer may terminate or otherwise financially penalize a provider for:
 
-(1) Providing information to or communicating with a patient in a manner that is not slanderous, defamatory or intentionally inaccurate concerning: (a) Any aspect of the patient’s medical condition; (b) Any proposed treatment or treatment alternatives, whether covered by the insurer’s health benefit plan or not; or (c) The provider’s general financial arrangement with the insurer. (2)(a) Referring a patient to another provider, whether or not that provider is under contract with the insurer. If a provider refers a patient to another provider, the referring provider shall: (A) Comply with the insurer’s written policies and procedures with respect to any such referrals; and (B) Inform the patient that the referral services may not be covered by the insurer. (b) Allocation of costs for referral services shall be a matter of contract between the provider and the insurer. Allocation of costs to the provider by contract shall not be considered a penalty under this section. [Formerly 743.834] 
+(1) Providing information to or communicating with a patient in a manner that is not slanderous, defamatory or intentionally inaccurate concerning:
+
+(a) Any aspect of the patient’s medical condition;
+
+(b) Any proposed treatment or treatment alternatives, whether covered by the insurer’s health benefit plan or not; or
+
+(c) The provider’s general financial arrangement with the insurer.
+
+(2)(a) Referring a patient to another provider, whether or not that provider is under contract with the insurer. If a provider refers a patient to another provider, the referring provider shall:
+
+(A) Comply with the insurer’s written policies and procedures with respect to any such referrals; and
+
+(B) Inform the patient that the referral services may not be covered by the insurer.
+
+(b) Allocation of costs for referral services shall be a matter of contract between the provider and the insurer. Allocation of costs to the provider by contract shall not be considered a penalty under this section. [Formerly 743.834]
 
 ## Provenance & change history
 

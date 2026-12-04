@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 60.401 — Court-ordered indemnification. Chapter 60 (Private Corporations),
 
 (1) The director is entitled to mandatory indemnification under ORS 60.394, in which case the court shall also order the corporation to pay the director’s reasonable expenses incurred to obtain court-ordered indemnification; or
 
-(2) The director is fairly and reasonably entitled to indemnification in view of all the relevant circumstances, whether or not the director met the standard of conduct set forth in ORS 60.391 or was adjudged liable as described in ORS 60.391 (4), whether the liability is based on a judgment, settlement or proposed settlement or otherwise. [1987 c.52 §98] 
+(2) The director is fairly and reasonably entitled to indemnification in view of all the relevant circumstances, whether or not the director met the standard of conduct set forth in ORS 60.391 or was adjudged liable as described in ORS 60.391 (4), whether the liability is based on a judgment, settlement or proposed settlement or otherwise. [1987 c.52 §98]
 
 ## Provenance & change history
 

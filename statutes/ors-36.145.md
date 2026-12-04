@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 36.145 — Dispute Resolution Account. Chapter 36 (Mediation and Arbitration
 
 ## Full text
 
-36.145 Dispute Resolution Account. The Dispute Resolution Account is established in the State Treasury, separate and distinct from the General Fund. All moneys received under ORS 36.150 shall be deposited to the credit of the account. Notwithstanding the provisions of ORS 291.238, all moneys in the account are continuously appropriated to the University of Oregon or Portland State University for the purposes for which the moneys were made available and shall be expended in accordance with the terms and conditions upon which the moneys were made available. [1989 c.718 §10; 1997 c.801 §44; 2003 c.791 §§13,13a; 2005 c.817 §4a; 2009 c.762 §42; 2013 c.768 §103] 
+36.145 Dispute Resolution Account. The Dispute Resolution Account is established in the State Treasury, separate and distinct from the General Fund. All moneys received under ORS 36.150 shall be deposited to the credit of the account. Notwithstanding the provisions of ORS 291.238, all moneys in the account are continuously appropriated to the University of Oregon or Portland State University for the purposes for which the moneys were made available and shall be expended in accordance with the terms and conditions upon which the moneys were made available. [1989 c.718 §10; 1997 c.801 §44; 2003 c.791 §§13,13a; 2005 c.817 §4a; 2009 c.762 §42; 2013 c.768 §103]
 
 ## Provenance & change history
 

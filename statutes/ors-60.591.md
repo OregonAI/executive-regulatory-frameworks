@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,19 @@ ORS 60.591 — Court action. Chapter 60 (Private Corporations), 2025 Edition.
 
 ## Full text
 
-60.591 Court action.
-
-(1) If a demand for payment under ORS 60.587 remains unsettled, the corporation shall commence a proceeding within 60 days after receiving the payment demand under ORS 60.587 and petition the court under subsection
-
-(2) of this section to determine the fair value of the shares and accrued interest. If the corporation does not commence the proceeding within the 60-day period, it shall pay each dissenter whose demand remains unsettled the amount demanded.
+60.591 Court action. (1) If a demand for payment under ORS 60.587 remains unsettled, the corporation shall commence a proceeding within 60 days after receiving the payment demand under ORS 60.587 and petition the court under subsection (2) of this section to determine the fair value of the shares and accrued interest. If the corporation does not commence the proceeding within the 60-day period, it shall pay each dissenter whose demand remains unsettled the amount demanded.
 
 (2) The corporation shall commence the proceeding in the circuit court of the county where a corporation’s principal office is located, or if the principal office is not in this state, where the corporation’s registered office is located. If the corporation is a foreign corporation without a registered office in this state, it shall commence the proceeding in the county in this state where the registered office of the domestic corporation merged with or whose shares were acquired by the foreign corporation was located.
 
 (3) The corporation shall make all dissenters, whether or not residents of this state, whose demands remain unsettled parties to the proceeding as in an action against their shares. All parties must be served with a copy of the petition. Nonresidents may be served by registered or certified mail or by publication as provided by law.
 
-(4) The jurisdiction of the circuit court in which the proceeding is commenced under subsection
+(4) The jurisdiction of the circuit court in which the proceeding is commenced under subsection (2) of this section is plenary and exclusive. The court may appoint one or more persons as appraisers to receive evidence and recommend decision on the question of fair value. The appraisers have the powers described in the court order appointing them, or in any amendment to the order. The dissenters are entitled to the same discovery rights as parties in other civil proceedings.
 
-(2) of this section is plenary and exclusive. The court may appoint one or more persons as appraisers to receive evidence and recommend decision on the question of fair value. The appraisers have the powers described in the court order appointing them, or in any amendment to the order. The dissenters are entitled to the same discovery rights as parties in other civil proceedings.
+(5) Each dissenter made a party to the proceeding is entitled to judgment for:
 
-(5) Each dissenter made a party to the proceeding is entitled to judgment for: (a) The amount, if any, by which the court finds the fair value of the dissenter’s shares, plus interest, exceeds the amount paid by the corporation; or (b) The fair value, plus accrued interest, of the dissenter’s after-acquired shares for which the corporation elected to withhold payment under ORS 60.584. [1987 c.52 §136] 
+(a) The amount, if any, by which the court finds the fair value of the dissenter’s shares, plus interest, exceeds the amount paid by the corporation; or
+
+(b) The fair value, plus accrued interest, of the dissenter’s after-acquired shares for which the corporation elected to withhold payment under ORS 60.584. [1987 c.52 §136]
 
 ## Provenance & change history
 

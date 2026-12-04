@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 87.382 — Foreclosure. Chapter 87 (Statutory Liens), 2025 Edition.
 
 ## Full text
 
-87.382 Foreclosure. The liens described in ORS 87.352 to 87.362 shall be foreclosed in the manner provided in ORS chapter 88. [1975 c.648 §49] 
+87.382 Foreclosure. The liens described in ORS 87.352 to 87.362 shall be foreclosed in the manner provided in ORS chapter 88. [1975 c.648 §49]
 
 ## Provenance & change history
 

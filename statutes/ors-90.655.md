@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,19 @@ ORS 90.655 — Park closure notice to nontenants; report of tenant reactions. Ch
 
 ## Full text
 
-90.655 Park closure notice to nontenants; report of tenant reactions.
+90.655 Park closure notice to nontenants; report of tenant reactions. (1) A landlord that gives a notice of termination under ORS 90.645 shall, at the same time, send one copy of the notice to the Housing and Community Services Department by first class mail. The landlord shall, at the same time, send a copy of the notice, both by first class mail and by certified mail with return receipt requested, for each affected manufactured dwelling, to any person:
 
-(1) A landlord that gives a notice of termination under ORS 90.645 shall, at the same time, send one copy of the notice to the Housing and Community Services Department by first class mail. The landlord shall, at the same time, send a copy of the notice, both by first class mail and by certified mail with return receipt requested, for each affected manufactured dwelling, to any person: (a) That is not a tenant; and (b)(A) That the landlord actually knows to be an owner of the manufactured dwelling; or (B) That has a lien recorded in the title or ownership document records for the manufactured dwelling.
+(a) That is not a tenant; and
 
-(2) A landlord that terminates rental agreements for manufactured dwelling park spaces under ORS 90.645 shall, no later than 60 days after the manufactured dwelling park or portion of the park closes, report to the department: (a) The number of dwelling unit owners who moved their dwelling units out of the park; and (b) The number of dwelling unit owners who abandoned their dwelling units at the park. [2007 c.906 §3; 2019 c.625 §62] 
+(b)(A) That the landlord actually knows to be an owner of the manufactured dwelling; or
+
+(B) That has a lien recorded in the title or ownership document records for the manufactured dwelling.
+
+(2) A landlord that terminates rental agreements for manufactured dwelling park spaces under ORS 90.645 shall, no later than 60 days after the manufactured dwelling park or portion of the park closes, report to the department:
+
+(a) The number of dwelling unit owners who moved their dwelling units out of the park; and
+
+(b) The number of dwelling unit owners who abandoned their dwelling units at the park. [2007 c.906 §3; 2019 c.625 §62]
 
 ## Provenance & change history
 

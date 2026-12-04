@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.697 — Effect on workers’ compensation benefits. Chapter 30 (Actions a
 
 ## Full text
 
-30.697 Effect on workers’ compensation benefits. Nothing in ORS 30.687 to 30.695 shall affect the right of any person to any workers’ compensation benefits that may be payable by reason of death, injury or other loss. [1991 c.864 §6] 
+30.697 Effect on workers’ compensation benefits. Nothing in ORS 30.687 to 30.695 shall affect the right of any person to any workers’ compensation benefits that may be payable by reason of death, injury or other loss. [1991 c.864 §6]
 
 ## Provenance & change history
 

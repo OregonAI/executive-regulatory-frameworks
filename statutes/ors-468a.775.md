@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,11 +49,11 @@ ORS 468A.775 — Indoor air quality sampling; accreditation and certification pr
 
 ## Full text
 
-468A.775 Indoor air quality sampling; accreditation and certification programs.
+468A.775 Indoor air quality sampling; accreditation and certification programs. (1) The Environmental Quality Commission shall establish a voluntary accreditation program for those providing indoor air quality sampling services or ventilation system evaluations for public areas, office workplaces or private residences. Provisions shall be made to accept accreditation of other state programs if they are comparable with the accreditation program established under this section.
 
-(1) The Environmental Quality Commission shall establish a voluntary accreditation program for those providing indoor air quality sampling services or ventilation system evaluations for public areas, office workplaces or private residences. Provisions shall be made to accept accreditation of other state programs if they are comparable with the accreditation program established under this section.
+(2) The Environmental Quality Commission shall establish a voluntary contractor certification program for contractors providing remedial action for residential indoor air pollution. Provisions shall be made to accept accreditation of other state programs if they are comparable with the accreditation program established under this section. [Formerly 468.357]
 
-(2) The Environmental Quality Commission shall establish a voluntary contractor certification program for contractors providing remedial action for residential indoor air pollution. Provisions shall be made to accept accreditation of other state programs if they are comparable with the accreditation program established under this section. [Formerly 468.357] Note: 468A.775 to 468A.785 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 468A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+Note: 468A.775 to 468A.785 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 468A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

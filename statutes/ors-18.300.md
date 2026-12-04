@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 18.300 — Resident entitled to use federal exemptions or state exemptions i
 
 ## Full text
 
-18.300 Resident entitled to use federal exemptions or state exemptions in bankruptcy.
+18.300 Resident entitled to use federal exemptions or state exemptions in bankruptcy. (1) For purposes of a bankruptcy petition, a resident of this state may use the federal exemptions provided in section 522(d) of the Bankruptcy Code of 1978 (11 U.S.C. 522(d)) or the exemptions given to residents of this state under state law, but may not use both.
 
-(1) For purposes of a bankruptcy petition, a resident of this state may use the federal exemptions provided in section 522(d) of the Bankruptcy Code of 1978 (11 U.S.C. 522(d)) or the exemptions given to residents of this state under state law, but may not use both. (2)(a) If a resident of this state uses any of the federal exemptions provided in section 522(d) of the Bankruptcy Code of 1978 (11 U.S.C. 522(d)) for purposes of a bankruptcy petition, the resident may not use any of the exemptions given to residents of this state under state law. (b) If a resident of this state uses any of the exemptions given to residents of this state under state law for purposes of a bankruptcy petition, the resident may not use any of the federal exemptions provided in section 522(d) of the Bankruptcy Code of 1978 (11 U.S.C. 522(d)).
+(2)(a) If a resident of this state uses any of the federal exemptions provided in section 522(d) of the Bankruptcy Code of 1978 (11 U.S.C. 522(d)) for purposes of a bankruptcy petition, the resident may not use any of the exemptions given to residents of this state under state law.
 
-(3) This section does not apply to executions. [Formerly 23.305; 2013 c.597 §4] 
+(b) If a resident of this state uses any of the exemptions given to residents of this state under state law for purposes of a bankruptcy petition, the resident may not use any of the federal exemptions provided in section 522(d) of the Bankruptcy Code of 1978 (11 U.S.C. 522(d)).
+
+(3) This section does not apply to executions. [Formerly 23.305; 2013 c.597 §4]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 468A.565 — Use of certified alternative thermal field sanitizer. Chapter 4
 
 ## Full text
 
-468A.565 Use of certified alternative thermal field sanitizer. Notwithstanding any provision of ORS 468A.550 to 468A.620 and 468A.992, any acreage sanitized by the use of an alternative thermal field sanitizer certified by the Environmental Quality Commission and the Director of Agriculture shall be exempt from the provisions of ORS 468A.550 to 468A.620 and 468A.992. [1991 c.920 §5] 
+468A.565 Use of certified alternative thermal field sanitizer. Notwithstanding any provision of ORS 468A.550 to 468A.620 and 468A.992, any acreage sanitized by the use of an alternative thermal field sanitizer certified by the Environmental Quality Commission and the Director of Agriculture shall be exempt from the provisions of ORS 468A.550 to 468A.620 and 468A.992. [1991 c.920 §5]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 18.268 — Conduct of debtor examination; seizure of property. Chapter 18 (J
 
 ## Full text
 
-18.268 Conduct of debtor examination; seizure of property.
+18.268 Conduct of debtor examination; seizure of property. (1) A judgment debtor may be examined on oath concerning the judgment debtor’s property in a debtor’s examination. Upon request by the judgment creditor, the proceedings shall be reduced to writing and filed with the court administrator. The judgment creditor and judgment debtor may subpoena and examine witnesses.
 
-(1) A judgment debtor may be examined on oath concerning the judgment debtor’s property in a debtor’s examination. Upon request by the judgment creditor, the proceedings shall be reduced to writing and filed with the court administrator. The judgment creditor and judgment debtor may subpoena and examine witnesses.
-
-(2) If it appears that the judgment debtor has any property that may be applied against the judgment, the court may order that the property be seized for application against the judgment. [2003 c.576 §32] 
+(2) If it appears that the judgment debtor has any property that may be applied against the judgment, the court may order that the property be seized for application against the judgment. [2003 c.576 §32]
 
 ## Provenance & change history
 

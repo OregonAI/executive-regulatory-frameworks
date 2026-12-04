@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 53.270 — Enforcement of judgment against complainant. Chapter 53 (Criminal
 
 ## Full text
 
-53.270 Enforcement of judgment against complainant. If the complainant does not pay the judgment, or give the required security therefor, it may be enforced against the complainant in all respects as a judgment for a fine in a criminal action; but if the complainant gives the required security, the judgment may be enforced at the expiration of the 30 days against the complainant and the sureties of the complainant in the undertaking in all respects as a judgment for money in a civil action. [Formerly 156.300] 
+53.270 Enforcement of judgment against complainant. If the complainant does not pay the judgment, or give the required security therefor, it may be enforced against the complainant in all respects as a judgment for a fine in a criminal action; but if the complainant gives the required security, the judgment may be enforced at the expiration of the 30 days against the complainant and the sureties of the complainant in the undertaking in all respects as a judgment for money in a civil action. [Formerly 156.300]
 
 ## Provenance & change history
 

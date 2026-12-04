@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 3.305 — Request for referral of action to reference judge; selection of re
 
 ## Full text
 
-3.305 Request for referral of action to reference judge; selection of reference judge; revocation of referral.
-
-(1) At any time before trial of a civil action in a circuit court for which use of a panel of reference judges is established under ORS 3.300, the parties to the action may file with the presiding judge for the judicial district a written request for referral of the action to a reference judge on the panel. Upon receipt of the request, the presiding judge, by order, shall refer the action to a reference judge.
+3.305 Request for referral of action to reference judge; selection of reference judge; revocation of referral. (1) At any time before trial of a civil action in a circuit court for which use of a panel of reference judges is established under ORS 3.300, the parties to the action may file with the presiding judge for the judicial district a written request for referral of the action to a reference judge on the panel. Upon receipt of the request, the presiding judge, by order, shall refer the action to a reference judge.
 
 (2) The parties, in their request for referral, may specify a particular reference judge, and the presiding judge shall refer the action to the reference judge so specified.
 
@@ -60,7 +58,7 @@ ORS 3.305 — Request for referral of action to reference judge; selection of re
 
 (5) The request by parties for referral of an action shall include a stipulation by the parties to the entry of the judgment arising from the reference as the judgment of the court. If the action is triable by right to a jury, the request shall constitute a waiver of the right of trial by jury by any party having that right.
 
-(6) The presiding judge may revoke a referral of an action when, in the opinion of the presiding judge, the trial of the action on reference is being unduly delayed. If the referral is revoked, the presiding judge may require the person or persons responsible for the undue delay to bear all or part of the expense of the trial incurred before the revocation. [1983 c.704 §2; 1995 c.781 §11] 
+(6) The presiding judge may revoke a referral of an action when, in the opinion of the presiding judge, the trial of the action on reference is being unduly delayed. If the referral is revoked, the presiding judge may require the person or persons responsible for the undue delay to bear all or part of the expense of the trial incurred before the revocation. [1983 c.704 §2; 1995 c.781 §11]
 
 ## Provenance & change history
 

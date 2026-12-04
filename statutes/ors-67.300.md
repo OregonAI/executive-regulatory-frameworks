@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 67.300 — Right to wind up partnership business. Chapter 67 (Partnerships; 
 
 ## Full text
 
-67.300 Right to wind up partnership business.
-
-(1) After dissolution, a partner who has not wrongfully dissociated may participate in winding up the partnership’s business, but on application of any partner, partner’s legal representative or transferee, the circuit court, for good cause shown, may order judicial supervision of the winding up.
+67.300 Right to wind up partnership business. (1) After dissolution, a partner who has not wrongfully dissociated may participate in winding up the partnership’s business, but on application of any partner, partner’s legal representative or transferee, the circuit court, for good cause shown, may order judicial supervision of the winding up.
 
 (2) The legal representative of the last surviving partner may wind up a partnership’s business.
 
-(3) A person winding up a partnership’s business may preserve the partnership business or property as a going concern for a reasonable time, prosecute and defend actions and proceedings, whether civil, criminal, or administrative, settle and close the partnership’s business, dispose of and transfer the partnership’s property, discharge the partnership’s liabilities, distribute the assets of the partnership pursuant to ORS 67.315, settle disputes by mediation, arbitration or otherwise, and perform other necessary acts. [1997 c.775 §36] 
+(3) A person winding up a partnership’s business may preserve the partnership business or property as a going concern for a reasonable time, prosecute and defend actions and proceedings, whether civil, criminal, or administrative, settle and close the partnership’s business, dispose of and transfer the partnership’s property, discharge the partnership’s liabilities, distribute the assets of the partnership pursuant to ORS 67.315, settle disputes by mediation, arbitration or otherwise, and perform other necessary acts. [1997 c.775 §36]
 
 ## Provenance & change history
 

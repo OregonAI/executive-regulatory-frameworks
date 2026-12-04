@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,15 +54,15 @@ ORS 657B.020 — Qualifying purposes for benefits; duration of benefits. Chapter
 
 ## Full text
 
-657B.020 Qualifying purposes for benefits; duration of benefits.
+657B.020 Qualifying purposes for benefits; duration of benefits. (1) A covered individual may qualify for up to 12 weeks of family and medical leave insurance benefits per benefit year for leave taken for any of the following purposes, in any combination:
 
-(1) A covered individual may qualify for up to 12 weeks of family and medical leave insurance benefits per benefit year for leave taken for any of the following purposes, in any combination: (a) Family leave; (b) Medical leave; or (c) Safe leave.
+(a) Family leave;
 
-(2) In addition to the leave available under subsection
+(b) Medical leave; or
 
-(1) of this section, a covered individual may qualify for up to two additional weeks of benefits for limitations related to pregnancy, childbirth or a related medical condition, including but not limited to lactation, for a total amount of leave under this subsection and subsection
+(c) Safe leave.
 
-(1) of this section, not to exceed 14 weeks per benefit year. [2019 c.700 §4; 2024 c.20 §7] 
+(2) In addition to the leave available under subsection (1) of this section, a covered individual may qualify for up to two additional weeks of benefits for limitations related to pregnancy, childbirth or a related medical condition, including but not limited to lactation, for a total amount of leave under this subsection and subsection (1) of this section, not to exceed 14 weeks per benefit year. [2019 c.700 §4; 2024 c.20 §7]
 
 ## Provenance & change history
 

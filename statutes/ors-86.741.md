@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,25 @@ ORS 86.741 — Attorney General duties and powers; payments; rules. Chapter 86 (
 
 ## Full text
 
-86.741 Attorney General duties and powers; payments; rules.
+86.741 Attorney General duties and powers; payments; rules. (1) The Attorney General shall:
 
-(1) The Attorney General shall: (a) Appoint and enter into an agreement with a service provider to coordinate and manage a program to implement the provisions of ORS 86.726, 86.729, 86.732 and 86.736. (b) Enter into an agreement for information technology goods or services. (c) Receive affidavits submitted under ORS 86.726 (1)(b). (d) Specify the amount a beneficiary must pay to the service provider under ORS 86.726
+(a) Appoint and enter into an agreement with a service provider to coordinate and manage a program to implement the provisions of ORS 86.726, 86.729, 86.732 and 86.736.
 
-(2) and 86.729 (4)(a) and the amount that the grantor must pay to the service provider under ORS 86.729 (2)(a). (e) Prescribe qualifications, training and experience requirements for facilitators that conduct or assist resolution conferences. (f) Specify procedures and guidelines for conducting a resolution conference. (g) Adopt additional rules to implement ORS 86.726, 86.729, 86.732, 86.736, 86.744 and 86.748.
+(b) Enter into an agreement for information technology goods or services.
+
+(c) Receive affidavits submitted under ORS 86.726 (1)(b).
+
+(d) Specify the amount a beneficiary must pay to the service provider under ORS 86.726 (2) and 86.729 (4)(a) and the amount that the grantor must pay to the service provider under ORS 86.729 (2)(a).
+
+(e) Prescribe qualifications, training and experience requirements for facilitators that conduct or assist resolution conferences.
+
+(f) Specify procedures and guidelines for conducting a resolution conference.
+
+(g) Adopt additional rules to implement ORS 86.726, 86.729, 86.732, 86.736, 86.744 and 86.748.
 
 (2) The Attorney General shall pay for the service provider’s services and for information technology goods and services from the Foreclosure Avoidance Fund established under ORS 86.744. The Attorney General is not subject to ORS chapter 279A, 279B or 279C in appointing a service provider or entering into an agreement under subsection (1)(a) or (b) of this section.
 
-(3) In addition to and not in lieu of any other penalty provided by law, violation of ORS 86.726 (1)(a) or (2), 86.729
-
-(4) or 86.732
-
-(1) or
-
-(2) by a beneficiary is an unlawful practice under ORS 646.607 that is subject to enforcement under ORS 646.632. [2013 c.304 §6; 2017 c.154 §1] 
+(3) In addition to and not in lieu of any other penalty provided by law, violation of ORS 86.726 (1)(a) or (2), 86.729 (4) or 86.732 (1) or (2) by a beneficiary is an unlawful practice under ORS 646.607 that is subject to enforcement under ORS 646.632. [2013 c.304 §6; 2017 c.154 §1]
 
 ## Provenance & change history
 

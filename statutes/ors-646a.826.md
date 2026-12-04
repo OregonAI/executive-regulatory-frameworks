@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 646A.826 — Cost of coverage; billing requirements; remission to insurer or
 
 ## Full text
 
-646A.826 Cost of coverage; billing requirements; remission to insurer or supervising entity; funds held in trust; compensation.
-
-(1) A vendor policyholder may bill and collect the cost of portable electronics insurance coverage purchased by an enrolled customer. Any charge to the enrolled customer for coverage that is not included in the cost to the enrolled customer to purchase or lease portable electronics must be separately itemized in writing. If the coverage is included with the purchase or lease of portable electronics, whether or not the coverage is included in the cost to the enrolled customer of the purchase or lease of the portable electronics, the vendor policyholder shall clearly and conspicuously disclose in writing to the enrolled customer that the coverage is included with the purchase or lease of the portable electronics.
+646A.826 Cost of coverage; billing requirements; remission to insurer or supervising entity; funds held in trust; compensation. (1) A vendor policyholder may bill and collect the cost of portable electronics insurance coverage purchased by an enrolled customer. Any charge to the enrolled customer for coverage that is not included in the cost to the enrolled customer to purchase or lease portable electronics must be separately itemized in writing. If the coverage is included with the purchase or lease of portable electronics, whether or not the coverage is included in the cost to the enrolled customer of the purchase or lease of the portable electronics, the vendor policyholder shall clearly and conspicuously disclose in writing to the enrolled customer that the coverage is included with the purchase or lease of the portable electronics.
 
 (2) If authorized by an insurer or a supervising entity, a vendor policyholder that bills and collects the cost of portable electronics insurance coverage from an enrolled customer is not required to deposit the amount paid in a segregated account but shall remit the amount collected to the insurer or the supervising entity within 60 days of receipt from the enrolled customer.
 
@@ -58,7 +56,7 @@ ORS 646A.826 — Cost of coverage; billing requirements; remission to insurer or
 
 (4) A vendor policyholder may receive compensation from an insurer or a supervising entity for billing and collecting the cost of portable electronics insurance coverage purchased by enrolled customers.
 
-(5) Vendor policyholders, insurers and supervising entities are not subject to ORS 744.083 and 744.084. [Formerly 646A.580] 
+(5) Vendor policyholders, insurers and supervising entities are not subject to ORS 744.083 and 744.084. [Formerly 646A.580]
 
 ## Provenance & change history
 

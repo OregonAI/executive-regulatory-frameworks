@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 62.315 — Waiver of notice. Chapter 62 (Cooperatives), 2025 Edition.
 
 ## Full text
 
-62.315 Waiver of notice. Whenever any notice is required to be given to any member or director of a cooperative under the provisions of this chapter or under the provisions of the articles or bylaws of a cooperative, a waiver thereof in writing signed by the person or persons entitled to the notice, whether before or after the time stated therein, is equivalent to the giving of the notice. [1957 c.716 §29] 
+62.315 Waiver of notice. Whenever any notice is required to be given to any member or director of a cooperative under the provisions of this chapter or under the provisions of the articles or bylaws of a cooperative, a waiver thereof in writing signed by the person or persons entitled to the notice, whether before or after the time stated therein, is equivalent to the giving of the notice. [1957 c.716 §29]
 
 ## Provenance & change history
 

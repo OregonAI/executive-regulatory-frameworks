@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 9.515 — Referral of claims, suits or actions between licensees; division o
 
 ## Full text
 
-9.515 Referral of claims, suits or actions between licensees; division of fees.
+9.515 Referral of claims, suits or actions between licensees; division of fees. (1) Nothing contained in ORS 9.505 shall prevent referral of claims, suits or actions between licensees of the bar.
 
-(1) Nothing contained in ORS 9.505 shall prevent referral of claims, suits or actions between licensees of the bar.
-
-(2) The provisions of ORS 9.505 shall not prohibit the referral of claims, suits or actions between licensees of the bar or the dividing of fees for legal services with another licensee consistent with the rules of professional conduct adopted pursuant to ORS 9.490. [1961 c.561 §§2,3; 1989 c.1052 §10; 2023 c.72 §9; 2025 c.32 §28] 
+(2) The provisions of ORS 9.505 shall not prohibit the referral of claims, suits or actions between licensees of the bar or the dividing of fees for legal services with another licensee consistent with the rules of professional conduct adopted pursuant to ORS 9.490. [1961 c.561 §§2,3; 1989 c.1052 §10; 2023 c.72 §9; 2025 c.32 §28]
 
 ## Provenance & change history
 

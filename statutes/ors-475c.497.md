@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 475C.497 — Exceptions from applicability of ORS 475C.005 to 475C.525. Chap
 
 (1) Do not apply to the extent a person acts within the scope of and in compliance with the Oregon Medical Marijuana Act; and
 
-(2) Do not amend or affect duties, functions and powers of the Oregon Health Authority under the Oregon Medical Marijuana Act. [Formerly 475B.531] 
+(2) Do not amend or affect duties, functions and powers of the Oregon Health Authority under the Oregon Medical Marijuana Act. [Formerly 475B.531]
 
 ## Provenance & change history
 

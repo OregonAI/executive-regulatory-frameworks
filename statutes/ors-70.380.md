@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 70.380 — Registration prerequisite to suing in state; effect on contracts,
 
 ## Full text
 
-70.380 Registration prerequisite to suing in state; effect on contracts, liability; agent.
-
-(1) A foreign limited partnership transacting business in this state may not maintain any action or proceeding in any court of this state until it has registered in this state.
+70.380 Registration prerequisite to suing in state; effect on contracts, liability; agent. (1) A foreign limited partnership transacting business in this state may not maintain any action or proceeding in any court of this state until it has registered in this state.
 
 (2) The failure of a foreign limited partnership to register in this state does not impair the validity of any contract or act of the foreign limited partnership or prevent the foreign limited partnership from defending any action or proceeding in any court of this state.
 
 (3) A limited partner of a foreign limited partnership is not liable as a general partner of the foreign limited partnership solely by reason of having transacted business in this state without registration.
 
-(4) A foreign limited partnership, by transacting business in this state without registration, appoints the Secretary of State as its agent for service of process with respect to causes of action arising out of the transaction of business in this state. [1985 c.677 §55] 
+(4) A foreign limited partnership, by transacting business in this state without registration, appoints the Secretary of State as its agent for service of process with respect to causes of action arising out of the transaction of business in this state. [1985 c.677 §55]
 
 ## Provenance & change history
 

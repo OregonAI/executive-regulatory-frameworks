@@ -23,7 +23,7 @@ enacted: 2012
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,27 +48,29 @@ ORS 646A.065 — Records required for transactions involving items of precious m
 
 ## Full text
 
-646A.065 Records required for transactions involving items of precious metal; maintenance required of precious metal secondhand dealer; retention of items of precious metal.
+646A.065 Records required for transactions involving items of precious metal; maintenance required of precious metal secondhand dealer; retention of items of precious metal. (1) A precious metal secondhand dealer in this state shall maintain the following records with respect to each transaction conducted by the dealer:
 
-(1) A precious metal secondhand dealer in this state shall maintain the following records with respect to each transaction conducted by the dealer: (a) The full name, date of birth, current telephone number, current address and signature of the seller; (b) The type and identification number of a currently valid government-issued photo identification that has been issued to the seller; (c) A physical description of the seller; and (d) An identifying description or a digital photograph of each item of precious metal that is the subject of the transaction.
+(a) The full name, date of birth, current telephone number, current address and signature of the seller;
 
-(2) A precious metal secondhand dealer in this state shall: (a) Maintain the records described in subsection
+(b) The type and identification number of a currently valid government-issued photo identification that has been issued to the seller;
 
-(1) of this section for a period of at least one year after the date of the transaction; and (b)(A) Maintain the records described in subsection
+(c) A physical description of the seller; and
 
-(1) of this section at the location at which the dealer is engaged in precious metal secondhand dealing and allow inspection of the records by law enforcement officers upon request made during regular business hours; or (B) If the dealer is a temporary precious metal secondhand dealer, maintain the records, or electronic copies of the records, at the current location where the dealer is engaged in precious metal secondhand dealing and allow inspection of the records or electronic copies by law enforcement officers upon request made during regular business hours.
+(d) An identifying description or a digital photograph of each item of precious metal that is the subject of the transaction.
 
-(3) A precious metal secondhand dealer shall provide copies of records described in subsection
+(2) A precious metal secondhand dealer in this state shall:
 
-(1) of this section if requested by law enforcement officers.
+(a) Maintain the records described in subsection (1) of this section for a period of at least one year after the date of the transaction; and
+
+(b)(A) Maintain the records described in subsection (1) of this section at the location at which the dealer is engaged in precious metal secondhand dealing and allow inspection of the records by law enforcement officers upon request made during regular business hours; or
+
+(B) If the dealer is a temporary precious metal secondhand dealer, maintain the records, or electronic copies of the records, at the current location where the dealer is engaged in precious metal secondhand dealing and allow inspection of the records or electronic copies by law enforcement officers upon request made during regular business hours.
+
+(3) A precious metal secondhand dealer shall provide copies of records described in subsection (1) of this section if requested by law enforcement officers.
 
 (4) A precious metal secondhand dealer in this state shall retain any item of precious metal acquired in a transaction for a period of seven days after the date of the transaction before the dealer may dispose of the item. The dealer shall keep items of precious metal subject to retention under this subsection segregated from other items, but at the location where the transaction occurred. The dealer shall allow inspection of items of precious metal subject to retention under this subsection if requested by law enforcement officers.
 
-(5) Notwithstanding subsection
-
-(4) of this section, a temporary precious metal secondhand dealer may retain items subject to retention under subsection
-
-(4) of this section at a location of the dealer’s choosing in this state, but must provide an item of precious metal to a requesting law enforcement officer within 24 hours of the officer’s request for the item. Any cost incurred in providing a law enforcement officer with a requested item under this subsection shall be borne by the dealer. [2012 c.99 §2] 
+(5) Notwithstanding subsection (4) of this section, a temporary precious metal secondhand dealer may retain items subject to retention under subsection (4) of this section at a location of the dealer’s choosing in this state, but must provide an item of precious metal to a requesting law enforcement officer within 24 hours of the officer’s request for the item. Any cost incurred in providing a law enforcement officer with a requested item under this subsection shall be borne by the dealer. [2012 c.99 §2]
 
 ## Provenance & change history
 

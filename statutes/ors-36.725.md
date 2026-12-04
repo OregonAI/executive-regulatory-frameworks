@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 36.725 — Venue. Chapter 36 (Mediation and Arbitration), 2025 Edition.
 
 ## Full text
 
-36.725 Venue. A petition pursuant to ORS 36.615 must be made in the court for the county in which the agreement to arbitrate specifies the arbitration hearing is to be held or, if the hearing has been held, in the court for the county in which it was held. Otherwise, the petition may be made in the court for any county in which an adverse party resides or has a place of business or, if no adverse party has a residence or place of business in this state, in the court of any county in this state. All subsequent petitions must be made in the court hearing the initial petition unless the court otherwise directs. [2003 c.598 §27] Note: See note under 36.600. 
+36.725 Venue. A petition pursuant to ORS 36.615 must be made in the court for the county in which the agreement to arbitrate specifies the arbitration hearing is to be held or, if the hearing has been held, in the court for the county in which it was held. Otherwise, the petition may be made in the court for any county in which an adverse party resides or has a place of business or, if no adverse party has a residence or place of business in this state, in the court of any county in this state. All subsequent petitions must be made in the court hearing the initial petition unless the court otherwise directs. [2003 c.598 §27]
+
+Note: See note under 36.600.
 
 ## Provenance & change history
 

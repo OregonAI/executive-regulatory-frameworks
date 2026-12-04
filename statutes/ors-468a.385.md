@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,11 +54,9 @@ ORS 468A.385 — Determination of compliance of motor vehicles. Chapter 468A (Ch
 
 ## Full text
 
-468A.385 Determination of compliance of motor vehicles.
+468A.385 Determination of compliance of motor vehicles. (1) The Environmental Quality Commission shall establish and maintain procedures and programs for determining whether motor vehicles meet the minimum requirements necessary to secure a certificate under ORS 815.310.
 
-(1) The Environmental Quality Commission shall establish and maintain procedures and programs for determining whether motor vehicles meet the minimum requirements necessary to secure a certificate under ORS 815.310.
-
-(2) Such procedures and programs include, but are not limited to, the installation of a certified system and the adjustment, tune-up, or other mechanical work performed on the motor vehicle in accordance with the requirements of the commission. [Formerly 468.395] 
+(2) Such procedures and programs include, but are not limited to, the installation of a certified system and the adjustment, tune-up, or other mechanical work performed on the motor vehicle in accordance with the requirements of the commission. [Formerly 468.395]
 
 ## Provenance & change history
 

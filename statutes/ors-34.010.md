@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.010 — Former writ of certiorari as writ of review. Chapter 34 (Writs), 
 
 ## Full text
 
-34.010 Former writ of certiorari as writ of review. The writ heretofore known as the writ of certiorari is known in these statutes as the writ of review. 
+34.010 Former writ of certiorari as writ of review. The writ heretofore known as the writ of certiorari is known in these statutes as the writ of review.
 
 ## Provenance & change history
 

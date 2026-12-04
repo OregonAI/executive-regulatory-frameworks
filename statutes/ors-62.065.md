@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,23 @@ ORS 62.065 — Certificate of existence. Chapter 62 (Cooperatives), 2025 Edition
 
 ## Full text
 
-62.065 Certificate of existence.
+62.065 Certificate of existence. (1) Anyone may apply to the Secretary of State to furnish a certificate of existence for a cooperative.
 
-(1) Anyone may apply to the Secretary of State to furnish a certificate of existence for a cooperative.
+(2) A certificate of existence when issued means that:
 
-(2) A certificate of existence when issued means that: (a) The cooperative’s corporate name is registered in this state; (b) The cooperative is duly incorporated under the law of this state; (c) All fees payable to the Secretary of State under this chapter have been paid, if nonpayment affects the existence or authorization of the cooperative; (d) An annual report required by ORS 62.455 has been filed by the Secretary of State within the preceding 14 months; and (e) Articles of dissolution have not been filed by the Secretary of State.
+(a) The cooperative’s corporate name is registered in this state;
+
+(b) The cooperative is duly incorporated under the law of this state;
+
+(c) All fees payable to the Secretary of State under this chapter have been paid, if nonpayment affects the existence or authorization of the cooperative;
+
+(d) An annual report required by ORS 62.455 has been filed by the Secretary of State within the preceding 14 months; and
+
+(e) Articles of dissolution have not been filed by the Secretary of State.
 
 (3) A person may apply to the Secretary of State to issue a certificate covering any fact of record.
 
-(4) Subject to any qualification stated in the certificate, a certificate of existence or authorization issued by the Secretary of State may be relied upon as conclusive evidence that the domestic or foreign cooperative is in existence or is authorized to transact business in the state. [1987 c.94 §77; 1995 c.195 §37] 
+(4) Subject to any qualification stated in the certificate, a certificate of existence or authorization issued by the Secretary of State may be relied upon as conclusive evidence that the domestic or foreign cooperative is in existence or is authorized to transact business in the state. [1987 c.94 §77; 1995 c.195 §37]
 
 ## Provenance & change history
 

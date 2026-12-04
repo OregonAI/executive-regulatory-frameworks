@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,15 @@ ORS 420A.012 — Recidivism; definition; reporting system; duties of Oregon Yout
 
 ## Full text
 
-420A.012 Recidivism; definition; reporting system; duties of Oregon Youth Authority and juvenile departments.
+420A.012 Recidivism; definition; reporting system; duties of Oregon Youth Authority and juvenile departments. (1) The Oregon Youth Authority, in consultation with the Oregon Juvenile Department Directors’ Association, shall adopt one or more definitions of recidivism and establish a recidivism reporting system applicable to adjudicated youths. The definition must be designed to address outcomes including, but not limited to, community safety and rehabilitation.
 
-(1) The Oregon Youth Authority, in consultation with the Oregon Juvenile Department Directors’ Association, shall adopt one or more definitions of recidivism and establish a recidivism reporting system applicable to adjudicated youths. The definition must be designed to address outcomes including, but not limited to, community safety and rehabilitation.
+(2) The juvenile department of a county annually shall submit to the Oregon Youth Authority, in the form established under subsection (1) of this section, statistical data relating to the recidivism of delinquent youths experienced by the county during the previous year.
 
-(2) The juvenile department of a county annually shall submit to the Oregon Youth Authority, in the form established under subsection
+(3) The Oregon Youth Authority shall publish an annual comprehensive report that includes the data provided by the counties under subsection (2) of this section and similar data that measures the recidivism of youths supervised by the youth authority who are on probation or parole.
 
-(1) of this section, statistical data relating to the recidivism of delinquent youths experienced by the county during the previous year.
+(4) The Oregon Youth Authority shall cooperate and, to the extent of available information systems resources, shall share data with the Department of Corrections to enable the department to track adjudicated youths who later enter the adult corrections system and to assess the effect of juvenile corrections on future criminal conduct that occurs during and after supervision by the Oregon Youth Authority and county juvenile departments. The Department of Corrections shall manage data under this subsection in a manner consistent with the confidentiality of juvenile court records and the effectiveness of orders of expunction. [1995 c.422 §§128,129; 1997 c.433 §8; 2001 c.904 §7; 2001 c.905 §8; 2021 c.489 §137]
 
-(3) The Oregon Youth Authority shall publish an annual comprehensive report that includes the data provided by the counties under subsection
-
-(2) of this section and similar data that measures the recidivism of youths supervised by the youth authority who are on probation or parole.
-
-(4) The Oregon Youth Authority shall cooperate and, to the extent of available information systems resources, shall share data with the Department of Corrections to enable the department to track adjudicated youths who later enter the adult corrections system and to assess the effect of juvenile corrections on future criminal conduct that occurs during and after supervision by the Oregon Youth Authority and county juvenile departments. The Department of Corrections shall manage data under this subsection in a manner consistent with the confidentiality of juvenile court records and the effectiveness of orders of expunction. [1995 c.422 §§128,129; 1997 c.433 §8; 2001 c.904 §7; 2001 c.905 §8; 2021 c.489 §137] Note: 420A.012 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 420A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+Note: 420A.012 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 420A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

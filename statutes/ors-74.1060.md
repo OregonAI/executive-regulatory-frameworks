@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,19 @@ ORS 74.1060 — Payable through or payable at bank; collecting bank. Chapter 74 
 
 ## Full text
 
-74.1060 Payable through or payable at bank; collecting bank.
+74.1060 Payable through or payable at bank; collecting bank. (1) If an item states that it is “payable through” a bank identified in the item:
 
-(1) If an item states that it is “payable through” a bank identified in the item: (a) The item designates the bank as a collecting bank and does not by itself authorize the bank to pay the item; and (b) The item may be presented for payment only by or through the bank.
+(a) The item designates the bank as a collecting bank and does not by itself authorize the bank to pay the item; and
 
-(2) If an item states that it is “payable at” a bank identified in the item: (a) The item designates the bank as a collecting bank and does not by itself authorize the bank to pay the item; and (b) The item may be presented for payment only by or through the bank.
+(b) The item may be presented for payment only by or through the bank.
 
-(3) If a draft names a nonbank drawee and it is unclear whether a bank named in the draft is a co-drawee or a collecting bank, the bank is a collecting bank. [1961 c.726 §74.1060; 1963 c.402 §2; 1993 c.545 §77] 
+(2) If an item states that it is “payable at” a bank identified in the item:
+
+(a) The item designates the bank as a collecting bank and does not by itself authorize the bank to pay the item; and
+
+(b) The item may be presented for payment only by or through the bank.
+
+(3) If a draft names a nonbank drawee and it is unclear whether a bank named in the draft is a co-drawee or a collecting bank, the bank is a collecting bank. [1961 c.726 §74.1060; 1963 c.402 §2; 1993 c.545 §77]
 
 ## Provenance & change history
 

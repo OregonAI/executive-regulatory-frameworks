@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 31.705 — Economic and noneconomic damages separately set forth in verdict;
 
 ## Full text
 
-31.705 Economic and noneconomic damages separately set forth in verdict; “economic damages” and “noneconomic damages” defined.
+31.705 Economic and noneconomic damages separately set forth in verdict; “economic damages” and “noneconomic damages” defined. (1) A verdict shall set forth separately economic damages and noneconomic damages.
 
-(1) A verdict shall set forth separately economic damages and noneconomic damages.
+(2) As used in this section:
 
-(2) As used in this section: (a) “Economic damages” means objectively verifiable monetary losses including but not limited to reasonable charges necessarily incurred for medical, hospital, nursing and rehabilitative services and other health care services, burial and memorial expenses, loss of income and past and future impairment of earning capacity, reasonable and necessary expenses incurred for substitute domestic services, recurring loss to an estate, damage to reputation that is economically verifiable, reasonable and necessarily incurred costs due to loss of use of property and reasonable costs incurred for repair or for replacement of damaged property, whichever is less. (b) “Noneconomic damages” means subjective, nonmonetary losses, including but not limited to pain, mental suffering, emotional distress, humiliation, injury to reputation, loss of care, comfort, companionship and society, loss of consortium, inconvenience and interference with normal and usual activities apart from gainful employment. [Formerly 18.570; 2021 c.478 §3] 
+(a) “Economic damages” means objectively verifiable monetary losses including but not limited to reasonable charges necessarily incurred for medical, hospital, nursing and rehabilitative services and other health care services, burial and memorial expenses, loss of income and past and future impairment of earning capacity, reasonable and necessary expenses incurred for substitute domestic services, recurring loss to an estate, damage to reputation that is economically verifiable, reasonable and necessarily incurred costs due to loss of use of property and reasonable costs incurred for repair or for replacement of damaged property, whichever is less.
+
+(b) “Noneconomic damages” means subjective, nonmonetary losses, including but not limited to pain, mental suffering, emotional distress, humiliation, injury to reputation, loss of care, comfort, companionship and society, loss of consortium, inconvenience and interference with normal and usual activities apart from gainful employment. [Formerly 18.570; 2021 c.478 §3]
 
 ## Provenance & change history
 

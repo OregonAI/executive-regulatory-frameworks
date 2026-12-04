@@ -23,7 +23,7 @@ enacted: 1971
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 93.250 — Effect of conveyance creating fee simple conditional or fee tail.
 
 ## Full text
 
-93.250 Effect of conveyance creating fee simple conditional or fee tail. Every conveyance or devise of lands, or interest therein, made subsequent to September 9, 1971, using language appropriate to create a fee simple conditional or fee tail estate shall create an estate in fee simple absolute in the grantees or devisees of such conveyances or devises. Any future interest limited upon such an interest is a limitation upon the fee simple absolute and its validity is determined accordingly. [1971 c.382 §1] 
+93.250 Effect of conveyance creating fee simple conditional or fee tail. Every conveyance or devise of lands, or interest therein, made subsequent to September 9, 1971, using language appropriate to create a fee simple conditional or fee tail estate shall create an estate in fee simple absolute in the grantees or devisees of such conveyances or devises. Any future interest limited upon such an interest is a limitation upon the fee simple absolute and its validity is determined accordingly. [1971 c.382 §1]
 
 ## Provenance & change history
 

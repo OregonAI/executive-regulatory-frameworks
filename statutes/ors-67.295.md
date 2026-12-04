@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 67.295 — Partnership continues after dissolution. Chapter 67 (Partnerships
 
 ## Full text
 
-67.295 Partnership continues after dissolution.
+67.295 Partnership continues after dissolution. (1) Subject to subsection (2) of this section, a partnership continues after dissolution only for the purpose of winding up its business. The partnership is terminated when the winding up of its business is completed.
 
-(1) Subject to subsection
+(2) At any time after the dissolution of a partnership and before the winding up of its business is completed, all the partners, excluding any dissociated partner, may waive the right to have the partnership’s business wound up and the partnership terminated. In that event:
 
-(2) of this section, a partnership continues after dissolution only for the purpose of winding up its business. The partnership is terminated when the winding up of its business is completed.
+(a) The partnership resumes carrying on its business as if dissolution had never occurred, and any liability incurred by the partnership or a partner after the dissolution and before the waiver is determined as if dissolution had never occurred; and
 
-(2) At any time after the dissolution of a partnership and before the winding up of its business is completed, all the partners, excluding any dissociated partner, may waive the right to have the partnership’s business wound up and the partnership terminated. In that event: (a) The partnership resumes carrying on its business as if dissolution had never occurred, and any liability incurred by the partnership or a partner after the dissolution and before the waiver is determined as if dissolution had never occurred; and (b) The rights of a third party accruing under ORS 67.305
-
-(1) or arising out of conduct in reliance on the dissolution before the third party knew or received a notification of the waiver may not be adversely affected. [1997 c.775 §35] 
+(b) The rights of a third party accruing under ORS 67.305 (1) or arising out of conduct in reliance on the dissolution before the third party knew or received a notification of the waiver may not be adversely affected. [1997 c.775 §35]
 
 ## Provenance & change history
 

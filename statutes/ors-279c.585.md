@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -70,7 +70,7 @@ ORS 279C.585 — Authority to substitute undisclosed first-tier subcontractor; c
 
 (9) When the substitution is for good cause. The Construction Contractors Board shall define “good cause” by rule. “Good cause” includes but is not limited to the financial instability of a subcontractor. The definition of “good cause” must reflect the least-cost policy for public improvements established in ORS 279C.305.
 
-(10) When the substitution is reasonably based on the contract alternates chosen by the contracting agency. [2003 c.794 §152; 2007 c.836 §45] 
+(10) When the substitution is reasonably based on the contract alternates chosen by the contracting agency. [2003 c.794 §152; 2007 c.836 §45]
 
 ## Provenance & change history
 

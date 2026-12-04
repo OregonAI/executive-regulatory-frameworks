@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 18.029 — Effect of chapter on use of judgment. Chapter 18 (Judgments), 202
 
 ## Full text
 
-18.029 Effect of chapter on use of judgment. The provisions of this chapter do not impose any requirement that a court use a judgment for the court’s concluding decision on a request for relief if a legal authority allows or requires that the court decide the request for relief by order or other means. [2005 c.568 §6] Note: See first note under 18.005. 
+18.029 Effect of chapter on use of judgment. The provisions of this chapter do not impose any requirement that a court use a judgment for the court’s concluding decision on a request for relief if a legal authority allows or requires that the court decide the request for relief by order or other means. [2005 c.568 §6]
+
+Note: See first note under 18.005.
 
 ## Provenance & change history
 

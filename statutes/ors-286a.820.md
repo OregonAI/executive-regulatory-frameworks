@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,19 @@ ORS 286A.820 — Article XI-Q Bond Fund; purposes. Chapter 286A (Chapter 286A), 
 
 ## Full text
 
-286A.820 Article XI-Q Bond Fund; purposes.
+286A.820 Article XI-Q Bond Fund; purposes. (1) The Article XI-Q Bond Fund is established in the State Treasury, separate and distinct from the General Fund. Amounts in the Article XI-Q Bond Fund may be invested as provided in ORS 293.701 to 293.857, and interest earned on the bond fund must be credited to the bond fund. Amounts credited to the bond fund are continuously appropriated to the Oregon Department of Administrative Services for the purpose of paying, when due, the principal of, the interest on and the premium, if any, on outstanding Article XI-Q bonds. The department shall deposit in the bond fund:
 
-(1) The Article XI-Q Bond Fund is established in the State Treasury, separate and distinct from the General Fund. Amounts in the Article XI-Q Bond Fund may be invested as provided in ORS 293.701 to 293.857, and interest earned on the bond fund must be credited to the bond fund. Amounts credited to the bond fund are continuously appropriated to the Oregon Department of Administrative Services for the purpose of paying, when due, the principal of, the interest on and the premium, if any, on outstanding Article XI-Q bonds. The department shall deposit in the bond fund: (a) Capitalized or accrued interest on Article XI-Q bonds; (b) Amounts appropriated or otherwise provided by the Legislative Assembly for deposit in the bond fund; (c) Reserves established for the payment of Article XI-Q bonds; (d) Amounts transferred from a project fund as provided in ORS 286A.818 (5); and (e) Amounts paid by a project agency under ORS 286A.824.
+(a) Capitalized or accrued interest on Article XI-Q bonds;
 
-(2) At the request of the department, the State Treasurer may create separate accounts in the bond fund for reserves and debt service for each series of Article XI-Q bonds as provided in ORS 286A.025 (2)(g). [2011 c.14 §4] 
+(b) Amounts appropriated or otherwise provided by the Legislative Assembly for deposit in the bond fund;
+
+(c) Reserves established for the payment of Article XI-Q bonds;
+
+(d) Amounts transferred from a project fund as provided in ORS 286A.818 (5); and
+
+(e) Amounts paid by a project agency under ORS 286A.824.
+
+(2) At the request of the department, the State Treasurer may create separate accounts in the bond fund for reserves and debt service for each series of Article XI-Q bonds as provided in ORS 286A.025 (2)(g). [2011 c.14 §4]
 
 ## Provenance & change history
 

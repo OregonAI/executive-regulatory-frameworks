@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 73.0403 — Unauthorized signature. Chapter 73 (Negotiable Instruments), 202
 
 ## Full text
 
-73.0403 Unauthorized signature.
-
-(1) Unless otherwise provided in this chapter or ORS chapter 74, an unauthorized signature is ineffective except as the signature of the unauthorized signer in favor of a person who, in good faith, pays the instrument or takes it for value or for collection. An unauthorized signature may be ratified for all purposes of this chapter.
+73.0403 Unauthorized signature. (1) Unless otherwise provided in this chapter or ORS chapter 74, an unauthorized signature is ineffective except as the signature of the unauthorized signer in favor of a person who, in good faith, pays the instrument or takes it for value or for collection. An unauthorized signature may be ratified for all purposes of this chapter.
 
 (2) If the signature of more than one person is required to constitute the authorized signature of an organization, the signature of the organization is unauthorized if one of the required signatures is lacking.
 
-(3) The civil or criminal liability of a person who makes an unauthorized signature is not affected by any provision of this chapter that makes the unauthorized signature effective for the purposes of this chapter. [1993 c.545 §44] 
+(3) The civil or criminal liability of a person who makes an unauthorized signature is not affected by any provision of this chapter that makes the unauthorized signature effective for the purposes of this chapter. [1993 c.545 §44]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 36.488 — Fairness in proceedings. Chapter 36 (Mediation and Arbitration), 
 
 ## Full text
 
-36.488 Fairness in proceedings. The parties shall be treated with equality and each party shall be given a full opportunity to present the case of the party. [1991 c.405 §21] 
+36.488 Fairness in proceedings. The parties shall be treated with equality and each party shall be given a full opportunity to present the case of the party. [1991 c.405 §21]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 52.010 — Actions commenced and prosecuted, and judgments enforced, as in c
 
 ## Full text
 
-52.010 Actions commenced and prosecuted, and judgments enforced, as in circuit court; prevailing party entitled to disbursements.
+52.010 Actions commenced and prosecuted, and judgments enforced, as in circuit court; prevailing party entitled to disbursements. (1) Actions at law in justice courts shall be commenced and prosecuted to final determination and judgment enforced therein, in the manner provided for similar actions in the circuit courts, except as in ORS 52.010 to 52.710 otherwise provided.
 
-(1) Actions at law in justice courts shall be commenced and prosecuted to final determination and judgment enforced therein, in the manner provided for similar actions in the circuit courts, except as in ORS 52.010 to 52.710 otherwise provided.
-
-(2) All disbursements shall in all cases be allowed the prevailing party. 
+(2) All disbursements shall in all cases be allowed the prevailing party.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 285A.693 — Sources of loan repayment moneys. Chapter 285A (Chapter 285A), 
 
 ## Full text
 
-285A.693 Sources of loan repayment moneys. A port district that enters into a contract with the Oregon Infrastructure Finance Authority for a project and repayment as provided in ORS 285A.681 may obtain moneys for repayment to the Oregon Port Revolving Fund under the contract in the same manner as other moneys are obtained for purposes of the port district or other moneys available to the developer. [Formerly 285.895; 2001 c.883 §16; 2009 c.830 §45] 
+285A.693 Sources of loan repayment moneys. A port district that enters into a contract with the Oregon Infrastructure Finance Authority for a project and repayment as provided in ORS 285A.681 may obtain moneys for repayment to the Oregon Port Revolving Fund under the contract in the same manner as other moneys are obtained for purposes of the port district or other moneys available to the developer. [Formerly 285.895; 2001 c.883 §16; 2009 c.830 §45]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1965
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.312 — Actions by governmental units under federal antitrust laws. Chapt
 
 ## Full text
 
-30.312 Actions by governmental units under federal antitrust laws. The State of Oregon, any city, county, school district, municipal or public corporation, political subdivision of the State of Oregon or any instrumentality thereof, or any agency created by two or more political subdivisions to provide themselves governmental services may bring an action in behalf of itself and others similarly situated for damages under section 4 of the Act of October 15, 1914, ch. 323, as amended prior to January 1, 1965 (38 Stat. 731, 15 U.S.C. 15). [1965 c.465 §1; 2005 c.22 §21] 
+30.312 Actions by governmental units under federal antitrust laws. The State of Oregon, any city, county, school district, municipal or public corporation, political subdivision of the State of Oregon or any instrumentality thereof, or any agency created by two or more political subdivisions to provide themselves governmental services may bring an action in behalf of itself and others similarly situated for damages under section 4 of the Act of October 15, 1914, ch. 323, as amended prior to January 1, 1965 (38 Stat. 731, 15 U.S.C. 15). [1965 c.465 §1; 2005 c.22 §21]
 
 ## Provenance & change history
 

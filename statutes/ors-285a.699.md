@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 285A.699 — Reimbursement to port revolving fund upon refinancing of projec
 
 ## Full text
 
-285A.699 Reimbursement to port revolving fund upon refinancing of project. Except as provided in ORS 285A.702, if any project is refinanced or financial assistance is obtained from other sources after the execution of the loan from the state, all such funds shall be used to repay the state first if such refinancing or financial assistance applies only to the project authorized and does not include any subsequent addition, expansion, improvement or further development. [Formerly 285.907; 2001 c.883 §17] 
+285A.699 Reimbursement to port revolving fund upon refinancing of project. Except as provided in ORS 285A.702, if any project is refinanced or financial assistance is obtained from other sources after the execution of the loan from the state, all such funds shall be used to repay the state first if such refinancing or financial assistance applies only to the project authorized and does not include any subsequent addition, expansion, improvement or further development. [Formerly 285.907; 2001 c.883 §17]
 
 ## Provenance & change history
 

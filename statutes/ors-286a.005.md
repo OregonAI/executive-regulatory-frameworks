@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,19 +49,23 @@ ORS 286A.005 — Authority of State Treasurer to issue bonds. Chapter 286A (Chap
 
 ## Full text
 
-286A.005 Authority of State Treasurer to issue bonds.
-
-(1) The State Treasurer shall issue and sign bonds of the State of Oregon. The State Treasurer may sign a bond by manual or facsimile signature.
+286A.005 Authority of State Treasurer to issue bonds. (1) The State Treasurer shall issue and sign bonds of the State of Oregon. The State Treasurer may sign a bond by manual or facsimile signature.
 
 (2) Unless otherwise authorized by law other than this section, the State Treasurer may issue bonds only if a related agency has requested that the bonds be issued.
 
-(3) In determining whether to issue bonds, the State Treasurer shall consider: (a) The bond market for the type of bonds proposed for issuance; (b) The terms and conditions of the proposed issue; and (c) Other relevant factors that the State Treasurer considers necessary to protect the financial integrity of the State of Oregon.
+(3) In determining whether to issue bonds, the State Treasurer shall consider:
+
+(a) The bond market for the type of bonds proposed for issuance;
+
+(b) The terms and conditions of the proposed issue; and
+
+(c) Other relevant factors that the State Treasurer considers necessary to protect the financial integrity of the State of Oregon.
 
 (4) The State Treasurer may sell bonds for more than one related agency or for more than one purpose in a single sale or in combination with the sale of other bonds.
 
 (5) The State Treasurer is an applicable elected representative for the purpose of approving the issuance of bonds when approval is required under section 147(f) of the Internal Revenue Code.
 
-(6) The State Treasurer may adopt rules providing for the procedural or administrative requirements for the issuance of obligations, as defined in ORS 286A.100. [2007 c.783 §3] 
+(6) The State Treasurer may adopt rules providing for the procedural or administrative requirements for the issuance of obligations, as defined in ORS 286A.100. [2007 c.783 §3]
 
 ## Provenance & change history
 

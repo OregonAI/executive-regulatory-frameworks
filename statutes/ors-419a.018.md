@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419A.018 — Juvenile department is county agency. Chapter 419A (Chapter 419
 
 ## Full text
 
-419A.018 Juvenile department is county agency. Except as provided in ORS 419A.010, the juvenile department of a county is and shall be considered a county agency for all purposes. [1993 c.33 §15] 
+419A.018 Juvenile department is county agency. Except as provided in ORS 419A.010, the juvenile department of a county is and shall be considered a county agency for all purposes. [1993 c.33 §15]
 
 ## Provenance & change history
 

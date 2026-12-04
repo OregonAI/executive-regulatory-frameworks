@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 51.210 — Each district to elect one justice. Chapter 51 (Justice Courts; J
 
 ## Full text
 
-51.210 Each district to elect one justice. Each justice of the peace district shall elect one justice of the peace, who shall hold office for six years and until a successor is elected and qualified. 
+51.210 Each district to elect one justice. Each justice of the peace district shall elect one justice of the peace, who shall hold office for six years and until a successor is elected and qualified.
 
 ## Provenance & change history
 

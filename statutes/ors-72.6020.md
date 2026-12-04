@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 72.6020 — Manner and effect of rightful rejection. Chapter 72 (Sales), 202
 
 ## Full text
 
-72.6020 Manner and effect of rightful rejection.
+72.6020 Manner and effect of rightful rejection. (1) Rejection of goods must be within a reasonable time after their delivery or tender. It is ineffective unless the buyer seasonably notifies the seller.
 
-(1) Rejection of goods must be within a reasonable time after their delivery or tender. It is ineffective unless the buyer seasonably notifies the seller.
+(2) Subject to the provisions of ORS 72.6030 and 72.6040 on rejected goods:
 
-(2) Subject to the provisions of ORS 72.6030 and 72.6040 on rejected goods: (a) After rejection any exercise of ownership by the buyer with respect to any commercial unit is wrongful as against the seller; and (b) If the buyer has before rejection taken physical possession of goods in which the buyer does not have a security interest under the provisions of ORS 72.7110 (3), the buyer is under a duty after rejection to hold them with reasonable care at the seller’s disposition for a time sufficient to permit the seller to remove them; but (c) The buyer has no further obligations with regard to goods rightfully rejected.
+(a) After rejection any exercise of ownership by the buyer with respect to any commercial unit is wrongful as against the seller; and
 
-(3) The seller’s rights with respect to goods wrongfully rejected are governed by the provisions of ORS 72.7030 on seller’s remedies in general. [1961 c.726 §72.6020] 
+(b) If the buyer has before rejection taken physical possession of goods in which the buyer does not have a security interest under the provisions of ORS 72.7110 (3), the buyer is under a duty after rejection to hold them with reasonable care at the seller’s disposition for a time sufficient to permit the seller to remove them; but
+
+(c) The buyer has no further obligations with regard to goods rightfully rejected.
+
+(3) The seller’s rights with respect to goods wrongfully rejected are governed by the provisions of ORS 72.7030 on seller’s remedies in general. [1961 c.726 §72.6020]
 
 ## Provenance & change history
 

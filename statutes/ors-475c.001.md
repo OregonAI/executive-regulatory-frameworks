@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,11 +49,33 @@ ORS 475C.001 — Purposes of ORS 475C.005 to 475C.525. Chapter 475C (Chapter 475
 
 ## Full text
 
-475C.001 Purposes of ORS 475C.005 to 475C.525.
+475C.001 Purposes of ORS 475C.005 to 475C.525. (1) The People of the State of Oregon declare that the purposes of ORS 475C.005 to 475C.525 are:
 
-(1) The People of the State of Oregon declare that the purposes of ORS 475C.005 to 475C.525 are: (a) To eliminate the problems caused by the prohibition and uncontrolled manufacture, delivery and possession of marijuana within this state; (b) To protect the safety, welfare, health and peace of the people of this state by prioritizing this state’s limited law enforcement resources in the most effective, consistent and rational way; (c) To permit persons licensed, controlled and regulated by this state to legally manufacture and sell marijuana to persons 21 years of age and older, subject to the provisions of ORS 475C.005 to 475C.525; and (d) To establish a comprehensive regulatory framework concerning marijuana under existing state law.
+(a) To eliminate the problems caused by the prohibition and uncontrolled manufacture, delivery and possession of marijuana within this state;
 
-(2) The People of the State of Oregon intend that the provisions of ORS 475C.005 to 475C.525, together with other provisions of state law, will: (a) Prevent the distribution of marijuana to persons under 21 years of age; (b) Prevent revenue from the sale of marijuana from going to criminal enterprises, gangs and cartels; (c) Prevent the diversion of marijuana from this state to other states; (d) Prevent marijuana activity that is legal under state law from being used as a cover or pretext for the trafficking of other illegal drugs or other illegal activity; (e) Prevent violence and the use of firearms in association with the cultivation and distribution of marijuana; (f) Prevent drugged driving and the exacerbation of other adverse public health consequences associated with the use of marijuana; (g) Prevent the growing of marijuana on public lands and the attendant public safety and environmental dangers posed by marijuana production on public lands; and (h) Prevent the possession and use of marijuana on federal property. [Formerly 475B.005] 
+(b) To protect the safety, welfare, health and peace of the people of this state by prioritizing this state’s limited law enforcement resources in the most effective, consistent and rational way;
+
+(c) To permit persons licensed, controlled and regulated by this state to legally manufacture and sell marijuana to persons 21 years of age and older, subject to the provisions of ORS 475C.005 to 475C.525; and
+
+(d) To establish a comprehensive regulatory framework concerning marijuana under existing state law.
+
+(2) The People of the State of Oregon intend that the provisions of ORS 475C.005 to 475C.525, together with other provisions of state law, will:
+
+(a) Prevent the distribution of marijuana to persons under 21 years of age;
+
+(b) Prevent revenue from the sale of marijuana from going to criminal enterprises, gangs and cartels;
+
+(c) Prevent the diversion of marijuana from this state to other states;
+
+(d) Prevent marijuana activity that is legal under state law from being used as a cover or pretext for the trafficking of other illegal drugs or other illegal activity;
+
+(e) Prevent violence and the use of firearms in association with the cultivation and distribution of marijuana;
+
+(f) Prevent drugged driving and the exacerbation of other adverse public health consequences associated with the use of marijuana;
+
+(g) Prevent the growing of marijuana on public lands and the attendant public safety and environmental dangers posed by marijuana production on public lands; and
+
+(h) Prevent the possession and use of marijuana on federal property. [Formerly 475B.005]
 
 ## Provenance & change history
 

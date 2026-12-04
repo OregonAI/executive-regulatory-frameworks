@@ -23,7 +23,7 @@ enacted: 1971
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 35.355 — Appeal. Chapter 35 (Eminent Domain; Public Acquisition of Propert
 
 ## Full text
 
-35.355 Appeal. Either party to the action may appeal from the judgment in like manner and with like effect as in ordinary cases, but the appeal shall not stay the proceedings so as to prevent the condemner from taking possession of the property and using it for the purposes for which it is being appropriated. In the event the defendant prevails on an appeal, the costs and disbursements of the defendant, including a reasonable attorney fee to be fixed by the court, shall be taxed by the clerk and recovered from the condemner. [1971 c.741 §19] 
+35.355 Appeal. Either party to the action may appeal from the judgment in like manner and with like effect as in ordinary cases, but the appeal shall not stay the proceedings so as to prevent the condemner from taking possession of the property and using it for the purposes for which it is being appropriated. In the event the defendant prevails on an appeal, the costs and disbursements of the defendant, including a reasonable attorney fee to be fixed by the court, shall be taxed by the clerk and recovered from the condemner. [1971 c.741 §19]
 
 ## Provenance & change history
 

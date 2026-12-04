@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 91.050 — Tenancy at will. Chapter 91 (Tenancy), 2025 Edition.
 
 ## Full text
 
-91.050 Tenancy at will. One who enters into the possession of real estate with the consent of the owners, under circumstances not showing an intention to create a freehold interest, is considered a tenant at will. When the rent reserved in the lease at will is payable at periods of less than three months, a notice to terminate the tenancy is sufficient if it is equal to the interval between the times of payment of rent. The notice to terminate a tenancy at will is sufficient if given for the prescribed period prior to the expiration of the period for which, by the terms of the lease and holding, rents are to be paid. 
+91.050 Tenancy at will. One who enters into the possession of real estate with the consent of the owners, under circumstances not showing an intention to create a freehold interest, is considered a tenant at will. When the rent reserved in the lease at will is payable at periods of less than three months, a notice to terminate the tenancy is sufficient if it is equal to the interval between the times of payment of rent. The notice to terminate a tenancy at will is sufficient if given for the prescribed period prior to the expiration of the period for which, by the terms of the lease and holding, rents are to be paid.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 18.985 — Sheriff’s deed. Chapter 18 (Judgments), 2025 Edition.
 
 ## Full text
 
-18.985 Sheriff’s deed.
+18.985 Sheriff’s deed. (1) Unless the property is redeemed by the judgment debtor, upon request of the certificate holder and payment of the fee required by ORS 21.300 (1)(c), the sheriff shall execute and deliver a deed for real property sold at an execution sale. The deed shall convey the property to the certificate holder. The deed shall be delivered to the certificate holder as soon as possible.
 
-(1) Unless the property is redeemed by the judgment debtor, upon request of the certificate holder and payment of the fee required by ORS 21.300 (1)(c), the sheriff shall execute and deliver a deed for real property sold at an execution sale. The deed shall convey the property to the certificate holder. The deed shall be delivered to the certificate holder as soon as possible.
-
-(2) Notwithstanding subsection
-
-(1) of this section, the court may direct the sheriff to execute a deed to a certificate holder before the expiration of the time allowed for redemption if the certificate holder establishes that the certificate holder has acquired the rights of all persons entitled to redeem. [2005 c.542 §48]
+(2) Notwithstanding subsection (1) of this section, the court may direct the sheriff to execute a deed to a certificate holder before the expiration of the time allowed for redemption if the certificate holder establishes that the certificate holder has acquired the rights of all persons entitled to redeem. [2005 c.542 §48]
 
 ## Provenance & change history
 

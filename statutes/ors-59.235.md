@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 59.235 — General supervision over persons dealing in securities. Chapter 5
 
 ## Full text
 
-59.235 General supervision over persons dealing in securities. Subject to section 18 of the Securities Act of 1933, as amended, section 15 of the Securities Exchange Act of 1934, as amended, and sections 203A and 222 of the Investment Advisers Act of 1940, as amended, the Director of the Department of Consumer and Business Services shall have general supervision and control over all issuers, registrants of securities, broker-dealers, federal covered investment advisers, state investment advisers, investment adviser representatives and salespersons residing or doing business in this state and engaged in any activity with respect to securities or any aspect of the securities business. All such persons and their records and everything connected with their activities shall be subject to examination by the director at any time. The provisions of this section and of any section of the Oregon Securities Law relating to examinations shall extend to any person who should have been licensed as a broker-dealer, state investment adviser, investment adviser representative or salesperson, any person exempted by rule from those definitions or any person whose license has expired or has been withdrawn, canceled, suspended or revoked. The director may collect from each such person the actual expenses incurred in that examination. [1967 c.537 §21; 1985 c.349 §24; 1987 c.603 §17; 1989 c.197 §15; 1993 c.508 §37; 1997 c.772 §22] 
+59.235 General supervision over persons dealing in securities. Subject to section 18 of the Securities Act of 1933, as amended, section 15 of the Securities Exchange Act of 1934, as amended, and sections 203A and 222 of the Investment Advisers Act of 1940, as amended, the Director of the Department of Consumer and Business Services shall have general supervision and control over all issuers, registrants of securities, broker-dealers, federal covered investment advisers, state investment advisers, investment adviser representatives and salespersons residing or doing business in this state and engaged in any activity with respect to securities or any aspect of the securities business. All such persons and their records and everything connected with their activities shall be subject to examination by the director at any time. The provisions of this section and of any section of the Oregon Securities Law relating to examinations shall extend to any person who should have been licensed as a broker-dealer, state investment adviser, investment adviser representative or salesperson, any person exempted by rule from those definitions or any person whose license has expired or has been withdrawn, canceled, suspended or revoked. The director may collect from each such person the actual expenses incurred in that examination. [1967 c.537 §21; 1985 c.349 §24; 1987 c.603 §17; 1989 c.197 §15; 1993 c.508 §37; 1997 c.772 §22]
 
 ## Provenance & change history
 

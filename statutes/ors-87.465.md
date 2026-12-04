@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 87.465 — Effect of failure to file notice of claim of lien; effect of fail
 
 ## Full text
 
-87.465 Effect of failure to file notice of claim of lien; effect of failure to foreclose. If the notice of claim of lien is not filed within the time required by ORS 87.450, 87.455 or 87.460 or if the lien is not foreclosed within the time required by ORS 87.455 or 87.460, the lien created by ORS 87.445 shall cease to exist. [1975 c.648 §63 (enacted in lieu of 87.495)] 
+87.465 Effect of failure to file notice of claim of lien; effect of failure to foreclose. If the notice of claim of lien is not filed within the time required by ORS 87.450, 87.455 or 87.460 or if the lien is not foreclosed within the time required by ORS 87.455 or 87.460, the lien created by ORS 87.445 shall cease to exist. [1975 c.648 §63 (enacted in lieu of 87.495)]
 
 ## Provenance & change history
 

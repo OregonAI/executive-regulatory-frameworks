@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,7 @@ ORS 419C.530 — Continuing jurisdiction of Psychiatric Security Review Board af
 
 ## Full text
 
-419C.530 Continuing jurisdiction of Psychiatric Security Review Board after placement. The Psychiatric Security Review Board exercises continuing jurisdiction over a young person committed to, or retained in, a hospital or facility designated by the Department of Human Services or the Oregon Health Authority under ORS 419C.529. If the board determines after review that the placement of a young person in the particular hospital or facility is so inappropriate as to create a substantial danger to others, the board may direct the department or the authority to place the young person in a specific type of facility or direct specific care or supervision, but the actual placement of the young person is the responsibility of the department or the authority. [2007 c.889 §2; 2009 c.595 §370; 2025 c.56 §3] 
+419C.530 Continuing jurisdiction of Psychiatric Security Review Board after placement. The Psychiatric Security Review Board exercises continuing jurisdiction over a young person committed to, or retained in, a hospital or facility designated by the Department of Human Services or the Oregon Health Authority under ORS 419C.529. If the board determines after review that the placement of a young person in the particular hospital or facility is so inappropriate as to create a substantial danger to others, the board may direct the department or the authority to place the young person in a specific type of facility or direct specific care or supervision, but the actual placement of the young person is the responsibility of the department or the authority. [2007 c.889 §2; 2009 c.595 §370; 2025 c.56 §3]
 
 ## Provenance & change history
 

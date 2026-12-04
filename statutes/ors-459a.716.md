@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 459A.716 — Return with intent to defraud. Chapter 459A (Chapter 459A), 202
 
 ## Full text
 
-459A.716 Return with intent to defraud. A person may not, with the intent to defraud, return for the refund value specified in ORS 459A.705 during one day 50 or more individual beverage containers that the person knows were not sold in this state. [2019 c.297 §2] 
+459A.716 Return with intent to defraud. A person may not, with the intent to defraud, return for the refund value specified in ORS 459A.705 during one day 50 or more individual beverage containers that the person knows were not sold in this state. [2019 c.297 §2]
 
 ## Provenance & change history
 

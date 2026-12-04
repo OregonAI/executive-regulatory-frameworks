@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 285B.356 — Refunding bonds. Chapter 285B (Chapter 285B), 2025 Edition.
 
 ## Full text
 
-285B.356 Refunding bonds. The State Treasurer shall have the power, whenever the treasurer deems refunding expedient, to refund any bonds by the issuance of new bonds, whether the bonds to be refunded have or have not matured. The refunding bonds may be exchanged for bonds to be refunded and the proceeds applied to the purchase, redemption or payment of such bonds. [Formerly 285.370] 
+285B.356 Refunding bonds. The State Treasurer shall have the power, whenever the treasurer deems refunding expedient, to refund any bonds by the issuance of new bonds, whether the bonds to be refunded have or have not matured. The refunding bonds may be exchanged for bonds to be refunded and the proceeds applied to the purchase, redemption or payment of such bonds. [Formerly 285.370]
 
 ## Provenance & change history
 

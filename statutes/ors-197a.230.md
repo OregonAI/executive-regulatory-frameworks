@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,7 +53,11 @@ ORS 197A.230 — Definitions for ORS 197A.230 to 197A.250. Chapter 197A (Chapter
 
 (1) “Rural reserve” means land reserved to provide long-term protection for agriculture, forestry or important natural landscape features that limit urban development or help define appropriate natural boundaries of urbanization, including plant, fish and wildlife habitat, steep slopes and floodplains.
 
-(2) “Urban reserve” means lands outside an urban growth boundary that will provide for: (a) Future expansion over a long-term period; and (b) The cost-effective provision of public facilities and services within the area when the lands are included within the urban growth boundary. [Formerly 195.137] 
+(2) “Urban reserve” means lands outside an urban growth boundary that will provide for:
+
+(a) Future expansion over a long-term period; and
+
+(b) The cost-effective provision of public facilities and services within the area when the lands are included within the urban growth boundary. [Formerly 195.137]
 
 ## Provenance & change history
 

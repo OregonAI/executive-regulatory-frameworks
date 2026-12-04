@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -63,7 +63,7 @@ ORS 86.205 — Definitions for ORS 86.205 to 86.275. Chapter 86 (Mortgages; Trus
 
 (6) “Person” means an individual, a corporation, an association or a partnership and includes, but is not limited to, a financial institution as defined in ORS 706.008, an investment company, an insurance company, a pension fund, or a mortgage company.
 
-(7) “Real estate loan agreement” or “real estate loan” means any agreement that provides for a loan on residential property, including multifamily property, that the borrower occupies and that is secured in whole or in part by real property, or any interest in real property, that is located in this state, and includes, but is not limited to, a mortgage, a trust deed or a conditional land sale contract. [1975 c.337 §1; 1997 c.631 §385; 2009 c.294 §11; 2013 c.200 §1] 
+(7) “Real estate loan agreement” or “real estate loan” means any agreement that provides for a loan on residential property, including multifamily property, that the borrower occupies and that is secured in whole or in part by real property, or any interest in real property, that is located in this state, and includes, but is not limited to, a mortgage, a trust deed or a conditional land sale contract. [1975 c.337 §1; 1997 c.631 §385; 2009 c.294 §11; 2013 c.200 §1]
 
 ## Provenance & change history
 

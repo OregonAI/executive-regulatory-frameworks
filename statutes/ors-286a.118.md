@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 286A.118 — Termination payment of pass-through revenue bond borrower. Chap
 
 ## Full text
 
-286A.118 Termination payment of pass-through revenue bond borrower. With the approval of the State Treasurer, a related agency may lend moneys derived from an issuance and sale of bonds to a pass-through revenue bond borrower of proceeds from outstanding, previously issued pass-through revenue bonds for the purpose of paying a termination payment due under an agreement for exchange of interest rates entered into by the pass-through revenue bond borrower in relation to the outstanding, previously issued pass-through revenue bonds. [2009 c.538 §4; 2023 c.174 §3] 
+286A.118 Termination payment of pass-through revenue bond borrower. With the approval of the State Treasurer, a related agency may lend moneys derived from an issuance and sale of bonds to a pass-through revenue bond borrower of proceeds from outstanding, previously issued pass-through revenue bonds for the purpose of paying a termination payment due under an agreement for exchange of interest rates entered into by the pass-through revenue bond borrower in relation to the outstanding, previously issued pass-through revenue bonds. [2009 c.538 §4; 2023 c.174 §3]
 
 ## Provenance & change history
 

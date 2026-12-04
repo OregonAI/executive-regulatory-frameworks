@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 308A.059 — Farm use definition; rules. Chapter 308A (Chapter 308A), 2025 E
 
 ## Full text
 
-308A.059 Farm use definition; rules.
+308A.059 Farm use definition; rules. (1) The Department of Revenue shall provide by rule for a more detailed definition of farm use, consistent with the general definition in ORS 308A.056, to be used by county assessors in determining qualification for special assessment under ORS 308A.068. The rules shall not be designed to exclude from the special assessment those lands that are in farm use as defined in ORS 308A.056 for which tax relief is intended.
 
-(1) The Department of Revenue shall provide by rule for a more detailed definition of farm use, consistent with the general definition in ORS 308A.056, to be used by county assessors in determining qualification for special assessment under ORS 308A.068. The rules shall not be designed to exclude from the special assessment those lands that are in farm use as defined in ORS 308A.056 for which tax relief is intended.
-
-(2) In determining qualification for special assessment under ORS 308A.068, the county assessor shall consider the use of the land by the owner, renter or operator thereof together with any other lands that are a part of one farming unit being operated by the owner, renter or operator. [Formerly 308.380] 
+(2) In determining qualification for special assessment under ORS 308A.068, the county assessor shall consider the use of the land by the owner, renter or operator thereof together with any other lands that are a part of one farming unit being operated by the owner, renter or operator. [Formerly 308.380]
 
 ## Provenance & change history
 

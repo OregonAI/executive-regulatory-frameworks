@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 131A.400 — Prosecuting attorneys and forfeiture counsel. Chapter 131A (Civ
 
 ## Full text
 
-131A.400 Prosecuting attorneys and forfeiture counsel.
+131A.400 Prosecuting attorneys and forfeiture counsel. (1) Notwithstanding ORS 8.720 or any other provision of law, but subject to the provisions of ORS 180.060, a district attorney may act as forfeiture counsel in any forfeiture proceeding.
 
-(1) Notwithstanding ORS 8.720 or any other provision of law, but subject to the provisions of ORS 180.060, a district attorney may act as forfeiture counsel in any forfeiture proceeding.
-
-(2) In any forfeiture proceeding for which related criminal proceedings have been brought or could be brought, a prosecuting attorney or forfeiture counsel may participate in settlement negotiations initiated by the defendant or claimant or by the attorney representing the defendant or claimant. [2009 c.78 §46] 
+(2) In any forfeiture proceeding for which related criminal proceedings have been brought or could be brought, a prosecuting attorney or forfeiture counsel may participate in settlement negotiations initiated by the defendant or claimant or by the attorney representing the defendant or claimant. [2009 c.78 §46]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 98.861 — Licenses for towing; fees. Chapter 98 (Lost, Unclaimed or Abandon
 
 ## Full text
 
-98.861 Licenses for towing; fees.
+98.861 Licenses for towing; fees. (1) Subject to subsection (5) of this section:
 
-(1) Subject to subsection
+(a) A tower may not tow vehicles parked within the boundaries of a city without a license issued by the city, if the city has established the maximum rates that a tower may charge under ORS 98.859.
 
-(5) of this section: (a) A tower may not tow vehicles parked within the boundaries of a city without a license issued by the city, if the city has established the maximum rates that a tower may charge under ORS 98.859. (b) A tower may not tow vehicles parked within the boundaries of a county without a license issued by the county, if the county has established the maximum rates that a tower may charge under ORS 98.859. The tower is not required to obtain a license from a county when the tower tows a vehicle that is parked within the boundaries of a city located within the county and the tower is licensed by that city.
+(b) A tower may not tow vehicles parked within the boundaries of a county without a license issued by the county, if the county has established the maximum rates that a tower may charge under ORS 98.859. The tower is not required to obtain a license from a county when the tower tows a vehicle that is parked within the boundaries of a city located within the county and the tower is licensed by that city.
 
 (2) Application for a license under this section must be made in writing in the form prescribed by the city or county, and must contain the name and address of the applicant and any other information that the city or county may require.
 
@@ -62,7 +62,7 @@ ORS 98.861 — Licenses for towing; fees. Chapter 98 (Lost, Unclaimed or Abandon
 
 (5) The requirement to get a license under this section applies only to towers that tow a motor vehicle without the prior consent or authorization of the owner or operator of the motor vehicle.
 
-(6) A city or county may suspend or revoke a license issued under this section for violation of ORS 98.853, 98.854, 98.856 or 98.859. [2013 c.691 §4; 2017 c.480 §12] 
+(6) A city or county may suspend or revoke a license issued under this section for violation of ORS 98.853, 98.854, 98.856 or 98.859. [2013 c.691 §4; 2017 c.480 §12]
 
 ## Provenance & change history
 

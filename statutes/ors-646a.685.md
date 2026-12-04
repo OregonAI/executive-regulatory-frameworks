@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,43 @@ ORS 646A.685 — Plan and methodology to establish upper payment limits for drug
 
 ## Full text
 
-646A.685 Plan and methodology to establish upper payment limits for drugs sold in this state; report.
+646A.685 Plan and methodology to establish upper payment limits for drugs sold in this state; report. (1) The Prescription Drug Affordability Board established in ORS 646A.693 shall develop a plan for establishing upper payment limits on drugs sold in this state that are subject to affordability reviews under ORS 646A.694. The plan shall include:
 
-(1) The Prescription Drug Affordability Board established in ORS 646A.693 shall develop a plan for establishing upper payment limits on drugs sold in this state that are subject to affordability reviews under ORS 646A.694. The plan shall include: (a) A methodology for establishing upper payment limits; (b) An analysis of the resources needed by the board to implement the plan; (c) An analysis of how upper payment limits would be enforced; and (d) An analysis of how upper payment limits could be implemented with respect to: (A) Plans administered by the Public Employees’ Benefit Board; (B) Plans administered by the Oregon Educators Benefit Board; (C) Other state-administered health benefits; (D) Health benefit plans, as defined in ORS 743B.005; and (E) Other forms of insurance that provide pharmaceutical benefits, to the extent permitted by federal law.
+(a) A methodology for establishing upper payment limits;
 
-(2) No later than September 15, 2024, the Prescription Drug Affordability Board shall report to the interim committees of the Legislative Assembly related to health, in the manner provided in ORS 192.245, the following information: (a) A detailed explanation of the plan developed under subsection
+(b) An analysis of the resources needed by the board to implement the plan;
 
-(1) of this section. (b) An analysis of potential savings from or costs of implementing the plan with respect to: (A) The state; (B) Insurers; (C) Hospitals; (D) Pharmacies; and (E) Consumers. [2023 c.466 §3] Note: 646A.685 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 646A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(c) An analysis of how upper payment limits would be enforced; and
+
+(d) An analysis of how upper payment limits could be implemented with respect to:
+
+(A) Plans administered by the Public Employees’ Benefit Board;
+
+(B) Plans administered by the Oregon Educators Benefit Board;
+
+(C) Other state-administered health benefits;
+
+(D) Health benefit plans, as defined in ORS 743B.005; and
+
+(E) Other forms of insurance that provide pharmaceutical benefits, to the extent permitted by federal law.
+
+(2) No later than September 15, 2024, the Prescription Drug Affordability Board shall report to the interim committees of the Legislative Assembly related to health, in the manner provided in ORS 192.245, the following information:
+
+(a) A detailed explanation of the plan developed under subsection (1) of this section.
+
+(b) An analysis of potential savings from or costs of implementing the plan with respect to:
+
+(A) The state;
+
+(B) Insurers;
+
+(C) Hospitals;
+
+(D) Pharmacies; and
+
+(E) Consumers. [2023 c.466 §3]
+
+Note: 646A.685 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 646A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

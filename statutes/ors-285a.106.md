@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 285A.106 — Prohibited acts. Chapter 285A (Chapter 285A), 2025 Edition.
 
 ## Full text
 
-285A.106 Prohibited acts. The Oregon Infrastructure Finance Authority may not direct, supervise or control the policy, programs, personnel or administration of any program or entity unless specifically authorized by statute. [2009 c.830 §6] 
+285A.106 Prohibited acts. The Oregon Infrastructure Finance Authority may not direct, supervise or control the policy, programs, personnel or administration of any program or entity unless specifically authorized by statute. [2009 c.830 §6]
 
 ## Provenance & change history
 

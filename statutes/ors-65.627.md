@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 65.627 — Transfer or conveyance of assets as part of dissolution; notice t
 
 ## Full text
 
-65.627 Transfer or conveyance of assets as part of dissolution; notice to Attorney General.
-
-(1) A public benefit corporation or religious corporation may not transfer or convey assets as part of a dissolution until 30 days after the public benefit corporation or religious corporation has notified the Attorney General in accordance with subsection
-
-(2) of this section or until the Attorney General in writing has consented to the transfer or conveyance or indicated that the Attorney General will not take action with respect to the transfer or conveyance, whichever is earlier.
+65.627 Transfer or conveyance of assets as part of dissolution; notice to Attorney General. (1) A public benefit corporation or religious corporation may not transfer or convey assets as part of a dissolution until 30 days after the public benefit corporation or religious corporation has notified the Attorney General in accordance with subsection (2) of this section or until the Attorney General in writing has consented to the transfer or conveyance or indicated that the Attorney General will not take action with respect to the transfer or conveyance, whichever is earlier.
 
 (2) A public benefit corporation or religious corporation shall give the Attorney General written notice that the public benefit corporation or religious corporation intends to dissolve at or before the time the public benefit corporation or religious corporation delivers articles of dissolution to the Secretary of State. The notice must include a copy or summary of the plan of dissolution.
 
-(3) After all or substantially all of the assets of a public benefit corporation have been transferred or conveyed following approval of dissolution, the board of directors shall deliver to the Attorney General a list showing the persons to whom the assets were transferred or conveyed. The list must indicate the addresses of each person who received assets and indicate what assets each received. [1989 c.1010 §132; 2019 c.174 §90] 
+(3) After all or substantially all of the assets of a public benefit corporation have been transferred or conveyed following approval of dissolution, the board of directors shall deliver to the Attorney General a list showing the persons to whom the assets were transferred or conveyed. The list must indicate the addresses of each person who received assets and indicate what assets each received. [1989 c.1010 §132; 2019 c.174 §90]
 
 ## Provenance & change history
 

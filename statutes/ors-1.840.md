@@ -23,7 +23,7 @@ enacted: 1955
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 1.840 — Annual report. Chapter 1 (Courts and Judicial Officers Generally),
 
 ## Full text
 
-1.840 Annual report. The conference shall report annually to the Governor with respect to such matters, including recommendations for legislation, as it may wish to bring to the attention of the Governor or of the legislature. [1955 c.470 §4; 1959 c.552 §13; 1965 c.494 §16] 
+1.840 Annual report. The conference shall report annually to the Governor with respect to such matters, including recommendations for legislation, as it may wish to bring to the attention of the Governor or of the legislature. [1955 c.470 §4; 1959 c.552 §13; 1965 c.494 §16]
 
 ## Provenance & change history
 

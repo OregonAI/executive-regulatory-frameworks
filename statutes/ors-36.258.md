@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,9 @@ ORS 36.258 — Duties of mediator. Chapter 36 (Mediation and Arbitration), 2025 
 
 (3) Seek assistance as necessary from any public or private agency to effect the goals of ORS 36.252 to 36.268.
 
-(4) Permit any person who is a party to the mediation to be represented in all mediation proceedings by any person selected by the party. [1989 c.967 §6; 2001 c.104 §10; 2015 c.202 §5] Note: See note under 36.252. 
+(4) Permit any person who is a party to the mediation to be represented in all mediation proceedings by any person selected by the party. [1989 c.967 §6; 2001 c.104 §10; 2015 c.202 §5]
+
+Note: See note under 36.252.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 646A.442 — Vehicle protection product warranty administrator. Chapter 646A
 
 ## Full text
 
-646A.442 Vehicle protection product warranty administrator. A warrantor may designate a person as an administrator for the warrantor’s vehicle protection product warranties under ORS 646A.430 to 646A.450. [2007 c.685 §7] 
+646A.442 Vehicle protection product warranty administrator. A warrantor may designate a person as an administrator for the warrantor’s vehicle protection product warranties under ORS 646A.430 to 646A.450. [2007 c.685 §7]
 
 ## Provenance & change history
 

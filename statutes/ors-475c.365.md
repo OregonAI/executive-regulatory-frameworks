@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,23 @@ ORS 475C.365 — Causing another person to ingest marijuana. Chapter 475C (Chapt
 
 ## Full text
 
-475C.365 Causing another person to ingest marijuana.
+475C.365 Causing another person to ingest marijuana. (1) As used in this section:
 
-(1) As used in this section: (a) “Crime of violence” has the meaning given that term in ORS 475.908. (b)(A) “Ingest” means to consume or otherwise deliver a cannabinoid into the body of a person. (B) “Ingest” does not include the inhalation of smoke, aerosols or vapors created by smoking, aerosolizing or vaporizing a marijuana item. (2)(a) A person commits the offense of causing another person to ingest marijuana if the person knowingly or intentionally causes the other person to ingest a marijuana item without the consent of the other person. (b) Causing another person to ingest marijuana is a Class B felony. (c) A violation of this subsection shall be classified as a person felony and crime category 8 of the sentencing guidelines grid of the Oregon Criminal Justice Commission. (3)(a) Notwithstanding subsection
+(a) “Crime of violence” has the meaning given that term in ORS 475.908.
 
-(2) of this section, causing another person to ingest marijuana is a Class A felony if the person, with the intent of committing or facilitating a crime of violence against the other person, knowingly or intentionally causes the other person to ingest a marijuana item without the consent of the other person. (b) A violation of this subsection shall be classified as a person felony and crime category 9 of the sentencing guidelines grid of the Oregon Criminal Justice Commission. [Formerly 475B.367] 
+(b)(A) “Ingest” means to consume or otherwise deliver a cannabinoid into the body of a person.
+
+(B) “Ingest” does not include the inhalation of smoke, aerosols or vapors created by smoking, aerosolizing or vaporizing a marijuana item.
+
+(2)(a) A person commits the offense of causing another person to ingest marijuana if the person knowingly or intentionally causes the other person to ingest a marijuana item without the consent of the other person.
+
+(b) Causing another person to ingest marijuana is a Class B felony.
+
+(c) A violation of this subsection shall be classified as a person felony and crime category 8 of the sentencing guidelines grid of the Oregon Criminal Justice Commission.
+
+(3)(a) Notwithstanding subsection (2) of this section, causing another person to ingest marijuana is a Class A felony if the person, with the intent of committing or facilitating a crime of violence against the other person, knowingly or intentionally causes the other person to ingest a marijuana item without the consent of the other person.
+
+(b) A violation of this subsection shall be classified as a person felony and crime category 9 of the sentencing guidelines grid of the Oregon Criminal Justice Commission. [Formerly 475B.367]
 
 ## Provenance & change history
 

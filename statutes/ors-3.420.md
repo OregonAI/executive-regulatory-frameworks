@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 3.420 — Abolishment of family court department. Chapter 3 (Circuit Courts 
 
 ## Full text
 
-3.420 Abolishment of family court department. At any time after the establishment of a family court department under ORS 3.405, the family court department shall be abolished if the presiding judge of the judicial district makes written application to the Chief Justice of the Supreme Court requesting that the family court department for that judicial district be abolished. [1993 c.165 §6; 1995 c.658 §126] 
+3.420 Abolishment of family court department. At any time after the establishment of a family court department under ORS 3.405, the family court department shall be abolished if the presiding judge of the judicial district makes written application to the Chief Justice of the Supreme Court requesting that the family court department for that judicial district be abolished. [1993 c.165 §6; 1995 c.658 §126]
 
 ## Provenance & change history
 

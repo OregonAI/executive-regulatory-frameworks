@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -62,7 +62,7 @@ ORS 9.527 — Grounds for disbarment, suspension or reprimand. Chapter 9 (Oregon
 
 (6) The licensee is guilty of gross or repeated negligence or incompetence in the practice of law; or
 
-(7) The licensee has violated any of the provisions of the rules of professional conduct adopted pursuant to ORS 9.490. [Formerly 9.480; 1989 c.1052 §11; 2025 c.32 §29] 
+(7) The licensee has violated any of the provisions of the rules of professional conduct adopted pursuant to ORS 9.490. [Formerly 9.480; 1989 c.1052 §11; 2025 c.32 §29]
 
 ## Provenance & change history
 

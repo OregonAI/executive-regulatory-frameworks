@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 419B.911 — Failure to obey subpoena. Chapter 419B (Chapter 419B), 2025 Edi
 
 ## Full text
 
-419B.911 Failure to obey subpoena. Disobedience to a subpoena or a refusal to be sworn or answer as a witness is punishable as contempt by the court before whom the action is pending or by the judge or justice issuing the subpoena. [2001 c.622 §30] 
+419B.911 Failure to obey subpoena. Disobedience to a subpoena or a refusal to be sworn or answer as a witness is punishable as contempt by the court before whom the action is pending or by the judge or justice issuing the subpoena. [2001 c.622 §30]
 
 ## Provenance & change history
 

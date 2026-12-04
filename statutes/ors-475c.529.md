@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 475C.529 — Duty to report to Legislative Assembly. Chapter 475C (Chapter 4
 
 ## Full text
 
-475C.529 Duty to report to Legislative Assembly.
+475C.529 Duty to report to Legislative Assembly. (1) As used in this section, “marijuana” and “marijuana item” have the meanings given those terms in ORS 475C.009.
 
-(1) As used in this section, “marijuana” and “marijuana item” have the meanings given those terms in ORS 475C.009.
+(2) On or before February 1 of each odd-numbered year, the Oregon Liquor and Cannabis Commission shall report to the Legislative Assembly in the manner required by ORS 192.245, the approximate amount of marijuana produced by marijuana producers that hold a license issued under ORS 475C.065 and the approximate amount of marijuana items sold by marijuana retailers that hold a license issued under ORS 475C.097, and whether the supply of marijuana in this state is commensurate with the demand for marijuana items in this state. [Formerly 475B.548]
 
-(2) On or before February 1 of each odd-numbered year, the Oregon Liquor and Cannabis Commission shall report to the Legislative Assembly in the manner required by ORS 192.245, the approximate amount of marijuana produced by marijuana producers that hold a license issued under ORS 475C.065 and the approximate amount of marijuana items sold by marijuana retailers that hold a license issued under ORS 475C.097, and whether the supply of marijuana in this state is commensurate with the demand for marijuana items in this state. [Formerly 475B.548] (Illegal Marijuana Market Enforcement Grant Program) 
+(Illegal Marijuana Market Enforcement Grant Program)
 
 ## Provenance & change history
 

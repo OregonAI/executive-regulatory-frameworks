@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 42.290 — Construction of notices. Chapter 42 (Execution, Formalities and I
 
 ## Full text
 
-42.290 Construction of notices. A written notice is to be construed according to the ordinary acceptation of its terms. Thus, a notice to the drawers or indorsers of a bill of exchange or promissory note, that it has been protested for want of acceptance or payment, shall be held to import that it has been duly presented for acceptance or payment and refused, and that the holder looks for payment to the person to whom the notice is given. 
+42.290 Construction of notices. A written notice is to be construed according to the ordinary acceptation of its terms. Thus, a notice to the drawers or indorsers of a bill of exchange or promissory note, that it has been protested for want of acceptance or payment, shall be held to import that it has been duly presented for acceptance or payment and refused, and that the holder looks for payment to the person to whom the notice is given.
 
 ## Provenance & change history
 

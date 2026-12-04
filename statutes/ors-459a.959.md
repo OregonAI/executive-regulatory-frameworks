@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 459A.959 — Contamination. Chapter 459A (Chapter 459A), 2025 Edition.
 
 ## Full text
 
-459A.959 Contamination.
+459A.959 Contamination. (1) The Department of Environmental Quality shall establish forms and procedures for commingled recycling processing and recycling reload facilities to evaluate and describe levels of inbound contamination.
 
-(1) The Department of Environmental Quality shall establish forms and procedures for commingled recycling processing and recycling reload facilities to evaluate and describe levels of inbound contamination.
-
-(2) Information described in subsection
-
-(1) of this section shall be provided to the department and local governments or local governments’ service providers responsible for collecting the materials evaluated. [2021 c.681 §39] 
+(2) Information described in subsection (1) of this section shall be provided to the department and local governments or local governments’ service providers responsible for collecting the materials evaluated. [2021 c.681 §39]
 
 ## Provenance & change history
 

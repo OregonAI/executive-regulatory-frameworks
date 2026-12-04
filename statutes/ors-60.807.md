@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 60.807 — Voting rights of control shares. Chapter 60 (Private Corporations
 
 ## Full text
 
-60.807 Voting rights of control shares.
+60.807 Voting rights of control shares. (1) Control shares acquired in a control share acquisition have no voting rights other than those provided for in subsection (2)(a) of this section, unless the restoration of the voting rights associated with the shares before the control share acquisition is approved by the shareholders of the issuing public corporation.
 
-(1) Control shares acquired in a control share acquisition have no voting rights other than those provided for in subsection (2)(a) of this section, unless the restoration of the voting rights associated with the shares before the control share acquisition is approved by the shareholders of the issuing public corporation.
+(2) To be approved under this section, the restoration of voting rights for control shares must be approved by:
 
-(2) To be approved under this section, the restoration of voting rights for control shares must be approved by: (a) The holders of the voting shares, including all interested shares, by a majority of all the votes entitled to be cast by holders of voting shares; and (b) The holders of the voting shares, excluding all interested shares, by a majority of all the votes, other than votes of interested shares, entitled to be cast by holders of voting shares. [1989 c.4 §3] Note: See note under 60.801. 
+(a) The holders of the voting shares, including all interested shares, by a majority of all the votes entitled to be cast by holders of voting shares; and
+
+(b) The holders of the voting shares, excluding all interested shares, by a majority of all the votes, other than votes of interested shares, entitled to be cast by holders of voting shares. [1989 c.4 §3]
+
+Note: See note under 60.801.
 
 ## Provenance & change history
 

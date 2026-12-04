@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,29 @@ ORS 287A.050 — Authority of city to issue general obligation bonds. Chapter 28
 
 ## Full text
 
-287A.050 Authority of city to issue general obligation bonds.
+287A.050 Authority of city to issue general obligation bonds. (1) Upon approval of the electors of a city, the city may issue general obligation bonds to finance:
 
-(1) Upon approval of the electors of a city, the city may issue general obligation bonds to finance: (a) Capital construction or capital improvements permitted by Article XI, sections 11 and 11b, of the Oregon Constitution. (b) Capital costs permitted by Article XI, section 11L, of the Oregon Constitution.
+(a) Capital construction or capital improvements permitted by Article XI, sections 11 and 11b, of the Oregon Constitution.
+
+(b) Capital costs permitted by Article XI, section 11L, of the Oregon Constitution.
 
 (2) Unless the city charter provides a lesser limitation, a city may not issue or have outstanding at the time of issuance general obligation bonds in a principal amount that exceeds three percent of the real market value of the taxable property within its boundaries, calculated as provided in ORS 308.207.
 
-(3) The limitation described in subsection
+(3) The limitation described in subsection (2) of this section does not apply to general obligation bonds issued:
 
-(2) of this section does not apply to general obligation bonds issued: (a) To finance the costs of local improvements assessed and paid for in installments under statutory or charter authority. (b) To finance capital construction or capital improvements permitted by Article XI, sections 11 and 11b, of the Oregon Constitution, or to finance capital costs permitted by Article XI, section 11L, of the Oregon Constitution, for: (A) Water supply, treatment or distribution; (B) Sanitary or storm sewage collection or treatment; (C) Hospitals or infirmaries; (D) Gas, power or lighting; or (E) Off-street motor vehicle parking facilities. [2007 c.783 §43; 2013 c.491 §3] 
+(a) To finance the costs of local improvements assessed and paid for in installments under statutory or charter authority.
+
+(b) To finance capital construction or capital improvements permitted by Article XI, sections 11 and 11b, of the Oregon Constitution, or to finance capital costs permitted by Article XI, section 11L, of the Oregon Constitution, for:
+
+(A) Water supply, treatment or distribution;
+
+(B) Sanitary or storm sewage collection or treatment;
+
+(C) Hospitals or infirmaries;
+
+(D) Gas, power or lighting; or
+
+(E) Off-street motor vehicle parking facilities. [2007 c.783 §43; 2013 c.491 §3]
 
 ## Provenance & change history
 

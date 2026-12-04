@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 36.490 — Procedures subject to agreement by parties; procedure in absence 
 
 ## Full text
 
-36.490 Procedures subject to agreement by parties; procedure in absence of agreement.
-
-(1) Subject to the provisions of ORS 36.450 to 36.558, the parties are free to agree on the procedure to be followed by the arbitral tribunal in conducting the proceedings.
+36.490 Procedures subject to agreement by parties; procedure in absence of agreement. (1) Subject to the provisions of ORS 36.450 to 36.558, the parties are free to agree on the procedure to be followed by the arbitral tribunal in conducting the proceedings.
 
 (2) If the parties fail to agree, subject to the provisions of ORS 36.450 to 36.558, the arbitral tribunal may conduct the arbitration in such a manner as it considers appropriate.
 
-(3) The power of the arbitral tribunal under subsection
-
-(2) of this section includes the power to determine the admissibility, relevance, materiality and weight of any evidence. [1991 c.405 §22] 
+(3) The power of the arbitral tribunal under subsection (2) of this section includes the power to determine the admissibility, relevance, materiality and weight of any evidence. [1991 c.405 §22]
 
 ## Provenance & change history
 

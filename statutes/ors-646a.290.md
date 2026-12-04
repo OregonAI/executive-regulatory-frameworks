@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 646A.290 — Construction; other remedies. Chapter 646A (Chapter 646A), 2025
 
 ## Full text
 
-646A.290 Construction; other remedies.
+646A.290 Construction; other remedies. (1) The provisions of ORS 646A.280 to 646A.290 shall be liberally construed to effectuate its remedial purposes.
 
-(1) The provisions of ORS 646A.280 to 646A.290 shall be liberally construed to effectuate its remedial purposes.
+(2) The remedy provided by ORS 646A.280 to 646A.290 is in addition to any other remedy, civil or criminal, that may be available under any other provision of law. Claims based on remedies available under other provisions of law may be joined in an action under ORS 646A.280 to 646A.290 or may be asserted in a separate action. [Formerly 646.302]
 
-(2) The remedy provided by ORS 646A.280 to 646A.290 is in addition to any other remedy, civil or criminal, that may be available under any other provision of law. Claims based on remedies available under other provisions of law may be joined in an action under ORS 646A.280 to 646A.290 or may be asserted in a separate action. [Formerly 646.302] (Automatic Renewal and Continuous Service Offers) 
+(Automatic Renewal and Continuous Service Offers)
 
 ## Provenance & change history
 

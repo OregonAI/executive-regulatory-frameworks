@@ -23,7 +23,7 @@ enacted: 1965
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 20.085 — Costs and attorney fees in inverse condemnation proceedings. Chap
 
 ## Full text
 
-20.085 Costs and attorney fees in inverse condemnation proceedings. In a proceeding brought under section 18, Article I or section 4, Article XI of the Oregon Constitution by an owner of property or by a person claiming an interest in property, if the owner or other person prevails, the owner or other person shall be entitled to costs and disbursements and reasonable attorney fees at trial and on appeal. [1965 c.484 §1; 1981 c.897 §2; 1995 c.79 §8] 
+20.085 Costs and attorney fees in inverse condemnation proceedings. In a proceeding brought under section 18, Article I or section 4, Article XI of the Oregon Constitution by an owner of property or by a person claiming an interest in property, if the owner or other person prevails, the owner or other person shall be entitled to costs and disbursements and reasonable attorney fees at trial and on appeal. [1965 c.484 §1; 1981 c.897 §2; 1995 c.79 §8]
 
 ## Provenance & change history
 

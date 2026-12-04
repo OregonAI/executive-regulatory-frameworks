@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,23 +49,21 @@ ORS 59.125 — Effect of notice of offer to repay purchaser; exceptions; registr
 
 ## Full text
 
-59.125 Effect of notice of offer to repay purchaser; exceptions; registration of transaction.
+59.125 Effect of notice of offer to repay purchaser; exceptions; registration of transaction. (1) Except as provided in subsection (3) of this section, no action or suit may be commenced under ORS 59.115 if the purchaser has received before suit a written notice as outlined in subsection (2) of this section.
 
-(1) Except as provided in subsection
+(2) The notice shall contain:
 
-(3) of this section, no action or suit may be commenced under ORS 59.115 if the purchaser has received before suit a written notice as outlined in subsection
+(a) An offer to pay the amount specified in ORS 59.115 (2)(a) upon tender of the security; and
 
-(2) of this section.
+(b) A statement of the effect on the purchaser’s rights of failure to respond as required in subsection (3) of this section.
 
-(2) The notice shall contain: (a) An offer to pay the amount specified in ORS 59.115 (2)(a) upon tender of the security; and (b) A statement of the effect on the purchaser’s rights of failure to respond as required in subsection
+(3) An action or suit under this section may be commenced after receipt of a notice as outlined in subsection (2) of this section:
 
-(3) of this section.
+(a) If the purchaser owned the security when the notice was received, accepted the payment offer within 30 days after its receipt, and has not been paid the full amount offered; or
 
-(3) An action or suit under this section may be commenced after receipt of a notice as outlined in subsection
+(b) If the purchaser did not own the security when the notice was received and, within 30 days after receipt, gave written notice of inability to tender back the security.
 
-(2) of this section: (a) If the purchaser owned the security when the notice was received, accepted the payment offer within 30 days after its receipt, and has not been paid the full amount offered; or (b) If the purchaser did not own the security when the notice was received and, within 30 days after receipt, gave written notice of inability to tender back the security.
-
-(4) An offer to repay the purchaser pursuant to this section involves the offer or sale of a security. The transaction must be registered under ORS 59.055 unless there is an exemption from the registration requirement or a notice is filed under ORS 59.049. [1967 c.537 §13(6); 1985 c.349 §14; 1997 c.772 §10] 
+(4) An offer to repay the purchaser pursuant to this section involves the offer or sale of a security. The transaction must be registered under ORS 59.055 unless there is an exemption from the registration requirement or a notice is filed under ORS 59.049. [1967 c.537 §13(6); 1985 c.349 §14; 1997 c.772 §10]
 
 ## Provenance & change history
 

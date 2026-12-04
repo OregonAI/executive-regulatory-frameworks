@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 8.270 — Collective bargaining rights of court administrators and staff. Ch
 
 ## Full text
 
-8.270 Collective bargaining rights of court administrators and staff. All officers and employees of the courts of this state who are referred to in ORS 8.170 and 8.235 are subject to collective bargaining to the extent provided in ORS 243.650 to 243.809, and ORS 8.170 and 8.235 shall not be construed to reduce or eliminate any collective bargaining rights those officers and employees may have under ORS 243.650 to 243.809. [1983 c.763 §27a] 
+8.270 Collective bargaining rights of court administrators and staff. All officers and employees of the courts of this state who are referred to in ORS 8.170 and 8.235 are subject to collective bargaining to the extent provided in ORS 243.650 to 243.809, and ORS 8.170 and 8.235 shall not be construed to reduce or eliminate any collective bargaining rights those officers and employees may have under ORS 243.650 to 243.809. [1983 c.763 §27a]
 
 ## Provenance & change history
 

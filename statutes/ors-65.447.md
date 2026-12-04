@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -58,9 +58,13 @@ ORS 65.447 — Articles of amendment. Chapter 65 (Nonprofit Corporations), 2025 
 
 (4) If approval of members was not required, a statement to that effect and a statement that the amendment was approved by a sufficient vote of the board of directors or incorporators.
 
-(5) If approval by members entitled to vote on articles of incorporation was required: (a) The designation and number of members of, and number of votes entitled to be cast by, each class entitled to vote separately on the amendment; and (b) The total number of votes cast for and against the amendment by each class entitled to vote separately on the amendment.
+(5) If approval by members entitled to vote on articles of incorporation was required:
 
-(6) If approval of the amendment by some person or persons other than the members entitled to vote on articles of incorporation, the board of directors or the incorporators is required pursuant to ORS 65.467, a statement that the approval was obtained. [1989 c.1010 §111; 2019 c.174 §76] 
+(a) The designation and number of members of, and number of votes entitled to be cast by, each class entitled to vote separately on the amendment; and
+
+(b) The total number of votes cast for and against the amendment by each class entitled to vote separately on the amendment.
+
+(6) If approval of the amendment by some person or persons other than the members entitled to vote on articles of incorporation, the board of directors or the incorporators is required pursuant to ORS 65.467, a statement that the approval was obtained. [1989 c.1010 §111; 2019 c.174 §76]
 
 ## Provenance & change history
 

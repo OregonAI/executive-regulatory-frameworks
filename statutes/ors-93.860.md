@@ -23,7 +23,7 @@ enacted: 1973
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,23 @@ ORS 93.860 — Bargain and sale deed form; effect. Chapter 93 (Conveyancing and 
 
 ## Full text
 
-93.860 Bargain and sale deed form; effect.
+93.860 Bargain and sale deed form; effect. (1) Bargain and sale deeds may be in the following form: ______________________________________________________________________________
 
-(1) Bargain and sale deeds may be in the following form: ______________________________________________________________________________ _____, Grantor, conveys to _____, Grantee, the following described real property: (Describe the property conveyed.) (Following description of property, here insert statement required under ORS 93.040 (1).) The true consideration for this conveyance is $_____. (Here comply with the requirements of ORS 93.030.) Dated this _____ day of _____, 2___. ______________________________________________________________________________
+_____, Grantor, conveys to _____, Grantee, the following described real property: (Describe the property conveyed.)
 
-(2) A deed in the form of subsection
+(Following description of property, here insert statement required under ORS 93.040 (1).)
 
-(1) of this section shall have the following effect: (a) It shall convey the entire interest in the described property at the date of the deed which the deed purports to convey. (b) The grantor, the heirs, successors and assigns of the grantor, shall be forever estopped from asserting that the grantor had, at the date of the deed, an estate or interest in the land less than that estate or interest which the deed purported to convey and the deed shall pass any and all after acquired title.
+The true consideration for this conveyance is $_____. (Here comply with the requirements of ORS 93.030.)
 
-(3) A bargain and sale deed shall not operate to provide any covenants of title in the grantee and the successors of the grantee. [1973 c.194 §3; 1999 c.214 §3] 
+Dated this _____ day of _____, 2___. ______________________________________________________________________________
+
+(2) A deed in the form of subsection (1) of this section shall have the following effect:
+
+(a) It shall convey the entire interest in the described property at the date of the deed which the deed purports to convey.
+
+(b) The grantor, the heirs, successors and assigns of the grantor, shall be forever estopped from asserting that the grantor had, at the date of the deed, an estate or interest in the land less than that estate or interest which the deed purported to convey and the deed shall pass any and all after acquired title.
+
+(3) A bargain and sale deed shall not operate to provide any covenants of title in the grantee and the successors of the grantee. [1973 c.194 §3; 1999 c.214 §3]
 
 ## Provenance & change history
 

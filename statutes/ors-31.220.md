@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,7 @@ ORS 31.220 — Effect of publication of correction or retraction prior to demand
 
 ## Full text
 
-31.220 Effect of publication of correction or retraction prior to demand. A correction or retraction published prior to notice of demand therefor shall have the same effect as a correction or retraction after demand, if the requirements of ORS 31.215 (2),
-
-(3) and
-
-(4) are substantially complied with. [Formerly 30.170] 
+31.220 Effect of publication of correction or retraction prior to demand. A correction or retraction published prior to notice of demand therefor shall have the same effect as a correction or retraction after demand, if the requirements of ORS 31.215 (2), (3) and (4) are substantially complied with. [Formerly 30.170]
 
 ## Provenance & change history
 

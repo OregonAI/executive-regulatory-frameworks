@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 36.195 — Presence of attorney; authority and duties of mediator; notice to
 
 ## Full text
 
-36.195 Presence of attorney; authority and duties of mediator; notice to court at completion of mediation.
-
-(1) Unless otherwise agreed to in writing by the parties, the parties’ legal counsel shall not be present at any scheduled mediation sessions conducted under the provisions of ORS 36.100 to 36.175.
+36.195 Presence of attorney; authority and duties of mediator; notice to court at completion of mediation. (1) Unless otherwise agreed to in writing by the parties, the parties’ legal counsel shall not be present at any scheduled mediation sessions conducted under the provisions of ORS 36.100 to 36.175.
 
 (2) Attorneys and other persons who are not parties to a mediation may be included in mediation discussions at the mediator’s discretion, with the consent of the parties, for mediation held under the provisions of ORS 36.185 to 36.210.
 
@@ -60,7 +58,7 @@ ORS 36.195 — Presence of attorney; authority and duties of mediator; notice to
 
 (5) Within 10 judicial days of the completion of the mediation, the mediator shall notify the court whether an agreement has been reached by the parties. If the parties do not reach agreement, the mediator shall report that fact only to the court, but shall not make a recommendation as to resolution of the dispute without written consent of all parties or their legal counsel. The action shall then proceed in the normal fashion on either an expedited or regular pretrial list.
 
-(6) The court shall retain jurisdiction over a case selected for mediation and shall issue orders as it deems appropriate. [1989 c.718 §21] 
+(6) The court shall retain jurisdiction over a case selected for mediation and shall issue orders as it deems appropriate. [1989 c.718 §21]
 
 ## Provenance & change history
 

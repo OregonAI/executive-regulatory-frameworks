@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,7 +53,9 @@ ORS 743B.275 — Definitions for ORS 743B.275 to 743B.285. Chapter 743B (Chapter
 
 (1) “In-network” means performed by a provider or provider group that has directly contracted with the insurer.
 
-(2) “Out-of-network” means performed by a provider or provider group that has not contracted or has indirectly contracted with the insurer. [Formerly 743B.280] Note: 743B.275 to 743B.285 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 743B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(2) “Out-of-network” means performed by a provider or provider group that has not contracted or has indirectly contracted with the insurer. [Formerly 743B.280]
+
+Note: 743B.275 to 743B.285 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 743B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

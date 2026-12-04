@@ -23,7 +23,7 @@ enacted: 1969
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 58.045 — Application of general corporation law and merger and conversion 
 
 ## Full text
 
-58.045 Application of general corporation law and merger and conversion provisions.
+58.045 Application of general corporation law and merger and conversion provisions. (1) The Oregon Business Corporation Act is applicable to domestic and foreign professional corporations except when inconsistent with this chapter. This chapter takes precedence in the event of any conflict with provisions of the Oregon Business Corporation Act.
 
-(1) The Oregon Business Corporation Act is applicable to domestic and foreign professional corporations except when inconsistent with this chapter. This chapter takes precedence in the event of any conflict with provisions of the Oregon Business Corporation Act.
-
-(2) Subject to the limitations of ORS 58.196, all provisions of the Oregon Business Corporation Act governing mergers and conversions apply to domestic and foreign professional corporations. [1969 c.592 §5; 1987 c.94 §15; 1999 c.362 §1] 
+(2) Subject to the limitations of ORS 58.196, all provisions of the Oregon Business Corporation Act governing mergers and conversions apply to domestic and foreign professional corporations. [1969 c.592 §5; 1987 c.94 §15; 1999 c.362 §1]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 30.809 — Liability of fraternal organization that provides used eyeglasses
 
 ## Full text
 
-30.809 Liability of fraternal organization that provides used eyeglasses or hearing aids.
+30.809 Liability of fraternal organization that provides used eyeglasses or hearing aids. (1) A fraternal organization, as defined in ORS 307.134, that is also a charitable corporation, as defined in ORS 128.620, and any other charitable corporation, as defined in ORS 128.620, that is affiliated with the fraternal organization are not liable for any damages arising out of providing previously owned eyeglasses or hearing aids to a person if:
 
-(1) A fraternal organization, as defined in ORS 307.134, that is also a charitable corporation, as defined in ORS 128.620, and any other charitable corporation, as defined in ORS 128.620, that is affiliated with the fraternal organization are not liable for any damages arising out of providing previously owned eyeglasses or hearing aids to a person if: (a) The person is at least 14 years of age; and (b) The eyeglasses or hearing aids are provided to the person without charge.
+(a) The person is at least 14 years of age; and
 
-(2) The immunity provided by subsection
+(b) The eyeglasses or hearing aids are provided to the person without charge.
 
-(1) of this section applies to eyeglasses only if the eyeglasses are provided by a licensed optometrist or ophthalmologist who has: (a) Personally examined the person who will receive the eyeglasses and issued a prescription for the eyeglasses; or (b) Personally consulted with the licensed optometrist or ophthalmologist who issued the prescription for the eyeglasses. [2011 c.59 §1] 
+(2) The immunity provided by subsection (1) of this section applies to eyeglasses only if the eyeglasses are provided by a licensed optometrist or ophthalmologist who has:
+
+(a) Personally examined the person who will receive the eyeglasses and issued a prescription for the eyeglasses; or
+
+(b) Personally consulted with the licensed optometrist or ophthalmologist who issued the prescription for the eyeglasses. [2011 c.59 §1]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 40.580 — Rule 1007. Testimony or written admission of party. Chapter 40 (E
 
 ## Full text
 
-40.580 Rule 1007. Testimony or written admission of party. Contents of writings, recordings or photographs may be proved by the testimony or deposition of the party against whom offered or by the party’s written admission, without accounting for the nonproduction of the original. [1981 c.892 §77] 
+40.580 Rule 1007. Testimony or written admission of party. Contents of writings, recordings or photographs may be proved by the testimony or deposition of the party against whom offered or by the party’s written admission, without accounting for the nonproduction of the original. [1981 c.892 §77]
 
 ## Provenance & change history
 

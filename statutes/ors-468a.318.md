@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,9 @@ ORS 468A.318 — Exemption for certain air curtain incinerators. Chapter 468A (C
 
 (1) Burns only wood waste, clean lumber or yard waste; and
 
-(2) Is not otherwise required to obtain a Title V operating permit under the Clean Air Act or any regulation of the federal Environmental Protection Agency. [2025 c.73 §2] Note: 468A.318 was added to and made a part of 468A.300 to 468A.330 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(2) Is not otherwise required to obtain a Title V operating permit under the Clean Air Act or any regulation of the federal Environmental Protection Agency. [2025 c.73 §2]
+
+Note: 468A.318 was added to and made a part of 468A.300 to 468A.330 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

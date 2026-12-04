@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 72.7120 — “Cover”; buyer’s procurement of substitute goods. Chapter 
 
 ## Full text
 
-72.7120 “Cover”; buyer’s procurement of substitute goods.
-
-(1) After a breach within ORS 72.7110 the buyer may “cover” by making in good faith and without unreasonable delay any reasonable purchase of or contract to purchase goods in substitution for those due from the seller.
+72.7120 “Cover”; buyer’s procurement of substitute goods. (1) After a breach within ORS 72.7110 the buyer may “cover” by making in good faith and without unreasonable delay any reasonable purchase of or contract to purchase goods in substitution for those due from the seller.
 
 (2) The buyer may recover from the seller as damages the difference between the cost of cover and the contract price together with any incidental or consequential damages as defined in ORS 72.7150, but less expenses saved in consequence of the seller’s breach.
 
-(3) Failure of the buyer to effect cover within this section does not bar the buyer from any other remedy. [1961 c.726 §72.7120] 
+(3) Failure of the buyer to effect cover within this section does not bar the buyer from any other remedy. [1961 c.726 §72.7120]
 
 ## Provenance & change history
 

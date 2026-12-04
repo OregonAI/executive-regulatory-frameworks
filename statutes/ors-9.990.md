@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 9.990 — Penalties. Chapter 9 (Oregon State Bar; Attorneys; Law Libraries),
 
 ## Full text
 
-9.990 Penalties.
-
-(1) Any person who violates ORS 9.160 shall be fined not more than $500 or imprisoned in the county jail for a period not to exceed six months, or both.
+9.990 Penalties. (1) Any person who violates ORS 9.160 shall be fined not more than $500 or imprisoned in the county jail for a period not to exceed six months, or both.
 
 (2) Any person who violates any of the provisions of ORS 9.500 or 9.520 commits a Class A violation.
 
-(3) Any person violating any of the provisions of ORS 9.505 shall, upon conviction, be fined not more than $1,000 or imprisoned in the county jail for a period not to exceed one year, or both. [Subsection
-
-(3) enacted as 1961 c.561 §4; 1999 c.1051 §143] 
+(3) Any person violating any of the provisions of ORS 9.505 shall, upon conviction, be fined not more than $1,000 or imprisoned in the county jail for a period not to exceed one year, or both. [Subsection (3) enacted as 1961 c.561 §4; 1999 c.1051 §143]
 
 ## Provenance & change history
 

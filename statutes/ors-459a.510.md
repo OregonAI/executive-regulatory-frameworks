@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 459A.510 — Report to consumer of amount of post-consumer waste in shipment
 
 ## Full text
 
-459A.510 Report to consumer of amount of post-consumer waste in shipment. Each person who supplies a consumer of newsprint with newsprint shall report with each supply the amounts of post-consumer waste contained in each shipment to each consumer of newsprint. If a shipment contains no post-consumer waste paper, the supplier shall so report. [1991 c.385 §28] 
+459A.510 Report to consumer of amount of post-consumer waste in shipment. Each person who supplies a consumer of newsprint with newsprint shall report with each supply the amounts of post-consumer waste contained in each shipment to each consumer of newsprint. If a shipment contains no post-consumer waste paper, the supplier shall so report. [1991 c.385 §28]
 
 ## Provenance & change history
 

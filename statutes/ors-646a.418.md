@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 646A.418 — Remedies supplementary to existing statutory or common law reme
 
 ## Full text
 
-646A.418 Remedies supplementary to existing statutory or common law remedies; election of remedies. Nothing in ORS 646A.400 to 646A.418 is intended in any way to limit the rights or remedies that are otherwise available to a consumer under any other law. However, if the consumer elects to pursue any other remedy in state or federal court, the remedy available under ORS 646A.400 to 646A.418 shall not be available insofar as it would result in recovery in excess of the recovery authorized by ORS 646A.404 without proof of fault resulting in damages in excess of such recovery. [Formerly 646.375] (Vehicle Protection Product Warranties) 
+646A.418 Remedies supplementary to existing statutory or common law remedies; election of remedies. Nothing in ORS 646A.400 to 646A.418 is intended in any way to limit the rights or remedies that are otherwise available to a consumer under any other law. However, if the consumer elects to pursue any other remedy in state or federal court, the remedy available under ORS 646A.400 to 646A.418 shall not be available insofar as it would result in recovery in excess of the recovery authorized by ORS 646A.404 without proof of fault resulting in damages in excess of such recovery. [Formerly 646.375]
+
+(Vehicle Protection Product Warranties)
 
 ## Provenance & change history
 

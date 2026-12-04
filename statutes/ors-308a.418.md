@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,15 @@ ORS 308A.418 — Removal of designation upon request of city or county; requirem
 
 ## Full text
 
-308A.418 Removal of designation upon request of city or county; requirements.
+308A.418 Removal of designation upon request of city or county; requirements. (1) The governing body of the city or county that requested designation under ORS 308A.415 may request that the State Fish and Wildlife Commission remove that designation.
 
-(1) The governing body of the city or county that requested designation under ORS 308A.415 may request that the State Fish and Wildlife Commission remove that designation.
+(2) The commission shall remove the designation if:
 
-(2) The commission shall remove the designation if: (a) The city or county demonstrates that the designation creates an economic burden for the city or county; and (b) The commission finds that the economic burden is significant.
+(a) The city or county demonstrates that the designation creates an economic burden for the city or county; and
 
-(3) In making its determination under subsection
+(b) The commission finds that the economic burden is significant.
 
-(2) of this section, the commission shall give significant weight to the demonstration of economic burden made by the city or county. [2003 c.539 §7a] 
+(3) In making its determination under subsection (2) of this section, the commission shall give significant weight to the demonstration of economic burden made by the city or county. [2003 c.539 §7a]
 
 ## Provenance & change history
 

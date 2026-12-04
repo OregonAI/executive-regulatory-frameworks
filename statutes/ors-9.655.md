@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 9.655 — Investigation of claim of loss; subpoena. Chapter 9 (Oregon State 
 
 ## Full text
 
-9.655 Investigation of claim of loss; subpoena.
+9.655 Investigation of claim of loss; subpoena. (1) Upon the filing of a claim, verified under oath, by a client claiming a pecuniary loss payable from the client security fund, the board of governors or its designated representative shall determine if the person named in the claim as the licensee whose dishonest conduct caused the loss was an active licensee of the Oregon State Bar engaged in the practice of law in Oregon at the time of the transaction out of which the claim arose and whether the transaction arose out of the person’s practice of law in Oregon. The board or designated representative shall then determine whether the loss was caused by the person’s dishonest conduct and if the person:
 
-(1) Upon the filing of a claim, verified under oath, by a client claiming a pecuniary loss payable from the client security fund, the board of governors or its designated representative shall determine if the person named in the claim as the licensee whose dishonest conduct caused the loss was an active licensee of the Oregon State Bar engaged in the practice of law in Oregon at the time of the transaction out of which the claim arose and whether the transaction arose out of the person’s practice of law in Oregon. The board or designated representative shall then determine whether the loss was caused by the person’s dishonest conduct and if the person: (a) Has been found guilty of a crime arising out of the dishonest conduct; (b) In the case of a claim of loss of $5,000 or less, has been disbarred, suspended or reprimanded in disciplinary proceedings or has resigned from the bar due to circumstances arising out of the dishonest conduct; or (c) Is a judgment debtor under the money award portion of a judgment entered in favor of the client in a proceeding arising out of the dishonest conduct, and execution issued on the judgment has been returned uncollected or issuance of execution would be a useless act.
+(a) Has been found guilty of a crime arising out of the dishonest conduct;
 
-(2) At any time after a claim is filed by a client claiming a pecuniary loss payable from the client security fund, the board or the board’s representative may compel by subpoena the person named in the claim as the licensee whose dishonest conduct caused the loss, or any other person having knowledge of the matter, to appear for the purpose of giving testimony, and may compel by subpoena the production of records and documents pertinent to the claim. The subpoena shall have the same force and effect as in a civil action in the circuit court, and may be enforced by order of the circuit court for the county in which the person was served. [1967 c.546 §6; 1975 c.641 §12; 1979 c.383 §1; 1989 c.1052 §13; 2003 c.576 §279; 2005 c.347 §4; 2007 c.59 §1; 2023 c.72 §14; 2025 c.32 §42] 
+(b) In the case of a claim of loss of $5,000 or less, has been disbarred, suspended or reprimanded in disciplinary proceedings or has resigned from the bar due to circumstances arising out of the dishonest conduct; or
+
+(c) Is a judgment debtor under the money award portion of a judgment entered in favor of the client in a proceeding arising out of the dishonest conduct, and execution issued on the judgment has been returned uncollected or issuance of execution would be a useless act.
+
+(2) At any time after a claim is filed by a client claiming a pecuniary loss payable from the client security fund, the board or the board’s representative may compel by subpoena the person named in the claim as the licensee whose dishonest conduct caused the loss, or any other person having knowledge of the matter, to appear for the purpose of giving testimony, and may compel by subpoena the production of records and documents pertinent to the claim. The subpoena shall have the same force and effect as in a civil action in the circuit court, and may be enforced by order of the circuit court for the county in which the person was served. [1967 c.546 §6; 1975 c.641 §12; 1979 c.383 §1; 1989 c.1052 §13; 2003 c.576 §279; 2005 c.347 §4; 2007 c.59 §1; 2023 c.72 §14; 2025 c.32 §42]
 
 ## Provenance & change history
 

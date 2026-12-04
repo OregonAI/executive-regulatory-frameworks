@@ -23,7 +23,7 @@ enacted: 1955
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -57,11 +57,9 @@ ORS 34.365 — Filing petition of prisoner without payment of filing fees; fee a
 
 ## Full text
 
-34.365 Filing petition of prisoner without payment of filing fees; fee as charge against trust account.
+34.365 Filing petition of prisoner without payment of filing fees; fee as charge against trust account. (1) Any court of the State of Oregon may authorize the filing of a petition for a writ of habeas corpus by or on behalf of any person imprisoned or otherwise restrained of liberty by virtue of a charge or conviction of crime without payment of the filing fees therefor, if such person presents to the court or judge thereof satisfactory proof, by declaration under penalty of perjury and as otherwise required by such judge, that the person is unable to pay such fees.
 
-(1) Any court of the State of Oregon may authorize the filing of a petition for a writ of habeas corpus by or on behalf of any person imprisoned or otherwise restrained of liberty by virtue of a charge or conviction of crime without payment of the filing fees therefor, if such person presents to the court or judge thereof satisfactory proof, by declaration under penalty of perjury and as otherwise required by such judge, that the person is unable to pay such fees.
-
-(2) Notwithstanding the fact that a court has authorized the filing of a petition without payment of the filing fee required by ORS 34.340, the fee may be drawn from, or charged against, the plaintiff’s trust account if the plaintiff is an adult in custody in a correctional facility. [1955 c.493 §1; 1995 c.657 §7; 1999 c.114 §4; 2019 c.213 §11; 2022 c.68 §7] 
+(2) Notwithstanding the fact that a court has authorized the filing of a petition without payment of the filing fee required by ORS 34.340, the fee may be drawn from, or charged against, the plaintiff’s trust account if the plaintiff is an adult in custody in a correctional facility. [1955 c.493 §1; 1995 c.657 §7; 1999 c.114 §4; 2019 c.213 §11; 2022 c.68 §7]
 
 ## Provenance & change history
 

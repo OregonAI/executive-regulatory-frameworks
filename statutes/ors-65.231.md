@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 65.231 — Proxies. Chapter 65 (Nonprofit Corporations), 2025 Edition.
 
 ## Full text
 
-65.231 Proxies.
-
-(1) Unless a corporation’s articles of incorporation or bylaws prohibit or limit proxy voting, a member may appoint a proxy to vote or otherwise act for the member by signing an appointment form either personally or by the member’s attorney-in-fact.
+65.231 Proxies. (1) Unless a corporation’s articles of incorporation or bylaws prohibit or limit proxy voting, a member may appoint a proxy to vote or otherwise act for the member by signing an appointment form either personally or by the member’s attorney-in-fact.
 
 (2) An appointment of a proxy is effective when received by the secretary or other officer or agent authorized to tabulate votes. An appointment is valid for 11 months unless a different period is expressly provided in the appointment form.
 
@@ -58,9 +56,13 @@ ORS 65.231 — Proxies. Chapter 65 (Nonprofit Corporations), 2025 Edition.
 
 (4) The death or incapacity of the member appointing a proxy does not affect the right of the corporation to accept the proxy’s authority unless notice of the death or incapacity is received by the secretary or other officer or agent authorized to tabulate votes before the proxy exercises authority under the appointment.
 
-(5) Appointment of a proxy is revoked by the person that appoints the proxy: (a) Attending any meeting and voting in person; or (b) Signing and delivering to the secretary or other officer or agent authorized to tabulate proxy votes either a writing stating that the appointment of the proxy is revoked or a subsequent appointment form.
+(5) Appointment of a proxy is revoked by the person that appoints the proxy:
 
-(6) Subject to ORS 65.237 and any express limitation on the proxy’s authority appearing on the face of the appointment form, a corporation is entitled to accept the proxy’s vote or other action as that of the member that makes the appointment. [1989 c.1010 §64; 2019 c.174 §46] 
+(a) Attending any meeting and voting in person; or
+
+(b) Signing and delivering to the secretary or other officer or agent authorized to tabulate proxy votes either a writing stating that the appointment of the proxy is revoked or a subsequent appointment form.
+
+(6) Subject to ORS 65.237 and any express limitation on the proxy’s authority appearing on the face of the appointment form, a corporation is entitled to accept the proxy’s vote or other action as that of the member that makes the appointment. [1989 c.1010 §64; 2019 c.174 §46]
 
 ## Provenance & change history
 

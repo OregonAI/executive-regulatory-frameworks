@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 419C.390 — Order. Chapter 419C (Chapter 419C), 2025 Edition.
 
 ## Full text
 
-419C.390 Order.
+419C.390 Order. (1) If a written objection is not filed under ORS 419C.388 and the court adopts the evaluator’s opinion regarding the youth’s fitness to proceed, the court shall issue a written order within 24 days after the report is filed with the court. The order must set forth the findings on the youth’s fitness to proceed.
 
-(1) If a written objection is not filed under ORS 419C.388 and the court adopts the evaluator’s opinion regarding the youth’s fitness to proceed, the court shall issue a written order within 24 days after the report is filed with the court. The order must set forth the findings on the youth’s fitness to proceed.
+(2) If a hearing is held under ORS 419C.388, the court shall make a decision and issue a written order within 10 days after the hearing. The order must set forth the findings on the youth’s fitness to proceed. [2013 c.709 §7]
 
-(2) If a hearing is held under ORS 419C.388, the court shall make a decision and issue a written order within 10 days after the hearing. The order must set forth the findings on the youth’s fitness to proceed. [2013 c.709 §7] Note: See note under 419C.378. 
+Note: See note under 419C.378.
 
 ## Provenance & change history
 

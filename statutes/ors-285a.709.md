@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 285A.709 — Transfers to Port Planning and Marketing Fund. Chapter 285A (Ch
 
 ## Full text
 
-285A.709 Transfers to Port Planning and Marketing Fund.
-
-(1) Notwithstanding ORS 285A.708
-
-(1) and 285A.711, available moneys in the Oregon Port Revolving Fund that were accrued as repayments or net earned income of the fund may be transferred to the Port Planning and Marketing Fund created under ORS 285A.654.
+285A.709 Transfers to Port Planning and Marketing Fund. (1) Notwithstanding ORS 285A.708 (1) and 285A.711, available moneys in the Oregon Port Revolving Fund that were accrued as repayments or net earned income of the fund may be transferred to the Port Planning and Marketing Fund created under ORS 285A.654.
 
 (2) Notwithstanding ORS 285A.654 (1)(b), moneys transferred to the Port Planning and Marketing Fund under this section may be used for payments of grants under ORS 285A.654 to 285A.660 to ports formed under ORS 285A.603 to 285A.732 or ORS chapter 777 or 778.
 
-(3) In addition to and notwithstanding any other law, an amount not to exceed five percent of the assets of the Oregon Port Revolving Fund as calculated on July 1 of each year may be transferred to the Port Planning and Marketing Fund under this section. [1987 c.607 §19; 1991 c.539 §2; repealed by 1987 c.607 §20, as amended by 1991 c.539 §3, 1995 c.436 §4 and 1999 c.58 §1; amendments by 2003 c.773 §55 and 2003 c.802 §157 treated as reenactments; 2007 c.804 §31; 2025 c.253 §5] Note: 285A.709 was added to and made a part of 285A.666 to 285A.732 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(3) In addition to and notwithstanding any other law, an amount not to exceed five percent of the assets of the Oregon Port Revolving Fund as calculated on July 1 of each year may be transferred to the Port Planning and Marketing Fund under this section. [1987 c.607 §19; 1991 c.539 §2; repealed by 1987 c.607 §20, as amended by 1991 c.539 §3, 1995 c.436 §4 and 1999 c.58 §1; amendments by 2003 c.773 §55 and 2003 c.802 §157 treated as reenactments; 2007 c.804 §31; 2025 c.253 §5]
+
+Note: 285A.709 was added to and made a part of 285A.666 to 285A.732 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

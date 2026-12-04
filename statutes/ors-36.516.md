@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,17 @@ ORS 36.516 — Termination of arbitral proceedings. Chapter 36 (Mediation and Ar
 
 ## Full text
 
-36.516 Termination of arbitral proceedings.
+36.516 Termination of arbitral proceedings. (1) The arbitral proceedings are terminated by the final arbitral award or by an order of the arbitral tribunal in accordance with subsection (2) of this section. The award shall be final upon the expiration of the applicable periods in ORS 36.518.
 
-(1) The arbitral proceedings are terminated by the final arbitral award or by an order of the arbitral tribunal in accordance with subsection
+(2) The arbitral tribunal shall issue an order for the termination of the arbitral proceedings when:
 
-(2) of this section. The award shall be final upon the expiration of the applicable periods in ORS 36.518.
+(a) The claimant withdraws the claim, unless the respondent objects thereto and the arbitral tribunal recognizes a legitimate interest on the part of the respondent in obtaining a final settlement of the dispute;
 
-(2) The arbitral tribunal shall issue an order for the termination of the arbitral proceedings when: (a) The claimant withdraws the claim, unless the respondent objects thereto and the arbitral tribunal recognizes a legitimate interest on the part of the respondent in obtaining a final settlement of the dispute; (b) The parties agree on the termination of the proceedings; or (c) The arbitral tribunal finds that the continuation of the proceedings has for any other reason become unnecessary or impossible.
+(b) The parties agree on the termination of the proceedings; or
 
-(3) Subject to ORS 36.518 and 36.520 (4), the mandate of the arbitral tribunal terminates with the termination of the arbitral proceeding. [1991 c.405 §35; 1993 c.244 §11] 
+(c) The arbitral tribunal finds that the continuation of the proceedings has for any other reason become unnecessary or impossible.
+
+(3) Subject to ORS 36.518 and 36.520 (4), the mandate of the arbitral tribunal terminates with the termination of the arbitral proceeding. [1991 c.405 §35; 1993 c.244 §11]
 
 ## Provenance & change history
 

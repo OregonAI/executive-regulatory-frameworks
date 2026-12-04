@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.530 — Requiring return and production of party by order. Chapter 34 (Wr
 
 ## Full text
 
-34.530 Requiring return and production of party by order. At any time after the allowance of a writ of habeas corpus, the plaintiff therein, or the person applying therefor on behalf of the plaintiff, may give notice to the judge issuing the writ, and thereupon, if necessary to avoid delay, the judge shall by order require that the return be made and the party produced before the judge at such time and place, within the county or district, as may be convenient. 
+34.530 Requiring return and production of party by order. At any time after the allowance of a writ of habeas corpus, the plaintiff therein, or the person applying therefor on behalf of the plaintiff, may give notice to the judge issuing the writ, and thereupon, if necessary to avoid delay, the judge shall by order require that the return be made and the party produced before the judge at such time and place, within the county or district, as may be convenient.
 
 ## Provenance & change history
 

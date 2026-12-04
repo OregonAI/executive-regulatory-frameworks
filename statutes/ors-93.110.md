@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 93.110 — Quitclaim deed sufficient to pass estate. Chapter 93 (Conveyancin
 
 ## Full text
 
-93.110 Quitclaim deed sufficient to pass estate. A deed of quitclaim and release, of the form in common use, is sufficient to pass all the estate which the grantor could lawfully convey by a deed of bargain and sale. 
+93.110 Quitclaim deed sufficient to pass estate. A deed of quitclaim and release, of the form in common use, is sufficient to pass all the estate which the grantor could lawfully convey by a deed of bargain and sale.
 
 ## Provenance & change history
 

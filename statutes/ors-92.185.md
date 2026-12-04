@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 92.185 — Reconfiguration of lots or parcels and public easements; vacation
 
 ## Full text
 
-92.185 Reconfiguration of lots or parcels and public easements; vacation; notice; utility easements. The act of replatting shall allow the reconfiguration of lots or parcels and public easements within a recorded plat. Except as provided in subsection
-
-(5) of this section, upon approval by the reviewing agency or body as defined in ORS 92.180, replats will act to vacate the platted lots or parcels and easements within the replat area with the following conditions:
+92.185 Reconfiguration of lots or parcels and public easements; vacation; notice; utility easements. The act of replatting shall allow the reconfiguration of lots or parcels and public easements within a recorded plat. Except as provided in subsection (5) of this section, upon approval by the reviewing agency or body as defined in ORS 92.180, replats will act to vacate the platted lots or parcels and easements within the replat area with the following conditions:
 
 (1) A replat, as defined in ORS 92.010 shall apply only to a recorded plat.
 
-(2) Notice shall be provided as described in ORS 92.225
-
-(4) when the replat is replatting all of an undeveloped subdivision as defined in ORS 92.225.
+(2) Notice shall be provided as described in ORS 92.225 (4) when the replat is replatting all of an undeveloped subdivision as defined in ORS 92.225.
 
 (3) Notice, consistent with the governing body of a city or county approval of a tentative plan of a subdivision plat, shall be provided by the governing body to the owners of property adjacent to the exterior boundaries of the tentative subdivision replat.
 
@@ -64,7 +60,7 @@ ORS 92.185 — Reconfiguration of lots or parcels and public easements; vacation
 
 (5) A replat shall not serve to vacate any public street or road.
 
-(6) A replat shall comply with all subdivision provisions of this chapter and all applicable ordinances and regulations adopted under this chapter. [1985 c.369 §3; 1991 c.763 §19; 1993 c.702 §9] 
+(6) A replat shall comply with all subdivision provisions of this chapter and all applicable ordinances and regulations adopted under this chapter. [1985 c.369 §3; 1991 c.763 §19; 1993 c.702 §9]
 
 ## Provenance & change history
 

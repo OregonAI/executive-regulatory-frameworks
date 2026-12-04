@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 15.460 — Commentary. Chapter 15 (Choice of Laws), 2025 Edition.
 
 ## Full text
 
-15.460 Commentary. The Oregon Law Commission shall make available on the website maintained by the commission a copy of the commentary approved by the commission for the provisions of ORS 15.400 to 15.460. [Formerly 31.890] 
+15.460 Commentary. The Oregon Law Commission shall make available on the website maintained by the commission a copy of the commentary approved by the commission for the provisions of ORS 15.400 to 15.460. [Formerly 31.890]
 
 ## Provenance & change history
 

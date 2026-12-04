@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -66,7 +66,7 @@ ORS 90.110 — Exclusions from application of this chapter. Chapter 90 (Resident
 
 (8) Occupancy by an owner of a condominium unit or a holder of a proprietary lease in a cooperative.
 
-(9) Occupancy under a rental agreement covering premises used by the occupant primarily for agricultural purposes. [Formerly 91.710; 1993 c.369 §2; 1997 c.577 §2; 1999 c.603 §6; 2001 c.596 §28] 
+(9) Occupancy under a rental agreement covering premises used by the occupant primarily for agricultural purposes. [Formerly 91.710; 1993 c.369 §2; 1997 c.577 §2; 1999 c.603 §6; 2001 c.596 §28]
 
 ## Provenance & change history
 

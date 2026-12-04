@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 317A.152 — Payments to Department of Revenue. Chapter 317A (Chapter 317A),
 
 ## Full text
 
-317A.152 Payments to Department of Revenue. For purposes of ORS 317A.100 to 317A.158, and except as otherwise provided by law, all taxes, interest and penalties imposed and all amounts of corporate activity tax collected or required to be paid to the state shall be paid to the Department of Revenue and upon receipt by the department shall be turned over to the State Treasurer, to be disbursed as provided in ORS 317A.155. [2019 c.122 §75] 
+317A.152 Payments to Department of Revenue. For purposes of ORS 317A.100 to 317A.158, and except as otherwise provided by law, all taxes, interest and penalties imposed and all amounts of corporate activity tax collected or required to be paid to the state shall be paid to the Department of Revenue and upon receipt by the department shall be turned over to the State Treasurer, to be disbursed as provided in ORS 317A.155. [2019 c.122 §75]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 30.590 — Judgment against corporation. Chapter 30 (Actions and Suits in Pa
 
 ## Full text
 
-30.590 Judgment against corporation. If it is determined that a corporation, against which an action has been commenced pursuant to ORS 30.570 or 30.580, has forfeited its corporate rights, privileges and franchises, judgment shall be given that the corporation be excluded therefrom, and that the corporation be dissolved. 
+30.590 Judgment against corporation. If it is determined that a corporation, against which an action has been commenced pursuant to ORS 30.570 or 30.580, has forfeited its corporate rights, privileges and franchises, judgment shall be given that the corporation be excluded therefrom, and that the corporation be dissolved.
 
 ## Provenance & change history
 

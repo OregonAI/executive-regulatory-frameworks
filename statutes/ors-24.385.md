@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 24.385 — Statute of limitations. Chapter 24 (Enforcement and Recognition o
 
 ## Full text
 
-24.385 Statute of limitations. An action to recognize a foreign-country judgment must be commenced within the earlier of the time during which the foreign-country judgment is effective in the foreign country or 15 years from the date that the foreign-country judgment became effective in the foreign country. [2009 c.48 §8] 
+24.385 Statute of limitations. An action to recognize a foreign-country judgment must be commenced within the earlier of the time during which the foreign-country judgment is effective in the foreign country or 15 years from the date that the foreign-country judgment became effective in the foreign country. [2009 c.48 §8]
 
 ## Provenance & change history
 

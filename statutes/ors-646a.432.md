@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 646A.432 — Applicability of ORS 646A.430 to 646A.450; applicability of oth
 
 ## Full text
 
-646A.432 Applicability of ORS 646A.430 to 646A.450; applicability of other law.
+646A.432 Applicability of ORS 646A.430 to 646A.450; applicability of other law. (1) ORS 646A.430 to 646A.450 apply to vehicle protection product warranties that:
 
-(1) ORS 646A.430 to 646A.450 apply to vehicle protection product warranties that: (a) Accompany vehicle protection products delivered to consumers in this state; and (b) Require the warrantor, to the extent set forth in the warranty, to pay to the consumer expenses related to the loss of or damage to the vehicle.
+(a) Accompany vehicle protection products delivered to consumers in this state; and
+
+(b) Require the warrantor, to the extent set forth in the warranty, to pay to the consumer expenses related to the loss of or damage to the vehicle.
 
 (2) A vehicle protection product warranty subject to ORS 646A.430 to 646A.450 is not a service contract and is not subject to the provisions of ORS 646A.150 to 646A.172. A seller’s or warrantor’s selling or providing a warranty for a vehicle protection product in compliance with ORS 646A.430 to 646A.450 does not subject the seller or warrantor to ORS 646A.150 to 646A.172.
 
-(3) A vehicle protection product warranty subject to ORS 646A.430 to 646A.450 is not insurance and is not subject to the provisions of the Insurance Code. A seller’s or warrantor’s selling or providing a warranty for a vehicle protection product in compliance with ORS 646A.430 to 646A.450 does not subject the seller or warrantor to the Insurance Code. [2007 c.685 §2] 
+(3) A vehicle protection product warranty subject to ORS 646A.430 to 646A.450 is not insurance and is not subject to the provisions of the Insurance Code. A seller’s or warrantor’s selling or providing a warranty for a vehicle protection product in compliance with ORS 646A.430 to 646A.450 does not subject the seller or warrantor to the Insurance Code. [2007 c.685 §2]
 
 ## Provenance & change history
 

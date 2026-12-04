@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 5.110 — Jury. Chapter 5 (County Courts (Judicial Functions)), 2025 Edition
 
 ## Full text
 
-5.110 Jury. A county court trial jury shall consist of six persons drawn by lot from the jurors in attendance upon the court at a particular term and sworn to try and determine a question of fact. 
+5.110 Jury. A county court trial jury shall consist of six persons drawn by lot from the jurors in attendance upon the court at a particular term and sworn to try and determine a question of fact.
 
 ## Provenance & change history
 

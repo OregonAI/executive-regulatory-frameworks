@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,11 +52,7 @@ ORS 646A.017 — Donation and distribution of prohibited cosmetics. Chapter 646A
 
 (1) A cosmetic that does not meet the requirements of ORS 646A.009 may be donated to a food bank, homeless shelter, hospital, animal shelter, corrections facility or emergency shelter.
 
-(2) An entity described in subsection
-
-(1) of this section that receives a cosmetic donated pursuant to subsection
-
-(1) of this section may distribute the cosmetic to an individual who is receiving services from the entity. [2023 c.536 §4] 
+(2) An entity described in subsection (1) of this section that receives a cosmetic donated pursuant to subsection (1) of this section may distribute the cosmetic to an individual who is receiving services from the entity. [2023 c.536 §4]
 
 ## Provenance & change history
 

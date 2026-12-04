@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475A.410 — Authority to discipline for unregulated commerce. Chapter 475A 
 
 ## Full text
 
-475A.410 Authority to discipline for unregulated commerce. In addition to any other disciplinary action available to the Oregon Health Authority under ORS 475A.210 to 475A.722, the authority may immediately restrict, suspend or refuse to renew a license issued under ORS 475A.210 to 475A.722 if circumstances create probable cause for the authority to conclude that a licensee has purchased or received a psilocybin product from an unlicensed source or that a licensee has sold, stored or transferred a psilocybin product in a manner that is not permitted by the licensee’s license. [2021 c.1 §47] 
+475A.410 Authority to discipline for unregulated commerce. In addition to any other disciplinary action available to the Oregon Health Authority under ORS 475A.210 to 475A.722, the authority may immediately restrict, suspend or refuse to renew a license issued under ORS 475A.210 to 475A.722 if circumstances create probable cause for the authority to conclude that a licensee has purchased or received a psilocybin product from an unlicensed source or that a licensee has sold, stored or transferred a psilocybin product in a manner that is not permitted by the licensee’s license. [2021 c.1 §47]
 
 ## Provenance & change history
 

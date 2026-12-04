@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 14.275 — Disqualification of appellate judge. Chapter 14 (Jurisdiction; Ve
 
 ## Full text
 
-14.275 Disqualification of appellate judge. A party or an attorney for a party in a cause before the Supreme Court or Court of Appeals may move to disqualify a judge of the Supreme Court or of the Court of Appeals for one or more of the grounds specified in ORS 14.210, or upon the ground that the judge’s participation in the cause would violate the Oregon Code of Judicial Conduct. [1999 c.659 §4] 
+14.275 Disqualification of appellate judge. A party or an attorney for a party in a cause before the Supreme Court or Court of Appeals may move to disqualify a judge of the Supreme Court or of the Court of Appeals for one or more of the grounds specified in ORS 14.210, or upon the ground that the judge’s participation in the cause would violate the Oregon Code of Judicial Conduct. [1999 c.659 §4]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475A.377 — Authority to require fingerprints of certain individuals. Chapt
 
 ## Full text
 
-475A.377 Authority to require fingerprints of certain individuals. For the purpose of requesting a state or nationwide criminal records check under ORS 181A.195, the Oregon Health Authority may require the fingerprints of any individual listed on an application submitted under ORS 475A.210 to 475A.722. [2025 c.147 §5] 
+475A.377 Authority to require fingerprints of certain individuals. For the purpose of requesting a state or nationwide criminal records check under ORS 181A.195, the Oregon Health Authority may require the fingerprints of any individual listed on an application submitted under ORS 475A.210 to 475A.722. [2025 c.147 §5]
 
 ## Provenance & change history
 

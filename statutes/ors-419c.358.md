@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 419C.358 — Consolidation of nonwaivable and waivable charges. Chapter 419C
 
 ## Full text
 
-419C.358 Consolidation of nonwaivable and waivable charges.
+419C.358 Consolidation of nonwaivable and waivable charges. (1) Except as otherwise provided in subsection (2) of this section and ORS 137.707 (6), when a person is waived for prosecution as an adult, the person shall be waived only on the actual charges justifying the waiver under ORS 419C.349 or 419C.352, as the case may be.
 
-(1) Except as otherwise provided in subsection
-
-(2) of this section and ORS 137.707 (6), when a person is waived for prosecution as an adult, the person shall be waived only on the actual charges justifying the waiver under ORS 419C.349 or 419C.352, as the case may be.
-
-(2) Any nonwaivable charges arising out of the same act or transaction as the waivable charge shall be consolidated with the waivable charge. [1993 c.33 §216; 1993 c.546 §82; 2019 c.634 §19] 
+(2) Any nonwaivable charges arising out of the same act or transaction as the waivable charge shall be consolidated with the waivable charge. [1993 c.33 §216; 1993 c.546 §82; 2019 c.634 §19]
 
 ## Provenance & change history
 

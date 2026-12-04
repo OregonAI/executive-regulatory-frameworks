@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 79A.3030 — UCC 9-303. Law governing perfection and priority of security in
 
 ## Full text
 
-79A.3030 UCC 9-303. Law governing perfection and priority of security interests in goods covered by certificate of title.
-
-(1) This section applies to goods covered by a certificate of title, even if there is no other relationship between the jurisdiction under whose certificate of title the goods are covered and the goods or the debtor.
+79A.3030 UCC 9-303. Law governing perfection and priority of security interests in goods covered by certificate of title. (1) This section applies to goods covered by a certificate of title, even if there is no other relationship between the jurisdiction under whose certificate of title the goods are covered and the goods or the debtor.
 
 (2) Goods become covered by a certificate of title when a valid application for the certificate of title and the applicable fee are delivered to the appropriate authority. Goods cease to be covered by a certificate of title at the earlier of the time the certificate of title ceases to be effective under the law of the issuing jurisdiction or the time the goods become covered subsequently by a certificate of title issued by another jurisdiction.
 
-(3) The local law of the jurisdiction under whose certificate of title the goods are covered governs perfection, the effect of perfection or nonperfection, and the priority of a security interest in goods covered by a certificate of title from the time the goods become covered by the certificate of title until the goods cease to be covered by the certificate of title. [Formerly 79.0303] 
+(3) The local law of the jurisdiction under whose certificate of title the goods are covered governs perfection, the effect of perfection or nonperfection, and the priority of a security interest in goods covered by a certificate of title from the time the goods become covered by the certificate of title until the goods cease to be covered by the certificate of title. [Formerly 79.0303]
 
 ## Provenance & change history
 

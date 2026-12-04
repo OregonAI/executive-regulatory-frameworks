@@ -23,7 +23,7 @@ enacted: 2018
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,9 @@ ORS 329A.025 — Information sharing with state agencies; rules. Chapter 329A (C
 
 ## Full text
 
-329A.025 Information sharing with state agencies; rules. The Early Learning Council shall adopt rules, policies and standards to promote information sharing between the Department of Early Learning and Care, the Department of Human Services and any other state agency providing support to families and children. [2018 c.115 §14; 2023 c.554 §8] Note: 329A.025 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 329A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+329A.025 Information sharing with state agencies; rules. The Early Learning Council shall adopt rules, policies and standards to promote information sharing between the Department of Early Learning and Care, the Department of Human Services and any other state agency providing support to families and children. [2018 c.115 §14; 2023 c.554 §8]
+
+Note: 329A.025 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 329A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

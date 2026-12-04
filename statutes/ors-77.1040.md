@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,11 @@ ORS 77.1040 — Negotiable and nonnegotiable document of title. Chapter 77 (Ware
 
 ## Full text
 
-77.1040 Negotiable and nonnegotiable document of title.
+77.1040 Negotiable and nonnegotiable document of title. (1) Except as otherwise provided in subsection (3) of this section, a document of title is negotiable if by its terms the goods are to be delivered to bearer or to the order of a named person.
 
-(1) Except as otherwise provided in subsection
+(2) A document of title other than one described in subsection (1) of this section is nonnegotiable. A bill of lading that states that the goods are consigned to a named person is not made negotiable by a provision that the goods are to be delivered only against an order in a record signed by the same or another named person.
 
-(3) of this section, a document of title is negotiable if by its terms the goods are to be delivered to bearer or to the order of a named person.
-
-(2) A document of title other than one described in subsection
-
-(1) of this section is nonnegotiable. A bill of lading that states that the goods are consigned to a named person is not made negotiable by a provision that the goods are to be delivered only against an order in a record signed by the same or another named person.
-
-(3) A document of title is nonnegotiable if, at the time it is issued, the document has a conspicuous legend, however expressed, that it is nonnegotiable. [1961 c.726 §77.1040; 2009 c.181 §52] 
+(3) A document of title is nonnegotiable if, at the time it is issued, the document has a conspicuous legend, however expressed, that it is nonnegotiable. [1961 c.726 §77.1040; 2009 c.181 §52]
 
 ## Provenance & change history
 

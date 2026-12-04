@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 30.862 — Action for public investment fraud; attorney fees. Chapter 30 (Ac
 
 ## Full text
 
-30.862 Action for public investment fraud; attorney fees.
+30.862 Action for public investment fraud; attorney fees. (1) Conduct constituting a violation of ORS 30.862 and 162.117 to 162.121 shall give rise to a civil cause of action by the state. The court may award reasonable attorney fees to the prevailing party in an action under this section.
 
-(1) Conduct constituting a violation of ORS 30.862 and 162.117 to 162.121 shall give rise to a civil cause of action by the state. The court may award reasonable attorney fees to the prevailing party in an action under this section.
-
-(2) The application of one civil remedy under any provision of ORS 30.862 and 162.117 to 162.121 shall not preclude the application of any other remedy, civil or criminal, under ORS 30.862 and 162.117 to 162.121 or under any other provision of law. Civil remedies under ORS 30.862 and 162.117 to 162.121 are supplemental and not mutually exclusive. [1993 c.768 §4; 1995 c.618 §29] 
+(2) The application of one civil remedy under any provision of ORS 30.862 and 162.117 to 162.121 shall not preclude the application of any other remedy, civil or criminal, under ORS 30.862 and 162.117 to 162.121 or under any other provision of law. Civil remedies under ORS 30.862 and 162.117 to 162.121 are supplemental and not mutually exclusive. [1993 c.768 §4; 1995 c.618 §29]
 
 ## Provenance & change history
 

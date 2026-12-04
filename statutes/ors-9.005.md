@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -64,7 +64,7 @@ ORS 9.005 — Definitions for ORS 9.005 to 9.757. Chapter 9 (Oregon State Bar; A
 
 (7) “Oregon State Bar,” “state bar” and “bar” mean the Oregon State Bar created by the State Bar Act set forth in ORS 9.005 to 9.757.
 
-(8) “Rules of procedure” means the rules of procedure relative to admission, discipline, resignation and reinstatement of licensees of the bar adopted by the board and approved by the Supreme Court. [1975 c.641 §2; 1979 c.252 §14; 1995 c.302 §15; 1997 c.249 §5; 2017 c.94 §3; 2023 c.72 §1; 2025 c.32 §1] 
+(8) “Rules of procedure” means the rules of procedure relative to admission, discipline, resignation and reinstatement of licensees of the bar adopted by the board and approved by the Supreme Court. [1975 c.641 §2; 1979 c.252 §14; 1995 c.302 §15; 1997 c.249 §5; 2017 c.94 §3; 2023 c.72 §1; 2025 c.32 §1]
 
 ## Provenance & change history
 

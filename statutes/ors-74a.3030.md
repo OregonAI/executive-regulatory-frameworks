@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,11 @@ ORS 74A.3030 — Erroneous execution of payment order. Chapter 74A (Funds Transf
 
 ## Full text
 
-74A.3030 Erroneous execution of payment order.
+74A.3030 Erroneous execution of payment order. (1) A receiving bank that executes the payment order of the sender by issuing a payment order in an amount greater than the amount of the sender’s order, or issues a payment order in execution of the sender’s order and then issues a duplicate order, is entitled to payment of the amount of the sender’s order under ORS 74A.4020 (3) if that subsection is otherwise satisfied. The bank is entitled to recover from the beneficiary of the erroneous order the excess payment received to the extent allowed by the law governing mistake and restitution.
 
-(1) A receiving bank that executes the payment order of the sender by issuing a payment order in an amount greater than the amount of the sender’s order, or issues a payment order in execution of the sender’s order and then issues a duplicate order, is entitled to payment of the amount of the sender’s order under ORS 74A.4020
+(2) A receiving bank that executes the payment order of the sender by issuing a payment order in an amount less than the amount of the sender’s order is entitled to payment of the amount of the sender’s order under ORS 74A.4020 (3) if that subsection is otherwise satisfied and the bank corrects its mistake by issuing an additional payment order for the benefit of the beneficiary of the sender’s order. If the error is not corrected, the issuer of the erroneous order is entitled to receive or retain payment from the sender of the order it accepted only to the extent of the amount of the erroneous order. This subsection does not apply if the receiving bank executes the sender’s payment order by issuing a payment order in an amount less than the amount of the sender’s order for the purpose of obtaining payment of its charges for services and expenses pursuant to instruction of the sender.
 
-(3) if that subsection is otherwise satisfied. The bank is entitled to recover from the beneficiary of the erroneous order the excess payment received to the extent allowed by the law governing mistake and restitution.
-
-(2) A receiving bank that executes the payment order of the sender by issuing a payment order in an amount less than the amount of the sender’s order is entitled to payment of the amount of the sender’s order under ORS 74A.4020
-
-(3) if that subsection is otherwise satisfied and the bank corrects its mistake by issuing an additional payment order for the benefit of the beneficiary of the sender’s order. If the error is not corrected, the issuer of the erroneous order is entitled to receive or retain payment from the sender of the order it accepted only to the extent of the amount of the erroneous order. This subsection does not apply if the receiving bank executes the sender’s payment order by issuing a payment order in an amount less than the amount of the sender’s order for the purpose of obtaining payment of its charges for services and expenses pursuant to instruction of the sender.
-
-(3) If a receiving bank executes the payment order of the sender by issuing a payment order to a beneficiary different from the beneficiary of the sender’s order and the funds transfer is completed on the basis of that error, the sender of the payment order that was erroneously executed and all previous senders in the funds transfer are not obliged to pay the payment orders they issued. The issuer of the erroneous order is entitled to recover from the beneficiary of the order the payment received to the extent allowed by the law covering mistake and restitution. [1991 c.442 §23] 
+(3) If a receiving bank executes the payment order of the sender by issuing a payment order to a beneficiary different from the beneficiary of the sender’s order and the funds transfer is completed on the basis of that error, the sender of the payment order that was erroneously executed and all previous senders in the funds transfer are not obliged to pay the payment orders they issued. The issuer of the erroneous order is entitled to recover from the beneficiary of the order the payment received to the extent allowed by the law covering mistake and restitution. [1991 c.442 §23]
 
 ## Provenance & change history
 

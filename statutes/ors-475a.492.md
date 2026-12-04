@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 475A.492 — Psilocybin Control and Regulation Fund. Chapter 475A (Chapter 4
 
 ## Full text
 
-475A.492 Psilocybin Control and Regulation Fund. The Psilocybin Control and Regulation Fund is established in the State Treasury, separate and distinct from the General Fund. Interest earned by the Psilocybin Control and Regulation Fund shall be credited to the fund. Moneys in the fund are continuously appropriated to the Oregon Health Authority to administer and enforce ORS 475A.210 to 475A.722. [2021 c.1 §69] (Prohibited Conduct) 
+475A.492 Psilocybin Control and Regulation Fund. The Psilocybin Control and Regulation Fund is established in the State Treasury, separate and distinct from the General Fund. Interest earned by the Psilocybin Control and Regulation Fund shall be credited to the fund. Moneys in the fund are continuously appropriated to the Oregon Health Authority to administer and enforce ORS 475A.210 to 475A.722. [2021 c.1 §69]
+
+(Prohibited Conduct)
 
 ## Provenance & change history
 

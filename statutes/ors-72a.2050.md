@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 72A.2050 — Firm offers. Chapter 72A (Leases), 2025 Edition.
 
 ## Full text
 
-72A.2050 Firm offers. An offer by a merchant to lease goods to or from another person in a signed record that by its terms gives assurance it will be held open is not revocable, for lack of consideration, during the time stated or, if no time is stated, for a reasonable time, but in no event may the period of irrevocability exceed three months. Any such term of assurance on a form supplied by the offeree must be separately signed by the offeror. [1989 c.676 §14; 2025 c.33 §20] 
+72A.2050 Firm offers. An offer by a merchant to lease goods to or from another person in a signed record that by its terms gives assurance it will be held open is not revocable, for lack of consideration, during the time stated or, if no time is stated, for a reasonable time, but in no event may the period of irrevocability exceed three months. Any such term of assurance on a form supplied by the offeree must be separately signed by the offeror. [1989 c.676 §14; 2025 c.33 §20]
 
 ## Provenance & change history
 

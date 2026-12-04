@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 33.075 — Compelling attendance of defendant. Chapter 33 (Special Proceedin
 
 ## Full text
 
-33.075 Compelling attendance of defendant.
-
-(1) If a person served with an order to appear under ORS 33.055 fails to appear at the time and place specified in the order, the court may issue any order or warrant necessary to compel the appearance of the defendant.
+33.075 Compelling attendance of defendant. (1) If a person served with an order to appear under ORS 33.055 fails to appear at the time and place specified in the order, the court may issue any order or warrant necessary to compel the appearance of the defendant.
 
 (2) A person against whom a complaint has been issued under ORS 33.065 may be cited to appear in lieu of custody as provided in ORS 133.055. If the person fails to appear at the time and place specified in the citation, the court may issue any order or warrant necessary to compel the appearance of the defendant.
 
@@ -60,13 +58,13 @@ ORS 33.075 — Compelling attendance of defendant. Chapter 33 (Special Proceedin
 
 (5) The sheriff shall return the warrant and the security deposit, if any, given to the sheriff by the defendant by the return day specified in the warrant.
 
-(6) When a warrant for contempt issued under subsection
+(6) When a warrant for contempt issued under subsection (2) of this section has been returned after having been served and the defendant does not appear on the return day, the court may do either or both of the following:
 
-(2) of this section has been returned after having been served and the defendant does not appear on the return day, the court may do either or both of the following: (a) Issue another warrant. (b) Proceed against the security deposited upon the arrest.
+(a) Issue another warrant.
 
-(7) If the court proceeds against the security under subsection
+(b) Proceed against the security deposited upon the arrest.
 
-(6) of this section and the sum specified is recovered, the court may award to any party to the action any or all of the money recovered as remedial damages. [1991 c.724 §7; 1993 c.196 §3; 2011 c.597 §119] 
+(7) If the court proceeds against the security under subsection (6) of this section and the sum specified is recovered, the court may award to any party to the action any or all of the money recovered as remedial damages. [1991 c.724 §7; 1993 c.196 §3; 2011 c.597 §119]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,23 @@ ORS 285A.346 — Purchases of assistance services for small businesses; grants; 
 
 ## Full text
 
-285A.346 Purchases of assistance services for small businesses; grants; requirements for providers of services; waiver of federal requirements. (1)(a) The Oregon Business Development Department may purchase business assistance services from public or private organizations for delivery to small businesses in this state or may provide grants to public or private organizations to support, aid, stimulate or otherwise affect the delivery of business assistance services to small businesses in this state. (b) For the purposes of ORS 285A.340 to 285A.349, “business assistance services” includes: (A) Basic business training, including elements of accounting, personnel management, marketing and tax compliance. (B) Counseling on business needs and problems, including but not limited to specialized assistance with intellectual property rights, federal research grants, international markets, lean manufacturing and electronic commerce. (C) Assistance in securing state and federal procurement contracts. (D) Assistance in securing Oregon suppliers for goods and services.
+285A.346 Purchases of assistance services for small businesses; grants; requirements for providers of services; waiver of federal requirements. (1)(a) The Oregon Business Development Department may purchase business assistance services from public or private organizations for delivery to small businesses in this state or may provide grants to public or private organizations to support, aid, stimulate or otherwise affect the delivery of business assistance services to small businesses in this state.
+
+(b) For the purposes of ORS 285A.340 to 285A.349, “business assistance services” includes:
+
+(A) Basic business training, including elements of accounting, personnel management, marketing and tax compliance.
+
+(B) Counseling on business needs and problems, including but not limited to specialized assistance with intellectual property rights, federal research grants, international markets, lean manufacturing and electronic commerce.
+
+(C) Assistance in securing state and federal procurement contracts.
+
+(D) Assistance in securing Oregon suppliers for goods and services.
 
 (2) An organization or association that receives state moneys for the purpose of providing business assistance services to small businesses shall comply, to the greatest extent feasible, with the state policies established under ORS 285A.340 to 285A.349.
 
-(3) To the extent that federal laws or regulations impose requirements that limit the payment of fees by recipients of business assistance services to small businesses, the department and the providers of those services shall apply for waivers of such federal requirements. [Formerly 285.125; 1999 c.509 §25; 2003 c.773 §6; 2007 c.804 §14; 2009 c.830 §30] Note: See note under 285A.340. 
+(3) To the extent that federal laws or regulations impose requirements that limit the payment of fees by recipients of business assistance services to small businesses, the department and the providers of those services shall apply for waivers of such federal requirements. [Formerly 285.125; 1999 c.509 §25; 2003 c.773 §6; 2007 c.804 §14; 2009 c.830 §30]
+
+Note: See note under 285A.340.
 
 ## Provenance & change history
 

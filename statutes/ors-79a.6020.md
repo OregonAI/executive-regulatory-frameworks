@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,17 +56,9 @@ ORS 79A.6020 — UCC 9-602. Waiver and variance of rights and duties. Chapter 79
 
 (3) ORS 79A.6070 (3), which deals with collection and enforcement of collateral;
 
-(4) ORS 79A.6080
+(4) ORS 79A.6080 (1) and 79A.6150 (3) to the extent that they deal with application or payment of noncash proceeds of collection, enforcement or disposition;
 
-(1) and 79A.6150
-
-(3) to the extent that they deal with application or payment of noncash proceeds of collection, enforcement or disposition;
-
-(5) ORS 79A.6080
-
-(1) and 79A.6150
-
-(4) to the extent that they require accounting for or payment of surplus proceeds of collateral;
+(5) ORS 79A.6080 (1) and 79A.6150 (4) to the extent that they require accounting for or payment of surplus proceeds of collateral;
 
 (6) ORS 79A.6090 to the extent that it imposes upon a secured party that takes possession of collateral without judicial process the duty to do so without breach of the peace;
 
@@ -82,7 +74,7 @@ ORS 79A.6020 — UCC 9-602. Waiver and variance of rights and duties. Chapter 79
 
 (12) ORS 79A.6240, which deals with permissible waivers; and
 
-(13) ORS 79A.6250 and 79A.6260, which deal with the secured party’s liability for failure to comply with this chapter. [Formerly 79.0602] 
+(13) ORS 79A.6250 and 79A.6260, which deal with the secured party’s liability for failure to comply with this chapter. [Formerly 79.0602]
 
 ## Provenance & change history
 

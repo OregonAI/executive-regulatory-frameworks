@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -57,13 +57,11 @@ ORS 420A.030 — Oregon Youth Authority Account. Chapter 420A (Chapter 420A), 20
 
 ## Full text
 
-420A.030 Oregon Youth Authority Account.
-
-(1) The Oregon Youth Authority Account is established in the General Fund of the State Treasury. Except for moneys otherwise designated by statute, all fees, assessments and other moneys received by the Oregon Youth Authority shall be paid into the State Treasury and credited to the account. All moneys in the account are appropriated continuously and shall be used by the youth authority for purposes authorized by law.
+420A.030 Oregon Youth Authority Account. (1) The Oregon Youth Authority Account is established in the General Fund of the State Treasury. Except for moneys otherwise designated by statute, all fees, assessments and other moneys received by the Oregon Youth Authority shall be paid into the State Treasury and credited to the account. All moneys in the account are appropriated continuously and shall be used by the youth authority for purposes authorized by law.
 
 (2) The youth authority shall keep a record of all moneys deposited in the account. The record shall indicate by separate cumulative accounts the sources from which the moneys are derived and the individual activity or program against which each withdrawal is charged.
 
-(3) The Oregon Youth Authority is authorized to accept gifts, grants and donations from any source to carry out the duties imposed upon the youth authority. [1995 c.422 §§10,11] 
+(3) The Oregon Youth Authority is authorized to accept gifts, grants and donations from any source to carry out the duties imposed upon the youth authority. [1995 c.422 §§10,11]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -77,7 +77,9 @@ ORS 285B.200 — Definitions for ORS 285B.200 to 285B.218. Chapter 285B (Chapter
 
 (5) “Qualified business” means any existing or proposed business located in this state that will produce substantial benefits for this state.
 
-(6) “Value-added agricultural industry” means an industry in which agricultural products have been processed, transformed or refined to the point where the products may be distributed to a final consumer without further processing, transformation or refining. The term also includes industries in which agricultural products are processed, transformed or refined for distribution to other than final consumers when such processing, transformation or refining represents a substantial increment in value as determined by the Oregon Business Development Department in consultation with the State Department of Agriculture. [Formerly 285.466; 1999 c.247 §4; 2007 c.804 §56; 2009 c.830 §71; 2012 c.73 §§1,2; 2016 c.116 §1] Note: 285B.200 to 285B.218 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 285B by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(6) “Value-added agricultural industry” means an industry in which agricultural products have been processed, transformed or refined to the point where the products may be distributed to a final consumer without further processing, transformation or refining. The term also includes industries in which agricultural products are processed, transformed or refined for distribution to other than final consumers when such processing, transformation or refining represents a substantial increment in value as determined by the Oregon Business Development Department in consultation with the State Department of Agriculture. [Formerly 285.466; 1999 c.247 §4; 2007 c.804 §56; 2009 c.830 §71; 2012 c.73 §§1,2; 2016 c.116 §1]
+
+Note: 285B.200 to 285B.218 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 285B by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,7 @@ ORS 87.750 — Definitions for ORS 87.750 to 87.777. Chapter 87 (Statutory Liens
 
 (3) “Inventory” means all grain purchased or received from agricultural producers, whether in bulk lots or in blended or packaged form. “Inventory” does not include the equipment or supplies of the person holding or owning the grain.
 
-(4) “Person” means individual, corporation, partnership, association, joint stock company, business trust, limited liability company, limited liability partnership, cooperative, government entity, unincorporated organization or other business entity. [1981 c.446 §2; 1983 c.141 §1; 1995 c.371 §10; 2001 c.301 §17] 
+(4) “Person” means individual, corporation, partnership, association, joint stock company, business trust, limited liability company, limited liability partnership, cooperative, government entity, unincorporated organization or other business entity. [1981 c.446 §2; 1983 c.141 §1; 1995 c.371 §10; 2001 c.301 §17]
 
 ## Provenance & change history
 

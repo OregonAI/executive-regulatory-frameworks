@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 52.770 — Notice of claim; content; service. Chapter 52 (Civil Actions; Sma
 
 ## Full text
 
-52.770 Notice of claim; content; service.
-
-(1) Upon the filing of a claim, the court shall issue a notice in the form prescribed by the court.
+52.770 Notice of claim; content; service. (1) Upon the filing of a claim, the court shall issue a notice in the form prescribed by the court.
 
 (2) The notice shall be directed to the defendant, naming the defendant, and shall contain a copy of the claim.
 
@@ -58,7 +56,19 @@ ORS 52.770 — Notice of claim; content; service. Chapter 52 (Civil Actions; Sma
 
 (4) If the amount or value claimed is less than $50, the notice and claim shall be served upon the defendant either in the manner provided for the service of summons and complaint in proceedings in the circuit courts or by certified mail, at the option of the plaintiff. If service by certified mail is attempted, the court shall mail the notice and claim by certified mail addressed to the defendant at the last-known mailing address of the defendant within the territorial jurisdiction of the court. The envelope shall be marked with the words “Deliver to Addressee Only” and “Return Receipt Requested.” The date of delivery appearing on the return receipt shall be prima facie evidence of the date on which the notice and claim was served upon the defendant. If service by certified mail is not successfully accomplished, the notice and claim shall be served in the manner provided for the service of summons and complaint in proceedings in the circuit courts.
 
-(5) The notice shall include a statement in substantially the following form: ______________________________________________________________________________ NOTICE TO DEFENDANT: READ THESE PAPERS CAREFULLY! Within 30 DAYS after receiving this notice you MUST do ONE of the following things: Pay the claim plus fees and service expenses paid by plaintiff OR Demand a hearing OR Demand a jury trial If you fail to do one of the above things within 30 DAYS after receiving this notice, then upon written request from the plaintiff, the court will enter a judgment against you for the amount claimed plus fees and service expenses paid by the plaintiff. If you have questions about this notice, you should contact the court immediately. ______________________________________________________________________________ [Formerly 55.045] 
+(5) The notice shall include a statement in substantially the following form: ______________________________________________________________________________ NOTICE TO DEFENDANT: READ THESE PAPERS CAREFULLY!
+
+Within 30 DAYS after receiving this notice you MUST do ONE of the following things:
+
+Pay the claim plus fees and service expenses paid by plaintiff OR
+
+Demand a hearing OR
+
+Demand a jury trial
+
+If you fail to do one of the above things within 30 DAYS after receiving this notice, then upon written request from the plaintiff, the court will enter a judgment against you for the amount claimed plus fees and service expenses paid by the plaintiff.
+
+If you have questions about this notice, you should contact the court immediately. ______________________________________________________________________________ [Formerly 55.045]
 
 ## Provenance & change history
 

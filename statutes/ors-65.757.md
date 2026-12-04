@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 65.757 — Judgment of revocation. Chapter 65 (Nonprofit Corporations), 2025
 
 ## Full text
 
-65.757 Judgment of revocation.
-
-(1) If after a hearing a court determines that one or more grounds for judicial revocation of authority described in ORS 65.751 exists, the court may enter a judgment revoking a foreign corporation’s authority to transact business in Oregon and specifying the effective date of the revocation. The clerk of the court shall deliver a certified copy of the judgment to the Secretary of State for filing.
+65.757 Judgment of revocation. (1) If after a hearing a court determines that one or more grounds for judicial revocation of authority described in ORS 65.751 exists, the court may enter a judgment revoking a foreign corporation’s authority to transact business in Oregon and specifying the effective date of the revocation. The clerk of the court shall deliver a certified copy of the judgment to the Secretary of State for filing.
 
 (2) The authority of a foreign corporation to transact business in Oregon ceases as of the date of the judgment of revocation.
 

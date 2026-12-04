@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 94.841 — Waiver of rights void. Chapter 94 (Real Property Development), 20
 
 ## Full text
 
-94.841 Waiver of rights void. Any condition, stipulation or provision in a sales agreement, lease or other legal document, that binds a purchaser to waive legal rights granted to the purchaser under ORS 94.803 and 94.807 to 94.945 against the developer shall be considered to be contrary to public policy and void. [1983 c.530 §28] 
+94.841 Waiver of rights void. Any condition, stipulation or provision in a sales agreement, lease or other legal document, that binds a purchaser to waive legal rights granted to the purchaser under ORS 94.803 and 94.807 to 94.945 against the developer shall be considered to be contrary to public policy and void. [1983 c.530 §28]
 
 ## Provenance & change history
 

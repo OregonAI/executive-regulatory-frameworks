@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,15 @@ ORS 90.388 — Disclosure of immigration or citizenship status of applicant, ten
 
 ## Full text
 
-90.388 Disclosure of immigration or citizenship status of applicant, tenant or family member prohibited; remedies.
+90.388 Disclosure of immigration or citizenship status of applicant, tenant or family member prohibited; remedies. (1) A landlord may not, with the intent or purpose of harassing, retaliating against or intimidating, disclose or threaten to disclose the immigration or citizenship status of an applicant, a tenant or a member of an applicant’s or a tenant’s household.
 
-(1) A landlord may not, with the intent or purpose of harassing, retaliating against or intimidating, disclose or threaten to disclose the immigration or citizenship status of an applicant, a tenant or a member of an applicant’s or a tenant’s household.
+(2) A violation of this section or ORS 90.306 is:
 
-(2) A violation of this section or ORS 90.306 is: (a) Considered a violation of ORS 90.390
+(a) Considered a violation of ORS 90.390 (1) and subject to ORS 90.390 (2) and (3); and
 
-(1) and subject to ORS 90.390
+(b) Only for purposes of ORS 659A.885, considered an unlawful practice and subject to remedies under ORS 659A.885. [2025 c.226 §3]
 
-(2) and (3); and (b) Only for purposes of ORS 659A.885, considered an unlawful practice and subject to remedies under ORS 659A.885. [2025 c.226 §3] Note: 90.388 was added to and made a part of ORS chapter 90 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+Note: 90.388 was added to and made a part of ORS chapter 90 by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

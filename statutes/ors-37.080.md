@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,11 +50,19 @@ ORS 37.080 — Required disclosures relating to conflicts of interest. Chapter 3
 
 37.080 Required disclosures relating to conflicts of interest. A court may not appoint a person as a receiver unless the person first:
 
-(1) Discloses whether the person: (a) Is an affiliate of a party to the receivership; (b) Has an interest materially adverse to an interest of a party to the receivership; (c) Has a material financial interest in the outcome of the action, other than compensation approved by the court; (d) Has a debtor-creditor relationship with the owner; or (e) Holds an equity interest in a party to the receivership, other than a noncontrolling interest in a publicly traded company; and
+(1) Discloses whether the person:
 
-(2) Affirms under oath that the person’s disclosure under subsection
+(a) Is an affiliate of a party to the receivership;
 
-(1) of this section is true and complete. [2017 c.358 §8] 
+(b) Has an interest materially adverse to an interest of a party to the receivership;
+
+(c) Has a material financial interest in the outcome of the action, other than compensation approved by the court;
+
+(d) Has a debtor-creditor relationship with the owner; or
+
+(e) Holds an equity interest in a party to the receivership, other than a noncontrolling interest in a publicly traded company; and
+
+(2) Affirms under oath that the person’s disclosure under subsection (1) of this section is true and complete. [2017 c.358 §8]
 
 ## Provenance & change history
 

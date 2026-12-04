@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 35.615 — Restrictions on future use of property acquired adjacent to roadw
 
 ## Full text
 
-35.615 Restrictions on future use of property acquired adjacent to roadway. After an appropriation of land and property authorized by ORS 35.605 has been made, the land and property so appropriated adjoining the boundaries of any road, street or highway and not actually occupied by the road, street or highway, may, by appropriate ordinance or resolution, be declared subject to and burdened with the restrictions upon the future use and occupation thereof that are considered necessary for protecting the full use and enjoyment by the public of the road, street or highway. Such land and property may thereafter be sold by the condemner subject to the declared restrictions and the proceeds of the sale applied and accounted for as may be provided by the charter, charter ordinances or ordinances of, or law governing the condemner. The deed or other conveyance of such land and property shall contain the restrictions and all such land and property shall be sold, burdened with and subject to the restrictions. [Formerly 281.530] 
+35.615 Restrictions on future use of property acquired adjacent to roadway. After an appropriation of land and property authorized by ORS 35.605 has been made, the land and property so appropriated adjoining the boundaries of any road, street or highway and not actually occupied by the road, street or highway, may, by appropriate ordinance or resolution, be declared subject to and burdened with the restrictions upon the future use and occupation thereof that are considered necessary for protecting the full use and enjoyment by the public of the road, street or highway. Such land and property may thereafter be sold by the condemner subject to the declared restrictions and the proceeds of the sale applied and accounted for as may be provided by the charter, charter ordinances or ordinances of, or law governing the condemner. The deed or other conveyance of such land and property shall contain the restrictions and all such land and property shall be sold, burdened with and subject to the restrictions. [Formerly 281.530]
 
 ## Provenance & change history
 

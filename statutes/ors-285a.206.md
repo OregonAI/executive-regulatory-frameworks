@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 285A.206 — Department to prepare financial statements; contents; reporting
 
 ## Full text
 
-285A.206 Department to prepare financial statements; contents; reporting period.
-
-(1) In each calendar year, the Oregon Business Development Department shall prepare, in accordance with generally accepted governmental accounting principles, a financial statement for individual funding programs as required by law.
+285A.206 Department to prepare financial statements; contents; reporting period. (1) In each calendar year, the Oregon Business Development Department shall prepare, in accordance with generally accepted governmental accounting principles, a financial statement for individual funding programs as required by law.
 
 (2) The financial statements required by this section shall record and summarize all the financial transactions during the reporting period that involved moneys credited to a fund or account and shall describe the financial condition of the fund or an account at the end of the reporting period. The reporting period for financial statements required by this section shall be the fiscal year commencing on July 1 and ending on June 30.
 
 (3) The financial statements required by this section shall be in a form prescribed by the Secretary of State.
 
-(4) Each financial statement required by this section shall describe the financial transactions and condition of a single fund and shall be submitted to the Governor, the President of the Senate and the Speaker of the House of Representatives not later than December 31 in each year. [Formerly 285.095; 1999 c.509 §10; 2003 c.167 §10; 2007 c.804 §9; 2009 c.830 §25] 
+(4) Each financial statement required by this section shall describe the financial transactions and condition of a single fund and shall be submitted to the Governor, the President of the Senate and the Speaker of the House of Representatives not later than December 31 in each year. [Formerly 285.095; 1999 c.509 §10; 2003 c.167 §10; 2007 c.804 §9; 2009 c.830 §25]
 
 ## Provenance & change history
 

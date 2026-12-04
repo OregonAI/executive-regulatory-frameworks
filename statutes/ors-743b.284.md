@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 743B.284 — Alternative mechanism for disclosure of costs and charges. Chap
 
 ## Full text
 
-743B.284 Alternative mechanism for disclosure of costs and charges. The Director of the Department of Consumer and Business Services may waive the requirements of ORS 743B.281 or 743B.282 to allow an insurer to use an alternative disclosure mechanism, provided that the mechanism enables enrollees to access information substantially similar to or more extensive than the information disclosed in ORS 743B.281 or 743B.282. [Formerly 743.883] Note: See note under 743B.275. 
+743B.284 Alternative mechanism for disclosure of costs and charges. The Director of the Department of Consumer and Business Services may waive the requirements of ORS 743B.281 or 743B.282 to allow an insurer to use an alternative disclosure mechanism, provided that the mechanism enables enrollees to access information substantially similar to or more extensive than the information disclosed in ORS 743B.281 or 743B.282. [Formerly 743.883]
+
+Note: See note under 743B.275.
 
 ## Provenance & change history
 

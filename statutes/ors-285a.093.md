@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -72,7 +72,7 @@ ORS 285A.093 — Board duties; rules. Chapter 285A (Chapter 285A), 2025 Edition.
 
 (5) Prepare and submit to the director suggested administrative rules that the board determines are necessary for the operation of the programs under the direction of the authority.
 
-(6) Establish policies and procedures for loan and grant programs administered by the authority, except for the seismic rehabilitation grant program administered under ORS 401.910. [2009 c.830 §2; 2011 c.48 §1; 2013 c.782 §3] 
+(6) Establish policies and procedures for loan and grant programs administered by the authority, except for the seismic rehabilitation grant program administered under ORS 401.910. [2009 c.830 §2; 2011 c.48 §1; 2013 c.782 §3]
 
 ## Provenance & change history
 

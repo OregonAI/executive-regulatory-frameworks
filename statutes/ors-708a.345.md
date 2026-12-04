@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,11 +56,7 @@ ORS 708A.345 — Obligations secured by government obligations or shares of mutu
 
 (3) Obligations of the State of Oregon or any county, city, school district, port district or other public body with the power to levy taxes issued pursuant to the Constitution or statutes of the State of Oregon or the charter or ordinances of any county or city within the State of Oregon, if the issuing body has not been in default with respect to the payment of principal or interest on any of its obligations within five years preceding the date of the investment; or
 
-(4) Shares in any mutual fund or unit trust, the assets of which are invested solely in obligations of the type described in subsections
-
-(1) to
-
-(3) of this section. [1997 c.631 §154] 
+(4) Shares in any mutual fund or unit trust, the assets of which are invested solely in obligations of the type described in subsections (1) to (3) of this section. [1997 c.631 §154]
 
 ## Provenance & change history
 

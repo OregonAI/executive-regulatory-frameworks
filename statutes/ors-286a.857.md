@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 286A.857 — Article XI-G Bond Administration Fund; purposes. Chapter 286A (
 
 ## Full text
 
-286A.857 Article XI-G Bond Administration Fund; purposes.
+286A.857 Article XI-G Bond Administration Fund; purposes. (1) The Article XI-G Bond Administration Fund is established in the State Treasury, separate and distinct from the General Fund, or with a third party under contract with the Oregon Department of Administrative Services and approved by the State Treasurer. Moneys in the Article XI-G Bond Administration Fund may be invested as provided in ORS 286A.025 and 293.701 to 293.857, and interest earned on the fund must be credited to the fund. Moneys credited to the Article XI-G Bond Administration Fund are continuously appropriated to the department for payment of bond-related costs. The department shall credit to the fund:
 
-(1) The Article XI-G Bond Administration Fund is established in the State Treasury, separate and distinct from the General Fund, or with a third party under contract with the Oregon Department of Administrative Services and approved by the State Treasurer. Moneys in the Article XI-G Bond Administration Fund may be invested as provided in ORS 286A.025 and 293.701 to 293.857, and interest earned on the fund must be credited to the fund. Moneys credited to the Article XI-G Bond Administration Fund are continuously appropriated to the department for payment of bond-related costs. The department shall credit to the fund: (a) Proceeds of Article XI-G bonds that were issued to pay bond-related costs; and (b) Moneys appropriated or otherwise provided by the Legislative Assembly for deposit in the fund.
+(a) Proceeds of Article XI-G bonds that were issued to pay bond-related costs; and
 
-(2) At the request of the department, the State Treasurer may create or cause to be created separate accounts in the Article XI-G Bond Administration Fund. [2015 c.828 §11] 
+(b) Moneys appropriated or otherwise provided by the Legislative Assembly for deposit in the fund.
+
+(2) At the request of the department, the State Treasurer may create or cause to be created separate accounts in the Article XI-G Bond Administration Fund. [2015 c.828 §11]
 
 ## Provenance & change history
 

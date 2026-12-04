@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,11 @@ ORS 24.300 — Prejudgment and judgment interest. Chapter 24 (Enforcement and Re
 
 ## Full text
 
-24.300 Prejudgment and judgment interest.
-
-(1) With respect to a foreign-money claim, recovery of prejudgment or preaward interest and the rate of interest to be applied in the action or distribution proceeding, except as provided in subsection
-
-(2) of this section, are matters of the substantive law governing the right to recovery under the conflict of laws rules of this state.
+24.300 Prejudgment and judgment interest. (1) With respect to a foreign-money claim, recovery of prejudgment or preaward interest and the rate of interest to be applied in the action or distribution proceeding, except as provided in subsection (2) of this section, are matters of the substantive law governing the right to recovery under the conflict of laws rules of this state.
 
 (2) The court or arbitrator shall increase or decrease the amount of prejudgment or preaward interest otherwise payable in a judgment or award in foreign money to the extent required by the law of this state governing a failure to make or accept an offer of settlement or offer of judgment, or conduct by a party or its attorney causing undue delay or expense.
 
-(3) A judgment or award on a foreign-money claim bears interest at the rate applicable to judgments of this state. [1991 c.202 §10] 
+(3) A judgment or award on a foreign-money claim bears interest at the rate applicable to judgments of this state. [1991 c.202 §10]
 
 ## Provenance & change history
 

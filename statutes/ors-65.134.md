@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 65.134 — Consideration. Chapter 65 (Nonprofit Corporations), 2025 Edition.
 
 ## Full text
 
-65.134 Consideration. Except as provided in the corporation’s articles of incorporation or bylaws, a corporation may admit members for no consideration or for such consideration as is determined by the board of directors. [1989 c.1010 §40; 2019 c.174 §29] 
+65.134 Consideration. Except as provided in the corporation’s articles of incorporation or bylaws, a corporation may admit members for no consideration or for such consideration as is determined by the board of directors. [1989 c.1010 §40; 2019 c.174 §29]
 
 ## Provenance & change history
 

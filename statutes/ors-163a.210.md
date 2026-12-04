@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,11 @@ ORS 163A.210 — Provision of records by Oregon Youth Authority and juvenile dep
 
 ## Full text
 
-163A.210 Provision of records by Oregon Youth Authority and juvenile department. Notwithstanding ORS 419A.257 or any other provision of law, the Oregon Youth Authority and the juvenile department may disclose and provide copies of reports and other materials relating to a child, ward, youth or adjudicated youth’s history and prognosis to the Psychiatric Security Review Board or the State Board of Parole and Post-Prison Supervision in order for the boards to determine whether to reclassify the person as a level one or a level two sex offender or relieve the person from the obligation to report as a sex offender, as described in ORS 163A.125, or whether to classify a person who is an existing registrant into one of the three levels described in ORS 163A.100, as required by section 7, chapter 708, Oregon Laws 2013. [2015 c.820 §21; 2017 c.442 §32; 2017 c.488 §6; 2021 c.489 §15] Note: See note under 163A.200. RELEASE OF INFORMATION 
+163A.210 Provision of records by Oregon Youth Authority and juvenile department. Notwithstanding ORS 419A.257 or any other provision of law, the Oregon Youth Authority and the juvenile department may disclose and provide copies of reports and other materials relating to a child, ward, youth or adjudicated youth’s history and prognosis to the Psychiatric Security Review Board or the State Board of Parole and Post-Prison Supervision in order for the boards to determine whether to reclassify the person as a level one or a level two sex offender or relieve the person from the obligation to report as a sex offender, as described in ORS 163A.125, or whether to classify a person who is an existing registrant into one of the three levels described in ORS 163A.100, as required by section 7, chapter 708, Oregon Laws 2013. [2015 c.820 §21; 2017 c.442 §32; 2017 c.488 §6; 2021 c.489 §15]
+
+Note: See note under 163A.200.
+
+RELEASE OF INFORMATION
 
 ## Provenance & change history
 

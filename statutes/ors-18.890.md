@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 18.890 — Debtor’s bond. Chapter 18 (Judgments), 2025 Edition.
 
 ## Full text
 
-18.890 Debtor’s bond. If a sheriff is instructed by a judgment creditor to levy on tangible personal property by seizing the property for later sale or by securing the property under ORS 18.880 for later sale, the sheriff may permit the judgment debtor to retain custody and use of all or part of the property until the sale is made if the judgment debtor files with the sheriff a good and sufficient bond or irrevocable letter of credit indemnifying the sheriff against any loss to the sheriff by reason of failure of the judgment debtor to deliver the property at the time and place of sale. The bond or irrevocable letter of credit must be in an amount equal to twice the value of the property, as estimated by the sheriff. A sheriff is not discharged from liability to the judgment creditor for property by reason of the filing of a bond or letter of credit under this section. [2005 c.542 §14] (Challenge to Writ of Execution) 
+18.890 Debtor’s bond. If a sheriff is instructed by a judgment creditor to levy on tangible personal property by seizing the property for later sale or by securing the property under ORS 18.880 for later sale, the sheriff may permit the judgment debtor to retain custody and use of all or part of the property until the sale is made if the judgment debtor files with the sheriff a good and sufficient bond or irrevocable letter of credit indemnifying the sheriff against any loss to the sheriff by reason of failure of the judgment debtor to deliver the property at the time and place of sale. The bond or irrevocable letter of credit must be in an amount equal to twice the value of the property, as estimated by the sheriff. A sheriff is not discharged from liability to the judgment creditor for property by reason of the filing of a bond or letter of credit under this section. [2005 c.542 §14]
+
+(Challenge to Writ of Execution)
 
 ## Provenance & change history
 

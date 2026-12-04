@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 543A.140 — Terms, limitations and conditions of water right. Chapter 543A 
 
 ## Full text
 
-543A.140 Terms, limitations and conditions of water right.
+543A.140 Terms, limitations and conditions of water right. (1) The Water Resources Department may issue a water right to any applicant for reauthorization of a federally licensed project whose proposed water use complies with the standards set forth in ORS 543A.025. Every water right for a federally licensed project shall provide as a condition that the water right holder may not operate the federally licensed project unless the water right holder is authorized to operate the project by the Federal Energy Regulatory Commission.
 
-(1) The Water Resources Department may issue a water right to any applicant for reauthorization of a federally licensed project whose proposed water use complies with the standards set forth in ORS 543A.025. Every water right for a federally licensed project shall provide as a condition that the water right holder may not operate the federally licensed project unless the water right holder is authorized to operate the project by the Federal Energy Regulatory Commission.
-
-(2) The department may approve an application for reauthorization for less water than applied for, or upon terms, limitations and conditions necessary for the protection of the public interest. [1997 c.449 §28] 
+(2) The department may approve an application for reauthorization for less water than applied for, or upon terms, limitations and conditions necessary for the protection of the public interest. [1997 c.449 §28]
 
 ## Provenance & change history
 

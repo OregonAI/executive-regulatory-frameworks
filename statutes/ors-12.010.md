@@ -23,7 +23,7 @@ enacted: 1979
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 12.010 — Time of commencing actions. Chapter 12 (Limitations of Actions an
 
 ## Full text
 
-12.010 Time of commencing actions. Actions shall only be commenced within the periods prescribed in this chapter, after the cause of action shall have accrued, except where a different limitation is prescribed by statute. [Amended by 1979 c.284 §43] 
+12.010 Time of commencing actions. Actions shall only be commenced within the periods prescribed in this chapter, after the cause of action shall have accrued, except where a different limitation is prescribed by statute. [Amended by 1979 c.284 §43]
 
 ## Provenance & change history
 

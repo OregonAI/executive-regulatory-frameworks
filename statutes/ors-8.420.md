@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,47 @@ ORS 8.420 — Qualifications and certification of shorthand reporters. Chapter 8
 
 ## Full text
 
-8.420 Qualifications and certification of shorthand reporters.
-
-(1) The State Court Administrator shall verify the qualifications of shorthand reporters to be certified and shall issue the certificate of shorthand reporter to qualified applicants.
+8.420 Qualifications and certification of shorthand reporters. (1) The State Court Administrator shall verify the qualifications of shorthand reporters to be certified and shall issue the certificate of shorthand reporter to qualified applicants.
 
 (2) The administrator shall adopt policies necessary to administer ORS 8.415 to 8.455 and may appoint any committees necessary to function in accordance with ORS 8.415 to 8.455.
 
-(3) The administrator shall: (a) Adopt policies establishing the qualifications necessary for the issuance of a certificate of certified shorthand reporter. A shorthand reporter may be certified to perform stenographic reporting, voicewriting reporting, or both. (b) Determine the qualifications of persons applying for certificates under ORS 8.415 to 8.455. (c) Adopt policies for the examination of applicants and the issuing of certificates under ORS 8.415 to 8.455. (d) Grant certificates to qualified applicants upon compliance with ORS 8.415 to 8.455 and policies of the administrator. (e) Establish continuing education requirements for renewal of certificates. (f) Collect fees as set by the administrator. (g) Require the regular renewal of all certificates. (h) Establish a code of conduct and grounds for disciplinary action. (i) Investigate complaints regarding court reporters.
+(3) The administrator shall:
 
-(4) The Certified Shorthand Reporters Advisory Committee shall recommend: (a) Standards establishing the qualifications necessary for the issuance of a certificate of certified shorthand reporter; (b) Qualifications required of persons applying for certificates under ORS 8.415 to 8.455; (c) Procedures for the examination of applicants and the issuing of certificates under ORS 8.415 to 8.455; (d) Certificates be granted by the administrator to qualified applicants upon compliance with ORS 8.415 to 8.455 and policies of the administrator; (e) Continuing education requirements for renewal of certificates; (f) A code of conduct and grounds for suspension or revocation of certificates or other disciplinary action to the administrator; (g) Investigation of complaints regarding court reporters at the direction of the administrator; and (h) Any corrective action that may be required. [Formerly 703.402; 1997 c.249 §4; 2005 c.22 §2; 2013 c.155 §4; 2013 c.470 §2] 
+(a) Adopt policies establishing the qualifications necessary for the issuance of a certificate of certified shorthand reporter. A shorthand reporter may be certified to perform stenographic reporting, voicewriting reporting, or both.
+
+(b) Determine the qualifications of persons applying for certificates under ORS 8.415 to 8.455.
+
+(c) Adopt policies for the examination of applicants and the issuing of certificates under ORS 8.415 to 8.455.
+
+(d) Grant certificates to qualified applicants upon compliance with ORS 8.415 to 8.455 and policies of the administrator.
+
+(e) Establish continuing education requirements for renewal of certificates.
+
+(f) Collect fees as set by the administrator.
+
+(g) Require the regular renewal of all certificates.
+
+(h) Establish a code of conduct and grounds for disciplinary action.
+
+(i) Investigate complaints regarding court reporters.
+
+(4) The Certified Shorthand Reporters Advisory Committee shall recommend:
+
+(a) Standards establishing the qualifications necessary for the issuance of a certificate of certified shorthand reporter;
+
+(b) Qualifications required of persons applying for certificates under ORS 8.415 to 8.455;
+
+(c) Procedures for the examination of applicants and the issuing of certificates under ORS 8.415 to 8.455;
+
+(d) Certificates be granted by the administrator to qualified applicants upon compliance with ORS 8.415 to 8.455 and policies of the administrator;
+
+(e) Continuing education requirements for renewal of certificates;
+
+(f) A code of conduct and grounds for suspension or revocation of certificates or other disciplinary action to the administrator;
+
+(g) Investigation of complaints regarding court reporters at the direction of the administrator; and
+
+(h) Any corrective action that may be required. [Formerly 703.402; 1997 c.249 §4; 2005 c.22 §2; 2013 c.155 §4; 2013 c.470 §2]
 
 ## Provenance & change history
 

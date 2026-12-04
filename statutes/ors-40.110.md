@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 40.110 — Rule 306. Instructions on the burden of persuasion. Chapter 40 (E
 
 ## Full text
 
-40.110 Rule 306. Instructions on the burden of persuasion. The court shall instruct the jury as to which party bears the applicable burden of persuasion on each issue only after all of the evidence in the case has been received. [1981 c.892 §15] 
+40.110 Rule 306. Instructions on the burden of persuasion. The court shall instruct the jury as to which party bears the applicable burden of persuasion on each issue only after all of the evidence in the case has been received. [1981 c.892 §15]
 
 ## Provenance & change history
 

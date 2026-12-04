@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 87.490 — Priority of lien upon actions and judgments. Chapter 87 (Statutor
 
 ## Full text
 
-87.490 Priority of lien upon actions and judgments.
+87.490 Priority of lien upon actions and judgments. (1) Except for tax liens, prior encumbrances and prior liens of record on the real or personal property subject to the lien created by ORS 87.445, the lien created by ORS 87.445 is superior to all other liens, including a lien created by ORS 147.285.
 
-(1) Except for tax liens, prior encumbrances and prior liens of record on the real or personal property subject to the lien created by ORS 87.445, the lien created by ORS 87.445 is superior to all other liens, including a lien created by ORS 147.285.
-
-(2) When the lien of an attorney created under ORS 87.445 attaches to a judgment allowing or enforcing a client’s lien, the attorney’s lien has the same priority as the client’s lien with regard to personal or real property subject to the client’s lien. [1975 c.648 §68 (enacted in lieu of 87.495); 2003 c.576 §343; 2005 c.383 §12] 
+(2) When the lien of an attorney created under ORS 87.445 attaches to a judgment allowing or enforcing a client’s lien, the attorney’s lien has the same priority as the client’s lien with regard to personal or real property subject to the client’s lien. [1975 c.648 §68 (enacted in lieu of 87.495); 2003 c.576 §343; 2005 c.383 §12]
 
 ## Provenance & change history
 

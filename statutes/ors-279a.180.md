@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,7 +60,7 @@ ORS 279A.180 — Purchases through federal programs. Chapter 279A (Public Contra
 
 (1) The procurement is made in accordance with rules adopted by the contracting agency for procurements under this section; and
 
-(2) The procurement is made under 10 U.S.C. 381, the Electronic Government Act of 2002 (P.L. 107-347) or other federal law that is, as determined by the Director of the Oregon Department of Administrative Services or a local contract review board, similar to 10 U.S.C. 381 or section 211 of the Electronic Government Act of 2002 in effectuating or promoting transfers of property to contracting agencies. [2003 c.794 §22] 
+(2) The procurement is made under 10 U.S.C. 381, the Electronic Government Act of 2002 (P.L. 107-347) or other federal law that is, as determined by the Director of the Oregon Department of Administrative Services or a local contract review board, similar to 10 U.S.C. 381 or section 211 of the Electronic Government Act of 2002 in effectuating or promoting transfers of property to contracting agencies. [2003 c.794 §22]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 52.520 — Depositions of witnesses as condition to postponement. Chapter 52
 
 ## Full text
 
-52.520 Depositions of witnesses as condition to postponement. An application for the postponement of the trial shall not be granted unless the party applying therefor, if required by the adverse party, consents to take the deposition of any witness of the adverse party then in attendance upon the court. If the consent is given, the justice shall take the deposition, and it may be read on the trial, subject to the same objection as if the witness were present and gave the testimony orally. 
+52.520 Depositions of witnesses as condition to postponement. An application for the postponement of the trial shall not be granted unless the party applying therefor, if required by the adverse party, consents to take the deposition of any witness of the adverse party then in attendance upon the court. If the consent is given, the justice shall take the deposition, and it may be read on the trial, subject to the same objection as if the witness were present and gave the testimony orally.
 
 ## Provenance & change history
 

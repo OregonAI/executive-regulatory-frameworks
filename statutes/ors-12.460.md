@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,9 @@ ORS 12.460 — Claims to which statutes apply. Chapter 12 (Limitations of Action
 
 (1) Accruing after January 1, 1988; or
 
-(2) Asserted in a civil action or proceeding more than one year after January 1, 1988, but it does not revive a claim barred before January 1, 1988. [1987 c.536 §5] Note: See note under 12.410. 
+(2) Asserted in a civil action or proceeding more than one year after January 1, 1988, but it does not revive a claim barred before January 1, 1988. [1987 c.536 §5]
+
+Note: See note under 12.410.
 
 ## Provenance & change history
 

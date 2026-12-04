@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,7 +53,15 @@ ORS 94.823 — Notice of intent to sell timeshares; form and content; rules. Cha
 
 94.823 Notice of intent to sell timeshares; form and content; rules. A developer shall submit a notice to the Real Estate Commissioner informing the commissioner of the developer’s intent to sell timeshares in Oregon. The form and content of the notice shall be established by rule by the commissioner, but shall include at least:
 
-(1) The name and business and residence addresses of: (a) The developer; (b) The developer’s agent; (c) The designated managing entity; and (d) Any person selling the timeshare plan within Oregon.
+(1) The name and business and residence addresses of:
+
+(a) The developer;
+
+(b) The developer’s agent;
+
+(c) The designated managing entity; and
+
+(d) Any person selling the timeshare plan within Oregon.
 
 (2) An explanation of the timeshare form of ownership to be offered under the timeshare plan.
 
@@ -69,7 +77,11 @@ ORS 94.823 — Notice of intent to sell timeshares; form and content; rules. Cha
 
 (8) The name and address of the accommodations and facilities and the schedule for completing any improvements not complete at the time of filing.
 
-(9) The financial obligation of a purchaser, excluding the initial purchase price and including: (a) Additional charges and common expenses to which the purchaser may be subject, whether or not in the form of an assessment; and (b) An estimated operating budget and schedule of estimated common expenses.
+(9) The financial obligation of a purchaser, excluding the initial purchase price and including:
+
+(a) Additional charges and common expenses to which the purchaser may be subject, whether or not in the form of an assessment; and
+
+(b) An estimated operating budget and schedule of estimated common expenses.
 
 (10) A copy of the timeshare instrument or notice of timeshare plan as required under ORS 94.818.
 
@@ -81,7 +93,7 @@ ORS 94.823 — Notice of intent to sell timeshares; form and content; rules. Cha
 
 (14) If any portion of the timeshare property is located outside the state, proof that the developer has recorded the notice of timeshare plan as required under ORS 94.833 (1).
 
-(15) Any other information the commissioner may determine is necessary. [1983 c.530 §19; 2003 c.14 §37] 
+(15) Any other information the commissioner may determine is necessary. [1983 c.530 §19; 2003 c.14 §37]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 37.120 — Duties of receiver. Chapter 37 (Receivership), 2025 Edition.
 
 ## Full text
 
-37.120 Duties of receiver.
-
-(1) A receiver shall notify all federal and state taxing and applicable regulatory agencies of the receiver’s appointment in accordance with any applicable laws imposing this duty, including 26 U.S.C. 6036.
+37.120 Duties of receiver. (1) A receiver shall notify all federal and state taxing and applicable regulatory agencies of the receiver’s appointment in accordance with any applicable laws imposing this duty, including 26 U.S.C. 6036.
 
 (2) A receiver shall comply with applicable law.
 
 (3) If appointed with respect to any real property, a receiver shall file with the recorder of the county in which the real property is located a certified copy of the order of appointment, together with a legal description of the real property if one is not included in the order.
 
-(4) The court appointing a receiver may impose additional duties on the receiver at any time. The court may limit, expand or modify duties imposed by the court on a receiver at any time. [2017 c.358 §12] 
+(4) The court appointing a receiver may impose additional duties on the receiver at any time. The court may limit, expand or modify duties imposed by the court on a receiver at any time. [2017 c.358 §12]
 
 ## Provenance & change history
 

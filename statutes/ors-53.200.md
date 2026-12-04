@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 53.200 — Trial by court or jury. Chapter 53 (Criminal Actions), 2025 Editi
 
 ## Full text
 
-53.200 Trial by court or jury. Upon a plea of not guilty, if the defendant does not then demand a trial by jury, the justice shall proceed to try the issue. [Formerly 156.110] 
+53.200 Trial by court or jury. Upon a plea of not guilty, if the defendant does not then demand a trial by jury, the justice shall proceed to try the issue. [Formerly 156.110]
 
 ## Provenance & change history
 

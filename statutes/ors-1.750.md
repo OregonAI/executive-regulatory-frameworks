@@ -23,7 +23,7 @@ enacted: 1977
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 1.750 — Legislative Counsel to publish rules. Chapter 1 (Courts and Judici
 
 ## Full text
 
-1.750 Legislative Counsel to publish rules. The Legislative Counsel shall cause the rules which have become effective under ORS 1.735, as they may be amended, repealed or supplemented by the Legislative Assembly, to be arranged, indexed, printed, published and annotated in the Oregon Revised Statutes. [1977 c.890 §6] 
+1.750 Legislative Counsel to publish rules. The Legislative Counsel shall cause the rules which have become effective under ORS 1.735, as they may be amended, repealed or supplemented by the Legislative Assembly, to be arranged, indexed, printed, published and annotated in the Oregon Revised Statutes. [1977 c.890 §6]
 
 ## Provenance & change history
 

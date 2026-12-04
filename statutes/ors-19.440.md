@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 19.440 — Award of attorney fees authorized by statute. Chapter 19 (Appeals
 
 ## Full text
 
-19.440 Award of attorney fees authorized by statute.
-
-(1) If a statute of this state authorizes or requires an award of attorney fees to a party to a proceeding, but does not expressly authorize or require that award on appeal, judicial review or other appellate review of the decision in the proceeding, and does not expressly prohibit that award on an appeal, judicial review or other appellate review, the statute shall be construed as authorizing or requiring the award of attorney fees on appeal, judicial review or other appellate review of the decision in the proceeding, including any denial of a petition for review by the Supreme Court in the proceeding.
+19.440 Award of attorney fees authorized by statute. (1) If a statute of this state authorizes or requires an award of attorney fees to a party to a proceeding, but does not expressly authorize or require that award on appeal, judicial review or other appellate review of the decision in the proceeding, and does not expressly prohibit that award on an appeal, judicial review or other appellate review, the statute shall be construed as authorizing or requiring the award of attorney fees on appeal, judicial review or other appellate review of the decision in the proceeding, including any denial of a petition for review by the Supreme Court in the proceeding.
 
 (2) If a statute of this state authorizes or requires an award of attorney fees to a party to a proceeding, but does not expressly authorize or require an award of attorney fees in a mandamus proceeding arising out of the original proceeding, the statute shall be construed as authorizing or requiring the award of attorney fees in the mandamus proceeding.
 
-(3) The provisions of this section apply to statutes that authorize or require the award of attorney fees in administrative proceedings in addition to statutes that authorize or require the award of attorney fees in civil proceedings in courts. [Formerly 19.220; 2011 c.513 §1] 
+(3) The provisions of this section apply to statutes that authorize or require the award of attorney fees in administrative proceedings in addition to statutes that authorize or require the award of attorney fees in civil proceedings in courts. [Formerly 19.220; 2011 c.513 §1]
 
 ## Provenance & change history
 

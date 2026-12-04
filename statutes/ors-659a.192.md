@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,13 @@ ORS 659A.192 — Leave to attend criminal proceeding; undue hardship on employer
 
 ## Full text
 
-659A.192 Leave to attend criminal proceeding; undue hardship on employer; scheduling criminal proceeding.
+659A.192 Leave to attend criminal proceeding; undue hardship on employer; scheduling criminal proceeding. (1) As used in this section, “undue hardship” means a significant difficulty and expense to a business and includes consideration of the size of the covered employer’s business and the covered employer’s critical need for the employee.
 
-(1) As used in this section, “undue hardship” means a significant difficulty and expense to a business and includes consideration of the size of the covered employer’s business and the covered employer’s critical need for the employee.
-
-(2) Except as provided in subsection
-
-(3) of this section, a covered employer shall allow an eligible employee to take leave from employment to attend a criminal proceeding.
+(2) Except as provided in subsection (3) of this section, a covered employer shall allow an eligible employee to take leave from employment to attend a criminal proceeding.
 
 (3) A covered employer may limit the amount of leave an eligible employee takes to attend a criminal proceeding if the employee’s leave creates an undue hardship to the covered employer’s business.
 
-(4) An eligible employee may notify the prosecuting attorney if taking leave to attend a criminal proceeding would cause undue hardship to the covered employer. The prosecuting attorney shall then notify the court or hearing body. The court or hearing body must take the schedule of the employee into consideration when scheduling a criminal proceeding. [2003 c.603 §3] 
+(4) An eligible employee may notify the prosecuting attorney if taking leave to attend a criminal proceeding would cause undue hardship to the covered employer. The prosecuting attorney shall then notify the court or hearing body. The court or hearing body must take the schedule of the employee into consideration when scheduling a criminal proceeding. [2003 c.603 §3]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 659A.303 — Employer prohibited from obtaining, seeking to obtain or using 
 
 ## Full text
 
-659A.303 Employer prohibited from obtaining, seeking to obtain or using genetic information.
+659A.303 Employer prohibited from obtaining, seeking to obtain or using genetic information. (1) It is an unlawful employment practice for an employer to seek to obtain, to obtain or to use genetic information of an employee or a prospective employee, or of a blood relative of the employee or prospective employee, to distinguish between or discriminate against or restrict any right or benefit otherwise due or available to an employee or a prospective employee.
 
-(1) It is an unlawful employment practice for an employer to seek to obtain, to obtain or to use genetic information of an employee or a prospective employee, or of a blood relative of the employee or prospective employee, to distinguish between or discriminate against or restrict any right or benefit otherwise due or available to an employee or a prospective employee.
-
-(2) For purposes of this section, “blood relative,” “genetic information” and “obtain genetic information” have the meanings given those terms in ORS 192.531. [Formerly 659.036; 2011 c.210 §4] 
+(2) For purposes of this section, “blood relative,” “genetic information” and “obtain genetic information” have the meanings given those terms in ORS 192.531. [Formerly 659.036; 2011 c.210 §4]
 
 ## Provenance & change history
 

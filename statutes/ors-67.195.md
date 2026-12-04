@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 67.195 — Partner’s transferable interest in partnership. Chapter 67 (Par
 
 ## Full text
 
-67.195 Partner’s transferable interest in partnership. The only transferable interest of a partner in the partnership is the partner’s share of the profits and losses of the partnership and the partner’s right to receive distributions. The interest is personal property. [1997 c.775 §24] 
+67.195 Partner’s transferable interest in partnership. The only transferable interest of a partner in the partnership is the partner’s share of the profits and losses of the partnership and the partner’s right to receive distributions. The interest is personal property. [1997 c.775 §24]
 
 ## Provenance & change history
 

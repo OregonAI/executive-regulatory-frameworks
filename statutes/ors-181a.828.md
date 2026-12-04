@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 181A.828 — Prohibition on civil arrest without warrant or order in court f
 
 ## Full text
 
-181A.828 Prohibition on civil arrest without warrant or order in court facility or in connection with court proceeding; civil action.
-
-(1) An individual may not be subject to civil arrest without a judicial warrant or judicial order when the individual is in a court facility.
+181A.828 Prohibition on civil arrest without warrant or order in court facility or in connection with court proceeding; civil action. (1) An individual may not be subject to civil arrest without a judicial warrant or judicial order when the individual is in a court facility.
 
 (2) An individual who, in good faith, is attending a court proceeding in which the individual is a party or potential witness, or family or household member of a party or potential witness, may not be subject to civil arrest while going to, remaining at or returning from the court proceeding, unless the civil arrest is supported by a judicial warrant or judicial order that authorizes the civil arrest.
 
-(3) Any person may bring a civil action against a law enforcement agency or public body that violates this section to enjoin the violation. [2021 c.550 §5] 
+(3) Any person may bring a civil action against a law enforcement agency or public body that violates this section to enjoin the violation. [2021 c.550 §5]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 285B.512 — End of lottery allocations upon certification by administrator 
 
 ## Full text
 
-285B.512 End of lottery allocations upon certification by administrator of authority.
+285B.512 End of lottery allocations upon certification by administrator of authority. (1) The deposit of unobligated net lottery proceeds to an account in the Oregon Unified International Trade Fund shall cease if and when the administrator of the Oregon Infrastructure Finance Authority certifies in writing that deposits are no longer required because:
 
-(1) The deposit of unobligated net lottery proceeds to an account in the Oregon Unified International Trade Fund shall cease if and when the administrator of the Oregon Infrastructure Finance Authority certifies in writing that deposits are no longer required because: (a) Sufficient funds are on hand in the account to pay all amounts required to be paid under the grant agreement; (b) All amounts required to be paid under the grant agreement have been paid; or (c) The primary sponsor has notified the administrator pursuant to the grant agreement that the primary sponsor is unable to undertake the project.
+(a) Sufficient funds are on hand in the account to pay all amounts required to be paid under the grant agreement;
 
-(2) Upon receipt of the administrator’s written certification pursuant to subsection
+(b) All amounts required to be paid under the grant agreement have been paid; or
 
-(1) of this section, the State Treasurer shall thereafter credit any amounts remaining in the account that are not required to pay amounts due under the grant agreement, and any lottery revenues that otherwise would have been deposited in the account under section 9, chapter 644, Oregon Laws 1997, to the Administrative Services Economic Development Fund. In addition, any unexpended grant funds and earnings which are remitted to the State of Oregon pursuant to the grant agreement shall be credited to the Administrative Services Economic Development Fund. [1997 c.644 §12; 2009 c.830 §112] Note: See note under 285B.500. 
+(c) The primary sponsor has notified the administrator pursuant to the grant agreement that the primary sponsor is unable to undertake the project.
+
+(2) Upon receipt of the administrator’s written certification pursuant to subsection (1) of this section, the State Treasurer shall thereafter credit any amounts remaining in the account that are not required to pay amounts due under the grant agreement, and any lottery revenues that otherwise would have been deposited in the account under section 9, chapter 644, Oregon Laws 1997, to the Administrative Services Economic Development Fund. In addition, any unexpended grant funds and earnings which are remitted to the State of Oregon pursuant to the grant agreement shall be credited to the Administrative Services Economic Development Fund. [1997 c.644 §12; 2009 c.830 §112]
+
+Note: See note under 285B.500.
 
 ## Provenance & change history
 

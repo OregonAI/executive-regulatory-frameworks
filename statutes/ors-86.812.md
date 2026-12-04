@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,19 @@ ORS 86.812 — Impermissible conditions for approving short sale or sale of note
 
 ## Full text
 
-86.812 Impermissible conditions for approving short sale or sale of note; exceptions.
+86.812 Impermissible conditions for approving short sale or sale of note; exceptions. (1) As used in this section, “nonprofit entity” means a nonprofit corporation that is organized in this state and that is exempt from taxation under section 501(c)(3) of the Internal Revenue Code, or a subsidiary or agent of the nonprofit corporation.
 
-(1) As used in this section, “nonprofit entity” means a nonprofit corporation that is organized in this state and that is exempt from taxation under section 501(c)(3) of the Internal Revenue Code, or a subsidiary or agent of the nonprofit corporation.
+(2) Except as provided in subsection (3) of this section, a beneficiary may not, as a condition of offering or approving a short sale as an alternative to foreclosing a residential trust deed, require a nonprofit entity that purchases property that is subject to the residential trust deed from a grantor in a short sale, or that purchases a note from the beneficiary that secures the grantor’s obligation to the beneficiary by means of the residential trust deed, to enter into an agreement with the beneficiary or the grantor that limits or bars the grantor, after the short sale or the sale of the note, from owning or occupying the property that is subject to the residential trust deed.
 
-(2) Except as provided in subsection
+(3) Subsection (2) of this section does not apply if:
 
-(3) of this section, a beneficiary may not, as a condition of offering or approving a short sale as an alternative to foreclosing a residential trust deed, require a nonprofit entity that purchases property that is subject to the residential trust deed from a grantor in a short sale, or that purchases a note from the beneficiary that secures the grantor’s obligation to the beneficiary by means of the residential trust deed, to enter into an agreement with the beneficiary or the grantor that limits or bars the grantor, after the short sale or the sale of the note, from owning or occupying the property that is subject to the residential trust deed.
+(a) The beneficiary does not receive notice before the short sale that the nonprofit entity or the grantor intends for the grantor to continue after the short sale to own or occupy the property that is the subject of the short sale;
 
-(3) Subsection
+(b) The grantor does not allow the beneficiary reasonable access to the property that is the subject of the short sale for the purpose of inspecting or appraising the property;
 
-(2) of this section does not apply if: (a) The beneficiary does not receive notice before the short sale that the nonprofit entity or the grantor intends for the grantor to continue after the short sale to own or occupy the property that is the subject of the short sale; (b) The grantor does not allow the beneficiary reasonable access to the property that is the subject of the short sale for the purpose of inspecting or appraising the property; (c) Offering or approving the short sale would require the beneficiary to breach a contractual obligation to another person with respect to a residential trust deed that was recorded before July 19, 2013; or (d) Offering or approving the short sale would require the beneficiary to breach a legal obligation that is not based on a contract. [2013 c.625 §2] 
+(c) Offering or approving the short sale would require the beneficiary to breach a contractual obligation to another person with respect to a residential trust deed that was recorded before July 19, 2013; or
+
+(d) Offering or approving the short sale would require the beneficiary to breach a legal obligation that is not based on a contract. [2013 c.625 §2]
 
 ## Provenance & change history
 

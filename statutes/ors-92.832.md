@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,7 +56,9 @@ ORS 92.832 — Policy. Chapter 92 (Subdivisions and Partitions), 2025 Edition.
 
 (3) The public interest is furthered by regulating the promotion, subdivision and sale of individual ownership interests in the lots in a park to owners of manufactured dwellings to ensure that local jurisdictions do not place unreasonable constraints on the conversion of existing parks into planned community subdivisions of manufactured dwellings; and
 
-(4) The orderly conversion of manufactured dwelling parks and mobile home parks to subdivisions has effects on infrastructure and access that make it appropriate to require assurances that public health and safety standards are met by persons buying or selling lots converted from a park. [2001 c.711 §2; 2003 c.474 §6] Note: See note under 92.830. 
+(4) The orderly conversion of manufactured dwelling parks and mobile home parks to subdivisions has effects on infrastructure and access that make it appropriate to require assurances that public health and safety standards are met by persons buying or selling lots converted from a park. [2001 c.711 §2; 2003 c.474 §6]
+
+Note: See note under 92.830.
 
 ## Provenance & change history
 

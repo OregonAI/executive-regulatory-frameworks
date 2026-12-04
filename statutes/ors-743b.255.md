@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,13 +49,11 @@ ORS 743B.255 — Enrollee application for external review; when enrollee deemed 
 
 ## Full text
 
-743B.255 Enrollee application for external review; when enrollee deemed to have exhausted internal appeal.
-
-(1) An enrollee shall apply in writing for external review of an adverse benefit determination by the insurer of a health benefit plan not later than the 180th day after receipt of the insurer’s final written decision following its grievance and internal appeal process under ORS 743B.250.
+743B.255 Enrollee application for external review; when enrollee deemed to have exhausted internal appeal. (1) An enrollee shall apply in writing for external review of an adverse benefit determination by the insurer of a health benefit plan not later than the 180th day after receipt of the insurer’s final written decision following its grievance and internal appeal process under ORS 743B.250.
 
 (2) An enrollee is eligible for external review only if the enrollee has exhausted the plan’s internal appeal procedures established pursuant to ORS 743B.250 or be deemed to have exhausted the plan’s internal appeal procedures. The insurer may waive the requirement of compliance with the internal appeal procedures and have a dispute referred directly to external review upon the enrollee’s consent. An enrollee is deemed to have exhausted the internal appeal procedures if the insurer fails to strictly comply with ORS 743B.250 and federal requirements for internal appeals.
 
-(3) An enrollee who applies for external review of an adverse benefit determination shall provide complete and accurate information to the independent review organization as provided in ORS 743B.252. [Formerly 743.861; 2021 c.205 §10] 
+(3) An enrollee who applies for external review of an adverse benefit determination shall provide complete and accurate information to the independent review organization as provided in ORS 743B.252. [Formerly 743.861; 2021 c.205 §10]
 
 ## Provenance & change history
 

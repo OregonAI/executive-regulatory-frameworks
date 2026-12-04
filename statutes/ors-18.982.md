@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 18.982 — Redemptioner must provide sheriff with address. Chapter 18 (Judgm
 
 ## Full text
 
-18.982 Redemptioner must provide sheriff with address. A redemptioner must provide the sheriff with an address to which a redemption notice may be sent and must notify the sheriff of any change in address until the redemptioner transfers the redemptioner’s interest in the property, the property is redeemed or the expiration of the time allowed for another redemption, whichever occurs first. Any person who acquires the redemptioner’s interest in the property must notify the sheriff of the transfer, provide the sheriff with an address to which a redemption notice may be sent, and notify the sheriff of any change in address until there is a another transfer, the property is redeemed or the expiration of the time allowed for another redemption, whichever occurs first. [2005 c.542 §46a] (Waste) 
+18.982 Redemptioner must provide sheriff with address. A redemptioner must provide the sheriff with an address to which a redemption notice may be sent and must notify the sheriff of any change in address until the redemptioner transfers the redemptioner’s interest in the property, the property is redeemed or the expiration of the time allowed for another redemption, whichever occurs first. Any person who acquires the redemptioner’s interest in the property must notify the sheriff of the transfer, provide the sheriff with an address to which a redemption notice may be sent, and notify the sheriff of any change in address until there is a another transfer, the property is redeemed or the expiration of the time allowed for another redemption, whichever occurs first. [2005 c.542 §46a]
+
+(Waste)
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 743A.040 — Services provided by optometrist. Chapter 743A (Chapter 743A), 
 
 ## Full text
 
-743A.040 Services provided by optometrist. Notwithstanding any provision of any policy of health insurance, whenever the policy provides for payment or reimbursement for a service that is within the lawful scope of practice of a licensed optometrist, the insurer shall provide payment or reimbursement for the service, whether the service is performed by a physician or a licensed optometrist. Unless the policy provides otherwise, there shall be no reimbursement for ophthalmic materials, lenses, spectacles, eyeglasses or appurtenances thereto. [Formerly 743.703] 
+743A.040 Services provided by optometrist. Notwithstanding any provision of any policy of health insurance, whenever the policy provides for payment or reimbursement for a service that is within the lawful scope of practice of a licensed optometrist, the insurer shall provide payment or reimbursement for the service, whether the service is performed by a physician or a licensed optometrist. Unless the policy provides otherwise, there shall be no reimbursement for ophthalmic materials, lenses, spectacles, eyeglasses or appurtenances thereto. [Formerly 743.703]
 
 ## Provenance & change history
 

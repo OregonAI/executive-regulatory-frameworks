@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 419A.114 — When presence of agency personnel at board hearings required. C
 
 ## Full text
 
-419A.114 When presence of agency personnel at board hearings required.
-
-(1) Unless excused from doing so by the local citizen review board, the Department of Human Services and any other agency directly responsible for the care and placement of the child or ward shall require the presence of any employees having knowledge of the case at local board meetings.
+419A.114 When presence of agency personnel at board hearings required. (1) Unless excused from doing so by the local citizen review board, the Department of Human Services and any other agency directly responsible for the care and placement of the child or ward shall require the presence of any employees having knowledge of the case at local board meetings.
 
 (2) The local citizen review board may require the presence of specific employees of the department or agency at local board meetings. If an employee fails to be present at such a meeting, the local review board may request a court hearing. The court may require the employee to be present and show cause why the employee should not be compelled to appear before the local citizen review board.
 
-(3) As used in this section, “presence” includes telephone participation except that the caseworker on the case at the time of the meeting must be physically present if required. [1993 c.33 §37; 2003 c.396 §21] 
+(3) As used in this section, “presence” includes telephone participation except that the caseworker on the case at the time of the meeting must be physically present if required. [1993 c.33 §37; 2003 c.396 §21]
 
 ## Provenance & change history
 

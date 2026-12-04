@@ -23,7 +23,7 @@ enacted: 1974
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 92.313 — Policy; construction; citation. Chapter 92 (Subdivisions and Part
 
 ## Full text
 
-92.313 Policy; construction; citation.
-
-(1) The Legislative Assembly finds that the development of new subdivisions and series partitions and the promotion of sales and leases of such property are now largely uncontrolled and unregulated in this state and that a need exists to protect the public from fraud, deceit and misrepresentation.
+92.313 Policy; construction; citation. (1) The Legislative Assembly finds that the development of new subdivisions and series partitions and the promotion of sales and leases of such property are now largely uncontrolled and unregulated in this state and that a need exists to protect the public from fraud, deceit and misrepresentation.
 
 (2) The provisions of ORS 92.305 to 92.495 are in addition to, and not in lieu of, the existing provisions of ORS 92.010 to 92.192.
 
-(3) ORS 92.305 to 92.495 may be cited as the Oregon Subdivision and Series Partition Control Law. [1974 c.1 §2; 1975 c.643 §1a; 1983 c.570 §9] 
+(3) ORS 92.305 to 92.495 may be cited as the Oregon Subdivision and Series Partition Control Law. [1974 c.1 §2; 1975 c.643 §1a; 1983 c.570 §9]
 
 ## Provenance & change history
 

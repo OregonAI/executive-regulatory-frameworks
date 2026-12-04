@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 60.074 — Purposes; prohibition on illegal purposes. Chapter 60 (Private Co
 
 ## Full text
 
-60.074 Purposes; prohibition on illegal purposes.
+60.074 Purposes; prohibition on illegal purposes. (1) Every corporation incorporated under this chapter has the purpose of engaging in any lawful business unless a more limited purpose is set forth in the articles of incorporation. A person may not incorporate a corporation under this chapter for any illegal purpose or with an intent to fraudulently conceal any business activity from another person or a governmental agency.
 
-(1) Every corporation incorporated under this chapter has the purpose of engaging in any lawful business unless a more limited purpose is set forth in the articles of incorporation. A person may not incorporate a corporation under this chapter for any illegal purpose or with an intent to fraudulently conceal any business activity from another person or a governmental agency.
-
-(2) A business that is subject to regulation under another statute of the state may not be incorporated under this chapter if the business must be organized under the other statute. [1987 c.52 §22; 1989 c.1040 §8; 2017 c.705 §11] 
+(2) A business that is subject to regulation under another statute of the state may not be incorporated under this chapter if the business must be organized under the other statute. [1987 c.52 §22; 1989 c.1040 §8; 2017 c.705 §11]
 
 ## Provenance & change history
 

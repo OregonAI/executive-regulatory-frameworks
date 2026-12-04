@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -72,11 +72,25 @@ ORS 163A.115 — When certain classification required; persons ineligible for re
 
 163A.115 When certain classification required; persons ineligible for relief from reporting obligation. Notwithstanding any other provision of law:
 
-(1) A person who is a sexually violent dangerous offender under ORS 137.765: (a) Must be classified as a level three sex offender under ORS 163A.100 (3); and (b) Is not eligible for relief from the obligation to report as a sex offender or reclassification as a level two sex offender under ORS 163A.100 (2), pursuant to a petition filed under ORS 163A.125.
+(1) A person who is a sexually violent dangerous offender under ORS 137.765:
 
-(2) A person who has been convicted or found guilty except for insanity of one of the following offenses is not eligible for relief from the obligation to report as a sex offender pursuant to a petition filed under ORS 163A.125 (1): (a) Rape in the first degree; (b) Sodomy in the first degree; (c) Unlawful sexual penetration in the first degree; (d) Kidnapping in the first degree as described in ORS 163.235 (1)(e) or when the victim is under 18 years of age; or (e) Burglary in the first degree when committed with the intent to commit any of the offenses listed in ORS 163A.005 (5)(a) to (y).
+(a) Must be classified as a level three sex offender under ORS 163A.100 (3); and
 
-(3) A person classified as a level three sex offender under section 7 (2)(b), chapter 708, Oregon Laws 2013, is not eligible for relief from the obligation to report as a sex offender pursuant to a petition filed under ORS 163A.125 (1). [Formerly 181.803; 2023 c.200 §5; 2024 c.63 §2] 
+(b) Is not eligible for relief from the obligation to report as a sex offender or reclassification as a level two sex offender under ORS 163A.100 (2), pursuant to a petition filed under ORS 163A.125.
+
+(2) A person who has been convicted or found guilty except for insanity of one of the following offenses is not eligible for relief from the obligation to report as a sex offender pursuant to a petition filed under ORS 163A.125 (1):
+
+(a) Rape in the first degree;
+
+(b) Sodomy in the first degree;
+
+(c) Unlawful sexual penetration in the first degree;
+
+(d) Kidnapping in the first degree as described in ORS 163.235 (1)(e) or when the victim is under 18 years of age; or
+
+(e) Burglary in the first degree when committed with the intent to commit any of the offenses listed in ORS 163A.005 (5)(a) to (y).
+
+(3) A person classified as a level three sex offender under section 7 (2)(b), chapter 708, Oregon Laws 2013, is not eligible for relief from the obligation to report as a sex offender pursuant to a petition filed under ORS 163A.125 (1). [Formerly 181.803; 2023 c.200 §5; 2024 c.63 §2]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 90.605 — Persons authorized to receive notice and demands on landlord’s 
 
 ## Full text
 
-90.605 Persons authorized to receive notice and demands on landlord’s behalf; written notice to change designated person. Any person authorized by the landlord of a facility to receive notices and demands on the landlord’s behalf retains this authority until the authorized person is notified otherwise. Written notice of any change in the name or address of the person authorized to receive notices and demands shall be delivered to the residence of each person who rents a space for a manufactured dwelling or floating home or, if specified in writing by the tenant, to another specified address. [Formerly 91.935; 1991 c.844 §11] 
+90.605 Persons authorized to receive notice and demands on landlord’s behalf; written notice to change designated person. Any person authorized by the landlord of a facility to receive notices and demands on the landlord’s behalf retains this authority until the authorized person is notified otherwise. Written notice of any change in the name or address of the person authorized to receive notices and demands shall be delivered to the residence of each person who rents a space for a manufactured dwelling or floating home or, if specified in writing by the tenant, to another specified address. [Formerly 91.935; 1991 c.844 §11]
 
 ## Provenance & change history
 

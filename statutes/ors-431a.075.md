@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 431A.075 — Liability of provider. Chapter 431A (Chapter 431A), 2025 Editio
 
 ## Full text
 
-431A.075 Liability of provider.
+431A.075 Liability of provider. (1) A provider may not be held liable for acting in accordance with approved trauma system plans.
 
-(1) A provider may not be held liable for acting in accordance with approved trauma system plans.
+(2) A person who in good faith provides data or other information to the Oregon Trauma Registry in accordance with ORS 431A.085 to 431A.105 is immune from any civil or criminal liability that might otherwise be incurred or imposed with respect to provision of the data. [Formerly 431.617]
 
-(2) A person who in good faith provides data or other information to the Oregon Trauma Registry in accordance with ORS 431A.085 to 431A.105 is immune from any civil or criminal liability that might otherwise be incurred or imposed with respect to provision of the data. [Formerly 431.617] Note: 431A.075 is repealed January 1, 2027. See sections 43 and 44, chapter 32, Oregon Laws 2024. 
+Note: 431A.075 is repealed January 1, 2027. See sections 43 and 44, chapter 32, Oregon Laws 2024.
 
 ## Provenance & change history
 

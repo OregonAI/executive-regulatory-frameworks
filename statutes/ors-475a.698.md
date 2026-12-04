@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475A.698 — Authority to retain portions of tax to pay expenses incurred. C
 
 ## Full text
 
-475A.698 Authority to retain portions of tax to pay expenses incurred. For the purpose of compensating psilocybin service center operators for expenses incurred in collecting the tax imposed under ORS 475A.662, each psilocybin service center operator is permitted to deduct and retain two percent of the amount of taxes that are collected by the psilocybin service center operator from all retail sales of psilocybin products conducted by the psilocybin service center operator. [2021 c.1 §123] 
+475A.698 Authority to retain portions of tax to pay expenses incurred. For the purpose of compensating psilocybin service center operators for expenses incurred in collecting the tax imposed under ORS 475A.662, each psilocybin service center operator is permitted to deduct and retain two percent of the amount of taxes that are collected by the psilocybin service center operator from all retail sales of psilocybin products conducted by the psilocybin service center operator. [2021 c.1 §123]
 
 ## Provenance & change history
 

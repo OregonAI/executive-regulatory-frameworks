@@ -23,7 +23,7 @@ enacted: 2011
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 469B.338 — Certificate required for tax credits; certification not to exce
 
 ## Full text
 
-469B.338 Certificate required for tax credits; certification not to exceed five years.
-
-(1) A certificate issued under ORS 469B.332 is required for purposes of obtaining tax credits in accordance with ORS 315.336. Such certification shall be granted for a period not to exceed five years. The five-year period shall begin with the tax year of the applicant during which the completed application for final certification of the transportation project under ORS 469B.332 is received by the State Department of Energy.
+469B.338 Certificate required for tax credits; certification not to exceed five years. (1) A certificate issued under ORS 469B.332 is required for purposes of obtaining tax credits in accordance with ORS 315.336. Such certification shall be granted for a period not to exceed five years. The five-year period shall begin with the tax year of the applicant during which the completed application for final certification of the transportation project under ORS 469B.332 is received by the State Department of Energy.
 
 (2) If the original owner of the certificate uses any portion of the credit, the certificate becomes nontransferable.
 
-(3) For a transferee holding a credit that has been transferred under ORS 469B.323, the five-year period shall begin with the tax year in which the transferee pays for the credit. [2011 c.730 §62] 
+(3) For a transferee holding a credit that has been transferred under ORS 469B.323, the five-year period shall begin with the tax year in which the transferee pays for the credit. [2011 c.730 §62]
 
 ## Provenance & change history
 

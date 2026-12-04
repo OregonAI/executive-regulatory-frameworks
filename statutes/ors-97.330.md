@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 97.330 — When dedication is complete. Chapter 97 (Rights and Duties Relati
 
 ## Full text
 
-97.330 When dedication is complete. Upon the filing of the map or plat and of the declaration for record, the dedication is complete for all purposes, and thereafter the property shall be held, occupied and used exclusively for cemetery purposes. 
+97.330 When dedication is complete. Upon the filing of the map or plat and of the declaration for record, the dedication is complete for all purposes, and thereafter the property shall be held, occupied and used exclusively for cemetery purposes.
 
 ## Provenance & change history
 

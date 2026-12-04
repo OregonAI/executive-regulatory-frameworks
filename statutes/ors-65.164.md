@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 65.164 — Resignation. Chapter 65 (Nonprofit Corporations), 2025 Edition.
 
 ## Full text
 
-65.164 Resignation.
+65.164 Resignation. (1) A member may resign at any time.
 
-(1) A member may resign at any time.
-
-(2) The resignation of a member does not relieve the member from any obligations the member may have to the corporation as a result of obligations incurred or commitments made prior to resignation. [1989 c.1010 §47] 
+(2) The resignation of a member does not relieve the member from any obligations the member may have to the corporation as a result of obligations incurred or commitments made prior to resignation. [1989 c.1010 §47]
 
 ## Provenance & change history
 

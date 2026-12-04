@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 95.310 — Short title. Chapter 95 (Uniform Voidable Transactions Act), 2025
 
 ## Full text
 
-95.310 Short title. ORS 95.200 to 95.310 may be cited as the Uniform Voidable Transactions Act. [1985 c.664 §12; 2023 c.83 §13] 
+95.310 Short title. ORS 95.200 to 95.310 may be cited as the Uniform Voidable Transactions Act. [1985 c.664 §12; 2023 c.83 §13]
 
 ## Provenance & change history
 

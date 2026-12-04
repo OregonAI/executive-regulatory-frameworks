@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 181A.805 — Grants; rules. Chapter 181A (State Police; Public Safety Standa
 
 ## Full text
 
-181A.805 Grants; rules.
-
-(1) As used in this section, “expenses” does not include personnel costs.
+181A.805 Grants; rules. (1) As used in this section, “expenses” does not include personnel costs.
 
 (2) To the extent that funds are appropriated to it for such purposes, the Department of Justice shall make grants to law enforcement agencies to reimburse the law enforcement agencies for expenses incurred in implementing and revising the plans required by ORS 181A.780. A grant under this section may not exceed 75 percent of the expenses incurred by the law enforcement agency.
 
@@ -58,7 +56,7 @@ ORS 181A.805 — Grants; rules. Chapter 181A (State Police; Public Safety Standa
 
 (4) The department may not make a grant under this section to a tribal government.
 
-(5) The department shall adopt rules necessary for the administration of this section. [Formerly 181.796] 
+(5) The department shall adopt rules necessary for the administration of this section. [Formerly 181.796]
 
 ## Provenance & change history
 

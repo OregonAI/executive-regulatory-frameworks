@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 97.237 — Veterans’ remains coordinator to report to county veterans’ s
 
 ## Full text
 
-97.237 Veterans’ remains coordinator to report to county veterans’ service officer before interment of eligible decedent; officer to maintain record of reported information.
+97.237 Veterans’ remains coordinator to report to county veterans’ service officer before interment of eligible decedent; officer to maintain record of reported information. (1) Before causing the interment of an eligible decedent under ORS 97.234, the veterans’ remains coordinator shall report to the county veterans’ service officer:
 
-(1) Before causing the interment of an eligible decedent under ORS 97.234, the veterans’ remains coordinator shall report to the county veterans’ service officer: (a) The facts relied upon to establish eligibility for interment under ORS 97.234; (b) The plan for the interment of the eligible decedent; and (c) The date of death and place of interment of the eligible decedent.
+(a) The facts relied upon to establish eligibility for interment under ORS 97.234;
 
-(2) The county veterans’ service officer shall establish and maintain a record of information received under subsection
+(b) The plan for the interment of the eligible decedent; and
 
-(1) of this section. [2023 c.402 §4] 
+(c) The date of death and place of interment of the eligible decedent.
+
+(2) The county veterans’ service officer shall establish and maintain a record of information received under subsection (1) of this section. [2023 c.402 §4]
 
 ## Provenance & change history
 

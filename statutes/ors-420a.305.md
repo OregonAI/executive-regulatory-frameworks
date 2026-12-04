@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 420A.305 — Facilitated dialogue and responsibility letter bank program com
 
 (2) All communications, whether oral, written or recorded, made during the intake of a case, during preparations for a facilitated dialogue, during any joint in-person meetings or telephone calls and during any post-dialogue meetings or conversations; and
 
-(3) All materials or recordings submitted in connection with a responsibility letter bank program by a victim, survivor, person temporarily assigned to a youth correction facility under ORS 137.124 or 420.011 or adjudicated youth or by another person on behalf of a victim, survivor or person temporarily assigned to a youth correction facility under ORS 137.124 or 420.011 or adjudicated youth. [2021 c.474 §2; 2023 c.9 §37] 
+(3) All materials or recordings submitted in connection with a responsibility letter bank program by a victim, survivor, person temporarily assigned to a youth correction facility under ORS 137.124 or 420.011 or adjudicated youth or by another person on behalf of a victim, survivor or person temporarily assigned to a youth correction facility under ORS 137.124 or 420.011 or adjudicated youth. [2021 c.474 §2; 2023 c.9 §37]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475A.546 — Duty of State Department of Agriculture to assist. Chapter 475A
 
 ## Full text
 
-475A.546 Duty of State Department of Agriculture to assist. The State Department of Agriculture shall assist and cooperate with the Oregon Health Authority to the extent necessary for the authority to carry out the duties of the authority under ORS 475A.210 to 475A.722. [2021 c.1 §85] 
+475A.546 Duty of State Department of Agriculture to assist. The State Department of Agriculture shall assist and cooperate with the Oregon Health Authority to the extent necessary for the authority to carry out the duties of the authority under ORS 475A.210 to 475A.722. [2021 c.1 §85]
 
 ## Provenance & change history
 

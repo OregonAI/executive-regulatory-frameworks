@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 419B.379 — Guardian is not conservator. Chapter 419B (Chapter 419B), 2025 
 
 ## Full text
 
-419B.379 Guardian is not conservator. A person appointed guardian of the ward by the court is guardian only and not a conservator of the estate of the ward, unless that person is appointed conservator of the ward’s estate in a protective proceeding as provided in ORS chapter 125. [1993 c.33 §117; 1995 c.664 §94; 2003 c.396 §67] (Authority Over Parents) 
+419B.379 Guardian is not conservator. A person appointed guardian of the ward by the court is guardian only and not a conservator of the estate of the ward, unless that person is appointed conservator of the ward’s estate in a protective proceeding as provided in ORS chapter 125. [1993 c.33 §117; 1995 c.664 §94; 2003 c.396 §67]
+
+(Authority Over Parents)
 
 ## Provenance & change history
 

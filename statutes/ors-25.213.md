@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 25.213 — Assignment of proceeds of insurance policy to secure support obli
 
 ## Full text
 
-25.213 Assignment of proceeds of insurance policy to secure support obligation. If by examination of the obligor under ORS 25.170, it appears that the obligor is the beneficiary and owner of an insurance policy on the life of the child, the court, upon motion of the Attorney General or a district attorney, may order that the obligor assign to the obligee the rights to as much of the proceeds of the insurance policy as necessary to secure the obligation to make support payments, if assignment is permitted in the policy. This assignment shall be in addition to any other security ordered by the court. [1997 c.54 §2] 
+25.213 Assignment of proceeds of insurance policy to secure support obligation. If by examination of the obligor under ORS 25.170, it appears that the obligor is the beneficiary and owner of an insurance policy on the life of the child, the court, upon motion of the Attorney General or a district attorney, may order that the obligor assign to the obligee the rights to as much of the proceeds of the insurance policy as necessary to secure the obligation to make support payments, if assignment is permitted in the policy. This assignment shall be in addition to any other security ordered by the court. [1997 c.54 §2]
 
 ## Provenance & change history
 

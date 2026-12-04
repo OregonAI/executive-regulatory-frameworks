@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 419C.100 — Release of youth taken into custody; exceptions. Chapter 419C (
 
 (2) When the person taking the youth into custody has probable cause to believe that release of the youth may endanger the welfare of the youth, the victim or others.
 
-(3) When the person taking the youth into custody has probable cause to believe that the youth, while in or on a public building or court facility within the last 120 days, possessed a firearm or destructive device in violation of ORS 166.250, 166.370 or 166.382. [1993 c.33 §164; 1993 c.546 §64; 1997 c.727 §6; 1999 c.577 §4; 1999 c.615 §2; 1999 c.1095 §14; 2007 c.609 §12] 
+(3) When the person taking the youth into custody has probable cause to believe that the youth, while in or on a public building or court facility within the last 120 days, possessed a firearm or destructive device in violation of ORS 166.250, 166.370 or 166.382. [1993 c.33 §164; 1993 c.546 §64; 1997 c.727 §6; 1999 c.577 §4; 1999 c.615 §2; 1999 c.1095 §14; 2007 c.609 §12]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 65.241 — Quorum requirements. Chapter 65 (Nonprofit Corporations), 2025 Ed
 
 ## Full text
 
-65.241 Quorum requirements.
-
-(1) Unless the articles of incorporation or bylaws provide for a higher quorum, votes represented at a meeting of members constitute a quorum.
+65.241 Quorum requirements. (1) Unless the articles of incorporation or bylaws provide for a higher quorum, votes represented at a meeting of members constitute a quorum.
 
 (2) An amendment to the articles of incorporation or bylaws to decrease the quorum for any action of the members may be approved by the members or, unless prohibited by the articles of incorporation or bylaws, by the board of directors.
 
-(3) An amendment to the articles of incorporation or bylaws to increase the quorum required for any action of the members must be approved by the members. [1989 c.1010 §62; 2019 c.174 §47] 
+(3) An amendment to the articles of incorporation or bylaws to increase the quorum required for any action of the members must be approved by the members. [1989 c.1010 §62; 2019 c.174 §47]
 
 ## Provenance & change history
 

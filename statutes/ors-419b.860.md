@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 419B.860 — Motions. Chapter 419B (Chapter 419B), 2025 Edition.
 
 ## Full text
 
-419B.860 Motions.
+419B.860 Motions. (1) An application for an order is a motion. Unless a motion is made in court, the motion must be in writing, state with particularity the factual and legal grounds for the motion and set forth the relief or order sought.
 
-(1) An application for an order is a motion. Unless a motion is made in court, the motion must be in writing, state with particularity the factual and legal grounds for the motion and set forth the relief or order sought.
-
-(2) ORS 419B.863 and 419B.866 and any local rules of any court applicable to captions, signing and other matters of form of petitions and answers apply to all motions and other papers provided for by ORS 419B.800 to 419B.929. [2001 c.622 §18] 
+(2) ORS 419B.863 and 419B.866 and any local rules of any court applicable to captions, signing and other matters of form of petitions and answers apply to all motions and other papers provided for by ORS 419B.800 to 419B.929. [2001 c.622 §18]
 
 ## Provenance & change history
 

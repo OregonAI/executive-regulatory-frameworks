@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,7 +60,7 @@ ORS 279A.250 — Definitions for ORS 279A.250 to 279A.290. Chapter 279A (Public 
 
 (4) “State agency” means every state officer, board, commission, department, institution, branch or agency of state government whose costs are paid wholly or in part from funds held in the State Treasury, and includes the Legislative Assembly and the courts, including the officers and committees of both, and the Secretary of State and the State Treasurer in the performance of the duties of their constitutional offices.
 
-(5) “Surplus property” means property received by the Oregon Department of Administrative Services or a state agency as surplus from federal government units, state agencies, local governments, special government bodies, not-for-profit organizations, other states and private entities. [2003 c.794 §36] 
+(5) “Surplus property” means property received by the Oregon Department of Administrative Services or a state agency as surplus from federal government units, state agencies, local governments, special government bodies, not-for-profit organizations, other states and private entities. [2003 c.794 §36]
 
 ## Provenance & change history
 

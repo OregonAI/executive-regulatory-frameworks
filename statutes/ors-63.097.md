@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 63.097 — Reserved name. Chapter 63 (Limited Liability Companies), 2025 Edi
 
 ## Full text
 
-63.097 Reserved name.
-
-(1) A person may apply to the office to reserve a limited liability company name. The application must set forth the name and address of the applicant and the name proposed to be reserved.
+63.097 Reserved name. (1) A person may apply to the office to reserve a limited liability company name. The application must set forth the name and address of the applicant and the name proposed to be reserved.
 
 (2) If the Secretary of State finds that the limited liability company name applied for conforms to ORS 63.094, the Secretary of State shall reserve the name for the applicant for a 120-day period.
 
-(3) A person may transfer the reservation of a limited liability company name to another person by delivering to the office a notice of the transfer executed by the person for whom the name was reserved and specifying the name and address of the transferee. [1993 c.173 §22] 
+(3) A person may transfer the reservation of a limited liability company name to another person by delivering to the office a notice of the transfer executed by the person for whom the name was reserved and specifying the name and address of the transferee. [1993 c.173 §22]
 
 ## Provenance & change history
 

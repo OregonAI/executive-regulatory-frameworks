@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,15 @@ ORS 646A.093 — Disclosures for handling and shipping consumer goods required i
 
 ## Full text
 
-646A.093 Disclosures for handling and shipping consumer goods required in advertisements, offers and sales; penalty.
+646A.093 Disclosures for handling and shipping consumer goods required in advertisements, offers and sales; penalty. (1) As used in this section:
 
-(1) As used in this section: (a) “Advertise” means to communicate about a consumer good by newspaper, radio, television, handbill, placard or other print, broadcast or electronic medium within this state for the purpose of selling the consumer good. (b) “Consumer goods” means goods that an individual uses or buys for use primarily for personal, family or household purposes.
+(a) “Advertise” means to communicate about a consumer good by newspaper, radio, television, handbill, placard or other print, broadcast or electronic medium within this state for the purpose of selling the consumer good.
+
+(b) “Consumer goods” means goods that an individual uses or buys for use primarily for personal, family or household purposes.
 
 (2) A person that offers for sale, sells or advertises consumer goods that the person will ship directly to a consumer in this state shall clearly disclose during the sales transaction the charges, if any, that the consumer must pay for handling and shipping the consumer goods.
 
-(3) A person that fails to disclose the handling and shipping charges for consumer goods in a transaction described in subsection
-
-(2) of this section commits an unlawful practice under ORS 646.607 that is subject to enforcement under ORS 646.632. [2013 c.433 §1] 
+(3) A person that fails to disclose the handling and shipping charges for consumer goods in a transaction described in subsection (2) of this section commits an unlawful practice under ORS 646.607 that is subject to enforcement under ORS 646.632. [2013 c.433 §1]
 
 ## Provenance & change history
 

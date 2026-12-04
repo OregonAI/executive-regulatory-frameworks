@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -63,11 +63,11 @@ ORS 285A.420 — Legislative findings. Chapter 285A (Chapter 285A), 2025 Edition
 
 ## Full text
 
-285A.420 Legislative findings.
+285A.420 Legislative findings. (1) The Legislative Assembly finds that the demand in Oregon for local food is surging, that the interest in farming among younger generations is on the rise and that access to capital is one of the most important factors contributing to the development and success of a local market agricultural sector in the Oregon economy.
 
-(1) The Legislative Assembly finds that the demand in Oregon for local food is surging, that the interest in farming among younger generations is on the rise and that access to capital is one of the most important factors contributing to the development and success of a local market agricultural sector in the Oregon economy.
+(2) The Legislative Assembly also finds that the establishment and implementation of a federal-state, public-private partnership program to assist beginning farmers is a cost-effective way for Oregon to support beginning farmers and the growth of the local market agricultural sector across this state and to stabilize the agricultural workforce. Such a program would represent no cost or risk to the state and would allow participating lenders to earn federally tax exempt interest income on loans to eligible beginning farmers. [2013 c.742 §1; 2015 c.165 §1]
 
-(2) The Legislative Assembly also finds that the establishment and implementation of a federal-state, public-private partnership program to assist beginning farmers is a cost-effective way for Oregon to support beginning farmers and the growth of the local market agricultural sector across this state and to stabilize the agricultural workforce. Such a program would represent no cost or risk to the state and would allow participating lenders to earn federally tax exempt interest income on loans to eligible beginning farmers. [2013 c.742 §1; 2015 c.165 §1] Note: 285A.420 to 285A.435 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 285A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+Note: 285A.420 to 285A.435 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 285A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

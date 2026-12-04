@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,21 +54,19 @@ ORS 285C.085 — Federal enterprise zones. Chapter 285C (Chapter 285C), 2025 Edi
 
 ## Full text
 
-285C.085 Federal enterprise zones.
-
-(1) The Oregon Business Development Department shall be the lead agency for state participation in a federal enterprise zone program. The Director of the Oregon Business Development Department may take action necessary for such participation to the extent allowed by state law.
+285C.085 Federal enterprise zones. (1) The Oregon Business Development Department shall be the lead agency for state participation in a federal enterprise zone program. The Director of the Oregon Business Development Department may take action necessary for such participation to the extent allowed by state law.
 
 (2) Any area designated as a federal enterprise zone by an agency of the federal government may be designated as a state enterprise zone by the director at the request of a city, county or port within whose jurisdiction some or all of the federal enterprise zone is located, without regard to any limitation contained in ORS 285C.090.
 
 (3) The boundary of an existing state enterprise zone may be amended by the director at the request of the sponsor to include the entire area of a federal enterprise zone without regard to ORS 285C.115 (2). A change in the boundary of an existing state enterprise zone under this subsection does not change the termination date of the enterprise zone under ORS 285C.245.
 
-(4) A request by a city, county or port under subsection
+(4) A request by a city, county or port under subsection (2) or (3) of this section shall be in such form and include such information as required by the department, but the request must:
 
-(2) or
+(a) Include a resolution adopted by the governing body of the city, county or port; and
 
-(3) of this section shall be in such form and include such information as required by the department, but the request must: (a) Include a resolution adopted by the governing body of the city, county or port; and (b) Provide that all areas within both the federal enterprise zone and the city, county or port are included in a state enterprise zone.
+(b) Provide that all areas within both the federal enterprise zone and the city, county or port are included in a state enterprise zone.
 
-(5) The termination under federal law of a federal enterprise zone does not affect the existence or dimensions of a state enterprise zone, except when, as determined by the director, the termination is for nonperformance or for violations of federal guidelines. [Formerly 285B.677; 2005 c.704 §8; 2023 c.298 §31] 
+(5) The termination under federal law of a federal enterprise zone does not affect the existence or dimensions of a state enterprise zone, except when, as determined by the director, the termination is for nonperformance or for violations of federal guidelines. [Formerly 285B.677; 2005 c.704 §8; 2023 c.298 §31]
 
 ## Provenance & change history
 

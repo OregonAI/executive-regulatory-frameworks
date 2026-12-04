@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,9 +50,13 @@ ORS 475C.827 — Prohibition against transferring medical cannabinoid products, 
 
 ## Full text
 
-475C.827 Prohibition against transferring medical cannabinoid products, concentrates and extracts to certain persons; exceptions. (1)(a) Except as provided in paragraph (b) of this subsection, a marijuana processing site may not transfer medical cannabinoid products, cannabinoid concentrates or cannabinoid extracts to a person other than another marijuana processing site or a medical marijuana dispensary. (b) A marijuana processing site may transfer a medical cannabinoid product, cannabinoid concentrate or cannabinoid extract to a registry identification cardholder, or the designated primary caregiver of a registry identification cardholder, provided that the registry identification cardholder or designated primary caregiver provides the marijuana processing site with the marijuana to be processed into the medical cannabinoid product, cannabinoid concentrate or cannabinoid extract and the marijuana processing site receives no compensation for the transfer. (c) A registry identification cardholder, or the designated primary caregiver of a registry identification cardholder, may reimburse a marijuana processing site for all costs associated with the processing of marijuana for the registry identification cardholder.
+475C.827 Prohibition against transferring medical cannabinoid products, concentrates and extracts to certain persons; exceptions. (1)(a) Except as provided in paragraph (b) of this subsection, a marijuana processing site may not transfer medical cannabinoid products, cannabinoid concentrates or cannabinoid extracts to a person other than another marijuana processing site or a medical marijuana dispensary.
 
-(2) A person other than a marijuana processing site may not transfer medical cannabinoid products, cannabinoid concentrates or cannabinoid extracts to a medical marijuana dispensary. [Formerly 475B.852] 
+(b) A marijuana processing site may transfer a medical cannabinoid product, cannabinoid concentrate or cannabinoid extract to a registry identification cardholder, or the designated primary caregiver of a registry identification cardholder, provided that the registry identification cardholder or designated primary caregiver provides the marijuana processing site with the marijuana to be processed into the medical cannabinoid product, cannabinoid concentrate or cannabinoid extract and the marijuana processing site receives no compensation for the transfer.
+
+(c) A registry identification cardholder, or the designated primary caregiver of a registry identification cardholder, may reimburse a marijuana processing site for all costs associated with the processing of marijuana for the registry identification cardholder.
+
+(2) A person other than a marijuana processing site may not transfer medical cannabinoid products, cannabinoid concentrates or cannabinoid extracts to a medical marijuana dispensary. [Formerly 475B.852]
 
 ## Provenance & change history
 

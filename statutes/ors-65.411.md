@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 65.411 — Insurance. Chapter 65 (Nonprofit Corporations), 2025 Edition.
 
 ## Full text
 
-65.411 Insurance. A corporation may purchase and maintain insurance on behalf of an individual against liability asserted against or incurred by the individual who is or was a director, officer, employee or agent of the corporation, or who, while a director, officer, employee or agent of the corporation, is or was serving at the request of the corporation as a director, officer, partner, trustee, employee or agent of another foreign or domestic business or nonprofit corporation, partnership, joint venture, trust, employee benefit plan or other enterprise. The corporation may purchase and maintain the insurance even if the corporation has no power to indemnify the individual against the same liability under ORS 65.391 or 65.394. [1989 c.1010 §105] 
+65.411 Insurance. A corporation may purchase and maintain insurance on behalf of an individual against liability asserted against or incurred by the individual who is or was a director, officer, employee or agent of the corporation, or who, while a director, officer, employee or agent of the corporation, is or was serving at the request of the corporation as a director, officer, partner, trustee, employee or agent of another foreign or domestic business or nonprofit corporation, partnership, joint venture, trust, employee benefit plan or other enterprise. The corporation may purchase and maintain the insurance even if the corporation has no power to indemnify the individual against the same liability under ORS 65.391 or 65.394. [1989 c.1010 §105]
 
 ## Provenance & change history
 

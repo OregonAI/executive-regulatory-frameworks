@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 646A.040 — Waiver of provisions of ORS 646A.030 to 646A.042. Chapter 646A 
 
 ## Full text
 
-646A.040 Waiver of provisions of ORS 646A.030 to 646A.042. A health spa shall not request a buyer to waive any provision of ORS 646A.030 to 646A.042. Any waiver by a buyer of any provision of ORS 646A.030 to 646A.042 is contrary to public policy and is void and unenforceable. [Formerly 646.686] 
+646A.040 Waiver of provisions of ORS 646A.030 to 646A.042. A health spa shall not request a buyer to waive any provision of ORS 646A.030 to 646A.042. Any waiver by a buyer of any provision of ORS 646A.030 to 646A.042 is contrary to public policy and is void and unenforceable. [Formerly 646.686]
 
 ## Provenance & change history
 

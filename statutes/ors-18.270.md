@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 18.270 — Written interrogatories. Chapter 18 (Judgments), 2025 Edition.
 
 ## Full text
 
-18.270 Written interrogatories.
-
-(1) At any time after a judgment is entered, a judgment creditor may serve written interrogatories relating to the judgment debtor’s property and financial affairs on a judgment debtor. The interrogatories may be personally served in the manner provided for summons or may be served by any form of mail addressed to the judgment debtor and requesting a receipt. Service by mail under this subsection is effective on the date of mailing. The interrogatories shall notify the judgment debtor that the judgment debtor’s failure to answer the interrogatories truthfully shall subject the judgment debtor to the penalties for false swearing as provided in ORS 162.075 and for contempt of court as provided in ORS 33.015 to 33.155.
+18.270 Written interrogatories. (1) At any time after a judgment is entered, a judgment creditor may serve written interrogatories relating to the judgment debtor’s property and financial affairs on a judgment debtor. The interrogatories may be personally served in the manner provided for summons or may be served by any form of mail addressed to the judgment debtor and requesting a receipt. Service by mail under this subsection is effective on the date of mailing. The interrogatories shall notify the judgment debtor that the judgment debtor’s failure to answer the interrogatories truthfully shall subject the judgment debtor to the penalties for false swearing as provided in ORS 162.075 and for contempt of court as provided in ORS 33.015 to 33.155.
 
 (2) Within 20 days after receipt of the interrogatories, the judgment debtor must answer all questions under oath and return the original interrogatories to the judgment creditor.
 

@@ -23,7 +23,7 @@ enacted: 2016
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,9 @@ ORS 286A.772 — Payment of bond-related costs. Chapter 286A (Chapter 286A), 202
 
 ## Full text
 
-286A.772 Payment of bond-related costs. For each biennium in which Article XI-M bonds will be outstanding, the Oregon Department of Administrative Services shall include in the Governor’s budget an amount that, when added to the amount on deposit in the Article XI-M Bond Fund and the Article XI-M Bond Administration Fund, is sufficient to pay the bond-related costs that are scheduled to come due in the biennium. [Formerly 286.772; 2016 c.117 §49] (Emergency Services Buildings) 
+286A.772 Payment of bond-related costs. For each biennium in which Article XI-M bonds will be outstanding, the Oregon Department of Administrative Services shall include in the Governor’s budget an amount that, when added to the amount on deposit in the Article XI-M Bond Fund and the Article XI-M Bond Administration Fund, is sufficient to pay the bond-related costs that are scheduled to come due in the biennium. [Formerly 286.772; 2016 c.117 §49]
+
+(Emergency Services Buildings)
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 8.185 — Trial court administrator for judicial district. Chapter 8 (Court 
 
 ## Full text
 
-8.185 Trial court administrator for judicial district. Unless otherwise ordered by the Chief Justice of the Supreme Court, there shall be a trial court administrator for each judicial district described in ORS 3.012. The Chief Justice may order that one trial court administrator serve for two or more adjoining judicial districts. [1981 s.s. c.3 §8; 1995 c.658 §17; 1997 c.801 §115] 
+8.185 Trial court administrator for judicial district. Unless otherwise ordered by the Chief Justice of the Supreme Court, there shall be a trial court administrator for each judicial district described in ORS 3.012. The Chief Justice may order that one trial court administrator serve for two or more adjoining judicial districts. [1981 s.s. c.3 §8; 1995 c.658 §17; 1997 c.801 §115]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -65,11 +65,13 @@ ORS 285B.218 — Pledge to assure repayment; transfer of funds to pay claims. Ch
 
 ## Full text
 
-285B.218 Pledge to assure repayment; transfer of funds to pay claims.
+285B.218 Pledge to assure repayment; transfer of funds to pay claims. (1) The Oregon Business Development Department is authorized to pledge up to $75 million to assure the repayment of loan guarantees or other extensions of credit made to or on behalf of qualified businesses for eligible projects costs.
 
-(1) The Oregon Business Development Department is authorized to pledge up to $75 million to assure the repayment of loan guarantees or other extensions of credit made to or on behalf of qualified businesses for eligible projects costs.
+(2) If the balances in the Credit Enhancement Fund are insufficient to cover any claims by financial institutions that arise from loan and credit guarantees made under ORS 285B.200 to 285B.218, the Oregon Department of Administrative Services is directed to transfer in the fiscal year as often as appropriate any funds from the Administrative Services Economic Development Fund to cover such principal, interest and claims, subject to the condition that no such transfer shall be made prior to the satisfaction of any constitutionally dedicated distribution, the allocation under ORS 391.130 to the Regional Light Rail Extension Construction Fund or any allocations related to the lottery bond program authorized by ORS 286A.560 (6)(a) or (b). [Formerly 285.481; 2007 c.804 §61; 2009 c.830 §75]
 
-(2) If the balances in the Credit Enhancement Fund are insufficient to cover any claims by financial institutions that arise from loan and credit guarantees made under ORS 285B.200 to 285B.218, the Oregon Department of Administrative Services is directed to transfer in the fiscal year as often as appropriate any funds from the Administrative Services Economic Development Fund to cover such principal, interest and claims, subject to the condition that no such transfer shall be made prior to the satisfaction of any constitutionally dedicated distribution, the allocation under ORS 391.130 to the Regional Light Rail Extension Construction Fund or any allocations related to the lottery bond program authorized by ORS 286A.560 (6)(a) or (b). [Formerly 285.481; 2007 c.804 §61; 2009 c.830 §75] Note: See note under 285B.200. LOCAL ECONOMIC DEVELOPMENT 
+Note: See note under 285B.200.
+
+LOCAL ECONOMIC DEVELOPMENT
 
 ## Provenance & change history
 

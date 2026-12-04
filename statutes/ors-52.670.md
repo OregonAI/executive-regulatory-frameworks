@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 52.670 — Setoff of mutual judgments. Chapter 52 (Civil Actions; Small Clai
 
 ## Full text
 
-52.670 Setoff of mutual judgments. If upon the hearing of the application the justice finds that the judgments are mutual, the justice shall give judgment allowing the proposed setoff. 
+52.670 Setoff of mutual judgments. If upon the hearing of the application the justice finds that the judgments are mutual, the justice shall give judgment allowing the proposed setoff.
 
 ## Provenance & change history
 

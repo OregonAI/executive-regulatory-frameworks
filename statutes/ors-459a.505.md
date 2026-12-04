@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 459A.505 — Minimum recycled content for newsprint. Chapter 459A (Chapter 4
 
 (2) The average mechanical and optical properties of recycled-content newsprint from any individual mill measured quarterly meets or exceeds the average mechanical and optical properties of all newsprint produced in the northwest as reported in the most current quarterly American Newspaper Publisher Association Newsprint Quality Program Special Report; and
 
-(3) The recycled-content newsprint is available within the same period of time as virgin material. [1991 c.385 §27; 2005 c.22 §335] 
+(3) The recycled-content newsprint is available within the same period of time as virgin material. [1991 c.385 §27; 2005 c.22 §335]
 
 ## Provenance & change history
 

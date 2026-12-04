@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,17 @@ ORS 163A.145 — Procedure for relief under ORS 163A.140; upon conviction or adj
 
 ## Full text
 
-163A.145 Procedure for relief under ORS 163A.140; upon conviction or adjudication.
+163A.145 Procedure for relief under ORS 163A.140; upon conviction or adjudication. (1) When a person is convicted of an offense or adjudicated for an act described in ORS 163A.140 (1), the court shall determine whether the person is required to report under ORS 163A.010 or 163A.015.
 
-(1) When a person is convicted of an offense or adjudicated for an act described in ORS 163A.140 (1), the court shall determine whether the person is required to report under ORS 163A.010 or 163A.015.
+(2) The court shall enter an order relieving the person of the requirement to report, unless:
 
-(2) The court shall enter an order relieving the person of the requirement to report, unless: (a) The court finds by a preponderance of the evidence that the person does not meet the eligibility requirements described in ORS 163A.140; or (b) The district attorney and the person stipulate that the person is required to report.
+(a) The court finds by a preponderance of the evidence that the person does not meet the eligibility requirements described in ORS 163A.140; or
+
+(b) The district attorney and the person stipulate that the person is required to report.
 
 (3) The state has the burden of proving that the person does not meet the eligibility requirements described in ORS 163A.140.
 
-(4) If the court relieves the person from the requirement to report, the person shall send a certified copy of the court order to the Department of State Police. [Formerly 181.832] 
+(4) If the court relieves the person from the requirement to report, the person shall send a certified copy of the court order to the Department of State Police. [Formerly 181.832]
 
 ## Provenance & change history
 

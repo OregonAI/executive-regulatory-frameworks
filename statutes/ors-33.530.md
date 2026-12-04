@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 33.530 — Liability of sureties or letter of credit issuer after terminatio
 
 ## Full text
 
-33.530 Liability of sureties or letter of credit issuer after termination of bond or letter of credit.
-
-(1) When a bond or an irrevocable letter of credit of any personal representative, guardian or conservator is terminated upon the issuance of a new bond or irrevocable letter of credit to the personal representative, guardian or conservator by a new surety or letter of credit issuer, the former surety or letter of credit issuer shall not be liable on the old bond or irrevocable letter of credit for any acts or omissions of the personal representative, guardian or conservator which occur after the issuance of the new bond or irrevocable letter of credit.
+33.530 Liability of sureties or letter of credit issuer after termination of bond or letter of credit. (1) When a bond or an irrevocable letter of credit of any personal representative, guardian or conservator is terminated upon the issuance of a new bond or irrevocable letter of credit to the personal representative, guardian or conservator by a new surety or letter of credit issuer, the former surety or letter of credit issuer shall not be liable on the old bond or irrevocable letter of credit for any acts or omissions of the personal representative, guardian or conservator which occur after the issuance of the new bond or irrevocable letter of credit.
 
 (2) A new surety for a personal representative, guardian or conservator who issues a new bond or irrevocable letter of credit after the termination of a previous bond or irrevocable letter of credit written by another surety or letter of credit issuer for a personal representative, guardian or conservator shall not be liable for any acts or omissions of the personal representative, guardian or conservator which occurred prior to the issuance of the new bond or irrevocable letter of credit. [1983 c.613 §§2,3; 1991 c.331 §13]
 

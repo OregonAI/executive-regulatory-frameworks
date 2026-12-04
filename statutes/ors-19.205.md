@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 19.205 — Appealable judgments and orders. Chapter 19 (Appeals), 2025 Editi
 
 ## Full text
 
-19.205 Appealable judgments and orders.
-
-(1) Unless otherwise provided by law, a limited judgment, general judgment or supplemental judgment, as those terms are defined by ORS 18.005, may be appealed as provided in this chapter. A judgment corrected under ORCP 71 may be appealed only as provided in ORS 18.107 and 18.112.
+19.205 Appealable judgments and orders. (1) Unless otherwise provided by law, a limited judgment, general judgment or supplemental judgment, as those terms are defined by ORS 18.005, may be appealed as provided in this chapter. A judgment corrected under ORCP 71 may be appealed only as provided in ORS 18.107 and 18.112.
 
 (2) An order in an action that affects a substantial right, and that effectively determines the action so as to prevent a judgment in the action, may be appealed in the same manner as provided in this chapter for judgments.
 
@@ -60,9 +58,7 @@ ORS 19.205 — Appealable judgments and orders. Chapter 19 (Appeals), 2025 Editi
 
 (5) An appeal may be taken from the circuit court in any special statutory proceeding under the same conditions, in the same manner and with like effect as from a judgment or order entered in an action, unless appeal is expressly prohibited by the law authorizing the special statutory proceeding.
 
-(6) Nothing in ORS chapter 18 affects the authority of an appellate court to dismiss an appeal or to remand a proceeding to the trial court under ORS 19.270
-
-(4) based on the appellate court’s determination that the appeal has not been taken from an appealable judgment or order. [Formerly 19.010; 2003 c.576 §85] 
+(6) Nothing in ORS chapter 18 affects the authority of an appellate court to dismiss an appeal or to remand a proceeding to the trial court under ORS 19.270 (4) based on the appellate court’s determination that the appeal has not been taken from an appealable judgment or order. [Formerly 19.010; 2003 c.576 §85]
 
 ## Provenance & change history
 

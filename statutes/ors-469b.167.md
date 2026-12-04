@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,19 @@ ORS 469B.167 — Certificate required for tax credits; certification not to exce
 
 ## Full text
 
-469B.167 Certificate required for tax credits; certification not to exceed five years. (1)(a) A certificate issued under ORS 469B.161 is required for purposes of obtaining tax credits in accordance with ORS 315.354. Such certification shall be granted for a period not to exceed five years. The five-year period shall begin with the tax year of the applicant during which the completed application for final certification of the facility under ORS 469B.161 is received by the State Department of Energy. (b) For a transferee holding a credit that has been transferred under ORS 469B.148 or 469B.154, the five-year period shall begin with the tax year in which the transferee pays for the credit.
+469B.167 Certificate required for tax credits; certification not to exceed five years. (1)(a) A certificate issued under ORS 469B.161 is required for purposes of obtaining tax credits in accordance with ORS 315.354. Such certification shall be granted for a period not to exceed five years. The five-year period shall begin with the tax year of the applicant during which the completed application for final certification of the facility under ORS 469B.161 is received by the State Department of Energy.
 
-(2) Notwithstanding subsection
+(b) For a transferee holding a credit that has been transferred under ORS 469B.148 or 469B.154, the five-year period shall begin with the tax year in which the transferee pays for the credit.
 
-(1) of this section, for a facility using or producing renewable energy resources with a certified cost that exceeds $10 million and that receives final certification under ORS 469B.161 after January 1, 2010: (a) The five-year period prescribed in subsection (1)(a) of this section shall begin with the tax year immediately following the tax year during which the completed application for final certification of the facility under ORS 469B.161 is received by the department. (b) If claimed by a transferee, the first of five tax years in which the transferee may claim the credit is the tax year in which the transferee paid for the credit or the tax year prescribed in paragraph (a) of this subsection, whichever is later. (c) An application shall be considered complete without the identification of a transferee for purposes of ORS 469B.148 or 469B.154.
+(2) Notwithstanding subsection (1) of this section, for a facility using or producing renewable energy resources with a certified cost that exceeds $10 million and that receives final certification under ORS 469B.161 after January 1, 2010:
 
-(3) If the original owner of the certificate uses any portion of the credit, the certificate becomes nontransferable. [Formerly 469.220] 
+(a) The five-year period prescribed in subsection (1)(a) of this section shall begin with the tax year immediately following the tax year during which the completed application for final certification of the facility under ORS 469B.161 is received by the department.
+
+(b) If claimed by a transferee, the first of five tax years in which the transferee may claim the credit is the tax year in which the transferee paid for the credit or the tax year prescribed in paragraph (a) of this subsection, whichever is later.
+
+(c) An application shall be considered complete without the identification of a transferee for purposes of ORS 469B.148 or 469B.154.
+
+(3) If the original owner of the certificate uses any portion of the credit, the certificate becomes nontransferable. [Formerly 469.220]
 
 ## Provenance & change history
 

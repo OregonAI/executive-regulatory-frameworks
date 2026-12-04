@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 65.714 — Effect of authority. Chapter 65 (Nonprofit Corporations), 2025 Ed
 
 ## Full text
 
-65.714 Effect of authority.
-
-(1) A foreign corporation authorized to transact business in this state has the same but no greater rights and enjoys the same but no greater privileges as, and except as otherwise provided by this chapter is subject to the same duties, restrictions, penalties and liabilities now or later imposed on, a domestic corporation of like character.
+65.714 Effect of authority. (1) A foreign corporation authorized to transact business in this state has the same but no greater rights and enjoys the same but no greater privileges as, and except as otherwise provided by this chapter is subject to the same duties, restrictions, penalties and liabilities now or later imposed on, a domestic corporation of like character.
 
 (2) The filing by the Secretary of State of an application or amendment to the application for authority to transact business shall constitute authorization to transact business in this state, subject to the right of the Secretary of State to revoke the authorization.
 
-(3) This chapter does not authorize this state to regulate the organization or internal affairs of a foreign corporation authorized to transact business in this state. [1989 c.1010 §151; 2005 c.22 §49] 
+(3) This chapter does not authorize this state to regulate the organization or internal affairs of a foreign corporation authorized to transact business in this state. [1989 c.1010 §151; 2005 c.22 §49]
 
 ## Provenance & change history
 

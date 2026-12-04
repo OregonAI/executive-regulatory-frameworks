@@ -23,7 +23,7 @@ enacted: 1974
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 92.415 — Advance of travel expense for examination of subdivision or serie
 
 ## Full text
 
-92.415 Advance of travel expense for examination of subdivision or series partition. When an examination is to be made of subdivided or series partitioned lands situated in the State of Oregon, or of subdivided lands situated outside the state which will be offered for sale or lease within this state, the Real Estate Commissioner, in addition to the filing fee provided in ORS 92.345, may require the subdivider or series partitioner to advance payment of an amount estimated by the commissioner to be the expense incurred in going to and returning from the location of the project, and an amount estimated to be necessary to cover the additional expense of such examination, subject to prior approval of the Oregon Department of Administrative Services and within the budget authorized by the Legislative Assembly as that budget may be modified by the Emergency Board. The amounts estimated by the commissioner, under this section shall be based upon any applicable limits established and regulated by the Oregon Department of Administrative Services under ORS 292.220. [1974 c.1 §11; 1975 c.643 §8; 1979 c.242 §6; 1983 c.181 §2; 1983 c.570 §18; 1991 c.703 §2; 2023 c.602 §2] (Requirements for Sale) 
+92.415 Advance of travel expense for examination of subdivision or series partition. When an examination is to be made of subdivided or series partitioned lands situated in the State of Oregon, or of subdivided lands situated outside the state which will be offered for sale or lease within this state, the Real Estate Commissioner, in addition to the filing fee provided in ORS 92.345, may require the subdivider or series partitioner to advance payment of an amount estimated by the commissioner to be the expense incurred in going to and returning from the location of the project, and an amount estimated to be necessary to cover the additional expense of such examination, subject to prior approval of the Oregon Department of Administrative Services and within the budget authorized by the Legislative Assembly as that budget may be modified by the Emergency Board. The amounts estimated by the commissioner, under this section shall be based upon any applicable limits established and regulated by the Oregon Department of Administrative Services under ORS 292.220. [1974 c.1 §11; 1975 c.643 §8; 1979 c.242 §6; 1983 c.181 §2; 1983 c.570 §18; 1991 c.703 §2; 2023 c.602 §2]
+
+(Requirements for Sale)
 
 ## Provenance & change history
 

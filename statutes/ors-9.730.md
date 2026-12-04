@@ -23,7 +23,7 @@ enacted: 1979
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.730 — Assistance by professional liability fund and other licensees. Cha
 
 ## Full text
 
-9.730 Assistance by professional liability fund and other licensees. After appointment as custodian of a law practice under ORS 9.725, the Oregon State Bar may engage the services of the Oregon State Bar Professional Liability Fund created under ORS 9.005 to 9.757 or any active licensee of the bar to assist in the performance of the bar’s duties as custodian. Acts performed by a licensee of the bar in assisting the custodian do not constitute acceptance of employment by any client of the affected licensee. [1979 c. 252 §9; 1985 c.512 §8; 1989 c.1052 §19; 2015 c.6 §7; 2023 c.72 §26; 2025 c.32 §53] 
+9.730 Assistance by professional liability fund and other licensees. After appointment as custodian of a law practice under ORS 9.725, the Oregon State Bar may engage the services of the Oregon State Bar Professional Liability Fund created under ORS 9.005 to 9.757 or any active licensee of the bar to assist in the performance of the bar’s duties as custodian. Acts performed by a licensee of the bar in assisting the custodian do not constitute acceptance of employment by any client of the affected licensee. [1979 c. 252 §9; 1985 c.512 §8; 1989 c.1052 §19; 2015 c.6 §7; 2023 c.72 §26; 2025 c.32 §53]
 
 ## Provenance & change history
 

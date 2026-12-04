@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,23 @@ ORS 743B.129 — Shortening period of exclusion following discontinued offering;
 
 ## Full text
 
-743B.129 Shortening period of exclusion following discontinued offering; rules.
+743B.129 Shortening period of exclusion following discontinued offering; rules. (1) As used in this section, “procedural requirements” means the processes that the Department of Consumer and Business Services will use to obtain public input such as public hearings, rule comment periods and the electronic distribution of information by the department.
 
-(1) As used in this section, “procedural requirements” means the processes that the Department of Consumer and Business Services will use to obtain public input such as public hearings, rule comment periods and the electronic distribution of information by the department.
+(2) The department shall adopt rules establishing standards for shortening the period of prohibition under ORS 743B.012 (10), 743B.104 (3) and 743B.126 (7). The standards may include but are not limited to:
 
-(2) The department shall adopt rules establishing standards for shortening the period of prohibition under ORS 743B.012 (10), 743B.104
+(a) Specified procedural requirements.
 
-(3) and 743B.126 (7). The standards may include but are not limited to: (a) Specified procedural requirements. (b) Documentary standards for the submission of information by carriers or interested parties on whether the requirements of ORS 743B.012 (10), 743B.104
+(b) Documentary standards for the submission of information by carriers or interested parties on whether the requirements of ORS 743B.012 (10), 743B.104 (3) and 743B.126 (7) have been met.
 
-(3) and 743B.126
+(c) Factors the department will consider in determining whether the requirements of ORS 743B.012 (10), 743B.104 (3) and 743B.126 (7) have been met, which may include:
 
-(7) have been met. (c) Factors the department will consider in determining whether the requirements of ORS 743B.012 (10), 743B.104
+(A) The reasons why the carrier elected to discontinue offering its health benefit plans in this state;
 
-(3) and 743B.126
+(B) The intent of the carrier in resuming to offer health benefit plans in this state; and
 
-(7) have been met, which may include: (A) The reasons why the carrier elected to discontinue offering its health benefit plans in this state; (B) The intent of the carrier in resuming to offer health benefit plans in this state; and (C) Reasonable conditions, consistent with the Insurance Code, under which a carrier may be permitted to resume offering health benefit plans in this state. [2017 c.206 §7] Note: 743B.129 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 743B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(C) Reasonable conditions, consistent with the Insurance Code, under which a carrier may be permitted to resume offering health benefit plans in this state. [2017 c.206 §7]
+
+Note: 743B.129 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 743B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 74A.1070 — Federal Reserve regulations and operating circulars. Chapter 74
 
 ## Full text
 
-74A.1070 Federal Reserve regulations and operating circulars. Regulations of the Board of Governors of the Federal Reserve System and operating circulars of the Federal Reserve Banks supersede any inconsistent provision of this chapter to the extent of the inconsistency. [1991 c.442 §7] 
+74A.1070 Federal Reserve regulations and operating circulars. Regulations of the Board of Governors of the Federal Reserve System and operating circulars of the Federal Reserve Banks supersede any inconsistent provision of this chapter to the extent of the inconsistency. [1991 c.442 §7]
 
 ## Provenance & change history
 

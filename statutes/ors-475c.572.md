@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 475C.572 — Authority of Oregon Liquor and Cannabis Commission over certain
 
 ## Full text
 
-475C.572 Authority of Oregon Liquor and Cannabis Commission over certain persons, license actions.
+475C.572 Authority of Oregon Liquor and Cannabis Commission over certain persons, license actions. (1) Notwithstanding the lapse, suspension or revocation of a license issued under ORS 475C.548, the Oregon Liquor and Cannabis Commission may:
 
-(1) Notwithstanding the lapse, suspension or revocation of a license issued under ORS 475C.548, the Oregon Liquor and Cannabis Commission may: (a) Proceed with any investigation of, or any action or disciplinary proceeding against, the person who held the license; or (b) Revise or render void an order suspending or revoking the license.
+(a) Proceed with any investigation of, or any action or disciplinary proceeding against, the person who held the license; or
 
-(2) In cases involving the proposed denial of a license issued under ORS 475C.548, the applicant for licensure may not withdraw the applicant’s application. [Formerly 475B.577] 
+(b) Revise or render void an order suspending or revoking the license.
+
+(2) In cases involving the proposed denial of a license issued under ORS 475C.548, the applicant for licensure may not withdraw the applicant’s application. [Formerly 475B.577]
 
 ## Provenance & change history
 

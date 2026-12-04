@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 10.100 — View of premises by jury. Chapter 10 (Juries), 2025 Edition.
 
 ## Full text
 
-10.100 View of premises by jury. Whenever, in the opinion of the court, it is proper that the jury should have a view of real property which is the subject of the litigation, or of the place in which any material fact occurred, it may order the jury to be conducted in a body, in the custody of a proper officer, to the place, which shall be shown to them by the judge or by a person appointed by the court for that purpose. While the jury are thus absent, no person, other than the judge or person so appointed, shall speak to them on any subject connected with the trial. [Formerly 17.230] 
+10.100 View of premises by jury. Whenever, in the opinion of the court, it is proper that the jury should have a view of real property which is the subject of the litigation, or of the place in which any material fact occurred, it may order the jury to be conducted in a body, in the custody of a proper officer, to the place, which shall be shown to them by the judge or by a person appointed by the court for that purpose. While the jury are thus absent, no person, other than the judge or person so appointed, shall speak to them on any subject connected with the trial. [Formerly 17.230]
 
 ## Provenance & change history
 

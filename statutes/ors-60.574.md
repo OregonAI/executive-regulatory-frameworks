@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 60.574 — Share restrictions. Chapter 60 (Private Corporations), 2025 Editi
 
 ## Full text
 
-60.574 Share restrictions.
+60.574 Share restrictions. (1) The corporation may restrict the transfer of uncertificated shares from the date the demand for their payment is received until the proposed corporate action is taken or the restrictions released under ORS 60.581.
 
-(1) The corporation may restrict the transfer of uncertificated shares from the date the demand for their payment is received until the proposed corporate action is taken or the restrictions released under ORS 60.581.
-
-(2) The person for whom dissenters’ rights are asserted as to uncertificated shares retains all other rights of a shareholder until these rights are canceled or modified by the taking of the proposed corporate action. [1987 c.52 §131] 
+(2) The person for whom dissenters’ rights are asserted as to uncertificated shares retains all other rights of a shareholder until these rights are canceled or modified by the taking of the proposed corporate action. [1987 c.52 §131]
 
 ## Provenance & change history
 

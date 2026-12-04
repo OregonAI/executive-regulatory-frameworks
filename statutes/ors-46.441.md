@@ -23,7 +23,7 @@ enacted: 1977
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 46.441 — Explanation to plaintiff of how notice may be served. Chapter 46 
 
 ## Full text
 
-46.441 Explanation to plaintiff of how notice may be served. The small claims department of a circuit court shall provide to each plaintiff who files a claim with the department a written explanation of how notice may be served in actions in the department. [1977 c.875 §9; 1995 c.658 §46] 
+46.441 Explanation to plaintiff of how notice may be served. The small claims department of a circuit court shall provide to each plaintiff who files a claim with the department a written explanation of how notice may be served in actions in the department. [1977 c.875 §9; 1995 c.658 §46]
 
 ## Provenance & change history
 

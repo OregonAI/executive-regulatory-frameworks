@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,9 +50,13 @@ ORS 475C.564 — Applicability of ORS 475C.540 to 475C.586. Chapter 475C (Chapte
 
 475C.564 Applicability of ORS 475C.540 to 475C.586. ORS 475C.540 to 475C.586 do not apply to:
 
-(1) A person responsible for a marijuana grow site under ORS 475C.792 if the person is transferring usable marijuana or an immature marijuana plant, as defined in ORS 475C.009, to: (a) A person who holds a registry identification card under ORS 475C.783 and who designated the person responsible for the marijuana grow site to grow marijuana for the person who holds a registry identification card; or (b) A person who has been designated as the primary caregiver under ORS 475C.789 of a person who holds a registry identification card under ORS 475C.783 and who designated the person responsible for the marijuana grow site to grow marijuana for the person who holds a registry identification card; or
+(1) A person responsible for a marijuana grow site under ORS 475C.792 if the person is transferring usable marijuana or an immature marijuana plant, as defined in ORS 475C.009, to:
 
-(2) A person who has been designated as the primary caregiver under ORS 475C.789 of a person who holds a registry identification card under ORS 475C.783 if the person is transferring a marijuana item to the person who holds a registry identification card. [Formerly 475B.570] 
+(a) A person who holds a registry identification card under ORS 475C.783 and who designated the person responsible for the marijuana grow site to grow marijuana for the person who holds a registry identification card; or
+
+(b) A person who has been designated as the primary caregiver under ORS 475C.789 of a person who holds a registry identification card under ORS 475C.783 and who designated the person responsible for the marijuana grow site to grow marijuana for the person who holds a registry identification card; or
+
+(2) A person who has been designated as the primary caregiver under ORS 475C.789 of a person who holds a registry identification card under ORS 475C.783 if the person is transferring a marijuana item to the person who holds a registry identification card. [Formerly 475B.570]
 
 ## Provenance & change history
 

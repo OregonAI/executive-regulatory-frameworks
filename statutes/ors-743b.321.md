@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 743B.321 — Applicability of ORS 743B.320. Chapter 743B (Chapter 743B), 202
 
 ## Full text
 
-743B.321 Applicability of ORS 743B.320. ORS 743B.320 applies to multiple employer trusts when an employer ceases to participate therein. [Formerly 743.562] 
+743B.321 Applicability of ORS 743B.320. ORS 743B.320 applies to multiple employer trusts when an employer ceases to participate therein. [Formerly 743.562]
 
 ## Provenance & change history
 

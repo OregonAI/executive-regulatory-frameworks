@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,11 @@ ORS 18.242 — Contribution among judgment debtors; subrogation of surety. Chapt
 
 ## Full text
 
-18.242 Contribution among judgment debtors; subrogation of surety. When property liable to an execution against several persons is sold thereon, and more than a due proportion of the judgment is levied upon the property of one of them, or one of them pays, without a sale, more than that person’s proportion, that person may compel contribution from the others; and when a judgment is against several, and is upon an obligation or contract of one of them as security for another, and the surety pays the amount, or any part thereof, either by sale of property or before sale, the surety may compel repayment from the principal. In such cases, the person so paying or contributing shall be entitled to the benefit of the judgment to enforce contribution or repayment, if within 30 days after payment the person files with the clerk of the court where the judgment was rendered, notice of payment and claim to contribution or repayment; upon filing such notice, the clerk shall make an entry thereof in the margin of the docket where the judgment is entered. In any county where the judgment was recorded the person may have the notice of payment and claim to contribution or repayment recorded in the County Clerk Lien Record. [Formerly 18.430] Note: 18.242 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 18 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. APPEAL 
+18.242 Contribution among judgment debtors; subrogation of surety. When property liable to an execution against several persons is sold thereon, and more than a due proportion of the judgment is levied upon the property of one of them, or one of them pays, without a sale, more than that person’s proportion, that person may compel contribution from the others; and when a judgment is against several, and is upon an obligation or contract of one of them as security for another, and the surety pays the amount, or any part thereof, either by sale of property or before sale, the surety may compel repayment from the principal. In such cases, the person so paying or contributing shall be entitled to the benefit of the judgment to enforce contribution or repayment, if within 30 days after payment the person files with the clerk of the court where the judgment was rendered, notice of payment and claim to contribution or repayment; upon filing such notice, the clerk shall make an entry thereof in the margin of the docket where the judgment is entered. In any county where the judgment was recorded the person may have the notice of payment and claim to contribution or repayment recorded in the County Clerk Lien Record. [Formerly 18.430]
+
+Note: 18.242 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 18 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
+
+APPEAL
 
 ## Provenance & change history
 

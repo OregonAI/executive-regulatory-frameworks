@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 31.800 — Right of contribution among joint tortfeasors; limitations; subro
 
 ## Full text
 
-31.800 Right of contribution among joint tortfeasors; limitations; subrogation of insurer; effect on indemnity right.
-
-(1) Except as otherwise provided in this section, where two or more persons become jointly or severally liable in tort for the same injury to person or property or for the same wrongful death, there is a right of contribution among them even though judgment has not been recovered against all or any of them. There is no right of contribution from a person who is not liable in tort to the claimant.
+31.800 Right of contribution among joint tortfeasors; limitations; subrogation of insurer; effect on indemnity right. (1) Except as otherwise provided in this section, where two or more persons become jointly or severally liable in tort for the same injury to person or property or for the same wrongful death, there is a right of contribution among them even though judgment has not been recovered against all or any of them. There is no right of contribution from a person who is not liable in tort to the claimant.
 
 (2) The right of contribution exists only in favor of a tortfeasor who has paid more than a proportional share of the common liability, and the total recovery of the tortfeasor is limited to the amount paid by the tortfeasor in excess of the proportional share. No tortfeasor is compelled to make contribution beyond the proportional share of the tortfeasor of the entire liability.
 
@@ -60,7 +58,7 @@ ORS 31.800 — Right of contribution among joint tortfeasors; limitations; subro
 
 (5) This section does not impair any right of indemnity under existing law. Where one tortfeasor is entitled to indemnity from another, the right of the indemnity obligee is for indemnity and not contribution, and the indemnity obligor is not entitled to contribution from the obligee for any portion of the indemnity obligation.
 
-(6) This section shall not apply to breaches of trust or of other fiduciary obligation. [Formerly 18.440] 
+(6) This section shall not apply to breaches of trust or of other fiduciary obligation. [Formerly 18.440]
 
 ## Provenance & change history
 

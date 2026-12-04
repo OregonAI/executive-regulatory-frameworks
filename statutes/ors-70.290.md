@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 70.290 — Assignability of partnership interest. Chapter 70 (Limited Partne
 
 ## Full text
 
-70.290 Assignability of partnership interest. Except as provided in the partnership agreement, a partnership interest is assignable in whole or in part. An assignment of a partnership interest does not dissolve a limited partnership or entitle the assignee to become or to exercise any rights of a partner. An assignment entitles the assignee to receive, to the extent assigned, only the distribution to which the assignor would be entitled. Except as provided in the partnership agreement, a partner ceases to be a partner upon assignment of all the partner’s partnership interest. [1985 c.677 §41] 
+70.290 Assignability of partnership interest. Except as provided in the partnership agreement, a partnership interest is assignable in whole or in part. An assignment of a partnership interest does not dissolve a limited partnership or entitle the assignee to become or to exercise any rights of a partner. An assignment entitles the assignee to receive, to the extent assigned, only the distribution to which the assignor would be entitled. Except as provided in the partnership agreement, a partner ceases to be a partner upon assignment of all the partner’s partnership interest. [1985 c.677 §41]
 
 ## Provenance & change history
 

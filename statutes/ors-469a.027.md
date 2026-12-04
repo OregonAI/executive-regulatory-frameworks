@@ -23,7 +23,7 @@ enacted: 2010
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,9 @@ ORS 469A.027 — Certification of eligibility for certain generating facilities;
 
 ## Full text
 
-469A.027 Certification of eligibility for certain generating facilities; generation date of electricity. The State Department of Energy may certify as eligible for renewable energy certificates a facility that qualifies under ORS 469A.020
+469A.027 Certification of eligibility for certain generating facilities; generation date of electricity. The State Department of Energy may certify as eligible for renewable energy certificates a facility that qualifies under ORS 469A.020 (5) and (6) and 469A.025 (6) and (7) only for electricity generated on or after January 1, 2011. [2010 c.17 §4]
 
-(5) and
-
-(6) and 469A.025
-
-(6) and
-
-(7) only for electricity generated on or after January 1, 2011. [2010 c.17 §4] Note: 469A.027 to 469A.031 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 469A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+Note: 469A.027 to 469A.031 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 469A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

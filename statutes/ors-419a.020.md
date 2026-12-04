@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 419A.020 — County responsibility for expenses of juvenile department. Chap
 
 ## Full text
 
-419A.020 County responsibility for expenses of juvenile department.
+419A.020 County responsibility for expenses of juvenile department. (1) The cost of maintaining a juvenile department and all expenditures incidental thereto, including traveling expenses, and necessarily incurred in supplying the immediate necessities of children, wards, youths or adjudicated youths while committed to the charge of a director or counselor, and all salaries for the personnel of a juvenile department and of any detention facilities maintained in the county, are payable upon the order of the board of county commissioners or county court of the county from county funds budgeted and levied for that purpose in any manner provided by law.
 
-(1) The cost of maintaining a juvenile department and all expenditures incidental thereto, including traveling expenses, and necessarily incurred in supplying the immediate necessities of children, wards, youths or adjudicated youths while committed to the charge of a director or counselor, and all salaries for the personnel of a juvenile department and of any detention facilities maintained in the county, are payable upon the order of the board of county commissioners or county court of the county from county funds budgeted and levied for that purpose in any manner provided by law.
-
-(2) When two or more counties have counselors appointed to serve the counties jointly, each county shall provide funds to pay its share of the costs and expenses of the employment of counselors and maintaining juvenile departments. The method of determining the portion of such costs and expenses each county is to bear must be provided in the agreement made between the counties under ORS 419A.010 (1)(b). [1993 c.33 §16; 2003 c.396 §5; 2021 c.489 §35] 
+(2) When two or more counties have counselors appointed to serve the counties jointly, each county shall provide funds to pay its share of the costs and expenses of the employment of counselors and maintaining juvenile departments. The method of determining the portion of such costs and expenses each county is to bear must be provided in the agreement made between the counties under ORS 419A.010 (1)(b). [1993 c.33 §16; 2003 c.396 §5; 2021 c.489 §35]
 
 ## Provenance & change history
 

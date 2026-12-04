@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 9.582 — Use of amounts not paid to class members in class action lawsuits.
 
 ## Full text
 
-9.582 Use of amounts not paid to class members in class action lawsuits. All amounts paid or delivered to the Oregon State Bar under ORCP 32 O are continuously appropriated to the Oregon State Bar, and may be used only for the funding of legal services provided through the Legal Services Program established under ORS 9.572. [2015 c.2 §4] Note: 9.582 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 9 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+9.582 Use of amounts not paid to class members in class action lawsuits. All amounts paid or delivered to the Oregon State Bar under ORCP 32 O are continuously appropriated to the Oregon State Bar, and may be used only for the funding of legal services provided through the Legal Services Program established under ORS 9.572. [2015 c.2 §4]
+
+Note: 9.582 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 9 or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 36.550 — Payment of costs. Chapter 36 (Mediation and Arbitration), 2025 Ed
 
 ## Full text
 
-36.550 Payment of costs. The costs fixed by the conciliator or conciliators as pursuant to ORS 36.548 shall be borne equally by the parties unless the settlement agreement provides for a different apportionment. All other expenses incurred by a party shall be borne by that party. [1991 c.405 §52] 
+36.550 Payment of costs. The costs fixed by the conciliator or conciliators as pursuant to ORS 36.548 shall be borne equally by the parties unless the settlement agreement provides for a different apportionment. All other expenses incurred by a party shall be borne by that party. [1991 c.405 §52]
 
 ## Provenance & change history
 

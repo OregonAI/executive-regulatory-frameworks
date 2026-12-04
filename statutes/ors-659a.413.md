@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,21 @@ ORS 659A.413 — Denial of access prohibited; exception. Chapter 659A (Chapter 6
 
 ## Full text
 
-659A.413 Denial of access prohibited; exception.
+659A.413 Denial of access prohibited; exception. (1) A place of public accommodation that has an employee toilet facility shall allow a customer to use that facility during normal business hours if:
 
-(1) A place of public accommodation that has an employee toilet facility shall allow a customer to use that facility during normal business hours if: (a) The customer requesting the use of the employee toilet facility suffers from an eligible medical condition; (b) Three or more employees of the place of public accommodation are working at the time the customer requests use of the employee toilet facility; (c) The customer presents a letter or other document from a physician, naturopathic physician, physician associate, nurse or nurse practitioner indicating that the customer suffers from an eligible medical condition, or presents an identification card that was issued by a national organization that advocates for persons with eligible medical conditions and that indicates that the person suffers from an eligible medical condition; (d) The employee toilet facility is reasonably safe and is not located in an area where providing access would create an obvious health or safety risk to the customer or an obvious security risk to the place of public accommodation; and (e) A public restroom is not immediately available to the customer.
+(a) The customer requesting the use of the employee toilet facility suffers from an eligible medical condition;
 
-(2) This section does not apply to a gas station, as defined in ORS 646.932, with a building of 800 square feet or less. [2009 c.415 §2; 2017 c.356 §83; 2024 c.73 §115] Note: See note under 659A.411. 
+(b) Three or more employees of the place of public accommodation are working at the time the customer requests use of the employee toilet facility;
+
+(c) The customer presents a letter or other document from a physician, naturopathic physician, physician associate, nurse or nurse practitioner indicating that the customer suffers from an eligible medical condition, or presents an identification card that was issued by a national organization that advocates for persons with eligible medical conditions and that indicates that the person suffers from an eligible medical condition;
+
+(d) The employee toilet facility is reasonably safe and is not located in an area where providing access would create an obvious health or safety risk to the customer or an obvious security risk to the place of public accommodation; and
+
+(e) A public restroom is not immediately available to the customer.
+
+(2) This section does not apply to a gas station, as defined in ORS 646.932, with a building of 800 square feet or less. [2009 c.415 §2; 2017 c.356 §83; 2024 c.73 §115]
+
+Note: See note under 659A.411.
 
 ## Provenance & change history
 

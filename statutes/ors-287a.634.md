@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,17 +50,33 @@ ORS 287A.634 — Powers and duties of commission; rules; fees. Chapter 287A (Cha
 
 ## Full text
 
-287A.634 Powers and duties of commission; rules; fees.
+287A.634 Powers and duties of commission; rules; fees. (1) The Oregon Municipal Debt Advisory Commission may:
 
-(1) The Oregon Municipal Debt Advisory Commission may: (a) Provide assistance and consultation, upon request of the state or a public body, to assist them in the planning, preparation, marketing and sale of new bond issues to reduce the cost of the issuance to the issuer and to assist in protecting the issuer’s credit. (b) Collect, maintain and provide financial, economic and social data on public bodies pertinent to their ability to issue and pay bonds. (c) Collect, maintain and provide information on bonds sold and outstanding and serve as a clearinghouse for all local bond issues. (d) Maintain contact with municipal bond underwriters, credit rating agencies, investors and others to improve the market for public body bond issues. (e) Undertake or commission studies on methods to reduce the costs of state and local bond issues. (f) Recommend changes in state law and local practices to improve the sale and servicing of local bonds. (g) Perform any other function required or authorized by law. (h) Pursuant to ORS chapter 183, adopt rules necessary to carry out its duties.
+(a) Provide assistance and consultation, upon request of the state or a public body, to assist them in the planning, preparation, marketing and sale of new bond issues to reduce the cost of the issuance to the issuer and to assist in protecting the issuer’s credit.
 
-(2) The commission shall publish: (a) A periodic newsletter describing proposed bond issues, bond sales, refundings, credit rating changes and other information relating to municipal bonds that is pertinent to issuers, underwriters, investors and the public. (b) An annual report describing and evaluating the operations of the commission during the preceding year.
+(b) Collect, maintain and provide financial, economic and social data on public bodies pertinent to their ability to issue and pay bonds.
 
-(3) The commission may charge reasonable fees for providing services under subsection
+(c) Collect, maintain and provide information on bonds sold and outstanding and serve as a clearinghouse for all local bond issues.
 
-(1) of this section.
+(d) Maintain contact with municipal bond underwriters, credit rating agencies, investors and others to improve the market for public body bond issues.
 
-(4) The commission shall transfer the amounts received under this section to the State Treasurer for deposit in the Miscellaneous Receipts Account in the General Fund for the State Treasurer described in ORS 286A.016. The moneys deposited in the account pursuant to this section are continuously appropriated to the State Treasurer for payment of expenses of the State Treasurer in providing services to the commission pursuant to ORS 287A.632. [Formerly 287.034] 
+(e) Undertake or commission studies on methods to reduce the costs of state and local bond issues.
+
+(f) Recommend changes in state law and local practices to improve the sale and servicing of local bonds.
+
+(g) Perform any other function required or authorized by law.
+
+(h) Pursuant to ORS chapter 183, adopt rules necessary to carry out its duties.
+
+(2) The commission shall publish:
+
+(a) A periodic newsletter describing proposed bond issues, bond sales, refundings, credit rating changes and other information relating to municipal bonds that is pertinent to issuers, underwriters, investors and the public.
+
+(b) An annual report describing and evaluating the operations of the commission during the preceding year.
+
+(3) The commission may charge reasonable fees for providing services under subsection (1) of this section.
+
+(4) The commission shall transfer the amounts received under this section to the State Treasurer for deposit in the Miscellaneous Receipts Account in the General Fund for the State Treasurer described in ORS 286A.016. The moneys deposited in the account pursuant to this section are continuously appropriated to the State Treasurer for payment of expenses of the State Treasurer in providing services to the commission pursuant to ORS 287A.632. [Formerly 287.034]
 
 ## Provenance & change history
 

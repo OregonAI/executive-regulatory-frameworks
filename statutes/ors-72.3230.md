@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,15 @@ ORS 72.3230 — Form of bill of lading required in overseas shipment; “oversea
 
 ## Full text
 
-72.3230 Form of bill of lading required in overseas shipment; “overseas.”
+72.3230 Form of bill of lading required in overseas shipment; “overseas.” (1) Where the contract contemplates overseas shipment and contains a term C.I.F. or C. and F. or F.O.B. vessel, the seller unless otherwise agreed must obtain a negotiable bill of lading stating that the goods have been loaded on board or, in the case of a term C.I.F. or C. and F., received for shipment.
 
-(1) Where the contract contemplates overseas shipment and contains a term C.I.F. or C. and F. or F.O.B. vessel, the seller unless otherwise agreed must obtain a negotiable bill of lading stating that the goods have been loaded on board or, in the case of a term C.I.F. or C. and F., received for shipment.
+(2) Where in a case within subsection (1) of this section a tangible bill of lading has been issued in a set of parts, unless otherwise agreed if the documents are not to be sent from abroad the buyer may demand tender of the full set; otherwise only one part of the bill of lading need be tendered. Even if the agreement expressly requires a full set:
 
-(2) Where in a case within subsection
+(a) Due tender of a single part is acceptable within the provisions of ORS 72.5080 (1) on cure of improper delivery; and
 
-(1) of this section a tangible bill of lading has been issued in a set of parts, unless otherwise agreed if the documents are not to be sent from abroad the buyer may demand tender of the full set; otherwise only one part of the bill of lading need be tendered. Even if the agreement expressly requires a full set: (a) Due tender of a single part is acceptable within the provisions of ORS 72.5080
+(b) Even though the full set is demanded, if the documents are sent from abroad the person tendering an incomplete set may nevertheless require payment upon furnishing an indemnity which the buyer in good faith deems adequate.
 
-(1) on cure of improper delivery; and (b) Even though the full set is demanded, if the documents are sent from abroad the person tendering an incomplete set may nevertheless require payment upon furnishing an indemnity which the buyer in good faith deems adequate.
-
-(3) A shipment by water or by air or a contract contemplating such shipment is “overseas” in so far as by usage of trade or agreement it is subject to the commercial, financing or shipping practices characteristic of international deep water commerce. [1961 c.726 §72.3230; 2009 c.181 §28] 
+(3) A shipment by water or by air or a contract contemplating such shipment is “overseas” in so far as by usage of trade or agreement it is subject to the commercial, financing or shipping practices characteristic of international deep water commerce. [1961 c.726 §72.3230; 2009 c.181 §28]
 
 ## Provenance & change history
 

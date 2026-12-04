@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,7 +50,7 @@ ORS 419B.183 — Speedy hearing required. Chapter 419B (Chapter 419B), 2025 Edit
 
 ## Full text
 
-419B.183 Speedy hearing required. A child or ward may not be held in shelter care more than 24 hours, excluding Saturdays, Sundays and judicial holidays, except on order of the court made pursuant to a hearing. [1993 c.33 §70; 2003 c.396 §41; 2019 c.382 §15] 
+419B.183 Speedy hearing required. A child or ward may not be held in shelter care more than 24 hours, excluding Saturdays, Sundays and judicial holidays, except on order of the court made pursuant to a hearing. [1993 c.33 §70; 2003 c.396 §41; 2019 c.382 §15]
 
 ## Provenance & change history
 

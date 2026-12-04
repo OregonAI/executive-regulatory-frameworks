@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 287A.100 — Authority of county to issue general obligation bonds. Chapter 
 
 ## Full text
 
-287A.100 Authority of county to issue general obligation bonds.
+287A.100 Authority of county to issue general obligation bonds. (1) Unless the county charter expressly provides otherwise, upon approval of the electors of a county, the county may issue general obligation bonds to finance:
 
-(1) Unless the county charter expressly provides otherwise, upon approval of the electors of a county, the county may issue general obligation bonds to finance: (a) Capital construction or capital improvements permitted by Article XI, sections 11 and 11b, of the Oregon Constitution. (b) Capital costs permitted by Article XI, section 11L, of the Oregon Constitution.
+(a) Capital construction or capital improvements permitted by Article XI, sections 11 and 11b, of the Oregon Constitution.
 
-(2) Unless the county charter provides a lesser limitation, a county may not issue or have outstanding at the time of issuance general obligation bonds in a principal amount that exceeds two percent of the real market value of the taxable property in the county, calculated as provided in ORS 308.207. [2007 c.783 §44; 2013 c.491 §4] 
+(b) Capital costs permitted by Article XI, section 11L, of the Oregon Constitution.
+
+(2) Unless the county charter provides a lesser limitation, a county may not issue or have outstanding at the time of issuance general obligation bonds in a principal amount that exceeds two percent of the real market value of the taxable property in the county, calculated as provided in ORS 308.207. [2007 c.783 §44; 2013 c.491 §4]
 
 ## Provenance & change history
 

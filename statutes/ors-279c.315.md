@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -51,13 +51,15 @@ ORS 279C.315 — Waiver of damages for unreasonable delay by contracting agency 
 
 ## Full text
 
-279C.315 Waiver of damages for unreasonable delay by contracting agency against public policy.
+279C.315 Waiver of damages for unreasonable delay by contracting agency against public policy. (1) Any clause in a public improvement contract that purports to waive, release or extinguish the rights of a contractor to damages or an equitable adjustment arising out of unreasonable delay in performing the contract, if the delay is caused by acts or omissions of the contracting agency or persons acting therefor, is against public policy and is void and unenforceable.
 
-(1) Any clause in a public improvement contract that purports to waive, release or extinguish the rights of a contractor to damages or an equitable adjustment arising out of unreasonable delay in performing the contract, if the delay is caused by acts or omissions of the contracting agency or persons acting therefor, is against public policy and is void and unenforceable.
+(2) Subsection (1) of this section is not intended to render void any contract provision that:
 
-(2) Subsection
+(a) Requires notice of any delay;
 
-(1) of this section is not intended to render void any contract provision that: (a) Requires notice of any delay; (b) Provides for arbitration or other procedures for settlement of contract disputes; or (c) Provides for reasonable liquidated damages. [2003 c.794 §100] 
+(b) Provides for arbitration or other procedures for settlement of contract disputes; or
+
+(c) Provides for reasonable liquidated damages. [2003 c.794 §100]
 
 ## Provenance & change history
 

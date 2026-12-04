@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -60,7 +60,7 @@ ORS 285A.197 — Rulemaking for administration of loan program. Chapter 285A (Ch
 
 (5) The circumstances in which forgivable loans must be repaid under ORS 285A.196; and
 
-(6) Any means by which noncompliance with applicable performance or other conditions attached to a loan may be cured by the owner or operator. [2021 c.529 §6] 
+(6) Any means by which noncompliance with applicable performance or other conditions attached to a loan may be cured by the owner or operator. [2021 c.529 §6]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,9 +50,7 @@ ORS 79A.3090 — UCC 9-309. Security interest perfected upon attachment. Chapter
 
 79A.3090 UCC 9-309. Security interest perfected upon attachment. The following security interests are perfected when they attach:
 
-(1) A purchase-money security interest in consumer goods, except as otherwise provided in ORS 79A.3110
-
-(2) with respect to consumer goods that are subject to a statute or treaty described in ORS 79A.3110 (1);
+(1) A purchase-money security interest in consumer goods, except as otherwise provided in ORS 79A.3110 (2) with respect to consumer goods that are subject to a statute or treaty described in ORS 79A.3110 (1);
 
 (2) An assignment of accounts or payment intangibles which does not by itself or in conjunction with other assignments to the same assignee transfer a significant part of the assignor’s outstanding accounts or payment intangibles;
 
@@ -76,7 +74,7 @@ ORS 79A.3090 — UCC 9-309. Security interest perfected upon attachment. Chapter
 
 (12) An assignment for the benefit of all creditors of the transferor and subsequent transfers by the assignee thereunder; and
 
-(13) A security interest created by an assignment of a beneficial interest in a decedent’s estate. [Formerly 79.0309] 
+(13) A security interest created by an assignment of a beneficial interest in a decedent’s estate. [Formerly 79.0309]
 
 ## Provenance & change history
 

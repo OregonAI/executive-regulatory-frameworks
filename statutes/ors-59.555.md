@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 59.555 — Form of registration in beneficiary form. Chapter 59 (Securities 
 
 ## Full text
 
-59.555 Form of registration in beneficiary form. Registration in beneficiary form may be shown by the words “transfer on death” or the abbreviation “TOD,” or by the words “pay on death” or the abbreviation “POD,” after the name of the registered owner and before the name of a beneficiary. [1991 c.306 §5] 
+59.555 Form of registration in beneficiary form. Registration in beneficiary form may be shown by the words “transfer on death” or the abbreviation “TOD,” or by the words “pay on death” or the abbreviation “POD,” after the name of the registered owner and before the name of a beneficiary. [1991 c.306 §5]
 
 ## Provenance & change history
 

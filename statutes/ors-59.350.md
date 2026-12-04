@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,7 +53,7 @@ ORS 59.350 — Treatment of certain transactions. Chapter 59 (Securities Regulat
 
 (1) A transaction with spouses married to each other is treated as a transaction with one person. The securities may be held jointly or individually.
 
-(2) A transaction with an entity is treated as a transaction with one person. However, if an entity is formed substantially for the purpose of acquiring the securities that are offered, each security holder shall be counted as a separate person. [1985 c.349 §11; 2015 c.629 §4] 
+(2) A transaction with an entity is treated as a transaction with one person. However, if an entity is formed substantially for the purpose of acquiring the securities that are offered, each security holder shall be counted as a separate person. [1985 c.349 §11; 2015 c.629 §4]
 
 ## Provenance & change history
 

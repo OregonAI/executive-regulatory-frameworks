@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 743A.032 — Surgical services provided by dentist. Chapter 743A (Chapter 74
 
 ## Full text
 
-743A.032 Surgical services provided by dentist. Notwithstanding any provision of a policy of health insurance, whenever the policy provides for payment of a surgical service, the performance for the insured of such surgical service by any dentist acting within the scope of the dentist’s license is compensable if performance of that service by a physician acting within the scope of the physician’s license would be compensable. [Formerly 743.719] 
+743A.032 Surgical services provided by dentist. Notwithstanding any provision of a policy of health insurance, whenever the policy provides for payment of a surgical service, the performance for the insured of such surgical service by any dentist acting within the scope of the dentist’s license is compensable if performance of that service by a physician acting within the scope of the physician’s license would be compensable. [Formerly 743.719]
 
 ## Provenance & change history
 

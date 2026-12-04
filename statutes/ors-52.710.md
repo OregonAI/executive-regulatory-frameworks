@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 52.710 — Renewal of execution; indorsement and entry of renewal. Chapter 5
 
 ## Full text
 
-52.710 Renewal of execution; indorsement and entry of renewal. At any time before the expiration of the return day of the execution, it may be renewed for another period of 30 days, at the request of the plaintiff, by an indorsement to that effect made thereon by the justice. The indorsement must be dated and, if any part of the execution has been satisfied, must state the amount then due thereon. An entry of the renewal must also be made in the docket of the justice. SMALL CLAIMS 
+52.710 Renewal of execution; indorsement and entry of renewal. At any time before the expiration of the return day of the execution, it may be renewed for another period of 30 days, at the request of the plaintiff, by an indorsement to that effect made thereon by the justice. The indorsement must be dated and, if any part of the execution has been satisfied, must state the amount then due thereon. An entry of the renewal must also be made in the docket of the justice.
 
 ## Provenance & change history
 

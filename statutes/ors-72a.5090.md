@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 72A.5090 — Lessee’s rights on improper delivery; rightful rejection. Cha
 
 ## Full text
 
-72A.5090 Lessee’s rights on improper delivery; rightful rejection.
+72A.5090 Lessee’s rights on improper delivery; rightful rejection. (1) Subject to the provisions of ORS 72A.5100 on default in installment lease contracts, if the goods or the tender or delivery fail in any respect to conform to the lease contract, the lessee may reject or accept the goods or accept any commercial unit or units and reject the rest of the goods.
 
-(1) Subject to the provisions of ORS 72A.5100 on default in installment lease contracts, if the goods or the tender or delivery fail in any respect to conform to the lease contract, the lessee may reject or accept the goods or accept any commercial unit or units and reject the rest of the goods.
-
-(2) Rejection of goods is ineffective unless it is within a reasonable time after tender or delivery of the goods and the lessee seasonably notifies the lessor. [1989 c.676 §56] 
+(2) Rejection of goods is ineffective unless it is within a reasonable time after tender or delivery of the goods and the lessee seasonably notifies the lessor. [1989 c.676 §56]
 
 ## Provenance & change history
 

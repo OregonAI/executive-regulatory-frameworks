@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 86.275 — Severability. Chapter 86 (Mortgages; Trust Deeds), 2025 Edition.
 
 ## Full text
 
-86.275 Severability. If any section of ORS 86.205 to 86.275, or the application of any section to any real estate loan agreement shall be held invalid, the remainder of ORS 86.205 to 86.275, and the application of ORS 86.205 to 86.275 to any real estate loan agreement other than the one or those to which it is held invalid, shall not be affected thereby. [1975 c.337 §12] 
+86.275 Severability. If any section of ORS 86.205 to 86.275, or the application of any section to any real estate loan agreement shall be held invalid, the remainder of ORS 86.205 to 86.275, and the application of ORS 86.205 to 86.275 to any real estate loan agreement other than the one or those to which it is held invalid, shall not be affected thereby. [1975 c.337 §12]
 
 ## Provenance & change history
 

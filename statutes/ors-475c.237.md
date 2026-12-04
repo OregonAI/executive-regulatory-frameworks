@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,11 +50,9 @@ ORS 475C.237 — Requirement that marijuana items comply with minimum standards.
 
 ## Full text
 
-475C.237 Requirement that marijuana items comply with minimum standards.
+475C.237 Requirement that marijuana items comply with minimum standards. (1) A marijuana item may not be sold or offered for sale within this state unless the marijuana item complies with the minimum standards prescribed by the statutory laws of this state.
 
-(1) A marijuana item may not be sold or offered for sale within this state unless the marijuana item complies with the minimum standards prescribed by the statutory laws of this state.
-
-(2) The Oregon Liquor and Cannabis Commission may prohibit the sale of a marijuana item by a marijuana retailer for a reasonable period of time for the purpose of determining whether the marijuana item complies with the minimum standards prescribed by the statutory laws of this state. [Formerly 475B.236] 
+(2) The Oregon Liquor and Cannabis Commission may prohibit the sale of a marijuana item by a marijuana retailer for a reasonable period of time for the purpose of determining whether the marijuana item complies with the minimum standards prescribed by the statutory laws of this state. [Formerly 475B.236]
 
 ## Provenance & change history
 

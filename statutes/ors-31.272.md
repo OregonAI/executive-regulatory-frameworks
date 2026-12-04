@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 31.272 — Statute of limitations; evidence of offers and payments. Chapter 
 
 ## Full text
 
-31.272 Statute of limitations; evidence of offers and payments.
-
-(1) The provisions of ORS 31.264 and 31.268 relating to discussion and mediation do not prevent a patient from bringing a civil action for negligence unless the patient signed a release of the claim.
+31.272 Statute of limitations; evidence of offers and payments. (1) The provisions of ORS 31.264 and 31.268 relating to discussion and mediation do not prevent a patient from bringing a civil action for negligence unless the patient signed a release of the claim.
 
 (2) The statute of limitations applicable to a negligence claim is tolled for 180 days, or another period agreed upon by the patient and the health care facility or health care provider who files or is named in the notice of adverse health care incident filed under ORS 31.262, from the date the notice is filed.
 
@@ -58,7 +56,7 @@ ORS 31.272 — Statute of limitations; evidence of offers and payments. Chapter 
 
 (4) Except as provided in ORS 31.266, evidence that a party participated or did not participate in the notice, discussion and mediation process under ORS 31.262, 31.264 and 31.268 is inadmissible in any adjudicatory proceeding.
 
-(5) Evidence of an offer of compensation, and the amount, payment or acceptance of any compensation, under ORS 31.264 or 31.268 is inadmissible in any adjudicatory proceeding. However, any judgment in favor of the patient must be reduced by the amount of any compensation paid under ORS 31.264 and 31.268. [2013 c.5 §7] 
+(5) Evidence of an offer of compensation, and the amount, payment or acceptance of any compensation, under ORS 31.264 or 31.268 is inadmissible in any adjudicatory proceeding. However, any judgment in favor of the patient must be reduced by the amount of any compensation paid under ORS 31.264 and 31.268. [2013 c.5 §7]
 
 ## Provenance & change history
 

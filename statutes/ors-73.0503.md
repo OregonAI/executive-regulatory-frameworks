@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,11 @@ ORS 73.0503 — Notice of dishonor. Chapter 73 (Negotiable Instruments), 2025 Ed
 
 ## Full text
 
-73.0503 Notice of dishonor.
-
-(1) The obligation of an indorser stated in ORS 73.0415
-
-(1) and the obligation of a drawer stated in ORS 73.0414
-
-(4) may not be enforced unless the indorser or drawer is given notice of dishonor of the instrument complying with this section or notice of dishonor is excused under ORS 73.0504 (2).
+73.0503 Notice of dishonor. (1) The obligation of an indorser stated in ORS 73.0415 (1) and the obligation of a drawer stated in ORS 73.0414 (4) may not be enforced unless the indorser or drawer is given notice of dishonor of the instrument complying with this section or notice of dishonor is excused under ORS 73.0504 (2).
 
 (2) Notice of dishonor may be given by any person, may be given by any commercially reasonable means, including an oral, written or electronic communication, and is sufficient if it reasonably identifies the instrument and indicates that the instrument has been dishonored or has not been paid or accepted. Return of an instrument given to a bank for collection is sufficient notice of dishonor.
 
-(3) Subject to ORS 73.0504 (3), with respect to an instrument taken for collection by a collecting bank, notice of dishonor must be given by the bank before midnight of the next banking day following the banking day on which the bank receives notice of dishonor of the instrument, or by any other person within 30 days following the day on which the person receives notice of dishonor. With respect to any other instrument, notice of dishonor must be given within 30 days following the day on which dishonor occurs. [1993 c.545 §64] 
+(3) Subject to ORS 73.0504 (3), with respect to an instrument taken for collection by a collecting bank, notice of dishonor must be given by the bank before midnight of the next banking day following the banking day on which the bank receives notice of dishonor of the instrument, or by any other person within 30 days following the day on which the person receives notice of dishonor. With respect to any other instrument, notice of dishonor must be given within 30 days following the day on which dishonor occurs. [1993 c.545 §64]
 
 ## Provenance & change history
 

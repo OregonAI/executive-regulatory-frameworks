@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,7 @@ ORS 52.750 — Small claims department; jurisdiction. Chapter 52 (Civil Actions;
 
 ## Full text
 
-52.750 Small claims department; jurisdiction.
-
-(1) Except as provided in subsection
-
-(8) of this section, in each justice court created under any law of this state there shall be a small claims department.
+52.750 Small claims department; jurisdiction. (1) Except as provided in subsection (8) of this section, in each justice court created under any law of this state there shall be a small claims department.
 
 (2) Except as provided in this section, all actions for the recovery of money, damages, specific personal property, or any penalty or forfeiture must be commenced and prosecuted in the small claims department if the amount or value claimed in the action does not exceed $750.
 
@@ -66,7 +62,7 @@ ORS 52.750 — Small claims department; jurisdiction. Chapter 52 (Civil Actions;
 
 (7) Except as provided in ORS 52.780 (2)(c), the provisions of ORS 52.755 to 52.830 shall apply with regard to proceedings in the small claims department of any justice court.
 
-(8) If a justice court is located in the same city as a circuit court, the justice court need not have a small claims department if the justice court and the circuit court enter into an intergovernmental agreement that provides that only the circuit court will operate a small claims department. If an intergovernmental agreement is entered into under this subsection, the agreement must establish appropriate procedures for referring small claims cases to the circuit court. [Formerly 55.011] 
+(8) If a justice court is located in the same city as a circuit court, the justice court need not have a small claims department if the justice court and the circuit court enter into an intergovernmental agreement that provides that only the circuit court will operate a small claims department. If an intergovernmental agreement is entered into under this subsection, the agreement must establish appropriate procedures for referring small claims cases to the circuit court. [Formerly 55.011]
 
 ## Provenance & change history
 

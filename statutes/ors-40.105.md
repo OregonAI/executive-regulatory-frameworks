@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 40.105 — Rule 305. Allocation of the burden of persuasion. Chapter 40 (Evi
 
 ## Full text
 
-40.105 Rule 305. Allocation of the burden of persuasion. A party has the burden of persuasion as to each fact the existence or nonexistence of which the law declares essential to the claim for relief or defense the party is asserting. [1981 c.892 §14] 
+40.105 Rule 305. Allocation of the burden of persuasion. A party has the burden of persuasion as to each fact the existence or nonexistence of which the law declares essential to the claim for relief or defense the party is asserting. [1981 c.892 §14]
 
 ## Provenance & change history
 

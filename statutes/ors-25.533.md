@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 25.533 — Relief from compliance with order. Chapter 25 (Child Support Serv
 
 ## Full text
 
-25.533 Relief from compliance with order. The court may, upon such terms as may be just at any time within one year after notice thereof, relieve a parent from an administrative order taken against that parent because of mistake, inadvertence, surprise or excusable neglect. [Formerly 416.465] 
+25.533 Relief from compliance with order. The court may, upon such terms as may be just at any time within one year after notice thereof, relieve a parent from an administrative order taken against that parent because of mistake, inadvertence, surprise or excusable neglect. [Formerly 416.465]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,11 +50,9 @@ ORS 419B.369 — Guardianship study; rules. Chapter 419B (Chapter 419B), 2025 Ed
 
 ## Full text
 
-419B.369 Guardianship study; rules.
+419B.369 Guardianship study; rules. (1) When a ward is in the legal custody of the Department of Human Services, the department shall conduct a guardianship study of the proposed guardian’s home and provide a report to the court regarding the suitability of the proposed guardian and whether guardianship is in the ward’s best interests. The department shall adopt rules necessary to carry out the duties imposed by this subsection.
 
-(1) When a ward is in the legal custody of the Department of Human Services, the department shall conduct a guardianship study of the proposed guardian’s home and provide a report to the court regarding the suitability of the proposed guardian and whether guardianship is in the ward’s best interests. The department shall adopt rules necessary to carry out the duties imposed by this subsection.
-
-(2) When a ward is not in the legal custody of the department, the court may order the proposed guardian to obtain, at the proposed guardian’s expense, a guardianship study of the proposed guardian’s home and provide a report to the court regarding the suitability of the proposed guardian and whether guardianship is in the ward’s best interests. [2003 c.229 §5; 2007 c.333 §5] 
+(2) When a ward is not in the legal custody of the department, the court may order the proposed guardian to obtain, at the proposed guardian’s expense, a guardianship study of the proposed guardian’s home and provide a report to the court regarding the suitability of the proposed guardian and whether guardianship is in the ward’s best interests. [2003 c.229 §5; 2007 c.333 §5]
 
 ## Provenance & change history
 

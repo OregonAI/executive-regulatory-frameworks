@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 87.212 — Liability for improper sale of fungible chattels. Chapter 87 (Sta
 
 ## Full text
 
-87.212 Liability for improper sale of fungible chattels. A person claiming a lien under ORS 87.152 to 87.162 for the storage of fungible chattels shall not sell more of those chattels than is necessary to pay charges due that person for the storage. If a person unnecessarily sells fungible chattels without the consent of the owner thereof, the person shall, for each offense, forfeit to the owner of the chattels a sum equal to the fair market value of the chattels unnecessarily sold and 50 percent of the fair market value in addition as a penalty. The owner shall recover such value and penalty by an action at law. [1975 c.648 §15] 
+87.212 Liability for improper sale of fungible chattels. A person claiming a lien under ORS 87.152 to 87.162 for the storage of fungible chattels shall not sell more of those chattels than is necessary to pay charges due that person for the storage. If a person unnecessarily sells fungible chattels without the consent of the owner thereof, the person shall, for each offense, forfeit to the owner of the chattels a sum equal to the fair market value of the chattels unnecessarily sold and 50 percent of the fair market value in addition as a penalty. The owner shall recover such value and penalty by an action at law. [1975 c.648 §15]
 
 ## Provenance & change history
 

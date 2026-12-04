@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -65,7 +65,9 @@ ORS 285B.780 — Purpose. Chapter 285B (Chapter 285B), 2025 Edition.
 
 ## Full text
 
-285B.780 Purpose. It is the purpose of ORS 285B.780 to 285B.799 that the State of Oregon shall make awards to qualified lending institutions to fund lenders’ loan loss reserve accounts for the purpose of increasing lending to business owners and entrepreneurs who currently lack access to capital to start or grow their businesses. [2021 c.676 §1] Note: 285B.780 to 285B.799 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 285B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+285B.780 Purpose. It is the purpose of ORS 285B.780 to 285B.799 that the State of Oregon shall make awards to qualified lending institutions to fund lenders’ loan loss reserve accounts for the purpose of increasing lending to business owners and entrepreneurs who currently lack access to capital to start or grow their businesses. [2021 c.676 §1]
+
+Note: 285B.780 to 285B.799 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 285B or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 419C.245 — Right to counsel; waiver. Chapter 419C (Chapter 419C), 2025 Edi
 
 ## Full text
 
-419C.245 Right to counsel; waiver.
+419C.245 Right to counsel; waiver. (1) The juvenile department counselor shall inform, in writing, a youth and the youth’s parents or guardians of the youth’s right to counsel and to appointed counsel at state expense. The right to counsel shall attach prior to the youth’s entering into a formal accountability agreement.
 
-(1) The juvenile department counselor shall inform, in writing, a youth and the youth’s parents or guardians of the youth’s right to counsel and to appointed counsel at state expense. The right to counsel shall attach prior to the youth’s entering into a formal accountability agreement.
+(2) The youth may waive the right to counsel prior to the youth’s entering into a formal accountability agreement, provided that:
 
-(2) The youth may waive the right to counsel prior to the youth’s entering into a formal accountability agreement, provided that: (a) The youth’s juvenile department counselor has advised the youth of the youth’s right to counsel, in writing; and (b) The waiver is in writing, signed by the youth and presented to the youth’s juvenile department counselor. [1993 c.33 §194; 1995 c.422 §126; 2001 c.962 §84; 2003 c.449 §14; 2017 c.389 §2; 2021 c.597 §15]
+(a) The youth’s juvenile department counselor has advised the youth of the youth’s right to counsel, in writing; and
+
+(b) The waiver is in writing, signed by the youth and presented to the youth’s juvenile department counselor. [1993 c.33 §194; 1995 c.422 §126; 2001 c.962 §84; 2003 c.449 §14; 2017 c.389 §2; 2021 c.597 §15]
 
 ## Provenance & change history
 

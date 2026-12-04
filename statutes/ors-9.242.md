@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 9.242 — Advice on law of foreign jurisdiction; rules. Chapter 9 (Oregon St
 
 ## Full text
 
-9.242 Advice on law of foreign jurisdiction; rules.
+9.242 Advice on law of foreign jurisdiction; rules. (1) The Supreme Court may adopt rules permitting a person licensed to practice law in a foreign jurisdiction to advise on the law of that foreign jurisdiction in Oregon without the necessity of compliance with ORS 9.160.
 
-(1) The Supreme Court may adopt rules permitting a person licensed to practice law in a foreign jurisdiction to advise on the law of that foreign jurisdiction in Oregon without the necessity of compliance with ORS 9.160.
-
-(2) As used in this section, “foreign jurisdiction” means any nation, country, state, political or other entity other than any state of the United States, the District of Columbia, Puerto Rico or a United States Territory or possession. [1989 c.1052 §2] 
+(2) As used in this section, “foreign jurisdiction” means any nation, country, state, political or other entity other than any state of the United States, the District of Columbia, Puerto Rico or a United States Territory or possession. [1989 c.1052 §2]
 
 ## Provenance & change history
 

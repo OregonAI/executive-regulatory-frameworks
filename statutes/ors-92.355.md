@@ -23,7 +23,7 @@ enacted: 1974
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,19 @@ ORS 92.355 — Commissioner may request further information; content. Chapter 92
 
 ## Full text
 
-92.355 Commissioner may request further information; content.
+92.355 Commissioner may request further information; content. (1) The Real Estate Commissioner may require the subdivider or series partitioner to furnish such additional information in a “Request for Further Information” as the commissioner determines to be necessary in the administration and enforcement of ORS 92.305 to 92.495 including but not limited to:
 
-(1) The Real Estate Commissioner may require the subdivider or series partitioner to furnish such additional information in a “Request for Further Information” as the commissioner determines to be necessary in the administration and enforcement of ORS 92.305 to 92.495 including but not limited to: (a) A statement of the terms and conditions on which it is intended to transfer or dispose of the land or interest therein, together with copies of any contract, conveyance, lease, assignment or other instrument intended to be used; (b) Copies of all sales pamphlets and literature to be used in connection with the proposed subdivision or series partition; and (c) Any other information that the subdivider or series partitioner may desire to present.
+(a) A statement of the terms and conditions on which it is intended to transfer or dispose of the land or interest therein, together with copies of any contract, conveyance, lease, assignment or other instrument intended to be used;
 
-(2) The subdivider’s or series partitioner’s reply to the first request for further information required by the commissioner under subsection
+(b) Copies of all sales pamphlets and literature to be used in connection with the proposed subdivision or series partition; and
 
-(1) of this section shall be accompanied by proof of the financial ability of the subdivider or series partitioner to complete improvements and facilities which are: (a) Required by the appropriate state, city and county authorities; and (b) Promised to prospective purchasers. [1974 c.1 §5; 1983 c.570 §12] 
+(c) Any other information that the subdivider or series partitioner may desire to present.
+
+(2) The subdivider’s or series partitioner’s reply to the first request for further information required by the commissioner under subsection (1) of this section shall be accompanied by proof of the financial ability of the subdivider or series partitioner to complete improvements and facilities which are:
+
+(a) Required by the appropriate state, city and county authorities; and
+
+(b) Promised to prospective purchasers. [1974 c.1 §5; 1983 c.570 §12]
 
 ## Provenance & change history
 

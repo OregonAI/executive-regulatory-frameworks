@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 9.685 — Trust account overdraft notification program. Chapter 9 (Oregon St
 
 ## Full text
 
-9.685 Trust account overdraft notification program.
+9.685 Trust account overdraft notification program. (1) Subject to the requirements of ORS 9.490, the Supreme Court may establish a trust account overdraft notification program for licensees.
 
-(1) Subject to the requirements of ORS 9.490, the Supreme Court may establish a trust account overdraft notification program for licensees.
-
-(2) The board of governors may adopt regulations for the administration of a trust account overdraft notification program established under this section. Regulations adopted under this subsection are binding upon all licensees of the bar only after those regulations are approved by the Supreme Court. [Formerly 9.132; 2023 c.72 §17; 2025 c.32 §46] 
+(2) The board of governors may adopt regulations for the administration of a trust account overdraft notification program established under this section. Regulations adopted under this subsection are binding upon all licensees of the bar only after those regulations are approved by the Supreme Court. [Formerly 9.132; 2023 c.72 §17; 2025 c.32 §46]
 
 ## Provenance & change history
 

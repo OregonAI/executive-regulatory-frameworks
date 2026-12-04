@@ -23,7 +23,7 @@ enacted: 2012
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,11 @@ ORS 286A.160 — Exception to expenditure limits for repaying obligations; admin
 
 ## Full text
 
-286A.160 Exception to expenditure limits for repaying obligations; administrative limits; reports.
+286A.160 Exception to expenditure limits for repaying obligations; administrative limits; reports. (1) Notwithstanding any law limiting expenditures of a state agency, for the purpose of repaying obligations of the state to obtain savings in total or periodic debt service payments, a law limiting expenditures does not apply to payments approved by the State Treasurer for administrative expenses, debt service or financing costs that are necessary or appropriate for the retirement or refunding of bonds unless the law limiting expenditures creates a specific exception to this section.
 
-(1) Notwithstanding any law limiting expenditures of a state agency, for the purpose of repaying obligations of the state to obtain savings in total or periodic debt service payments, a law limiting expenditures does not apply to payments approved by the State Treasurer for administrative expenses, debt service or financing costs that are necessary or appropriate for the retirement or refunding of bonds unless the law limiting expenditures creates a specific exception to this section.
+(2) The Oregon Department of Administrative Services may establish administrative limitations on the payment and recording of expenditures made pursuant to subsection (1) of this section.
 
-(2) The Oregon Department of Administrative Services may establish administrative limitations on the payment and recording of expenditures made pursuant to subsection
-
-(1) of this section.
-
-(3) The Oregon Department of Administrative Services shall report incurred expenses and debt service savings resulting from actions taken under subsection
-
-(1) of this section that affect administrative expenses, debt service or financing costs paid with moneys out of the General Fund or lottery funds, within 90 days of taking action, to the Joint Committee on Ways and Means if the Legislative Assembly is in session or to the Emergency Board or to the Joint Interim Committee on Ways and Means during the interim between legislative sessions. [Formerly 286.063; 2012 c.107 §20] 
+(3) The Oregon Department of Administrative Services shall report incurred expenses and debt service savings resulting from actions taken under subsection (1) of this section that affect administrative expenses, debt service or financing costs paid with moneys out of the General Fund or lottery funds, within 90 days of taking action, to the Joint Committee on Ways and Means if the Legislative Assembly is in session or to the Emergency Board or to the Joint Interim Committee on Ways and Means during the interim between legislative sessions. [Formerly 286.063; 2012 c.107 §20]
 
 ## Provenance & change history
 

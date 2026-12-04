@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 71.1030 — Construction to promote purposes and policies; applicability of 
 
 ## Full text
 
-71.1030 Construction to promote purposes and policies; applicability of supplemental principles of law.
+71.1030 Construction to promote purposes and policies; applicability of supplemental principles of law. (1) The Uniform Commercial Code must be liberally construed and applied to promote its underlying purposes and policies, which are:
 
-(1) The Uniform Commercial Code must be liberally construed and applied to promote its underlying purposes and policies, which are: (a) To simplify, clarify and modernize the law governing commercial transactions; (b) To permit the continued expansion of commercial practices through custom, usage and agreement of the parties; and (c) To make uniform the law among the various jurisdictions.
+(a) To simplify, clarify and modernize the law governing commercial transactions;
 
-(2) Unless displaced by the particular provisions of the Uniform Commercial Code, the principles of law and equity, including the law merchant and the law relative to capacity to contract, principal and agent, estoppel, fraud, misrepresentation, duress, coercion, mistake, bankruptcy and other validating or invalidating cause, supplement its provisions. [1961 c.726 §71.1030; 2009 c.181 §3; 2011 c.9 §4] 
+(b) To permit the continued expansion of commercial practices through custom, usage and agreement of the parties; and
+
+(c) To make uniform the law among the various jurisdictions.
+
+(2) Unless displaced by the particular provisions of the Uniform Commercial Code, the principles of law and equity, including the law merchant and the law relative to capacity to contract, principal and agent, estoppel, fraud, misrepresentation, duress, coercion, mistake, bankruptcy and other validating or invalidating cause, supplement its provisions. [1961 c.726 §71.1030; 2009 c.181 §3; 2011 c.9 §4]
 
 ## Provenance & change history
 

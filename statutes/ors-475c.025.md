@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 475C.025 — Powers related to decedents and insolvent or bankrupt persons; 
 
 (2) The business of a deceased, insolvent or bankrupt licensee may be operated for a reasonable period following the death, insolvency or bankruptcy.
 
-(3) A secured party, as defined in ORS 79A.1020, may continue to operate at a premises for which a license has been issued under ORS 475C.005 to 475C.525 or 475C.548 for a reasonable period after default on the indebtedness by the debtor. [Formerly 475B.033; 2023 c.519 §7] 
+(3) A secured party, as defined in ORS 79A.1020, may continue to operate at a premises for which a license has been issued under ORS 475C.005 to 475C.525 or 475C.548 for a reasonable period after default on the indebtedness by the debtor. [Formerly 475B.033; 2023 c.519 §7]
 
 ## Provenance & change history
 

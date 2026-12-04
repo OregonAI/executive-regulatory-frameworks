@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,19 +48,15 @@ ORS 18.312 — Execution not to issue against property of deceased party; except
 
 ## Full text
 
-18.312 Execution not to issue against property of deceased party; exception.
-
-(1) Except as provided in subsection
-
-(2) of this section, execution may not be issued against the property of a deceased party. Except as provided in subsection
-
-(2) of this section, a judgment against a deceased party may be collected only by making a claim against the estate of the deceased party in the manner prescribed by ORS chapter 115 or ORS 114.505 to 114.560.
+18.312 Execution not to issue against property of deceased party; exception. (1) Except as provided in subsection (2) of this section, execution may not be issued against the property of a deceased party. Except as provided in subsection (2) of this section, a judgment against a deceased party may be collected only by making a claim against the estate of the deceased party in the manner prescribed by ORS chapter 115 or ORS 114.505 to 114.560.
 
 (2) This section does not prevent the issuance of execution and sale of property pursuant to a judgment of foreclosure and sale of property of the decedent. If the amount realized from the sale of property is not sufficient to satisfy the judgment and collection of the deficiency is otherwise allowed by law, the amount of the deficiency may be collected by making a claim against the estate in the manner prescribed by ORS chapter 115 or ORS 114.505 to 114.560.
 
-(3) The stay imposed by subsection
+(3) The stay imposed by subsection (1) of this section:
 
-(1) of this section: (a) Expires when the property ceases to be property of the estate, including but not limited to upon conveyance of the property by the personal representative to a third party or upon distribution by the personal representative; and (b) Does not diminish the lien effect of a judgment or bar execution based on a lien when execution commences after the property ceases to be property of the estate. [Formerly 23.105; 2007 c.495 §1; 2017 c.169 §42] 
+(a) Expires when the property ceases to be property of the estate, including but not limited to upon conveyance of the property by the personal representative to a third party or upon distribution by the personal representative; and
+
+(b) Does not diminish the lien effect of a judgment or bar execution based on a lien when execution commences after the property ceases to be property of the estate. [Formerly 23.105; 2007 c.495 §1; 2017 c.169 §42]
 
 ## Provenance & change history
 

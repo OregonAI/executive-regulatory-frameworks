@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 475C.933 — Commission leadership; quorum. Chapter 475C (Chapter 475C), 202
 
 ## Full text
 
-475C.933 Commission leadership; quorum.
-
-(1) The Oregon Cannabis Commission shall select one of its members as chairperson and another as vice chairperson, for terms and with duties and powers necessary for the performance of the functions of the offices as the commission determines.
+475C.933 Commission leadership; quorum. (1) The Oregon Cannabis Commission shall select one of its members as chairperson and another as vice chairperson, for terms and with duties and powers necessary for the performance of the functions of the offices as the commission determines.
 
 (2) A majority of the members of the commission constitutes a quorum for the transaction of business.
 
-(3) The commission shall meet at least once every quarter at a time and place determined by the commission. The commission also may meet at other times and places specified by the call of the chairperson or of a majority of the members of the commission. [Formerly 475B.955] 
+(3) The commission shall meet at least once every quarter at a time and place determined by the commission. The commission also may meet at other times and places specified by the call of the chairperson or of a majority of the members of the commission. [Formerly 475B.955]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,21 @@ ORS 73.0504 — Excused presentment and notice of dishonor. Chapter 73 (Negotiab
 
 ## Full text
 
-73.0504 Excused presentment and notice of dishonor.
+73.0504 Excused presentment and notice of dishonor. (1) Presentment for payment or acceptance of an instrument is excused if:
 
-(1) Presentment for payment or acceptance of an instrument is excused if: (a) The person entitled to present the instrument cannot with reasonable diligence make presentment; (b) The maker or acceptor has repudiated an obligation to pay the instrument or is dead or in insolvency proceedings; (c) By the terms of the instrument presentment is not necessary to enforce the obligation of indorsers or the drawer; (d) The drawer or indorser whose obligation is being enforced has waived presentment or otherwise has not reason to expect or right to require that the instrument be paid or accepted; or (e) The drawer instructed the drawee not to pay or accept the draft or the drawee was not obligated to the drawer to pay the draft.
+(a) The person entitled to present the instrument cannot with reasonable diligence make presentment;
+
+(b) The maker or acceptor has repudiated an obligation to pay the instrument or is dead or in insolvency proceedings;
+
+(c) By the terms of the instrument presentment is not necessary to enforce the obligation of indorsers or the drawer;
+
+(d) The drawer or indorser whose obligation is being enforced has waived presentment or otherwise has not reason to expect or right to require that the instrument be paid or accepted; or
+
+(e) The drawer instructed the drawee not to pay or accept the draft or the drawee was not obligated to the drawer to pay the draft.
 
 (2) Notice of dishonor is excused if by the terms of the instrument notice of dishonor is not necessary to enforce the obligation of a party to pay the instrument, or the party whose obligation is being enforced waived notice of dishonor. A waiver of presentment is also a waiver of notice of dishonor.
 
-(3) Delay in giving notice of dishonor is excused if the delay was caused by circumstances beyond the control of the person giving the notice and the person giving the notice exercised reasonable diligence after the cause of the delay ceased to operate. [1993 c.545 §65] 
+(3) Delay in giving notice of dishonor is excused if the delay was caused by circumstances beyond the control of the person giving the notice and the person giving the notice exercised reasonable diligence after the cause of the delay ceased to operate. [1993 c.545 §65]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,21 +48,43 @@ ORS 181A.660 — Oregon Center for Policing Excellence; purpose; rules. Chapter 
 
 ## Full text
 
-181A.660 Oregon Center for Policing Excellence; purpose; rules.
+181A.660 Oregon Center for Policing Excellence; purpose; rules. (1) The Oregon Center for Policing Excellence is established within the Department of Public Safety Standards and Training.
 
-(1) The Oregon Center for Policing Excellence is established within the Department of Public Safety Standards and Training.
+(2) The primary purposes of the center are:
 
-(2) The primary purposes of the center are: (a) To make policing in this state more effective and efficient by: (A) Developing and promulgating updated skills in policing among officers, managers and administrators; and (B) Making use of the body of knowledge of effective and efficient methods in the criminal justice system. (b) To make communities safer. (c) To reduce, through the use of police practices proven to be effective, the number of offenders entering the criminal justice system.
+(a) To make policing in this state more effective and efficient by:
 
-(3) To accomplish the purposes described in subsection
+(A) Developing and promulgating updated skills in policing among officers, managers and administrators; and
 
-(2) of this section, the center shall provide opportunities for: (a) Practitioners to present actual problems to researchers in order to identify potential approaches to resolving the problems. (b) Researchers to present to practitioners the results of research on effective and efficient methods of policing. (c) Practitioners and researchers to form partnerships to test the effectiveness of practices and approaches. (d) The development and delivery of training to public safety personnel in this state to enhance their skills related to: (A) Problem solving; (B) Leadership and facilitation; (C) Effective application and use of information from reputable research; and (D) Identifying and addressing future challenges affecting public safety.
+(B) Making use of the body of knowledge of effective and efficient methods in the criminal justice system.
 
-(4) All agencies of state government, as defined in ORS 174.111, and local government, as defined in ORS 174.116, are directed to cooperate with the center in achieving the purposes described in subsection
+(b) To make communities safer.
 
-(2) of this section.
+(c) To reduce, through the use of police practices proven to be effective, the number of offenders entering the criminal justice system.
 
-(5) The Director of the Department of Public Safety Standards and Training may adopt rules necessary to implement the provisions of this section. [Formerly 181.685] (Police Memorial Trust Fund) 
+(3) To accomplish the purposes described in subsection (2) of this section, the center shall provide opportunities for:
+
+(a) Practitioners to present actual problems to researchers in order to identify potential approaches to resolving the problems.
+
+(b) Researchers to present to practitioners the results of research on effective and efficient methods of policing.
+
+(c) Practitioners and researchers to form partnerships to test the effectiveness of practices and approaches.
+
+(d) The development and delivery of training to public safety personnel in this state to enhance their skills related to:
+
+(A) Problem solving;
+
+(B) Leadership and facilitation;
+
+(C) Effective application and use of information from reputable research; and
+
+(D) Identifying and addressing future challenges affecting public safety.
+
+(4) All agencies of state government, as defined in ORS 174.111, and local government, as defined in ORS 174.116, are directed to cooperate with the center in achieving the purposes described in subsection (2) of this section.
+
+(5) The Director of the Department of Public Safety Standards and Training may adopt rules necessary to implement the provisions of this section. [Formerly 181.685]
+
+(Police Memorial Trust Fund)
 
 ## Provenance & change history
 

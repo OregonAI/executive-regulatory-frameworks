@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 65.467 — Approval by third persons. Chapter 65 (Nonprofit Corporations), 2
 
 ## Full text
 
-65.467 Approval by third persons. A corporation’s articles of incorporation may require an amendment to the articles of incorporation or bylaws to be approved in writing by a specified person or persons other than the board of directors. A provision of the articles of incorporation that has this requirement may not be amended without the approval in writing of the specified person or persons. [1989 c.1010 §117; 2019 c.174 §81] MERGER 
+65.467 Approval by third persons. A corporation’s articles of incorporation may require an amendment to the articles of incorporation or bylaws to be approved in writing by a specified person or persons other than the board of directors. A provision of the articles of incorporation that has this requirement may not be amended without the approval in writing of the specified person or persons. [1989 c.1010 §117; 2019 c.174 §81]
+
+MERGER
 
 ## Provenance & change history
 

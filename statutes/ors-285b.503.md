@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,23 @@ ORS 285B.503 — Oregon Unified International Trade Fund; uses. Chapter 285B (Ch
 
 ## Full text
 
-285B.503 Oregon Unified International Trade Fund; uses.
+285B.503 Oregon Unified International Trade Fund; uses. (1) There is established in the State Treasury, separate and distinct from the General Fund, the Oregon Unified International Trade Fund. Interest earned by the Oregon Unified International Trade Fund shall be credited to the fund. The moneys in the fund are continuously appropriated to the Oregon Business Development Department for the Oregon Infrastructure Finance Authority for:
 
-(1) There is established in the State Treasury, separate and distinct from the General Fund, the Oregon Unified International Trade Fund. Interest earned by the Oregon Unified International Trade Fund shall be credited to the fund. The moneys in the fund are continuously appropriated to the Oregon Business Development Department for the Oregon Infrastructure Finance Authority for: (a) Paying all or a portion of the costs of: (A) A project for the extension and improvement of Jackson County Airport runway. (B) A project for the extension of a natural gas pipeline to the Coos Bay and North Bend area from a location near Roseburg. (C) A project for improvements to the Klamath Falls International Airport maintained by the City of Klamath Falls. (b) Transfer to the Oregon Port Revolving Fund created by ORS 285A.708.
+(a) Paying all or a portion of the costs of:
 
-(2) A separate account within the Oregon Unified International Trade Fund shall be established for each project listed in subsection
+(A) A project for the extension and improvement of Jackson County Airport runway.
 
-(1) of this section.
+(B) A project for the extension of a natural gas pipeline to the Coos Bay and North Bend area from a location near Roseburg.
 
-(3) The Oregon Unified International Trade Fund shall consist of moneys allocated to the fund under section 9, chapter 644, Oregon Laws 1997, and such other moneys as may be appropriated to the fund by the Legislative Assembly, including interest on such moneys. [1997 c.644 §8; 2009 c.830 §110] Note: See note under 285B.500. 
+(C) A project for improvements to the Klamath Falls International Airport maintained by the City of Klamath Falls.
+
+(b) Transfer to the Oregon Port Revolving Fund created by ORS 285A.708.
+
+(2) A separate account within the Oregon Unified International Trade Fund shall be established for each project listed in subsection (1) of this section.
+
+(3) The Oregon Unified International Trade Fund shall consist of moneys allocated to the fund under section 9, chapter 644, Oregon Laws 1997, and such other moneys as may be appropriated to the fund by the Legislative Assembly, including interest on such moneys. [1997 c.644 §8; 2009 c.830 §110]
+
+Note: See note under 285B.500.
 
 ## Provenance & change history
 

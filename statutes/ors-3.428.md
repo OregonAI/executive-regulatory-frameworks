@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,17 @@ ORS 3.428 — Family law facilitation programs. Chapter 3 (Circuit Courts Genera
 
 ## Full text
 
-3.428 Family law facilitation programs.
+3.428 Family law facilitation programs. (1) A family law facilitation program may be established by the judges of the family court department of a circuit court. If there is no family court department for the court, a family law facilitation program may be established for a circuit court by the presiding judge for the judicial district. A family law facilitation program shall be designed to assist litigants in domestic relations or other family court proceedings described in ORS 3.408. The program shall be developed in consultation with the local family law advisory committee established for the judicial district under ORS 3.434. The program shall operate under the supervision of the family court department or, if there is no family court department, under the supervision of the presiding judge for the judicial district. Services under the program shall be provided by court personnel in facilities under the supervision and control of the family court department or, if there is no family court department, under the supervision and control of the presiding judge for the judicial district. The program may provide:
 
-(1) A family law facilitation program may be established by the judges of the family court department of a circuit court. If there is no family court department for the court, a family law facilitation program may be established for a circuit court by the presiding judge for the judicial district. A family law facilitation program shall be designed to assist litigants in domestic relations or other family court proceedings described in ORS 3.408. The program shall be developed in consultation with the local family law advisory committee established for the judicial district under ORS 3.434. The program shall operate under the supervision of the family court department or, if there is no family court department, under the supervision of the presiding judge for the judicial district. Services under the program shall be provided by court personnel in facilities under the supervision and control of the family court department or, if there is no family court department, under the supervision and control of the presiding judge for the judicial district. The program may provide: (a) Educational materials. (b) Court forms. (c) Assistance in completing forms. (d) Information about court procedures. (e) Referrals to agencies and resources that provide legal and other services to parents or children.
+(a) Educational materials.
+
+(b) Court forms.
+
+(c) Assistance in completing forms.
+
+(d) Information about court procedures.
+
+(e) Referrals to agencies and resources that provide legal and other services to parents or children.
 
 (2) All materials, forms, instructions and referral lists provided through the program must be approved by the family court department or, if there is no family court department, by the presiding judge for the judicial district.
 
@@ -58,13 +66,11 @@ ORS 3.428 — Family law facilitation programs. Chapter 3 (Circuit Courts Genera
 
 (4) An employee or other person providing services to litigants through a family law facilitation program as provided in this section is not engaged in the practice of law in this state for the purposes of ORS 9.160.
 
-(5) Except as provided in subsection
+(5) Except as provided in subsection (6) of this section, an employee or other person who assisted litigants through a family law facilitation program may not, for a period of one year after leaving the program, charge or collect any fee from a litigant for services relating to a matter that was the subject of assistance under the program.
 
-(6) of this section, an employee or other person who assisted litigants through a family law facilitation program may not, for a period of one year after leaving the program, charge or collect any fee from a litigant for services relating to a matter that was the subject of assistance under the program.
+(6) The prohibition of subsection (5) of this section does not apply to persons admitted to the practice of law in this state. [1999 c.1095 §1; 2009 c.218 §5]
 
-(6) The prohibition of subsection
-
-(5) of this section does not apply to persons admitted to the practice of law in this state. [1999 c.1095 §1; 2009 c.218 §5] (Family Court Advocate Programs) 
+(Family Court Advocate Programs)
 
 ## Provenance & change history
 

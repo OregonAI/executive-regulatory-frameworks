@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 18.942 — Sheriff’s certificate of sale for real property. Chapter 18 (Ju
 
 ## Full text
 
-18.942 Sheriff’s certificate of sale for real property.
+18.942 Sheriff’s certificate of sale for real property. (1) If a sheriff sells real property at an execution sale, the sheriff shall prepare a certificate of sale containing a particular description of the property sold, the price bid for each distinct lot or parcel and the total amount paid. The certificate must state whether the property is subject to redemption. Except as provided in ORS 18.938 (3), the sheriff shall give the certificate to the purchaser.
 
-(1) If a sheriff sells real property at an execution sale, the sheriff shall prepare a certificate of sale containing a particular description of the property sold, the price bid for each distinct lot or parcel and the total amount paid. The certificate must state whether the property is subject to redemption. Except as provided in ORS 18.938 (3), the sheriff shall give the certificate to the purchaser.
-
-(2) A purchaser shall record in the County Clerk Lien Record the sheriff’s certificate of sale provided to the purchaser under the provisions of this section. [2005 c.542 §31; 2015 c.168 §6] 
+(2) A purchaser shall record in the County Clerk Lien Record the sheriff’s certificate of sale provided to the purchaser under the provisions of this section. [2005 c.542 §31; 2015 c.168 §6]
 
 ## Provenance & change history
 

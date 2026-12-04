@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -50,9 +50,11 @@ ORS 285C.163 — Posting of agreement terms on zone sponsor’s website; rules. 
 
 ## Full text
 
-285C.163 Posting of agreement terms on zone sponsor’s website; rules. (1)(a) An agreement between a zone sponsor and a business firm seeking exemption within the enterprise zone of the sponsor, including, but not limited to, an agreement entered into under ORS 285C.160, may not become effective before the day that is 21 days following the date on which the zone sponsor makes the terms of the agreement public by posting them on the zone sponsor’s website. The name and any confidential or proprietary information of the business firm may not be made public under this subsection. (b) The Oregon Business Development Department may adopt rules to implement this subsection.
+285C.163 Posting of agreement terms on zone sponsor’s website; rules. (1)(a) An agreement between a zone sponsor and a business firm seeking exemption within the enterprise zone of the sponsor, including, but not limited to, an agreement entered into under ORS 285C.160, may not become effective before the day that is 21 days following the date on which the zone sponsor makes the terms of the agreement public by posting them on the zone sponsor’s website. The name and any confidential or proprietary information of the business firm may not be made public under this subsection.
 
-(2) Upon request, the department shall provide technical assistance to a zone sponsor intending to enter into an agreement with a business firm. [2023 c.298 §16] 
+(b) The Oregon Business Development Department may adopt rules to implement this subsection.
+
+(2) Upon request, the department shall provide technical assistance to a zone sponsor intending to enter into an agreement with a business firm. [2023 c.298 §16]
 
 ## Provenance & change history
 

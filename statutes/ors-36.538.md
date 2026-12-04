@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 36.538 — Conciliation to act as stay of other proceedings; tolling of limi
 
 ## Full text
 
-36.538 Conciliation to act as stay of other proceedings; tolling of limitation periods during conciliation.
-
-(1) The agreement of the parties to submit a dispute to conciliation shall be deemed an agreement between or among those parties to stay all judicial or arbitral proceedings from the commencement of conciliation until the termination of conciliation proceedings.
+36.538 Conciliation to act as stay of other proceedings; tolling of limitation periods during conciliation. (1) The agreement of the parties to submit a dispute to conciliation shall be deemed an agreement between or among those parties to stay all judicial or arbitral proceedings from the commencement of conciliation until the termination of conciliation proceedings.
 
 (2) All applicable limitation periods, including periods of prescription, shall be tolled or extended upon the commencement of conciliation proceedings to conciliate a dispute under ORS 36.450 to 36.558 and all limitation periods shall remain tolled and periods of prescription extended as to all parties to the conciliation proceedings until the 10th day following the termination of conciliation proceedings.
 
-(3) For purposes of this section, conciliation proceedings are deemed to have commenced as soon as: (a) A party has requested conciliation of a particular dispute or disputes; and (b) The other party or parties agree to participate in the conciliation proceeding. [1991 c.405 §46] 
+(3) For purposes of this section, conciliation proceedings are deemed to have commenced as soon as:
+
+(a) A party has requested conciliation of a particular dispute or disputes; and
+
+(b) The other party or parties agree to participate in the conciliation proceeding. [1991 c.405 §46]
 
 ## Provenance & change history
 

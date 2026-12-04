@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 18.738 — Acceptance or rejection of payments by court administrator. Chapt
 
 ## Full text
 
-18.738 Acceptance or rejection of payments by court administrator.
+18.738 Acceptance or rejection of payments by court administrator. (1) The court administrator is not liable for accepting any amount of payment under a writ of garnishment, including any payment that is sent to the court administrator in error or any payment that exceeds the amount required to satisfy the garnishment.
 
-(1) The court administrator is not liable for accepting any amount of payment under a writ of garnishment, including any payment that is sent to the court administrator in error or any payment that exceeds the amount required to satisfy the garnishment.
-
-(2) The court administrator may return to the garnishee any payment received from the garnishee unless the garnishee has delivered a garnishee response to the court in the manner required by ORS 18.690 or has provided a statement to the court administrator that the payment is a voluntary payment on behalf of the debtor to be applied toward satisfaction of the garnishment or is a payment under another law or court order that requires or allows the garnishee to pay money to the court. [2001 c.249 §41; 2003 c.576 §66] 
+(2) The court administrator may return to the garnishee any payment received from the garnishee unless the garnishee has delivered a garnishee response to the court in the manner required by ORS 18.690 or has provided a statement to the court administrator that the payment is a voluntary payment on behalf of the debtor to be applied toward satisfaction of the garnishment or is a payment under another law or court order that requires or allows the garnishee to pay money to the court. [2001 c.249 §41; 2003 c.576 §66]
 
 ## Provenance & change history
 

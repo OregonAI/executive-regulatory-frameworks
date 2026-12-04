@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,9 +53,7 @@ ORS 285A.190 — Oregon Coalition Brownfields Cleanup Program; loans and grants;
 
 ## Full text
 
-285A.190 Oregon Coalition Brownfields Cleanup Program; loans and grants; rules.
-
-(1) There is established in the Oregon Business Development Department the Oregon Coalition Brownfields Cleanup Program.
+285A.190 Oregon Coalition Brownfields Cleanup Program; loans and grants; rules. (1) There is established in the Oregon Business Development Department the Oregon Coalition Brownfields Cleanup Program.
 
 (2) The department may make grants, loans and expenditures from the Oregon Coalition Brownfields Cleanup Fund to provide financial or other assistance to public and private owners of eligible brownfield properties for the purpose of cleaning up the properties.
 
@@ -65,7 +63,15 @@ ORS 285A.190 — Oregon Coalition Brownfields Cleanup Program; loans and grants;
 
 (5) The department may adopt rules necessary to carry out the provisions of this section and ORS 285A.192. The rules shall include, but are not limited to, requirements for eligibility for financial assistance or other assistance from the program, good and sufficient collateral required to secure loans from the fund and the complete or partial waiver of interest on short-term loans made from the fund.
 
-(6) As used in this section: (a) “Brownfield” has the meaning given that term in ORS 285A.185. (b) “Other assistance” includes, but is not limited to, direct purchase of goods or services related to brownfields cleanup by the department. (c) “Public body” has the meaning given that term in ORS 174.109. [2005 c.81 §3; 2009 c.830 §22] Note: 285A.190 and 285A.192 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 285A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(6) As used in this section:
+
+(a) “Brownfield” has the meaning given that term in ORS 285A.185.
+
+(b) “Other assistance” includes, but is not limited to, direct purchase of goods or services related to brownfields cleanup by the department.
+
+(c) “Public body” has the meaning given that term in ORS 174.109. [2005 c.81 §3; 2009 c.830 §22]
+
+Note: 285A.190 and 285A.192 were enacted into law by the Legislative Assembly but were not added to or made a part of ORS chapter 285A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

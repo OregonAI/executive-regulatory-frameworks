@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475C.586 — Exemption from criminal liability. Chapter 475C (Chapter 475C),
 
 ## Full text
 
-475C.586 Exemption from criminal liability. A person who holds a license under ORS 475C.548, and an employee of or other person who performs work for a person who holds a license under ORS 475C.548, are exempt from the criminal laws of this state for possession, delivery or manufacture of marijuana, aiding and abetting another in the possession, delivery or manufacture of marijuana, or any other criminal offense in which possession, delivery or manufacture of marijuana is an element, while performing activities related to testing as described in ORS 475C.540 to 475C.586. [Formerly 475B.590] 
+475C.586 Exemption from criminal liability. A person who holds a license under ORS 475C.548, and an employee of or other person who performs work for a person who holds a license under ORS 475C.548, are exempt from the criminal laws of this state for possession, delivery or manufacture of marijuana, aiding and abetting another in the possession, delivery or manufacture of marijuana, or any other criminal offense in which possession, delivery or manufacture of marijuana is an element, while performing activities related to testing as described in ORS 475C.540 to 475C.586. [Formerly 475B.590]
 
 ## Provenance & change history
 

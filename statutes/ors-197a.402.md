@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,23 @@ ORS 197A.402 — Local approval of land division or construction of housing; con
 
 ## Full text
 
-197A.402 Local approval of land division or construction of housing; conditions of approval.
+197A.402 Local approval of land division or construction of housing; conditions of approval. (1) As used in this section:
 
-(1) As used in this section: (a) “Partition” has the meaning given that term in ORS 92.010. (b) “Permit” means a permit as defined in ORS 215.402 and a permit as defined in ORS 227.160. (c) “Subdivision” has the meaning given that term in ORS 92.010.
+(a) “Partition” has the meaning given that term in ORS 92.010.
+
+(b) “Permit” means a permit as defined in ORS 215.402 and a permit as defined in ORS 227.160.
+
+(c) “Subdivision” has the meaning given that term in ORS 92.010.
 
 (2) A local government shall approve an application for a permit, authorization or other approval necessary for the subdivision or partitioning of, or construction on, any land for needed housing that is consistent with the comprehensive plan and applicable land use regulations.
 
-(3) If an application described in subsection
+(3) If an application described in subsection (2) of this section is inconsistent with the comprehensive plan and applicable land use regulations, the local government, prior to making a final decision on the application, shall allow the applicant to offer an amendment or to propose conditions of approval that would make the application consistent with the plan and applicable regulations. If an applicant seeks to amend the application or propose conditions of approval:
 
-(2) of this section is inconsistent with the comprehensive plan and applicable land use regulations, the local government, prior to making a final decision on the application, shall allow the applicant to offer an amendment or to propose conditions of approval that would make the application consistent with the plan and applicable regulations. If an applicant seeks to amend the application or propose conditions of approval: (a) A county may extend the time limitation under ORS 215.427 for final action by the governing body of a county on an application for needed housing and may set forth a new time limitation for final action on the consideration of future amendments or proposals. (b) A city may extend the time limitation under ORS 227.178 for final action by the governing body of a city on an application for needed housing and may set forth a new time limitation for final action on the consideration of future amendments or proposals.
+(a) A county may extend the time limitation under ORS 215.427 for final action by the governing body of a county on an application for needed housing and may set forth a new time limitation for final action on the consideration of future amendments or proposals.
 
-(4) A local government shall deny an application that is inconsistent with the comprehensive plan and applicable land use regulations and that cannot be made consistent through amendments to the application or the imposition of reasonable conditions of approval. [Formerly 197.522] 
+(b) A city may extend the time limitation under ORS 227.178 for final action by the governing body of a city on an application for needed housing and may set forth a new time limitation for final action on the consideration of future amendments or proposals.
+
+(4) A local government shall deny an application that is inconsistent with the comprehensive plan and applicable land use regulations and that cannot be made consistent through amendments to the application or the imposition of reasonable conditions of approval. [Formerly 197.522]
 
 ## Provenance & change history
 

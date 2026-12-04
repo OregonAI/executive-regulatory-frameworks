@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,19 @@ ORS 73.0411 — Refusal to pay cashier’s checks, teller’s checks and certifi
 
 ## Full text
 
-73.0411 Refusal to pay cashier’s checks, teller’s checks and certified checks.
-
-(1) In this section, “obligated bank” means the acceptor of a certified check or the issuer of a cashier’s check or teller’s check bought from the issuer.
+73.0411 Refusal to pay cashier’s checks, teller’s checks and certified checks. (1) In this section, “obligated bank” means the acceptor of a certified check or the issuer of a cashier’s check or teller’s check bought from the issuer.
 
 (2) If the obligated bank wrongfully refuses to pay a cashier’s check or certified check, stops payment of a teller’s check, or refuses to pay a dishonored teller’s check, the person asserting the right to enforce the check is entitled to compensation for expenses and loss of interest resulting from the nonpayment and may recover consequential damages if the obligated bank refuses to pay after receiving notice of particular circumstances giving rise to the damages.
 
-(3) Expenses or consequential damages under subsection
+(3) Expenses or consequential damages under subsection (2) of this section are not recoverable if the refusal of the obligated bank to pay occurs because:
 
-(2) of this section are not recoverable if the refusal of the obligated bank to pay occurs because: (a) The bank suspends payments; (b) The obligated bank asserts a claim or defense of the bank that it has reasonable grounds to believe is available against the person entitled to enforce the instrument; (c) The obligated bank has a reasonable doubt whether the person demanding payment is the person entitled to enforce the instrument; or (d) Payment is prohibited by law. [1993 c.545 §52] 
+(a) The bank suspends payments;
+
+(b) The obligated bank asserts a claim or defense of the bank that it has reasonable grounds to believe is available against the person entitled to enforce the instrument;
+
+(c) The obligated bank has a reasonable doubt whether the person demanding payment is the person entitled to enforce the instrument; or
+
+(d) Payment is prohibited by law. [1993 c.545 §52]
 
 ## Provenance & change history
 

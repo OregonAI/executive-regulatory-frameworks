@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 708A.435 — Adverse claim to deposit; notice; restraining order or other pr
 
 ## Full text
 
-708A.435 Adverse claim to deposit; notice; restraining order or other process; indemnity bond or letter of credit.
+708A.435 Adverse claim to deposit; notice; restraining order or other process; indemnity bond or letter of credit. (1) An insured institution shall recognize an adverse claim to a deposit the insured institution holds only if the adverse claimant gives notice to the insured institution of the adverse claim and:
 
-(1) An insured institution shall recognize an adverse claim to a deposit the insured institution holds only if the adverse claimant gives notice to the insured institution of the adverse claim and: (a) Procures a restraining order, injunction or other appropriate process against the insured institution in an action wherein the person to whose credit the deposit stands is made a party and served with summons; or (b) Delivers to the insured institution in a form, and with sureties acceptable to the insured institution, a bond or an irrevocable letter of credit that another insured institution has issued to indemnify the insured institution from any liability, damage and expenses that may arise from paying the adverse claim or dishonoring the check or other order of the person to whose credit the deposit stands.
+(a) Procures a restraining order, injunction or other appropriate process against the insured institution in an action wherein the person to whose credit the deposit stands is made a party and served with summons; or
+
+(b) Delivers to the insured institution in a form, and with sureties acceptable to the insured institution, a bond or an irrevocable letter of credit that another insured institution has issued to indemnify the insured institution from any liability, damage and expenses that may arise from paying the adverse claim or dishonoring the check or other order of the person to whose credit the deposit stands.
 
 (2) This section does not apply if the person in whose name the account is carried is a fiduciary for the adverse claimant, and the affidavit of the adverse claimant states the facts constituting the fiduciary relationship and the facts showing reasonable cause for the claimant’s belief that the fiduciary is about to misappropriate the deposit.
 
-(3) An insured institution may, at the insured institution’s option, interplead a deposit that is subject to an adverse claim. [1997 c.631 §168; 2015 c.244 §50] 
+(3) An insured institution may, at the insured institution’s option, interplead a deposit that is subject to an adverse claim. [1997 c.631 §168; 2015 c.244 §50]
 
 ## Provenance & change history
 

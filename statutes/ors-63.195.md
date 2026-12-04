@@ -23,7 +23,7 @@ enacted: 1993
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 63.195 — Allocation of interim distributions. Chapter 63 (Limited Liabilit
 
 ## Full text
 
-63.195 Allocation of interim distributions. Distributions of cash or other assets of a limited liability company before the dissolution and winding up of the limited liability company shall be allocated among the members, and among classes of members, in the manner provided in the articles of organization or any operating agreement. If neither the articles of organization nor any operating agreement provides for such allocations, such distributions shall be allocated among the members in proportion to their right to share in the profits of the limited liability company. [1993 c.173 §39] 
+63.195 Allocation of interim distributions. Distributions of cash or other assets of a limited liability company before the dissolution and winding up of the limited liability company shall be allocated among the members, and among classes of members, in the manner provided in the articles of organization or any operating agreement. If neither the articles of organization nor any operating agreement provides for such allocations, such distributions shall be allocated among the members in proportion to their right to share in the profits of the limited liability company. [1993 c.173 §39]
 
 ## Provenance & change history
 

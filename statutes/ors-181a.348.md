@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,9 @@ ORS 181A.348 — Telecommunicators as first responders. Chapter 181A (State Poli
 
 ## Full text
 
-181A.348 Telecommunicators as first responders. The Legislative Assembly finds and declares that telecommunicators are first responders. [2021 c.278 §1] Note: 181A.348 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 181A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+181A.348 Telecommunicators as first responders. The Legislative Assembly finds and declares that telecommunicators are first responders. [2021 c.278 §1]
+
+Note: 181A.348 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 181A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

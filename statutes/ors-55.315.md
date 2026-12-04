@@ -23,7 +23,7 @@ enacted: 2025
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 55.315 — Recall of execution when stay granted. Chapter 55 (Appeals), 2025
 
 ## Full text
 
-55.315 Recall of execution when stay granted. If enforcement of a judgment is stayed under ORS 55.305
-
-(3) or 55.310 and execution has been issued to enforce the judgment, on motion of the party against whom judgment was rendered, the justice court shall recall the execution by written notice to the officer holding the execution. Upon recall, the execution must be returned, and all property taken pursuant to the execution that has not been sold must be released. [2025 c.268 §27] 
+55.315 Recall of execution when stay granted. If enforcement of a judgment is stayed under ORS 55.305 (3) or 55.310 and execution has been issued to enforce the judgment, on motion of the party against whom judgment was rendered, the justice court shall recall the execution by written notice to the officer holding the execution. Upon recall, the execution must be returned, and all property taken pursuant to the execution that has not been sold must be released. [2025 c.268 §27]
 
 ## Provenance & change history
 

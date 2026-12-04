@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 646A.495 — Owner designee; waiver of authorization requirement. Chapter 64
 
 ## Full text
 
-646A.495 Owner designee; waiver of authorization requirement.
+646A.495 Owner designee; waiver of authorization requirement. (1) An owner may designate a person as the owner’s designee:
 
-(1) An owner may designate a person as the owner’s designee: (a) In writing, either on the estimate prepared under ORS 646A.482 or by means of a separate document. The owner shall sign a written designation made in accordance with this paragraph. If the designation is a separate document, the vehicle repair shop shall attach a copy of the document to the estimate. (b) Orally or by telephone. For a designation made in accordance with this paragraph, the vehicle repair shop shall note on the estimate the name and telephone number of the person who made the designation, the name of the owner’s designee and, if the person made the designation by telephone, the date and time of the call.
+(a) In writing, either on the estimate prepared under ORS 646A.482 or by means of a separate document. The owner shall sign a written designation made in accordance with this paragraph. If the designation is a separate document, the vehicle repair shop shall attach a copy of the document to the estimate.
 
-(2) An owner may waive the authorization requirement set forth in ORS 646A.486
+(b) Orally or by telephone. For a designation made in accordance with this paragraph, the vehicle repair shop shall note on the estimate the name and telephone number of the person who made the designation, the name of the owner’s designee and, if the person made the designation by telephone, the date and time of the call.
 
-(2) only when the owner receives an explanation of the authorization requirements and signs a separate document directly under a statement that conspicuously identifies the authorization requirement.
+(2) An owner may waive the authorization requirement set forth in ORS 646A.486 (2) only when the owner receives an explanation of the authorization requirements and signs a separate document directly under a statement that conspicuously identifies the authorization requirement.
 
 (3) An owner may not designate a motor vehicle repair shop or a principal, agent or employee of a motor vehicle repair shop as the owner’s designee.
 

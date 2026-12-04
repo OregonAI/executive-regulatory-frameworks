@@ -23,7 +23,7 @@ enacted: 2019
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 18.965 — Notice to seller before end of redemption period. Chapter 18 (Jud
 
 ## Full text
 
-18.965 Notice to seller before end of redemption period.
+18.965 Notice to seller before end of redemption period. (1) If a person purchases residential real property after a complaint has been filed to foreclose a lien on the real property and before the end of the redemption period provided under ORS 18.964, the purchaser shall provide the following notice in clear and conspicuous type, 14-point or larger, to the seller before purchasing the real property: ______________________________________________________________________________ WARNING: You should be careful about this kind of transfer of property. Make sure you understand the documents that you sign. You may still own interests in this property. If you sign the deed to transfer this property, you may be giving up all of your interests in this property, such as redemption rights and rights to “surplus funds.” “Surplus funds” are any extra money if the property is sold at the sheriff’s execution sale for more than what is owed on the property. If you have questions, talk to a lawyer before signing. ______________________________________________________________________________
 
-(1) If a person purchases residential real property after a complaint has been filed to foreclose a lien on the real property and before the end of the redemption period provided under ORS 18.964, the purchaser shall provide the following notice in clear and conspicuous type, 14-point or larger, to the seller before purchasing the real property: ______________________________________________________________________________ WARNING: You should be careful about this kind of transfer of property. Make sure you understand the documents that you sign. You may still own interests in this property. If you sign the deed to transfer this property, you may be giving up all of your interests in this property, such as redemption rights and rights to “surplus funds.” “Surplus funds” are any extra money if the property is sold at the sheriff’s execution sale for more than what is owed on the property. If you have questions, talk to a lawyer before signing. ______________________________________________________________________________
-
-(2) At or before the time of recording the deed transferring the real property purchased after a complaint has been filed to foreclose a lien on the real property and before the end of the redemption period provided under ORS 18.964, the purchaser shall file for recording in the official record of the county or counties in which the property described in the deed is situated an affidavit stating that the person complied with the notice requirement under subsection
-
-(1) of this section. The affidavit may be affixed to the deed transferring the real property. [2019 c.309 §2] 
+(2) At or before the time of recording the deed transferring the real property purchased after a complaint has been filed to foreclose a lien on the real property and before the end of the redemption period provided under ORS 18.964, the purchaser shall file for recording in the official record of the county or counties in which the property described in the deed is situated an affidavit stating that the person complied with the notice requirement under subsection (1) of this section. The affidavit may be affixed to the deed transferring the real property. [2019 c.309 §2]
 
 ## Provenance & change history
 

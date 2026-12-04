@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 279C.820 — Advisory committee to assist commissioner. Chapter 279C (Public
 
 ## Full text
 
-279C.820 Advisory committee to assist commissioner.
+279C.820 Advisory committee to assist commissioner. (1) The Commissioner of the Bureau of Labor and Industries shall appoint an advisory committee to assist the commissioner in the administration of ORS 279C.800 to 279C.870.
 
-(1) The Commissioner of the Bureau of Labor and Industries shall appoint an advisory committee to assist the commissioner in the administration of ORS 279C.800 to 279C.870.
-
-(2) The advisory committee must include equal representation of members from management and labor in the building and construction industry who perform work on public works contracts and such other interested parties as the commissioner shall appoint. [2003 c.794 §179] 
+(2) The advisory committee must include equal representation of members from management and labor in the building and construction industry who perform work on public works contracts and such other interested parties as the commissioner shall appoint. [2003 c.794 §179]
 
 ## Provenance & change history
 

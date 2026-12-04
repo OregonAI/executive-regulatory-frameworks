@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 708A.130 — Definition for ORS 708A.135 to 708A.145. Chapter 708A (Chapter 
 
 ## Full text
 
-708A.130 Definition for ORS 708A.135 to 708A.145. As used in ORS 708A.135 to 708A.145, unless the context requires otherwise, “invest” includes any advance of funds to a bank service corporation, whether by the purchase of stock, the making of a loan or otherwise, but does not include a payment for rent earned, goods sold and delivered or services rendered prior to the making of the payment. [1997 c.631 §121] 
+708A.130 Definition for ORS 708A.135 to 708A.145. As used in ORS 708A.135 to 708A.145, unless the context requires otherwise, “invest” includes any advance of funds to a bank service corporation, whether by the purchase of stock, the making of a loan or otherwise, but does not include a payment for rent earned, goods sold and delivered or services rendered prior to the making of the payment. [1997 c.631 §121]
 
 ## Provenance & change history
 

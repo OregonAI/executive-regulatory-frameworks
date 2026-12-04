@@ -23,7 +23,7 @@ enacted: 1967
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 1.470 — Service of process; proof; return; witness fees. Chapter 1 (Courts
 
 ## Full text
 
-1.470 Service of process; proof; return; witness fees.
+1.470 Service of process; proof; return; witness fees. (1) Process issued by the commission or by the chairperson and vice chairperson of the commission shall be served by a person authorized to serve summons and in the manner prescribed for the service of a summons upon a defendant in a civil action in a circuit court. The process shall be returned to the authority issuing it within 10 days after its delivery to the person for service, with proof of service as for summons or that the person cannot be found. When served outside the county in which the process originated, the process may be returned by mail. The person to whom the process is delivered shall indorse thereon the date of delivery.
 
-(1) Process issued by the commission or by the chairperson and vice chairperson of the commission shall be served by a person authorized to serve summons and in the manner prescribed for the service of a summons upon a defendant in a civil action in a circuit court. The process shall be returned to the authority issuing it within 10 days after its delivery to the person for service, with proof of service as for summons or that the person cannot be found. When served outside the county in which the process originated, the process may be returned by mail. The person to whom the process is delivered shall indorse thereon the date of delivery.
-
-(2) Each witness compelled to attend any proceedings under ORS 1.420 or 1.425, other than an officer or employee of the state, a public corporation, or a political subdivision, shall receive for attendance the same fees and mileage allowance allowed by law to a witness in a civil case, payable from funds appropriated to the commission. [1967 c.294 §§11,12; 1973 c.827 §1; 1977 c.877 §1; 1979 c.284 §41; 1987 c.520 §9] 
+(2) Each witness compelled to attend any proceedings under ORS 1.420 or 1.425, other than an officer or employee of the state, a public corporation, or a political subdivision, shall receive for attendance the same fees and mileage allowance allowed by law to a witness in a civil case, payable from funds appropriated to the commission. [1967 c.294 §§11,12; 1973 c.827 §1; 1977 c.877 §1; 1979 c.284 §41; 1987 c.520 §9]
 
 ## Provenance & change history
 

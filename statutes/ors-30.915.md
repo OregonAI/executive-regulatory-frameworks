@@ -23,7 +23,7 @@ enacted: 1977
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,7 @@ ORS 30.915 — Defenses. Chapter 30 (Actions and Suits in Particular Cases), 202
 
 (2) The alteration or modification was a substantial contributing factor to the personal injury, death or property damage; and
 
-(3) If the alteration or modification was reasonably foreseeable, the manufacturer, distributor, seller or lessor gave adequate warning. [1977 c.843 §4] 
+(3) If the alteration or modification was reasonably foreseeable, the manufacturer, distributor, seller or lessor gave adequate warning. [1977 c.843 §4]
 
 ## Provenance & change history
 

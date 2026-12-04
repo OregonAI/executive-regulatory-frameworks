@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,19 @@ ORS 63.965 — Reservation of power to amend or repeal; effect of amendment or r
 
 ## Full text
 
-63.965 Reservation of power to amend or repeal; effect of amendment or repeal.
+63.965 Reservation of power to amend or repeal; effect of amendment or repeal. (1) All or part of this chapter may be amended or repealed at any time and all domestic and foreign limited liability companies subject to this chapter shall be governed by the amendment or repeal.
 
-(1) All or part of this chapter may be amended or repealed at any time and all domestic and foreign limited liability companies subject to this chapter shall be governed by the amendment or repeal.
+(2) The amendment or repeal of a statute in this chapter does not affect:
 
-(2) The amendment or repeal of a statute in this chapter does not affect: (a) The operation of the statute or any action taken under the statute before its amendment or repeal. (b) Any ratification, right, remedy, privilege, obligation or liability acquired, accrued or incurred under the statute before its amendment or repeal. (c) Any violation of the statute, or any penalty, forfeiture or punishment incurred because of the violation, before its amendment or repeal. (d) Any proceeding, reorganization or dissolution commenced under the statute before its amendment or repeal. The proceeding, reorganization or dissolution may be completed in accordance with the statute as if it had not been amended or repealed. [2001 c.315 §50] PENALTY 
+(a) The operation of the statute or any action taken under the statute before its amendment or repeal.
+
+(b) Any ratification, right, remedy, privilege, obligation or liability acquired, accrued or incurred under the statute before its amendment or repeal.
+
+(c) Any violation of the statute, or any penalty, forfeiture or punishment incurred because of the violation, before its amendment or repeal.
+
+(d) Any proceeding, reorganization or dissolution commenced under the statute before its amendment or repeal. The proceeding, reorganization or dissolution may be completed in accordance with the statute as if it had not been amended or repealed. [2001 c.315 §50]
+
+PENALTY
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,9 @@ ORS 659A.315 — Restricting use of tobacco in nonworking hours prohibited; exce
 
 ## Full text
 
-659A.315 Restricting use of tobacco in nonworking hours prohibited; exceptions.
+659A.315 Restricting use of tobacco in nonworking hours prohibited; exceptions. (1) It is an unlawful employment practice for any employer to require, as a condition of employment, that any employee or prospective employee refrain from using lawful tobacco products during nonworking hours, except when the restriction relates to a bona fide occupational requirement.
 
-(1) It is an unlawful employment practice for any employer to require, as a condition of employment, that any employee or prospective employee refrain from using lawful tobacco products during nonworking hours, except when the restriction relates to a bona fide occupational requirement.
-
-(2) Subsection
-
-(1) of this section does not apply if an applicable collective bargaining agreement prohibits off-duty use of tobacco products. [Formerly 659.380; 2005 c.199 §3] 
+(2) Subsection (1) of this section does not apply if an applicable collective bargaining agreement prohibits off-duty use of tobacco products. [Formerly 659.380; 2005 c.199 §3]
 
 ## Provenance & change history
 

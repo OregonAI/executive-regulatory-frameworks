@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,11 @@ ORS 60.384 — Contract right of officers. Chapter 60 (Private Corporations), 20
 
 ## Full text
 
-60.384 Contract right of officers.
+60.384 Contract right of officers. (1) The appointment of an officer does not itself create contract rights.
 
-(1) The appointment of an officer does not itself create contract rights.
+(2) Removal or resignation of an officer does not affect the contract rights, if any, of the corporation or the officer. [1987 c.52 §93]
 
-(2) Removal or resignation of an officer does not affect the contract rights, if any, of the corporation or the officer. [1987 c.52 §93] (Indemnification) 
+(Indemnification)
 
 ## Provenance & change history
 

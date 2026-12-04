@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,11 @@ ORS 18.972 — Response to redemption notice. Chapter 18 (Judgments), 2025 Editi
 
 ## Full text
 
-18.972 Response to redemption notice.
+18.972 Response to redemption notice. (1) A certificate holder shall respond to a redemption notice if:
 
-(1) A certificate holder shall respond to a redemption notice if: (a) The notice requests an accounting under ORS 18.980; or (b) The certificate holder objects to the redemption amount specified in the notice.
+(a) The notice requests an accounting under ORS 18.980; or
+
+(b) The certificate holder objects to the redemption amount specified in the notice.
 
 (2) A response to a redemption notice must be served by personal service or by first class mail. If the response is served by first class mail, service is effective on mailing. A copy of the response may be filed with the sheriff before the response is given to the claimant, but must be filed with the sheriff before the payment date specified in the notice. The response must be served on the claimant before the payment date specified in the notice.
 
@@ -58,9 +60,7 @@ ORS 18.972 — Response to redemption notice. Chapter 18 (Judgments), 2025 Editi
 
 (4) If the certificate holder objects to the redemption amount specified in the notice because the certificate holder claims additional amounts are owing under ORS 18.966 or 18.967, the response must include all information specified in ORS 18.980 (1)(a) to (e).
 
-(5) A response filed under this section must include a statement of the amount claimed as the proper redemption amount after deductions or additions by reason of any accounting provided with the response or by reason of additional amounts claimed under subsection
-
-(4) of this section. [2005 c.542 §44c; 2015 c.120 §3] 
+(5) A response filed under this section must include a statement of the amount claimed as the proper redemption amount after deductions or additions by reason of any accounting provided with the response or by reason of additional amounts claimed under subsection (4) of this section. [2005 c.542 §44c; 2015 c.120 §3]
 
 ## Provenance & change history
 

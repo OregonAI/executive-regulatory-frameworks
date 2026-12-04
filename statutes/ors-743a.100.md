@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,15 +49,13 @@ ORS 743A.100 — Mammograms. Chapter 743A (Chapter 743A), 2025 Edition.
 
 ## Full text
 
-743A.100 Mammograms.
+743A.100 Mammograms. (1) Every health insurance policy that covers hospital, medical or surgical expenses, other than coverage limited to expenses from accidents or specific diseases, shall provide coverage of mammograms as follows:
 
-(1) Every health insurance policy that covers hospital, medical or surgical expenses, other than coverage limited to expenses from accidents or specific diseases, shall provide coverage of mammograms as follows: (a) Mammograms for the purpose of diagnosis in symptomatic or high-risk individuals at any time upon referral of an individual’s health care provider; and (b) An annual mammogram for the purpose of early detection for an individual 40 years of age or older, with or without referral from the individual’s health care provider.
+(a) Mammograms for the purpose of diagnosis in symptomatic or high-risk individuals at any time upon referral of an individual’s health care provider; and
 
-(2) An insurance policy described in subsection
+(b) An annual mammogram for the purpose of early detection for an individual 40 years of age or older, with or without referral from the individual’s health care provider.
 
-(1) of this section must not limit coverage of mammograms to the schedule provided in subsection
-
-(1) of this section if the individual is determined by the individual’s health care provider to be at high risk for breast cancer. [Formerly 743.727; 2017 c.152 §4] 
+(2) An insurance policy described in subsection (1) of this section must not limit coverage of mammograms to the schedule provided in subsection (1) of this section if the individual is determined by the individual’s health care provider to be at high risk for breast cancer. [Formerly 743.727; 2017 c.152 §4]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,21 @@ ORS 65.404 — Determination and authorization of indemnification. Chapter 65 (N
 
 ## Full text
 
-65.404 Determination and authorization of indemnification.
+65.404 Determination and authorization of indemnification. (1) A corporation may not indemnify a director under ORS 65.391 unless authorized in the specific case after a determination has been made that indemnification of the director is permissible in the circumstances because the director has met the standard of conduct set forth in ORS 65.391.
 
-(1) A corporation may not indemnify a director under ORS 65.391 unless authorized in the specific case after a determination has been made that indemnification of the director is permissible in the circumstances because the director has met the standard of conduct set forth in ORS 65.391.
+(2) A determination that indemnification of a director is permissible shall be made:
 
-(2) A determination that indemnification of a director is permissible shall be made: (a) By the board of directors by majority vote of a quorum consisting of directors not at the time parties to the proceeding; (b) If a quorum cannot be obtained under paragraph (a) of this subsection, by a majority vote of a committee duly designated by the board of directors, consisting solely of two or more directors not at the time parties to the proceeding; (c) By special legal counsel selected by the board of directors or its committee in the manner prescribed in paragraph (a) or (b) of this subsection or, if a quorum of the board cannot be obtained under paragraph (a) of this subsection and a committee cannot be designated under paragraph (b) of this subsection, the special legal counsel shall be selected by majority vote of the full board of directors including directors who are parties to the proceeding; or (d) By the members of a mutual benefit corporation, but directors who are at the time parties to the proceeding may not vote on the determination.
+(a) By the board of directors by majority vote of a quorum consisting of directors not at the time parties to the proceeding;
+
+(b) If a quorum cannot be obtained under paragraph (a) of this subsection, by a majority vote of a committee duly designated by the board of directors, consisting solely of two or more directors not at the time parties to the proceeding;
+
+(c) By special legal counsel selected by the board of directors or its committee in the manner prescribed in paragraph (a) or (b) of this subsection or, if a quorum of the board cannot be obtained under paragraph (a) of this subsection and a committee cannot be designated under paragraph (b) of this subsection, the special legal counsel shall be selected by majority vote of the full board of directors including directors who are parties to the proceeding; or
+
+(d) By the members of a mutual benefit corporation, but directors who are at the time parties to the proceeding may not vote on the determination.
 
 (3) Authorization of indemnification and evaluation as to reasonableness of expenses shall be made in the same manner as the determination that indemnification is permissible, except that if the determination is made by special legal counsel, authorization of indemnification and evaluation as to reasonableness of expenses shall be made by those entitled under subsection (2)(c) of this section to select counsel.
 
-(4) A director of a public benefit corporation may not be indemnified until 20 days after the effective date of written notice to the Attorney General of the proposed indemnification. [1989 c.1010 §103] 
+(4) A director of a public benefit corporation may not be indemnified until 20 days after the effective date of written notice to the Attorney General of the proposed indemnification. [1989 c.1010 §103]
 
 ## Provenance & change history
 

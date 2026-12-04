@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -49,7 +49,7 @@ ORS 468A.640 — Department program to reduce use of and recycle compounds. Chap
 
 ## Full text
 
-468A.640 Department program to reduce use of and recycle compounds. Subject to available funding, the Department of Environmental Quality may establish a program to carry out the purposes of ORS 468A.625 to 468A.645, including enforcement of the provisions of ORS 468A.635. [Formerly 468.618] 
+468A.640 Department program to reduce use of and recycle compounds. Subject to available funding, the Department of Environmental Quality may establish a program to carry out the purposes of ORS 468A.625 to 468A.645, including enforcement of the provisions of ORS 468A.635. [Formerly 468.618]
 
 ## Provenance & change history
 

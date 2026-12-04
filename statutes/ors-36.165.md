@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 36.165 — Termination of county participation. Chapter 36 (Mediation and Ar
 
 ## Full text
 
-36.165 Termination of county participation.
+36.165 Termination of county participation. (1) Any county that receives a grant under ORS 36.155 may terminate its participation at the end of any month by delivering a resolution of its board of commissioners to the Dean of the University of Oregon School of Law not less than 180 days before the termination date.
 
-(1) Any county that receives a grant under ORS 36.155 may terminate its participation at the end of any month by delivering a resolution of its board of commissioners to the Dean of the University of Oregon School of Law not less than 180 days before the termination date.
-
-(2) If a county terminates its participation under ORS 36.160, the remaining portion of the grant made to the county under ORS 36.160 shall revert to the University of Oregon School of Law to be used as specified in ORS 36.155. [1989 c.718 §14; 2003 c.791 §18; 2005 c.817 §4e] 
+(2) If a county terminates its participation under ORS 36.160, the remaining portion of the grant made to the county under ORS 36.160 shall revert to the University of Oregon School of Law to be used as specified in ORS 36.155. [1989 c.718 §14; 2003 c.791 §18; 2005 c.817 §4e]
 
 ## Provenance & change history
 

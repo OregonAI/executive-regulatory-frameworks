@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,7 @@ ORS 86.803 — Recitals in trustee’s deed and certain affidavits as prima faci
 
 ## Full text
 
-86.803 Recitals in trustee’s deed and certain affidavits as prima facie or conclusive evidence. When the trustee’s deed is recorded in the deed records of the county or counties where the property described in the deed is situated, the recitals contained in the deed and in the affidavits required under ORS 86.774
-
-(3) and
-
-(4) shall be prima facie evidence in any court of the truth of the matters set forth therein, but the recitals shall be conclusive in favor of a purchaser for value in good faith relying upon them. [Formerly 86.780] 
+86.803 Recitals in trustee’s deed and certain affidavits as prima facie or conclusive evidence. When the trustee’s deed is recorded in the deed records of the county or counties where the property described in the deed is situated, the recitals contained in the deed and in the affidavits required under ORS 86.774 (3) and (4) shall be prima facie evidence in any court of the truth of the matters set forth therein, but the recitals shall be conclusive in favor of a purchaser for value in good faith relying upon them. [Formerly 86.780]
 
 ## Provenance & change history
 

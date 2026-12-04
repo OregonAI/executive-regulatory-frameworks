@@ -23,7 +23,7 @@ enacted: 1995
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,15 @@ ORS 9.152 — Election of delegates; rules. Chapter 9 (Oregon State Bar; Attorne
 
 ## Full text
 
-9.152 Election of delegates; rules.
+9.152 Election of delegates; rules. (1) The election of delegates to the house of delegates shall be held annually on a date set by the board of governors. The election shall be by ballot. Any licensee of the Oregon State Bar who is eligible to serve as a delegate for a region may file a signed statement of candidacy for the region. Statements of candidacy must be filed with the bar at least 30 days before the election.
 
-(1) The election of delegates to the house of delegates shall be held annually on a date set by the board of governors. The election shall be by ballot. Any licensee of the Oregon State Bar who is eligible to serve as a delegate for a region may file a signed statement of candidacy for the region. Statements of candidacy must be filed with the bar at least 30 days before the election. (2)(a) The bar shall distribute ballots containing the names of the candidates for the office of delegate in each region to every active licensee in the region. Voting must be completed on or before the day of the election. The chief executive officer shall canvass the votes and record the results of the election. (b) The board by rule may provide for electronic elections under paragraph (a) of this subsection. Rules adopted under this paragraph may provide for electronic distribution of election materials and electronic tabulation of votes.
+(2)(a) The bar shall distribute ballots containing the names of the candidates for the office of delegate in each region to every active licensee in the region. Voting must be completed on or before the day of the election. The chief executive officer shall canvass the votes and record the results of the election.
+
+(b) The board by rule may provide for electronic elections under paragraph (a) of this subsection. Rules adopted under this paragraph may provide for electronic distribution of election materials and electronic tabulation of votes.
 
 (3) In a region in which only one position is to be filled, the candidate receiving the highest vote shall be declared elected. If a region has more than one position to be filled, the candidate with the most votes received shall be declared elected, the candidate with the next highest number of votes received shall then be declared elected, and so on until all positions are filled. The balloting shall be conducted so that only eligible active licensees can vote, and the secrecy of the ballot shall be preserved.
 
-(4) Notwithstanding subsection
-
-(1) of this section, the board may not conduct an election for a region if the number of candidates for the region is equal to or less than the number of open positions for the region. If the number of candidates for the region is equal to or less than the number of open positions for the region, the board shall declare the candidate or candidates elected on a date specified by the board. [1995 c.302 §13; 2001 c.297 §5; 2003 c.192 §2; 2011 c.303 §5; 2017 c.94 §9; 2025 c.32 §16] 
+(4) Notwithstanding subsection (1) of this section, the board may not conduct an election for a region if the number of candidates for the region is equal to or less than the number of open positions for the region. If the number of candidates for the region is equal to or less than the number of open positions for the region, the board shall declare the candidate or candidates elected on a date specified by the board. [1995 c.302 §13; 2001 c.297 §5; 2003 c.192 §2; 2011 c.303 §5; 2017 c.94 §9; 2025 c.32 §16]
 
 ## Provenance & change history
 

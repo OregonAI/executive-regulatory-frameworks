@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 41.570 — Contracts and communications made by telegraph. Chapter 41 (Evide
 
 ## Full text
 
-41.570 Contracts and communications made by telegraph. Contracts made by telegraph shall be held to be in writing; and all communications sent by telegraph, and signed by the sender, or by the authority of the sender, shall be held to be in writing. 
+41.570 Contracts and communications made by telegraph. Contracts made by telegraph shall be held to be in writing; and all communications sent by telegraph, and signed by the sender, or by the authority of the sender, shall be held to be in writing.
 
 ## Provenance & change history
 

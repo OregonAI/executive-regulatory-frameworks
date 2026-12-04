@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,11 @@ ORS 31.180 — Certain felonious conduct of plaintiff complete defense in tort a
 
 ## Full text
 
-31.180 Certain felonious conduct of plaintiff complete defense in tort actions; proof; exceptions.
+31.180 Certain felonious conduct of plaintiff complete defense in tort actions; proof; exceptions. (1) It is a complete defense in any civil action for personal injury or wrongful death that:
 
-(1) It is a complete defense in any civil action for personal injury or wrongful death that: (a) The person damaged was engaged in conduct at the time that would constitute aggravated murder, murder or a Class A or a Class B felony; and (b) The felonious conduct was a substantial factor contributing to the injury or death.
+(a) The person damaged was engaged in conduct at the time that would constitute aggravated murder, murder or a Class A or a Class B felony; and
+
+(b) The felonious conduct was a substantial factor contributing to the injury or death.
 
 (2) To establish the defense described in this section, the defendant must prove by a preponderance of the evidence the fact that the person damaged was engaged in conduct that would constitute aggravated murder, murder or a Class A or a Class B felony.
 

@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 475C.702 — Right to appeal determination of tax liability. Chapter 475C (C
 
 ## Full text
 
-475C.702 Right to appeal determination of tax liability. Except as otherwise provided in ORS 475C.005 to 475C.525 and 475C.670 to 475C.734, a person aggrieved by an act or determination of the Department of Revenue or its authorized agent under ORS 317.363 and 475C.670 to 475C.734 may appeal, within 90 days after the act or determination, to the Oregon Tax Court in the manner provided in ORS 305.404 to 305.560. These appeal rights are the exclusive remedy available to determine the person’s liability for the tax imposed under ORS 475C.670 to 475C.734. [Formerly 475B.735] 
+475C.702 Right to appeal determination of tax liability. Except as otherwise provided in ORS 475C.005 to 475C.525 and 475C.670 to 475C.734, a person aggrieved by an act or determination of the Department of Revenue or its authorized agent under ORS 317.363 and 475C.670 to 475C.734 may appeal, within 90 days after the act or determination, to the Oregon Tax Court in the manner provided in ORS 305.404 to 305.560. These appeal rights are the exclusive remedy available to determine the person’s liability for the tax imposed under ORS 475C.670 to 475C.734. [Formerly 475B.735]
 
 ## Provenance & change history
 

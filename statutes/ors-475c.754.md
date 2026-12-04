@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,17 @@ ORS 475C.754 — Required disclosure by Department of Revenue; fees. Chapter 475
 
 ## Full text
 
-475C.754 Required disclosure by Department of Revenue; fees.
+475C.754 Required disclosure by Department of Revenue; fees. (1) Notwithstanding any law relating to the exemption of information from public disclosure under ORS 475C.670 to 475C.734, or relating to the confidentiality of tax return information, upon the request of a financial institution, the Department of Revenue shall provide to the financial institution the following information:
 
-(1) Notwithstanding any law relating to the exemption of information from public disclosure under ORS 475C.670 to 475C.734, or relating to the confidentiality of tax return information, upon the request of a financial institution, the Department of Revenue shall provide to the financial institution the following information: (a) Whether the person is currently compliant with the provisions of ORS 475C.670 to 475C.734 and rules adopted under ORS 475C.670 to 475C.734; (b) Any past or pending violation by the person of a provision of ORS 475C.670 to 475C.734 or a rule adopted under ORS 475C.670 to 475C.734; and (c) Any penalty imposed upon the person for violating a provision of ORS 475C.670 to 475C.734 or a rule adopted under ORS 475C.670 to 475C.734.
+(a) Whether the person is currently compliant with the provisions of ORS 475C.670 to 475C.734 and rules adopted under ORS 475C.670 to 475C.734;
 
-(2) Upon receiving a request under subsection
+(b) Any past or pending violation by the person of a provision of ORS 475C.670 to 475C.734 or a rule adopted under ORS 475C.670 to 475C.734; and
 
-(1) of this section, the department shall provide the requesting financial institution with the requested information.
+(c) Any penalty imposed upon the person for violating a provision of ORS 475C.670 to 475C.734 or a rule adopted under ORS 475C.670 to 475C.734.
 
-(3) The department may charge a financial institution a reasonable fee to cover the administrative costs of providing information under this section. [Formerly 475B.775] 
+(2) Upon receiving a request under subsection (1) of this section, the department shall provide the requesting financial institution with the requested information.
+
+(3) The department may charge a financial institution a reasonable fee to cover the administrative costs of providing information under this section. [Formerly 475B.775]
 
 ## Provenance & change history
 

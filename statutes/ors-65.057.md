@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,19 @@ ORS 65.057 — Organization of corporation. Chapter 65 (Nonprofit Corporations),
 
 ## Full text
 
-65.057 Organization of corporation.
+65.057 Organization of corporation. (1) After incorporation:
 
-(1) After incorporation: (a) If initial directors are named in the articles of incorporation, the initial directors shall hold an organizational meeting at the call of a majority of the directors, with notice as provided in ORS 65.344, to complete the organization of the corporation by appointing officers, adopting bylaws and carrying on any other business brought before the meeting. (b) If initial directors are not named in the articles of incorporation, the incorporator or incorporators shall hold an organizational meeting at the call of a majority of the incorporators with equivalent notice to that specified in ORS 65.344: (A) To complete the organization of the corporation and to elect directors; or (B) To elect a board of directors whose election completes the organization of the corporation.
+(a) If initial directors are named in the articles of incorporation, the initial directors shall hold an organizational meeting at the call of a majority of the directors, with notice as provided in ORS 65.344, to complete the organization of the corporation by appointing officers, adopting bylaws and carrying on any other business brought before the meeting.
+
+(b) If initial directors are not named in the articles of incorporation, the incorporator or incorporators shall hold an organizational meeting at the call of a majority of the incorporators with equivalent notice to that specified in ORS 65.344:
+
+(A) To complete the organization of the corporation and to elect directors; or
+
+(B) To elect a board of directors whose election completes the organization of the corporation.
 
 (2) Action required or permitted by this chapter to be taken by incorporators or directors at an organizational meeting may be taken without a meeting if the action taken is evidenced by one or more written consents describing the action taken and signed by each incorporator or director, in accordance with the procedures of ORS 65.341.
 
-(3) An organizational meeting may be held in or out of this state. [1989 c.1010 §24; 2015 c.278 §2; 2019 c.174 §19] 
+(3) An organizational meeting may be held in or out of this state. [1989 c.1010 §24; 2015 c.278 §2; 2019 c.174 §19]
 
 ## Provenance & change history
 

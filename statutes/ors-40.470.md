@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 40.470 — Rule 805. Hearsay within hearsay. Chapter 40 (Evidence Code), 202
 
 ## Full text
 
-40.470 Rule 805. Hearsay within hearsay. Hearsay included within hearsay is not excluded under ORS 40.455 if each part of the combined statements conforms with an exception set forth in ORS 40.460 or 40.465. [1981 c.892 §66] 
+40.470 Rule 805. Hearsay within hearsay. Hearsay included within hearsay is not excluded under ORS 40.455 if each part of the combined statements conforms with an exception set forth in ORS 40.460 or 40.465. [1981 c.892 §66]
 
 ## Provenance & change history
 

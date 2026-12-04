@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -54,7 +54,11 @@ ORS 286A.255 — Functions and duties of commission. Chapter 286A (Chapter 286A)
 
 (2) A forecast for at least the next six years of the state’s borrowing capacity targets by repayment source that is based on the policies and actions established under this section and that is consistent with the most recently published revenue forecast by the Oregon Department of Administrative Services.
 
-(3) A calculation of the state’s net remaining borrowing capacity by repayment source. [Formerly 286.555; 2015 c.40 §2] Note: See note under 286A.250. LOTTERY BONDS 
+(3) A calculation of the state’s net remaining borrowing capacity by repayment source. [Formerly 286.555; 2015 c.40 §2]
+
+Note: See note under 286A.250.
+
+LOTTERY BONDS
 
 ## Provenance & change history
 

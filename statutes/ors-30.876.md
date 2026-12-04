@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,7 @@ ORS 30.876 — Treble damages and costs in actions arising out of interference w
 
 (1) Treble the amount of damages claimed to real and personal property; and
 
-(2) The costs of repeating experiments including, but not limited to, the costs of replacing records, data, equipment, specimens, labor and materials, if the conduct causes the failure of an experiment in progress or irreparable damage to completed research or experimentation. [2001 c.147 §4] 
+(2) The costs of repeating experiments including, but not limited to, the costs of replacing records, data, equipment, specimens, labor and materials, if the conduct causes the failure of an experiment in progress or irreparable damage to completed research or experimentation. [2001 c.147 §4]
 
 ## Provenance & change history
 

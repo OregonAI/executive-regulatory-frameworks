@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 19.330 — Stays generally. Chapter 19 (Appeals), 2025 Edition.
 
 ## Full text
 
-19.330 Stays generally. The filing of a notice of appeal does not automatically stay the judgment that is the subject of the appeal. A party may seek to stay a judgment in the manner provided by ORS 19.335, 19.340 or 19.350, or as provided by other law. [1997 c.71 §5] 
+19.330 Stays generally. The filing of a notice of appeal does not automatically stay the judgment that is the subject of the appeal. A party may seek to stay a judgment in the manner provided by ORS 19.335, 19.340 or 19.350, or as provided by other law. [1997 c.71 §5]
 
 ## Provenance & change history
 

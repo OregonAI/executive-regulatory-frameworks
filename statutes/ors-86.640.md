@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,11 @@ ORS 86.640 — Applicability of other laws requiring security or regulating loan
 
 ## Full text
 
-86.640 Applicability of other laws requiring security or regulating loans and investments. No law of this state requiring security upon which loans or investments may be made, or prescribing the nature, amount or form of such security, or prescribing or limiting the period for which loans or investments may be made, shall apply to loans or investments made pursuant to ORS 86.610 and 86.620. TRUST DEEDS (General Provisions) 
+86.640 Applicability of other laws requiring security or regulating loans and investments. No law of this state requiring security upon which loans or investments may be made, or prescribing the nature, amount or form of such security, or prescribing or limiting the period for which loans or investments may be made, shall apply to loans or investments made pursuant to ORS 86.610 and 86.620.
+
+TRUST DEEDS
+
+(General Provisions)
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 1987
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 60.154 — Share dividends. Chapter 60 (Private Corporations), 2025 Edition.
 
 ## Full text
 
-60.154 Share dividends.
-
-(1) Unless the articles of incorporation provide otherwise, shares may be issued pro rata and without consideration to the corporation’s shareholders or to the shareholders of one or more classes or series. An issuance of shares under this subsection is a share dividend.
+60.154 Share dividends. (1) Unless the articles of incorporation provide otherwise, shares may be issued pro rata and without consideration to the corporation’s shareholders or to the shareholders of one or more classes or series. An issuance of shares under this subsection is a share dividend.
 
 (2) Shares of one class or series may not be issued as a share dividend in respect to shares of another class or series unless the articles of incorporation so authorize, a majority of the votes entitled to be cast by the class or series to be issued approve the issue or there are no outstanding shares of the class or series to be issued.
 
 (3) If the board of directors does not fix the record date for determining shareholders entitled to a share dividend, the record date is the date the board of directors authorizes the share dividend.
 
-(4) For purposes of this section, a share dividend shall include a share split, other than a reverse share split. [1987 c.52 §40; 1989 c.1040 §12] 
+(4) For purposes of this section, a share dividend shall include a share split, other than a reverse share split. [1987 c.52 §40; 1989 c.1040 §12]
 
 ## Provenance & change history
 

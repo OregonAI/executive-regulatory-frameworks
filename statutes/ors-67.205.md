@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,17 +48,23 @@ ORS 67.205 — Partner’s transferable interest subject to charging order. Chap
 
 ## Full text
 
-67.205 Partner’s transferable interest subject to charging order.
-
-(1) On application by a judgment creditor of a partner or of a partner’s transferee, a court having jurisdiction may charge the transferable interest of the judgment debtor to satisfy the judgment. The court may appoint a receiver of the share of the distributions due or to become due to the judgment debtor in respect of the partnership and make all other orders, directions, accounts and inquiries the judgment debtor might have made or that the circumstances of the case may require.
+67.205 Partner’s transferable interest subject to charging order. (1) On application by a judgment creditor of a partner or of a partner’s transferee, a court having jurisdiction may charge the transferable interest of the judgment debtor to satisfy the judgment. The court may appoint a receiver of the share of the distributions due or to become due to the judgment debtor in respect of the partnership and make all other orders, directions, accounts and inquiries the judgment debtor might have made or that the circumstances of the case may require.
 
 (2) A charging order constitutes a lien on the judgment debtor’s transferable interest in the partnership. The court may order a foreclosure of the interest subject to the charging order at any time. The purchaser at the foreclosure sale has the rights of a transferee.
 
-(3) At any time before foreclosure, an interest charged may be redeemed: (a) By the judgment debtor; (b) With property other than partnership property, by one or more of the other partners; or (c) With partnership property, by one or more of the other partners with the consent of all the partners whose interests are not so charged.
+(3) At any time before foreclosure, an interest charged may be redeemed:
+
+(a) By the judgment debtor;
+
+(b) With property other than partnership property, by one or more of the other partners; or
+
+(c) With partnership property, by one or more of the other partners with the consent of all the partners whose interests are not so charged.
 
 (4) This chapter does not deprive a partner of a right under exemption laws with respect to the partner’s interest in the partnership.
 
-(5) This section provides the exclusive remedy by which a judgment creditor of a partner or partner’s transferee may satisfy a judgment out of the judgment debtor’s transferable interest in the partnership. [1997 c.775 §26] (Partner’s Dissociation) 
+(5) This section provides the exclusive remedy by which a judgment creditor of a partner or partner’s transferee may satisfy a judgment out of the judgment debtor’s transferable interest in the partnership. [1997 c.775 §26]
+
+(Partner’s Dissociation)
 
 ## Provenance & change history
 

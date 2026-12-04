@@ -23,7 +23,7 @@ enacted: 1955
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 92.042 — Governing body having jurisdiction to approve plans, maps or plat
 
 ## Full text
 
-92.042 Governing body having jurisdiction to approve plans, maps or plats.
+92.042 Governing body having jurisdiction to approve plans, maps or plats. (1) Land within six miles outside of the corporate limits of a city is under the jurisdiction of the city for the purpose of giving approval of plans, maps and plats of subdivisions and partitions under ORS 92.040 and 227.110. However, unless otherwise provided in an urban growth area management agreement jointly adopted by a city and county to establish procedures for regulating land use outside the city limits and within an urban growth boundary acknowledged under ORS 197.251, when the governing body of a county has adopted ordinances or regulations for subdivision and partition control as required by ORS 92.044, land in the county within the six-mile limit shall be under the jurisdiction of the county for those purposes.
 
-(1) Land within six miles outside of the corporate limits of a city is under the jurisdiction of the city for the purpose of giving approval of plans, maps and plats of subdivisions and partitions under ORS 92.040 and 227.110. However, unless otherwise provided in an urban growth area management agreement jointly adopted by a city and county to establish procedures for regulating land use outside the city limits and within an urban growth boundary acknowledged under ORS 197.251, when the governing body of a county has adopted ordinances or regulations for subdivision and partition control as required by ORS 92.044, land in the county within the six-mile limit shall be under the jurisdiction of the county for those purposes.
-
-(2) Land over six miles from the corporate limits of a city is under the jurisdiction of the county for the purpose of giving approval of plans, maps and plats for subdivisions and partitions under ORS 92.040. [1955 c.756 §4; 1973 c.261 §1; 1973 c.696 §8; 1983 c.570 §3; 1991 c.763 §7] 
+(2) Land over six miles from the corporate limits of a city is under the jurisdiction of the county for the purpose of giving approval of plans, maps and plats for subdivisions and partitions under ORS 92.040. [1955 c.756 §4; 1973 c.261 §1; 1973 c.696 §8; 1983 c.570 §3; 1991 c.763 §7]
 
 ## Provenance & change history
 

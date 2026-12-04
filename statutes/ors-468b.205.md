@@ -23,7 +23,7 @@ enacted: 2001
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -53,11 +53,9 @@ ORS 468B.205 — Definition of confined animal feeding operation; rules. Chapter
 
 ## Full text
 
-468B.205 Definition of confined animal feeding operation; rules.
+468B.205 Definition of confined animal feeding operation; rules. (1) As used in ORS 468B.200 to 468B.230, “confined animal feeding operation” has the meaning given that term in rules adopted by the State Department of Agriculture or the Department of Environmental Quality. The definition must distinguish between various categories of animal feeding operations, including but not limited to those animal feeding operations that are subject to regulation under 33 U.S.C. 1342.
 
-(1) As used in ORS 468B.200 to 468B.230, “confined animal feeding operation” has the meaning given that term in rules adopted by the State Department of Agriculture or the Department of Environmental Quality. The definition must distinguish between various categories of animal feeding operations, including but not limited to those animal feeding operations that are subject to regulation under 33 U.S.C. 1342.
-
-(2) A rule implementing ORS 468B.200 to 468B.230 may not be adopted using the procedures provided in ORS 183.337 for agency adoption of federal rules. [Formerly 468.687; 2001 c.248 §7] 
+(2) A rule implementing ORS 468B.200 to 468B.230 may not be adopted using the procedures provided in ORS 183.337 for agency adoption of federal rules. [Formerly 468.687; 2001 c.248 §7]
 
 ## Provenance & change history
 

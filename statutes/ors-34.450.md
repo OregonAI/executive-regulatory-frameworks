@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 34.450 — Payment of charges when service is on person other than sheriff o
 
 ## Full text
 
-34.450 Payment of charges when service is on person other than sheriff or other officer. Every court or judge allowing a writ of habeas corpus, directed to a person other than a sheriff or other officer, may require, in order to render the service effectual, that the charges of producing the party be paid by the applicant; and in such case the court or judge shall, in the order allowing the writ, specify the amount of such charges, which shall not exceed the fees allowed by law to sheriffs for similar services. 
+34.450 Payment of charges when service is on person other than sheriff or other officer. Every court or judge allowing a writ of habeas corpus, directed to a person other than a sheriff or other officer, may require, in order to render the service effectual, that the charges of producing the party be paid by the applicant; and in such case the court or judge shall, in the order allowing the writ, specify the amount of such charges, which shall not exceed the fees allowed by law to sheriffs for similar services.
 
 ## Provenance & change history
 

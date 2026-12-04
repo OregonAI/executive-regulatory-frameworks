@@ -23,7 +23,7 @@ enacted: 2015
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,13 @@ ORS 743B.407 — Naturopathic physicians. Chapter 743B (Chapter 743B), 2025 Edit
 
 ## Full text
 
-743B.407 Naturopathic physicians.
+743B.407 Naturopathic physicians. (1) An insurer shall provide a naturopathic physician the choice of applying to be credentialed by the insurer as a primary care provider or as a specialty care provider.
 
-(1) An insurer shall provide a naturopathic physician the choice of applying to be credentialed by the insurer as a primary care provider or as a specialty care provider.
+(2) To be credentialed by an insurer as a primary care provider, a naturopathic physician must meet the credentialing requirements as established by the insurer. [2015 c.224 §2]
 
-(2) To be credentialed by an insurer as a primary care provider, a naturopathic physician must meet the credentialing requirements as established by the insurer. [2015 c.224 §2] Note: 743B.407 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743B or any series therein. See Preface to Oregon Revised Statutes for further explanation. UTILIZATION CONTROLS 
+Note: 743B.407 was added to and made a part of the Insurance Code by legislative action but was not added to ORS chapter 743B or any series therein. See Preface to Oregon Revised Statutes for further explanation.
+
+UTILIZATION CONTROLS
 
 ## Provenance & change history
 

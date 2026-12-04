@@ -23,7 +23,7 @@ enacted: 1999
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,17 @@ ORS 308A.086 — Requalification generally. Chapter 308A (Chapter 308A), 2025 Ed
 
 ## Full text
 
-308A.086 Requalification generally.
-
-(1) Any land that has been disqualified from farm use special assessment under ORS 308A.050 to 308A.128 may requalify for special assessment under ORS 308A.050 to 308A.128 at the same time and in the same manner and under the same provisions of law as land initially qualifies for farm use special assessment under ORS 308A.050 to 308A.128.
+308A.086 Requalification generally. (1) Any land that has been disqualified from farm use special assessment under ORS 308A.050 to 308A.128 may requalify for special assessment under ORS 308A.050 to 308A.128 at the same time and in the same manner and under the same provisions of law as land initially qualifies for farm use special assessment under ORS 308A.050 to 308A.128.
 
 (2) Land that requalifies under this section must meet applicable qualification requirements as of the assessment date for the tax year for which special assessment of the requalified land under ORS 308A.050 to 308A.128 is sought.
 
-(3) This section does not apply to the requalification of land that was disqualified and that is described: (a) In the case of land in an exclusive farm use zone, under ORS 215.236 (relating to nonfarm dwellings) and ORS 308A.706 (1)(a) (relating to compatible nonuse); (b) In the case of nonexclusive farm use zone farmland, under ORS 308A.089 (relating to requalification during first year of disqualification), 308A.116
+(3) This section does not apply to the requalification of land that was disqualified and that is described:
 
-(4) (relating to subdivision), 308A.122 (relating to abatement for failure to meet income requirements) or 308A.706 (1)(a) (relating to compatible nonuse); and (c) Under ORS 308A.706 (1)(d) (relating to change in special assessment). [1999 c.314 §13] 
+(a) In the case of land in an exclusive farm use zone, under ORS 215.236 (relating to nonfarm dwellings) and ORS 308A.706 (1)(a) (relating to compatible nonuse);
+
+(b) In the case of nonexclusive farm use zone farmland, under ORS 308A.089 (relating to requalification during first year of disqualification), 308A.116 (4) (relating to subdivision), 308A.122 (relating to abatement for failure to meet income requirements) or 308A.706 (1)(a) (relating to compatible nonuse); and
+
+(c) Under ORS 308A.706 (1)(d) (relating to change in special assessment). [1999 c.314 §13]
 
 ## Provenance & change history
 

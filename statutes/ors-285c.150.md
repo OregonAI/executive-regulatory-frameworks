@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -57,9 +57,7 @@ ORS 285C.150 — Conditions required by sponsor for authorization; reports. Chap
 
 ## Full text
 
-285C.150 Conditions required by sponsor for authorization; reports.
-
-(1) The sponsor of an urban enterprise zone may require an eligible business firm seeking authorization under ORS 285C.140 to satisfy other conditions in order for the firm to be authorized.
+285C.150 Conditions required by sponsor for authorization; reports. (1) The sponsor of an urban enterprise zone may require an eligible business firm seeking authorization under ORS 285C.140 to satisfy other conditions in order for the firm to be authorized.
 
 (2) The conditions that a sponsor may impose under this section must be reasonably related to the public purpose of providing opportunities for groups of persons, as defined by the sponsor, to obtain employment, including but not limited to providing training to these groups of persons.
 
@@ -69,7 +67,7 @@ ORS 285C.150 — Conditions required by sponsor for authorization; reports. Chap
 
 (5) Conditions imposed by a sponsor under this section shall be in addition to, and not in lieu of, conditions and requirements imposed under ORS 285C.050 to 285C.250 or pursuant to an agreement entered into under ORS 285C.160 and do not affect the duties of the Department of Revenue or of the county assessor under ORS 285C.050 to 285C.250.
 
-(6) A sponsor of an urban enterprise zone that imposes conditions for authorization on eligible business firms under this section shall submit a written report every four years to the Legislative Assembly concerning the application and effects of the conditions on business firms within the enterprise zone. [2003 c.662 §32] 
+(6) A sponsor of an urban enterprise zone that imposes conditions for authorization on eligible business firms under this section shall submit a written report every four years to the Legislative Assembly concerning the application and effects of the conditions on business firms within the enterprise zone. [2003 c.662 §32]
 
 ## Provenance & change history
 

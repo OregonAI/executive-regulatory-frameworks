@@ -23,7 +23,7 @@ enacted: 2013
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -55,7 +55,7 @@ ORS 56.209 — Protections for persons making complaints. Chapter 56 (Duties of 
 
 ## Full text
 
-56.209 Protections for persons making complaints. A person who makes a complaint or who participates in a review and investigation of a complaint under ORS 56.206 may not be subject to a penalty, sanction or restriction in connection with the person’s employment or be denied any right, privilege or benefit because of the complaint or because of any review and investigation of the complaint. [2013 c.699 §5] 
+56.209 Protections for persons making complaints. A person who makes a complaint or who participates in a review and investigation of a complaint under ORS 56.206 may not be subject to a penalty, sanction or restriction in connection with the person’s employment or be denied any right, privilege or benefit because of the complaint or because of any review and investigation of the complaint. [2013 c.699 §5]
 
 ## Provenance & change history
 

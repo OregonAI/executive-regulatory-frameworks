@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 42.220 — Consideration of circumstances. Chapter 42 (Execution, Formalitie
 
 ## Full text
 
-42.220 Consideration of circumstances. In construing an instrument, the circumstances under which it was made, including the situation of the subject and of the parties, may be shown so that the judge is placed in the position of those whose language the judge is interpreting. 
+42.220 Consideration of circumstances. In construing an instrument, the circumstances under which it was made, including the situation of the subject and of the parties, may be shown so that the judge is placed in the position of those whose language the judge is interpreting.
 
 ## Provenance & change history
 

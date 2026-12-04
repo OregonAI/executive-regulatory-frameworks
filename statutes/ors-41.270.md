@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 41.270 — Proof of usage. Chapter 41 (Evidence Generally), 2025 Edition.
 
 ## Full text
 
-41.270 Proof of usage.
+41.270 Proof of usage. (1) Usage shall be proved by the testimony of at least two witnesses.
 
-(1) Usage shall be proved by the testimony of at least two witnesses.
-
-(2) Evidence may be given of usage to explain the true character of an act, contract or instrument when such true character is not otherwise plain, but usage is never admissible except as a means of interpretation. [Amended by 1981 c.892 §86] 
+(2) Evidence may be given of usage to explain the true character of an act, contract or instrument when such true character is not otherwise plain, but usage is never admissible except as a means of interpretation. [Amended by 1981 c.892 §86]
 
 ## Provenance & change history
 

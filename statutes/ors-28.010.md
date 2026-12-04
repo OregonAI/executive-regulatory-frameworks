@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 28.010 — Power of courts; form of declaration. Chapter 28 (Declaratory Jud
 
 ## Full text
 
-28.010 Power of courts; form of declaration. Courts of record within their respective jurisdictions shall have power to declare rights, status, and other legal relations, whether or not further relief is or could be claimed. No action or proceeding shall be open to objection on the ground that a declaratory judgment is prayed for. The declaration may be either affirmative or negative in form and effect, and such declarations shall have the force and effect of a judgment. [Amended by 2003 c.576 §302] 
+28.010 Power of courts; form of declaration. Courts of record within their respective jurisdictions shall have power to declare rights, status, and other legal relations, whether or not further relief is or could be claimed. No action or proceeding shall be open to objection on the ground that a declaratory judgment is prayed for. The declaration may be either affirmative or negative in form and effect, and such declarations shall have the force and effect of a judgment. [Amended by 2003 c.576 §302]
 
 ## Provenance & change history
 

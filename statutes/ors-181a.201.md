@@ -23,7 +23,7 @@ enacted: 2024
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -52,7 +52,9 @@ ORS 181A.201 — Authority of humane investigation agency to require fingerprint
 
 (1) Is employed or applying for employment by the agency; or
 
-(2) Provides services or seeks to provide services to the agency as a contractor, vendor or volunteer. [2024 c.63 §4a] Note: 181A.201 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 181A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation. 
+(2) Provides services or seeks to provide services to the agency as a contractor, vendor or volunteer. [2024 c.63 §4a]
+
+Note: 181A.201 was enacted into law by the Legislative Assembly but was not added to or made a part of ORS chapter 181A or any series therein by legislative action. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

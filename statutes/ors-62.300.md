@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,11 @@ ORS 62.300 — Compensation and benefits to directors, officers and employees. C
 
 ## Full text
 
-62.300 Compensation and benefits to directors, officers and employees.
-
-(1) Unless the bylaws provide otherwise, only the members of the cooperative may establish compensation or other benefits for a director, not available generally to officers and employees, for services as a director.
+62.300 Compensation and benefits to directors, officers and employees. (1) Unless the bylaws provide otherwise, only the members of the cooperative may establish compensation or other benefits for a director, not available generally to officers and employees, for services as a director.
 
 (2) Unless the bylaws provide otherwise, no director shall hold during the term as director any position in the cooperative on regular salary.
 
-(3) Unless the bylaws provide otherwise, the board may provide, for prior or future services of any officer or employee, reasonable compensation, pension or other benefits to such officer or employee and pension or other benefits to a member of the family of the officer or employee or beneficiaries of the officer or employee. No officer or employee who is a director may take part in any vote on the compensation of the officer or employee for services rendered or to be rendered the cooperative. [1957 c.716 §27] 
+(3) Unless the bylaws provide otherwise, the board may provide, for prior or future services of any officer or employee, reasonable compensation, pension or other benefits to such officer or employee and pension or other benefits to a member of the family of the officer or employee or beneficiaries of the officer or employee. No officer or employee who is a director may take part in any vote on the compensation of the officer or employee for services rendered or to be rendered the cooperative. [1957 c.716 §27]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 97.974 — Immunity of persons acting in accordance with ORS 97.951 to 97.98
 
 ## Full text
 
-97.974 Immunity of persons acting in accordance with ORS 97.951 to 97.982.
-
-(1) A person who acts in accordance with ORS 97.951 to 97.982 or with the applicable anatomical gift law of another state, or attempts in good faith to do so, is not liable for the act in a civil action, criminal prosecution or administrative proceeding.
+97.974 Immunity of persons acting in accordance with ORS 97.951 to 97.982. (1) A person who acts in accordance with ORS 97.951 to 97.982 or with the applicable anatomical gift law of another state, or attempts in good faith to do so, is not liable for the act in a civil action, criminal prosecution or administrative proceeding.
 
 (2) Neither the person making an anatomical gift nor the donor’s estate is liable for any injury or damage that results from the making or use of the gift.
 
-(3) In determining whether an anatomical gift has been made, amended or revoked under ORS 97.951 to 97.982, a person may rely upon representations of an individual listed in ORS 97.965 (1)(b), (c), (d), (e), (f), (g) or (h) relating to the individual’s relationship to the donor or prospective donor unless the person knows that the representation is untrue. [2007 c.681 §15] Note: See note under 97.951. 
+(3) In determining whether an anatomical gift has been made, amended or revoked under ORS 97.951 to 97.982, a person may rely upon representations of an individual listed in ORS 97.965 (1)(b), (c), (d), (e), (f), (g) or (h) relating to the individual’s relationship to the donor or prospective donor unless the person knows that the representation is untrue. [2007 c.681 §15]
+
+Note: See note under 97.951.
 
 ## Provenance & change history
 

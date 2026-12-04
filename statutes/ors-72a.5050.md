@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,7 @@ ORS 72A.5050 — Cancellation and termination and effect of cancellation, termin
 
 ## Full text
 
-72A.5050 Cancellation and termination and effect of cancellation, termination, rescission or fraud on rights and remedies.
-
-(1) On cancellation of the lease contract, all obligations that are still executory on both sides are discharged, but any right based on prior default or performance survives, and the canceling party also retains any remedy for default of the whole lease contract or any unperformed balance.
+72A.5050 Cancellation and termination and effect of cancellation, termination, rescission or fraud on rights and remedies. (1) On cancellation of the lease contract, all obligations that are still executory on both sides are discharged, but any right based on prior default or performance survives, and the canceling party also retains any remedy for default of the whole lease contract or any unperformed balance.
 
 (2) On termination of the lease contract, all obligations that are still executory on both sides are discharged but any right based on prior default or performance survives.
 
@@ -58,7 +56,7 @@ ORS 72A.5050 — Cancellation and termination and effect of cancellation, termin
 
 (4) Rights and remedies for material misrepresentation or fraud include all rights and remedies available under this chapter for default.
 
-(5) Neither rescission nor a claim for rescission of the lease contract nor rejection or return of the goods may bar or be considered inconsistent with a claim for damages or other right or remedy. [1989 c.676 §52] 
+(5) Neither rescission nor a claim for rescission of the lease contract nor rejection or return of the goods may bar or be considered inconsistent with a claim for damages or other right or remedy. [1989 c.676 §52]
 
 ## Provenance & change history
 

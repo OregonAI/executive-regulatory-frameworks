@@ -23,7 +23,7 @@ enacted: 1981
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 5.030 — Power of county judge to grant injunctions and orders in suits in 
 
 ## Full text
 
-5.030 Power of county judge to grant injunctions and orders in suits in circuit court. The judge of any county court having judicial functions shall grant preliminary injunctions or orders in any suit in the circuit court commenced in the county, upon application made in the manner prescribed by ORCP 79. The order or injunction shall be made returnable to the circuit court of such county, to be there heard and determined. [Amended by 1981 c.898 §15] 
+5.030 Power of county judge to grant injunctions and orders in suits in circuit court. The judge of any county court having judicial functions shall grant preliminary injunctions or orders in any suit in the circuit court commenced in the county, upon application made in the manner prescribed by ORCP 79. The order or injunction shall be made returnable to the circuit court of such county, to be there heard and determined. [Amended by 1981 c.898 §15]
 
 ## Provenance & change history
 

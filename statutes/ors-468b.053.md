@@ -23,7 +23,7 @@ enacted: 1997
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -62,11 +62,13 @@ ORS 468B.053 — Alternatives to obtaining water quality permit; rules. Chapter 
 
 (3) Establish performance-based criteria for exempt operations and discharges.
 
-(4) Require an operator or person discharging waste exempt under subsection
+(4) Require an operator or person discharging waste exempt under subsection (1) of this section to:
 
-(1) of this section to: (a) Comply with the criteria established under subsection
+(a) Comply with the criteria established under subsection (3) of this section; and
 
-(3) of this section; and (b) Monitor performance and certify and report the results to the Department of Environmental Quality. [1997 c.286 §2; 2007 c.297 §5] Note: 468B.053 was added to and made a part of ORS chapter 468B by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation. 
+(b) Monitor performance and certify and report the results to the Department of Environmental Quality. [1997 c.286 §2; 2007 c.297 §5]
+
+Note: 468B.053 was added to and made a part of ORS chapter 468B by legislative action but was not added to any smaller series therein. See Preface to Oregon Revised Statutes for further explanation.
 
 ## Provenance & change history
 

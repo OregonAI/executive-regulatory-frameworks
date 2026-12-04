@@ -23,7 +23,7 @@ enacted: 1975
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,15 @@ ORS 1.605 — Compensation and expenses for judges under ORS 1.600. Chapter 1 (C
 
 ## Full text
 
-1.605 Compensation and expenses for judges under ORS 1.600.
+1.605 Compensation and expenses for judges under ORS 1.600. (1) A judge of the Supreme Court serving as judge pro tempore of the Court of Appeals as provided in ORS 1.600 shall receive the regular salary and expenses of a judge of the Supreme Court, including reimbursement for hotel bills and traveling expenses necessarily incurred by the judge pro tempore in the performance of duties as judge pro tempore.
 
-(1) A judge of the Supreme Court serving as judge pro tempore of the Court of Appeals as provided in ORS 1.600 shall receive the regular salary and expenses of a judge of the Supreme Court, including reimbursement for hotel bills and traveling expenses necessarily incurred by the judge pro tempore in the performance of duties as judge pro tempore.
+(2) A judge of the Court of Appeals serving as judge pro tempore of the Supreme Court or a judge of the Oregon Tax Court or circuit court serving as judge pro tempore of the Supreme Court or Court of Appeals as provided in ORS 1.600 shall receive during the period of service as judge pro tempore, in addition to regular salary and expenses, the following compensation and expenses:
 
-(2) A judge of the Court of Appeals serving as judge pro tempore of the Supreme Court or a judge of the Oregon Tax Court or circuit court serving as judge pro tempore of the Supreme Court or Court of Appeals as provided in ORS 1.600 shall receive during the period of service as judge pro tempore, in addition to regular salary and expenses, the following compensation and expenses: (a) An amount equal to the salary for the period of a regularly elected and qualified judge of the court to which the judge is appointed diminished by the amount received by the judge for the period in payment of regular salary as a judge; and (b) If the judge is required to travel outside the county where the court of the judge is located, reimbursement for hotel bills and traveling expenses necessarily incurred by the judge in the performance of duties as judge pro tempore.
+(a) An amount equal to the salary for the period of a regularly elected and qualified judge of the court to which the judge is appointed diminished by the amount received by the judge for the period in payment of regular salary as a judge; and
 
-(3) The additional compensation and expenses payable under this section shall be paid by the state upon an itemized statement of the compensation and expenses, certified by the judge pro tempore that the services were performed and the expenses were necessarily and actually incurred. [1975 c.706 §2] 
+(b) If the judge is required to travel outside the county where the court of the judge is located, reimbursement for hotel bills and traveling expenses necessarily incurred by the judge in the performance of duties as judge pro tempore.
+
+(3) The additional compensation and expenses payable under this section shall be paid by the state upon an itemized statement of the compensation and expenses, certified by the judge pro tempore that the services were performed and the expenses were necessarily and actually incurred. [1975 c.706 §2]
 
 ## Provenance & change history
 

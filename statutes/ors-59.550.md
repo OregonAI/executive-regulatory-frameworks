@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 59.550 — Origination of registration in beneficiary form. Chapter 59 (Secu
 
 ## Full text
 
-59.550 Origination of registration in beneficiary form. A security, whether evidenced by certificate or account, is registered in beneficiary form when the registration includes a designation of a beneficiary to take the ownership at the death of the owner or the deaths of all multiple owners. [1991 c.306 §4] 
+59.550 Origination of registration in beneficiary form. A security, whether evidenced by certificate or account, is registered in beneficiary form when the registration includes a designation of a beneficiary to take the ownership at the death of the owner or the deaths of all multiple owners. [1991 c.306 §4]
 
 ## Provenance & change history
 

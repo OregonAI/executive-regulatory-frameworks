@@ -23,7 +23,7 @@ enacted: 2024
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 475C.197 — Authority to investigate, discipline permit holder, temporary p
 
 ## Full text
 
-475C.197 Authority to investigate, discipline permit holder, temporary permit holder.
+475C.197 Authority to investigate, discipline permit holder, temporary permit holder. (1) Notwithstanding the lapse, suspension or revocation of a permit or temporary permit issued under ORS 475C.273, the Oregon Liquor and Cannabis Commission may:
 
-(1) Notwithstanding the lapse, suspension or revocation of a permit or temporary permit issued under ORS 475C.273, the Oregon Liquor and Cannabis Commission may: (a) Proceed with any investigation of, or any action or disciplinary proceeding against, the person who held the permit or temporary permit; (b) Revise or render void an order suspending or revoking the permit or temporary permit; or (c) Revoke or suspend a permit for actions that occurred while the permittee held a temporary permit.
+(a) Proceed with any investigation of, or any action or disciplinary proceeding against, the person who held the permit or temporary permit;
 
-(2) In cases involving the proposed denial of a permit or temporary permit issued under ORS 475C.273, the applicant for the permit or temporary permit may not withdraw the applicant’s application. [Formerly 475B.199; 2024 c.16 §30] 
+(b) Revise or render void an order suspending or revoking the permit or temporary permit; or
+
+(c) Revoke or suspend a permit for actions that occurred while the permittee held a temporary permit.
+
+(2) In cases involving the proposed denial of a permit or temporary permit issued under ORS 475C.273, the applicant for the permit or temporary permit may not withdraw the applicant’s application. [Formerly 475B.199; 2024 c.16 §30]
 
 ## Provenance & change history
 

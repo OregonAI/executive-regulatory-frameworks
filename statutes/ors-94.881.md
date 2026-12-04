@@ -23,7 +23,7 @@ enacted: 1983
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,19 @@ ORS 94.881 — Who may serve as escrow agent. Chapter 94 (Real Property Developm
 
 ## Full text
 
-94.881 Who may serve as escrow agent.
+94.881 Who may serve as escrow agent. (1) Funds placed into escrow under ORS 94.873 shall be placed into an escrow account established solely for that purpose with one of the following acting as an escrow agent:
 
-(1) Funds placed into escrow under ORS 94.873 shall be placed into an escrow account established solely for that purpose with one of the following acting as an escrow agent: (a) An attorney who is a licensee of the Oregon State Bar; (b) An insured institution, as defined in ORS 706.008, that is authorized to accept deposits in this state; (c) A trust company, as defined in ORS 706.008, that is authorized to transact trust business in this state; or (d) An escrow agent licensed under ORS 696.505 to 696.590.
+(a) An attorney who is a licensee of the Oregon State Bar;
 
-(2) In connection with sales of timeshares made outside of this state for the use of timeshare property located within this state, the escrow agent required under ORS 94.871 and 94.873 may be located in and the purchasers’ funds, negotiable instruments, purchase money contracts and credit card authorizations may be held by the out-of-state escrow agent, if the law of the state in which the sales are made requires impoundment in that state and the out-of-state escrow agent is approved by the Real Estate Commissioner. [1983 c.530 §37; 1997 c.631 §393; 2025 c.32 §86] (Lien Payment) 
+(b) An insured institution, as defined in ORS 706.008, that is authorized to accept deposits in this state;
+
+(c) A trust company, as defined in ORS 706.008, that is authorized to transact trust business in this state; or
+
+(d) An escrow agent licensed under ORS 696.505 to 696.590.
+
+(2) In connection with sales of timeshares made outside of this state for the use of timeshare property located within this state, the escrow agent required under ORS 94.871 and 94.873 may be located in and the purchasers’ funds, negotiable instruments, purchase money contracts and credit card authorizations may be held by the out-of-state escrow agent, if the law of the state in which the sales are made requires impoundment in that state and the out-of-state escrow agent is approved by the Real Estate Commissioner. [1983 c.530 §37; 1997 c.631 §393; 2025 c.32 §86]
+
+(Lien Payment)
 
 ## Provenance & change history
 

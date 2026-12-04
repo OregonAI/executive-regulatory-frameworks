@@ -23,7 +23,7 @@ enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 659A.406 — Aiding or abetting certain discrimination prohibited. Chapter 6
 
 ## Full text
 
-659A.406 Aiding or abetting certain discrimination prohibited. Except as otherwise authorized by ORS 659A.403, it is an unlawful practice for any person to aid or abet any place of public accommodation, as defined in ORS 659A.400, or any employee or person acting on behalf of the place of public accommodation to make any distinction, discrimination or restriction on account of race, color, religion, sex, sexual orientation, gender identity, national origin, marital status or age if the individual is 18 years of age or older. [Formerly 30.685; 2003 c.521 §2; 2007 c.100 §6; 2021 c.367 §38] 
+659A.406 Aiding or abetting certain discrimination prohibited. Except as otherwise authorized by ORS 659A.403, it is an unlawful practice for any person to aid or abet any place of public accommodation, as defined in ORS 659A.400, or any employee or person acting on behalf of the place of public accommodation to make any distinction, discrimination or restriction on account of race, color, religion, sex, sexual orientation, gender identity, national origin, marital status or age if the individual is 18 years of age or older. [Formerly 30.685; 2003 c.521 §2; 2007 c.100 §6; 2021 c.367 §38]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2005
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -56,11 +56,9 @@ ORS 285C.066 — Department may adopt certain rules. Chapter 285C (Chapter 285C)
 
 285C.066 Department may adopt certain rules. The Oregon Business Development Department may adopt rules related to:
 
-(1) The consent required by resolution of the governing body of a city, county or port under ORS 285C.065
+(1) The consent required by resolution of the governing body of a city, county or port under ORS 285C.065 (1) in order for a city, county or port to designate an enterprise zone.
 
-(1) in order for a city, county or port to designate an enterprise zone.
-
-(2) The number of enterprise zones that may be designated within a city or other jurisdiction. [2005 c.704 §5; 2015 c.648 §4] 
+(2) The number of enterprise zones that may be designated within a city or other jurisdiction. [2005 c.704 §5; 2015 c.648 §4]
 
 ## Provenance & change history
 

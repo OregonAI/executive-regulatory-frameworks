@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,15 +48,13 @@ ORS 468A.465 — Certification requirements for new solid fuel burning devices; 
 
 ## Full text
 
-468A.465 Certification requirements for new solid fuel burning devices; rules.
+468A.465 Certification requirements for new solid fuel burning devices; rules. (1) A person may not advertise to sell, offer to sell or sell a new solid fuel burning device in Oregon unless, pursuant to rules adopted by the Environmental Quality Commission, the Department of Environmental Quality certifies that the device meets emission performance standards, certification labeling standards and all other requirements set forth in rules adopted by the commission. Before adopting emission performance standards under this section, the commission shall consider any emission performance standards proposed or adopted by the United States Environmental Protection Agency.
 
-(1) A person may not advertise to sell, offer to sell or sell a new solid fuel burning device in Oregon unless, pursuant to rules adopted by the Environmental Quality Commission, the Department of Environmental Quality certifies that the device meets emission performance standards, certification labeling standards and all other requirements set forth in rules adopted by the commission. Before adopting emission performance standards under this section, the commission shall consider any emission performance standards proposed or adopted by the United States Environmental Protection Agency.
+(2) In addition to devices certified under subsection (1) of this section, the department may certify new solid fuel burning devices that have been certified by the United States Environmental Protection Agency pursuant to:
 
-(2) In addition to devices certified under subsection
+(a) 40 C.F.R. part 60, subpart AAA, as in effect on the date the commission first adopts rules under subsection (1) of this section; or
 
-(1) of this section, the department may certify new solid fuel burning devices that have been certified by the United States Environmental Protection Agency pursuant to: (a) 40 C.F.R. part 60, subpart AAA, as in effect on the date the commission first adopts rules under subsection
-
-(1) of this section; or (b) Any equivalent or more stringent standard adopted by the United States Environmental Protection Agency subsequent to such date. [Formerly 468.635; 2009 c.387 §2] 
+(b) Any equivalent or more stringent standard adopted by the United States Environmental Protection Agency subsequent to such date. [Formerly 468.635; 2009 c.387 §2]
 
 ## Provenance & change history
 

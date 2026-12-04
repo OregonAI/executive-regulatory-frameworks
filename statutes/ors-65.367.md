@@ -23,7 +23,7 @@ enacted: 1989
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,13 @@ ORS 65.367 — Liability for unlawful distributions. Chapter 65 (Nonprofit Corpo
 
 ## Full text
 
-65.367 Liability for unlawful distributions.
+65.367 Liability for unlawful distributions. (1) Unless a director complies with the applicable standards of conduct described in ORS 65.357, a director who votes for or assents to a distribution made in violation of this chapter or the articles of incorporation is personally liable to the corporation for the amount of the distribution that exceeds what could have been distributed without violating this chapter.
 
-(1) Unless a director complies with the applicable standards of conduct described in ORS 65.357, a director who votes for or assents to a distribution made in violation of this chapter or the articles of incorporation is personally liable to the corporation for the amount of the distribution that exceeds what could have been distributed without violating this chapter.
+(2) A director held liable for an unlawful distribution under subsection (1) of this section is entitled to contribution:
 
-(2) A director held liable for an unlawful distribution under subsection
+(a) From every other director who voted for or assented to the distribution without complying with the applicable standards of conduct described in ORS 65.357; and
 
-(1) of this section is entitled to contribution: (a) From every other director who voted for or assented to the distribution without complying with the applicable standards of conduct described in ORS 65.357; and (b) From each person who received an unlawful distribution for the amount of the distribution whether or not the person receiving the distribution knew it was made in violation of this chapter or the articles of incorporation. [1989 c.1010 §91] 
+(b) From each person who received an unlawful distribution for the amount of the distribution whether or not the person receiving the distribution knew it was made in violation of this chapter or the articles of incorporation. [1989 c.1010 §91]
 
 ## Provenance & change history
 

@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,9 @@ ORS 37.280 — Abandonment of property. Chapter 37 (Receivership), 2025 Edition.
 
 ## Full text
 
-37.280 Abandonment of property.
+37.280 Abandonment of property. (1) A receiver, after giving notice, may abandon estate property that is burdensome to the receiver or is of inconsequential value or benefit. Property that is abandoned no longer constitutes estate property.
 
-(1) A receiver, after giving notice, may abandon estate property that is burdensome to the receiver or is of inconsequential value or benefit. Property that is abandoned no longer constitutes estate property.
-
-(2) A receiver may not abandon property in contravention of a state statute or rule that is reasonably designed to protect the public health or safety from identified hazards, including ORS chapters 465 and 466. [2017 c.358 §28] 
+(2) A receiver may not abandon property in contravention of a state statute or rule that is reasonably designed to protect the public health or safety from identified hazards, including ORS chapters 465 and 466. [2017 c.358 §28]
 
 ## Provenance & change history
 

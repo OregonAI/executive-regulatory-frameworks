@@ -23,7 +23,7 @@ enacted: 2017
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,9 +48,21 @@ ORS 419A.240 — Use of restraints during juvenile court proceedings. Chapter 41
 
 ## Full text
 
-419A.240 Use of restraints during juvenile court proceedings. During any juvenile court proceeding under this chapter and ORS chapters 419B and 419C regarding a youth, adjudicated youth or young person: (1)(a) Instruments of physical restraint, such as handcuffs, chains, irons, straitjackets, cloth restraints, leather restraints, plastic restraints and other similar items, may not be used during the juvenile court proceeding and must be removed prior to the youth, adjudicated youth or young person being brought into the courtroom unless the court finds that the use of restraints is necessary due to an immediate and serious risk of dangerous or disruptive behavior and there are no less restrictive alternatives that will alleviate the immediate and serious risk of dangerous or disruptive behavior. (b) If the means do not exist to remove instruments of physical restraint as described in paragraph (a) of this subsection prior to the youth, adjudicated youth or young person being brought into the courtroom, such restraints shall be removed prior to commencement of the proceeding. (c) Instruments of physical restraint removed under this subsection must remain removed for the duration of the proceeding.
+419A.240 Use of restraints during juvenile court proceedings. During any juvenile court proceeding under this chapter and ORS chapters 419B and 419C regarding a youth, adjudicated youth or young person:
 
-(2) In determining whether an immediate and serious risk of dangerous or disruptive behavior exists, the court may consider: (a) Whether the youth, adjudicated youth or young person has a history of dangerous or disruptive behavior that has placed the youth, adjudicated youth or young person or others in potentially harmful situations as evidenced by recent behavior; (b) Whether the youth, adjudicated youth or young person presents a substantial risk of inflicting physical harm on himself or others; and (c) Whether the youth, adjudicated youth or young person presents a substantial risk of flight from the courtroom or courtroom premises.
+(1)(a) Instruments of physical restraint, such as handcuffs, chains, irons, straitjackets, cloth restraints, leather restraints, plastic restraints and other similar items, may not be used during the juvenile court proceeding and must be removed prior to the youth, adjudicated youth or young person being brought into the courtroom unless the court finds that the use of restraints is necessary due to an immediate and serious risk of dangerous or disruptive behavior and there are no less restrictive alternatives that will alleviate the immediate and serious risk of dangerous or disruptive behavior.
+
+(b) If the means do not exist to remove instruments of physical restraint as described in paragraph (a) of this subsection prior to the youth, adjudicated youth or young person being brought into the courtroom, such restraints shall be removed prior to commencement of the proceeding.
+
+(c) Instruments of physical restraint removed under this subsection must remain removed for the duration of the proceeding.
+
+(2) In determining whether an immediate and serious risk of dangerous or disruptive behavior exists, the court may consider:
+
+(a) Whether the youth, adjudicated youth or young person has a history of dangerous or disruptive behavior that has placed the youth, adjudicated youth or young person or others in potentially harmful situations as evidenced by recent behavior;
+
+(b) Whether the youth, adjudicated youth or young person presents a substantial risk of inflicting physical harm on himself or others; and
+
+(c) Whether the youth, adjudicated youth or young person presents a substantial risk of flight from the courtroom or courtroom premises.
 
 (3) In determining whether a less restrictive alternative will alleviate the immediate and serious risk of dangerous or disruptive behavior, the court may consider the presence of court personnel, law enforcement officers, juvenile department staff or counselors, or bailiffs.
 
@@ -60,7 +72,7 @@ ORS 419A.240 — Use of restraints during juvenile court proceedings. Chapter 41
 
 (6) Any restraints used must allow the youth, adjudicated youth or young person limited movement of the hands to read and handle documents and writings necessary to the juvenile court proceeding. Under no circumstances should a youth, adjudicated youth or young person be restrained to a stationary object or another person.
 
-(7) Restraints may not be used as punishment, for convenience or as a substitute for staff supervision. [2017 c.257 §2; 2021 c.489 §48] 
+(7) Restraints may not be used as punishment, for convenience or as a substitute for staff supervision. [2017 c.257 §2; 2021 c.489 §48]
 
 ## Provenance & change history
 

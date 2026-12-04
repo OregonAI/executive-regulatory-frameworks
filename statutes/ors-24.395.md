@@ -23,7 +23,7 @@ enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 24.395 — Saving clause. Chapter 24 (Enforcement and Recognition of Foreign
 
 ## Full text
 
-24.395 Saving clause. ORS 24.350 to 24.400 do not prevent the recognition under principles of comity or otherwise of a foreign-country judgment not within the scope of ORS 24.350 to 24.400. [2009 c.48 §10] 
+24.395 Saving clause. ORS 24.350 to 24.400 do not prevent the recognition under principles of comity or otherwise of a foreign-country judgment not within the scope of ORS 24.350 to 24.400. [2009 c.48 §10]
 
 ## Provenance & change history
 

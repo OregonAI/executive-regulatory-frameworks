@@ -23,7 +23,7 @@ enacted: 1985
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 9.790 — Legislative Counsel furnishing copies of codes and session laws fo
 
 ## Full text
 
-9.790 Legislative Counsel furnishing copies of codes and session laws for exchange. The Legislative Counsel shall, upon requisition of the State Court Administrator, supply a sufficient number of copies of the codes and session laws of this state, as the same may be published, to carry out the provisions of ORS 9.780. [Amended by 1985 c.308 §4] 
+9.790 Legislative Counsel furnishing copies of codes and session laws for exchange. The Legislative Counsel shall, upon requisition of the State Court Administrator, supply a sufficient number of copies of the codes and session laws of this state, as the same may be published, to carry out the provisions of ORS 9.780. [Amended by 1985 c.308 §4]
 
 ## Provenance & change history
 

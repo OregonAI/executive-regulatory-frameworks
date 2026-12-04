@@ -23,7 +23,7 @@ enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -118,11 +118,13 @@ ORS 468A.045 — Activities prohibited without permit; limit on activities with 
 
 ## Full text
 
-468A.045 Activities prohibited without permit; limit on activities with permit.
+468A.045 Activities prohibited without permit; limit on activities with permit. (1) Without first obtaining a permit pursuant to ORS 468.065, 468A.040 or 468A.155, no person shall:
 
-(1) Without first obtaining a permit pursuant to ORS 468.065, 468A.040 or 468A.155, no person shall: (a) Discharge, emit or allow to be discharged or emitted any air contaminant for which a permit is required under ORS 468A.040 into the outdoor atmosphere from any air contamination source. (b) Construct, install, establish, develop, modify, enlarge or operate any air contamination source for which a permit is required under ORS 468A.040.
+(a) Discharge, emit or allow to be discharged or emitted any air contaminant for which a permit is required under ORS 468A.040 into the outdoor atmosphere from any air contamination source.
 
-(2) No person shall increase in volume or strength discharges or emissions from any air contamination source for which a permit is required under ORS 468A.040 in excess of the permissive discharges or emission specified under an existing permit. [Formerly 449.731 and then 468.315] 
+(b) Construct, install, establish, develop, modify, enlarge or operate any air contamination source for which a permit is required under ORS 468A.040.
+
+(2) No person shall increase in volume or strength discharges or emissions from any air contamination source for which a permit is required under ORS 468A.040 in excess of the permissive discharges or emission specified under an existing permit. [Formerly 449.731 and then 468.315]
 
 ## Provenance & change history
 

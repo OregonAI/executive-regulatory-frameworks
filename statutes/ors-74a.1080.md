@@ -23,7 +23,7 @@ enacted: 1991
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,7 @@ ORS 74A.1080 — Exclusion of consumer transactions covered by federal law; remi
 
 ## Full text
 
-74A.1080 Exclusion of consumer transactions covered by federal law; remittance transfers.
-
-(1) Except as provided in subsection
-
-(2) of this section, this chapter does not apply to a funds transfer any part of which is governed by the Electronic Fund Transfer Act of 1978 (Title XX, P.L. 95.630, 92 Stat. 3728, 15 U.S.C. 1693 et seq.).
+74A.1080 Exclusion of consumer transactions covered by federal law; remittance transfers. (1) Except as provided in subsection (2) of this section, this chapter does not apply to a funds transfer any part of which is governed by the Electronic Fund Transfer Act of 1978 (Title XX, P.L. 95.630, 92 Stat. 3728, 15 U.S.C. 1693 et seq.).
 
 (2) This chapter applies to a funds transfer that is a remittance transfer, as defined in 15 U.S.C. 1693o-1, unless the remittance transfer is an electronic fund transfer, as defined in 15 U.S.C. 1693a.
 

@@ -23,7 +23,7 @@ enacted: 2023
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,11 +48,15 @@ ORS 329A.732 — Technical assistance. Chapter 329A (Chapter 329A), 2025 Edition
 
 ## Full text
 
-329A.732 Technical assistance.
+329A.732 Technical assistance. (1) The Department of Early Learning and Care may provide technical assistance to support eligible applicants approved for financial assistance under ORS 329A.727 with implementing child care infrastructure expansion activities.
 
-(1) The Department of Early Learning and Care may provide technical assistance to support eligible applicants approved for financial assistance under ORS 329A.727 with implementing child care infrastructure expansion activities.
+(2) The department shall consult and collaborate with entities that have experience with and are engaged in providing technical assistance to child care providers regarding accessing resources to promote:
 
-(2) The department shall consult and collaborate with entities that have experience with and are engaged in providing technical assistance to child care providers regarding accessing resources to promote: (a) Child care facility and capacity expansion; and (b) Business strategy and operations support and training. [2023 c.523 §6] Note: See note under 329A.720. 
+(a) Child care facility and capacity expansion; and
+
+(b) Business strategy and operations support and training. [2023 c.523 §6]
+
+Note: See note under 329A.720.
 
 ## Provenance & change history
 

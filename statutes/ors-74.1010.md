@@ -23,7 +23,7 @@ enacted: 1961
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,7 +48,7 @@ ORS 74.1010 — Short title. Chapter 74 (Bank Deposits and Collections), 2025 Ed
 
 ## Full text
 
-74.1010 Short title. This chapter may be cited as Uniform Commercial Code–Bank Deposits and Collections. [1961 c.726 §74.1010] 
+74.1010 Short title. This chapter may be cited as Uniform Commercial Code–Bank Deposits and Collections. [1961 c.726 §74.1010]
 
 ## Provenance & change history
 

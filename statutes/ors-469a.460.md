@@ -23,7 +23,7 @@ enacted: 2021
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -55,7 +55,7 @@ ORS 469A.460 — No modification to renewable portfolio standards. Chapter 469A 
 
 ## Full text
 
-469A.460 No modification to renewable portfolio standards. The requirements of ORS 469A.400 to 469A.475 do not replace or modify the requirements of ORS 469A.005 to 469A.210. [2021 c.508 §13] 
+469A.460 No modification to renewable portfolio standards. The requirements of ORS 469A.400 to 469A.475 do not replace or modify the requirements of ORS 469A.005 to 469A.210. [2021 c.508 §13]
 
 ## Provenance & change history
 

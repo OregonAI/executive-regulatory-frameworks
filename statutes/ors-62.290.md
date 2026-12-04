@@ -23,7 +23,7 @@ enacted: 1957
 status: current
 supersedes: null
 content_mode: verbatim
-conversion_notes: "sliced the section's text out of the shared chapter snapshot; line breaks inserted at subsection markers (whitespace-only)"
+conversion_notes: "sliced the section's text out of the shared chapter snapshot; the paragraph breaks are the publisher's own, one blank line between paragraphs (whitespace-only)"
 last_verified: ""
 verified_by: ""
 maintainer: "@morficflux"
@@ -48,13 +48,17 @@ ORS 62.290 — Executive committee. Chapter 62 (Cooperatives), 2025 Edition.
 
 ## Full text
 
-62.290 Executive committee.
+62.290 Executive committee. (1) If the bylaws so provide, the board may elect an executive committee to consist of three or more directors, which committee to the extent provided in the bylaws of the cooperative shall have and may exercise all the authority of the board in the management of the cooperative, except in respect to:
 
-(1) If the bylaws so provide, the board may elect an executive committee to consist of three or more directors, which committee to the extent provided in the bylaws of the cooperative shall have and may exercise all the authority of the board in the management of the cooperative, except in respect to: (a) Apportionment or distribution of net proceeds, savings or losses. (b) Selection of officers. (c) Filling of vacancies in the board or the executive committee.
+(a) Apportionment or distribution of net proceeds, savings or losses.
+
+(b) Selection of officers.
+
+(c) Filling of vacancies in the board or the executive committee.
 
 (2) The board may elect other directors as alternates for members of the executive committee.
 
-(3) Designation of an executive committee and the delegation thereto of authority shall not operate to relieve the board or any member thereof of any responsibility imposed upon the board or member by law. [1957 c.716 §25] 
+(3) Designation of an executive committee and the delegation thereto of authority shall not operate to relieve the board or any member thereof of any responsibility imposed upon the board or member by law. [1957 c.716 §25]
 
 ## Provenance & change history
 
