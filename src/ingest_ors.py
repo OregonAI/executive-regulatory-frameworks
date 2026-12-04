@@ -278,7 +278,7 @@ def ingest_chapter(ch, cat_chapter, from_snapshots=False, report=None):
     retrieved = None
     if from_snapshots:
         group = yaml.safe_load(GROUP.read_text())
-        retrieved = next(g["last_checked"] for g in group["sources"] if g["id"] == snap_id)
+        retrieved = next((g["last_checked"] for g in group["sources"] if g["id"] == snap_id), None)
 
     def refuse(s, note):
         """The one shape a section takes when it is withheld rather than published:
@@ -364,6 +364,9 @@ def ingest_chapter(ch, cat_chapter, from_snapshots=False, report=None):
                       f"anchor: {found!r}.")
             skipped += 1
             continue
+        if from_snapshots and not retrieved:
+            raise RuntimeError(f"{snap_id}: no retrieval date recorded in _meta/sources/ors.yml; "
+                               f"a new document would have to invent one")
         out.write_text(doc_body(sec, title, ch, ch_title, snap_id, sha, url,
                                 snapshot_slice_paragraphs(doc_id, snap_id, raw_txt), retrieved))
         s["status"] = "ingested"
@@ -425,10 +428,11 @@ def main():
               "or a title that disagrees with the printed catchline).", ""]
     (OUT / "_index.md").write_text("\n".join(lines))
     if from_snapshots:
-        print(f"re-derived from the committed snapshots: rewritten {len(report['rewritten'])}, "
-              f"already current {len(report['unchanged'])} (of which text extended "
-              f"{len(report['extended'])}, trimmed {len(report['trimmed'])}), held for a "
-              f"note found nowhere else {len(report['held'])}, problems {len(report['problems'])}")
+        print(f"re-derived from the committed snapshots: rewritten {len(report['rewritten'])} "
+              f"(text trimmed {len(report['trimmed'])}, extended {len(report['extended'])}, "
+              f"only the paragraphing changed in the rest), already current "
+              f"{len(report['unchanged'])}, held for a note found nowhere else "
+              f"{len(report['held'])}, problems {len(report['problems'])}")
         for doc_id, why in report["held"]:
             print(f"HELD {doc_id}: trimming would delete a note found in no other document: {why!r}")
         for doc_id, why in report["problems"]:

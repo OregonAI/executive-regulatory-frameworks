@@ -19,7 +19,8 @@ three questions of each one's own text, with patterns of its own:
      ('36.245 Something ...', not preceded by a citation word)?
   2. does it contain the bracket stub of a repealed or renumbered section
      ('171.020 [Repealed by ...]', also a list or a range of numbers)?
-  3. does it END in the chapter page's closing rule (fifteen underscores)?
+  3. does it END in the chapter page's closing rule (fifteen underscores) or in page furniture
+     ('CHAPTER 6 [Reserved for expansion]')?
 
 A rule of seventy-eight underscores, blanks inside a printed form, Legislative Counsel
 notes, parenthesised subheadings and second prints of a section are NOT findings: whether
@@ -37,8 +38,22 @@ from repo_lib import REPO_ROOT, Checks  # noqa: E402
 
 FT_RE = re.compile(r"## Full text\n\n(.*?)\n\n## Provenance", re.S)
 NUM = r"\d{1,3}[A-Z]?\.\d{3,4}"
-HEADING_RE = re.compile(rf"(?<![\w.])({NUM}) [A-Z“\"]")
-STUB_RE = re.compile(rf"(?<![\w.])({NUM})(?:(?:,| to| and|, and) {NUM})* \[")
+# A heading opens with a capital, a quotation mark, a section sign or a digit, never a lowercase
+# letter ('127.895 §5.01. Severability', '403.115 9-1-1 as primary emergency number', #446).
+HEADING_RE = re.compile(rf"(?<![\w.])({NUM}) [^\sa-z]")
+# A paragraph of a regenerated document that opens with a number: the page prints every section
+# and stub as a paragraph of its own, so a foreign section's heading starts one.
+PARA_HEADING_RE = re.compile(rf"(?:\A|\n\n)({NUM}) [^\sa-z]")
+# A stub: a number (or a list or range of them), an optional '(Original)'/'(Reassigned)', then a
+# bracket ('407.090 (Original) [Amended ...]', #446). With a period after the number
+# ('540.550. [Renumbered ...]') it is a stub only where it opens a paragraph: inside a
+# paragraph the same shape ends a sentence that cites a section before the history bracket
+# ('... 42 C.F.R. 483.156. [1993 c.759 §16]').
+STUB_RE = re.compile(
+    rf"(?<![\w.])({NUM})(?:(?:,| to| and|, and) {NUM})*(?: \((?:Original|Reassigned)\))? \[")
+PARA_STUB_RE = re.compile(
+    rf"(?:\A|\n\n)({NUM})(?:(?:,| to| and|, and) {NUM})*\.?(?: \((?:Original|Reassigned)\))? \[")
+FURNITURE_END_RE = re.compile(r"\[Reserved for expansion\]\s*$")
 CITE_BEFORE_RE = re.compile(r"(?:\bORS|\band|\bto|\bor|\bsections?|,|\d)\s*$", re.I)
 # Documents whose overrun carries a Legislative Counsel 'Note:' that exists in no other
 # document: trimming them would delete verbatim session-law text, so they are left as they
@@ -47,9 +62,18 @@ HELD_FILE = "ors-section-bounds-held.txt"
 END_RULE_RE = re.compile(r"(?<!_)_{14,15}\s*$")
 
 
-def findings(doc_id: str, full_text: str, section_ids) -> list[str]:
+def _title_start(title: str) -> str:
+    """The first two words of a section's title, folded, as its heading prints them."""
+    return " ".join(re.sub(r"[“”]", '"', title).split()[:2])
+
+
+def findings(doc_id: str, full_text: str, section_ids, titles=None) -> list[str]:
     """What is wrong with one document's text. `section_ids` is the set of section numbers
-    (upper case, as in 'ors-36.110' -> '36.110') that have a document of their own."""
+    (upper case, as in 'ors-36.110' -> '36.110') that have a document of their own. `titles`
+    ({section: title}, optional) confirms an INLINE heading: a number inside a paragraph counts
+    only when that section's own title follows it, because a printed table row ('497.102
+    RESIDENT SENIOR HUNTING LICENSE $25.00') is not a heading. A heading that opens a paragraph
+    needs no confirmation."""
     own = doc_id.replace("ors-", "").upper()
     flat = re.sub(r"\s+", " ", full_text.replace("\xa0", " ")).strip()
     out = []
@@ -57,22 +81,40 @@ def findings(doc_id: str, full_text: str, section_ids) -> list[str]:
     def cited(m):
         return bool(CITE_BEFORE_RE.search(flat[max(0, m.start() - 12):m.start()]))
 
-    heads = sorted({m.group(1) for m in HEADING_RE.finditer(flat)
-                    if m.group(1) != own and m.group(1) in section_ids and not cited(m)})
+    def confirmed(m):
+        if titles is None or m.group(1) not in titles:
+            return True
+        after = re.sub(r"^§\s*\d+\.\d+\.\s", "", flat[m.end() - 1:].lstrip())
+        return after.startswith(_title_start(titles[m.group(1)]))
+
+    heads = {m.group(1) for m in HEADING_RE.finditer(flat)
+             if m.group(1) != own and m.group(1) in section_ids and not cited(m) and confirmed(m)}
+    heads |= {m.group(1) for m in PARA_HEADING_RE.finditer(full_text.replace("\xa0", " "))
+              if m.group(1) != own and m.group(1) in section_ids}
+    heads = sorted(heads)
     if heads:
         out.append("contains the heading of " + ", ".join(heads[:3]))
-    stubs = sorted({m.group(1) for m in STUB_RE.finditer(flat)
-                    if m.group(1) != own and not cited(m)})
+    stubs = {m.group(1) for m in STUB_RE.finditer(flat) if m.group(1) != own and not cited(m)}
+    stubs |= {m.group(1) for m in PARA_STUB_RE.finditer(full_text.replace("\xa0", " "))
+              if m.group(1) != own}
+    stubs = sorted(stubs)
     if stubs:
         out.append("contains the repealed/renumbered stub of " + ", ".join(stubs[:3]))
     if END_RULE_RE.search(flat):
         out.append("ends in the chapter page's closing rule")
+    if FURNITURE_END_RE.search(flat):
+        out.append("ends in page furniture ('[Reserved for expansion]')")
     return out
 
 
 def check(root: Path = REPO_ROOT) -> int:
     paths = sorted((root / "statutes").glob("ors-*.md"))
     ids = {p.stem[4:].upper() for p in paths}
+    titles = {}
+    for p in paths:
+        tm = re.search(r'^title: "(.*)"$', p.read_text(encoding="utf-8"), re.M)
+        if tm:
+            titles[p.stem[4:].upper()] = tm.group(1)
     bad, unreadable, held_seen = [], [], set()
     hf = root / "_meta" / HELD_FILE
     held = {ln.strip() for ln in hf.read_text(encoding="utf-8").splitlines()
@@ -82,7 +124,7 @@ def check(root: Path = REPO_ROOT) -> int:
         if not m:
             unreadable.append(p.name)
             continue
-        f = findings(p.stem, m.group(1), ids)
+        f = findings(p.stem, m.group(1), ids, titles)
         if f and p.stem in held:
             held_seen.add(p.stem)
         elif f:
@@ -100,8 +142,8 @@ def check(root: Path = REPO_ROOT) -> int:
               "python3 src/ingest_ors.py --from-snapshots")
         return 1
     print(f"OK: none of {len(paths)} ORS section documents contains another section's heading "
-          f"or stub, or ends in the closing rule ({len(held_seen)} held: their overrun carries a "
-          "note found nowhere else).")
+          f"or stub, or ends in the closing rule or page furniture ({len(held_seen)} held: "
+          "their overrun carries a note found nowhere else).")
     return 0
 
 
@@ -129,6 +171,33 @@ def _selftest() -> int:
            "ors-9.100", "9.100 Real. [1990 c.1] " + "_" * 15, ids)))
     ck("a rule inside a form is not a finding",
        not findings("ors-9.100", "9.100 Real. Name: " + "_" * 15 + " Relationship: x [1]", ids))
+    ck("a heading whose catchline opens with a section sign is found (#446)",
+       any("heading of 9.200" in f for f in findings(
+           "ors-9.100", "9.100 Real. [1990 c.1] 9.200 §1.01. Other. More.", ids)))
+    ck("a heading whose catchline opens with a digit is found (#446)",
+       any("heading of 9.200" in f for f in findings(
+           "ors-9.100", "9.100 Real. [1990 c.1] 9.200 9-1-1 as primary. More.", ids)))
+    ck("a stub with an '(Original)' qualifier is found (#446)",
+       any("stub of 9.150" in f for f in findings(
+           "ors-9.100", "9.100 Real. [1990 c.1] 9.150 (Original) [Amended by 1975 c.2]", ids)))
+    ck("a stub with a period after the number is found where it opens a paragraph (#446)",
+       any("stub of 9.150" in f for f in findings(
+           "ors-9.100", "9.100 Real. [1990 c.1]\n\n9.150. [Renumbered 9.160 in 2017]", ids)))
+    ck("...but not inside a paragraph, where '483.156. [1993 c.759 §16]' ends a sentence",
+       not findings("ors-9.100", "9.100 Real. See 42 C.F.R. 9.150. [1990 c.1]", ids))
+    ck("a heading that opens a paragraph is found without any title to confirm it",
+       any("heading of 9.200" in f for f in findings(
+           "ors-9.100", "9.100 Real. [1990 c.1]\n\n9.200 Other. More.", ids, {"9.200": "Different words"})))
+    ck("a table row inside a paragraph is not a heading when the other section's title does not follow",
+       not findings("ors-9.100", "9.100 Real. Fees: 9.200 RESIDENT SENIOR $5 - 9.200 ELK TAG $9 [1990 c.1]",
+                    ids, {"9.200": "Hunting tags; restrictions"}))
+    ck("...but is one when the other section's own title does follow its number",
+       any("heading of 9.200" in f for f in findings(
+           "ors-9.100", "9.100 Real. [1990 c.1] 9.200 Hunting tags; restrictions. More.", ids,
+           {"9.200": "Hunting tags; restrictions"})))
+    ck("a text that ends in '[Reserved for expansion]' furniture is found",
+       any("furniture" in f for f in findings(
+           "ors-9.100", "9.100 Real. [1990 c.1] CHAPTER 10 [Reserved for expansion]", ids)))
     ck("a seventy-eight underscore rule is a design choice, not a finding",
        not findings("ors-9.100", "9.100 Real. [1] " + "_" * 78, ids))
     # The gate over a throwaway tree: it fails on a planted violation and on an unreadable
