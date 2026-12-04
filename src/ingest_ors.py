@@ -1167,6 +1167,29 @@ def _proof_each_boundary_rule_is_needed_by_a_case_only_it_covers(ck):
        and has_body("127.800 §1.01. Definitions. As used, x.", "127.800"))
 
 
+def _proof_a_numbered_subsection_the_page_prints_as_its_own_paragraph_is_not_joined(ck):
+    """Review F9: of 2,085 places where a paragraph of the model joins several of the page's own
+    <p> elements, 28 swallow a paragraph that opens with '(x)'. 23 are a section heading and its
+    '(1)' (the page prints '(1)' inside the heading's paragraph for most sections, so the model
+    does too), the rest are form and table cells and a sentence the page wrapped. One is a real
+    lost break: the page prints Section 2's '(2) The term of an emeritus board member ...' (ORS
+    677.235's Note) as a paragraph of its own, with no lead. A chunk that opens with '(2)' or a
+    higher number after a blank line is a new paragraph; measured over all 616 chapters, five
+    chunks match that (677 once, 818 four times, each a <p> of the page) and nothing else."""
+    from repo_lib import ors_paragraphs
+    paras = [q for q, _ in ors_paragraphs(
+        (SNAPSHOT_DIR / "ors-chapter-677.txt").read_text(encoding="utf-8", errors="replace"))]
+    ck("677: '(2) The term of an emeritus board member' opens its own paragraph, after '(1)'",
+       any(q.startswith("(2) The term of an emeritus board member expires") for q in paras)
+       and not any("Act. (2) The term of an emeritus" in q for q in paras))
+    lead = " \xa0\xa0\xa0\xa0\xa0 "
+    got = [q for q, _ in ors_paragraphs(f"\n\n{lead}Sec. 2. (1)\nExcept as provided.\n\n(2) The term ends.\n\n{lead}Sec. 3. X.")]
+    ck("synthetic: a '(2)' after a blank line is a new paragraph", got == ["Sec. 2. (1) Except as provided.", "(2) The term ends.", "Sec. 3. X."])
+    got = [q for q, _ in ors_paragraphs(f"\n\n{lead}9.100 Real. Body of the\n\n(1) subsection continues.")]
+    ck("...but a '(1)' after a blank line is still the rest of the paragraph (printed inside the heading's <p>)",
+       got == ["9.100 Real. Body of the (1) subsection continues."])
+
+
 def _proof_the_acts_own_section_label_is_not_part_of_the_catchline(ck):
     """The Death with Dignity Act (ORS 127.800 to 127.897) prints each catchline after the Act's
     own section label ('127.800 §1.01. Definitions.', '127.805 §2.01. Who may initiate ...'),
@@ -1348,6 +1371,7 @@ def _selftest() -> int:
     _proof_a_stub_and_a_closing_rule_end_a_section(ck)
     _proof_the_page_structure_ends_a_section(ck)
     _proof_a_bills_deletion_bracket_is_not_a_stub(ck)
+    _proof_a_numbered_subsection_the_page_prints_as_its_own_paragraph_is_not_joined(ck)
     _proof_the_page_layouts_wraps_are_joined_and_complete_paragraphs_are_not(ck)
     _proof_each_boundary_rule_is_needed_by_a_case_only_it_covers(ck)
     _proof_the_check_mode_reports_what_it_would_change_and_writes_nothing(ck)

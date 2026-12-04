@@ -847,6 +847,10 @@ def operative_print(prints: list, section: str) -> str:
 _ORS_NUM = r"\d{1,3}[A-Z]?\.\d{3,4}"
 _ORS_PARA_SPLIT_RE = re.compile(r"\n[ \xa0\t\r]*\n")
 _ORS_LEAD_RE = re.compile(r"^[ \t\r\n]*\xa0{5}")
+# A chunk that opens with '(2)' or a higher number after a plain blank line is a paragraph of the
+# page's own (ORS 677.235's Note prints '(2) The term of an emeritus board member ...' so, with
+# no lead); '(1)' is printed inside the heading's paragraph, so it is not matched (review F9).
+_ORS_SUBSECTION_PARA_RE = re.compile(r"\((?:[2-9]|\d\d)\) ")
 # A REPEALED OR RENUMBERED SECTION is printed as a paragraph of a number and a bracket, with
 # no catchline ('171.020 [Repealed by 1955 c.211 §7]'), sometimes for a list or a range of
 # numbers ('74.560, 74.570 [Repealed ...]', '171.020 to 171.030 [Repealed ...]'), sometimes
@@ -941,7 +945,8 @@ def ors_paragraphs(raw_text: str) -> list:
             spacer = spacer or "\xa0" in chunk
             continue
         lead = bool(_ORS_LEAD_RE.match(chunk))
-        if out and not lead and not spacer and not out[-1][0].endswith("]"):
+        if (out and not lead and not spacer and not out[-1][0].endswith("]")
+                and not _ORS_SUBSECTION_PARA_RE.match(q)):
             out[-1] = (out[-1][0] + " " + q, out[-1][1])
         else:
             out.append((q, lead))
