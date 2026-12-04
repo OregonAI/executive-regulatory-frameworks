@@ -18,6 +18,8 @@ snapshot_id: ors-chapter-659a
 effective_date: null
 last_reviewed: null
 source_version: "2025 Edition"
+last_amended: 2009
+enacted: 2009
 status: current
 supersedes: null
 content_mode: verbatim
@@ -27,7 +29,8 @@ verified_by: ""
 maintainer: "@morficflux"
 relationships:
   implements: []
-  implemented_by: []
+  implemented_by:
+    - das-40-010-02
   references_external: []
   related: []
   supersedes: []

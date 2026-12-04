@@ -106,7 +106,7 @@ The document prints a different date than its listing of record (known site typo
 - `agencies/department-of-administrative-services/accounting-manual/oam-15-60-25.md` — document's printed date differs from the listing of record (see Curator notes)
 - `agencies/department-of-administrative-services/accounting-manual/oam-45-20-00.md` — document's printed date differs from the listing of record (see Curator notes)
 
-## Unlinked rules/policies/procedures/standards — no graph edges (350)
+## Unlinked rules/policies/procedures/standards — no graph edges (349)
 
 `src/link_graph.py` found no authority citation (or, for procedures, no `_PR` naming match) connecting this document to anything else in the corpus. Itemized entries usually mean the source's authority text doesn't match the extractor's citation patterns — check the source and either fix the citation text or add a hand-authored relationship. Per-chapter aggregate entries are rules whose own cited authority is chapter-level or not in the corpus — correct non-links, nothing to fix.
 
@@ -279,12 +279,12 @@ The document prints a different date than its listing of record (known site typo
 - `rules/115/ (91 rules)` — correct non-links — 91 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/122/ (9 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 8 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/123/ (206 rules)` — correct non-links — 2 cite only chapter-level authority (no section to link to); 204 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/125/ (68 rules)` — correct non-links — 39 cite only chapter-level authority (no section to link to); 29 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/125/ (65 rules)` — correct non-links — 39 cite only chapter-level authority (no section to link to); 26 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/125/075/oar-125-075-0000.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `rules/128/ (15 rules)` — correct non-links — 9 cite only chapter-level authority (no section to link to); 6 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/137/ (126 rules)` — correct non-links — 10 cite only chapter-level authority (no section to link to); 116 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/141/ (267 rules)` — correct non-links — 107 cite only chapter-level authority (no section to link to); 160 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/150/ (45 rules)` — correct non-links — 45 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/137/ (125 rules)` — correct non-links — 10 cite only chapter-level authority (no section to link to); 115 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/141/ (243 rules)` — correct non-links — 107 cite only chapter-level authority (no section to link to); 136 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/150/ (44 rules)` — correct non-links — 44 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/160/ (64 rules)` — correct non-links — 64 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/161/ (34 rules)` — correct non-links — 34 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/162/ (4 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 3 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
@@ -316,13 +316,13 @@ The document prints a different date than its listing of record (known site typo
 - `rules/330/067/oar-330-067-0067.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `rules/331/ (14 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 13 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/332/ (1 rules)` — correct non-links — 1 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/333/ (261 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 260 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/333/ (260 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 259 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/333/015/oar-333-015-0090.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `rules/334/ (3 rules)` — correct non-links — 3 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/335/ (1 rules)` — correct non-links — 1 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/337/ (8 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 7 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/339/ (11 rules)` — correct non-links — 11 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/340/ (306 rules)` — correct non-links — 37 cite only chapter-level authority (no section to link to); 269 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/340/ (305 rules)` — correct non-links — 37 cite only chapter-level authority (no section to link to); 268 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/345/ (29 rules)` — correct non-links — 29 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/350/ (146 rules)` — correct non-links — 146 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/350/011/oar-350-011-0005.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
@@ -349,7 +349,7 @@ The document prints a different date than its listing of record (known site typo
 - `rules/459/ (41 rules)` — correct non-links — 3 cite only chapter-level authority (no section to link to); 38 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/461/ (37 rules)` — correct non-links — 37 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/462/ (4 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 3 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/471/ (22 rules)` — correct non-links — 2 cite only chapter-level authority (no section to link to); 20 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/471/ (9 rules)` — correct non-links — 2 cite only chapter-level authority (no section to link to); 7 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/543/ (5 rules)` — correct non-links — 4 cite only chapter-level authority (no section to link to); 1 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/573/ (10 rules)` — correct non-links — 10 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/575/ (119 rules)` — correct non-links — 78 cite only chapter-level authority (no section to link to); 41 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
@@ -357,7 +357,7 @@ The document prints a different date than its listing of record (known site typo
 - `rules/581/023/oar-581-023-0006.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `rules/582/ (1 rules)` — correct non-links — 1 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/583/ (5 rules)` — correct non-links — 5 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/584/ (81 rules)` — correct non-links — 76 cite only chapter-level authority (no section to link to); 5 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/584/ (78 rules)` — correct non-links — 73 cite only chapter-level authority (no section to link to); 5 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/585/ (2 rules)` — correct non-links — 2 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/586/ (27 rules)` — correct non-links — 20 cite only chapter-level authority (no section to link to); 7 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/589/ (2 rules)` — correct non-links — 2 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
@@ -374,7 +374,6 @@ The document prints a different date than its listing of record (known site typo
 - `rules/624/ (15 rules)` — correct non-links — 4 cite only chapter-level authority (no section to link to); 11 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/628/ (2 rules)` — correct non-links — 2 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/629/ (102 rules)` — correct non-links — 3 cite only chapter-level authority (no section to link to); 99 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/632/ (3 rules)` — correct non-links — 3 cite only chapter-level authority (no section to link to); per-rule detail in each file's legal_authority
 - `rules/635/ (270 rules)` — correct non-links — 233 cite only chapter-level authority (no section to link to); 37 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/635/004/oar-635-004-0420.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
 - `rules/635/007/oar-635-007-0960.md` — rule has zero relationship edges — link_graph.py found no authority citation (or naming pair) to resolve; add/verify one manually
@@ -426,7 +425,7 @@ The document prints a different date than its listing of record (known site typo
 - `rules/809/ (7 rules)` — correct non-links — 6 cite only chapter-level authority (no section to link to); 1 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/811/ (10 rules)` — correct non-links — 6 cite only chapter-level authority (no section to link to); 4 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/812/ (56 rules)` — correct non-links — 56 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/813/ (104 rules)` — correct non-links — 104 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/813/ (100 rules)` — correct non-links — 100 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/817/ (6 rules)` — correct non-links — 3 cite only chapter-level authority (no section to link to); 3 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/818/ (14 rules)` — correct non-links — 11 cite only chapter-level authority (no section to link to); 3 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/820/ (1 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); per-rule detail in each file's legal_authority
@@ -439,7 +438,7 @@ The document prints a different date than its listing of record (known site typo
 - `rules/837/ (32 rules)` — correct non-links — 2 cite only chapter-level authority (no section to link to); 30 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/839/ (132 rules)` — correct non-links — 18 cite only chapter-level authority (no section to link to); 114 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/845/ (28 rules)` — correct non-links — 28 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/847/ (25 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 24 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/847/ (24 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 23 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/848/ (4 rules)` — correct non-links — 4 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/850/ (16 rules)` — correct non-links — 11 cite only chapter-level authority (no section to link to); 5 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/851/ (73 rules)` — correct non-links — 73 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
@@ -454,7 +453,7 @@ The document prints a different date than its listing of record (known site typo
 - `rules/875/ (7 rules)` — correct non-links — 7 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/877/ (3 rules)` — correct non-links — 1 cite only chapter-level authority (no section to link to); 2 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/918/ (35 rules)` — correct non-links — 35 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
-- `rules/943/ (27 rules)` — correct non-links — 27 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
+- `rules/943/ (26 rules)` — correct non-links — 26 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/944/ (3 rules)` — correct non-links — 3 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/945/ (10 rules)` — correct non-links — 10 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
 - `rules/950/ (8 rules)` — correct non-links — 8 cite authority not in the corpus (repealed or un-ingested chapter); per-rule detail in each file's legal_authority
@@ -473,230 +472,14 @@ Order numbers are assigned sequentially within a year, so a higher number carryi
 - `eo-23-22` — signed 2023-09-01, but the preceding order `eo-23-21` is dated 2023-09-05 — order numbers are sequential, so one of the two dates is misread; check both signature blocks against the source PDFs
 - `eo-24-18` — signed 2024-07-20, but the preceding order `eo-24-17` is dated 2024-07-21 — order numbers are sequential, so one of the two dates is misread; check both signature blocks against the source PDFs
 
-## Catalog: sections with no sliceable body (220)
+## Catalog: sections with no sliceable body (4)
 
 ORS catalog entries whose section text couldn't be found in the chapter HTML (likely renumbered/repealed or TOC noise). Verify against the printed ORS if any of these numbers matter; otherwise they stay intentionally not ingested.
 
-- `ORS 100.010` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 109.990` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 110.500` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 110.611` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 114.444` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 114.450` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 114.560` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 125.730` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 127.800` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 127.805` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 127.810` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 127.815` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 127.820` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 127.825` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 127.830` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 127.835` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 127.840` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 127.845` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 127.850` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 127.855` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 127.865` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 127.870` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 127.875` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 127.880` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 127.885` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 127.890` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 127.895` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 127.897` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 130.001` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 131.909` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 133.410` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 144.620` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 15.305` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 15.335` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 162.425` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 169.800` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 18.736` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 18.745` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 18.770` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 180.010` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 180.150` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 181A.970` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 181A.990` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 183.500` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 184.370` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 184.884` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 184.925` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 187.206` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 187.239` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 187.267` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 187.287` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 187.290` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 187.308` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 187.320` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 187.323` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 19.005` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 196.555` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 196.692` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 196.919` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 197.022` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 199.710` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 205.150` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 206.991` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 223.001` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 236.990` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 237.007` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 237.201` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 240.005` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 241.990` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 242.310` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 242.640` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 25.427` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 261.005` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 271.540` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 276.001` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 279A.005` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 279A.075` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 279B.085` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 279C.010` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 285A.108` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 285C.495` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 297.990` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 30.250` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 305.485` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 305.850` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 307.200` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 307.835` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 308A.050` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 310.206` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 310.208` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 310.242` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 316.002` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 316.219` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 316.792` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 317.005` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 319.510` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 323.005` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 339.650` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 341.024` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 342.120` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 345.997` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 346.090` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 357.990` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 359.255` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 376.507` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 384.440` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 401.236` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 402.100` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 403.115` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 403.130` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 404.135` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 410.890` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 411.990` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 414.320` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 415.900` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 418.598` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 427.109` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 430.381` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 430.624` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 431.003` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 431.990` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 433.770` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 441.695` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 443.460` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 448.277` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 450.990` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 453.185` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 453.275` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 455.453` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 458.528` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 458.740` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 459A.340` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 459A.863` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 459A.975` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 466.995` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 468B.118` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 468B.337` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 468B.437` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 468B.500` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 469.020` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 469.583` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 469.626` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 469A.200` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 470.050` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 475C.773` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 476.398` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 476.510` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 496.002` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 496.375` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 497.032` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 508.465` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 509.385` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 516.020` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 517.740` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 526.005` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 527.370` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 530.280` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 537.110` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 537.525` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 541.990` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 545.001` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 547.990` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 564.010` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 568.903` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 569.150` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 586.730` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 601.010` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 609.020` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 616.320` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 616.800` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 645.315` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 646.559` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 646.925` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 646A.054` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 646A.206` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 646A.502` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 646A.550` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 646A.628` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 65.121` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 65.177` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 651.100` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 657B.010` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 657B.460` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 659A.036` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 659A.198` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 660.370` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 67.042` — catalog title does not match this section's own printed catchline at the anchor point; not ingested 
-- `ORS 67.600` — catalog title does not match this section's own printed catchline at the anchor point; not ingested 
-- `ORS 672.991` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 675.340` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 678.990` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 679.627` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 681.991` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 684.990` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 687.250` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 689.035` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 690.225` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 690.992` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 701.605` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 701.900` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 707.242` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 714.992` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 723.498` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 731.112` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 732.596` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 74.1120` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 756.010` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 777.605` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 79A.6240` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 80.1070` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 801.165` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 801.215` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 801.225` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 801.385` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 801.595` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 801.610` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 824.080` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 830.655` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 92.990` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
-- `ORS 94.785` — no section body found in the chapter text (likely renumbered/repealed or a TOC cross-reference artif
+- `ORS 237.007` — the chapter page prints this number only as the bracket stub of a repealed or renumbered section; no
+- `ORS 237.201` — the chapter page prints this number only as the bracket stub of a repealed or renumbered section; no
+- `ORS 569.150` — no section in force and no repealed-section stub is printed under this number: no paragraph of the c
+- `ORS 701.900` — the chapter page prints this number only as the bracket stub of a repealed or renumbered section; no
 
 ## Rules the Oregon Bulletin took out of force — verify each (104)
 
@@ -4792,4 +4575,4 @@ by directory:
 - `rules/972/040/`: 8 documents
 - `rules/976/001/`: 2 documents
 - `rules/976/002/`: 4 documents
-- `statutes/`: 39002 documents
+- `statutes/`: 39220 documents

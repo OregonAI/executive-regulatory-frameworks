@@ -18,6 +18,8 @@ snapshot_id: ors-chapter-279a
 effective_date: null
 last_reviewed: null
 source_version: "2025 Edition"
+last_amended: 2003
+enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
@@ -27,7 +29,8 @@ verified_by: ""
 maintainer: "@morficflux"
 relationships:
   implements: []
-  implemented_by: []
+  implemented_by:
+    - oha-osh-5-027
   references_external: []
   related: []
   supersedes: []

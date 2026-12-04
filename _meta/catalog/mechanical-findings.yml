@@ -19,7 +19,7 @@ counts:
   dead_citation_occurrences: 5496
   documents_affected: 4533
   dead_citations: 5496
-  corpus_gap_not_ingested: 575
+  corpus_gap_not_ingested: 0
   lapsed_but_current: 66
   rule_predates_statute_amendment: 4466
   malformed_citations: 66
@@ -31,9 +31,9 @@ cause_meanings:
   renumbered_or_repealed: the chapter is current, but this section has left its table of contents
   chapter_absent: no such ORS chapter page exists upstream
   oar_unclassified: an OAR-to-OAR citation that did not resolve
-corpus_gap_note: 575 citations point at ORS sections that ARE catalogued upstream but have no document
-  here. That is this corpus's ingestion gap, not a defect in the rule, and is counted separately so it
-  is never reported as an agency's citation error.
+corpus_gap_note: 0 citations point at ORS sections that ARE catalogued upstream but have no document here.
+  That is this corpus's ingestion gap, not a defect in the rule, and is counted separately so it is never
+  reported as an agency's citation error.
 most_cited_dead_targets:
 - cites: ORS 184.616
   cited_by_rules: 736

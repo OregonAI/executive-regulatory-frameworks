@@ -18,6 +18,8 @@ snapshot_id: ors-chapter-468b
 effective_date: null
 last_reviewed: null
 source_version: "2025 Edition"
+last_amended: null
+enacted: null
 status: current
 supersedes: null
 content_mode: verbatim
@@ -27,7 +29,16 @@ verified_by: ""
 maintainer: "@morficflux"
 relationships:
   implements: []
-  implemented_by: []
+  implemented_by:
+    - oar-340-141-0001
+    - oar-340-141-0005
+    - oar-340-141-0250
+    - oar-340-141-0260
+    - oar-340-141-0265
+    - oar-340-141-0270
+    - oar-340-141-0280
+    - oar-340-141-0282
+    - oar-340-141-0285
   references_external: []
   related: []
   supersedes: []

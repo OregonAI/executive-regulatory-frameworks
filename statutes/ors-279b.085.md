@@ -18,6 +18,8 @@ snapshot_id: ors-chapter-279b
 effective_date: null
 last_reviewed: null
 source_version: "2025 Edition"
+last_amended: 2007
+enacted: 2003
 status: current
 supersedes: null
 content_mode: verbatim
@@ -27,7 +29,33 @@ verified_by: ""
 maintainer: "@morficflux"
 relationships:
   implements: []
-  implemented_by: []
+  implemented_by:
+    - oar-125-246-0365
+    - oar-125-247-0285
+    - oar-125-247-0286
+    - oar-125-247-0287
+    - oar-125-247-0288
+    - oar-125-247-0295
+    - oar-125-247-0305
+    - oar-125-247-0310
+    - oar-125-247-0320
+    - oar-125-247-0340
+    - oar-125-247-0400
+    - oar-125-247-0410
+    - oar-125-247-0430
+    - oar-125-247-0525
+    - oar-125-247-0550
+    - oar-125-247-0575
+    - oar-125-247-0600
+    - oar-125-247-0610
+    - oar-125-247-0650
+    - oar-125-247-0660
+    - oar-125-247-0670
+    - oar-137-047-0285
+    - oar-170-002-0140
+    - oar-414-070-0330
+    - oar-943-060-0100
+    - oar-943-060-0110
   references_external: []
   related: []
   supersedes: []

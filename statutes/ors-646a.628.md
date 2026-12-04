@@ -18,6 +18,8 @@ snapshot_id: ors-chapter-646a
 effective_date: null
 last_reviewed: null
 source_version: "2025 Edition"
+last_amended: 2009
+enacted: 2007
 status: current
 supersedes: null
 content_mode: verbatim
@@ -27,7 +29,10 @@ verified_by: ""
 maintainer: "@morficflux"
 relationships:
   implements: []
-  implemented_by: []
+  implemented_by:
+    - oar-111-060-0001
+    - oha-ispo-100-005
+    - oha-ispo-100-007
   references_external: []
   related: []
   supersedes: []
