@@ -914,6 +914,33 @@ def _proof_a_bills_deletion_bracket_is_not_a_stub(ck):
        and "SECTION 102. This 2025 special session Act takes effect" in sl)
 
 
+def _proof_a_trailing_part_heading_is_not_the_sections_text(ck):
+    """A part heading printed between two sections ('WILDFLOWERS', 'ARCHITECTURAL, ENGINEERING,
+    ... SERVICES') is the next group's, not the section's. The rule fired only on a heading of
+    letters, spaces and hyphens printed right after a HISTORY bracket, so two new documents
+    ended in one: 279C.010 (the heading has commas) and 564.010 (the section prints no bracket)
+    (review F12). A heading is also recognised when the paragraph after it opens a section in
+    force; a Legislative Counsel note before it keeps the heading in the section, as before."""
+    from repo_lib import snapshot_slice as ss
+    sl9 = lambda *paras: ss("ors-9.100", "ors-chapter-9", _page(*paras))  # noqa: E731
+    own = "9.100 Real. Body. [1990 c.1]"
+    ck("a part heading with commas after the bracket ends the section",
+       sl9(own, "~ARCHITECTURAL, ENGINEERING AND RELATED SERVICES", "9.110 Next. B") == own)
+    ck("a part heading after a section that prints no bracket ends the section when a section follows",
+       sl9("9.100 Real. Body.", "~WILDFLOWERS", "9.110 Next. B") == "9.100 Real. Body.")
+    ck("...and when the page ends",
+       sl9("9.100 Real. Body.", "~WILDFLOWERS") == "9.100 Real. Body.")
+    ck("capitals inside a section are not a part heading when the next paragraph is more of it",
+       "RESIDENT SENIOR" in sl9("9.100 Real. Fees:", "~RESIDENT SENIOR", "$5 more text", "[1990 c.1]"))
+    ck("a heading after a Legislative Counsel note stays with the section (the design of #459)",
+       "TREATMENT OF PRISONERS" in sl9(own, "Note: See x.", "~TREATMENT OF PRISONERS", "9.110 Next. B"))
+    sl = _real_slice("279C.010")
+    ck("279C.010 ends at its own bracket", sl.rstrip().endswith("[2003 c.794 §88a; 2005 c.103 §9]"))
+    sl = _real_slice("564.010")
+    ck("564.010 ends at its own sentence", sl.rstrip().endswith("“State Department of Agriculture.”")
+       and "WILDFLOWERS" not in sl)
+
+
 def _proof_the_acts_own_section_label_is_not_part_of_the_catchline(ck):
     """The Death with Dignity Act (ORS 127.800 to 127.897) prints each catchline after the Act's
     own section label ('127.800 §1.01. Definitions.', '127.805 §2.01. Who may initiate ...'),
@@ -1073,6 +1100,7 @@ def _selftest() -> int:
     _proof_a_stub_and_a_closing_rule_end_a_section(ck)
     _proof_the_page_structure_ends_a_section(ck)
     _proof_a_bills_deletion_bracket_is_not_a_stub(ck)
+    _proof_a_trailing_part_heading_is_not_the_sections_text(ck)
     _proof_the_acts_own_section_label_is_not_part_of_the_catchline(ck)
     _proof_a_refusal_note_says_what_the_page_prints(ck)
     _proof_a_document_keeps_the_publishers_paragraphs(ck)

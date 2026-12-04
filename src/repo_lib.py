@@ -876,6 +876,13 @@ _ORS_RESERVED_RE = re.compile(r"^(?:CHAPTERS?|TITLES?) [^\[]*\[Reserved for expa
 # line of a form that goes on: 'AMENDMENT OF [DECLARATION/BYLAWS]' / 'TO COMPLY WITH ORS'
 # ended 93.271.)
 _ORS_PART_HEADING_RE = re.compile(r"[A-Z][A-Z '\-]{7,}(?:\s|$)")
+# A part heading may also carry commas, digits, an ampersand, a slash or parentheses ('PARKS,
+# MEMORIALS AND OTHER PUBLIC GROUNDS IN CITIES OF 5,000 OR MORE'); this form must be the whole
+# paragraph. It ends a section after a history bracket, and also where the section prints no
+# bracket at all, when the paragraph after it opens a section in force, a stub or nothing
+# ('564.010 Definition. ...' / 'WILDFLOWERS' / '564.020 Wildflower protection.'). It does not
+# end a section after a Legislative Counsel note (the group heading stays with the note, #459).
+_ORS_PART_HEADING_FULL_RE = re.compile(r"[A-Z][A-Z0-9 ,'\-&/()]{7,}")
 _ORS_HISTORY_END_RE = re.compile(
     r"(?:\[[^\[\]]*(?:\bc\.\d|\b(?:Formerly|Amended by|Renumbered|renumbered|repealed))[^\[\]]*\]"
     r"(?: \])?|^\])$")  # a stray ']' on a line of its own ('[Formerly 459A.744] / ] / CHECKOUT BAGS')
@@ -950,6 +957,22 @@ def _ors_heading_number(text: str, lead: bool):
     return m.group(1).upper() if m else None
 
 
+def _ors_part_heading_at(paras: list, j: int) -> bool:
+    """Is paragraph `j` a bare part heading that follows a section's text (see the patterns)?"""
+    q, lead = paras[j]
+    if lead:
+        return False
+    prev = paras[j - 1][0]
+    if _ORS_HISTORY_END_RE.search(prev):
+        return bool(_ORS_PART_HEADING_RE.match(q) or _ORS_PART_HEADING_FULL_RE.fullmatch(q))
+    if not _ORS_PART_HEADING_FULL_RE.fullmatch(q) or prev.startswith("Note"):
+        return False
+    if j + 1 == len(paras):
+        return True
+    nq, nlead = paras[j + 1]
+    return _ors_heading_number(nq, nlead) is not None or bool(_ORS_STUB_PARA_RE.match(nq))
+
+
 def ors_section_paragraphs(sec: str, raw_text: str) -> list:
     """The paragraphs of section `sec` in a chapter snapshot, [] when the page prints no
     section in force under that number. It begins at the LAST paragraph that opens as `sec`
@@ -964,9 +987,7 @@ def ors_section_paragraphs(sec: str, raw_text: str) -> list:
     for j in range(start + 1, len(paras)):
         q, lead = paras[j]
         if (_ors_heading_number(q, lead) is not None or _ORS_STUB_PARA_RE.match(q)
-                or _ORS_RESERVED_RE.match(q)
-                or (not lead and _ORS_HISTORY_END_RE.search(paras[j - 1][0])
-                    and _ORS_PART_HEADING_RE.match(q))):
+                or _ORS_RESERVED_RE.match(q) or _ors_part_heading_at(paras, j)):
             end = j
             break
     if end < len(paras) and end - 1 > start and paras[end - 1][0] == "]":
