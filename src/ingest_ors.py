@@ -1123,6 +1123,50 @@ def _proof_the_check_mode_reports_what_it_would_change_and_writes_nothing(ck):
        rep["created"] == ["ors-403.115"] and same and _check_exit(rep) == 1)
 
 
+def _proof_the_page_layouts_wraps_are_joined_and_complete_paragraphs_are_not(ck):
+    """The page's source layout breaks one paragraph over a plain blank line ('SELLER'S
+    PROPERTY' / blank line / 'DISCLOSURE STATEMENT'); `ors_paragraphs` joins the chunks. A
+    paragraph that is complete, which is to say ends in its history bracket, is never joined to
+    a part heading printed the same way ('[...; 1993 c.741 §39]' / blank line / 'FREIGHT ADVISORY
+    COMMITTEE'). Disabling the join rewrote 421 documents behind green selftests (review F7).
+    Real snapshots, and the synthetic shape."""
+    from repo_lib import ors_paragraphs, ors_print_kind
+    lead = " \xa0\xa0\xa0\xa0\xa0 "
+    paras = [q for q, _ in ors_paragraphs(
+        (SNAPSHOT_DIR / "ors-chapter-105.txt").read_text(encoding="utf-8", errors="replace"))]
+    ck("a heading the page wraps over a plain blank line is ONE paragraph (ORS 105)",
+       "SELLER’S PROPERTY DISCLOSURE STATEMENT" in paras and "SELLER’S PROPERTY" not in paras)
+    paras = ors_paragraphs((SNAPSHOT_DIR / "ors-chapter-366.txt").read_text(encoding="utf-8", errors="replace"))
+    ck("a part heading after a complete paragraph is its own paragraph (ORS 366)",
+       any(paras[i] == ("FREIGHT ADVISORY COMMITTEE", False) and paras[i - 1][0].endswith("§39]")
+           for i in range(1, len(paras))))
+    got = ors_paragraphs(f"\n\n{lead}9.100 Real. The exceptions;\n\npenalty applies.\n\n{lead}(2) Next.")
+    ck("synthetic: 'exceptions;' / blank line / 'penalty' is one paragraph; a lead starts the next",
+       [q for q, _ in got] == ["9.100 Real. The exceptions; penalty applies.", "(2) Next."])
+    ck("a repealed stub with the '(Original)' qualifier is a stub, not a section in force",
+       ors_print_kind("9.110", _page("9.100 Real. [1]", "9.110 (Original) [Amended by 1975 c.2]")) == "stub"
+       and ors_print_kind("407.090", (SNAPSHOT_DIR / "ors-chapter-407.txt").read_text(
+           encoding="utf-8", errors="replace")) == "stub")
+
+
+def _proof_each_boundary_rule_is_needed_by_a_case_only_it_covers(ck):
+    """Three rules the earlier proofs covered twice over, so that removing one changed nothing a
+    proof could see (review F7): the slice starts at the LAST of two heading prints, a
+    'CHAPTERS n TO m [Reserved for expansion]' paragraph ends a section that closes with a Note
+    (no history bracket before it, no rule), and an Act's section label is not catchline."""
+    from repo_lib import snapshot_slice as ss
+    sl9 = lambda *paras: ss("ors-9.100", "ors-chapter-9", _page(*paras))  # noqa: E731
+    ck("a section printed in force twice: the slice is the second print, not the first",
+       sl9("9.100 Old. First print. [1989 c.1]", "9.200 Other. X. [1989 c.2]",
+           "9.100 Real. Second print. [1990 c.1]") == "9.100 Real. Second print. [1990 c.1]")
+    ck("'[Reserved for expansion]' furniture ends a section that closes with a Note",
+       sl9("9.100 Real. Body. [1990 c.1]", "Note: See x.", "~CHAPTERS 9 TO 11 [Reserved for expansion]")
+       == "9.100 Real. Body. [1990 c.1] Note: See x.")
+    ck("a heading with only the Act's label and a catchline has no body",
+       not has_body("127.800 §1.01. Definitions.", "127.800")
+       and has_body("127.800 §1.01. Definitions. As used, x.", "127.800"))
+
+
 def _proof_the_acts_own_section_label_is_not_part_of_the_catchline(ck):
     """The Death with Dignity Act (ORS 127.800 to 127.897) prints each catchline after the Act's
     own section label ('127.800 §1.01. Definitions.', '127.805 §2.01. Who may initiate ...'),
@@ -1304,6 +1348,8 @@ def _selftest() -> int:
     _proof_a_stub_and_a_closing_rule_end_a_section(ck)
     _proof_the_page_structure_ends_a_section(ck)
     _proof_a_bills_deletion_bracket_is_not_a_stub(ck)
+    _proof_the_page_layouts_wraps_are_joined_and_complete_paragraphs_are_not(ck)
+    _proof_each_boundary_rule_is_needed_by_a_case_only_it_covers(ck)
     _proof_the_check_mode_reports_what_it_would_change_and_writes_nothing(ck)
     _proof_a_new_document_carries_its_siblings_retrieval_date(ck)
     _proof_a_chapter_text_without_the_page_structure_stops_the_ingest(ck)
