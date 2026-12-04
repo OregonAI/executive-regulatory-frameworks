@@ -272,7 +272,7 @@ def sibling_retrieved(snap_id: str, sha: str):
     return sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))[0][0]
 
 
-def ingest_chapter(ch, cat_chapter, from_snapshots=False, report=None):
+def ingest_chapter(ch, cat_chapter, from_snapshots=False, report=None, check_only=False):
     """One chapter's sections: new documents for sections the page prints in force, and the
     catalog row of every section it does not.
 
@@ -302,7 +302,7 @@ def ingest_chapter(ch, cat_chapter, from_snapshots=False, report=None):
                            "spaces, which is how the slicer tells a section from a table row; "
                            "the text conversion changed. No document or catalog row of this chapter was touched.")
     rep = report if report is not None else {}
-    for k in ("rewritten", "unchanged", "held", "held_noted", "problems", "extended", "trimmed"):
+    for k in ("rewritten", "unchanged", "held", "held_noted", "created", "problems", "extended", "trimmed"):
         rep.setdefault(k, [])
     retrieved = sibling_retrieved(snap_id, sha) if from_snapshots else None
 
@@ -368,7 +368,8 @@ def ingest_chapter(ch, cat_chapter, from_snapshots=False, report=None):
                     held_text = _CONVERSION_NOTES_RE.sub(
                         lambda _m: f'conversion_notes: "{held_note}"', old_text, count=1)
                     if held_text != old_text:
-                        out.write_text(held_text, encoding="utf-8")
+                        if not check_only:
+                            out.write_text(held_text, encoding="utf-8")
                         rep["held_noted"].append(doc_id)
                     continue
             elif sl.startswith(old_flat):
@@ -384,7 +385,8 @@ def ingest_chapter(ch, cat_chapter, from_snapshots=False, report=None):
             if new_text == old_text:
                 rep["unchanged"].append(doc_id)
                 continue
-            out.write_text(new_text, encoding="utf-8")
+            if not check_only:
+                out.write_text(new_text, encoding="utf-8")
             rep["rewritten"].append(doc_id)
             if kind != "same":
                 rep[kind].append(doc_id)
@@ -412,8 +414,10 @@ def ingest_chapter(ch, cat_chapter, from_snapshots=False, report=None):
         if from_snapshots and not retrieved:
             raise RuntimeError(f"{snap_id}: no document of this snapshot records a retrieval date "
                                f"to copy; a new document would have to invent one")
-        out.write_text(doc_body(sec, title, ch, ch_title, snap_id, sha, url,
-                                snapshot_slice_paragraphs(doc_id, snap_id, raw_txt), retrieved))
+        if not check_only:
+            out.write_text(doc_body(sec, title, ch, ch_title, snap_id, sha, url,
+                                    snapshot_slice_paragraphs(doc_id, snap_id, raw_txt), retrieved))
+        rep["created"].append(doc_id)
         s["status"] = "ingested"
         s["path"] = f"statutes/{doc_id}.md"
         s.pop("note", None)
@@ -421,9 +425,39 @@ def ingest_chapter(ch, cat_chapter, from_snapshots=False, report=None):
     return made, skipped, kept, sha, url
 
 
+def _check_exit(report, chapters=None) -> int:
+    """Print what `--from-snapshots` would change (it was run with `check_only`) and return the
+    exit status: 1 when any document differs from what the slicer produces, would be made, or
+    could not be re-derived."""
+    would = {"rewritten": "would be rewritten", "held_noted": "is held and its conversion_notes differ",
+             "created": "would be made (no document)",
+             "catalog": "would change (a section's status, path or note)"}
+    n = 0
+    for key, why in would.items():
+        for doc_id in report.get(key, []):
+            print(f"DIFFERS {doc_id}: {why}")
+            n += 1
+    for doc_id, why in report.get("problems", []):
+        print(f"PROBLEM {doc_id}: {why}")
+        n += 1
+    if n:
+        print(f"FAILED: {n} ORS document(s) differ from what the slicer produces from the committed "
+              "snapshots -- run: python3 src/ingest_ors.py --from-snapshots")
+        return 1
+    print(f"OK: every ORS document is what the slicer produces from its committed snapshot "
+          f"({len(report.get('unchanged', []))} compared, {len(report.get('held', []))} held, "
+          f"{chapters if chapters else 'all'} chapter(s)).")
+    return 0
+
+
 def main():
     args = sys.argv[1:]
     from_snapshots = "--from-snapshots" in args
+    check_only = "--check" in args
+    if check_only and not from_snapshots:
+        print("--check needs --from-snapshots: it compares the documents with what the slicer "
+              "makes of the committed snapshots; it fetches nothing")
+        sys.exit(2)
     chapters = [a for a in args if not a.startswith("--")]
     cat = yaml.safe_load(CATALOG.read_text())
     by_num = {c["chapter"]: c for c in cat["chapters"]}
@@ -441,14 +475,19 @@ def main():
         if ch not in by_num:
             print(f"{ch}: not in catalog")
             continue
-        made, skipped, kept, sha, url = ingest_chapter(ch, by_num[ch], from_snapshots, report)
-        print(f"chapter {ch}: made {made}, skipped(not_sliceable) {skipped}, kept {kept}")
+        made, skipped, kept, sha, url = ingest_chapter(ch, by_num[ch], from_snapshots, report, check_only)
+        if not check_only:
+            print(f"chapter {ch}: made {made}, skipped(not_sliceable) {skipped}, kept {kept}")
         snap_id = f"ors-chapter-{ch.lower()}"
         if not from_snapshots:
             gsrc[snap_id] = {"id": snap_id, "url": url, "sha256": sha,
                              "last_checked": TODAY,
                              "notes": f"ORS chapter {ch} ({by_num[ch]['title']}), {EDITION}"}
 
+    if check_only:
+        if cat != yaml.safe_load(CATALOG.read_text()):
+            report.setdefault("catalog", []).append("_meta/catalog/ors.yml")
+        sys.exit(_check_exit(report, len(chapters)))
     if not from_snapshots:
         group["sources"] = sorted(gsrc.values(), key=lambda s: s["id"])
         GROUP.write_text(yaml.safe_dump(group, sort_keys=False, allow_unicode=True, width=110))
@@ -1049,6 +1088,41 @@ def _proof_a_new_document_carries_its_siblings_retrieval_date(ck):
        "retrieval date" in err and "ors-chapter-12" in err)
 
 
+def _proof_the_check_mode_reports_what_it_would_change_and_writes_nothing(ck):
+    """`--from-snapshots --check` (review F6): the committed documents are compared with what
+    the slicer produces from the committed snapshots; each one that differs is listed, and
+    nothing is written. Without it nothing ever noticed a document drifting from its slicer
+    (#446 item 4: 145 documents were stale against main's own slicer)."""
+    repo_docs = REPO_ROOT / "statutes"
+    cat = yaml.safe_load(CATALOG.read_text())
+    ch = next(c for c in cat["chapters"] if c["chapter"] == "403")
+
+    def run(tmp, overrun=False, missing=False):
+        for sec in ("403.110", "403.115"):
+            text = (repo_docs / f"ors-{sec}.md").read_text(encoding="utf-8")
+            if overrun and sec == "403.110":
+                m = _FT_BLOCK_RE.search(text)
+                text = text[:m.end(2)] + " " + _real_slice("403.115") + text[m.end(2):]
+            if not (missing and sec == "403.115"):
+                (tmp / f"ors-{sec}.md").write_text(text, encoding="utf-8")
+        rows = [dict(r) for r in ch["sections"] if r["number"] in ("403.110", "403.115")]
+        before = {p.name: p.read_text(encoding="utf-8") for p in tmp.glob("*.md")}
+        rep = {}
+        ingest_chapter("403", {"url": ch["url"], "title": ch["title"], "sections": rows}, True, rep,
+                       check_only=True)
+        after = {p.name: p.read_text(encoding="utf-8") for p in tmp.glob("*.md")}
+        return rep, before == after
+    rep, same = _with_out(lambda t: run(t))
+    ck("documents that are what the slicer produces: nothing listed, nothing written",
+       not (rep["rewritten"] or rep["created"] or rep["problems"]) and same and _check_exit(rep) == 0)
+    rep, same = _with_out(lambda t: run(t, overrun=True))
+    ck("a document that differs from the slicer's text is listed, and the file is not touched",
+       rep["rewritten"] == ["ors-403.110"] and same and _check_exit(rep) == 1)
+    rep, same = _with_out(lambda t: run(t, missing=True))
+    ck("a section the slicer would publish that has no document is listed, and none is written",
+       rep["created"] == ["ors-403.115"] and same and _check_exit(rep) == 1)
+
+
 def _proof_the_acts_own_section_label_is_not_part_of_the_catchline(ck):
     """The Death with Dignity Act (ORS 127.800 to 127.897) prints each catchline after the Act's
     own section label ('127.800 §1.01. Definitions.', '127.805 §2.01. Who may initiate ...'),
@@ -1230,6 +1304,7 @@ def _selftest() -> int:
     _proof_a_stub_and_a_closing_rule_end_a_section(ck)
     _proof_the_page_structure_ends_a_section(ck)
     _proof_a_bills_deletion_bracket_is_not_a_stub(ck)
+    _proof_the_check_mode_reports_what_it_would_change_and_writes_nothing(ck)
     _proof_a_new_document_carries_its_siblings_retrieval_date(ck)
     _proof_a_chapter_text_without_the_page_structure_stops_the_ingest(ck)
     _proof_a_trailing_part_heading_is_not_the_sections_text(ck)
