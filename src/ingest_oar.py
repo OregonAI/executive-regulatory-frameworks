@@ -36,7 +36,7 @@ from pathlib import Path
 import yaml
 
 from check_source_urls import SOFT_404
-from ingest_lib import fetch, fetch_page
+from ingest_lib import fetch_page
 from legal_status import bulletin_status_by_rule, resolve
 from oar_current_version import VERSION_URL as _OCV_VERSION_URL
 from repo_lib import (REPO_ROOT, SNAPSHOT_DIR, Checks, content_hash, division_status,
@@ -709,13 +709,44 @@ def _non_docstring_public_law_refs(tree: ast.Module) -> list:
     return hits
 
 
+def _block_network():
+    """Make any outbound connection from this process fail AND be counted, until the
+    returned `restore()` is called. Returns `(attempts, restore)`; `attempts` collects one
+    string per try (a DNS lookup or a connect).
+
+    A selftest is an offline gate (it must pass in 2.5 s on a runner that cannot reach
+    anyone). The #338 fixture below stubbed the module global `fetch` while `cmd_ingest`
+    had moved to `fetch_page`, so every run quietly asked secure.sos.state.or.us for
+    125-800-0005 and the gate went red whenever that site was slow (CI 2026-12-04/05).
+    The caller's `except Exception` swallows the error this raises, so the count, not the
+    exception, is what the selftest asserts on."""
+    import socket
+    attempts = []
+    saved = (socket.socket.connect, socket.socket.connect_ex, socket.getaddrinfo)
+
+    def _refuse(what):
+        def refuse(*args, **kwargs):
+            attempts.append(f"{what} {args[1:] if what.startswith('socket') else args[:1]}")
+            raise OSError(f"selftest is offline: {what} refused")
+        return refuse
+
+    socket.socket.connect = _refuse("socket.connect")
+    socket.socket.connect_ex = _refuse("socket.connect_ex")
+    socket.getaddrinfo = _refuse("getaddrinfo")
+
+    def restore():
+        socket.socket.connect, socket.socket.connect_ex, socket.getaddrinfo = saved
+    return attempts, restore
+
+
 def _renumbered_out_exists_stamps_path() -> bool:
     """#338 fixture: a row whose OARD-served number differs from its own (a renumber)
     must still get `path` set when the served target's file already exists on disk --
     the `out.exists()` branch used to gate that write on `served == num`, so a row like
     125-800-0005 (serves 128-030-0005, whose file another row already wrote) named its
     `served_as` target but never recorded where it lives. Runs `cmd_ingest` itself
-    against a temporary catalog/group/rules tree and a stubbed `fetch`, rather than
+    against a temporary catalog/group/rules tree and a stubbed `fetch_page` (what `cmd_ingest`
+    really calls; a stub of any other name is a live request), rather than
     re-deriving the expected path the way the code does, so this fails if the real
     write site regresses.
     """
@@ -742,13 +773,17 @@ def _renumbered_out_exists_stamps_path() -> bool:
         real_oar_rule_path = oar_rule_path
         g = globals()
         _unset = object()
-        keys = ("CATALOG", "GROUP", "REPO_ROOT", "fetch", "oar_rule_path")
+        keys = ("CATALOG", "GROUP", "REPO_ROOT", "fetch_page", "oar_rule_path")
         saved = {k: g.get(k, _unset) for k in keys}
         try:
             g["CATALOG"] = catalog_path
             g["GROUP"] = group_path
             g["REPO_ROOT"] = tmp_root
-            g["fetch"] = lambda url: raw
+            # `fetch_page`'s result as `cmd_ingest` reads it: the body and the FINAL url
+            # (a rule page, not OARD's results page).
+            page = namedtuple("StubPage", "body url")(
+                raw, "https://secure.sos.state.or.us/oard/viewSingleRule.action?ruleVrsnRsn=1")
+            g["fetch_page"] = lambda url: page
             # Same derivation `repo_lib.oar_rule_path` uses, just pointed at `tmp_root`
             # via its own documented `root=` parameter (#334's ONE DEFINITION) rather
             # than re-deriving the path by hand.
@@ -811,6 +846,7 @@ def _division_status_round_trips_to_disk() -> bool:
 def selftest() -> int:
     check = Checks()
     tree = ast.parse(Path(__file__).read_text())
+    net_attempts, restore_network = _block_network()
 
     # #422: the division-status recompute must survive the write, not just happen.
     check("a division status recomputed by cmd_ingest reaches DISK through "
@@ -1007,6 +1043,12 @@ def selftest() -> int:
         bad_refused = True
     check("--ingest-version arguments are validated: NUMBER=RSN passes, a bare number is "
           "refused with a message rather than an unpacking crash", ok and bad_refused)
+
+    # An offline gate stays offline: see `_block_network`. Last, so it counts every fixture.
+    restore_network()
+    check("this selftest opened no network connection (a stub that misses the function "
+          "the code under test really calls would show here)" +
+          (f": {net_attempts[:3]}" if net_attempts else ""), net_attempts == [])
 
     return check.report()
 
