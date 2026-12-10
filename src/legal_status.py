@@ -1652,8 +1652,10 @@ def _proof_history_force(check) -> None:
     day the proof runs."""
     from datetime import date
     today = date(2026, 10, 7)
-    leading = "Sunset on 09-28-2017 LCB 1-2000, f. & cert. ef. 2-1-00 LCB 2-1990, f. 7-27-90, cert. ef. 8-1-90 "
-    f = history_force(leading, today)                        # oar-808-005-0010
+    leading = ("Sunset on 09-28-2017 LCB 1-2000, f. & cert. ef. 2-1-00 LSCB 2-1995, f. 8-8-95, "
+               "cert. ef. 8-15-95 LCB 2-1990, f. 7-27-90, cert. ef. 8-1-90 LCB 1-1988, f. 1-26-88, "
+               "cert. ef. 2-1-88 ")
+    f = history_force(leading, today)                        # oar-808-005-0010, the whole History
     check("a leading Sunset whose date has passed is operative",
           f.sunset == date(2017, 9, 28) and f.suspension is None)
     trailing = ("Reverted to ELECT 34-1990, f. & cert. ef. 9-14-90 ELECT 34-1990, f. & cert. "
@@ -1664,9 +1666,13 @@ def _proof_history_force(check) -> None:
           history_force("Sunset on 05/08/2030 OASC 1-2004, f. 1-15-04 cert. ef. 1-16-04 ",
                         today).sunset is None)
     # #444 (operator directive 2026-10-08): a passed sunset is a loss of force UNLESS the
-    # rule's own History carries a permanent `adopt filed` action dated after it. Each History
-    # below is the rule's real mirrored line (named beside it); the expected value is the
-    # directive's, not what the parser returned.
+    # rule's own History carries a permanent `adopt filed` action dated after it. Provenance of
+    # every fixture is stated beside it: VERBATIM (exact mirrored text), CUT (exact mirrored
+    # actions of the named rule with the middle or the bracketed predecessor record dropped),
+    # SPLICED (exact mirrored pieces from two rules joined), or CONSTRUCTED (typed here, not
+    # mirrored text). The expected value is the directive's, not what the parser returned.
+    # CUT from oar-436-060-0018: its own actions verbatim through the sunset; the bracketed
+    # record that follows the sunset in the mirrored text is dropped.
     amended = ("WCD 5-2025, amend filed 12/23/2025, effective 01/01/2026 WCD 14-2024, amend "
                "filed 06/07/2024, effective 07/01/2024 WCD 14-2022, amend filed 12/20/2022, "
                "effective 01/01/2024 WCD 6-2022, amend filed 07/05/2022, effective 09/01/2022 "
@@ -1678,6 +1684,7 @@ def _proof_history_force(check) -> None:
     check("a sunset then plain amendments is NOT active (oar-436-060-0018, amended 2020-2025)",
           history_force(amended, today).sunset == date(2017, 9, 28)
           and history_force(amended, today).restored is None)
+    # CUT from oar-150-309-0260: the History verbatim except the trailing `150-310(Note)`.
     check("a sunset then a minor correction is NOT active (oar-150-309-0260)",
           history_force("REV 41-2024, minor correction filed 06/25/2024, effective 06/25/2024 "
                         "Renumbered from 150-309.360, REV 26-2016, f. 8-12-16, cert. ef. 9-1-16 "
@@ -1685,47 +1692,63 @@ def _proof_history_force(check) -> None:
                         "12-31-91 Sunset on 09-28-2017 Reverted to Sunset on 09-28-2017 "
                         "TC 3-1980(Temp), f. & cert. ef. 5-20-80 ", today).sunset
           == date(2017, 9, 28))
-    check("a sunset then an old-style `f. & cert. ef.` filing dated after it is NOT active: "
-          "the line does not say it adopted (oar-808-002-0320, LCB 8-2017 amend 12/01/2017)",
+    # CUT from oar-808-002-0320: four of its actions verbatim and in order (LCB 8-2017, LCB
+    # 9-2015, LCB 3-1999, LC 3); the other actions and the bracketed record are dropped.
+    check("a sunset then a permanent amend filed after it is NOT active: the line says amend, "
+          "not adopt (oar-808-002-0320, LCB 8-2017 amend 12/01/2017)",
           history_force("LCB 8-2017, amend filed 11/29/2017, effective 12/01/2017 LCB 9-2015, "
                         "f. 12-22-15, cert. ef. 1-1-16 LCB 3-1999, f. & cert. ef. 11-17-99, "
                         "Renumbered from 808-002-0010 LC 3, f. & ef. 2-7-77 Sunset on 09-28-2017 ",
                         today).sunset == date(2017, 9, 28))
+    # CUT from oar-411-033-0020: its first and its oldest action verbatim and in order, the
+    # actions between them and the bracketed record dropped.
     check("a sunset with a renumbering only is NOT active, and the renumbering is not an "
           "exception by itself (oar-411-033-0020)",
           history_force("Renumbered from 411-030-0090 by APD 12-2017, f. & cert. ef. 5-30-17 "
                         "SSD 4-1993, f. 4-30-93, cert. ef. 6-1-93 Sunset on 09-28-2017 "
                         "[SSD 4-1993, f. 4-30-93, cert. ef. 6-1-93] ", today).sunset
           == date(2017, 9, 28))
-    check("a renumber filed after the sunset is not a re-adoption either",
-          history_force("OHA 9-2020, renumber filed 02/03/2020, effective 02/03/2020 "
-                        "SPD 4-1993, f. 4-30-93, cert. ef. 6-1-93 Sunset on 09-28-2017 ",
+    # SPLICED: the renumbering action is verbatim from oar-690-602-1300 (the form real
+    # Histories use for a new-style renumbering); the sunset tail is the one in the line above.
+    check("a new-style renumbering filed after the sunset is not a re-adoption either",
+          history_force("WRD 5-2025, renumbered from 690-602-0013, filed 04/02/2025, effective "
+                        "04/02/2025 SSD 4-1993, f. 4-30-93, cert. ef. 6-1-93 Sunset on 09-28-2017 ",
                         today).sunset == date(2017, 9, 28))
     # No mirrored rule has a post-sunset adoption (measured 2026-12-09: 0 of 52), so the
-    # re-adoption fixtures put a REAL permanent adopt action, verbatim off oar-603-076-0018's
-    # History (DOA 18-2023), in front of a real sunset History (oar-808-005-0010).
-    sun = "Sunset on 09-28-2017 LCB 1-2000, f. & cert. ef. 2-1-00 LCB 2-1990, f. 7-27-90, cert. ef. 8-1-90 "
+    # re-adoption fixtures are SPLICED: `sun` is oar-808-005-0010's whole History, VERBATIM;
+    # the `DOA 18-2023, adopt filed ...` action is verbatim off oar-603-076-0018 and is placed
+    # in front of it. No mirrored rule reads like this; the combination is CONSTRUCTED.
+    sun = ("Sunset on 09-28-2017 LCB 1-2000, f. & cert. ef. 2-1-00 LSCB 2-1995, f. 8-8-95, "
+           "cert. ef. 8-15-95 LCB 2-1990, f. 7-27-90, cert. ef. 8-1-90 LCB 1-1988, f. 1-26-88, "
+           "cert. ef. 2-1-88 ")
     readopt = "DOA 18-2023, adopt filed 04/28/2023, effective 05/01/2023 " + sun
     f = history_force(readopt, today)
     check("a sunset then a permanent adopt filed after it IS active, and the line is kept",
           f.sunset is None and f.restored == (date(2023, 5, 1),
           "DOA 18-2023, adopt filed 04/28/2023, effective 05/01/2023"))
+    # CONSTRUCTED: the 2016 adopt line is typed here (no mirrored adopt predates 2017).
     check("an adopt dated BEFORE the sunset restores nothing",
           history_force("LCB 1-2000, f. & cert. ef. 2-1-00 DOA 3-2016, adopt filed 04/28/2016, "
                         "effective 05/01/2016 " + sun, today).sunset == date(2017, 9, 28))
+    # CONSTRUCTED: the `temporary adopt ... through` line is typed here on the real adopt line.
     check("a TEMPORARY adopt after the sunset restores nothing (a temporary rule is not a "
           "permanent filing)",
           history_force("DOA 18-2023, temporary adopt filed 04/28/2023, effective 05/01/2023 "
                         "through 10/27/2023 " + sun, today).sunset == date(2017, 9, 28))
+    # CONSTRUCTED: the real adopt line with its `, effective ...` half removed.
     check("an adopt whose effective date cannot be read is ambiguous, so NOT active",
           history_force("DOA 18-2023, adopt filed 04/28/2023 " + sun, today).sunset
           == date(2017, 9, 28))
+    # CONSTRUCTED: typed here (a later sunset in front of an earlier adopt and sunset).
     check("an adopt followed by a LATER sunset: the later sunset governs (not active)",
           history_force("Sunset on 05/08/2023 DOA 18-2016, adopt filed 04/28/2016, effective "
                         "05/01/2016 Sunset on 09-28-2012 ", today).sunset == date(2023, 5, 8))
-    check("a future sunset is still active with a re-adoption in front of it",
+    # CONSTRUCTED: a future sunset and a plain permanent adopt, with no passed sunset at all.
+    check("a future sunset alone is not a loss of force, and the adopt beside it records "
+          "nothing",
           history_force("Sunset on 05/08/2030 DOA 18-2023, adopt filed 04/28/2023, effective "
-                        "05/01/2023 " + sun, today).sunset is None)
+                        "05/01/2023 LCB 1-2000, f. & cert. ef. 2-1-00 ", today)
+          == HistoryForce(None, None))
     check("no History, no force claim", history_force("", today) == HistoryForce(None, None))
     s = history_force("ELECT 14-2026, temporary suspend filed 07/01/2026, effective "
                       "07/01/2026 through 12/27/2026 ELECT 20-2009, f. & cert. ef. 12-31-09 ",

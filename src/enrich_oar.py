@@ -415,8 +415,10 @@ def selftest() -> int:
           == "superseded"
           and derive(sunset_body, "oar-125-010-0005", reg, "superseded",
                      today=today)["force"] == {})
-    # #444: a sunset then a plain amendment is NOT active (oar-436-060-0018's shape), a
-    # sunset then a permanent adopt filed after it IS active, and the Bulletin still wins.
+    # #444: a sunset then a plain amendment is NOT active, a sunset then a permanent adopt
+    # filed after it IS active, and the Bulletin still wins. CONSTRUCTED bodies: the amend and
+    # adopt actions are verbatim from oar-436-060-0018 and oar-603-076-0018, but the Histories
+    # joined from them are typed here, not mirrored text.
     amended_body = ("## Full text\n\nText.\n\nHistory: WCD 7-2020, amend filed 03/13/2020, "
                     "effective 04/01/2020 WCD 6-2016, f. 11-28-16, cert. ef. 1-1-17 Sunset on "
                     "09-28-2017 \n")

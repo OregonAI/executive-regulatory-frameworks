@@ -493,7 +493,7 @@ Single-context — `CONTEXT.md` and `docs/adr/` at the repo root. See
   directive 2026-10-08) reversed #441's narrower reading: a later amendment, minor correction
   or renumbering does NOT lift the sunset. The ONE exception is a permanent
   `adopt filed ..., effective <date>` action in the rule's own History with an effective date
-  after the sunset (`history_force().restored` keeps that line); a record that does not say
+  after the sunset (`history_force().restored` holds that line in memory only; no frontmatter field or REVIEW.md line records it, and no rule is kept active today); a record that does not say
   so, or whose date cannot be read, is not active, and no date or status is inferred. A
   suspension that is the NEWEST History action and has not ended stays
   `current` with `suspended_by`, `suspended_effective` and `suspended_through` (an older
